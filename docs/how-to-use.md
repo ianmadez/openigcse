@@ -2,9 +2,9 @@
 
 *A family guide to the study app. It covers every page, everyday use, and fixes for common problems.*
 
-This handbook describes the app as it stands after Phase 8 (November 2026). Read Chapters 1 and 2 once. After that,
-use Chapters 3 and 4 to look up a page, Chapters 5 and 6 for the daily and weekly routine, and Chapter 7 when
-something goes wrong. First-time setup is covered in the separate Setup Guide.
+This handbook describes the app as it stands in December 2026. Read Chapters 1 and 2 once. First-time setup is step
+by step in **4.0** (the parent, do this first) and **3.0** (the learner's device, after that). Then use Chapters 3 and
+4 to look up a page, Chapters 5 and 6 for the daily and weekly routine, and Chapter 7 when something goes wrong.
 
 # Chapter 1: How the app is put together
 
@@ -81,6 +81,29 @@ keep the parent's phone silent at night; the bell still collects everything.
 
 # Chapter 3: The learner's pages
 
+## 3.0 Setting up the learner's device
+
+Do this once, after the parent has finished 4.0. It takes about ten minutes, with the parent and learner together at
+the study device.
+
+1. **Parent, on your phone:** Parent area > **Settings** > **Student devices**. Type a name for the device (for example
+   "Study laptop") and press **Generate pairing code**. Keep the six-digit code on screen.
+2. **On the study device:** open **https://openigcse.vercel.app** in Chrome or Edge. On the sign-in page, follow the
+   link to **Pair**, type the code and confirm. The device opens on **Today**, signed in as the learner, and stays
+   signed in.
+3. **Install it:** the browser menu > **Install app** (2.5). From now on, open OpenIGCSE from its own icon, not a
+   browser tab.
+4. **Notifications:** press the bell in the top bar > turn notifications on > **Allow**. The learner then hears when
+   the parent replies or sends a message.
+5. **Check the day:** Today should list the lessons for today (on a study day within a term). If it says there is
+   nothing planned, see 7.4.
+6. **Lock in:** press **Lock in** in the top bar. The app goes full screen. Try switching to another window: the app
+   shows "You left the lesson", and the parent's phone gets "Left the study app" if it is a lesson period. Press
+   **Back to work**. The learner presses **Lock in** at the start of every school day (4.11).
+7. **Show the learner around:** Today (3.1), a lesson plan, **Ask** (3.3), **Messages** (3.6) and **Subjects** (3.8).
+
+![Today on the study device: the day's lessons, each with its lesson plan](images/today.png)
+
 ## 3.1 Today
 
 **What it's for:** the day's lessons, period by period. This is the page to open first every morning. Nobody has to
@@ -118,6 +141,8 @@ connection returns, or press **Send now**. Checks and **I am stuck** need a conn
 
 The learner's week: each day's blocks with their times and subjects. It's read-only; the parent edits it (4.6).
 
+![The learner's timetable for the week](images/timetable.png)
+
 ## 3.3 Ask (the button in the top bar)
 
 **What it's for:** asking the parent for something without leaving the work.
@@ -151,6 +176,8 @@ Two tabs:
 
 The number on each tab says how many are waiting. Clearing these is the quickest way to win marks back.
 
+![Review: the reviews and mistakes due](images/review.png)
+
 ## 3.6 Inbox (Messages)
 
 Chat with the parent: text, a photo or a voice note. It shows read receipts and when the other person is typing.
@@ -169,6 +196,8 @@ it. The parent approves it or asks for a correction.
 - **Progress:** a syllabus map coloured by how well each part is known, minutes studied against the plan, and the next
   exam.
 
+![Subjects: each one a course, with lessons in order](images/subjects.png)
+
 ## 3.9 Trivia
 
 Documentaries with questions, just for fun. Not counted towards progress. New ones also show on Today.
@@ -176,6 +205,36 @@ Documentaries with questions, just for fun. Not counted towards progress. New on
 # Chapter 4: The parent's pages
 
 Open **Parent area** in the menu and enter the PIN.
+
+## 4.0 Setting up as a parent
+
+Do this first, on your own phone or laptop. Allow about half an hour. Everything can be changed later.
+
+1. **Create the account:** open **https://openigcse.vercel.app**, sign up with your email and a password, and confirm
+   the email if asked.
+2. **Onboarding** opens by itself. It has four steps:
+   1. **Household:** the household name, country and time zone (pick from the list; choosing the country fills the
+      time zone in), your name, and a **parent PIN** of four to six digits. Keep the PIN from the learner.
+   2. **Learner:** their name, stage (year), candidate type and the exam series they are aiming for.
+   3. **Calendar:** three terms are filled in from today. For each, check the **First day** and **How long** in weeks;
+      the last day is shown for you. Exam weeks are optional ("Week 6"). Tick the **Study days** and set the **Daily
+      study cap** in minutes.
+   4. **Subjects:** tick the core subjects and an elective. The entry routes that will be used are listed; check them.
+   Press **Finish**. The app shares the week's study time between the subjects and builds the first term's timetable.
+3. **Overview > Getting set up:** work down the checklist. Anything ticked is done.
+   - **Term dates** and **Subjects:** already done by onboarding. Open the **Term planner** (4.7) to adjust weekly
+     minutes or a target grade per subject.
+   - **The school week:** if it is not ticked, press **Build it for me**. Then open **Timetable** (4.6) and look over
+     the week; drag anything you want moved.
+   - **The study device:** pair it (3.0).
+   - **Quick checks (optional):** import a batch of questions with the AI prompt (4.8). Lessons work without them.
+   - **Trivia (optional):** paste a documentary's YouTube link (4.12).
+4. **Notifications on your phone:** install the app (2.5), then the bell > turn notifications on > **Allow**. This is
+   how requests, "Left the study app" and the end-of-day summary reach you. Set **Quiet hours** in Settings if you
+   like.
+5. **Check Live** (4.2) once the study device is paired: it should show the device as Online.
+
+![The parent Overview, with the Getting set up checklist](images/parent-overview.png)
 
 ## 4.1 Overview
 
@@ -191,10 +250,12 @@ each subject's lesson number and whether it is on track for the exam, then new r
 - **Study device:** Online or Offline, last seen (time and page), the current period, task and timer, today's planned
   minutes done, and whether the app is on screen.
 - **Remote actions:** **Unlock 15 min**, **Unlock 30 min**, **Lock now**, **End the school day**, and a box to
-  **Send to screen** a short message. (Real locking arrives with the lockdown app in Phase 9. In a browser it shows as
-  a status only.)
+  **Send to screen** a short message. (The study device runs Windows Home, so these show as a status; the real guard is
+  **Lock in**, 4.11.)
 - **Requests:** each ask from the learner appears the moment it's sent. Answer with one tap: for a break, **5 min**,
   **10 min**, **15 min** or **Not now**. Add a reply if you like. "No open requests" means everything is answered.
+
+![Live: the study device, remote actions and requests](images/parent-live.png)
 
 ## 4.3 Inbox (Messages)
 
@@ -214,6 +275,8 @@ The household chat, the same as the learner's side.
 
 The save is all or nothing: marks, mistakes and progress are recorded together, or nothing is and a "Not saved"
 message says why.
+
+![The marking desk](images/parent-marking.png)
 
 ## 4.5 Assessments
 
@@ -250,6 +313,8 @@ subject period automatically gets that subject's next lesson.
   **Ramadan schedule** or **Custom**), pick the date and type, add a reason, set the study minutes, decide whether to
   **Keep the streak**, and press **Add override**. This replaces the week for that date only.
 
+![The parent timetable, with Build the week for me](images/parent-timetable.png)
+
 ## 4.7 Term planner
 
 Terms and subjects. For each term, pick the **First day** and **How long** (in weeks); the last day is worked out and
@@ -257,6 +322,8 @@ shown, for example "Runs Mon 11/01/2027 to Fri 02/04/2027". Mid-term and end-of-
 term ("Week 6"), not a date. **Add a term** starts the new one two weeks after the last one ends. Dates are shown as
 DD/MM/YYYY; you can type them or pick them from the calendar. Below the terms, tick the subjects, their entry route,
 weekly minutes and target grade.
+
+![The term planner: first day and number of weeks](images/parent-term-planner.png)
 
 ## 4.8 Questions
 
@@ -274,6 +341,8 @@ that lesson's quick check on Today. Lessons work without any questions, so this 
 
 **Blank template** downloads a spreadsheet with one row per objective in view, for anyone who prefers to type. Any
 row without a prompt is skipped. You can still write a single question with **New question**.
+
+![Questions, with Add questions in bulk](images/parent-questions.png)
 
 ## 4.9 Progress
 

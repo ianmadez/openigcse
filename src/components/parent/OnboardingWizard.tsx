@@ -138,7 +138,11 @@ export function OnboardingWizard({ coreSubjects, electives, bypass }: Onboarding
           <div className="grid gap-3 sm:grid-cols-2">
             <label className="block">
               <span className="label">Country</span>
-              <Select value={country} onChange={(event) => setCountry(event.target.value)} className="field mt-1">
+              <Select value={country} onChange={(event) => {
+                  setCountry(event.target.value);
+                  const region = regions.find((item) => item.code === event.target.value);
+                  if (region) setTimezone(region.timezone);
+                }} className="field mt-1">
                 <option value="">Choose a country</option>
                 {regions.map((region) => (
                   <option key={region.code} value={region.code}>
@@ -150,17 +154,15 @@ export function OnboardingWizard({ coreSubjects, electives, bypass }: Onboarding
 
             <label className="block">
               <span className="label">Timezone</span>
-              <input
-                value={timezone}
-                onChange={(event) => setTimezone(event.target.value)}
-                list="timezones"
-                className="field mt-1"
-              />
-              <datalist id="timezones">
-                {fallbackTimezones.map((zone) => (
-                  <option key={zone} value={zone} />
-                ))}
-              </datalist>
+              <Select value={timezone} onChange={(event) => setTimezone(event.target.value)} className="field mt-1">
+                {Array.from(new Set([timezone, ...regions.map((region) => region.timezone), ...fallbackTimezones]))
+                  .filter(Boolean)
+                  .map((zone) => (
+                    <option key={zone} value={zone}>
+                      {zone}
+                    </option>
+                  ))}
+              </Select>
             </label>
           </div>
 

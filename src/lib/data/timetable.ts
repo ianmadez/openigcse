@@ -144,7 +144,10 @@ export async function getDayPlanItems(learnerId: string, date: string): Promise<
     )
     .eq("student_id", learnerId)
     .eq("plan_date", date)
-    .order("sequence", { ascending: true });
+    .order("sequence", { ascending: true })
+    // A signal opts out of Next's per-render fetch memoisation. Today builds the plan and then reads
+    // it in the same render; without this the read returned the empty result from before the build.
+    .abortSignal(new AbortController().signal);
 
   if (error) return [];
 
