@@ -6,6 +6,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 import { AskSheet } from "@/components/live/AskSheet";
+import { LockIn } from "@/components/live/LockIn";
 import { BodyPortal } from "@/components/live/BodyPortal";
 import { NotificationBell } from "@/components/live/NotificationBell";
 import { heartbeatAction } from "@/app/shell-actions";
@@ -135,6 +136,7 @@ export function StudentDock({
 
   return (
     <>
+      <LockIn />
       <button
         type="button"
         onClick={() => setAsking(true)}

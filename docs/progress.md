@@ -102,8 +102,11 @@ Lighthouse accessibility run. Summary: [phases/phase-7.md](phases/phase-7.md).
 - **Curriculum (Phase 6).** Done 2026-11-26: ten verified packages imported with entry routes, AOs and command words
   (exit gate `pnpm validate --gate` passes; verification was a spot-check, see the Phase 6 ledger). Enrolment and term
   planning are left to the household.
-- **Kiosk (Phase 9).** `src-tauri/` holds four zero-byte files, and the old kiosk components were deleted. Nothing
-  enforces focus beyond the `focus_policies` row the parent can edit.
+- **Kiosk (Phase 9).** Step 9.1 decided (2026-12-01): the study device runs Windows Home, so there is no hard kiosk.
+  Soft lock shipped instead: **Lock in** puts the app full screen and blocks it with "You left the lesson" after any
+  switch away, and `record_heartbeat` raises a `left_app` push to the parent (once per 5 minutes, lesson-type periods
+  only; migration `20261201000001`). Nothing stops the learner closing the browser; the Tauri shell and hard lock
+  (Windows Pro / Android) remain open. `src-tauri/` still holds four zero-byte files.
 
 ## Known gaps worth fixing on the way through
 
@@ -198,5 +201,5 @@ and belongs with Phase 7's installable app (iOS only delivers push to a home-scr
 
 ## Next, in order
 
-Phase 9 (device lockdown app). First, Step 9.1: check the study device's Windows edition. Before the family sets up
+Phase 9 (device lockdown app): soft lock is in; a hard lock needs Windows Pro or an Android tablet. Before the family sets up
 the live household: add the GitHub secrets listed in [phase-8](phases/phase-8.md) and the Vercel URL to Supabase Auth.

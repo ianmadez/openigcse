@@ -288,7 +288,12 @@ syllabus-pdfs.md (docs/syllabus-pdfs.md).
 
 ## 4.11 Focus
 
-Session length and allowed hours for the study device. They are enforced once the lockdown app arrives (Phase 9).
+Session length and allowed hours for the study device. They are not enforced yet: the study device runs Windows Home, which has no kiosk lock.
+
+**Lock in (soft lock):** on the study device, press **Lock in** at the top of the screen at the start of the day. The
+app goes full screen. If the learner switches to another window or tab, or leaves full screen, the app shows "You left
+the lesson" until they press **Back to work**, and during a lesson period you get a "Left the study app" notification
+(at most once every 5 minutes). It cannot stop the browser being closed; **Live** shows the device as Offline then.
 
 ## 4.12 Trivia
 

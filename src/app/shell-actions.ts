@@ -134,7 +134,7 @@ export async function heartbeatAction(input: { route: string; itemId: string | n
   if (result.ok) {
     after(async () => {
       const who = await caller().catch(() => null);
-      if (who) await pushPending(who.householdId, ["idle", "digest"]).catch(() => null);
+      if (who) await pushPending(who.householdId, ["idle", "left_app", "digest"]).catch(() => null);
     });
   }
   return result;
