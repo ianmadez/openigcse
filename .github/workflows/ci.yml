@@ -32,7 +32,7 @@ jobs:
       # Staging: a fresh local Supabase with every migration replayed, then the database probes.
       - uses: supabase/setup-cli@v1
         with:
-          version: latest
+          version: 3.4.0
       - run: supabase start -x studio,imgproxy,vector,logflare,edge-runtime
       - name: Point the probes at the local stack
         run: |
@@ -59,7 +59,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: supabase/setup-cli@v1
         with:
-          version: latest
+          version: 3.4.0
       # The CLI signs in with a temporary login role from the access token; no database password is stored.
       - run: supabase link --project-ref "$SUPABASE_PROJECT_REF"
       - run: supabase db push --linked --yes
@@ -81,7 +81,7 @@ jobs:
       - run: pnpm exec playwright install --with-deps chromium
       - uses: supabase/setup-cli@v1
         with:
-          version: latest
+          version: 3.4.0
       - run: supabase start -x studio,imgproxy,vector,logflare,edge-runtime
       - name: Point the app at the local stack
         run: |
