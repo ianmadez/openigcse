@@ -5,6 +5,8 @@ import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { z } from "zod";
 
+import { isTimeZone } from "@/lib/data/dates";
+
 import { createGateToken, PARENT_GATE_COOKIE, PARENT_GATE_TTL_MS } from "@/lib/auth/gate";
 import { getAuthUser } from "@/lib/auth/session";
 import { resolveActiveHousehold } from "@/lib/data/household";
@@ -208,7 +210,7 @@ export async function lockParent() {
 const onboardingSchema = z.object({
   householdName: z.string().min(2).max(80),
   countryCode: z.string().length(2),
-  timezone: z.string().min(3),
+  timezone: z.string().trim().min(3).max(64).refine(isTimeZone, "Pick a time zone from the list, like Africa/Dar_es_Salaam."),
   guardianName: z.string().min(1).max(60),
   relationship: z.string().min(2).max(20),
   pin: z.string().regex(/^\d{4,6}$/),

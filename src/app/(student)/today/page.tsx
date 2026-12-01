@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { safeTimeZone } from "@/lib/utils/timezone";
 import { ArrowRight, CalendarClock, Clapperboard } from "lucide-react";
 
 import { NeedsSignIn } from "@/components/auth/NeedsSignIn";
@@ -23,7 +24,7 @@ export const metadata = { title: "Today" };
 
 function greeting(timezone: string | null, now: Date) {
   const hour = Number(
-    new Intl.DateTimeFormat("en-GB", { hour: "numeric", hour12: false, timeZone: timezone ?? undefined }).format(now),
+    new Intl.DateTimeFormat("en-GB", { hour: "numeric", hour12: false, timeZone: safeTimeZone(timezone) }).format(now),
   );
   return hour < 12 ? "Good morning" : hour < 17 ? "Good afternoon" : "Good evening";
 }
@@ -84,7 +85,7 @@ export default async function TodayPage() {
     weekday: "long",
     day: "numeric",
     month: "long",
-    timeZone: state.status === "configured" ? (state.timezone ?? undefined) : undefined,
+    timeZone: state.status === "configured" ? safeTimeZone(state.timezone) : undefined,
   });
 
   if (state.status !== "configured") {

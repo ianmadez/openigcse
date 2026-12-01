@@ -1,3 +1,5 @@
+import { safeTimeZone } from "@/lib/utils/timezone";
+
 /**
  * Quiet hours (Step 5.3): a household-local window, possibly across midnight, when pushes are held.
  * `start`/`end` are "HH:MM" or "HH:MM:SS"; either missing means no quiet hours.
@@ -13,7 +15,7 @@ export function inQuietHours(now: Date, timeZone: string | null, start: string |
   if (from === to) return false;
 
   const parts = new Intl.DateTimeFormat("en-GB", {
-    timeZone: timeZone || "UTC",
+    timeZone: safeTimeZone(timeZone),
     hour: "2-digit",
     minute: "2-digit",
     hourCycle: "h23",

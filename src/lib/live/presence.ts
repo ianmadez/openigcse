@@ -1,3 +1,5 @@
+import { safeTimeZone } from "@/lib/utils/timezone";
+
 /**
  * Online means a heartbeat within the last 90 seconds (three missed 30-second beats).
  * Pure so the parent screen and its tests agree.
@@ -37,7 +39,7 @@ export function lockStateOf(isLocked: boolean, lockEndsAt: string | null, now: D
 /** Minutes since local midnight in a household's time zone. */
 export function localMinutes(now: Date, timeZone: string | null) {
   const parts = new Intl.DateTimeFormat("en-GB", {
-    timeZone: timeZone || "UTC",
+    timeZone: safeTimeZone(timeZone),
     hour: "2-digit",
     minute: "2-digit",
     hourCycle: "h23",

@@ -5,6 +5,8 @@ import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { z } from "zod";
 
+import { isTimeZone } from "@/lib/data/dates";
+
 import { currentPinMatches, setGuardianPin } from "@/app/(parent)/parent/actions";
 import { PARENT_GATE_COOKIE } from "@/lib/auth/gate";
 import { authorizeGuardian } from "@/lib/auth/guard";
@@ -76,7 +78,7 @@ export async function updateLearnerAction(_previous: SettingsState, formData: Fo
 const regionSchema = z.object({
   countryCode: z.string().trim().length(2, "Pick a country."),
   zone: z.coerce.number().int().min(1).max(6),
-  timezone: z.string().trim().min(3).max(64),
+  timezone: z.string().trim().min(3).max(64).refine(isTimeZone, "Pick a time zone from the list, like Africa/Dar_es_Salaam."),
 });
 
 export async function updateRegionAction(_previous: SettingsState, formData: FormData): Promise<SettingsState> {
