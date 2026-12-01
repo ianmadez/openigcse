@@ -154,3 +154,84 @@ export function formatTimestamp(seconds: number) {
   const minutes = Math.floor(whole / 60);
   return `${minutes}:${String(whole % 60).padStart(2, "0")}`;
 }
+
+/**
+ * The 11-character video id from anything a parent might paste: a watch link, a youtu.be link,
+ * a Shorts, embed or live link, a mobile or music link, or the bare id. Null when there is none.
+ */
+export function youtubeIdFrom(value: string): string | null {
+  const text = value.trim();
+  if (/^[\w-]{11}$/.test(text)) return text;
+
+  let url: URL;
+  try {
+    url = new URL(/^https?:\/\//i.test(text) ? text : `https://${text}`);
+  } catch {
+    return null;
+  }
+
+  const host = url.hostname.replace(/^(www|m|music)\./, "");
+  if (host === "youtu.be") {
+    const id = url.pathname.split("/")[1] ?? "";
+    return /^[\w-]{11}$/.test(id) ? id : null;
+  }
+  if (host !== "youtube.com" && host !== "youtube-nocookie.com") return null;
+
+  const fromQuery = url.searchParams.get("v");
+  if (fromQuery && /^[\w-]{11}$/.test(fromQuery)) return fromQuery;
+
+  const match = /^\/(?:shorts|embed|live|v)\/([\w-]{11})/.exec(url.pathname);
+  return match ? match[1]! : null;
+}
+
+/** A start time carried on a link (`t=95`, `t=1m35s`, `start=95`), in seconds. */
+export function youtubeStartFrom(value: string): number | null {
+  const match = /[?&#](?:t|start)=([0-9hms]+)/.exec(value);
+  if (!match) return null;
+  const raw = match[1]!;
+  if (/^\d+$/.test(raw)) return Number(raw);
+  const parts = /^(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s)?$/.exec(raw);
+  if (!parts) return null;
+  return Number(parts[1] ?? 0) * 3600 + Number(parts[2] ?? 0) * 60 + Number(parts[3] ?? 0);
+}
+
+export type CheckpointCsvRow = {
+  at: string;
+  prompt: string;
+  options: Record<TriviaLetter, string>;
+  correct: TriviaLetter;
+  explanation: string;
+};
+
+/**
+ * Checkpoints from CSV: `at, question, a, b, c, d, correct, explanation`. Headers are matched
+ * loosely ("Option A", "answer", "time"), so a spreadsheet exported as-is reads.
+ */
+export function checkpointsFromCsv(records: Array<{ line: number; values: Record<string, string> }>) {
+  const rows: CheckpointCsvRow[] = [];
+  const errors: Array<{ line: number; message: string }> = [];
+  const field = (values: Record<string, string>, ...keys: string[]) => keys.map((key) => values[key]).find((value) => value) ?? "";
+
+  for (const { line, values } of records) {
+    const prompt = field(values, "question", "prompt");
+    if (!prompt) continue;
+    const at = field(values, "at", "time", "timestamp");
+    if (parseTimestamp(at) === null) {
+      errors.push({ line, message: `"${at}" is not a timestamp like 2:35.` });
+      continue;
+    }
+    const options = {
+      A: field(values, "a", "option_a"),
+      B: field(values, "b", "option_b"),
+      C: field(values, "c", "option_c"),
+      D: field(values, "d", "option_d"),
+    };
+    const correct = field(values, "correct", "answer").toUpperCase();
+    if (!TRIVIA_LETTERS.includes(correct as TriviaLetter) || !options[correct as TriviaLetter]) {
+      errors.push({ line, message: "The correct column must be a letter whose option has text." });
+      continue;
+    }
+    rows.push({ at, prompt, options, correct: correct as TriviaLetter, explanation: field(values, "explanation", "why") });
+  }
+  return { rows, errors };
+}

@@ -7,7 +7,7 @@ A phase is **Done** only when its roadmap exit gate has actually been observed. 
 reads or writes Postgres, but the two-device exit gate has not been re-run for this document. **Partial** means only
 part of the steps in that phase exist.
 
-Last checked: 2026-11-27 (Phase 7).
+Last checked: 2026-12-01 (UX and automation pass).
 
 | Phase | Roadmap goal                               | State                                                |
 | ----- | ------------------------------------------ | ---------------------------------------------------- |
@@ -19,7 +19,7 @@ Last checked: 2026-11-27 (Phase 7).
 | 5     | Messaging, requests and remote monitoring  | Done (exit gate observed 2026-11-25)                 |
 | 6     | Curriculum extraction for ten packages     | Done (exit gate observed 2026-11-26)                 |
 | 7     | Mobile pass and installable app            | Merged 2026-11-27; Lighthouse passed, phone test open |
-| 8     | Hardening and staging                      | Not started                                          |
+| 8     | Hardening and staging                      | Merged 2026-11-28 (see phases/phase-8.md)           |
 | 9     | Device lockdown app                        | Not started                                          |
 
 ## What a session can rely on
@@ -132,6 +132,31 @@ Ian asked for these after checking Phase 7 on a phone; they landed on branch `po
    parent pages from 2-4.5 s to 1.5-2.5 s, with the rendered text identical on 20 compared views. What remains is
    distance: hosting the app in the same region as Supabase (Phase 8) removes most of each round trip.
    `PERF_LOG=1` prints a request waterfall; `NEXT_DIST_DIR=.next-prod` builds beside `pnpm dev`.
+
+## UX and automation pass (Ian, 2026-12-01, done)
+
+The parent should decide only what a parent can decide; the app plans the rest.
+
+- **Courses.** `src/lib/planning/course.ts` lays each subject out as units (top-level syllabus topics, in order) and
+  numbered lessons (one objective each). `/subjects` shows each course's progress and pace against the exam series;
+  `/subjects/[slug]` shows units, lessons, ticks and the next lesson's plan. A subject period on Today now teaches the
+  next lesson in syllabus order (open mistakes and reviews two or more days overdue come first); revision and free
+  periods rank across every subject.
+- **Lesson plans.** `src/lib/planning/lesson.ts` builds a five-step plan per lesson (warm-up, learn, practise by command
+  word with the syllabus glossary meaning, check, wrap-up) from syllabus data only. Shown on Today and the course page.
+- **The week builds itself.** `buildWeek` (`src/lib/planning/autoWeek.ts`) + `autoBuildWeek` lay out 40-minute lessons,
+  breaks and a revision period from the enrolments. Onboarding runs it for the first term; Timetable and Overview have a
+  button. Onboarding no longer gives every subject the whole week's minutes (`shareMinutes`).
+- **Term dates.** Suggested three-term year in onboarding; terms are entered as first day + weeks, exam weeks as
+  "Week N"; all dates DD/MM/YYYY through `DateField`. Every native `<select>` is now the styled `Select`.
+- **Bulk content.** Question bank CSV import with a dry-run check, a pre-filled template and a copy-ready prompt for
+  Claude or ChatGPT scoped to the filters in view; optional draft quiz from the import. Trivia: paste a YouTube link
+  and title, channel, length and description fill in (oEmbed + watch page); checkpoints import from CSV or an AI prompt.
+- **Cleanup.** Demo mode removed (register row 1). Today lost its fixed filler ("Focus lock is on", the generic callouts)
+  and shows new trivia. Objective lists sort numerically. The phone chat no longer hides behind the tab bar.
+
+Deferred: an MCP server so an assistant can write questions straight into the bank (needs its own auth design: a
+household-scoped token, write-only to `question_templates`, audited); for now the copy-paste prompt covers it.
 
 ## Verification
 

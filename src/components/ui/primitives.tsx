@@ -361,12 +361,3 @@ export function EmptyState({ title, children }: { title: string; children?: Reac
   );
 }
 
-/** Marks anything sourced from demo data so it is never mistaken for real. */
-export function DemoNote({ children }: { children: ReactNode }) {
-  return (
-    <p className="mt-2 flex items-start gap-1.5 text-caption text-muted">
-      <Info aria-hidden="true" className="mt-0.5 size-3.5 shrink-0" strokeWidth={2} />
-      <span>{children}</span>
-    </p>
-  );
-}

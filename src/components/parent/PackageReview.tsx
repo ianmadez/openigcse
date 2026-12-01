@@ -1,5 +1,7 @@
 "use client";
 
+import { naturalCompare } from "@/lib/utils/natural";
+import { Select } from "@/components/ui/Select";
 import { BadgeCheck, ExternalLink, FileText, Link2, RotateCcw, Save, Unlink } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useMemo, useRef, useState, useTransition } from "react";
@@ -180,17 +182,17 @@ export function PackageReview(props: Props) {
         <Panel title="Objectives">
           <label className="block">
             <span className="label">Topic</span>
-            <select
+            <Select
               className="field mt-1.5"
               value={topic?.topic_code ?? ""}
               onChange={(e) => setTopicCode(e.target.value)}
             >
-              {topics.map((t) => (
+              {[...topics].sort((a, b) => naturalCompare(a.topic_code, b.topic_code)).map((t) => (
                 <option key={t.topic_code} value={t.topic_code}>
                   {t.topic_code} {t.name}
                 </option>
               ))}
-            </select>
+            </Select>
           </label>
           <div className="mt-4 space-y-5">
             {topic?.subtopics.map((sub) => (
@@ -320,14 +322,14 @@ function LinkRow({
       <div className="flex flex-wrap items-end gap-2">
         <label className="block min-w-0 flex-1 basis-64">
           <span className="label">Carries over to</span>
-          <select className="field mt-1.5" value={target} disabled={locked} onChange={(e) => setTarget(e.target.value)}>
+          <Select className="field mt-1.5" value={target} disabled={locked} onChange={(e) => setTarget(e.target.value)}>
             <option value="">Choose an objective</option>
-            {objectives.map((objective) => (
+            {[...objectives].sort((a, b) => naturalCompare(a.objective_code, b.objective_code)).map((objective) => (
               <option key={objective.objective_code} value={objective.objective_code}>
                 {objective.objective_code.split("-").pop()} {objective.objective_text.slice(0, 90)}
               </option>
             ))}
-          </select>
+          </Select>
         </label>
         {row.confirmed ? (
           <Status tone="success">{row.to_code ? "Confirmed" : "No successor"}</Status>

@@ -28,7 +28,9 @@ export default async function ParentMessagesPage() {
   return (
     <>
       <PageHeading eyebrow="Messages" title={`Thread with ${state.learnerName}`}>
-        One thread for the household. Requests with a decision stay on the overview and the live screen.
+        <span className="hidden sm:inline">
+          One thread for the household. Requests with a decision stay on the overview and the live screen.
+        </span>
       </PageHeading>
       <MessageThread
         householdId={state.householdId}

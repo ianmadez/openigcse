@@ -27,7 +27,7 @@ Until then this register is the plan; nothing is removed early.
 
 | # | Where | What is hard-coded | Fix | State |
 | - | ----- | ------------------ | --- | ----- |
-| 1 | `src/lib/data/workspace.ts` `demoWorkspace`, `DEMO_MODE` | Invented Biology/Physics/Maths objectives and a fake term shown on `/today` | Delete demo mode; the empty state covers an empty database | Open: remove once the roadmap is at a confident state (after the Phase 4 gate) |
+| 1 | `src/lib/data/workspace.ts` `demoWorkspace`, `DEMO_MODE` | Invented Biology/Physics/Maths objectives and a fake term shown on `/today` | Delete demo mode; the empty state covers an empty database | Done (2026-12-01): `DEMO_MODE`, `demoWorkspace` and `DemoNote` are gone |
 | 2 | `components/ui/primitives.tsx` `facultyFor`, `components/shell/AppShell.tsx` `facultyKey`, `parent/(gated)/timetable/page.tsx` and `actions.ts` `COLOUR` | Subject code → colour family, copied in 4 places | `faculty` on each registry entry + `facultyForCode()` | Open: same timing as row 1 |
 | 3 | `parent/(gated)/timetable/page.tsx` | Uses `createAdminClient()` in an app route | Session client + RLS | Open |
 | 4 | `POST /api/learning-events`, `PATCH /api/mistakes` | Service role and "one student per household" | Learner session + RLS (Phase 4 RLS step) | Done: routes deleted, server actions on the learner session |

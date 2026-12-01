@@ -1,5 +1,6 @@
 "use client";
 
+import { Select } from "@/components/ui/Select";
 import { BookPlus, Check, Tag } from "lucide-react";
 import { useState, useTransition } from "react";
 
@@ -45,7 +46,7 @@ export function AddToNotebook({
       <label className="flex flex-wrap items-center gap-2 text-caption text-secondary">
         <Tag aria-hidden="true" className="size-3.5 shrink-0" strokeWidth={2} />
         <span className="font-medium text-primary">Why did you get it wrong?</span>
-        <select
+        <Select
           value={category}
           onChange={(event) => setCategory(event.target.value as ErrorTag)}
           className="rounded-lg border border-strong bg-card px-2 py-1 text-caption text-primary"
@@ -55,7 +56,7 @@ export function AddToNotebook({
               {tag.label}
             </option>
           ))}
-        </select>
+        </Select>
       </label>
       <ActionButton
         type="button"

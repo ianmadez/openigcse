@@ -1,5 +1,7 @@
 "use client";
 
+import { DateField } from "@/components/ui/DateField";
+import { Select } from "@/components/ui/Select";
 import { ArrowDown, ArrowUp, CalendarCheck, Plus, Save, Sparkles, Trash2, Undo2, X } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useMemo, useRef, useState, useTransition } from "react";
@@ -143,17 +145,17 @@ export function AssessmentBuilder({ existing, subjects, bank, tree, zone, today 
           </label>
           <label className="block">
             <span className="label">Kind</span>
-            <select value={fields.category} onChange={(event) => set({ category: event.target.value })} className="field mt-1.5">
+            <Select value={fields.category} onChange={(event) => set({ category: event.target.value })} className="field mt-1.5">
               {ASSESSMENT_KINDS.map((kind) => (
                 <option key={kind.value} value={kind.value}>
                   {kind.label}
                 </option>
               ))}
-            </select>
+            </Select>
           </label>
           <label className="block">
             <span className="label">Subject</span>
-            <select
+            <Select
               value={fields.routeId}
               disabled={Boolean(existing && questionIds.length)}
               onChange={(event) => set({ routeId: event.target.value })}
@@ -164,11 +166,11 @@ export function AssessmentBuilder({ existing, subjects, bank, tree, zone, today 
                   {item.subjectCode} {item.subjectName}
                 </option>
               ))}
-            </select>
+            </Select>
           </label>
           <label className="block">
             <span className="label">Date</span>
-            <input type="date" value={fields.scheduledDate} onChange={(event) => set({ scheduledDate: event.target.value })} className="field mt-1.5" />
+            <DateField value={fields.scheduledDate} onChange={(event) => set({ scheduledDate: event.target.value })} className="field mt-1.5" />
           </label>
           <label className="block">
             <span className="label">Minutes</span>
@@ -309,14 +311,14 @@ export function AssessmentBuilder({ existing, subjects, bank, tree, zone, today 
                   <div key={index} className="grid grid-cols-[4rem_4.5rem_minmax(0,1fr)_auto] items-center gap-2">
                     <input aria-label="Question number" value={row.number} maxLength={10} onChange={(event) => setPaperRows((rows) => rows.map((item, at) => (at === index ? { ...item, number: event.target.value } : item)))} className="field" />
                     <input aria-label="Marks" type="number" inputMode="numeric" min={1} max={50} value={row.marks} onChange={(event) => setPaperRows((rows) => rows.map((item, at) => (at === index ? { ...item, marks: Number(event.target.value) || 1 } : item)))} className="field tabular" />
-                    <select aria-label="Objective" value={row.objectiveId} onChange={(event) => setPaperRows((rows) => rows.map((item, at) => (at === index ? { ...item, objectiveId: event.target.value } : item)))} className="field">
+                    <Select aria-label="Objective" value={row.objectiveId} onChange={(event) => setPaperRows((rows) => rows.map((item, at) => (at === index ? { ...item, objectiveId: event.target.value } : item)))} className="field">
                       <option value="">Objective</option>
                       {subjectObjectives.map((objective) => (
                         <option key={objective.id} value={objective.id}>
                           {objective.code} {objective.title}
                         </option>
                       ))}
-                    </select>
+                    </Select>
                     <button type="button" aria-label="Remove row" disabled={paperRows.length === 1} onClick={() => setPaperRows((rows) => rows.filter((_, at) => at !== index))} className="btn-ghost pressable px-2">
                       <X aria-hidden="true" className="size-4" strokeWidth={2} />
                     </button>

@@ -16,6 +16,8 @@ import { WriteError } from "@/components/ui/WriteError";
 import { Status } from "@/components/ui/primitives";
 import type { DayPlanItem } from "@/lib/data/timetable-shared";
 import type { LessonResource } from "@/lib/data/workspace";
+import type { LessonPlan } from "@/lib/planning/lesson";
+import { LessonPlanView } from "@/components/student/LessonPlanView";
 import { SKIP_REASONS, elapsedMinutes, groupByPeriod, reorderWithin } from "@/lib/planning/today";
 import { cn } from "@/lib/utils/cn";
 
@@ -33,7 +35,15 @@ const STATUS_LABEL: Record<DayPlanItem["status"], string> = {
  * The learner's day as periods (Step 4.1). Start, Finish, Skip and reordering all write to
  * Postgres; nothing changes on screen as "saved" unless the server accepted it.
  */
-export function TodayPeriods({ items, resources }: { items: DayPlanItem[]; resources: LessonResource[] }) {
+export function TodayPeriods({
+  items,
+  resources,
+  plans = {},
+}: {
+  items: DayPlanItem[];
+  resources: LessonResource[];
+  plans?: Record<string, LessonPlan>;
+}) {
   const [plan, setPlan] = useState(items);
   // Which item, doing what: only that button spins, and a refusal shows on that item's card.
   const [busy, setBusy] = useState<{ id: string; action: Busy } | null>(null);
@@ -124,6 +134,7 @@ export function TodayPeriods({ items, resources }: { items: DayPlanItem[]; resou
                   <TaskCard
                     key={item.id}
                     item={item}
+                    plan={plans[item.id] ?? null}
                     resource={resources.find((entry) => entry.objectiveCode === item.objectiveCode) ?? null}
                     pending={pending}
                     busy={busy?.id === item.id ? busy.action : null}
@@ -148,6 +159,7 @@ export function TodayPeriods({ items, resources }: { items: DayPlanItem[]; resou
 
 function TaskCard({
   item,
+  plan,
   resource,
   pending,
   busy,
@@ -161,6 +173,7 @@ function TaskCard({
   onMove,
 }: {
   item: DayPlanItem;
+  plan: LessonPlan | null;
   resource: LessonResource | null;
   pending: boolean;
   busy: Busy | null;
@@ -209,6 +222,16 @@ function TaskCard({
           <span className="font-medium text-primary">Why this: </span>
           {item.reasons.join("; ").toLowerCase()}
         </p>
+      )}
+
+      {plan && !isBreak && (
+        <details className="group mt-2" open={item.status === "in_progress"}>
+          <summary className="cursor-pointer list-none text-caption font-medium text-accent-text">
+            <span className="group-open:hidden">Show the lesson plan</span>
+            <span className="hidden group-open:inline">Hide the lesson plan</span>
+          </summary>
+          <LessonPlanView plan={plan} className="mt-2" />
+        </details>
       )}
 
       {resource && !isBreak && (

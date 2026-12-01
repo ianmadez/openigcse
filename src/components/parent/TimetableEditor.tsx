@@ -1,9 +1,11 @@
 "use client";
 
-import { CalendarPlus, Copy, Loader2, Pencil, Plus, Trash2 } from "lucide-react";
+import { Select } from "@/components/ui/Select";
+import { CalendarPlus, Copy, Loader2, Pencil, Plus, Trash2, Wand2 } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState, useTransition } from "react";
 
 import {
+  autoBuildWeekAction,
   clearWeekAction,
   copyMondayAction,
   deleteSlotAction,
@@ -389,15 +391,22 @@ export function TimetableEditor({
     }
   };
 
-  const [busy, setBusy] = useState<"copy" | "plan" | "clear" | null>(null);
+  const [busy, setBusy] = useState<"copy" | "plan" | "clear" | "auto" | null>(null);
 
-  const runWeekAction = (kind: "copy" | "plan" | "clear") => {
+  const runWeekAction = (kind: "copy" | "plan" | "clear" | "auto") => {
+    if (kind === "auto" && slots.length > 0 && !window.confirm("Replace the whole week with a new timetable built from the subjects? Today's lessons are rebuilt too.")) return;
     setBusy(kind);
     setError(null);
     setNotice(null);
 
     const task =
-      kind === "copy" ? copyMondayAction() : kind === "plan" ? generatePlanAction(today) : clearWeekAction();
+      kind === "copy"
+        ? copyMondayAction()
+        : kind === "plan"
+          ? generatePlanAction(today)
+          : kind === "auto"
+            ? autoBuildWeekAction(true)
+            : clearWeekAction();
 
     void task
       .then((result) => {
@@ -411,9 +420,11 @@ export function TimetableEditor({
         } else if (kind === "plan") {
           setNotice(
             "created" in result && result.created > 0
-              ? `Built today's plan: ${result.created} period(s)${result.carriedOver ? `, ${result.carriedOver} carried over` : ""}.`
+              ? `Built today's plan: ${result.created} period(s)${"carriedOver" in result && result.carriedOver ? `, ${result.carriedOver} carried over` : ""}.`
               : "Today's plan was already built, so nothing changed.",
           );
+        } else if (kind === "auto") {
+          setNotice(`Built the week: ${"created" in result ? result.created : 0} periods.`);
         } else {
           setNotice(`Cleared ${"cleared" in result ? result.cleared : 0} blocks from the week.`);
         }
@@ -427,6 +438,25 @@ export function TimetableEditor({
 
   return (
     <div className="space-y-4">
+      <div className="rounded-panel border border-accent-line bg-accent-soft p-4">
+        <p className="text-[0.9375rem] font-semibold text-primary">Let the app build the week</p>
+        <p className="mt-1 text-caption text-secondary">
+          It lays out 40-minute lessons for every subject, spread across the study days, with a break after every two
+          lessons and one revision period a week. Then change anything you like by dragging.
+        </p>
+        <ActionButton
+          type="button"
+          className="mt-3"
+          onClick={() => runWeekAction("auto")}
+          pending={busy === "auto"}
+          disabled={busy !== null}
+          pendingLabel="Building"
+          icon={<Wand2 aria-hidden="true" className="size-4" strokeWidth={2.2} />}
+        >
+          {slots.length > 0 ? "Rebuild the week for me" : "Build the week for me"}
+        </ActionButton>
+      </div>
+
       <div className="flex flex-wrap items-center gap-2">
         <span className="label">Add</span>
         {subjects.map((subject) => (
@@ -603,7 +633,7 @@ export function TimetableEditor({
                     <div className="grid grid-cols-3 gap-2">
                       <label className="block">
                         <span className="label">Day</span>
-                        <select
+                        <Select
                           value={phoneEdit.day}
                           onChange={(event) => setPhoneEdit({ ...phoneEdit, day: Number(event.target.value) })}
                           className="field mt-1"
@@ -613,7 +643,7 @@ export function TimetableEditor({
                               {day.short}
                             </option>
                           ))}
-                        </select>
+                        </Select>
                       </label>
                       <label className="block">
                         <span className="label">Start</span>

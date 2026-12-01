@@ -48,10 +48,10 @@ export type NavSubject = {
 const studentNav: NavItem[] = [
   { label: "Today", href: "/today", icon: Home },
   { label: "Timetable", href: "/timetable", icon: CalendarRange },
+  { label: "Subjects", href: "/subjects", icon: BookOpen },
   { label: "Review", href: "/review", icon: Target },
   { label: "Assessments", href: "/assessments", icon: ClipboardList },
   { label: "Messages", href: "/messages", icon: MessageCircle },
-  { label: "Subjects", href: "/subjects", icon: BookOpen },
   { label: "Progress", href: "/progress", icon: Gauge },
   { label: "Plan", href: "/plan", icon: MapPin },
   { label: "Evidence", href: "/evidence", icon: Paperclip },

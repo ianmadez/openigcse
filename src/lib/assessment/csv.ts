@@ -1,0 +1,200 @@
+/**
+ * Question bank CSV import (and the template it reads). One row is one question, tagged to an
+ * objective by its syllabus code. Rows are checked with the same `questionInputSchema` and
+ * `toQuestionRow` the editor uses, so an imported question is exactly as markable as a typed one.
+ */
+
+import { csvRecords, toCsv } from "@/lib/utils/csv";
+import {
+  DIFFICULTIES,
+  OPTION_LETTERS,
+  QUESTION_KINDS,
+  TIERS,
+  questionInputSchema,
+  type QuestionInput,
+  type QuestionKind,
+} from "@/lib/assessment/question";
+
+export const QUESTION_CSV_HEADERS = [
+  "subject",
+  "objective",
+  "objective_text",
+  "kind",
+  "prompt",
+  "option_a",
+  "option_b",
+  "option_c",
+  "option_d",
+  "correct",
+  "model_answer",
+  "mark_scheme",
+  "marks",
+  "tier",
+  "difficulty",
+  "parts",
+] as const;
+
+export const QUESTION_CSV_LIMIT = 500;
+
+export type CsvObjective = { id: string; code: string; subjectCode: string; title: string };
+
+const KIND_ALIASES: Record<string, QuestionKind> = {
+  mcq: "MCQ",
+  multiple_choice: "MCQ",
+  multiplechoice: "MCQ",
+  choice: "MCQ",
+  short: "ShortAnswer",
+  short_answer: "ShortAnswer",
+  shortanswer: "ShortAnswer",
+  structured: "Structured",
+  calculation: "CalculationTemplate",
+  calc: "CalculationTemplate",
+  calculationtemplate: "CalculationTemplate",
+};
+
+function kindOf(value: string, hasOptions: boolean): QuestionKind | null {
+  const key = value.trim().toLowerCase().replace(/[\s-]+/g, "_");
+  if (!key) return hasOptions ? "MCQ" : "ShortAnswer";
+  const exact = QUESTION_KINDS.find((kind) => kind.toLowerCase() === key);
+  return KIND_ALIASES[key] ?? KIND_ALIASES[key.replace(/_/g, "")] ?? exact ?? null;
+}
+
+function pick<T extends string>(value: string, allowed: readonly T[], fallback: T): T | null {
+  if (!value.trim()) return fallback;
+  const key = value.trim().toLowerCase().replace(/[\s_-]+/g, "");
+  return allowed.find((item) => item.toLowerCase().replace(/[\s_-]+/g, "") === key) ?? null;
+}
+
+/** "a) Name the organ [1] || b) Explain its role [3]" into structured parts. */
+export function parseParts(value: string) {
+  return value
+    .split("||")
+    .map((chunk) => chunk.trim())
+    .filter(Boolean)
+    .map((chunk, index) => {
+      const marks = /\[(\d{1,2})\]\s*$/.exec(chunk);
+      const withoutMarks = marks ? chunk.slice(0, marks.index).trim() : chunk;
+      const label = /^\(?([a-z]{1,3}|[ivx]{1,4}|\d{1,2})[).:]\s*/i.exec(withoutMarks);
+      return {
+        label: label ? label[1]!.toLowerCase() : String.fromCharCode(97 + index),
+        prompt: label ? withoutMarks.slice(label[0].length).trim() : withoutMarks,
+        marks: marks ? Math.max(1, Number(marks[1])) : 1,
+      };
+    });
+}
+
+export type CsvImportResult = {
+  questions: Array<{ line: number; input: QuestionInput }>;
+  skipped: number;
+  errors: Array<{ line: number; message: string }>;
+};
+
+/**
+ * Reads a CSV into editor inputs. Rows with no prompt are skipped quietly, which is what lets a
+ * parent fill in only some rows of the pre-filled template.
+ */
+export function questionsFromCsv(text: string, objectives: CsvObjective[]): CsvImportResult {
+  const records = csvRecords(text);
+  const result: CsvImportResult = { questions: [], skipped: 0, errors: [] };
+
+  if (records.length === 0) {
+    result.errors.push({ line: 1, message: "The file has no rows under the header." });
+    return result;
+  }
+  if (!("prompt" in records[0]!.values) || !("objective" in records[0]!.values)) {
+    result.errors.push({ line: 1, message: "The header needs at least an objective column and a prompt column." });
+    return result;
+  }
+
+  for (const { line, values } of records) {
+    if (!values.prompt) {
+      result.skipped += 1;
+      continue;
+    }
+    if (result.questions.length >= QUESTION_CSV_LIMIT) {
+      result.errors.push({ line, message: `Only ${QUESTION_CSV_LIMIT} questions import at a time; split the file.` });
+      break;
+    }
+
+    const fail = (message: string) => result.errors.push({ line, message });
+
+    const code = (values.objective ?? "").trim();
+    const subject = (values.subject ?? "").trim();
+    const matches = objectives.filter(
+      (objective) => objective.code.toLowerCase() === code.toLowerCase() && (!subject || objective.subjectCode === subject),
+    );
+    if (!code) {
+      fail("No objective code.");
+      continue;
+    }
+    if (matches.length === 0) {
+      fail(`Objective ${code} is not in an enrolled syllabus${subject ? ` for ${subject}` : ""}.`);
+      continue;
+    }
+    if (matches.length > 1) {
+      fail(`Objective ${code} is in more than one subject; fill in the subject column.`);
+      continue;
+    }
+
+    const options = OPTION_LETTERS.flatMap((letter) => {
+      const text = values[`option_${letter.toLowerCase()}`] ?? "";
+      return text ? [{ letter, text }] : [];
+    });
+    const kind = kindOf(values.kind ?? "", options.length > 0);
+    if (!kind) {
+      fail(`Unknown kind "${values.kind}". Use MCQ, Short answer, Structured or Calculation.`);
+      continue;
+    }
+    const tier = pick(values.tier ?? "", TIERS, "Both");
+    if (!tier) {
+      fail(`Unknown tier "${values.tier}". Use Core, Extended or Both.`);
+      continue;
+    }
+    const difficulty = pick(values.difficulty ?? "", DIFFICULTIES, "Standard");
+    if (!difficulty) {
+      fail(`Unknown difficulty "${values.difficulty}". Use Intro, Standard or Exam level.`);
+      continue;
+    }
+    const marks = values.marks ? Number(values.marks) : 1;
+    if (!Number.isInteger(marks) || marks < 1 || marks > 50) {
+      fail("Marks must be a whole number from 1 to 50.");
+      continue;
+    }
+    const correct = (values.correct ?? "").trim().toUpperCase();
+
+    const parsed = questionInputSchema.safeParse({
+      kind,
+      objectiveId: matches[0]!.id,
+      assessmentObjectiveId: null,
+      tier,
+      difficulty,
+      prompt: values.prompt,
+      options: kind === "MCQ" ? options : [],
+      correctOption: kind === "MCQ" && (OPTION_LETTERS as readonly string[]).includes(correct) ? correct : null,
+      parts: kind === "Structured" ? parseParts(values.parts ?? "") : [],
+      marks,
+      modelAnswer: values.model_answer ?? "",
+      markScheme: values.mark_scheme ?? "",
+      imagePaths: [],
+    });
+    if (!parsed.success) {
+      fail(parsed.error.issues[0]?.message ?? "The row does not make a question.");
+      continue;
+    }
+    result.questions.push({ line, input: parsed.data });
+  }
+
+  return result;
+}
+
+/**
+ * The template: the header, then one empty row per enrolled objective with its code and wording
+ * filled in, so a parent (or anyone helping) writes questions against the real syllabus.
+ */
+export function questionTemplateCsv(objectives: Array<CsvObjective & { text?: string }>) {
+  const rows: string[][] = [[...QUESTION_CSV_HEADERS]];
+  for (const objective of objectives) {
+    rows.push([objective.subjectCode, objective.code, objective.text ?? objective.title, "", "", "", "", "", "", "", "", "", "", "", "", ""]);
+  }
+  return toCsv(rows);
+}

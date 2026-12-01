@@ -16,6 +16,8 @@ import {
   type SlotType,
 } from "@/lib/data/timetable";
 import { createAdminClient } from "@/lib/supabase/admin";
+import { createServerClientInstance } from "@/lib/supabase/server";
+import { autoBuildWeek } from "@/lib/data/auto-timetable";
 
 const REVIEW = ["/parent/timetable", "/today", "/timetable"];
 
@@ -270,4 +272,24 @@ function defaultColour(subjectId: string | null, subjects: { id: string; subject
   if (!subjectId) return null;
   const code = subjects.find((subject) => subject.id === subjectId)?.subject_code;
   return code ? (COLOUR[code] ?? "stem") : "stem";
+}
+
+/** Lays out the whole week from the enrolments, replacing what is there when asked to. */
+export async function autoBuildWeekAction(replace: boolean) {
+  const active = await authorizeGuardian();
+  if (!active) return { ok: false as const, error: "Unlock the parent area before editing the timetable." };
+
+  const { termId, learnerId } = await householdContext(active.householdId);
+  if (!termId || !learnerId) return { ok: false as const, error: "This household has no term or learner yet." };
+
+  const result = await autoBuildWeek(await createServerClientInstance(), {
+    householdId: active.householdId,
+    learnerId,
+    termId,
+    replace: Boolean(replace),
+  });
+  if (!result.ok) return result;
+
+  REVIEW.forEach((path) => revalidatePath(path));
+  return { ok: true as const, created: result.created };
 }

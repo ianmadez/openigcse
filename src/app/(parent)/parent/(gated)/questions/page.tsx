@@ -1,3 +1,4 @@
+import { Select } from "@/components/ui/Select";
 import { Filter, Plus } from "lucide-react";
 import Form from "next/form";
 import Link from "next/link";
@@ -11,6 +12,7 @@ import { listQuestions, type QuestionFilters } from "@/lib/data/question-bank";
 import { getSetupState } from "@/lib/data/session";
 
 import { questionContext } from "./context";
+import { QuestionImport } from "@/components/parent/QuestionImport";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Question bank" };
@@ -49,9 +51,36 @@ export default async function QuestionBankPage({ searchParams }: { searchParams:
   const objectives = topics.find((topic) => topic.code === filters.topic)?.objectives ?? [];
   const filtered = Object.keys(filters).length > 0;
 
+  // The bulk import follows the filters: whatever subject, topic or objective is in view.
+  const topic = topics.find((item) => item.code === filters.topic);
+  const pickedObjective = objectives.find((item) => item.id === filters.objective);
+  const scopeTopics = topic ? [topic] : subject ? subject.topics : [];
+  const scopeSubjects = subject ? [subject] : tree;
+  const importObjectives = scopeSubjects.flatMap((item) =>
+    (item === subject ? scopeTopics : item.topics).flatMap((entry) =>
+      entry.objectives
+        .filter((objective) => !pickedObjective || objective.id === pickedObjective.id)
+        .map((objective) => ({ subjectCode: item.subjectCode, code: objective.code, text: objective.text })),
+    ),
+  );
+  const scope = pickedObjective
+    ? `${subject?.subjectName} objective ${pickedObjective.code}`
+    : topic
+      ? `${subject?.subjectName} topic ${topic.code} ${topic.name}`
+      : subject
+        ? `all of ${subject.subjectName}`
+        : "every enrolled subject";
+
   return (
     <>
       {heading}
+
+      <QuestionImport
+        objectives={importObjectives}
+        scope={scope}
+        subjectName={subject?.subjectName ?? null}
+        stage={state.learnerStage}
+      />
 
       <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
         <p className="text-caption text-secondary tabular">
@@ -68,69 +97,69 @@ export default async function QuestionBankPage({ searchParams }: { searchParams:
       <Form action="/parent/questions" className="surface mb-4 grid gap-3 p-4 sm:grid-cols-3 lg:grid-cols-6">
         <label className="block">
           <span className="label">Subject</span>
-          <select name="subject" defaultValue={filters.subject ?? ""} className="field mt-1.5">
+          <Select name="subject" defaultValue={filters.subject ?? ""} className="field mt-1.5">
             <option value="">All</option>
             {tree.map((item) => (
               <option key={item.subjectCode} value={item.subjectCode}>
                 {item.subjectCode} {item.subjectName}
               </option>
             ))}
-          </select>
+          </Select>
         </label>
         <label className="block">
           <span className="label">Topic</span>
-          <select name="topic" defaultValue={filters.topic ?? ""} disabled={!subject} className="field mt-1.5">
+          <Select name="topic" defaultValue={filters.topic ?? ""} disabled={!subject} className="field mt-1.5">
             <option value="">{subject ? "All" : "Pick a subject"}</option>
             {topics.map((topic) => (
               <option key={topic.code} value={topic.code}>
                 {topic.code} {topic.name}
               </option>
             ))}
-          </select>
+          </Select>
         </label>
         <label className="block">
           <span className="label">Objective</span>
-          <select name="objective" defaultValue={filters.objective ?? ""} disabled={objectives.length === 0} className="field mt-1.5">
+          <Select name="objective" defaultValue={filters.objective ?? ""} disabled={objectives.length === 0} className="field mt-1.5">
             <option value="">{objectives.length ? "All" : "Pick a topic"}</option>
             {objectives.map((objective) => (
               <option key={objective.id} value={objective.id}>
                 {objective.code}
               </option>
             ))}
-          </select>
+          </Select>
         </label>
         <label className="block">
           <span className="label">Kind</span>
-          <select name="kind" defaultValue={filters.kind ?? ""} className="field mt-1.5">
+          <Select name="kind" defaultValue={filters.kind ?? ""} className="field mt-1.5">
             <option value="">All</option>
             {QUESTION_KINDS.map((kind) => (
               <option key={kind} value={kind}>
                 {KIND_LABEL[kind]}
               </option>
             ))}
-          </select>
+          </Select>
         </label>
         <label className="block">
           <span className="label">Tier</span>
-          <select name="tier" defaultValue={filters.tier ?? ""} className="field mt-1.5">
+          <Select name="tier" defaultValue={filters.tier ?? ""} className="field mt-1.5">
             <option value="">All</option>
             {TIERS.map((tier) => (
               <option key={tier} value={tier}>
                 {tier === "Both" ? "Core and Extended" : tier}
               </option>
             ))}
-          </select>
+          </Select>
         </label>
         <label className="block">
           <span className="label">Difficulty</span>
-          <select name="difficulty" defaultValue={filters.difficulty ?? ""} className="field mt-1.5">
+          <Select name="difficulty" defaultValue={filters.difficulty ?? ""} className="field mt-1.5">
             <option value="">All</option>
             {DIFFICULTIES.map((difficulty) => (
               <option key={difficulty} value={difficulty}>
                 {DIFFICULTY_LABEL[difficulty]}
               </option>
             ))}
-          </select>
+          </Select>
         </label>
         <div className="flex flex-wrap items-center gap-2 sm:col-span-3 lg:col-span-6">
           <SubmitButton variant="secondary" pendingLabel="Filtering" icon={<Filter aria-hidden="true" className="size-4" strokeWidth={2} />}>

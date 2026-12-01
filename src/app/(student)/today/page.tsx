@@ -1,89 +1,156 @@
-import { CalendarClock, ShieldCheck } from "lucide-react";
-import { relativeDays } from "@/lib/data/dates";
+import Link from "next/link";
+import { ArrowRight, CalendarClock, Clapperboard } from "lucide-react";
 
 import { NeedsSignIn } from "@/components/auth/NeedsSignIn";
 import { DayStrip } from "@/components/student/DayStrip";
-import { TodayPeriods } from "@/components/student/TodayPeriods";
 import { StudyBlock } from "@/components/student/StudyBlock";
-import { Callout, DemoNote, EmptyState, PageHeading, Panel, Status } from "@/components/ui/primitives";
-import { todayIso } from "@/lib/data/dates";
+import { TodayPeriods } from "@/components/student/TodayPeriods";
+import { EmptyState, PageHeading, Panel, Status } from "@/components/ui/primitives";
+import { getCommandMeanings } from "@/lib/data/course";
+import { relativeDays, todayIso } from "@/lib/data/dates";
 import { generateDayPlan } from "@/lib/data/plan";
-import { demoMode, getSetupState } from "@/lib/data/session";
-import { getDayPlanItems } from "@/lib/data/timetable";
-import { getLearnerWorkspace } from "@/lib/data/workspace";
-import { totalMinutes } from "@/lib/planning/nextBestActivity";
+import { getSetupState } from "@/lib/data/session";
+import { getDayPlanItems, type DayPlanItem } from "@/lib/data/timetable";
+import { getLatestTrivia } from "@/lib/data/trivia";
+import { getLearnerWorkspace, type Workspace } from "@/lib/data/workspace";
+import { buildCourse } from "@/lib/planning/course";
+import { lessonPlan, type LessonMode, type LessonPlan } from "@/lib/planning/lesson";
 
 export const dynamic = "force-dynamic";
 export const fetchCache = "force-no-store";
 
 export const metadata = { title: "Today" };
 
-const dateFormat = new Intl.DateTimeFormat("en-GB", { weekday: "long", day: "numeric", month: "long" });
+function greeting(timezone: string | null, now: Date) {
+  const hour = Number(
+    new Intl.DateTimeFormat("en-GB", { hour: "numeric", hour12: false, timeZone: timezone ?? undefined }).format(now),
+  );
+  return hour < 12 ? "Good morning" : hour < 17 ? "Good afternoon" : "Good evening";
+}
+
+function modeFor(item: DayPlanItem, workspace: Workspace): LessonMode {
+  if (item.itemType === "review") return "review";
+  if (item.reasons[0]?.startsWith("Lesson ")) return "learn";
+  const signal = workspace.signals.find((entry) => entry.objectiveCode === item.objectiveCode);
+  if (!signal) return "learn";
+  if (signal.openMistakes > 0 || signal.reviewOverdueDays !== null) return "review";
+  return signal.mastery < 0.4 ? "learn" : "practice";
+}
+
+/** A lesson plan for every period that teaches an objective, built from the syllabus. */
+async function plansFor(items: DayPlanItem[], workspace: Workspace): Promise<Record<string, LessonPlan>> {
+  const academic = items.filter((item) => item.objectiveCode && item.itemType !== "break");
+  if (academic.length === 0) return {};
+  const meanings = await getCommandMeanings(workspace.subjects.map((subject) => subject.versionId));
+  const order = new Map(
+    workspace.subjects.map((subject) => [
+      subject.subjectCode,
+      buildCourse({ topics: subject.topics, objectives: subject.objectives, progress: new Map() }).lessons,
+    ]),
+  );
+
+  const plans: Record<string, LessonPlan> = {};
+  for (const item of academic) {
+    const signal = workspace.signals.find((entry) => entry.objectiveCode === item.objectiveCode);
+    if (!signal) continue;
+    const lessons = order.get(signal.subjectCode) ?? [];
+    const position = lessons.findIndex((lesson) => lesson.objectiveCode === item.objectiveCode);
+    const resource = workspace.resources.find((entry) => entry.objectiveCode === item.objectiveCode);
+    plans[item.id] = lessonPlan({
+      subjectName: signal.subjectName,
+      objectiveText: signal.objectiveText,
+      topicName: signal.topicName,
+      commandWord: signal.commandWord,
+      commandMeaning: meanings.get(signal.commandWord.toLowerCase()) ?? null,
+      minutes: item.plannedMinutes,
+      mode: modeFor(item, workspace),
+      resource: resource
+        ? {
+            title: resource.title,
+            href: resource.url ?? `https://www.youtube.com/watch?v=${resource.youtubeVideoId}&t=${resource.startSeconds}s`,
+          }
+        : null,
+      checks: workspace.checkpoints.filter((checkpoint) => checkpoint.objectiveCode === item.objectiveCode).length,
+      previousLesson: position > 0 ? (lessons[position - 1]?.text ?? null) : null,
+    });
+  }
+  return plans;
+}
 
 export default async function TodayPage() {
   const state = await getSetupState();
-  const demo = demoMode();
+  const now = new Date();
+  const dateFormat = new Intl.DateTimeFormat("en-GB", {
+    weekday: "long",
+    day: "numeric",
+    month: "long",
+    timeZone: state.status === "configured" ? (state.timezone ?? undefined) : undefined,
+  });
 
-  if (state.status !== "configured" && !demo) {
+  if (state.status !== "configured") {
     return (
       <>
-        <PageHeading eyebrow={<time dateTime={new Date().toISOString().slice(0, 10)}>{dateFormat.format(new Date())}</time>} title="Today">
-          The day is built from the learner's timetable, enrolments and learning events.
+        <PageHeading eyebrow={dateFormat.format(now)} title="Today">
+          Your lessons for the day show here once a parent has set things up.
         </PageHeading>
         {state.status === "signed-out" ? <NeedsSignIn audience="learner" /> : <NeedsSignIn />}
       </>
     );
   }
 
-  const today = todayIso(new Date(), state.status === "configured" ? state.timezone : null);
-  let periods: Awaited<ReturnType<typeof getDayPlanItems>> = [];
+  const today = todayIso(now, state.timezone);
+  let periods: DayPlanItem[] = [];
   let generated = 0;
-  let plannedWith: Awaited<ReturnType<typeof getLearnerWorkspace>> | undefined;
+  let plannedWith: Workspace | undefined;
+  let noSchool: string | null = null;
 
-  // First open of the day builds it: the timetable decides when and which
-  // subject, the ranking engine decides what to do inside the period.
-  if (state.status === "configured" && state.activeTermId) {
+  // First open of the day builds it: the timetable decides when and which subject, the course
+  // decides which lesson, and the ranking engine fills revision periods.
+  if (state.activeTermId) {
     const generation = await generateDayPlan({
       learnerId: state.learnerId,
       householdId: state.householdId,
       termId: state.activeTermId,
       date: today,
-    }).catch(() => ({ ok: false, created: 0, carriedOver: 0, skipped: 0, workspace: undefined }));
+    }).catch(() => ({ ok: false, created: 0, carriedOver: 0, skipped: 0, workspace: undefined, reason: undefined }));
     plannedWith = generation.workspace;
+    if (generation.ok && generation.reason?.startsWith("The day is marked")) noSchool = generation.reason;
 
     generated = (generation.created ?? 0) + (generation.skipped ?? 0) + (generation.carriedOver ?? 0);
     periods = await getDayPlanItems(state.learnerId, today);
 
-    // Two renders can overlap (a prefetch and a navigation, or a second tab).
-    // If this render lost that race the rows are there a moment later, so one
-    // retry beats showing an empty day that a refresh fixes.
+    // Two renders can overlap (a prefetch and a navigation, or a second tab). If this render lost
+    // that race the rows are there a moment later, so one retry beats an empty day.
     if (periods.length === 0 && generated > 0) {
       await new Promise((resolve) => setTimeout(resolve, 250));
       periods = await getDayPlanItems(state.learnerId, today);
     }
   }
 
-  // Reuse the planner's workspace when it wrote nothing; after a write, read it fresh.
-  const workspace =
-    plannedWith && generated === 0
-      ? plannedWith
-      : await getLearnerWorkspace(state.status === "configured" ? state.learnerId : null);
-  const planPeriods = periods;
+  const [workspace, trivia] = await Promise.all([
+    plannedWith && generated === 0 ? Promise.resolve(plannedWith) : getLearnerWorkspace(state.learnerId),
+    getLatestTrivia(3).catch(() => []),
+  ]);
+  const plans = await plansFor(periods, workspace);
 
-  const minutes = totalMinutes(workspace.planned);
   const next = workspace.assessments[0];
-  const academicPeriods = planPeriods.filter((period) => period.itemType !== "break");
-  const plannedToday = academicPeriods.reduce((sum, period) => sum + period.plannedMinutes, 0);
+  const lessons = periods.filter((period) => period.itemType !== "break");
+  const done = lessons.filter((period) => period.status === "done").length;
+  const minutes = lessons.reduce((sum, period) => sum + period.plannedMinutes, 0);
+
+  const summary =
+    lessons.length > 0
+      ? done === lessons.length
+        ? `All ${lessons.length} lessons are done. Well done.`
+        : `${lessons.length} ${lessons.length === 1 ? "lesson" : "lessons"} today, ${minutes} minutes in all. ${done} done so far.`
+      : noSchool
+        ? "No lessons today."
+        : "No lessons are timetabled for today.";
 
   return (
     <>
-      <PageHeading eyebrow={<time dateTime={new Date().toISOString().slice(0, 10)}>{dateFormat.format(new Date())}</time>} title={`Morning, ${workspace.learner.displayName}`}>
-        {academicPeriods.length > 0
-          ? `${academicPeriods.length} ${academicPeriods.length === 1 ? "period" : "periods"} today, ${plannedToday} minutes planned.`
-          : workspace.planned.length > 0
-            ? `${workspace.planned.length} things are worth doing today, in the order you choose. ${minutes} minutes in total.`
-            : "Nothing is queued yet."}{" "}
-        {next ? `The ${next.title.toLowerCase()} is ${relativeDays(next.daysUntil)}.` : ""}
+      <PageHeading eyebrow={dateFormat.format(now)} title={`${greeting(state.timezone, now)}, ${workspace.learner.displayName}`}>
+        {summary}
       </PageHeading>
 
       {next && (
@@ -92,66 +159,77 @@ export default async function TodayPage() {
             <CalendarClock aria-hidden="true" className="size-3.5" strokeWidth={2} />
             {next.title} {relativeDays(next.daysUntil)}
           </Status>
-          <Status tone="neutral">
-            <ShieldCheck aria-hidden="true" className="size-3.5" strokeWidth={2} />
-            Focus lock is on
-          </Status>
         </div>
       )}
 
-      <DayStrip items={planPeriods} />
+      <DayStrip items={periods} />
 
-      {planPeriods.length > 0 ? (
+      {periods.length > 0 ? (
         <Panel
-          title="Period by period"
-          description="Start a task, finish it to log the time, or skip it with a reason."
+          title="Your lessons"
+          description="Work down the list. Open a lesson to see its plan, press Start, then Finish when you are done."
           className="mb-5"
         >
-          <TodayPeriods items={planPeriods} resources={workspace.resources} />
+          <TodayPeriods items={periods} resources={workspace.resources} plans={plans} />
         </Panel>
       ) : (
         <div className="mb-5">
-          <Callout tone="neutral" title="No timetable for today yet">
-            The plan is empty, so the queue below is ranked straight from the enrolled objectives. Once a parent draws
-            the week, this becomes the period-by-period day.
-          </Callout>
+          <EmptyState title={noSchool ? "A day off" : "Nothing timetabled today"}>
+            {noSchool
+              ? "Today is marked as a day off. Enjoy it."
+              : "There are no periods on the timetable for today. The practice below still counts if you want to do some."}
+          </EmptyState>
         </div>
       )}
 
-      {workspace.planned.length === 0 ? (
-        <EmptyState title="Nothing to study yet">
-          Enrol a subject on this term and its objectives become available to rank. Until then there is no queue to
-          work through.
-        </EmptyState>
-      ) : (
-        <StudyBlock tasks={workspace.planned} checkpoints={workspace.checkpoints} resources={workspace.resources} />
+      {workspace.planned.length > 0 && (
+        <Panel
+          title={periods.length > 0 ? "Extra practice" : "Practice"}
+          description="Quick checks on what needs attention most. Optional once your lessons are done."
+          className="mb-5"
+        >
+          <StudyBlock tasks={workspace.planned} checkpoints={workspace.checkpoints} resources={workspace.resources} />
+        </Panel>
       )}
 
-      <div className="mt-5 grid items-start gap-3 sm:grid-cols-2">
-        {workspace.planned.length > 0 && (
-          <Panel title="Why this order" description="Ranked from due reviews, mistakes, assessment dates and mastery.">
-            <ul className="space-y-2 text-caption leading-relaxed text-secondary">
-              {workspace.planned.map((task) => (
-                <li key={task.objectiveCode} className="flex gap-2">
-                  <span aria-hidden="true" className="mt-1.5 size-1.5 shrink-0 rounded-full bg-accent" />
-                  <span>
-                    <span className="font-medium text-primary">{task.topicName}:</span>{" "}
-                    {task.reasons.join("; ").toLowerCase()}
+      {trivia.length > 0 && (
+        <Panel
+          title="New on Trivia"
+          description="Documentaries picked for you at home."
+          action={
+            <Link href="/trivia" className="btn-ghost pressable">
+              All
+              <ArrowRight aria-hidden="true" className="size-3.5" strokeWidth={2} />
+            </Link>
+          }
+        >
+          <ul className="grid gap-3 sm:grid-cols-3">
+            {trivia.map((module) => (
+              <li key={module.id}>
+                <Link href={`/trivia/${module.id}`} className="pressable block overflow-hidden rounded-panel border border-subtle bg-card">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={`https://i.ytimg.com/vi/${module.youtubeVideoId}/mqdefault.jpg`}
+                    alt=""
+                    loading="lazy"
+                    className="aspect-video w-full bg-sunken object-cover"
+                  />
+                  <span className="block p-2.5">
+                    <span className="flex items-start gap-1.5 text-[0.875rem] font-medium text-primary">
+                      <Clapperboard aria-hidden="true" className="mt-0.5 size-3.5 shrink-0 text-accent-text" strokeWidth={2} />
+                      {module.title}
+                    </span>
+                    <span className="mt-0.5 block text-caption text-muted">
+                      {module.topicArea}
+                      {module.durationMinutes ? ` · ${module.durationMinutes} min` : ""}
+                    </span>
                   </span>
-                </li>
-              ))}
-            </ul>
-            {workspace.source === "demo" && (
-              <DemoNote>DEMO_MODE is on, so this queue is fixed sample content, not the household's syllabus.</DemoNote>
-            )}
-          </Panel>
-        )}
-
-        <Callout tone="info" title="Stuck is allowed">
-          Use the button next to any objective and it reaches the parent dashboard. Nothing is deducted and the streak
-          stays as it is.
-        </Callout>
-      </div>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </Panel>
+      )}
     </>
   );
 }

@@ -205,3 +205,19 @@ export async function deleteTriviaModule(id: string): Promise<{ ok: true } | { o
   if (!data?.length) return { ok: false, error: "That module is not in this household." };
   return { ok: true };
 }
+
+/** The newest published modules, for the learner's Today page. No questions, so it stays one read. */
+export async function getLatestTrivia(limit = 3): Promise<Array<Omit<TriviaModule, "questions"> & { createdAt: string }>> {
+  const supabase = await createServerClientInstance();
+  const { data } = await supabase
+    .from("trivia_modules")
+    .select("id, title, topic_area, provider, youtube_video_id, description, duration_minutes, created_at")
+    .eq("is_published", true)
+    .order("created_at", { ascending: false })
+    .limit(limit);
+
+  return ((data ?? []) as Array<ModuleRow & { created_at: string }>).map((row) => ({
+    ...moduleFields(row),
+    createdAt: row.created_at,
+  }));
+}

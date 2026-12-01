@@ -7,15 +7,15 @@ import { OfflineWritesProvider } from "@/components/student/OfflineWrites";
 import { getEnrolledCurriculum } from "@/lib/data/curriculum";
 import { unreadMessageCount } from "@/lib/data/messages";
 import { getLearnerRequestState } from "@/lib/data/requests";
-import { demoMode, getSetupState, onboardingBypass } from "@/lib/data/session";
+import { getSetupState, onboardingBypass } from "@/lib/data/session";
 
 export const dynamic = "force-dynamic";
 
 export default async function StudentLayout({ children }: { children: ReactNode }) {
   const state = await getSetupState();
 
-  if (state.status === "signed-out" && !demoMode()) redirect("/pair");
-  if (state.status === "unconfigured" && !onboardingBypass() && !demoMode()) redirect("/parent/onboarding");
+  if (state.status === "signed-out") redirect("/pair");
+  if (state.status === "unconfigured" && !onboardingBypass()) redirect("/parent/onboarding");
 
   // The sidebar's curriculum and the dock's counts are independent, so they load together.
   const isLearnerDevice = state.status === "configured" && state.role === "student";

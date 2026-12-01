@@ -2,7 +2,7 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 
 import { signOutAction } from "@/app/login/actions";
-import { demoMode, getSetupState, onboardingBypass } from "@/lib/data/session";
+import { getSetupState, onboardingBypass } from "@/lib/data/session";
 import { SubmitButton } from "@/components/ui/Button";
 
 export const dynamic = "force-dynamic";
@@ -51,7 +51,7 @@ function Section({ title, items }: { title: string; items: Item[] }) {
 export default async function MenuPage() {
   const state = await getSetupState();
 
-  if (state.status === "signed-out" && !demoMode()) redirect("/login");
+  if (state.status === "signed-out") redirect("/login");
   if (state.status === "unconfigured" && !onboardingBypass()) redirect("/parent/onboarding");
 
   const isLearner = state.status === "configured" && state.role === "student";

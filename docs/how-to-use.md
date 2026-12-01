@@ -83,32 +83,36 @@ keep the parent's phone silent at night; the bell still collects everything.
 
 ## 3.1 Today
 
-**What it's for:** the day's work, period by period. This is the page to open first every morning.
+**What it's for:** the day's lessons, period by period. This is the page to open first every morning. Nobody has to
+choose what to study: the app does it.
 
 **What you see:**
-- The date, a greeting, and how many minutes are planned.
-- **Today's periods:** the current period and when it ends.
-- **Period by period:** each period's tasks. Each task shows the objective, the planned minutes, its status
-  (Planned, In progress, Done, Skipped) and **Why this**, the reason it was chosen.
-- **Study next:** a ranked list of what is most worth doing, with the reasons underneath.
-- **The lesson card** for the chosen objective: a study timer, a lesson video if there is one, and a checkpoint question.
+- The date, a greeting, and how many lessons are on today and how many are done.
+- **Your lessons:** one card per period. Each card shows the lesson (one syllabus objective), the minutes, its status
+  (Planned, In progress, Done, Skipped) and **Why this**, for example "Lesson 12 of 84, next in the syllabus".
+- **Show the lesson plan** on each card opens a five-step plan: **Warm up** (remember last lesson), **Learn it** (a
+  video or reading, with a link), **Practise** (a task matched to the objective's command word, such as Describe or
+  Calculate), **Check yourself** and **Wrap up**. Each step has its minutes. The plan opens by itself once the lesson is
+  started.
+- **Extra practice:** quick checks on whatever needs attention most. Optional once the lessons are done.
+- **New on Trivia:** the newest documentaries the parent has added.
 
 **How to use it:**
-1. Press **Start** on a task when you begin. The timer runs.
-2. Watch the lesson and do the work.
-3. Answer the **checkpoint** if there is one: pick an option, then **Check answer**.
-4. Wrong answer? Choose a reason under "Why did you get it wrong?" and press **Add to my notebook**. It comes back in
-   Review.
-5. Press **Finish** when done. The time is recorded.
-6. Can't do it? Press **Skip** and choose a reason.
-7. Use the up and down arrows to change the order within a period.
-8. Lost? **I am stuck** tells the parent straight away. It costs nothing and never breaks the streak.
+1. Press **Start** on a lesson when you begin, and follow its plan.
+2. Answer any quick checks: pick an option, then **Check answer**. A wrong answer can go to the notebook, and it comes
+   back in Review.
+3. Press **Finish** when done. The lesson counts and the course moves on.
+4. Can't do it? Press **Skip** and choose a reason. A skipped lesson comes back the next day.
+5. Use the up and down arrows to change the order within a period.
+6. Lost? **I am stuck** tells the parent straight away. It costs nothing and never breaks the streak.
 
-**No timetable yet?** Today shows the ranked "Study next" list instead, until the parent builds the day (4.6).
+**How lessons are chosen:** a subject period teaches the next lesson in that subject's course, in syllabus order, like
+a school. If a mistake is still open or a review is two or more days overdue, that is fixed first. A **Revision**
+period picks whatever across all subjects needs it most.
 
 **No internet?** Today still opens with the last plan the device saw. Start, Finish, Skip and study time are held on
 the device and listed in a yellow banner ("2 changes are held on this device"). They are sent by themselves when the
-connection returns, or press **Send now**. Checkpoints and **I am stuck** need a connection.
+connection returns, or press **Send now**. Checks and **I am stuck** need a connection.
 
 ## 3.2 Timetable
 
@@ -158,14 +162,16 @@ it. The parent approves it or asks for a correction.
 
 ## 3.8 Subjects, Plan and Progress
 
-- **Subjects:** the syllabus for each enrolled subject, topic by topic.
+- **Subjects:** each subject is a course. The list shows how far through each one the learner is and whether the pace
+  will finish before the exam. Open a subject to see its **units** (the syllabus topics) and numbered **lessons** in
+  order, with ticks on the ones done, the **Next** lesson and its full lesson plan.
 - **Plan:** how the term is laid out, week by week.
 - **Progress:** a syllabus map coloured by how well each part is known, minutes studied against the plan, and the next
   exam.
 
 ## 3.9 Trivia
 
-Documentaries with questions, just for fun. Not counted towards progress.
+Documentaries with questions, just for fun. Not counted towards progress. New ones also show on Today.
 
 # Chapter 4: The parent's pages
 
@@ -173,7 +179,10 @@ Open **Parent area** in the menu and enter the PIN.
 
 ## 4.1 Overview
 
-The front page: new requests, work waiting to be checked and today's summary, all updating live.
+The front page. At the top, **Getting set up** lists the few things only a parent decides (term dates, subjects, the
+school week, the study device, and optionally questions and trivia), ticks what is done and links to the rest. If the
+week has no timetable yet, **Build it for me** lays one out in one press. Below that, **Where each course is** shows
+each subject's lesson number and whether it is on track for the exam, then new requests and work to check.
 
 ## 4.2 Live
 
@@ -222,15 +231,20 @@ message says why.
 
 ## 4.6 Timetable
 
-**What it's for:** drawing the school week. The learner's Today page is built from it.
+**What it's for:** the school week. The learner's Today page is built from it. You never choose lessons here: each
+subject period automatically gets that subject's next lesson.
 
+- **Build the week for me:** lays out 40-minute lessons for every subject, spread across the study days, with a break
+  after every two lessons and one revision period a week. It uses each subject's weekly minutes and the daily study cap
+  from the term. Pressing it again replaces the week. Onboarding does this for you the first time.
 - **Add a block:** choose a chip (a subject, **Revision**, **Break**, **Free study**, **Assessment**), then click the
   grid where it should go. On a phone, tap **Add** and pick a start time.
 - **Change a block:** drag it to move it, or drag its bottom edge to resize it. On a phone, tap or press and hold it to
   change its day and times. With a keyboard, the arrow keys move a selected block, Shift plus arrows resize it, and
   Delete removes it.
 - **Copy Monday to weekdays** fills Tuesday to Friday from Monday. **Clear week** empties the grid.
-- **Build today's plan** turns today's blocks into the learner's tasks. Press it after changing today's timetable.
+- **Build today's plan** turns today's blocks into the learner's lessons. Today does this by itself on first open, so
+  you only need it after changing today's timetable.
 - **Weekly minutes** compares each subject against its allocation. **Daily load** warns when a day goes over the cap.
 - **Calendar exceptions:** for one date that's different (a **Holiday**, **Sick day**, **Half day**, **Exam day**,
   **Ramadan schedule** or **Custom**), pick the date and type, add a reason, set the study minutes, decide whether to
@@ -238,14 +252,28 @@ message says why.
 
 ## 4.7 Term planner
 
-Spread each subject's topics across the weeks of the term and mark the assessment weeks. It refuses to save terms
-whose dates overlap or are out of order, and says which.
+Terms and subjects. For each term, pick the **First day** and **How long** (in weeks); the last day is worked out and
+shown, for example "Runs Mon 11/01/2027 to Fri 02/04/2027". Mid-term and end-of-term exams are chosen as a week of the
+term ("Week 6"), not a date. **Add a term** starts the new one two weeks after the last one ends. Dates are shown as
+DD/MM/YYYY; you can type them or pick them from the calendar. Below the terms, tick the subjects, their entry route,
+weekly minutes and target grade.
 
 ## 4.8 Questions
 
-The household's question bank. Write multiple-choice, short-answer, structured or calculation questions, with images
-if needed. Each is tagged to a syllabus objective. A multiple-choice question on an objective becomes that lesson's
-**checkpoint** on Today.
+The household's question bank. Each question is tagged to a syllabus objective, and a multiple-choice question becomes
+that lesson's quick check on Today. Lessons work without any questions, so this is optional.
+
+**Adding questions in bulk (the quick way):**
+1. Use the filters to narrow to a subject or one topic. The import follows whatever you have filtered to.
+2. Open **Add questions in bulk**, choose how many per objective and what kind, and press **Copy prompt**. The prompt
+   lists the real syllabus objectives with their codes.
+3. Paste it into Claude or ChatGPT and send. Skim the answers it writes.
+4. Paste the whole reply back into the box (or choose the .csv file) and press **Check the file**. Problems are listed
+   by line; rows that are fine are ready.
+5. Press **Import**. Tick **Also turn them into a draft quiz** to get a quiz you can publish from **Assessments**.
+
+**Blank template** downloads a spreadsheet with one row per objective in view, for anyone who prefers to type. Any
+row without a prompt is skipped. You can still write a single question with **New question**.
 
 ## 4.9 Progress
 
@@ -264,7 +292,10 @@ Session length and allowed hours for the study device. They are enforced once th
 
 ## 4.12 Trivia
 
-Add documentaries (a YouTube video) and their questions.
+Documentaries with questions. Press **New module** and paste the YouTube link: the title, channel, length and
+description fill themselves in. For the questions, open **Paste from a spreadsheet**, press **Copy AI prompt for this
+video**, paste it into Claude or ChatGPT (it may ask you for the video's transcript), then paste its reply back and
+press **Add these checkpoints**. Published modules show on the learner's Trivia page and on Today.
 
 ## 4.13 Settings
 
@@ -289,8 +320,8 @@ Who does what, and when, on an ordinary day.
 
 | When | Learner | Parent |
 | --- | --- | --- |
-| Before school | | Check **Live**. If today's tasks are empty, **Timetable** > **Build today's plan**. |
-| Each period | **Today**: Start, study, checkpoint, Finish | Answer requests on **Live** or the phone notification |
+| Before school | | Nothing to prepare: Today builds itself. Glance at **Live** if you like. |
+| Each period | **Today**: Start, follow the lesson plan, Finish | Answer requests on **Live** or the phone notification |
 | A break | **Ask** > break > Send, then wait for the answer | Tap **10 min** (or 5, 15, Not now) |
 | A quiz | **Assessments** > Start > answer > Hand in | Schedule it the day before (4.5) |
 | After school | Clear **Review** | **Marking desk**: mark anything handed in |
@@ -301,7 +332,9 @@ Who does what, and when, on an ordinary day.
 - **Weekly:** set a quiz for Friday from **Auto-pick 10 weakest**. Mark it within a day or two so the review schedule
   stays accurate. Glance at **Progress**.
 - **When a day is different:** add a calendar exception (4.6). Don't redraw the week.
-- **Each term:** check the term's dates and topics in the **Term planner**.
+- **Each term:** check the term's dates in the **Term planner**, and the **Where each course is** panel on the
+  Overview. If a subject says **Behind**, give it more weekly minutes and press **Rebuild the week for me**.
+- **Questions:** once a topic is under way, import a batch of questions for it with the AI prompt (4.8).
 - **Each year:** when the learner moves up, follow syllabus-pdfs.md (docs/syllabus-pdfs.md) and **Curriculum** (4.10).
 
 # Chapter 7: Fixing problems
@@ -341,7 +374,9 @@ the page, the time and the exact message, and ask Ian.
 
 | What you see | What to do |
 | --- | --- |
-| "No timetable for today yet" | Parent: draw today in Timetable, then **Build today's plan** |
+| "Nothing timetabled today" | Parent: Overview > **Build it for me**, or Timetable > **Build the week for me** |
+| A subject shows the same lesson every day | It has not been finished. Press **Finish** at the end of the lesson so the course moves on |
+| "Lesson N of 0" or no lessons in a subject | Its syllabus is not imported. Parent: Curriculum page |
 | Today's tasks are wrong after changing the timetable | Parent: press **Build today's plan** again |
 | The wrong day or date | Settings > Household region: check the time zone |
 | A yellow banner, "changes are held on this device" | Normal offline behaviour. Reconnect, or press **Send now** |

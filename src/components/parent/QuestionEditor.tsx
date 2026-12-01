@@ -1,5 +1,6 @@
 "use client";
 
+import { Select } from "@/components/ui/Select";
 import { ImagePlus, Plus, Save, Trash2, X } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useMemo, useRef, useState, useTransition } from "react";
@@ -178,7 +179,7 @@ export function QuestionEditor({ initial, tree, assessmentObjectives }: Props) {
         <div className="grid gap-3 sm:grid-cols-2">
           <label className="block">
             <span className="label">Subject</span>
-            <select
+            <Select
               value={subjectCode}
               onChange={(event) => {
                 const next = tree.find((item) => item.subjectCode === event.target.value);
@@ -193,12 +194,12 @@ export function QuestionEditor({ initial, tree, assessmentObjectives }: Props) {
                   {item.subjectCode} {item.subjectName}
                 </option>
               ))}
-            </select>
+            </Select>
           </label>
 
           <label className="block">
             <span className="label">Topic</span>
-            <select
+            <Select
               value={topicCode}
               onChange={(event) => {
                 setTopicCode(event.target.value);
@@ -211,13 +212,13 @@ export function QuestionEditor({ initial, tree, assessmentObjectives }: Props) {
                   {item.code} {item.name}
                 </option>
               ))}
-            </select>
+            </Select>
           </label>
         </div>
 
         <label className="block">
           <span className="label">Objective</span>
-          <select
+          <Select
             value={question.objectiveId}
             required
             onChange={(event) => update({ objectiveId: event.target.value })}
@@ -229,13 +230,13 @@ export function QuestionEditor({ initial, tree, assessmentObjectives }: Props) {
                 {objective.code} {objective.title}
               </option>
             ))}
-          </select>
+          </Select>
         </label>
 
         <div className="grid gap-3 sm:grid-cols-3">
           <label className="block">
             <span className="label">Assessment objective</span>
-            <select
+            <Select
               value={question.assessmentObjectiveId ?? ""}
               onChange={(event) => update({ assessmentObjectiveId: event.target.value || null })}
               disabled={aoOptions.length === 0}
@@ -247,12 +248,12 @@ export function QuestionEditor({ initial, tree, assessmentObjectives }: Props) {
                   {ao.code} {ao.name}
                 </option>
               ))}
-            </select>
+            </Select>
           </label>
 
           <label className="block">
             <span className="label">Tier</span>
-            <select
+            <Select
               value={question.tier}
               onChange={(event) => update({ tier: event.target.value as QuestionInput["tier"] })}
               className={selectClass}
@@ -262,12 +263,12 @@ export function QuestionEditor({ initial, tree, assessmentObjectives }: Props) {
                   {tier === "Both" ? "Core and Extended" : tier}
                 </option>
               ))}
-            </select>
+            </Select>
           </label>
 
           <label className="block">
             <span className="label">Difficulty</span>
-            <select
+            <Select
               value={question.difficulty}
               onChange={(event) => update({ difficulty: event.target.value as QuestionInput["difficulty"] })}
               className={selectClass}
@@ -277,7 +278,7 @@ export function QuestionEditor({ initial, tree, assessmentObjectives }: Props) {
                   {DIFFICULTY_LABEL[difficulty]}
                 </option>
               ))}
-            </select>
+            </Select>
           </label>
         </div>
         {aoOptions.length === 0 && (

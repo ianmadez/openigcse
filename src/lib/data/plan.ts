@@ -1,5 +1,6 @@
 import { dayOfWeekFor, getOverrideForDate, getTimetableSlots, type SlotType } from "@/lib/data/timetable";
 import { getLearnerWorkspace, type ActivitySignal, type Workspace } from "@/lib/data/workspace";
+import { buildCourse, nextLessons } from "@/lib/planning/course";
 import { allowanceFor, rankActivities } from "@/lib/planning/nextBestActivity";
 import { createServerClientInstance } from "@/lib/supabase/server";
 
@@ -96,7 +97,13 @@ export async function generateDayPlan(input: {
     if (itemType !== "break") planned += allowance;
 
     const pick =
-      isAcademic && slot.subjectCode ? bestForSubject(workspace.signals, slot.subjectCode, usedObjectives) : null;
+      isAcademic && slot.subjectCode
+        ? slot.slotType === "subject"
+          ? lessonForSubject(workspace, slot.subjectCode, usedObjectives)
+          : bestForSubject(workspace.signals, slot.subjectCode, usedObjectives)
+        : slot.slotType === "revision" || slot.slotType === "free_study"
+          ? bestOverall(workspace.signals, usedObjectives)
+          : null;
     if (pick) usedObjectives.add(pick.signal.objectiveCode);
 
     // Roll a half-finished item forward into the next slot for the same subject
@@ -160,6 +167,50 @@ const SLOT_TYPES_LABEL: Record<SlotType, string> = {
   break: "Break",
   free_study: "Free study",
 };
+
+/**
+ * A subject period works like a school lesson: it teaches the next objective in syllabus order.
+ * The exception is a review that has slipped (a mistake still open, or a card two or more days
+ * overdue): that is fixed first, because new lessons built on a shaky one do not hold. When the
+ * whole course is covered the period becomes practice, ranked as before.
+ */
+function lessonForSubject(workspace: Workspace, subjectCode: string, used: Set<string>) {
+  const signals = workspace.signals.filter((signal) => signal.subjectCode === subjectCode && !used.has(signal.objectiveCode));
+  const urgent = signals.filter((signal) => signal.openMistakes > 0 || (signal.reviewOverdueDays ?? -1) >= 2);
+  if (urgent.length > 0) return bestForSubject(urgent, subjectCode, used);
+
+  const subject = workspace.subjects.find((entry) => entry.subjectCode === subjectCode);
+  if (subject) {
+    const progress = new Map(
+      workspace.signals
+        .filter((signal) => signal.subjectCode === subjectCode)
+        .map((signal) => [
+          objectiveIdOf(workspace, signal) ?? signal.objectiveCode,
+          { covered: signal.lastStudiedDaysAgo !== null, mastery: signal.mastery },
+        ]),
+    );
+    const course = buildCourse({ topics: subject.topics, objectives: subject.objectives, progress });
+    const [lesson] = nextLessons(course, used);
+    const signal = lesson ? workspace.signals.find((entry) => entry.objectiveCode === lesson.objectiveCode) : undefined;
+    if (lesson && signal) {
+      const [ranked] = rankActivities([signal], 1);
+      return {
+        signal: { ...ranked!, action: "learn" as const },
+        title: signal.objectiveText,
+        reasons: [`Lesson ${lesson.number} of ${course.total}, next in the syllabus`],
+      };
+    }
+  }
+
+  return bestForSubject(workspace.signals, subjectCode, used);
+}
+
+/** Revision and free-study periods take the most urgent objective across every subject. */
+function bestOverall(signals: ActivitySignal[], used: Set<string>) {
+  const fresh = signals.filter((signal) => !used.has(signal.objectiveCode));
+  const [top] = rankActivities(fresh.length > 0 ? fresh : signals, 1);
+  return top ? { signal: top, title: top.objectiveText, reasons: top.reasons } : null;
+}
 
 function bestForSubject(signals: ActivitySignal[], subjectCode: string, used: Set<string>) {
   const candidates = signals.filter((signal) => signal.subjectCode === subjectCode);

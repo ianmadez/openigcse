@@ -1,5 +1,6 @@
 "use client";
 
+import { Select } from "@/components/ui/Select";
 import { Camera, Paperclip, Send } from "lucide-react";
 import { startTransition, useActionState, useEffect, useRef, useState } from "react";
 
@@ -55,14 +56,14 @@ export function EvidenceUpload({
 
       <label className="block">
         <span className="label">Objective (optional)</span>
-        <select name="objectiveId" defaultValue="" className="field mt-1.5">
+        <Select name="objectiveId" defaultValue="" className="field mt-1.5">
           <option value="">Not tagged</option>
           {objectives.map((objective) => (
             <option key={objective.id} value={objective.id}>
               {objective.label}
             </option>
           ))}
-        </select>
+        </Select>
       </label>
 
       <label className="block">

@@ -1,5 +1,6 @@
 "use client";
 
+import { Select } from "@/components/ui/Select";
 import { Download, KeyRound, Link2, RotateCcw, Save, TabletSmartphone, Trash2 } from "lucide-react";
 import { useActionState } from "react";
 
@@ -67,20 +68,20 @@ export function LearnerProfileForm({
           <label htmlFor="learner-stage" className="label">
             Year group
           </label>
-          <select id="learner-stage" name="yearGroup" defaultValue={currentStage} className={inputClass}>
+          <Select id="learner-stage" name="yearGroup" defaultValue={currentStage} className={inputClass}>
             {[currentStage, ...stages.filter((stage) => stage !== currentStage)].map((stage) => (
               <option key={stage} value={stage}>
                 {stage}
               </option>
             ))}
-          </select>
+          </Select>
         </div>
 
         <div>
           <label htmlFor="learner-candidate" className="label">
             Candidate type
           </label>
-          <select
+          <Select
             id="learner-candidate"
             name="candidateType"
             defaultValue={candidateType ?? candidateTypes[0]}
@@ -91,7 +92,7 @@ export function LearnerProfileForm({
                 {type}
               </option>
             ))}
-          </select>
+          </Select>
         </div>
       </div>
 
@@ -99,7 +100,7 @@ export function LearnerProfileForm({
         <label htmlFor="learner-series" className="label">
           Target exam series
         </label>
-        <select
+        <Select
           id="learner-series"
           name="targetExamSeries"
           defaultValue={targetExamSeries ?? series[0]}
@@ -113,7 +114,7 @@ export function LearnerProfileForm({
               {option}
             </option>
           ))}
-        </select>
+        </Select>
       </div>
 
       <ActionButton
@@ -148,26 +149,26 @@ export function HouseholdRegionForm({
           <label htmlFor="region-country" className="label">
             Country
           </label>
-          <select id="region-country" name="countryCode" defaultValue={countryCode} className={inputClass}>
+          <Select id="region-country" name="countryCode" defaultValue={countryCode} className={inputClass}>
             {regions.map((region) => (
               <option key={region.code} value={region.code}>
                 {region.name}
               </option>
             ))}
-          </select>
+          </Select>
         </div>
 
         <div>
           <label htmlFor="region-zone" className="label">
             Cambridge zone
           </label>
-          <select id="region-zone" name="zone" defaultValue={String(zone)} className={inputClass}>
+          <Select id="region-zone" name="zone" defaultValue={String(zone)} className={inputClass}>
             {[1, 2, 3, 4, 5, 6].map((value) => (
               <option key={value} value={value}>
                 Zone {value}
               </option>
             ))}
-          </select>
+          </Select>
         </div>
       </div>
 
@@ -175,13 +176,13 @@ export function HouseholdRegionForm({
         <label htmlFor="region-timezone" className="label">
           Timezone
         </label>
-        <select id="region-timezone" name="timezone" defaultValue={timezone} className={inputClass}>
+        <Select id="region-timezone" name="timezone" defaultValue={timezone} className={inputClass}>
           {timezones.map((option) => (
             <option key={option} value={option}>
               {option}
             </option>
           ))}
-        </select>
+        </Select>
       </div>
 
       <p className="text-caption text-muted">
@@ -294,13 +295,13 @@ export function PairingCodePanel() {
             <label htmlFor="device-type" className="label">
               Device type
             </label>
-            <select id="device-type" name="deviceType" defaultValue="windows" className={inputClass}>
+            <Select id="device-type" name="deviceType" defaultValue="windows" className={inputClass}>
               {DEVICE_TYPES.map((type) => (
                 <option key={type.value} value={type.value}>
                   {type.label}
                 </option>
               ))}
-            </select>
+            </Select>
           </div>
         </div>
 

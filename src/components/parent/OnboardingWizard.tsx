@@ -1,5 +1,8 @@
 "use client";
 
+import { TermDates, type TermDatesValue } from "@/components/parent/TermDates";
+import { addDaysIso, mondayOnOrAfter, suggestTerms, termEndFrom, termWeeks } from "@/lib/planning/autoWeek";
+import { Select } from "@/components/ui/Select";
 import { ArrowLeft, ArrowRight, Check, GraduationCap, Home, KeyRound, Sparkles } from "lucide-react";
 import { useActionState, useEffect, useMemo, useState } from "react";
 
@@ -40,6 +43,14 @@ export function OnboardingWizard({ coreSubjects, electives, bypass }: Onboarding
   const [elective, setElective] = useState(electives[0]?.code ?? "");
   const [studyDays, setStudyDays] = useState<string[]>(["Mon", "Tue", "Wed", "Thu", "Fri"]);
   const [pin, setPin] = useState("");
+  const [terms, setTerms] = useState<TermDatesValue[]>(() =>
+    suggestTerms(new Date().toISOString().slice(0, 10), new Date().getFullYear()).map(({ startsOn, endsOn, midtermWeekStart, finalWeekStart }, index) => ({
+      startsOn,
+      endsOn,
+      midtermWeekStart: index === 0 ? midtermWeekStart : "",
+      finalWeekStart: index === 0 ? finalWeekStart : "",
+    })),
+  );
 
   useEffect(() => {
     const detected = Intl.DateTimeFormat().resolvedOptions().timeZone;
@@ -107,8 +118,8 @@ export function OnboardingWizard({ coreSubjects, electives, bypass }: Onboarding
 
       {bypass && (
         <p className="rounded-panel border border-info/40 bg-info-soft px-3 py-2 text-caption text-info-text">
-          This device already skips onboarding, so you can walk through this at your own pace. Finishing it replaces the
-          demo learner with a real household.
+          This device already skips onboarding, so you can walk through this at your own pace. Finishing it sets up the
+          real household.
         </p>
       )}
 
@@ -127,14 +138,14 @@ export function OnboardingWizard({ coreSubjects, electives, bypass }: Onboarding
           <div className="grid gap-3 sm:grid-cols-2">
             <label className="block">
               <span className="label">Country</span>
-              <select value={country} onChange={(event) => setCountry(event.target.value)} className="field mt-1">
+              <Select value={country} onChange={(event) => setCountry(event.target.value)} className="field mt-1">
                 <option value="">Choose a country</option>
                 {regions.map((region) => (
                   <option key={region.code} value={region.code}>
                     {region.name} (zone {region.zone})
                   </option>
                 ))}
-              </select>
+              </Select>
             </label>
 
             <label className="block">
@@ -166,13 +177,13 @@ export function OnboardingWizard({ coreSubjects, electives, bypass }: Onboarding
 
             <label className="block">
               <span className="label">You are</span>
-              <select name="relationship" className="field mt-1" defaultValue="Guardian">
+              <Select name="relationship" className="field mt-1" defaultValue="Guardian">
                 {guardianRelationships.map((relationship) => (
                   <option key={relationship} value={relationship}>
                     {relationship}
                   </option>
                 ))}
-              </select>
+              </Select>
             </label>
           </div>
 
@@ -211,48 +222,48 @@ export function OnboardingWizard({ coreSubjects, electives, bypass }: Onboarding
           <div className="grid gap-3 sm:grid-cols-2">
             <label className="block">
               <span className="label">Stage</span>
-              <select name="stage" className="field mt-1" defaultValue="Lower Secondary Stage 8">
+              <Select name="stage" className="field mt-1" defaultValue="Lower Secondary Stage 8">
                 {stages.map((stage) => (
                   <option key={stage} value={stage}>
                     {stage}
                   </option>
                 ))}
-              </select>
+              </Select>
             </label>
 
             <label className="block">
               <span className="label">Candidate type</span>
-              <select name="candidateType" className="field mt-1" defaultValue="Private Candidate">
+              <Select name="candidateType" className="field mt-1" defaultValue="Private Candidate">
                 {candidateTypes.map((type) => (
                   <option key={type} value={type}>
                     {type}
                   </option>
                 ))}
-              </select>
+              </Select>
             </label>
           </div>
 
           <div className="grid gap-3 sm:grid-cols-2">
             <label className="block">
               <span className="label">Target series</span>
-              <select name="seriesMonth" className="field mt-1" defaultValue="June">
+              <Select name="seriesMonth" className="field mt-1" defaultValue="June">
                 {examSeriesMonths.map((month) => (
                   <option key={month} value={month}>
                     {month}
                   </option>
                 ))}
-              </select>
+              </Select>
             </label>
 
             <label className="block">
               <span className="label">Target year</span>
-              <select name="seriesYear" className="field mt-1" defaultValue="2028">
+              <Select name="seriesYear" className="field mt-1" defaultValue="2028">
                 {examSeriesYears.map((year) => (
                   <option key={year} value={year}>
                     {year}
                   </option>
                 ))}
-              </select>
+              </Select>
             </label>
           </div>
 
@@ -265,32 +276,25 @@ export function OnboardingWizard({ coreSubjects, electives, bypass }: Onboarding
         <fieldset className="space-y-4" hidden={step !== 2}>
           <legend className="text-heading font-semibold text-primary">Term calendar</legend>
 
-          {[1, 2, 3].map((term) => (
-            <div key={term} className="rounded-panel border border-subtle bg-sunken p-3">
-              <p className="text-[0.875rem] font-medium text-primary">Term {term}</p>
-              <div className="mt-2 grid gap-2 sm:grid-cols-2">
-                <label className="block">
-                  <span className="label">First day</span>
-                  <input type="date" name={`term${term}Start`} className="field mt-1" />
-                </label>
-                <label className="block">
-                  <span className="label">Last day</span>
-                  <input type="date" name={`term${term}End`} className="field mt-1" />
-                </label>
-              </div>
+          <p className="text-caption text-secondary">
+            A school year is filled in from today: three terms with two-week holidays between them. Change a first day or
+            a length and the terms after it make room.
+          </p>
+
+          {terms.map((term, index) => (
+            <div key={index} className="rounded-panel border border-subtle bg-sunken p-3">
+              <p className="mb-2 text-[0.875rem] font-medium text-primary">Term {index + 1}</p>
+              <TermDates
+                value={term}
+                onChange={(next) => setTerms((current) => cascadeTerms(current, index, next))}
+                names={{
+                  startsOn: `term${index + 1}Start`,
+                  endsOn: `term${index + 1}End`,
+                  ...(index === 0 ? { midtermWeekStart: "midtermWeek", finalWeekStart: "finalWeek" } : {}),
+                }}
+              />
             </div>
           ))}
-
-          <div className="grid gap-3 sm:grid-cols-2">
-            <label className="block">
-              <span className="label">Mid-term exam week</span>
-              <input type="date" name="midtermWeek" className="field mt-1" />
-            </label>
-            <label className="block">
-              <span className="label">Final exam week</span>
-              <input type="date" name="finalWeek" className="field mt-1" />
-            </label>
-          </div>
 
           <div>
             <span className="label">Study days</span>
@@ -373,14 +377,14 @@ export function OnboardingWizard({ coreSubjects, electives, bypass }: Onboarding
 
           <label className="block max-w-72">
             <span className="label">Term elective</span>
-            <select value={elective} onChange={(event) => setElective(event.target.value)} className="field mt-1">
+            <Select value={elective} onChange={(event) => setElective(event.target.value)} className="field mt-1">
               <option value="">No elective</option>
               {electives.map((subject) => (
                 <option key={subject.code} value={subject.code}>
                   {subject.code} {subject.name}
                 </option>
               ))}
-            </select>
+            </Select>
           </label>
 
           <div className="rounded-panel border border-subtle bg-sunken p-3">
@@ -445,4 +449,18 @@ export function OnboardingWizard({ coreSubjects, electives, bypass }: Onboarding
       </div>
     </form>
   );
+}
+
+/** Moving one term moves the ones after it, keeping their lengths and a two-week holiday between. */
+function cascadeTerms(terms: TermDatesValue[], index: number, next: TermDatesValue): TermDatesValue[] {
+  const result = terms.map((term, position) => (position === index ? next : term));
+  for (let position = index + 1; position < result.length; position += 1) {
+    const previous = result[position - 1]!;
+    const current = result[position]!;
+    if (!previous.endsOn || (current.startsOn && current.startsOn > addDaysIso(previous.endsOn, 7))) continue;
+    const weeks = termWeeks(current.startsOn, current.endsOn) || 12;
+    const startsOn = mondayOnOrAfter(addDaysIso(previous.endsOn, 14));
+    result[position] = { ...current, startsOn, endsOn: termEndFrom(startsOn, weeks) };
+  }
+  return result;
 }

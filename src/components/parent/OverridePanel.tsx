@@ -1,5 +1,7 @@
 "use client";
 
+import { DateField } from "@/components/ui/DateField";
+import { Select } from "@/components/ui/Select";
 import { Plus, Trash2 } from "lucide-react";
 import { useActionState } from "react";
 
@@ -55,18 +57,18 @@ export function OverridePanel({ overrides, today }: { overrides: Override[]; tod
         <div className="grid gap-3 sm:grid-cols-2">
           <label className="block">
             <span className="label">Date</span>
-            <input type="date" name="date" defaultValue={today} required className="field mt-1.5" />
+            <DateField name="date" defaultValue={today} required className="field mt-1.5" />
           </label>
 
           <label className="block">
             <span className="label">What happens</span>
-            <select name="type" defaultValue="holiday" className="field mt-1.5">
+            <Select name="type" defaultValue="holiday" className="field mt-1.5">
               {TYPES.map((type) => (
                 <option key={type.value} value={type.value}>
                   {type.label}
                 </option>
               ))}
-            </select>
+            </Select>
           </label>
         </div>
 

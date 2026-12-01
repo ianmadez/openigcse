@@ -1,5 +1,8 @@
 "use client";
 
+import { TermDates } from "@/components/parent/TermDates";
+import { addDaysIso, mondayOnOrAfter, termEndFrom, weekStartOf } from "@/lib/planning/autoWeek";
+import { Select } from "@/components/ui/Select";
 import { AlertTriangle, Plus, Save } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
@@ -54,13 +57,6 @@ export type TermPlannerProps = {
 };
 
 const GRADES = ["A*", "A", "B", "C", "D", "E", "F", "G"];
-
-const DATE_FIELDS = [
-  ["startsOn", "First day"],
-  ["endsOn", "Last day"],
-  ["midtermWeekStart", "Mid-term week starts"],
-  ["finalWeekStart", "Final week starts"],
-] as const;
 
 function outsideTerm(row: TermRow) {
   if (!row.startsOn || !row.endsOn) return [];
@@ -118,10 +114,23 @@ export function TermPlanner({ terms, termId, options, enrollments, seriesOptions
     setChoices((current) => ({ ...current, [code]: { ...current[code]!, ...patch } }));
 
   const addTerm = () =>
-    setTermRows((rows) => [
-      ...rows,
-      { key: `new-${rows.length}`, name: "", startsOn: "", endsOn: "", midtermWeekStart: "", finalWeekStart: "" },
-    ]);
+    setTermRows((rows) => {
+      // A new term starts two weeks after the last one ends and runs twelve weeks, ready to adjust.
+      const lastEnd = rows.map((row) => row.endsOn).filter(Boolean).sort().at(-1);
+      const startsOn = lastEnd ? mondayOnOrAfter(addDaysIso(lastEnd, 14)) : mondayOnOrAfter(today);
+      const endsOn = termEndFrom(startsOn, 12);
+      return [
+        ...rows,
+        {
+          key: `new-${rows.length}`,
+          name: `Term ${rows.length + 1}`,
+          startsOn,
+          endsOn,
+          midtermWeekStart: weekStartOf(startsOn, 6),
+          finalWeekStart: weekStartOf(startsOn, 12),
+        },
+      ];
+    });
 
   const save = () => {
     last.current = save;
@@ -198,19 +207,11 @@ export function TermPlanner({ terms, termId, options, enrollments, seriesOptions
                 </p>
               )}
 
-              <div className="mt-2 grid gap-2 sm:grid-cols-2">
-                {DATE_FIELDS.map(([field, label]) => (
-                  <label key={field} className="block">
-                    <span className="block text-caption text-muted">{label}</span>
-                    <input
-                      type="date"
-                      value={row[field]}
-                      required={field === "startsOn" || field === "endsOn"}
-                      onChange={(event) => updateTerm(row.key, { [field]: event.target.value })}
-                      className="field mt-1"
-                    />
-                  </label>
-                ))}
+              <div className="mt-2">
+                <TermDates
+                  value={row}
+                  onChange={(next) => updateTerm(row.key, next)}
+                />
               </div>
             </div>
           ))}
@@ -276,7 +277,7 @@ export function TermPlanner({ terms, termId, options, enrollments, seriesOptions
                     <div className="mt-3 grid gap-3 sm:grid-cols-2">
                       <label className="block sm:col-span-2">
                         <span className="label">Entry route</span>
-                        <select
+                        <Select
                           value={choice.routeId}
                           onChange={(event) => updateChoice(option.subjectCode, { routeId: event.target.value })}
                           className="field mt-1.5"
@@ -286,7 +287,7 @@ export function TermPlanner({ terms, termId, options, enrollments, seriesOptions
                               {item.name} ({item.tier})
                             </option>
                           ))}
-                        </select>
+                        </Select>
                       </label>
 
                       {route && !route.privateCandidateEligible && (
@@ -315,7 +316,7 @@ export function TermPlanner({ terms, termId, options, enrollments, seriesOptions
 
                       <label className="block">
                         <span className="label">Target grade</span>
-                        <select
+                        <Select
                           value={choice.targetGrade}
                           onChange={(event) => updateChoice(option.subjectCode, { targetGrade: event.target.value })}
                           className="field mt-1.5"
@@ -325,12 +326,12 @@ export function TermPlanner({ terms, termId, options, enrollments, seriesOptions
                               {grade}
                             </option>
                           ))}
-                        </select>
+                        </Select>
                       </label>
 
                       <label className="block">
                         <span className="label">Exam series</span>
-                        <select
+                        <Select
                           value={choice.targetExamSeries}
                           onChange={(event) => updateChoice(option.subjectCode, { targetExamSeries: event.target.value })}
                           className="field mt-1.5"
@@ -341,7 +342,7 @@ export function TermPlanner({ terms, termId, options, enrollments, seriesOptions
                               {series}
                             </option>
                           ))}
-                        </select>
+                        </Select>
                         <span className="mt-1 block text-caption text-muted tabular">
                           {countdown
                             ? countdown.passed

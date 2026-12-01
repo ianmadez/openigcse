@@ -1,5 +1,6 @@
 "use client";
 
+import { Select } from "@/components/ui/Select";
 import { Save, Tag } from "lucide-react";
 import { useState, useTransition } from "react";
 
@@ -59,7 +60,7 @@ export function NotebookCategories({ items }: { items: Mistake[] }) {
             <label className="flex items-center gap-1.5 text-caption text-secondary">
               <Tag aria-hidden="true" className="size-3.5" strokeWidth={2} />
               <span className="sr-only">Reason for {item.objectiveCode}</span>
-              <select
+              <Select
                 value={choices[item.id] ?? item.errorTag}
                 onChange={(event) =>
                   setChoices((current) => ({ ...current, [item.id]: event.target.value as ErrorTag }))
@@ -71,7 +72,7 @@ export function NotebookCategories({ items }: { items: Mistake[] }) {
                     {tag.label}
                   </option>
                 ))}
-              </select>
+              </Select>
             </label>
             <ActionButton
               type="button"

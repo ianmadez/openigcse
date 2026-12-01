@@ -55,7 +55,7 @@ export default async function EditQuestionPage({
           subjectCode: label.subjectCode,
           subjectName: `${label.subjectName} (not enrolled)`,
           versionId: label.versionId,
-          topics: [{ code: label.topicCode, name: label.topicName, objectives: [{ id: label.id, code: label.code, title: label.title }] }],
+          topics: [{ code: label.topicCode, name: label.topicName, objectives: [{ id: label.id, code: label.code, title: label.title, text: label.title }] }],
         },
       ];
     }

@@ -160,7 +160,7 @@ export function MessageThread({
   const lastOwn = [...messages].reverse().find((message) => message.senderId === profileId);
 
   return (
-    <div className="surface flex h-[calc(100dvh-15rem)] min-h-[22rem] flex-col overflow-hidden">
+    <div className="surface flex h-[calc(100dvh-15.5rem-env(safe-area-inset-bottom))] min-h-[16rem] flex-col overflow-hidden sm:h-[calc(100dvh-15rem)] sm:min-h-[22rem]">
       <ol ref={listRef} className="scroll-contain min-h-0 flex-1 space-y-3 overflow-y-auto p-4" aria-live="polite">
         {messages.length === 0 && <li className="py-10 text-center text-caption text-muted">No messages yet. Say hello.</li>}
         {messages.map((message) => {

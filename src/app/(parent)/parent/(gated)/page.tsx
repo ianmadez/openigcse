@@ -1,5 +1,9 @@
 import Link from "next/link";
-import { ArrowRight, ClipboardCheck, LifeBuoy, ShieldCheck, TriangleAlert } from "lucide-react";
+import { ArrowRight, Check, ClipboardCheck, LifeBuoy, ShieldCheck, TriangleAlert } from "lucide-react";
+import { AutoWeekButton } from "@/components/parent/AutoWeekButton";
+import { getCourses } from "@/lib/data/course";
+import { getTimetableSlots } from "@/lib/data/timetable";
+import { countRows } from "@/lib/data/household";
 
 import { NeedsSignIn } from "@/components/auth/NeedsSignIn";
 import { EvidenceQueue } from "@/components/parent/EvidenceQueue";
@@ -35,6 +39,13 @@ export default async function ParentOverviewPage() {
     );
   }
 
+  const [courses, slots, questionCount, triviaCount] = await Promise.all([
+    getCourses(state.learnerId, state.activeTermId),
+    state.activeTermId ? getTimetableSlots(state.activeTermId) : Promise.resolve([]),
+    countRows("question_templates", state.householdId),
+    countRows("trivia_modules", state.householdId),
+  ]);
+
   const [subjects, mistakes, assessments, devices, requests, focus, available, evidence] = await Promise.all([
     state.activeTermId ? getEnrolledCurriculum(state.learnerId, state.activeTermId) : Promise.resolve([]),
     getMistakes(state.learnerId),
@@ -52,8 +63,125 @@ export default async function ParentOverviewPage() {
   const nextAssessment = assessments.find((assessment) => assessment.scheduledFor) ?? null;
   const unpaired = available.filter((subject) => !subject.hasPrivateRoute);
 
+  // What still needs a parent, in the order a family meets it. Done items drop to a tick.
+  const steps = [
+    {
+      done: Boolean(state.activeTermId),
+      title: "Term dates",
+      detail: state.term ? `${state.term.name} is running.` : "Set the school year so the app knows which days are school days.",
+      href: "/parent/term-planner",
+      action: "Open the term planner",
+    },
+    {
+      done: courses.length > 0,
+      title: "Subjects",
+      detail: courses.length ? `${courses.length} subjects, each a course of lessons in syllabus order.` : "Choose the subjects being studied.",
+      href: "/parent/term-planner",
+      action: "Choose subjects",
+    },
+    {
+      done: slots.length > 0,
+      title: "The school week",
+      detail: slots.length
+        ? `${slots.filter((slot) => slot.slotType !== "break").length} lessons a week are timetabled. Each one gets the next lesson automatically.`
+        : "No timetable yet. The app can lay one out from the subjects in one press.",
+      href: "/parent/timetable",
+      action: "See the timetable",
+      auto: slots.length === 0 && courses.length > 0,
+    },
+    {
+      done: devices.length > 0,
+      title: "The study device",
+      detail: devices.length ? "Paired." : "Pair the device your child studies on, so they sign in without your password.",
+      href: "/parent/settings",
+      action: "Pair a device",
+    },
+    {
+      done: questionCount > 0,
+      title: "Quick checks (optional)",
+      detail: questionCount
+        ? `${questionCount} questions in the bank.`
+        : "Lessons work without them. To add some, let Claude or ChatGPT write them and import the file.",
+      href: "/parent/questions",
+      action: "Add questions",
+    },
+    {
+      done: triviaCount > 0,
+      title: "Trivia (optional)",
+      detail: triviaCount ? `${triviaCount} documentaries.` : "Paste a YouTube link and the details fill themselves in.",
+      href: "/parent/trivia",
+      action: "Add a documentary",
+    },
+  ];
+  const remaining = steps.filter((step) => !step.done);
+
   return (
     <>
+      {remaining.length > 0 && (
+        <div className="mb-4">
+          <Panel
+            title="Getting set up"
+            description="The app plans every lesson itself. These are the few things only you can decide."
+            action={<Status tone="info">{steps.length - remaining.length} of {steps.length} done</Status>}
+          >
+            <ul className="space-y-2">
+              {steps.map((step) => (
+                <li key={step.title} className="flex flex-wrap items-start gap-2.5 rounded-panel border border-subtle bg-sunken p-3">
+                  <span
+                    aria-hidden="true"
+                    className={
+                      step.done
+                        ? "mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-success-soft text-success-text"
+                        : "mt-0.5 size-5 shrink-0 rounded-full border-2 border-subtle"
+                    }
+                  >
+                    {step.done && <Check className="size-3" strokeWidth={3} />}
+                  </span>
+                  <span className="min-w-0 flex-1">
+                    <span className="block text-[0.875rem] font-medium text-primary">{step.title}</span>
+                    <span className="block text-caption text-muted">{step.detail}</span>
+                  </span>
+                  {!step.done &&
+                    ("auto" in step && step.auto ? (
+                      <AutoWeekButton />
+                    ) : (
+                      <Link href={step.href} className="btn-secondary pressable shrink-0">
+                        {step.action}
+                        <ArrowRight aria-hidden="true" className="size-3.5" strokeWidth={2} />
+                      </Link>
+                    ))}
+                </li>
+              ))}
+            </ul>
+          </Panel>
+        </div>
+      )}
+
+      {courses.length > 0 && (
+        <div className="mb-4">
+          <Panel title="Where each course is" description="Lessons follow the syllabus order. Pace compares the timetable with the exam date.">
+            <ul className="divide-y divide-subtle">
+              {courses.map(({ subject, course, pace }) => (
+                <li key={subject.enrollmentId} className="flex flex-wrap items-center gap-3 py-2.5 first:pt-0 last:pb-0">
+                  <span className="min-w-0 flex-1">
+                    <span className="block text-[0.875rem] font-medium text-primary">
+                      {subject.subjectName}{" "}
+                      <span className="font-normal text-muted tabular">
+                        · lesson {Math.min(course.done + 1, Math.max(course.total, 1))} of {course.total}
+                      </span>
+                    </span>
+                    <span className="block text-caption text-muted">{pace.message}</span>
+                  </span>
+                  <Status tone={pace.state === "behind" ? "danger" : pace.state === "tight" ? "warning" : pace.state === "unknown" ? "neutral" : "success"}>
+                    {pace.state === "on-track" ? "On track" : pace.state === "finished" ? "Covered" : pace.state === "unknown" ? "No pace yet" : pace.state === "tight" ? "Tight" : "Behind"}
+                  </Status>
+                </li>
+              ))}
+            </ul>
+          </Panel>
+        </div>
+      )}
+
       <PageHeading eyebrow={`${state.householdName} - ${state.term?.name ?? "no active term"}`} title="Parent overview">
         Everything here is a live read. An empty panel means nothing has happened yet, not that the data is missing.
       </PageHeading>

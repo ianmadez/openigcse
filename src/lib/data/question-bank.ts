@@ -1,3 +1,4 @@
+import { naturalCompare } from "@/lib/utils/natural";
 import { sittingState } from "@/lib/assessment/builder";
 import type { QuestionInput, QuestionKind, QuestionRow } from "@/lib/assessment/question";
 import { signedUrls } from "@/lib/data/files";
@@ -166,7 +167,7 @@ export type ObjectiveTree = Array<{
   subjectCode: string;
   subjectName: string;
   versionId: string;
-  topics: Array<{ code: string; name: string; objectives: Array<{ id: string; code: string; title: string }> }>;
+  topics: Array<{ code: string; name: string; objectives: Array<{ id: string; code: string; title: string; text: string }> }>;
 }>;
 
 /**
@@ -182,13 +183,14 @@ export function objectiveTree(
   }>,
 ): ObjectiveTree {
   return subjects.map((subject) => {
-    const topics = new Map<string, { code: string; name: string; objectives: Array<{ id: string; code: string; title: string }> }>();
+    const topics = new Map<string, { code: string; name: string; objectives: Array<{ id: string; code: string; title: string; text: string }> }>();
     for (const objective of subject.objectives) {
       const key = objective.topicCode || "-";
       const topic = topics.get(key) ?? { code: key, name: objective.topicName, objectives: [] };
       topic.objectives.push({
         id: objective.id,
         code: objective.code,
+        text: objective.text,
         title: objective.text.length > 90 ? `${objective.text.slice(0, 87)}...` : objective.text,
       });
       topics.set(key, topic);
@@ -197,7 +199,9 @@ export function objectiveTree(
       subjectCode: subject.subjectCode,
       subjectName: subject.subjectName,
       versionId: subject.versionId,
-      topics: [...topics.values()],
+      topics: [...topics.values()]
+        .sort((left, right) => naturalCompare(left.code, right.code))
+        .map((topic) => ({ ...topic, objectives: topic.objectives.sort((left, right) => naturalCompare(left.code, right.code)) })),
     };
   });
 }
@@ -226,4 +230,15 @@ export async function questionUsageStates(questionId: string, now: Date = new Da
       now,
     );
   });
+}
+
+/** Many questions in one insert, for the CSV import. Returns the new ids in input order. */
+export async function saveQuestions(rows: Array<QuestionRow & { created_by?: string | null }>) {
+  if (rows.length === 0) return { ok: true as const, ids: [] as string[] };
+  const supabase = await createServerClientInstance();
+  const { data, error } = await supabase.from("question_templates").insert(rows).select("id");
+  if (error) return { ok: false as const, error: error.message };
+  const ids = (data ?? []).map((row) => row.id as string);
+  if (ids.length !== rows.length) return { ok: false as const, error: "Some questions were not saved. Sign in as the guardian and try again." };
+  return { ok: true as const, ids };
 }

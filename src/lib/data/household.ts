@@ -208,3 +208,10 @@ export async function getProfileDisplayName(profileId: string | null): Promise<s
   const { data } = await supabase.from("profiles").select("display_name").eq("id", profileId).maybeSingle();
   return (data as { display_name?: string } | null)?.display_name ?? null;
 }
+
+/** How many of the household's own rows a table holds, for the parent's setup checklist. */
+export async function countRows(table: "question_templates" | "trivia_modules", householdId: string) {
+  const supabase = await createServerClientInstance();
+  const { count } = await supabase.from(table).select("id", { count: "exact", head: true }).eq("household_id", householdId);
+  return count ?? 0;
+}

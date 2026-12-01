@@ -9,6 +9,8 @@ import { createGateToken, PARENT_GATE_COOKIE, PARENT_GATE_TTL_MS } from "@/lib/a
 import { getAuthUser } from "@/lib/auth/session";
 import { resolveActiveHousehold } from "@/lib/data/household";
 import { createAdminClient } from "@/lib/supabase/admin";
+import { autoBuildWeek } from "@/lib/data/auto-timetable";
+import { shareMinutes } from "@/lib/planning/autoWeek";
 
 const MAX_FAILED_ATTEMPTS = 5;
 const LOCKOUT_MINUTES = 10;
@@ -379,7 +381,9 @@ export async function completeOnboardingAction(
         end_date: term.end,
         // Onboarding asks for one mid-term and one final week, which belong to
         // the first term. Later terms keep whatever the term planner set.
-        ...(term.sequence === 1 ? { midterm_exam_start: input.midtermWeek, final_exam_start: input.finalWeek } : {}),
+        ...(term.sequence === 1
+          ? { midterm_exam_start: input.midtermWeek || null, final_exam_start: input.finalWeek || null }
+          : {}),
         study_days: input.studyDays.split(",").filter(Boolean),
         daily_minutes_cap: input.dailyMinutesCap,
         status: term.sequence === 1 ? "active" : "upcoming",
@@ -411,7 +415,11 @@ export async function completeOnboardingAction(
           academic_term_id: termId,
           entry_route_id: routeId,
           is_elective: routeIndex === routeIds.length - 1 && Boolean(input.elective),
-          weekly_allocated_minutes: input.dailyMinutesCap * Math.max(1, input.studyDays.split(",").length),
+          // The week's study time is shared between the subjects, in whole 40-minute lessons.
+          weekly_allocated_minutes: shareMinutes(
+            input.dailyMinutesCap * Math.max(1, input.studyDays.split(",").filter(Boolean).length),
+            routeIds.length,
+          ),
           target_grade: "A",
           target_exam_series: series,
         })),

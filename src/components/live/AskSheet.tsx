@@ -1,5 +1,6 @@
 "use client";
 
+import { Select } from "@/components/ui/Select";
 import { ArrowLeft, Send, X } from "lucide-react";
 import { useEffect, useState, useTransition } from "react";
 
@@ -102,25 +103,25 @@ export function AskSheet({ onClose, initial }: { onClose: () => void; initial?: 
                   <>
                     <label className="grid gap-1 text-caption text-secondary">
                       Move this one earlier
-                      <select value={second} onChange={(event) => setSecond(event.target.value)} className="field">
+                      <Select value={second} onChange={(event) => setSecond(event.target.value)} className="field">
                         <option value="">Pick a period</option>
                         {periods.map((period) => (
                           <option key={period.id} value={period.id}>
                             {period.title}
                           </option>
                         ))}
-                      </select>
+                      </Select>
                     </label>
                     <label className="grid gap-1 text-caption text-secondary">
                       Swap it with
-                      <select value={first} onChange={(event) => setFirst(event.target.value)} className="field">
+                      <Select value={first} onChange={(event) => setFirst(event.target.value)} className="field">
                         <option value="">Pick a period</option>
                         {periods.filter((period) => period.id !== second).map((period) => (
                           <option key={period.id} value={period.id}>
                             {period.title}
                           </option>
                         ))}
-                      </select>
+                      </Select>
                     </label>
                   </>
                 )}

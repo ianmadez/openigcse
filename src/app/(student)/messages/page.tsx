@@ -25,8 +25,10 @@ export default async function MessagesPage() {
   return (
     <>
       <PageHeading eyebrow="Messages" title="Talk to home">
-        Text, a photo of your working, or a voice note. For a yes-or-no ask, use the Ask button instead so it gets a
-        one-tap answer.
+        <span className="hidden sm:inline">
+          Text, a photo of your working, or a voice note. For a yes-or-no ask, use the Ask button instead so it gets a
+          one-tap answer.
+        </span>
       </PageHeading>
       <MessageThread
         householdId={state.householdId}

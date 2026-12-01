@@ -6,7 +6,7 @@ import { getMistakes, type Mistake } from "@/lib/data/mistakes";
 import { getCheckpoints, type Checkpoint } from "@/lib/data/questions";
 import { getObjectiveMastery } from "@/lib/data/mastery";
 import { getRetention } from "@/lib/data/retention";
-import { demoMode, getSetupState } from "@/lib/data/session";
+import { getSetupState } from "@/lib/data/session";
 import type { TermSummary } from "@/lib/data/terms";
 import { getDayPlanItems, type DayPlanItem } from "@/lib/data/timetable";
 import { rankActivities, type ActivitySignal, type PlannedTask } from "@/lib/planning/nextBestActivity";
@@ -14,9 +14,7 @@ import { rankActivities, type ActivitySignal, type PlannedTask } from "@/lib/pla
 /**
  * Learner state, composed from the repositories.
  *
- * Every field comes from Postgres under the learner's own session. The demo
- * composition at the bottom is the only place that fabricates data, and it is
- * reachable only with DEMO_MODE=true, for screenshots.
+ * Every field comes from Postgres under the learner's own session.
  */
 
 export type { Assessment, Checkpoint, DayPlanItem, LearningEvent, Mistake };
@@ -50,7 +48,7 @@ export type LessonResource = {
 };
 
 export type Workspace = {
-  source: "database" | "demo";
+  source: "database";
   learner: Learner;
   term: StudyTerm | null;
   enrollments: Enrollment[];
@@ -116,8 +114,6 @@ function streakFrom(events: LearningEvent[], now: Date) {
  * comes from the session state so a page never has to guess which one is live.
  */
 export async function getLearnerWorkspace(learnerId: string | null, now: Date = new Date()): Promise<Workspace> {
-  if (demoMode()) return demoWorkspace(now);
-
   const state = await getSetupState();
   if (state.status !== "configured") return emptyWorkspace(now);
 
@@ -256,149 +252,3 @@ export async function getLearnerWorkspace(learnerId: string | null, now: Date = 
   };
 }
 
-/**
- * Screenshot-only composition. Nothing here is a real family: the values are
- * fixed so a design review does not depend on which rows happen to exist.
- */
-function demoWorkspace(now: Date): Workspace {
-  const signals: ActivitySignal[] = [
-    {
-      objectiveCode: "BI-0610-1.1.1",
-      subjectCode: "0610",
-      subjectName: "Biology",
-      topicName: "Characteristics of living organisms",
-      objectiveText: "Describe the characteristics of living organisms.",
-      commandWord: "Describe",
-      tier: "Both",
-      minutes: 20,
-      mastery: 0.3,
-      openMistakes: 1,
-      lastStudiedDaysAgo: 3,
-      daysUntilAssessment: 2,
-      assessmentTitle: "Biology weekly quiz",
-      hasLesson: true,
-      reviewOverdueDays: null,
-    },
-    {
-      objectiveCode: "PH-0625-1.1.1",
-      subjectCode: "0625",
-      subjectName: "Physics",
-      topicName: "Physical quantities",
-      objectiveText: "State the units of physical quantities.",
-      commandWord: "State",
-      tier: "Both",
-      minutes: 20,
-      mastery: 0.55,
-      openMistakes: 0,
-      lastStudiedDaysAgo: 9,
-      daysUntilAssessment: null,
-      assessmentTitle: null,
-      hasLesson: true,
-      reviewOverdueDays: null,
-    },
-    {
-      objectiveCode: "MA-0580-1.1.1",
-      subjectCode: "0580",
-      subjectName: "Mathematics",
-      topicName: "Number",
-      objectiveText: "Identify and use natural numbers, integers and rational numbers.",
-      commandWord: "Identify",
-      tier: "Core",
-      minutes: 25,
-      mastery: 0.2,
-      openMistakes: 2,
-      lastStudiedDaysAgo: null,
-      daysUntilAssessment: null,
-      assessmentTitle: null,
-      hasLesson: false,
-      reviewOverdueDays: null,
-    },
-  ];
-
-  const term: StudyTerm = {
-    id: "demo-term",
-    name: "Term 2",
-    status: "active",
-    sequence: 2,
-    startsOn: isoDate(-32, now),
-    endsOn: isoDate(48, now),
-    midtermWeekStart: isoDate(3, now),
-    finalWeekStart: isoDate(38, now),
-    dailyMinutesCap: 120,
-  };
-
-  return {
-    ...emptyWorkspace(now),
-    source: "demo",
-    learner: {
-      id: "demo-learner",
-      displayName: process.env.DEMO_STUDENT_NAME?.trim() || "Learner",
-      stage: process.env.DEMO_STAGE?.trim() || "Stage not set",
-      examSeries: process.env.DEMO_EXAM_SERIES?.trim() || "Series not set",
-      streakDays: 4,
-    },
-    term,
-    enrollments: [
-      { subjectCode: "0610", subjectName: "Biology", isElective: false, weeklyMinutes: 150 },
-      { subjectCode: "0625", subjectName: "Physics", isElective: true, weeklyMinutes: 90 },
-    ],
-    signals,
-    planned: rankActivities(signals, 3),
-    assessments: [
-      {
-        id: "demo-assessment",
-        kind: "weekly_quiz",
-        title: "Biology weekly quiz",
-        subjectCode: "0610",
-        component: null,
-        scheduledFor: isoDate(2, now),
-        daysUntil: 2,
-        durationMinutes: 25,
-        totalMarks: 20,
-        score: null,
-        status: "scheduled",
-      },
-    ],
-    mistakes: [
-      {
-        id: "demo-mistake",
-        objectiveCode: "BI-0610-1.1.1",
-        subjectCode: "0610",
-        errorTag: "ConceptGap",
-        note: "Named five characteristics and stopped; the mark scheme wanted seven.",
-        status: "open",
-        createdAt: isoDate(-3, now),
-        question: null,
-        correctionSubmitted: false,
-        correction: null,
-        questionSnapshot: "Describe the characteristics of living organisms.",
-        source: "marking",
-      },
-    ],
-    checkpoints: [
-      {
-        id: "demo-checkpoint",
-        objectiveCode: "BI-0610-1.1.1",
-        prompt: "Which of these is not a characteristic shared by all living organisms?",
-        options: [
-          { letter: "A", text: "Excretion" },
-          { letter: "B", text: "Photosynthesis" },
-          { letter: "C", text: "Respiration" },
-          { letter: "D", text: "Growth" },
-        ],
-      },
-    ],
-    resources: [
-      {
-        objectiveCode: "BI-0610-1.1.1",
-        title: "Characteristics of living things",
-        provider: "YouTube",
-        youtubeVideoId: "",
-        startSeconds: 0,
-        endSeconds: null,
-        url: null,
-      },
-    ],
-    curriculum: { subjects: 2, topics: 3, objectives: 3 },
-  };
-}

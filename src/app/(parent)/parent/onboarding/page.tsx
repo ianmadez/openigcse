@@ -121,7 +121,7 @@ export default async function OnboardingPage() {
           {bypass && state.status !== "configured" && (
             <div className="mb-5">
               <Callout tone="info" title="Onboarding is optional on this device">
-                ONBOARDING_BYPASS is on, so the app opens straight into the demo workspace. Finish this wizard whenever
+                ONBOARDING_BYPASS is on, so the app opens without a household. Finish this wizard whenever
                 you want the real household to replace it.
               </Callout>
             </div>
