@@ -28,23 +28,24 @@ Book sites:
 Shared Google Drive folders (books and study notes, compiled about six years ago, so editions may be out of date;
 check each against the syllabus edition in `curriculum-packages/`):
 
-| Subject | Code | Folder |
-| --- | --- | --- |
-| Mathematics | 0580 | https://drive.google.com/drive/u/0/mobile/folders/1ysk-4_Wd3z_ztr9YheLHPR10sbUJc1Hr?usp=sharing |
-| Physics | 0625 | https://drive.google.com/drive/u/0/mobile/folders/1CFAcY8cOymsDeFBSib6Azh7w9egJHV1R?usp=sharing |
-| Biology | 0610 | https://drive.google.com/drive/u/0/mobile/folders/1G4JOVCBKgzAkF6MZJrZAkKK5FVzt1KlB?usp=sharing |
-| Chemistry | 0620 | https://drive.google.com/drive/u/0/mobile/folders/1lX4izT-nOHF9tJSsjtVdUOz6EuxsmuWL?usp=sharing |
-| English First Language | 0500 | https://drive.google.com/drive/u/0/mobile/folders/1hTZ55oa0e08tlhUN7hov3CIwl8vvDqPd?usp=sharing |
-| English Second Language | 0510 | https://drive.google.com/drive/u/0/mobile/folders/1SNve0dM7WiiN0IS5MEg3sThhycLiknrW?usp=sharing |
-| English Literature | 0486 | https://drive.google.com/drive/u/0/mobile/folders/1XOE_KDcQBnsYX3kaF_vfEnSpnU1fKvvw?usp=sharing |
-| Business Studies | 0450 | https://drive.google.com/drive/u/0/mobile/folders/1VJJhq9y1tv4Fv7SP2hcPXTFP4GyhZca_?usp=sharing |
-| Economics | 0455 | https://drive.google.com/drive/u/0/mobile/folders/16fQZL2zIdFNWvubblkzQcHMjmSOQz68X?usp=sharing |
-| History | 0470 | https://drive.google.com/drive/u/0/mobile/folders/1lSkT_pr_TyQJW3NFCLj_94qAEh4a9pNp?usp=sharing |
-| Geography | 0460 | https://drive.google.com/drive/u/0/mobile/folders/1nyizX5Md5YKI85YOuTNHH1s1bsrlDryt?usp=sharing |
-| ICT | 0417 | https://drive.google.com/drive/u/2/mobile/folders/1_9_hPH_C2A7E8kTGIpobkrYD9mUUr9TC |
-| Accounting | 0452 | https://drive.google.com/drive/folders/15es-EEmZr3bOV4GTxE0J93qAGH8EHmhJ?usp=sharing |
+| Subject | Code | Folder | Drop files into |
+| --- | --- | --- | --- |
+| Mathematics | 0580 | https://drive.google.com/drive/u/0/mobile/folders/1ysk-4_Wd3z_ztr9YheLHPR10sbUJc1Hr?usp=sharing | `raw-library/0580/` |
+| Physics | 0625 | https://drive.google.com/drive/u/0/mobile/folders/1CFAcY8cOymsDeFBSib6Azh7w9egJHV1R?usp=sharing | `raw-library/0625/` |
+| Biology | 0610 | https://drive.google.com/drive/u/0/mobile/folders/1G4JOVCBKgzAkF6MZJrZAkKK5FVzt1KlB?usp=sharing | `raw-library/0610/` |
+| Chemistry | 0620 | https://drive.google.com/drive/u/0/mobile/folders/1lX4izT-nOHF9tJSsjtVdUOz6EuxsmuWL?usp=sharing | `raw-library/0620/` |
+| English First Language | 0500 | https://drive.google.com/drive/u/0/mobile/folders/1hTZ55oa0e08tlhUN7hov3CIwl8vvDqPd?usp=sharing | `raw-library/0500/` |
+| English Second Language | 0510 | https://drive.google.com/drive/u/0/mobile/folders/1SNve0dM7WiiN0IS5MEg3sThhycLiknrW?usp=sharing | `raw-library/0510/` |
+| English Literature | 0486 | https://drive.google.com/drive/u/0/mobile/folders/1XOE_KDcQBnsYX3kaF_vfEnSpnU1fKvvw?usp=sharing | `raw-library/0486/` |
+| Business Studies | 0450 | https://drive.google.com/drive/u/0/mobile/folders/1VJJhq9y1tv4Fv7SP2hcPXTFP4GyhZca_?usp=sharing | `raw-library/0450/` |
+| Economics | 0455 | https://drive.google.com/drive/u/0/mobile/folders/16fQZL2zIdFNWvubblkzQcHMjmSOQz68X?usp=sharing | `raw-library/0455/` |
+| History | 0470 | https://drive.google.com/drive/u/0/mobile/folders/1lSkT_pr_TyQJW3NFCLj_94qAEh4a9pNp?usp=sharing | `raw-library/0470/` |
+| Geography | 0460 | https://drive.google.com/drive/u/0/mobile/folders/1nyizX5Md5YKI85YOuTNHH1s1bsrlDryt?usp=sharing | `raw-library/0460/` |
+| ICT | 0417 | https://drive.google.com/drive/u/2/mobile/folders/1_9_hPH_C2A7E8kTGIpobkrYD9mUUr9TC | `raw-library/0417/` |
+| Accounting | 0452 | https://drive.google.com/drive/folders/15es-EEmZr3bOV4GTxE0J93qAGH8EHmhJ?usp=sharing | `raw-library/0452/` |
 
-Downloaded files go in `raw-library/<code>/` (add to `.gitignore`, like `raw-syllabuses/`) and are never committed.
+Downloaded files go in `raw-library/<code>/`. Keep the original filenames; Claude identifies each book from its contents. Files from the two book sites go in the folder for their subject code too. Then say "start Stage B".
+Downloaded files (add to `.gitignore`, like `raw-syllabuses/`) and are never committed.
 Openly licensed sources (OpenStax, LibreTexts, CK-12) can be added alongside, with their licence recorded.
 
 ## Handoff: collecting the books (another agent)
