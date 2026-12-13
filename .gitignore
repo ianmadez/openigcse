@@ -17,3 +17,6 @@ raw-syllabuses/*.pdf
 .env*
 !.env.example
 supabase/.branches/
+
+# Downloaded textbooks and notes (private, never committed)
+raw-library/

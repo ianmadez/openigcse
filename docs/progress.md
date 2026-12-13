@@ -93,6 +93,10 @@ runs before every build. The app installs from a manifest and service worker: `/
 held and replayed, and sign-out clears the saved plan. Not yet observed: the Phase 5 exit test on a real phone and a
 Lighthouse accessibility run. Summary: [phases/phase-7.md](phases/phase-7.md).
 
+**Period-start reminders (2026-12-13, extends Step 5.3).** A five-minute Supabase pg_cron job (secret and URL in Vault) calls (`/api/cron/period-reminders`,
+`CRON_SECRET`) pushes the learner "Biology starts in 5 min" before each non-break period, skipping holidays, sick days
+and quiet hours; `notifications.dedupe_key` keeps it to one push per period. Not yet observed on a real phone.
+
 ## What still looks finished but is not
 
 - **The live database is empty** (2026-11-28, Ian's ruling): the family sets up the household, terms and enrolment
