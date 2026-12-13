@@ -124,6 +124,17 @@ This step is done by another agent, not Claude. Scope, and nothing beyond it:
   - 0486 has one general literature text but no poetry/prose/drama anthology, and 0460 has physical geography but no
     human geography text. Both are thin for Stage A grounding.
 
+### Status (Claude, 2026-12-13)
+
+- The open-licence set above stays. More books per subject is better: Stage B ranks passages across every book in a
+  folder, and the main coursebook (`coursebook.pdf`) is shown first when present.
+- Ian is adding the Cambridge/Hodder editions by hand into the same folders, following "Which book to look for in
+  each folder". No renaming needed beyond `coursebook.pdf` / `workbook.pdf` for the main book, if he wants it first.
+- 0417, 0450, 0452, 0486 and 0510 are not in the learner's current subjects. They stay on disk as spare reading and
+  are only matched to lessons if those subjects are enrolled.
+- Next for Claude when Ian says "start Stage B": re-check files and extend `raw-library/manifest.json` with the new
+  books, de-duplicate by hash, build `pnpm library:ingest`, prove it on 0478, then run every enrolled subject.
+
 ## Stage A: teaching notes per lesson
 
 - Generated in Claude Code sessions, a unit or subject at a time, and written as JSON files under
