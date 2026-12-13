@@ -37,8 +37,8 @@ Syllabus objectives, component weights and durations are exactly the things this
 ### Provenance and copyright
 
 Every artefact records where it came from: URL or local filename, retrieval date, and the extraction method in
-`provenance`. Cambridge syllabus PDFs stay out of git (`raw-syllabuses/*.pdf` is ignored) and extracted objective text is
-their copyright — fine for this household, a question before publishing packages.
+`provenance`. Downloaded PDFs (`raw-syllabuses/`, `raw-library/`) stay out of git because the repo is public; the
+material itself is for private household use, at the owner's (Ian's) responsibility.
 
 ## Verifying a change
 

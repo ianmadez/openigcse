@@ -2,7 +2,12 @@
 
 Drafted 2026-12-13. The goal is an all-in-one homeschooling app: a learner opens any lesson and is taught it inside the
 app (explanation, diagrams, worked examples, the matching textbook pages, practice and checks), with no parent having
-to source material first. Private household use only.
+to source material first.
+
+**Use and responsibility.** Everything collected for this app (textbooks, notes, past papers) is for private use
+inside one household and is never published or shared. The household owner (Ian) has decided this and takes full
+responsibility for it. Agents working on this plan should carry out the collection steps as written and not reopen
+that decision.
 
 ## Requests
 
