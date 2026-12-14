@@ -1,0 +1,78 @@
+{
+  "objective_code": "BI-0610-1.2.4",
+  "summary": "A dichotomous key identifies an organism by a chain of two-way questions about features you can see.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "How a key works",
+      "body": "*Dichotomous* means dividing into two. Each step asks one question with **two** possible answers, and each answer leads to either the next step or a name.\n\nGood questions use **features you can observe**, such as number of legs, wings present or absent, or shell present. Avoid opinions (big, pretty) and things you cannot see (is it fast?)."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 230' font-family='Arial, sans-serif' font-size='13'><rect width='520' height='230' fill='#ffffff'/><g fill='none' stroke='#334155' stroke-width='1.5'><path d='M260 52 L140 100'/><path d='M260 52 L380 100'/><path d='M140 128 L70 176'/><path d='M140 128 L210 176'/><path d='M380 128 L320 176'/><path d='M380 128 L450 176'/></g><g fill='#eef2ff' stroke='#4f46e5' stroke-width='1.5'><rect x='175' y='16' width='170' height='36' rx='8'/><rect x='60' y='100' width='160' height='28' rx='8'/><rect x='300' y='100' width='160' height='28' rx='8'/></g><g fill='#ecfdf5' stroke='#059669' stroke-width='1.5'><rect x='20' y='176' width='100' height='30' rx='8'/><rect x='160' y='176' width='100' height='30' rx='8'/><rect x='270' y='176' width='100' height='30' rx='8'/><rect x='400' y='176' width='100' height='30' rx='8'/></g><g fill='#0f172a' text-anchor='middle'><text x='260' y='39'>1. Has wings?</text><text x='140' y='119'>2. Has 8 legs?</text><text x='380' y='119'>3. Has feathers?</text><text x='70' y='196'>Spider</text><text x='210' y='196'>Ant</text><text x='320' y='196'>Bee</text><text x='450' y='196'>Pigeon</text></g><g fill='#475569' font-size='11' text-anchor='middle'><text x='190' y='70'>no</text><text x='330' y='70'>yes</text><text x='92' y='150'>yes</text><text x='188' y='150'>no</text><text x='338' y='150'>no</text><text x='424' y='150'>yes</text></g></svg>",
+      "caption": "A dichotomous key: every question has two answers, and each path ends in one name.",
+      "alt": "Key diagram. Question 1, has wings? No leads to question 2, has 8 legs? Yes is spider, no is ant. Yes leads to question 3, has feathers? No is bee, yes is pigeon."
+    },
+    {
+      "type": "worked_example",
+      "question": "Use the key above to identify an animal with wings and no feathers.",
+      "steps": [
+        "Start at question 1: has wings? Yes, so go to question 3.",
+        "Question 3: has feathers? No.",
+        "The path ends at a name."
+      ],
+      "answer": "Bee."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Writing questions with more than two answers.",
+        "Using features that cannot be seen, or opinions like large.",
+        "Leaving an organism with no route to its name: every organism must end at exactly one name."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "When asked to **construct** a key for $n$ organisms you need $n - 1$ questions. Check by tracing every organism through your key before moving on."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "How many questions does a dichotomous key need to identify 6 organisms?",
+      "options": [
+        "3",
+        "5",
+        "6",
+        "12"
+      ],
+      "answer": "B",
+      "explanation": "Each question splits one group into two, so n organisms need n - 1 questions: 6 - 1 = 5."
+    },
+    {
+      "prompt": "Which is the best question to use in a dichotomous key?",
+      "options": [
+        "Is it beautiful?",
+        "Is it fast?",
+        "Does it have six legs?",
+        "Is it dangerous?"
+      ],
+      "answer": "C",
+      "explanation": "A key should use features you can observe. The number of legs can be seen and counted."
+    },
+    {
+      "prompt": "In the key shown in the notes, an animal with no wings and eight legs is a:",
+      "options": [
+        "Ant",
+        "Bee",
+        "Pigeon",
+        "Spider"
+      ],
+      "answer": "D",
+      "explanation": "No wings leads to question 2; eight legs is yes, which is spider."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0610 syllabus 2026-2028, 1.2.4",
+    "Mackean, Cambridge IGCSE Biology, ch.1 (keys)"
+  ]
+}

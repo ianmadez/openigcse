@@ -1,0 +1,59 @@
+{
+  "objective_code": "BI-0610-1.2.2",
+  "summary": "A species is defined by breeding: members can reproduce together and their offspring are fertile.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "What makes a species",
+      "body": "Organisms belong to the **same species** if they can reproduce together **and** produce **fertile offspring** (offspring that can themselves reproduce).\n\nLooking similar is not enough. Two dog breeds look very different but are one species, because they breed and their puppies are fertile."
+    },
+    {
+      "type": "worked_example",
+      "question": "A horse and a donkey mate and produce a mule. Mules are infertile. Are horses and donkeys the same species?",
+      "steps": [
+        "Check the first condition: can they reproduce together? Yes, a mule is produced.",
+        "Check the second condition: is the offspring fertile? No, mules are infertile.",
+        "Both conditions must be met for one species."
+      ],
+      "answer": "No. They are different species, because their offspring (the mule) is not fertile."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Leaving out **fertile**. Organisms that can reproduce together alone loses the mark.",
+        "Using appearance to decide the species."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "Write the definition in full: *a group of organisms that can reproduce to produce fertile offspring*. The word **fertile** is the mark."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Which statement defines a species?",
+      "options": [
+        "Organisms that look the same",
+        "A group of organisms that can reproduce to produce fertile offspring",
+        "Organisms that live in the same habitat",
+        "Organisms with the same number of legs"
+      ],
+      "answer": "B",
+      "explanation": "A species is a group of organisms that can reproduce to produce fertile offspring."
+    },
+    {
+      "prompt": "A lion and a tiger can produce a liger, which is usually infertile. What does this show?",
+      "options": [
+        "Lions and tigers are the same species",
+        "Lions and tigers are different species",
+        "Ligers are a new species",
+        "Species cannot be decided by breeding"
+      ],
+      "answer": "B",
+      "explanation": "The offspring is infertile, so the parents are different species."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0610 syllabus 2026-2028, 1.2.2"
+  ]
+}

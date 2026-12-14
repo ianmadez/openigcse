@@ -1,0 +1,92 @@
+{
+  "objective_code": "BI-0610-1.3.2",
+  "summary": "Vertebrates split into five classes by skin and breathing; arthropods split into four groups by legs, body sections and antennae.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Vertebrates: five classes",
+      "body": "- **Mammals:** fur or hair, external ears (pinnae), mammary glands; young usually born live.\n- **Birds:** feathers, beak, wings; lay hard-shelled eggs.\n- **Reptiles:** dry scaly skin; lay leathery-shelled eggs on land.\n- **Amphibians:** moist skin with no scales; lay jelly-coated eggs in water; larvae live in water.\n- **Fish:** wet scales, fins, gills."
+    },
+    {
+      "type": "explanation",
+      "heading": "Arthropods: four groups",
+      "body": "All arthropods have an exoskeleton, jointed legs and a segmented body.\n\n- **Insects:** 3 pairs of legs, 3 body parts, 1 pair of antennae, usually wings.\n- **Arachnids:** 4 pairs of legs, 2 body parts, no antennae.\n- **Crustaceans:** more than 4 pairs of jointed legs, 2 pairs of antennae.\n- **Myriapods:** many segments, each with legs; 1 pair of antennae."
+    },
+    {
+      "type": "chart",
+      "kind": "bar",
+      "title": "Pairs of legs in each arthropod group (typical)",
+      "xLabel": "Group",
+      "yLabel": "Pairs of legs",
+      "points": [
+        {
+          "x": "Insects",
+          "y": 3
+        },
+        {
+          "x": "Arachnids",
+          "y": 4
+        },
+        {
+          "x": "Crustaceans",
+          "y": 5
+        },
+        {
+          "x": "Myriapods",
+          "y": 20
+        }
+      ],
+      "caption": "Crustaceans have five or more pairs; myriapods often have many more than shown."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Calling a spider an insect. Spiders have 4 pairs of legs and 2 body parts: arachnids.",
+        "Saying all reptiles live in water. Reptiles have dry scaly skin and lay eggs on land."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "Classification marks come from **features**, not names. It is a mammal because it has fur and mammary glands scores; because it is a mammal does not."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "An animal has 4 pairs of legs, 2 body sections and no antennae. Which group is it in?",
+      "options": [
+        "Insects",
+        "Arachnids",
+        "Crustaceans",
+        "Myriapods"
+      ],
+      "answer": "B",
+      "explanation": "Four pairs of legs, two body parts and no antennae are the features of arachnids."
+    },
+    {
+      "prompt": "Which feature identifies a bird?",
+      "options": [
+        "Scales",
+        "Feathers",
+        "Moist skin",
+        "Mammary glands"
+      ],
+      "answer": "B",
+      "explanation": "Feathers are found only in birds."
+    },
+    {
+      "prompt": "Which vertebrate class has moist skin with no scales and lays eggs in water?",
+      "options": [
+        "Reptiles",
+        "Fish",
+        "Amphibians",
+        "Mammals"
+      ],
+      "answer": "C",
+      "explanation": "Amphibians have moist, scale-free skin and lay jelly-coated eggs in water."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0610 syllabus 2026-2028, 1.3.2",
+    "Mackean, Cambridge IGCSE Biology, ch.1"
+  ]
+}

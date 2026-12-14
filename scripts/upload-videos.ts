@@ -99,6 +99,26 @@ async function main() {
     done += 1;
   }
   console.log(`  uploaded ${done}`);
+
+  // Videos dropped or replaced in resources.json come out of the database too (with their activities).
+  const keep = new Set(rows.map((r) => `${ids.get(r.objective_code)}|${r.external_url}`));
+  const objectiveIds = [...ids.values()];
+  let removed = 0;
+  for (let i = 0; i < objectiveIds.length; i += 200) {
+    const { data: live } = await db
+      .from("resources")
+      .select("id, learning_objective_id, external_url")
+      .eq("resource_type", "YouTubeVideo")
+      .in("learning_objective_id", objectiveIds.slice(i, i + 200));
+    const stale = (live ?? []).filter((r) => !keep.has(`${r.learning_objective_id}|${r.external_url}`)).map((r) => r.id as string);
+    if (stale.length) {
+      await db.from("activities").delete().in("resource_id", stale);
+      const { error } = await db.from("resources").delete().in("id", stale);
+      if (error) throw new Error(error.message);
+      removed += stale.length;
+    }
+  }
+  if (removed) console.log(`  removed ${removed} replaced or dropped videos`);
 }
 
 main().catch((error) => {

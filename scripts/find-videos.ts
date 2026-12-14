@@ -12,26 +12,29 @@
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 
+// Exam-focused teaching channels only (entertainment and extension channels removed 2026-12-14).
 const TRUSTED: Record<string, string[]> = {
-  sciences: ["Cognito", "FuseSchool - Global Education", "Free Science Lessons", "Primrose Kitten", "Save My Exams",
+  sciences: ["Cognito", "FuseSchool - Global Education", "Freesciencelessons", "Primrose Kitten", "Save My Exams",
     "Khan Academy", "Science with Hazel", "Malmesbury Education", "MaChemGuy", "Physics Online", "Amoeba Sisters",
-    "Tyler DeWitt", "The Organic Chemistry Tutor", "IGCSE Study Guides", "Mr Exham Biology", "Ian Collings",
-    "Bozeman Science", "CrashCourse"],
-  maths: ["Corbettmaths", "Khan Academy", "The Organic Chemistry Tutor", "Save My Exams", "Maths Genie",
-    "HEGARTYMATHS", "Cognito", "ExamSolutions", "Mr Barton Maths", "1stClassMaths", "JustMaths", "Mathologer"],
-  cs: ["Craig'n'Dave", "Computer Science Lessons", "CS Academy", "Cognito", "Khan Academy", "Save My Exams",
-    "Ben Eater", "Computerphile", "CrashCourse", "Neso Academy", "Professor Brailsford", "Tom Scott"],
-  economics: ["EconplusDal", "tutor2u", "Khan Academy", "Jacob Clifford", "CrashCourse", "Marginal Revolution University",
-    "Economics Explained", "Save My Exams"],
+    "Tyler DeWitt", "IGCSE Study Buddy", "Mr Exham Biology", "Ian Collings", "Bozeman Science", "CrashCourse",
+    "The Organic Chemistry Tutor", "Allery Chemistry", "Snap Revise", "SnapRevise"],
+  maths: ["Corbettmaths", "Maths Genie", "ExamSolutions", "Khan Academy", "Save My Exams", "HEGARTYMATHS", "Cognito",
+    "1stClassMaths", "JustMaths", "Mr Barton Maths", "The Organic Chemistry Tutor", "IGCSE Study Buddy"],
+  cs: ["Craig'n'Dave", "Computer Science Lessons", "CS Academy", "Cognito", "Save My Exams", "Khan Academy",
+    "CrashCourse", "IGCSE Study Buddy", "Neso Academy"],
+  economics: ["EconplusDal", "tutor2u", "Khan Academy", "Jacob Clifford", "CrashCourse", "Save My Exams",
+    "IGCSE Study Buddy", "Marginal Revolution University"],
   geography: ["Time for Geography", "Mr Sinn", "Cognito", "Internet Geography", "Save My Exams", "Geography Hub",
-    "National Geographic", "BBC Teach", "CrashCourse"],
-  history: ["Simple History", "Mr Allsop History", "Save My Exams", "CrashCourse", "Kings and Generals",
-    "Imperial War Museums", "BBC Teach", "The Great War", "TIK", "Oversimplified"],
-  english: ["Mr Bruff", "Mr Salles Teaches English", "Save My Exams", "Ms Englishteacher", "Stacey Reay",
-    "First Rate Tutors", "Crash Course", "CrashCourse"],
-  spanish: ["Butterfly Spanish", "SpanishPod101", "Spanish with Paul", "Dreaming Spanish", "Señor Jordan",
-    "Why Not Spanish?", "Spanish Playground", "Save My Exams", "Profe de ELE"],
+    "BBC Teach", "IGCSE Study Buddy", "Geography Focus"],
+  history: ["Mr Allsop History", "Simple History", "Save My Exams", "CrashCourse", "BBC Teach", "Imperial War Museums",
+    "IGCSE Study Buddy", "History Teacher"],
+  english: ["Mr Bruff", "Mr Salles Teaches English", "Save My Exams", "First Rate Tutors", "Stacey Reay",
+    "IGCSE Study Buddy", "Ms Englishteacher"],
+  spanish: ["Butterfly Spanish", "SpanishPod101", "Spanish with Paul", "Why Not Spanish?", "Save My Exams",
+    "Señor Jordan", "Dreaming Spanish", "Spanish Playground"],
 };
+/** A video must have at least this many views: popular enough that learners have found it useful. */
+const MIN_VIEWS = 20_000;
 const GROUP: Record<string, keyof typeof TRUSTED> = {
   "0610": "sciences", "0620": "sciences", "0625": "sciences", "0580": "maths", "0478": "cs", "0455": "economics",
   "0460": "geography", "0470": "history", "0500": "english", "0530": "spanish",
@@ -45,7 +48,7 @@ const STOP = new Set(("a an and are as at be by can for from how in into is it i
   "between both each understand describe explain state define identify name outline suggest compare calculate " +
   "determine evaluate discuss analyse interpret give investigate demonstrate recall know show").split(" "));
 
-type Video = { id: string; title: string; channel: string; seconds: number };
+type Video = { id: string; title: string; channel: string; seconds: number; views: number };
 
 function arg(name: string) {
   return process.argv.find((a) => a.startsWith(`--${name}=`))?.slice(name.length + 3);
@@ -70,6 +73,7 @@ function collect(node: unknown, out: Video[]) {
       title: renderer.title?.runs?.map((r: { text: string }) => r.text).join("") ?? "",
       channel: renderer.ownerText?.runs?.[0]?.text ?? "",
       seconds: seconds(renderer.lengthText?.simpleText),
+      views: Number(String(renderer.viewCountText?.simpleText ?? "0").replace(/[^0-9]/g, "")) || 0,
     });
     return;
   }
@@ -110,6 +114,9 @@ async function main() {
   if (!code || !GROUP[code]) throw new Error("Pass --subject=<code> for one of the learner's subjects.");
   const limit = Number(arg("limit") ?? Infinity);
   const dryRun = process.argv.includes("--dry-run");
+  // --recheck: search every objective again; keep the current pick if it still qualifies, otherwise replace it, and
+  // drop picks from channels no longer trusted when nothing qualifies.
+  const recheck = process.argv.includes("--recheck");
   const trusted = TRUSTED[GROUP[code]!]!.map((c) => c.toLowerCase());
 
   const folder = readdirSync("curriculum-packages").find((name) => name.startsWith(`${code}-`));
@@ -125,7 +132,10 @@ async function main() {
 
   const resourcesPath = path.join(dir, "resources.json");
   const resources = JSON.parse(readFileSync(resourcesPath, "utf8")) as Array<Record<string, unknown>>;
-  const covered = new Set(resources.filter((r) => r.resource_type === "YouTubeVideo").map((r) => r.objective_code));
+  const current = new Map(resources.filter((r) => r.resource_type === "YouTubeVideo").map((r) => [r.objective_code as string, r]));
+  const covered = new Set(recheck ? [] : current.keys());
+  let replaced = 0;
+  let dropped = 0;
   const used = new Set(resources.map((r) => r.youtube_video_id));
 
   let found = 0;
@@ -138,12 +148,33 @@ async function main() {
     try {
       const results = await search(query);
       // Prefer a video not already used for another objective; fall back to a repeat only if nothing else fits.
-      const ok = results.filter((v) => trusted.includes(v.channel.toLowerCase()) && v.seconds <= 25 * 60);
+      const ok = results.filter(
+        (v) => trusted.includes(v.channel.toLowerCase()) && v.seconds <= 25 * 60 && v.views >= MIN_VIEWS,
+      );
+      const existing = current.get(objective.objective_code);
+      if (recheck && existing && ok.some((v) => v.id === existing.youtube_video_id)) {
+        console.log(`= ${objective.objective_code} keeps ${existing.provider}`);
+        await new Promise((r) => setTimeout(r, 1000));
+        continue;
+      }
       for (const video of [...ok.filter((v) => !used.has(v.id)), ...ok.filter((v) => used.has(v.id))]) {
         if (await embeddable(video.id)) { pick = video; break; }
       }
     } catch (error) {
       console.warn(`  ${objective.objective_code}: ${(error as Error).message}`);
+    }
+    const existing = current.get(objective.objective_code);
+    if (recheck && existing) {
+      const stillTrusted = trusted.includes(String(existing.provider ?? "").toLowerCase());
+      if (pick || !stillTrusted) {
+        resources.splice(resources.indexOf(existing), 1);
+        if (pick) replaced += 1;
+        else dropped += 1;
+      } else {
+        console.log(`= ${objective.objective_code} keeps ${existing.provider} (no better match found)`);
+        await new Promise((r) => setTimeout(r, 1000));
+        continue;
+      }
     }
     if (pick) {
       found += 1;
@@ -158,13 +189,13 @@ async function main() {
         start_timestamp_seconds: 0,
         end_timestamp_seconds: null,
         is_sandboxed: true,
-        citation_reference: `YouTube search "${query}" on ${new Date().toISOString().slice(0, 10)}; trusted channel ${pick.channel}`,
+        citation_reference: `YouTube search "${query}" on ${new Date().toISOString().slice(0, 10)}; trusted channel ${pick.channel}, ${pick.views.toLocaleString("en-GB")} views`,
       });
     }
     console.log(`${pick ? "+" : "-"} ${objective.objective_code} ${pick ? `${pick.channel}: ${pick.title.slice(0, 60)}` : "(no trusted video)"}`);
     await new Promise((r) => setTimeout(r, 1000));
   }
-  console.log(`${code}: ${found} videos for ${searched} objectives searched`);
+  console.log(`${code}: ${found} videos for ${searched} objectives searched${recheck ? `; ${replaced} replaced, ${dropped} dropped` : ""}`);
   if (!dryRun) writeFileSync(resourcesPath, `${JSON.stringify(resources, null, 2)}\n`);
 }
 

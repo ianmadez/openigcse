@@ -1,0 +1,105 @@
+{
+  "objective_code": "BI-0610-1.1.1",
+  "summary": "Every living thing does seven things. Remember them as MRS GREN, and learn the exact definition of each.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Seven signs of life",
+      "body": "Something is alive only if it carries out **all seven** life processes. A car moves and uses fuel, but it does not grow, reproduce or show sensitivity in the biological sense, so it is not alive.\n\nThe memory aid is **MRS GREN**: Movement, Respiration, Sensitivity, Growth, Reproduction, Excretion, Nutrition."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Movement",
+          "meaning": "An action by an organism or part of an organism causing a change of position or place."
+        },
+        {
+          "term": "Respiration",
+          "meaning": "The chemical reactions in cells that break down nutrient molecules and release energy for metabolism."
+        },
+        {
+          "term": "Sensitivity",
+          "meaning": "The ability to detect and respond to changes in the internal or external environment."
+        },
+        {
+          "term": "Growth",
+          "meaning": "A permanent increase in size and dry mass."
+        },
+        {
+          "term": "Reproduction",
+          "meaning": "The processes that make more of the same kind of organism."
+        },
+        {
+          "term": "Excretion",
+          "meaning": "The removal of the waste products of metabolism and substances in excess of requirements."
+        },
+        {
+          "term": "Nutrition",
+          "meaning": "The taking in of materials for energy, growth and development."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "A plant does not walk around. Explain why it still shows **movement**.",
+      "steps": [
+        "Recall the definition: movement is a change of position of the organism **or part of the organism**.",
+        "Find a part of the plant that changes position: leaves turn towards light and flowers open and close.",
+        "Link the example back to the definition."
+      ],
+      "answer": "Parts of the plant, such as leaves turning towards light, change position, which fits the definition of movement."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Saying respiration is breathing. Respiration is chemical reactions inside cells; breathing is only the movement of air.",
+        "Defining growth as getting bigger. The mark needs **permanent** increase in size **and dry mass**.",
+        "Mixing up excretion and egestion. Faeces are egested (never absorbed); excretion removes waste made by metabolism, such as carbon dioxide and urea."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "**Describe** questions on this topic usually want the definition almost word for word. Learn the seven definitions as written in the key terms; the mark scheme uses the same words."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Which of these is the correct definition of growth?",
+      "options": [
+        "Getting taller over time",
+        "A permanent increase in size and dry mass",
+        "An increase in the number of cells",
+        "Taking in food to make new tissue"
+      ],
+      "answer": "B",
+      "explanation": "Growth is a permanent increase in size and dry mass. Water gain alone is temporary, so dry mass is used."
+    },
+    {
+      "prompt": "Which process is excretion?",
+      "options": [
+        "Removing undigested food as faeces",
+        "A leaf turning towards light",
+        "Removing carbon dioxide made in respiration",
+        "Taking in oxygen through the lungs"
+      ],
+      "answer": "C",
+      "explanation": "Excretion removes waste products of metabolism, such as carbon dioxide from respiration. Faeces were never absorbed, so that is egestion."
+    },
+    {
+      "prompt": "Respiration is best described as:",
+      "options": [
+        "Breathing in and out",
+        "Chemical reactions in cells that break down nutrient molecules and release energy",
+        "Gas exchange in the lungs",
+        "Taking in materials for growth"
+      ],
+      "answer": "B",
+      "explanation": "Respiration is the chemical reactions in cells that release energy from nutrient molecules. Breathing is just ventilation."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0610 syllabus 2026-2028, 1.1.1",
+    "Mackean, Cambridge IGCSE Biology, ch.1"
+  ]
+}

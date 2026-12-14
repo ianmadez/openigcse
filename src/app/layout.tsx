@@ -14,6 +14,8 @@ const display = Lexend({
 // Body: Atkinson Hyperlegible Next (Braille Institute), letterforms that cannot be confused (I l 1, O 0).
 const body = Atkinson_Hyperlegible_Next({
   subsets: ["latin"],
+  // Next has no metric overrides for this family yet; without this it logs an error on every build.
+  adjustFontFallback: false,
   variable: "--font-body",
   display: "swap",
 });
