@@ -1,16 +1,18 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
-import { Bricolage_Grotesque, Inter } from "next/font/google";
+import { Atkinson_Hyperlegible_Next, Lexend } from "next/font/google";
 import "./globals.css";
 import { ServiceWorkerRegister } from "@/components/shell/ServiceWorkerRegister";
 
-const display = Bricolage_Grotesque({
+// Headings: Lexend, bold and geometric, designed for reading fluency.
+const display = Lexend({
   subsets: ["latin"],
   variable: "--font-display",
   display: "swap",
 });
 
-const body = Inter({
+// Body: Atkinson Hyperlegible Next (Braille Institute), letterforms that cannot be confused (I l 1, O 0).
+const body = Atkinson_Hyperlegible_Next({
   subsets: ["latin"],
   variable: "--font-body",
   display: "swap",
