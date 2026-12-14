@@ -23,6 +23,9 @@ export type ObjectivePassage = {
   excerpt: string;
   rank: number;
   status: PassageStatus;
+  /** Page images exist in the private `library` bucket at <household>/<sha16>/<page>.webp. */
+  hasPageImages: boolean;
+  bookSha256: string;
 };
 
 const STATUS_ORDER: Record<PassageStatus, number> = { pinned: 0, confirmed: 1, suggested: 2, hidden: 3 };
@@ -32,7 +35,7 @@ export async function getPassagesForObjective(objectiveId: string, kind?: Passag
   const supabase = await createServerClientInstance();
   const { data } = await supabase
     .from("objective_passages")
-    .select("id, objective_id, kind, book_title, book_category, is_main_book, page_start, page_end, heading, excerpt, rank, status")
+    .select("id, objective_id, kind, book_title, book_category, is_main_book, page_start, page_end, heading, excerpt, rank, status, has_page_images, book_sha256")
     .eq("objective_id", objectiveId)
     .order("rank", { ascending: true });
   const rows = kind ? (data ?? []).filter((row) => row.kind === kind) : (data ?? []);
@@ -50,6 +53,8 @@ export async function getPassagesForObjective(objectiveId: string, kind?: Passag
       excerpt: row.excerpt as string,
       rank: row.rank as number,
       status: row.status as PassageStatus,
+      hasPageImages: Boolean(row.has_page_images),
+      bookSha256: row.book_sha256 as string,
     }))
     .sort((a, b) => STATUS_ORDER[a.status] - STATUS_ORDER[b.status] || a.rank - b.rank);
 }
