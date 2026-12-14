@@ -43,20 +43,37 @@ Gaps: 0478 and 0530 have no IGCSE-specific material; no past-paper sets beyond 0
 0450, 0452 and 0486 are not his subjects and are only matched if enrolled. 11 ICT `.pptx` files are unconverted
 (LibreOffice not installed). Open-licence books are US college level: use for diagrams and extension, paraphrase.
 
-**Reminders (Stage D) built.** Push five minutes before each period via Supabase pg_cron ->
-`/api/cron/period-reminders`. Migrations are on live. Left: two `vault.create_secret` rows, `CRON_SECRET` in Vercel,
-redeploy, test on a phone.
+**Reminders (Stage D) live.** Push five minutes before each period. pg_cron ticks every five minutes inside Postgres
+but only calls `/api/cron/period-reminders` when a period is actually due (migration `20261214000001`, to apply).
 
-## Next session: Stage B, chunk the library into lessons
+## Stage B: library into lessons (in progress, 2026-12-14)
 
-1. `pnpm library:ingest --subject=<code>`: stream each PDF page by page with `pdfjs-dist`; text per page, downscaled
-   page images for figures; split into chunks by heading; skip `sample` files. Prove on 0478 first (smallest).
-2. Store: private household-scoped Storage bucket `library`; tables `library_chunks` and `objective_passages` with RLS
-   and repositories in `src/lib/data/`, in one migration.
-3. Match chunks to objectives with Postgres full-text search, `main` books ranked first, then confirm the best pages
-   per objective in a session here. Parent can pin or unpin passages.
-4. Lesson Learn step shows "Textbook: pages 112-114" with text and page images, and opens the book at that page.
-5. `papers/` and `guides/`: split into single questions linked to objectives for practice and timed papers.
+Built and run:
+
+- `python scripts/library-index.py [codes]` extracts every PDF page by page (PyMuPDF) into a local SQLite full-text
+  index, `raw-library/_index/library.db`: 105 books, 21,391 text pages. Re-runs skip books already indexed (by hash).
+- `python scripts/library-match.py <code>` ranks passages for every objective (BM25; main and IGCSE books boosted;
+  review, index and glossary pages down-weighted; neighbouring pages merged, max 4; at most 2 per book) and writes
+  `raw-library/_index/matches/<code>.json` with the full page text, status `suggested`. Done for all ten subjects:
+  1,563 objectives, every one with candidates.
+- `pnpm library:upload --subject=<code> [--dry-run]` upserts passages into `objective_passages` (migration
+  `20261214000002_library_passages.sql`, repository `src/lib/data/objective-passages.ts`). Never overwrites a
+  parent's pinned or hidden choice. Dry run against live: 0478 maps all 96 objectives, 288 passages.
+
+Why local: Supabase free tier (500 MB database, 1 GB storage) cannot hold 4.7 GB of PDFs or 21k pages, so only chosen
+passages are uploaded.
+
+Next, in order:
+
+1. **OCR the 18 scanned books (4,035 pages)**, including the main books for 0460, 0470 and 0500:
+   `winget install -e --id UB-Mannheim.TesseractOCR`, then `python scripts/library-index.py --ocr`, then re-run
+   `library-match.py` for the affected codes (0460 0470 0500 0580 0610 0620 0625).
+2. Apply migrations `20261214000001` (reminders only call the app when a period is due) and `20261214000002`
+   (`npx supabase db push --remote`).
+3. Confirm matches topic by topic in a session: read only each objective's top passages, mark `confirmed` or
+   `rejected` in the matches JSON, then upload. Biggest subjects first.
+4. Page images for confirmed passages only (render with PyMuPDF, downscale to WebP, private bucket `library`).
+5. `papers/` and `guides/` split into single questions linked to objectives.
 
 ## Size and how to keep it cheap
 
