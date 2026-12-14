@@ -71,10 +71,20 @@ Next, in order:
    so scanned books must show page images in the lesson, not raw text (step 4, scanned books first).
 2. Migrations through `20261214000003` are on live. CI (`.github/workflows/ci.yml`) runs `db push` on every push to
    `main`, so no manual push is needed.
-3. Confirm matches topic by topic in a session: read only each objective's top passages, mark `confirmed` or
-   `rejected` in the matches JSON, then upload. Biggest subjects first.
-4. Page images for confirmed passages only (render with PyMuPDF, downscale to WebP, private bucket `library`).
-5. `papers/` and `guides/` split into single questions linked to objectives.
+3. Done 2026-12-14: confirmation by rule (`scripts/library-confirm.py`: best passage per kind and any >= 50% of it
+   confirmed, < 30% or glossary/appendix/contents rejected, the rest suggested), spot-checked across subjects.
+   All ten subjects uploaded to live: 12,868 passages.
+4. Done 2026-12-14: page images for confirmed passages from scanned books and IGCSE textbooks (3,730 pages, 245 MB,
+   WebP 900 px) in the private `library` bucket; 3,795 passages flagged `has_page_images`.
+   (`scripts/library-pages.py`, `pnpm library:pages`.)
+5. Next: `papers/` and `guides/` split into single questions linked to objectives.
+
+**Lesson page built 2026-12-14:** `/learn/[objective code]` (Watch, Read, Try, Check, Up next) with a subject-coloured
+spine, textbook tabs (page images or text), book exercises under Try, checkpoints marked in Postgres, previous and next
+lessons. Linked from every lesson on the course page, the course's Next panel and Today's study block.
+
+**Videos:** `pnpm videos:find --subject=<code>` searches YouTube per objective (no API key), keeps trusted IGCSE
+channels, checks embedding, writes the package's `resources.json`; `pnpm videos:upload --subject=<code>` loads them.
 
 ## How several books per subject are reconciled
 
