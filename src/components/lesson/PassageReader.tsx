@@ -10,11 +10,6 @@ function pagesLabel(p: Pick<PassageView, "pageStart" | "pageEnd">) {
   return p.pageStart === p.pageEnd ? `p. ${p.pageStart}` : `pp. ${p.pageStart}–${p.pageEnd}`;
 }
 
-/** Strip the "[p12]" markers the matcher adds, keeping a blank line between pages. */
-function cleanText(text: string) {
-  return text.replace(/^\[p\d+\]\n/gm, "").trim();
-}
-
 /**
  * Textbook passages for one lesson part. One tab per passage (book and pages); page images when the passage has
  * them, otherwise the extracted text, collapsed to a readable height.
@@ -86,8 +81,25 @@ export function PassageReader({ passages, label }: { passages: PassageView[]; la
           </div>
         ) : (
           <div>
-            <div className={cn("relative", !expanded && "max-h-[28rem] overflow-hidden")}>
-              <p className="whitespace-pre-line text-body text-secondary">{cleanText(passage.excerpt)}</p>
+            <div className={cn("relative max-w-prose", !expanded && "max-h-[20rem] overflow-hidden")}>
+              <div className="space-y-3">
+                {passage.blocks.map((block, i) =>
+                  block.type === "heading" ? (
+                    <h4 key={i} className="pt-1 font-display text-[0.9375rem] font-semibold text-primary">
+                      {block.text}
+                    </h4>
+                  ) : block.type === "item" ? (
+                    <p key={i} className="relative pl-4 text-[0.9375rem] leading-relaxed text-secondary">
+                      <span aria-hidden="true" className="absolute left-0 top-[0.6em] size-1.5 rounded-full bg-accent" />
+                      {block.text}
+                    </p>
+                  ) : (
+                    <p key={i} className="text-[0.9375rem] leading-relaxed text-secondary">
+                      {block.text}
+                    </p>
+                  ),
+                )}
+              </div>
               {!expanded && (
                 <span aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-card to-transparent" />
               )}
@@ -98,7 +110,7 @@ export function PassageReader({ passages, label }: { passages: PassageView[]; la
               aria-expanded={expanded}
               className="mt-2 inline-flex items-center gap-1 text-caption font-medium text-accent-text focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-line"
             >
-              {expanded ? "Show less" : "Show all"}
+              {expanded ? "Show less" : "Read more"}
               <ChevronDown aria-hidden="true" className={cn("size-3.5 transition-transform", expanded && "rotate-180")} strokeWidth={2} />
             </button>
           </div>

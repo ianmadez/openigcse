@@ -104,6 +104,15 @@ every book in that subject is a candidate; they compete on relevance to that obj
   shows the top one open and the rest as "Also in your library" tabs. A parent can pin, hide or reorder; re-runs never
   overwrite those choices.
 
+## Done 2026-12-14
+
+- **Past papers as single questions:** `scripts/split-questions.py` + `pnpm questions:upload`; 555 maths questions
+  (paper reference, marks, image) linked to 182 lessons, under Try.
+- **Library for parents:** `/parent/library` lists every book per subject (bulk and uploads) with lesson counts;
+  `/parent/library/<book>` lists its passages by lesson with Pin and Hide. Upload from the app works as described
+  below. Extracted text is reflowed and cleaned of OCR noise on display (`src/lib/lesson/reflow.ts`).
+- **Video quality:** trusted exam channels only, at least 20,000 views; existing picks re-checked.
+
 ## Parent uploads from the app (dynamic, non-destructive)
 
 Dad or sister adds a book from `/parent/library` and it flows into lessons without touching anything already there:
@@ -159,7 +168,8 @@ textbook side panel and hint stepper share one visual system with the rest of th
 
 **Status 2026-12-14:** built. Schema `src/lib/lesson-notes/schema.ts`, table `lesson_notes`, `pnpm notes:import`
 (notes plus their check questions as checkpoints), lesson renderer with diagrams and charts, parent review at
-`/parent/notes` with per-unit bulk approve. 4 Biology notes written and live. About 1,750 to go: follow
+`/parent/notes` with per-unit bulk approve. 4 Biology notes written and live. Cadence: written **every two weeks for the lessons coming up next** (about 50 a time), approved the same way.
+About 1,750 to go: follow
 [docs/lesson-notes-writing.md](docs/lesson-notes-writing.md) (kick-off prompt, subagent prompt, quality bar).
 `python scripts/notes-todo.py` shows what is left.
 

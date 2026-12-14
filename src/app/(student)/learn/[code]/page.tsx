@@ -62,8 +62,6 @@ export default async function LessonRoute({ params }: { params: Promise<{ code: 
   if (!page) notFound();
 
   const { subject, unit, lesson, plan } = page;
-  const learnStep = plan.steps.find((step) => step.key === "learn");
-  const practiseStep = plan.steps.find((step) => step.key === "practise");
   const searchLink = `https://www.youtube.com/results?search_query=${encodeURIComponent(`IGCSE ${subject.subjectName} ${lesson.text}`.slice(0, 160))}`;
 
   return (
@@ -110,7 +108,7 @@ export default async function LessonRoute({ params }: { params: Promise<{ code: 
             <LessonPlanView plan={plan} className="mt-3" />
           </details>
 
-          <Part id="watch" step={1} title="Watch" lead="A short explanation first. Pause it and write down anything new.">
+          <Part id="watch" step={1} title="Watch" lead="Pause to jot down anything new.">
             {page.videos.length > 0 ? (
               <div className="space-y-4">
                 {page.videos.slice(0, 2).map((video) => (
@@ -138,7 +136,7 @@ export default async function LessonRoute({ params }: { params: Promise<{ code: 
             )}
           </Part>
 
-          <Part id="read" step={2} title="Read" lead={learnStep?.detail}>
+          <Part id="read" step={2} title="Read" lead="Notes first, then your textbook.">
             <div className="space-y-5">
               {page.note && <LessonNotes note={page.note} />}
               {page.read.length > 0 ? (
@@ -162,7 +160,7 @@ export default async function LessonRoute({ params }: { params: Promise<{ code: 
                   <NotebookPen aria-hidden="true" className="size-4 subject-ink" strokeWidth={2} />
                   On paper:
                 </span>{" "}
-                {practiseStep?.detail}
+                {page.task}
               </>
             }
           >
@@ -184,7 +182,7 @@ export default async function LessonRoute({ params }: { params: Promise<{ code: 
             </div>
           </Part>
 
-          <Part id="check" step={4} title="Check" lead="Answer without your notes. This is what moves the lesson toward secure.">
+          <Part id="check" step={4} title="Check" lead="No notes. This is what counts toward mastery.">
             {page.checkpoints.length > 0 ? (
               <LessonCheckpoints checkpoints={page.checkpoints} kind="recall" />
             ) : (
@@ -225,7 +223,7 @@ export default async function LessonRoute({ params }: { params: Promise<{ code: 
             </div>
             <p className="mt-3 inline-flex items-center gap-1.5 text-caption text-muted">
               <PlayCircle aria-hidden="true" className="size-3.5" strokeWidth={2} />
-              Today still plans your periods; this page is where any lesson can be studied in full.
+              Today plans your periods; any lesson can be opened here.
             </p>
           </Part>
         </div>

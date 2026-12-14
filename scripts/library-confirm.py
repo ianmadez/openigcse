@@ -31,7 +31,9 @@ def main():
                         tally[p["status"]] += 1
                         continue
                     ratio = p["score"] / best
-                    glossary = kind == "read" and re.search(r"key terms|glossary|appendix|accessibility|checklist|contents", (p.get("heading") or "").lower())
+                    head = (p.get("heading") or "").lower()
+                    opening = (p.get("text") or "")[:300].lower()
+                    glossary = (kind == "read" and re.search(r"key terms|glossary|appendix|accessibility|checklist|contents", head))                         or re.search(r"key terms|key equations|glossary|index", opening)
                     if glossary or ratio < 0.3:
                         p["status"] = "rejected"
                     elif i == 0 or ratio >= 0.5:

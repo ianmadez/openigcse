@@ -96,7 +96,19 @@ export const getEnrollments = cache(async (learnerId: string, termId: string): P
     });
   }
 
-  return resolved.sort((a, b) => a.subjectCode.localeCompare(b.subjectCode));
+  // One subject is one course. If a subject was enrolled on two routes (Core and Extended), keep Extended, which
+  // covers all the Core content, and count both allocations, so no screen lists the subject twice.
+  const bySubject = new Map<string, EnrolledSubject>();
+  for (const row of resolved) {
+    const seen = bySubject.get(row.subjectCode);
+    if (!seen) {
+      bySubject.set(row.subjectCode, row);
+      continue;
+    }
+    const keep = row.tier === "Extended" && seen.tier !== "Extended" ? row : seen;
+    bySubject.set(row.subjectCode, { ...keep, weeklyMinutes: seen.weeklyMinutes + row.weeklyMinutes });
+  }
+  return [...bySubject.values()].sort((a, b) => a.subjectCode.localeCompare(b.subjectCode));
 });
 
 export type RouteOption = {
@@ -172,6 +184,15 @@ export type EnrollmentInput = {
  */
 export async function replaceEnrollments(learnerId: string, termId: string, rows: EnrollmentInput[]) {
   const supabase = await createServerClientInstance();
+
+  // Refuse two routes of the same syllabus (Core and Extended) in one term: the learner sits one.
+  if (rows.length > 1) {
+    const { data: routes } = await supabase.from("entry_routes").select("id, syllabus_version_id").in("id", rows.map((r) => r.routeId));
+    const versions = (routes ?? []).map((r) => r.syllabus_version_id as string);
+    if (new Set(versions).size !== versions.length) {
+      return { ok: false as const, error: "A subject is chosen twice (for example Core and Extended). Pick one route per subject." };
+    }
+  }
 
   if (rows.length > 0) {
     const { data, error } = await supabase

@@ -4,7 +4,14 @@ How a Claude Code session writes teaching notes for every lesson, cheaply and re
 `lesson-notes/<subject code>/<objective code>.json`, validated by `src/lib/lesson-notes/schema.ts`, imported with
 `pnpm notes:import`, shown to the learner as Draft until a parent approves them at `/parent/notes`.
 
-## Kick-off prompt (paste into a new session)
+## Cadence
+
+Every two weeks, write notes for the lessons the learner reaches next (about 50), not the whole syllabus at once:
+
+> Read TEACHING-PLAN.md and docs/lesson-notes-writing.md. Write lesson notes for the next 50 lessons on the
+> learner's timetable, then import them.
+
+## Kick-off prompt for a full run (paste into a new session)
 
 > Read TEACHING-PLAN.md and docs/lesson-notes-writing.md. Write lesson notes for every lesson in all subjects,
 > following this procedure, subject by subject in the order given. Use subagents in parallel, one brief each. Import

@@ -69,6 +69,7 @@ const parentNav: NavItem[] = [
   { label: "Assessments", href: "/parent/assessments", icon: ClipboardList },
   { label: "Questions", href: "/parent/questions", icon: FileQuestion },
   { label: "Lesson notes", href: "/parent/notes", icon: NotebookText },
+  { label: "Library", href: "/parent/library", icon: BookOpen },
   { label: "Term planner", href: "/parent/term-planner", icon: MapPin },
   { label: "Curriculum", href: "/parent/curriculum", icon: LibraryBig },
   { label: "Focus", href: "/parent/focus", icon: ShieldCheck },

@@ -120,6 +120,26 @@ async function main() {
     if (error) throw new Error(error.message);
   }
   console.log("  uploaded");
+
+  // Passages now rejected come out of the database, unless a parent pinned them.
+  let removed = 0;
+  for (const objective of matches.objectives) {
+    const objectiveId = ids.get(objective.objective_code);
+    if (!objectiveId) continue;
+    for (const p of objective.passages.filter((x) => x.status === "rejected")) {
+      const { count } = await db
+        .from("objective_passages")
+        .delete({ count: "exact" })
+        .eq("household_id", householdId)
+        .eq("objective_id", objectiveId)
+        .eq("kind", p.kind ?? "read")
+        .eq("book_sha256", p.sha256)
+        .eq("page_start", p.page_start)
+        .neq("status", "pinned");
+      removed += count ?? 0;
+    }
+  }
+  if (removed) console.log(`  removed ${removed} rejected passages`);
 }
 
 main().catch((error) => {

@@ -5,7 +5,8 @@ import { getCommandMeanings, getCourses } from "@/lib/data/course";
 import { getPassagesForObjective, type ObjectivePassage } from "@/lib/data/objective-passages";
 import type { SubjectCurriculum, SubjectResource } from "@/lib/data/curriculum";
 import type { CourseLesson, CourseUnit } from "@/lib/planning/course";
-import { lessonPlan, type LessonPlan } from "@/lib/planning/lesson";
+import { lessonPlan, taskFor, type LessonPlan } from "@/lib/planning/lesson";
+import { reflow, type TextBlock } from "@/lib/lesson/reflow";
 import { createServerClientInstance } from "@/lib/supabase/server";
 
 /**
@@ -16,6 +17,8 @@ import { createServerClientInstance } from "@/lib/supabase/server";
 export type PassageView = ObjectivePassage & {
   /** Signed URLs for each page image, in page order; empty when the passage shows as text. */
   images: Array<{ page: number; url: string }>;
+  /** The extracted text, reflowed and cleaned of OCR noise, for passages shown as text. */
+  blocks: TextBlock[];
 };
 
 export type LessonPage = {
@@ -27,6 +30,8 @@ export type LessonPage = {
   next: Pick<CourseLesson, "objectiveCode" | "text" | "number"> | null;
   commandMeaning: string | null;
   plan: LessonPlan;
+  /** What to do on paper for this command word, without repeating the syllabus text. */
+  task: string;
   videos: SubjectResource[];
   read: PassageView[];
   practice: PassageView[];
@@ -56,8 +61,14 @@ async function withImages(passages: ObjectivePassage[], householdId: string): Pr
           return { page, url: urls.get(`${householdId}/${p.bookSha256.slice(0, 16)}/${page}.webp`) ?? "" };
         }).filter((image) => image.url)
       : [];
-    return { ...p, images };
-  });
+    return { ...p, images, blocks: images.length ? [] : reflow(p.excerpt) };
+  })
+    // A parent's pin leads; then page images, which read best; otherwise keep the ranking.
+    .sort(
+      (a, b) =>
+        Number(b.status === "pinned") - Number(a.status === "pinned") ||
+        Number(b.images.length > 0) - Number(a.images.length > 0),
+    );
 }
 
 export async function getLessonPage(input: {
@@ -113,6 +124,7 @@ export async function getLessonPage(input: {
       next: pick(next),
       commandMeaning,
       plan,
+      task: taskFor(lesson.commandWord),
       videos,
       read,
       practice,
