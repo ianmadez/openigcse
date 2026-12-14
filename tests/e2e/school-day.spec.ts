@@ -1,6 +1,6 @@
 import { expect, test, type Browser, type Locator, type Page } from "@playwright/test";
 
-import { addCheckpoint, addDraftQuiz, createHousehold, deleteHousehold, todaysObjective, type E2EState } from "./household";
+import { addCheckpoint, addDraftQuiz, createHousehold, deleteHousehold, objectiveCode, todaysObjective, type E2EState } from "./household";
 
 /**
  * Phase 8 exit gate: sign in, timetable, lesson, checkpoint, break request, quiz, marking, review.
@@ -72,12 +72,15 @@ test("a full school day", async ({ browser }) => {
   await periods.getByRole("button", { name: "Start", exact: true }).click();
   await expect(periods.getByRole("button", { name: "Finish", exact: true })).toBeVisible();
 
-  // ---- checkpoint: a wrong answer, which goes to the mistake notebook
+  // ---- checkpoint on the lesson's own page: a wrong answer, which goes to the mistake notebook.
+  // (Today's "Study next" list is ranked from all activities, so it need not lead with this period's lesson.)
+  await learner.goto(`/learn/${encodeURIComponent(await objectiveCode(objective))}#check`, { waitUntil: "networkidle" });
   const options = learner.getByRole("radiogroup", { name: "Answer options" });
   await options.getByRole("radio").filter({ hasText: "Surplus" }).click();
   await learner.getByRole("button", { name: "Check answer" }).click();
   await learner.getByRole("button", { name: "Add to my notebook" }).click();
   await expect(learner.getByRole("button", { name: "Add to my notebook" })).toBeHidden({ timeout: 30_000 });
+  await learner.goto("/today", { waitUntil: "networkidle" });
 
   // ---- break request, answered by the parent
   const sheet = learner.getByRole("dialog");

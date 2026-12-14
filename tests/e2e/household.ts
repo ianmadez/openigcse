@@ -153,3 +153,14 @@ export async function todaysObjective(state: E2EState) {
   if (error || !data) throw new Error(`No planned lesson: ${error?.message}`);
   return data.learning_objective_id as string;
 }
+
+/** The objective code for an id, for opening its lesson page at /learn/<code>. */
+export async function objectiveCode(objectiveId: string) {
+  const { data, error } = await stagingAdmin()
+    .from("learning_objectives")
+    .select("objective_code")
+    .eq("id", objectiveId)
+    .single();
+  if (error || !data) throw new Error(`No objective ${objectiveId}: ${error?.message}`);
+  return data.objective_code as string;
+}
