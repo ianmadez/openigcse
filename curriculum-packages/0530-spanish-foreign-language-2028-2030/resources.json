@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "objective_code": "SP-0530-1.1.3",
+    "title": "How do you feel? Talking about emotions in Spanish",
+    "resource_type": "YouTubeVideo",
+    "provider": "Butterfly Spanish",
+    "external_url": "https://www.youtube.com/watch?v=_ePLrIJk_Ow",
+    "youtube_video_id": "_ePLrIJk_Ow",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE spanish descriptions events opinions emotions hopes ambitions simple texts\" on 2026-12-14; trusted channel Butterfly Spanish"
+  },
+  {
+    "objective_code": "SP-0530-3.1.1",
+    "title": "Spanish Introductions and Greetings | Easy Spanish Conversations | Spanish Playground",
+    "resource_type": "YouTubeVideo",
+    "provider": "Spanish Playground",
+    "external_url": "https://www.youtube.com/watch?v=Dji9oiC8c3k",
+    "youtube_video_id": "Dji9oiC8c3k",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE spanish Participate short social exchanges greet people make respond\" on 2026-12-14; trusted channel Spanish Playground"
+  }
+]
