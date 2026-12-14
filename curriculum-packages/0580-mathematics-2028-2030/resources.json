@@ -3034,5 +3034,17 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE maths Draw histograms Histograms\" on 2026-12-14; trusted channel Maths Genie"
+  },
+  {
+    "objective_code": "MA-0580-C1.2.1",
+    "title": "Venn diagrams - Notation and Symbols used : ExamSolutions Maths Revision",
+    "resource_type": "YouTubeVideo",
+    "provider": "ExamSolutions",
+    "external_url": "https://www.youtube.com/watch?v=i90-2GwWoVE",
+    "youtube_video_id": "i90-2GwWoVE",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE maths set language notation Venn diagrams sets\" on 2026-12-14; trusted channel ExamSolutions, 95,546 views"
   }
 ]

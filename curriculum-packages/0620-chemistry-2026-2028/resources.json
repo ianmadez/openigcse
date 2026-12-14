@@ -60,18 +60,6 @@
     "citation_reference": "YouTube search \"IGCSE chemistry diffusion terms kinetic particle theory\" on 2026-12-14; trusted channel FuseSchool - Global Education"
   },
   {
-    "objective_code": "CH-0620-1.2.2",
-    "title": "GCSE Chemistry - Elements, Isotopes & Relative Atomic Mass (2027/28 exams)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=-FBk8cNvJds",
-    "youtube_video_id": "-FBk8cNvJds",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE chemistry effect relative molecular mass rate diffusion gases\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
     "objective_code": "CH-0620-2.1.1",
     "title": "GCSE Chemistry - Compounds, Molecules & Mixtures (2027/28 exams)",
     "resource_type": "YouTubeVideo",
@@ -154,18 +142,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE chemistry isotopes atoms same element have same number protons\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
-    "objective_code": "CH-0620-2.3.3",
-    "title": "Isotopes - GCSE/IGCSE Chemistry Explained in 5 Minutes (Exam Prep Tips)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=IkeaF9PgPzQ",
-    "youtube_video_id": "IkeaF9PgPzQ",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE chemistry isotopes same element have same chemical properties because\" on 2026-12-14; trusted channel Save My Exams"
   },
   {
     "objective_code": "CH-0620-2.3.2",
@@ -346,18 +322,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE chemistry giant covalent structure silicon oxide SiO\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
-    "objective_code": "CH-0620-2.6.1",
-    "title": "Diamond and Graphite GCSE / IGCSE Chemistry - Structure and Properties Explained",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=pqOXhiE5sPk",
-    "youtube_video_id": "pqOXhiE5sPk",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE chemistry giant covalent structures graphite diamond\" on 2026-12-14; trusted channel Save My Exams"
   },
   {
     "objective_code": "CH-0620-2.6.2",
@@ -610,18 +574,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE chemistry experimental data titration moles solute concentration volume solution\" on 2026-12-14; trusted channel FuseSchool - Global Education"
-  },
-  {
-    "objective_code": "CH-0620-3.3.7",
-    "title": "Empirical Formulae: GCSE Chemistry (Edexcel)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=FFQubtuZj3s",
-    "youtube_video_id": "FFQubtuZj3s",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE chemistry empirical formulae molecular formulae given appropriate data\" on 2026-12-14; trusted channel Save My Exams"
   },
   {
     "objective_code": "CH-0620-4.1.8",
@@ -2794,5 +2746,89 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE chemistry flame test cations lithium sodium potassium calcium barium\" on 2026-12-14; trusted channel Save My Exams"
+  },
+  {
+    "objective_code": "CH-0620-1.1.3",
+    "title": "1. States of Matter (Cambridge IGCSE Chemistry 0620 for 2026, 2027 & 2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=Wia1om7kwP4",
+    "youtube_video_id": "Wia1om7kwP4",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE chemistry changes terms melting boiling evaporating freezing condensing\" on 2026-12-14; trusted channel IGCSE Study Buddy, 575,830 views"
+  },
+  {
+    "objective_code": "CH-0620-1.1.4",
+    "title": "GCSE Physics - Pressure & Volume | pV = Constant Equation (2027/28 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=NxD7L4B7fRE",
+    "youtube_video_id": "NxD7L4B7fRE",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE chemistry effects temperature pressure volume gas\" on 2026-12-14; trusted channel Cognito, 32,438 views"
+  },
+  {
+    "objective_code": "CH-0620-1.2.2",
+    "title": "Diffusion of Gases | Properties of Matter | Chemistry | FuseSchool",
+    "resource_type": "YouTubeVideo",
+    "provider": "FuseSchool - Global Education",
+    "external_url": "https://www.youtube.com/watch?v=KRLNDTmBFZY",
+    "youtube_video_id": "KRLNDTmBFZY",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE chemistry effect relative molecular mass rate diffusion gases\" on 2026-12-14; trusted channel FuseSchool - Global Education, 399,137 views"
+  },
+  {
+    "objective_code": "CH-0620-2.2.1",
+    "title": "Atomic Structure for IGCSE/GCSE Chemistry - Explained in 3 Minutes!",
+    "resource_type": "YouTubeVideo",
+    "provider": "Save My Exams",
+    "external_url": "https://www.youtube.com/watch?v=aqzp78mwVQU",
+    "youtube_video_id": "aqzp78mwVQU",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE chemistry structure atom central nucleus containing neutrons protons surrounded\" on 2026-12-14; trusted channel Save My Exams, 21,956 views"
+  },
+  {
+    "objective_code": "CH-0620-2.3.3",
+    "title": "What are Isotopes? | Properties of Matter | Chemistry | FuseSchool",
+    "resource_type": "YouTubeVideo",
+    "provider": "FuseSchool - Global Education",
+    "external_url": "https://www.youtube.com/watch?v=xjY5p-1CDr8",
+    "youtube_video_id": "xjY5p-1CDr8",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE chemistry isotopes same element have same chemical properties because\" on 2026-12-14; trusted channel FuseSchool - Global Education, 864,813 views"
+  },
+  {
+    "objective_code": "CH-0620-2.6.1",
+    "title": "GCSE Chemistry Revision \"Diamond and Silicon Dioxide\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=gUNkLFf2WXU",
+    "youtube_video_id": "gUNkLFf2WXU",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE chemistry giant covalent structures graphite diamond\" on 2026-12-14; trusted channel Freesciencelessons, 137,260 views"
+  },
+  {
+    "objective_code": "CH-0620-3.3.7",
+    "title": "GCSE Chemistry Revision (Edexcel) \"Empirical Formula\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=u2V8b7M_caA",
+    "youtube_video_id": "u2V8b7M_caA",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE chemistry empirical formulae molecular formulae given appropriate data\" on 2026-12-14; trusted channel Freesciencelessons, 56,902 views"
   }
 ]

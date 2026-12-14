@@ -37,18 +37,6 @@
   },
   {
     "objective_code": "CS-0478-1.1.2",
-    "title": "Why hexadecimal is used as a method of data representation",
-    "resource_type": "YouTubeVideo",
-    "provider": "Craig'n'Dave",
-    "external_url": "https://www.youtube.com/watch?v=XjCVkWhwnnA",
-    "youtube_video_id": "XjCVkWhwnnA",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "Craig'n'Dave, Cambridge IGCSE (0478-0984) 1.1"
-  },
-  {
-    "objective_code": "CS-0478-1.1.2",
     "title": "Data Representation - The Whole Story",
     "resource_type": "CSFieldGuideReading",
     "provider": "CS Field Guide (University of Canterbury)",
@@ -121,18 +109,6 @@
   },
   {
     "objective_code": "CS-0478-1.3.4",
-    "title": "Lossy and lossless compression",
-    "resource_type": "YouTubeVideo",
-    "provider": "Craig'n'Dave",
-    "external_url": "https://www.youtube.com/watch?v=KJljOO48_vs",
-    "youtube_video_id": "KJljOO48_vs",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "Craig'n'Dave, Cambridge IGCSE (0478-0984) 1.3"
-  },
-  {
-    "objective_code": "CS-0478-1.3.4",
     "title": "Coding - Compression",
     "resource_type": "CSFieldGuideReading",
     "provider": "CS Field Guide (University of Canterbury)",
@@ -150,18 +126,6 @@
     "provider": "Craig'n'Dave",
     "external_url": "https://www.youtube.com/watch?v=rpOfxVgNsa0",
     "youtube_video_id": "rpOfxVgNsa0",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "Craig'n'Dave, Cambridge IGCSE (0478-0984) 2.1"
-  },
-  {
-    "objective_code": "CS-0478-2.1.1",
-    "title": "Packet switching",
-    "resource_type": "YouTubeVideo",
-    "provider": "Craig'n'Dave",
-    "external_url": "https://www.youtube.com/watch?v=PVbuTBS4Sqc",
-    "youtube_video_id": "PVbuTBS4Sqc",
     "start_timestamp_seconds": 0,
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
@@ -252,18 +216,6 @@
     "citation_reference": "CS Field Guide, Data Representation, 'The Whole Story'"
   },
   {
-    "objective_code": "CS-0478-1.1.3",
-    "title": "5. CAMBRIDGE IGCSE (0478-0984) 1.1 Why hexadecimal is used as a method of data representation",
-    "resource_type": "YouTubeVideo",
-    "provider": "Craig'n'Dave",
-    "external_url": "https://www.youtube.com/watch?v=XjCVkWhwnnA",
-    "youtube_video_id": "XjCVkWhwnnA",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE computer science hexadecimal beneficial method data representation\" on 2026-12-14; trusted channel Craig'n'Dave"
-  },
-  {
     "objective_code": "CS-0478-1.1.4",
     "title": "16. OCR GCSE (J277) 1.2 Adding two 8 bit binary integers",
     "resource_type": "YouTubeVideo",
@@ -312,18 +264,6 @@
     "citation_reference": "YouTube search \"IGCSE computer science computer represents image effects resolution colour depth\" on 2026-12-14; trusted channel Craig'n'Dave"
   },
   {
-    "objective_code": "CS-0478-1.3.1",
-    "title": "12. CAMBRIDGE IGCSE (0478-0984) 1.3 Units of data storage",
-    "resource_type": "YouTubeVideo",
-    "provider": "Craig'n'Dave",
-    "external_url": "https://www.youtube.com/watch?v=2PRhtyT0SiU",
-    "youtube_video_id": "2PRhtyT0SiU",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE computer science data storage measured\" on 2026-12-14; trusted channel Craig'n'Dave"
-  },
-  {
     "objective_code": "CS-0478-1.3.2",
     "title": "13. CAMBRIDGE IGCSE (0478-0984) 1.3 Calculating the size of an image and sound file",
     "resource_type": "YouTubeVideo",
@@ -348,18 +288,6 @@
     "citation_reference": "YouTube search \"IGCSE computer science purpose need data compression\" on 2026-12-14; trusted channel CrashCourse"
   },
   {
-    "objective_code": "CS-0478-2.1.2",
-    "title": "Data Transmission Explained: IGCSE Computer Science (CIE 0478)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=vladwhe6kfc",
-    "youtube_video_id": "vladwhe6kfc",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE computer science data transmitted one device another methods data transmission\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
     "objective_code": "CS-0478-2.1.3",
     "title": "19. CAMBRIDGE IGCSE (0478-0984) 2.1 Universal Serial Bus (USB)",
     "resource_type": "YouTubeVideo",
@@ -382,18 +310,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE computer science need check errors after data transmission these errors\" on 2026-12-14; trusted channel Craig'n'Dave"
-  },
-  {
-    "objective_code": "CS-0478-2.2.2",
-    "title": "20. CAMBRIDGE IGCSE (0478-0984) 2.2 The need for error checking",
-    "resource_type": "YouTubeVideo",
-    "provider": "Craig'n'Dave",
-    "external_url": "https://www.youtube.com/watch?v=ckvEN_JyiKE",
-    "youtube_video_id": "ckvEN_JyiKE",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE computer science processes involved following error detection methods detecting errors\" on 2026-12-14; trusted channel Craig'n'Dave"
   },
   {
     "objective_code": "CS-0478-2.2.3",
@@ -540,54 +456,6 @@
     "citation_reference": "YouTube search \"IGCSE computer science meant secondary storage\" on 2026-12-14; trusted channel Craig'n'Dave"
   },
   {
-    "objective_code": "CS-0478-3.3.4",
-    "title": "39. CAMBRIDGE IGCSE (0478-0984) 3.3 Virtual memory",
-    "resource_type": "YouTubeVideo",
-    "provider": "Craig'n'Dave",
-    "external_url": "https://www.youtube.com/watch?v=QQ8H5bdVh3I",
-    "youtube_video_id": "QQ8H5bdVh3I",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE computer science meant virtual memory created necessary\" on 2026-12-14; trusted channel Craig'n'Dave"
-  },
-  {
-    "objective_code": "CS-0478-3.3.5",
-    "title": "40. CAMBRIDGE IGCSE (0478-0984) 3.3 Cloud storage",
-    "resource_type": "YouTubeVideo",
-    "provider": "Craig'n'Dave",
-    "external_url": "https://www.youtube.com/watch?v=q4j8zE5LTGw",
-    "youtube_video_id": "q4j8zE5LTGw",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE computer science meant cloud storage\" on 2026-12-14; trusted channel Craig'n'Dave"
-  },
-  {
-    "objective_code": "CS-0478-3.3.6",
-    "title": "11. AQA GCSE (8525) SLR2 - 3.4 Cloud storage",
-    "resource_type": "YouTubeVideo",
-    "provider": "Craig'n'Dave",
-    "external_url": "https://www.youtube.com/watch?v=b1tXebPtMGg",
-    "youtube_video_id": "b1tXebPtMGg",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE computer science advantages disadvantages storing data cloud comparison storing locally\" on 2026-12-14; trusted channel Craig'n'Dave"
-  },
-  {
-    "objective_code": "CS-0478-3.4.1",
-    "title": "Computer Networks: Crash Course Computer Science #28",
-    "resource_type": "YouTubeVideo",
-    "provider": "CrashCourse",
-    "external_url": "https://www.youtube.com/watch?v=3QhU9jd03a0",
-    "youtube_video_id": "3QhU9jd03a0",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE computer science computer needs network interface card access network\" on 2026-12-14; trusted channel CrashCourse"
-  },
-  {
     "objective_code": "CS-0478-4.1.1",
     "title": "45. CAMBRIDGE IGCSE (0478-0984) 4.1 System software and application software",
     "resource_type": "YouTubeVideo",
@@ -600,30 +468,6 @@
     "citation_reference": "YouTube search \"IGCSE computer science difference system software application software provide examples\" on 2026-12-14; trusted channel Craig'n'Dave"
   },
   {
-    "objective_code": "CS-0478-4.1.2",
-    "title": "47. CAMBRIDGE IGCSE (0478-0984) 4.1 Operating systems - Part 1",
-    "resource_type": "YouTubeVideo",
-    "provider": "Craig'n'Dave",
-    "external_url": "https://www.youtube.com/watch?v=4HyZd3X3d5c",
-    "youtube_video_id": "4HyZd3X3d5c",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE computer science role basic functions operating system\" on 2026-12-14; trusted channel Craig'n'Dave"
-  },
-  {
-    "objective_code": "CS-0478-4.1.3",
-    "title": "49. CAMBRIDGE IGCSE (0478-0984) 4.1 Relationship between hardware, firmware and operating systems",
-    "resource_type": "YouTubeVideo",
-    "provider": "Craig'n'Dave",
-    "external_url": "https://www.youtube.com/watch?v=W2mwbb9_7D8",
-    "youtube_video_id": "W2mwbb9_7D8",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE computer science hardware firmware operating system required run applications software\" on 2026-12-14; trusted channel Craig'n'Dave"
-  },
-  {
     "objective_code": "CS-0478-4.1.4",
     "title": "50. CAMBRIDGE IGCSE (0478-0984) 4.1 Interrupts",
     "resource_type": "YouTubeVideo",
@@ -634,18 +478,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE computer science role operation interrupts\" on 2026-12-14; trusted channel Craig'n'Dave"
-  },
-  {
-    "objective_code": "CS-0478-4.2.1",
-    "title": "51. CAMBRIDGE IGCSE (0478-0984) 4.2 High-level and low-level languages",
-    "resource_type": "YouTubeVideo",
-    "provider": "Craig'n'Dave",
-    "external_url": "https://www.youtube.com/watch?v=O8-XzWy2JtA",
-    "youtube_video_id": "O8-XzWy2JtA",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE computer science meant high-level language low-level language advantages disadvantages\" on 2026-12-14; trusted channel Craig'n'Dave"
   },
   {
     "objective_code": "CS-0478-4.2.3",
@@ -672,18 +504,6 @@
     "citation_reference": "YouTube search \"IGCSE computer science advantages disadvantages compiler interpreter\" on 2026-12-14; trusted channel Craig'n'Dave"
   },
   {
-    "objective_code": "CS-0478-4.2.5",
-    "title": "54. CAMBRIDGE IGCSE (0478-0984) 4.2 Integrated development environments (IDEs)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Craig'n'Dave",
-    "external_url": "https://www.youtube.com/watch?v=kea1M_DUV1o",
-    "youtube_video_id": "kea1M_DUV1o",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE computer science role IDE writing program code common functions IDEs\" on 2026-12-14; trusted channel Craig'n'Dave"
-  },
-  {
     "objective_code": "CS-0478-5.1.1",
     "title": "55. CAMBRIDGE IGCSE (0478-0984) 5.1 Difference between the internet and the world wide web",
     "resource_type": "YouTubeVideo",
@@ -694,54 +514,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE computer science difference internet world wide web\" on 2026-12-14; trusted channel Craig'n'Dave"
-  },
-  {
-    "objective_code": "CS-0478-5.1.2",
-    "title": "56. CAMBRIDGE IGCSE (0478-0984) 5.1 Uniform resource locator (URL)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Craig'n'Dave",
-    "external_url": "https://www.youtube.com/watch?v=xR0AkZiP1x4",
-    "youtube_video_id": "xR0AkZiP1x4",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE computer science meant uniform resource locator\" on 2026-12-14; trusted channel Craig'n'Dave"
-  },
-  {
-    "objective_code": "CS-0478-5.1.3",
-    "title": "57. CAMBRIDGE IGCSE (0478-0984) 5.1 HTTP and HTTPS",
-    "resource_type": "YouTubeVideo",
-    "provider": "Craig'n'Dave",
-    "external_url": "https://www.youtube.com/watch?v=uj06meqOpqo",
-    "youtube_video_id": "uj06meqOpqo",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE computer science purpose operation hypertext transfer protocol hypertext transfer protocol\" on 2026-12-14; trusted channel Craig'n'Dave"
-  },
-  {
-    "objective_code": "CS-0478-5.1.4",
-    "title": "58. CAMBRIDGE IGCSE (0478-0984) 5.1 Web browsers",
-    "resource_type": "YouTubeVideo",
-    "provider": "Craig'n'Dave",
-    "external_url": "https://www.youtube.com/watch?v=EeLEyx9WDac",
-    "youtube_video_id": "EeLEyx9WDac",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE computer science purpose functions web browser\" on 2026-12-14; trusted channel Craig'n'Dave"
-  },
-  {
-    "objective_code": "CS-0478-5.1.5",
-    "title": "59. CAMBRIDGE IGCSE (0478-0984) 5.1 How web pages are located",
-    "resource_type": "YouTubeVideo",
-    "provider": "Craig'n'Dave",
-    "external_url": "https://www.youtube.com/watch?v=AFBdc6SA854",
-    "youtube_video_id": "AFBdc6SA854",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE computer science web pages located retrieved displayed device user enters\" on 2026-12-14; trusted channel Craig'n'Dave"
   },
   {
     "objective_code": "CS-0478-5.1.6",
@@ -816,18 +588,6 @@
     "citation_reference": "YouTube search \"IGCSE computer science advantages disadvantages automated system given scenario\" on 2026-12-14; trusted channel Craig'n'Dave"
   },
   {
-    "objective_code": "CS-0478-6.2.1",
-    "title": "69. CAMBRIDGE IGCSE (0478-0984) 6.2 Robots and robotics",
-    "resource_type": "YouTubeVideo",
-    "provider": "Craig'n'Dave",
-    "external_url": "https://www.youtube.com/watch?v=DModfuQRA3w",
-    "youtube_video_id": "DModfuQRA3w",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE computer science meant robotics Robotics\" on 2026-12-14; trusted channel Craig'n'Dave"
-  },
-  {
     "objective_code": "CS-0478-6.2.2",
     "title": "Robots: Crash Course Computer Science #37",
     "resource_type": "YouTubeVideo",
@@ -840,54 +600,6 @@
     "citation_reference": "YouTube search \"IGCSE computer science characteristics robot Robotics\" on 2026-12-14; trusted channel CrashCourse"
   },
   {
-    "objective_code": "CS-0478-6.2.3",
-    "title": "70. CAMBRIDGE IGCSE (0478-0984) 6.2 Roles that robots can perform",
-    "resource_type": "YouTubeVideo",
-    "provider": "Craig'n'Dave",
-    "external_url": "https://www.youtube.com/watch?v=U70nr2bRxAE",
-    "youtube_video_id": "U70nr2bRxAE",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE computer science roles robots perform advantages disadvantages\" on 2026-12-14; trusted channel Craig'n'Dave"
-  },
-  {
-    "objective_code": "CS-0478-6.3.1",
-    "title": "71. CAMBRIDGE IGCSE (0478-0984) 6.3 Artificial intelligence (AI)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Craig'n'Dave",
-    "external_url": "https://www.youtube.com/watch?v=rE00609d-f4",
-    "youtube_video_id": "rE00609d-f4",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE computer science meant artificial intelligence\" on 2026-12-14; trusted channel Craig'n'Dave"
-  },
-  {
-    "objective_code": "CS-0478-6.3.2",
-    "title": "85. CAMBRIDGE IGCSE (0478-0984) 7 Suitable test data",
-    "resource_type": "YouTubeVideo",
-    "provider": "Craig'n'Dave",
-    "external_url": "https://www.youtube.com/watch?v=UUSH4K5dBEg",
-    "youtube_video_id": "UUSH4K5dBEg",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE computer science main characteristics collection data rules data ability reason\" on 2026-12-14; trusted channel Craig'n'Dave"
-  },
-  {
-    "objective_code": "CS-0478-6.3.3",
-    "title": "92. CAMBRIDGE IGCSE (0478-0984) 8.1 The use of the three basic programming constructs",
-    "resource_type": "YouTubeVideo",
-    "provider": "Craig'n'Dave",
-    "external_url": "https://www.youtube.com/watch?v=QgffZbGnBvg",
-    "youtube_video_id": "QgffZbGnBvg",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE computer science basic operation components systems simulate intelligent behaviour Algorithms\" on 2026-12-14; trusted channel Craig'n'Dave"
-  },
-  {
     "objective_code": "CS-0478-7.1",
     "title": "73. CAMBRIDGE IGCSE (0478-0984) 7 Software development life cycle",
     "resource_type": "YouTubeVideo",
@@ -898,30 +610,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE computer science program development life cycle limited analysis design coding\" on 2026-12-14; trusted channel Craig'n'Dave"
-  },
-  {
-    "objective_code": "CS-0478-7.2",
-    "title": "74. CAMBRIDGE IGCSE (0478-0984) 7 Computer sub-systems",
-    "resource_type": "YouTubeVideo",
-    "provider": "Craig'n'Dave",
-    "external_url": "https://www.youtube.com/watch?v=j51R215dNs0",
-    "youtube_video_id": "j51R215dNs0",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE computer science every computer system made sub-systems made further sub-systems\" on 2026-12-14; trusted channel Craig'n'Dave"
-  },
-  {
-    "objective_code": "CS-0478-7.3",
-    "title": "79. CAMBRIDGE IGCSE (0478-0984) 7 What is an algorithm",
-    "resource_type": "YouTubeVideo",
-    "provider": "Craig'n'Dave",
-    "external_url": "https://www.youtube.com/watch?v=qiMpOYKlruc",
-    "youtube_video_id": "qiMpOYKlruc",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE computer science purpose given algorithm\" on 2026-12-14; trusted channel Craig'n'Dave"
   },
   {
     "objective_code": "CS-0478-7.4",
@@ -972,30 +660,6 @@
     "citation_reference": "YouTube search \"IGCSE computer science Complete trace table document dry-run algorithm\" on 2026-12-14; trusted channel Craig'n'Dave"
   },
   {
-    "objective_code": "CS-0478-7.8",
-    "title": "87. CAMBRIDGE IGCSE (0478-0984) 7 Identifying errors and suggesting fixes",
-    "resource_type": "YouTubeVideo",
-    "provider": "Craig'n'Dave",
-    "external_url": "https://www.youtube.com/watch?v=F_BiYH9b8OQ",
-    "youtube_video_id": "F_BiYH9b8OQ",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE computer science errors given algorithms ways correcting these errors\" on 2026-12-14; trusted channel Craig'n'Dave"
-  },
-  {
-    "objective_code": "CS-0478-7.9",
-    "title": "Algorithm Design & Problem-Solving: CIE IGCSE Computer Science",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=_BW_ftc3o6w",
-    "youtube_video_id": "_BW_ftc3o6w",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE computer science Write amend algorithms given problems scenarios pseudocode program\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
     "objective_code": "CS-0478-8.1.1",
     "title": "89. CAMBRIDGE IGCSE (0478-0984) 8.1 Variables and constants",
     "resource_type": "YouTubeVideo",
@@ -1042,18 +706,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE computer science concept sequence concept selection concept iteration concepts totalling\" on 2026-12-14; trusted channel Craig'n'Dave"
-  },
-  {
-    "objective_code": "CS-0478-8.1.5",
-    "title": "97. CAMBRIDGE IGCSE (0478-0984) 8.1 Using nested statements",
-    "resource_type": "YouTubeVideo",
-    "provider": "Craig'n'Dave",
-    "external_url": "https://www.youtube.com/watch?v=eZqFsqVw4yw",
-    "youtube_video_id": "eZqFsqVw4yw",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE computer science nested statements Programming concepts\" on 2026-12-14; trusted channel Craig'n'Dave"
   },
   {
     "objective_code": "CS-0478-8.1.6",
@@ -1104,18 +756,6 @@
     "citation_reference": "YouTube search \"IGCSE computer science Declare one-dimensional two-dimensional arrays\" on 2026-12-14; trusted channel Craig'n'Dave"
   },
   {
-    "objective_code": "CS-0478-8.2.2",
-    "title": "103. CAMBRIDGE IGCSE (0478-0984) 8.2 Arrays and iteration",
-    "resource_type": "YouTubeVideo",
-    "provider": "Craig'n'Dave",
-    "external_url": "https://www.youtube.com/watch?v=tgVn5iPuje0",
-    "youtube_video_id": "tgVn5iPuje0",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE computer science arrays Arrays\" on 2026-12-14; trusted channel Craig'n'Dave"
-  },
-  {
     "objective_code": "CS-0478-8.2.3",
     "title": "103. CAMBRIDGE IGCSE (0478-0984) 8.2 Arrays and iteration",
     "resource_type": "YouTubeVideo",
@@ -1126,18 +766,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE computer science Write values read values array iteration\" on 2026-12-14; trusted channel Craig'n'Dave"
-  },
-  {
-    "objective_code": "CS-0478-8.3.1",
-    "title": "104. CAMBRIDGE IGCSE (0478-0984) 8.3 The use of basic file handling operations",
-    "resource_type": "YouTubeVideo",
-    "provider": "Craig'n'Dave",
-    "external_url": "https://www.youtube.com/watch?v=wHgQdK78j-U",
-    "youtube_video_id": "wHgQdK78j-U",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE computer science purpose storing data file program\" on 2026-12-14; trusted channel Craig'n'Dave"
   },
   {
     "objective_code": "CS-0478-8.3.2",
@@ -1162,18 +790,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE computer science single-table database given data storage requirements\" on 2026-12-14; trusted channel Craig'n'Dave"
-  },
-  {
-    "objective_code": "CS-0478-9.2",
-    "title": "85. CAMBRIDGE IGCSE (0478-0984) 7 Suitable test data",
-    "resource_type": "YouTubeVideo",
-    "provider": "Craig'n'Dave",
-    "external_url": "https://www.youtube.com/watch?v=UUSH4K5dBEg",
-    "youtube_video_id": "UUSH4K5dBEg",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE computer science suitable basic data types\" on 2026-12-14; trusted channel Craig'n'Dave"
   },
   {
     "objective_code": "CS-0478-9.3",
@@ -1234,5 +850,413 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE computer science logic gates create given logic circuits problem statement\" on 2026-12-14; trusted channel Craig'n'Dave"
+  },
+  {
+    "objective_code": "CS-0478-1.1.2",
+    "title": "Hexadecimal Number System",
+    "resource_type": "YouTubeVideo",
+    "provider": "Neso Academy",
+    "external_url": "https://www.youtube.com/watch?v=WGN4NWICTpQ",
+    "youtube_video_id": "WGN4NWICTpQ",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science denary binary hexadecimal number systems Convert positive denary\" on 2026-12-14; trusted channel Neso Academy, 233,764 views"
+  },
+  {
+    "objective_code": "CS-0478-1.1.3",
+    "title": "1. CAMBRIDGE IGCSE (0478-0984) 1.1 How and why computers use binary to represent all forms of data",
+    "resource_type": "YouTubeVideo",
+    "provider": "Craig'n'Dave",
+    "external_url": "https://www.youtube.com/watch?v=4ZfqXkptPus",
+    "youtube_video_id": "4ZfqXkptPus",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science hexadecimal beneficial method data representation\" on 2026-12-14; trusted channel Craig'n'Dave, 85,381 views"
+  },
+  {
+    "objective_code": "CS-0478-1.3.1",
+    "title": "12. OCR GCSE (J277) 1.2 Units of data storage",
+    "resource_type": "YouTubeVideo",
+    "provider": "Craig'n'Dave",
+    "external_url": "https://www.youtube.com/watch?v=jBXWZbHPLWI",
+    "youtube_video_id": "jBXWZbHPLWI",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science data storage measured\" on 2026-12-14; trusted channel Craig'n'Dave, 95,292 views"
+  },
+  {
+    "objective_code": "CS-0478-1.3.4",
+    "title": "Compression: Crash Course Computer Science #21",
+    "resource_type": "YouTubeVideo",
+    "provider": "CrashCourse",
+    "external_url": "https://www.youtube.com/watch?v=OtDxDvCpPL4",
+    "youtube_video_id": "OtDxDvCpPL4",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science files compressed lossy lossless compression methods\" on 2026-12-14; trusted channel CrashCourse, 608,660 views"
+  },
+  {
+    "objective_code": "CS-0478-2.1.1",
+    "title": "18. CAMBRIDGE IGCSE (0478-0984) 2.1 Data transmission methods",
+    "resource_type": "YouTubeVideo",
+    "provider": "Craig'n'Dave",
+    "external_url": "https://www.youtube.com/watch?v=0cIWq4MZmxw",
+    "youtube_video_id": "0cIWq4MZmxw",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science data broken down packets transmitted structure packet process\" on 2026-12-14; trusted channel Craig'n'Dave, 46,131 views"
+  },
+  {
+    "objective_code": "CS-0478-2.1.2",
+    "title": "18. CAMBRIDGE IGCSE (0478-0984) 2.1 Data transmission methods",
+    "resource_type": "YouTubeVideo",
+    "provider": "Craig'n'Dave",
+    "external_url": "https://www.youtube.com/watch?v=0cIWq4MZmxw",
+    "youtube_video_id": "0cIWq4MZmxw",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science data transmitted one device another methods data transmission\" on 2026-12-14; trusted channel Craig'n'Dave, 46,131 views"
+  },
+  {
+    "objective_code": "CS-0478-2.2.2",
+    "title": "21. CAMBRIDGE IGCSE (0478-0984) 2.2 Error detection methods",
+    "resource_type": "YouTubeVideo",
+    "provider": "Craig'n'Dave",
+    "external_url": "https://www.youtube.com/watch?v=TEICs3IaKF4",
+    "youtube_video_id": "TEICs3IaKF4",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science processes involved following error detection methods detecting errors\" on 2026-12-14; trusted channel Craig'n'Dave, 42,912 views"
+  },
+  {
+    "objective_code": "CS-0478-3.3.4",
+    "title": "8. OCR GCSE (J277) 1.2 Virtual memory",
+    "resource_type": "YouTubeVideo",
+    "provider": "Craig'n'Dave",
+    "external_url": "https://www.youtube.com/watch?v=M31SS70Od08",
+    "youtube_video_id": "M31SS70Od08",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science meant virtual memory created necessary\" on 2026-12-14; trusted channel Craig'n'Dave, 111,915 views"
+  },
+  {
+    "objective_code": "CS-0478-3.3.5",
+    "title": "38. CAMBRIDGE IGCSE (0478-0984) 3.3 Common types of secondary storage",
+    "resource_type": "YouTubeVideo",
+    "provider": "Craig'n'Dave",
+    "external_url": "https://www.youtube.com/watch?v=DMq_DV1kWuA",
+    "youtube_video_id": "DMq_DV1kWuA",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science meant cloud storage\" on 2026-12-14; trusted channel Craig'n'Dave, 23,130 views"
+  },
+  {
+    "objective_code": "CS-0478-3.3.6",
+    "title": "38. CAMBRIDGE IGCSE (0478-0984) 3.3 Common types of secondary storage",
+    "resource_type": "YouTubeVideo",
+    "provider": "Craig'n'Dave",
+    "external_url": "https://www.youtube.com/watch?v=DMq_DV1kWuA",
+    "youtube_video_id": "DMq_DV1kWuA",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science advantages disadvantages storing data cloud comparison storing locally\" on 2026-12-14; trusted channel Craig'n'Dave, 23,130 views"
+  },
+  {
+    "objective_code": "CS-0478-3.4.1",
+    "title": "26. OCR GCSE (J277) 1.3 LAN hardware",
+    "resource_type": "YouTubeVideo",
+    "provider": "Craig'n'Dave",
+    "external_url": "https://www.youtube.com/watch?v=0VZz19fBOUQ",
+    "youtube_video_id": "0VZz19fBOUQ",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science computer needs network interface card access network\" on 2026-12-14; trusted channel Craig'n'Dave, 73,249 views"
+  },
+  {
+    "objective_code": "CS-0478-3.4.2",
+    "title": "31. OCR GCSE (J277) 1.3 IP and MAC addressing",
+    "resource_type": "YouTubeVideo",
+    "provider": "Craig'n'Dave",
+    "external_url": "https://www.youtube.com/watch?v=p9D0Ca3VNpM",
+    "youtube_video_id": "p9D0Ca3VNpM",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science meant purpose media access control address structure\" on 2026-12-14; trusted channel Craig'n'Dave, 71,026 views"
+  },
+  {
+    "objective_code": "CS-0478-4.1.2",
+    "title": "46. CAMBRIDGE IGCSE (0478-0984) 4.1 The purpose and functions of operating systems",
+    "resource_type": "YouTubeVideo",
+    "provider": "Craig'n'Dave",
+    "external_url": "https://www.youtube.com/watch?v=cgiHpRPqCpo",
+    "youtube_video_id": "cgiHpRPqCpo",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science role basic functions operating system\" on 2026-12-14; trusted channel Craig'n'Dave, 22,802 views"
+  },
+  {
+    "objective_code": "CS-0478-4.1.3",
+    "title": "45. CAMBRIDGE IGCSE (0478-0984) 4.1 System software and application software",
+    "resource_type": "YouTubeVideo",
+    "provider": "Craig'n'Dave",
+    "external_url": "https://www.youtube.com/watch?v=MIMNcWMt4iU",
+    "youtube_video_id": "MIMNcWMt4iU",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science hardware firmware operating system required run applications software\" on 2026-12-14; trusted channel Craig'n'Dave, 52,380 views"
+  },
+  {
+    "objective_code": "CS-0478-4.2.1",
+    "title": "The First Programming Languages: Crash Course Computer Science #11",
+    "resource_type": "YouTubeVideo",
+    "provider": "CrashCourse",
+    "external_url": "https://www.youtube.com/watch?v=RU1u-js7db8",
+    "youtube_video_id": "RU1u-js7db8",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science meant high-level language low-level language advantages disadvantages\" on 2026-12-14; trusted channel CrashCourse, 1,251,431 views"
+  },
+  {
+    "objective_code": "CS-0478-4.2.2",
+    "title": "34. OCR A Level (H046-H446) SLR7 - 1.2 Assembly language and LMC language",
+    "resource_type": "YouTubeVideo",
+    "provider": "Craig'n'Dave",
+    "external_url": "https://www.youtube.com/watch?v=nAbLDiytl2M",
+    "youtube_video_id": "nAbLDiytl2M",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science assembly language form low-level language uses mnemonics assembler\" on 2026-12-14; trusted channel Craig'n'Dave, 83,567 views"
+  },
+  {
+    "objective_code": "CS-0478-4.2.5",
+    "title": "88. OCR GCSE (J277) 2.5 IDE",
+    "resource_type": "YouTubeVideo",
+    "provider": "Craig'n'Dave",
+    "external_url": "https://www.youtube.com/watch?v=QPMrXhx784Y",
+    "youtube_video_id": "QPMrXhx784Y",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science role IDE writing program code common functions IDEs\" on 2026-12-14; trusted channel Craig'n'Dave, 51,187 views"
+  },
+  {
+    "objective_code": "CS-0478-5.1.2",
+    "title": "55. CAMBRIDGE IGCSE (0478-0984) 5.1 Difference between the internet and the world wide web",
+    "resource_type": "YouTubeVideo",
+    "provider": "Craig'n'Dave",
+    "external_url": "https://www.youtube.com/watch?v=re7mZQa92_g",
+    "youtube_video_id": "re7mZQa92_g",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science meant uniform resource locator\" on 2026-12-14; trusted channel Craig'n'Dave, 26,932 views"
+  },
+  {
+    "objective_code": "CS-0478-5.1.3",
+    "title": "26. CAMBRIDGE IGCSE (0478-0984) 3.1 Purpose of the components in a CPU",
+    "resource_type": "YouTubeVideo",
+    "provider": "Craig'n'Dave",
+    "external_url": "https://www.youtube.com/watch?v=K9EuHc5kzJc",
+    "youtube_video_id": "K9EuHc5kzJc",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science purpose operation hypertext transfer protocol hypertext transfer protocol\" on 2026-12-14; trusted channel Craig'n'Dave, 48,342 views"
+  },
+  {
+    "objective_code": "CS-0478-5.1.4",
+    "title": "55. CAMBRIDGE IGCSE (0478-0984) 5.1 Difference between the internet and the world wide web",
+    "resource_type": "YouTubeVideo",
+    "provider": "Craig'n'Dave",
+    "external_url": "https://www.youtube.com/watch?v=re7mZQa92_g",
+    "youtube_video_id": "re7mZQa92_g",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science purpose functions web browser\" on 2026-12-14; trusted channel Craig'n'Dave, 26,932 views"
+  },
+  {
+    "objective_code": "CS-0478-5.1.5",
+    "title": "34. CAMBRIDGE IGCSE (0478-0984) 3.2 Sensors - Part 1",
+    "resource_type": "YouTubeVideo",
+    "provider": "Craig'n'Dave",
+    "external_url": "https://www.youtube.com/watch?v=ZmdXZMO_lx0",
+    "youtube_video_id": "ZmdXZMO_lx0",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science web pages located retrieved displayed device user enters\" on 2026-12-14; trusted channel Craig'n'Dave, 23,049 views"
+  },
+  {
+    "objective_code": "CS-0478-6.2.1",
+    "title": "Robots: Crash Course Computer Science #37",
+    "resource_type": "YouTubeVideo",
+    "provider": "CrashCourse",
+    "external_url": "https://www.youtube.com/watch?v=3XkL0qQ21Oo",
+    "youtube_video_id": "3XkL0qQ21Oo",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science meant robotics Robotics\" on 2026-12-14; trusted channel CrashCourse, 329,661 views"
+  },
+  {
+    "objective_code": "CS-0478-6.2.3",
+    "title": "Robots: Crash Course Computer Science #37",
+    "resource_type": "YouTubeVideo",
+    "provider": "CrashCourse",
+    "external_url": "https://www.youtube.com/watch?v=3XkL0qQ21Oo",
+    "youtube_video_id": "3XkL0qQ21Oo",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science roles robots perform advantages disadvantages\" on 2026-12-14; trusted channel CrashCourse, 329,661 views"
+  },
+  {
+    "objective_code": "CS-0478-6.3.1",
+    "title": "Machine Learning & Artificial Intelligence: Crash Course Computer Science #34",
+    "resource_type": "YouTubeVideo",
+    "provider": "CrashCourse",
+    "external_url": "https://www.youtube.com/watch?v=z-EtmaFJieY",
+    "youtube_video_id": "z-EtmaFJieY",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science meant artificial intelligence\" on 2026-12-14; trusted channel CrashCourse, 1,019,844 views"
+  },
+  {
+    "objective_code": "CS-0478-6.3.2",
+    "title": "1. CAMBRIDGE IGCSE (0478-0984) 1.1 How and why computers use binary to represent all forms of data",
+    "resource_type": "YouTubeVideo",
+    "provider": "Craig'n'Dave",
+    "external_url": "https://www.youtube.com/watch?v=4ZfqXkptPus",
+    "youtube_video_id": "4ZfqXkptPus",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science main characteristics collection data rules data ability reason\" on 2026-12-14; trusted channel Craig'n'Dave, 85,381 views"
+  },
+  {
+    "objective_code": "CS-0478-6.3.3",
+    "title": "1. CAMBRIDGE IGCSE (0478-0984) 1.1 How and why computers use binary to represent all forms of data",
+    "resource_type": "YouTubeVideo",
+    "provider": "Craig'n'Dave",
+    "external_url": "https://www.youtube.com/watch?v=4ZfqXkptPus",
+    "youtube_video_id": "4ZfqXkptPus",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science basic operation components systems simulate intelligent behaviour Algorithms\" on 2026-12-14; trusted channel Craig'n'Dave, 85,381 views"
+  },
+  {
+    "objective_code": "CS-0478-7.2",
+    "title": "45. CAMBRIDGE IGCSE (0478-0984) 4.1 System software and application software",
+    "resource_type": "YouTubeVideo",
+    "provider": "Craig'n'Dave",
+    "external_url": "https://www.youtube.com/watch?v=MIMNcWMt4iU",
+    "youtube_video_id": "MIMNcWMt4iU",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science every computer system made sub-systems made further sub-systems\" on 2026-12-14; trusted channel Craig'n'Dave, 52,380 views"
+  },
+  {
+    "objective_code": "CS-0478-7.3",
+    "title": "78. CAMBRIDGE IGCSE (0478-0984) 7 How to produce algorithms using pseudocode and flowcharts",
+    "resource_type": "YouTubeVideo",
+    "provider": "Craig'n'Dave",
+    "external_url": "https://www.youtube.com/watch?v=kSpUGDYBnww",
+    "youtube_video_id": "kSpUGDYBnww",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science purpose given algorithm\" on 2026-12-14; trusted channel Craig'n'Dave, 44,127 views"
+  },
+  {
+    "objective_code": "CS-0478-7.8",
+    "title": "21. CAMBRIDGE IGCSE (0478-0984) 2.2 Error detection methods",
+    "resource_type": "YouTubeVideo",
+    "provider": "Craig'n'Dave",
+    "external_url": "https://www.youtube.com/watch?v=TEICs3IaKF4",
+    "youtube_video_id": "TEICs3IaKF4",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science errors given algorithms ways correcting these errors\" on 2026-12-14; trusted channel Craig'n'Dave, 42,912 views"
+  },
+  {
+    "objective_code": "CS-0478-7.9",
+    "title": "78. CAMBRIDGE IGCSE (0478-0984) 7 How to produce algorithms using pseudocode and flowcharts",
+    "resource_type": "YouTubeVideo",
+    "provider": "Craig'n'Dave",
+    "external_url": "https://www.youtube.com/watch?v=kSpUGDYBnww",
+    "youtube_video_id": "kSpUGDYBnww",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science Write amend algorithms given problems scenarios pseudocode program\" on 2026-12-14; trusted channel Craig'n'Dave, 44,127 views"
+  },
+  {
+    "objective_code": "CS-0478-8.1.5",
+    "title": "Conditionals (if-else, Nested if and else if)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Neso Academy",
+    "external_url": "https://www.youtube.com/watch?v=Led5aHdLoT4",
+    "youtube_video_id": "Led5aHdLoT4",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science nested statements Programming concepts\" on 2026-12-14; trusted channel Neso Academy, 503,005 views"
+  },
+  {
+    "objective_code": "CS-0478-8.2.2",
+    "title": "71. OCR GCSE (J277) 2.2 The use of arrays",
+    "resource_type": "YouTubeVideo",
+    "provider": "Craig'n'Dave",
+    "external_url": "https://www.youtube.com/watch?v=izvYtCaD9EE",
+    "youtube_video_id": "izvYtCaD9EE",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science arrays Arrays\" on 2026-12-14; trusted channel Craig'n'Dave, 56,969 views"
+  },
+  {
+    "objective_code": "CS-0478-8.3.1",
+    "title": "105. CAMBRIDGE IGCSE (0478-0984) 9 Database overview",
+    "resource_type": "YouTubeVideo",
+    "provider": "Craig'n'Dave",
+    "external_url": "https://www.youtube.com/watch?v=hy7FwqJyE6c",
+    "youtube_video_id": "hy7FwqJyE6c",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science purpose storing data file program\" on 2026-12-14; trusted channel Craig'n'Dave, 20,149 views"
+  },
+  {
+    "objective_code": "CS-0478-9.2",
+    "title": "105. CAMBRIDGE IGCSE (0478-0984) 9 Database overview",
+    "resource_type": "YouTubeVideo",
+    "provider": "Craig'n'Dave",
+    "external_url": "https://www.youtube.com/watch?v=hy7FwqJyE6c",
+    "youtube_video_id": "hy7FwqJyE6c",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE computer science suitable basic data types\" on 2026-12-14; trusted channel Craig'n'Dave, 20,149 views"
   }
 ]

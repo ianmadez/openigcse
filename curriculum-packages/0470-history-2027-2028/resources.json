@@ -24,42 +24,6 @@
     "citation_reference": "YouTube search \"IGCSE history Causes events results revolutions France Italy Germany Austrian\" on 2026-12-14; trusted channel CrashCourse"
   },
   {
-    "objective_code": "HI-0470-A.1.3",
-    "title": "The Russian Revolution - OverSimplified (Part 1)",
-    "resource_type": "YouTubeVideo",
-    "provider": "OverSimplified",
-    "external_url": "https://www.youtube.com/watch?v=Cqbleas1mmo",
-    "youtube_video_id": "Cqbleas1mmo",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE history Reasons failure revolutions\" on 2026-12-14; trusted channel OverSimplified"
-  },
-  {
-    "objective_code": "HI-0470-A.2.2",
-    "title": "How and Why Italy Started the Unification - Risorgimento DOCUMENTARY",
-    "resource_type": "YouTubeVideo",
-    "provider": "Kings and Generals",
-    "external_url": "https://www.youtube.com/watch?v=q9I54xhUPaI",
-    "youtube_video_id": "q9I54xhUPaI",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE history Italian nationalism role Mazzini\" on 2026-12-14; trusted channel Kings and Generals"
-  },
-  {
-    "objective_code": "HI-0470-A.2.3",
-    "title": "How and Why Italy Started the Unification - Risorgimento DOCUMENTARY",
-    "resource_type": "YouTubeVideo",
-    "provider": "Kings and Generals",
-    "external_url": "https://www.youtube.com/watch?v=q9I54xhUPaI",
-    "youtube_video_id": "q9I54xhUPaI",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE history Events 1848 How was Italy unified?\" on 2026-12-14; trusted channel Kings and Generals"
-  },
-  {
     "objective_code": "HI-0470-A.2.6",
     "title": "Italian and German Unification: Crash Course European History #27",
     "resource_type": "YouTubeVideo",
@@ -106,18 +70,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE history 1848 revolution Prussia\" on 2026-12-14; trusted channel CrashCourse"
-  },
-  {
-    "objective_code": "HI-0470-A.3.5",
-    "title": "The rise of Hitler 1929-1934: revision for IGCSE & GCSE History exams",
-    "resource_type": "YouTubeVideo",
-    "provider": "Mr Allsop History",
-    "external_url": "https://www.youtube.com/watch?v=RpJxMGweNZQ",
-    "youtube_video_id": "RpJxMGweNZQ",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE history Re-establishment Austrian influence Germany 1850\" on 2026-12-14; trusted channel Mr Allsop History"
   },
   {
     "objective_code": "HI-0470-A.3.6",
@@ -178,30 +130,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE history Europeans Africa case studies French British Belgian imperialism\" on 2026-12-14; trusted channel CrashCourse"
-  },
-  {
-    "objective_code": "HI-0470-A.5.3",
-    "title": "The Biggest Rebellion Against the British Empire in History",
-    "resource_type": "YouTubeVideo",
-    "provider": "Kings and Generals",
-    "external_url": "https://www.youtube.com/watch?v=kd-ZNqGaajg",
-    "youtube_video_id": "kd-ZNqGaajg",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE history British India events 1857 changes they brought British\" on 2026-12-14; trusted channel Kings and Generals"
-  },
-  {
-    "objective_code": "HI-0470-A.6.1",
-    "title": "WW1 - Oversimplified (Part 1)",
-    "resource_type": "YouTubeVideo",
-    "provider": "OverSimplified",
-    "external_url": "https://www.youtube.com/watch?v=dHSQAEam2yc",
-    "youtube_video_id": "dHSQAEam2yc",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE history origins First World War 1890 1914 Alliance System\" on 2026-12-14; trusted channel OverSimplified"
   },
   {
     "objective_code": "HI-0470-B.1.1",
@@ -276,30 +204,6 @@
     "citation_reference": "YouTube search \"IGCSE history League 1930s causes events consequences Manchurian crisis Abyssinian\" on 2026-12-14; trusted channel Simple History"
   },
   {
-    "objective_code": "HI-0470-B.3.1",
-    "title": "*OLD* CIE IGCSE History 0470 Paper 4 examination tips: revision for History exams",
-    "resource_type": "YouTubeVideo",
-    "provider": "Mr Allsop History",
-    "external_url": "https://www.youtube.com/watch?v=Mx9v9SvRe-o",
-    "youtube_video_id": "Mx9v9SvRe-o",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE history Hitler foreign policy aims\" on 2026-12-14; trusted channel Mr Allsop History"
-  },
-  {
-    "objective_code": "HI-0470-B.3.6",
-    "title": "Spanish Civil War: How Franco Seized Power",
-    "resource_type": "YouTubeVideo",
-    "provider": "Kings and Generals",
-    "external_url": "https://www.youtube.com/watch?v=BTs75T-Ree8",
-    "youtube_video_id": "BTs75T-Ree8",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE history German Italian involvement Spanish Civil War\" on 2026-12-14; trusted channel Kings and Generals"
-  },
-  {
     "objective_code": "HI-0470-B.3.8",
     "title": "How the West Betrayed Czechoslovakia to Hitler (The Munich Agreement,1938)",
     "resource_type": "YouTubeVideo",
@@ -324,18 +228,6 @@
     "citation_reference": "YouTube search \"IGCSE history Polish crisis outbreak war\" on 2026-12-14; trusted channel Simple History"
   },
   {
-    "objective_code": "HI-0470-B.4.1",
-    "title": "The Cold War - OverSimplified (Part 1)",
-    "resource_type": "YouTubeVideo",
-    "provider": "OverSimplified",
-    "external_url": "https://www.youtube.com/watch?v=I79TpDe3t2g",
-    "youtube_video_id": "I79TpDe3t2g",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE history origins Cold War 1945 summit conferences breakdown Soviet\" on 2026-12-14; trusted channel OverSimplified"
-  },
-  {
     "objective_code": "HI-0470-B.6.1",
     "title": "Hungarian Uprising, Budapest (1956)",
     "resource_type": "YouTubeVideo",
@@ -346,30 +238,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE history Soviet power Eastern Europe resistance Soviet power Hungary\" on 2026-12-14; trusted channel Simple History"
-  },
-  {
-    "objective_code": "HI-0470-DA.1.1",
-    "title": "The Schlieffen Plan - And Why It Failed I THE GREAT WAR Special feat. AlternateHistoryHub",
-    "resource_type": "YouTubeVideo",
-    "provider": "The Great War",
-    "external_url": "https://www.youtube.com/watch?v=lHeMPV5VDR4",
-    "youtube_video_id": "lHeMPV5VDR4",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE history did Schlieffen Plan fail\" on 2026-12-14; trusted channel The Great War"
-  },
-  {
-    "objective_code": "HI-0470-DA.1.2",
-    "title": "WW1 - Oversimplified (Part 1)",
-    "resource_type": "YouTubeVideo",
-    "provider": "OverSimplified",
-    "external_url": "https://www.youtube.com/watch?v=dHSQAEam2yc",
-    "youtube_video_id": "dHSQAEam2yc",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE history did defensive war emerge end 1914\" on 2026-12-14; trusted channel OverSimplified"
   },
   {
     "objective_code": "HI-0470-DA.1.3",
@@ -420,18 +288,6 @@
     "citation_reference": "YouTube search \"IGCSE history important was role troops British Empire Western Front\" on 2026-12-14; trusted channel Simple History"
   },
   {
-    "objective_code": "HI-0470-DA.2.2",
-    "title": "South Africa in WW1 I THE GREAT WAR Special feat. Extra Credits",
-    "resource_type": "YouTubeVideo",
-    "provider": "The Great War",
-    "external_url": "https://www.youtube.com/watch?v=bhYYqj-3swU",
-    "youtube_video_id": "bhYYqj-3swU",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE history was contribution Indian South African troops Africa\" on 2026-12-14; trusted channel The Great War"
-  },
-  {
     "objective_code": "HI-0470-DA.2.3",
     "title": "The Reason Japan Lost WWII",
     "resource_type": "YouTubeVideo",
@@ -442,18 +298,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE history was contribution Japan Allied victory\" on 2026-12-14; trusted channel Imperial War Museums"
-  },
-  {
-    "objective_code": "HI-0470-DA.2.4",
-    "title": "The Arab Revolt - How the Ottomans Lost the Middle East",
-    "resource_type": "YouTubeVideo",
-    "provider": "Kings and Generals",
-    "external_url": "https://www.youtube.com/watch?v=UfouxLeSNyw",
-    "youtube_video_id": "UfouxLeSNyw",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE history important was Arab Revolt\" on 2026-12-14; trusted channel Kings and Generals"
   },
   {
     "objective_code": "HI-0470-DA.3.1",
@@ -504,18 +348,6 @@
     "citation_reference": "YouTube search \"IGCSE history was impact war civilian populations\" on 2026-12-14; trusted channel CrashCourse"
   },
   {
-    "objective_code": "HI-0470-DA.4.1",
-    "title": "The Schlieffen Plan - And Why It Failed I THE GREAT WAR Special feat. AlternateHistoryHub",
-    "resource_type": "YouTubeVideo",
-    "provider": "The Great War",
-    "external_url": "https://www.youtube.com/watch?v=lHeMPV5VDR4",
-    "youtube_video_id": "lHeMPV5VDR4",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE history Schlieffen Plan worked practice German advance through Belgium\" on 2026-12-14; trusted channel The Great War"
-  },
-  {
     "objective_code": "HI-0470-DA.4.2",
     "title": "The Battle of Passchendaele (1917)",
     "resource_type": "YouTubeVideo",
@@ -550,54 +382,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE history impact battles Verdun Somme leadership tactics Haig Battle\" on 2026-12-14; trusted channel Simple History"
-  },
-  {
-    "objective_code": "HI-0470-DA.4.6",
-    "title": "WW1 - Oversimplified (Part 1)",
-    "resource_type": "YouTubeVideo",
-    "provider": "OverSimplified",
-    "external_url": "https://www.youtube.com/watch?v=dHSQAEam2yc",
-    "youtube_video_id": "dHSQAEam2yc",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE history role experiences British Empire troops Western Front Case\" on 2026-12-14; trusted channel OverSimplified"
-  },
-  {
-    "objective_code": "HI-0470-DA.4.7",
-    "title": "German East Africa - World War 1 Colonial Warfare I THE GREAT WAR Special",
-    "resource_type": "YouTubeVideo",
-    "provider": "The Great War",
-    "external_url": "https://www.youtube.com/watch?v=P1KzBDjr-Ys",
-    "youtube_video_id": "P1KzBDjr-Ys",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE history war Africa Case study German East Africa Case\" on 2026-12-14; trusted channel The Great War"
-  },
-  {
-    "objective_code": "HI-0470-DA.4.9",
-    "title": "Why did the Arabs revolt against the Ottoman Empire? DOCUMENTARY",
-    "resource_type": "YouTubeVideo",
-    "provider": "Kings and Generals",
-    "external_url": "https://www.youtube.com/watch?v=SGrjQeskPwU",
-    "youtube_video_id": "SGrjQeskPwU",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE history Arab Revolt Why did Germany ask for an armistice in 1918?\" on 2026-12-14; trusted channel Kings and Generals"
-  },
-  {
-    "objective_code": "HI-0470-DA.4.10",
-    "title": "The Battle of Jutland - Royal Navy vs. German Imperial Navy I THE GREAT WAR Week 97",
-    "resource_type": "YouTubeVideo",
-    "provider": "The Great War",
-    "external_url": "https://www.youtube.com/watch?v=nY4Ho5ha5KQ",
-    "youtube_video_id": "nY4Ho5ha5KQ",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE history war sea Battle Jutland consequences convoys submarines U-boat\" on 2026-12-14; trusted channel The Great War"
   },
   {
     "objective_code": "HI-0470-DA.4.11",
@@ -636,18 +420,6 @@
     "citation_reference": "YouTube search \"IGCSE history impact war civilian populations\" on 2026-12-14; trusted channel CrashCourse"
   },
   {
-    "objective_code": "HI-0470-DA.4.14",
-    "title": "Allied Defense During Spring Offensives 1918 I THE GREAT WAR Special",
-    "resource_type": "YouTubeVideo",
-    "provider": "The Great War",
-    "external_url": "https://www.youtube.com/watch?v=262Q1WsDCsg",
-    "youtube_video_id": "262Q1WsDCsg",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE history German offensive 1918 Allied advance impact American entry\" on 2026-12-14; trusted channel The Great War"
-  },
-  {
     "objective_code": "HI-0470-DA.4.16",
     "title": "Why Germany collapsed in WW1",
     "resource_type": "YouTubeVideo",
@@ -660,18 +432,6 @@
     "citation_reference": "YouTube search \"IGCSE history Armistice Why did Germany ask for an armistice in 1918?\" on 2026-12-14; trusted channel Imperial War Museums"
   },
   {
-    "objective_code": "HI-0470-DB.1.1",
-    "title": "Why Germany Lost the First World War (Documentary)",
-    "resource_type": "YouTubeVideo",
-    "provider": "The Great War",
-    "external_url": "https://www.youtube.com/watch?v=lQWYycoRo-Q",
-    "youtube_video_id": "lQWYycoRo-Q",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE history did Germany emerge defeat end First World War\" on 2026-12-14; trusted channel The Great War"
-  },
-  {
     "objective_code": "HI-0470-DB.1.2",
     "title": "Treaty of Versailles & the Paris Peace Conference audio revision for GCSE and IGCSE History",
     "resource_type": "YouTubeVideo",
@@ -682,18 +442,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE history was impact Treaty Versailles Republic\" on 2026-12-14; trusted channel Mr Allsop History"
-  },
-  {
-    "objective_code": "HI-0470-DB.1.3",
-    "title": "Weimar Germany 1919-29 revision for GCSE and IGCSE History",
-    "resource_type": "YouTubeVideo",
-    "provider": "Mr Allsop History",
-    "external_url": "https://www.youtube.com/watch?v=YjF_xTkCi7w",
-    "youtube_video_id": "YjF_xTkCi7w",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE history extent did Republic recover after 1923\" on 2026-12-14; trusted channel Mr Allsop History"
   },
   {
     "objective_code": "HI-0470-DB.1.4",
@@ -756,18 +504,6 @@
     "citation_reference": "YouTube search \"IGCSE history Cultural achievements Weimar period\" on 2026-12-14; trusted channel Simple History"
   },
   {
-    "objective_code": "HI-0470-DB.3.7",
-    "title": "How Adolf Hitler Became Leader of the Nazi Party",
-    "resource_type": "YouTubeVideo",
-    "provider": "The Great War",
-    "external_url": "https://www.youtube.com/watch?v=vpScjaYzwoA",
-    "youtube_video_id": "vpScjaYzwoA",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE history early years Nazi Party Nazi ideas methods Munich\" on 2026-12-14; trusted channel The Great War"
-  },
-  {
     "objective_code": "HI-0470-DB.3.8",
     "title": "Economic Depression and Dictators: Crash Course European History #37",
     "resource_type": "YouTubeVideo",
@@ -804,30 +540,6 @@
     "citation_reference": "YouTube search \"IGCSE history well did Tsarist regime deal difficulties ruling Russia\" on 2026-12-14; trusted channel CrashCourse"
   },
   {
-    "objective_code": "HI-0470-DC.1.2",
-    "title": "The Russian Revolution - OverSimplified (Part 1)",
-    "resource_type": "YouTubeVideo",
-    "provider": "OverSimplified",
-    "external_url": "https://www.youtube.com/watch?v=Cqbleas1mmo",
-    "youtube_video_id": "Cqbleas1mmo",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE history did Tsar survive 1905 Revolution\" on 2026-12-14; trusted channel OverSimplified"
-  },
-  {
-    "objective_code": "HI-0470-DC.1.3",
-    "title": "The Last Tsar of Russia - Nicholas II I WHO DID WHAT IN WW1?",
-    "resource_type": "YouTubeVideo",
-    "provider": "The Great War",
-    "external_url": "https://www.youtube.com/watch?v=2OnTLEYbkds",
-    "youtube_video_id": "2OnTLEYbkds",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE history far was Tsar weakened First World War\" on 2026-12-14; trusted channel The Great War"
-  },
-  {
     "objective_code": "HI-0470-DC.1.4",
     "title": "The Russian Revolution (1917)",
     "resource_type": "YouTubeVideo",
@@ -840,18 +552,6 @@
     "citation_reference": "YouTube search \"IGCSE history was revolution March 1917 successful\" on 2026-12-14; trusted channel Simple History"
   },
   {
-    "objective_code": "HI-0470-DC.2.1",
-    "title": "The Russian Revolution - OverSimplified (Part 2)",
-    "resource_type": "YouTubeVideo",
-    "provider": "OverSimplified",
-    "external_url": "https://www.youtube.com/watch?v=b1reY72ktEc",
-    "youtube_video_id": "b1reY72ktEc",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE history effectively did Provisional Government rule Russia 1917\" on 2026-12-14; trusted channel OverSimplified"
-  },
-  {
     "objective_code": "HI-0470-DC.2.2",
     "title": "The Russian Revolution (1917)",
     "resource_type": "YouTubeVideo",
@@ -862,18 +562,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE history were Bolsheviks able seize power November 1917\" on 2026-12-14; trusted channel Simple History"
-  },
-  {
-    "objective_code": "HI-0470-DC.2.3",
-    "title": "Why the White Movement Lost the Russian Civil War (Documentary)",
-    "resource_type": "YouTubeVideo",
-    "provider": "The Great War",
-    "external_url": "https://www.youtube.com/watch?v=2PtibIOs_Qo",
-    "youtube_video_id": "2PtibIOs_Qo",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE history did Bolsheviks win Civil War\" on 2026-12-14; trusted channel The Great War"
   },
   {
     "objective_code": "HI-0470-DC.3.1",
@@ -912,18 +600,6 @@
     "citation_reference": "YouTube search \"IGCSE history complete was Stalin control over Soviet Union 1941\" on 2026-12-14; trusted channel Simple History"
   },
   {
-    "objective_code": "HI-0470-DC.4.1",
-    "title": "Russia Before the 1917 Revolution I THE GREAT WAR Special",
-    "resource_type": "YouTubeVideo",
-    "provider": "The Great War",
-    "external_url": "https://www.youtube.com/watch?v=t1b3f2UykG0",
-    "youtube_video_id": "t1b3f2UykG0",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE history main features Tsarist rule Russian society before First\" on 2026-12-14; trusted channel The Great War"
-  },
-  {
     "objective_code": "HI-0470-DC.4.2",
     "title": "Post-World War I Recovery: Crash Course European History #36",
     "resource_type": "YouTubeVideo",
@@ -934,18 +610,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE history First World War impact Russian people\" on 2026-12-14; trusted channel CrashCourse"
-  },
-  {
-    "objective_code": "HI-0470-DC.4.3",
-    "title": "The Russian February Revolution 1917 I THE GREAT WAR Week 137",
-    "resource_type": "YouTubeVideo",
-    "provider": "The Great War",
-    "external_url": "https://www.youtube.com/watch?v=5SyO5E0MBz4",
-    "youtube_video_id": "5SyO5E0MBz4",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE history March Revolution 1917\" on 2026-12-14; trusted channel The Great War"
   },
   {
     "objective_code": "HI-0470-DC.4.5",
@@ -1044,18 +708,6 @@
     "citation_reference": "YouTube search \"IGCSE history Stalin economic policies impact modernisation Soviet industry Five-Year\" on 2026-12-14; trusted channel Simple History"
   },
   {
-    "objective_code": "HI-0470-DD.1.2",
-    "title": "The Industrial Revolution: Crash Course European History #24",
-    "resource_type": "YouTubeVideo",
-    "provider": "CrashCourse",
-    "external_url": "https://www.youtube.com/watch?v=zjK7PWmRRyg",
-    "youtube_video_id": "zjK7PWmRRyg",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE history did some industries prosper while others did not\" on 2026-12-14; trusted channel CrashCourse"
-  },
-  {
     "objective_code": "HI-0470-DD.2.1",
     "title": "The Roaring 20's: Crash Course US History #32",
     "resource_type": "YouTubeVideo",
@@ -1090,18 +742,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE history far did roles women change during 1920s\" on 2026-12-14; trusted channel CrashCourse"
-  },
-  {
-    "objective_code": "HI-0470-DD.3.2",
-    "title": "How it Happened - The 2008 Financial Crisis: Crash Course Economics #12",
-    "resource_type": "YouTubeVideo",
-    "provider": "CrashCourse",
-    "external_url": "https://www.youtube.com/watch?v=GPOv72Awo68",
-    "youtube_video_id": "GPOv72Awo68",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE history impact did Crash have economy\" on 2026-12-14; trusted channel CrashCourse"
   },
   {
     "objective_code": "HI-0470-DD.3.3",
@@ -1320,18 +960,6 @@
     "citation_reference": "YouTube search \"IGCSE history impact bombing peoples lives morale Europe Blitz Allied\" on 2026-12-14; trusted channel Simple History"
   },
   {
-    "objective_code": "HI-0470-DE.4.8",
-    "title": "Japanese Invasion of Malaya - Pacific War #2 DOCUMENTARY",
-    "resource_type": "YouTubeVideo",
-    "provider": "Kings and Generals",
-    "external_url": "https://www.youtube.com/watch?v=mpBGUC8OjE4",
-    "youtube_video_id": "mpBGUC8OjE4",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE history impact Japanese control people lives Case study Malaya\" on 2026-12-14; trusted channel Kings and Generals"
-  },
-  {
     "objective_code": "HI-0470-DE.4.10",
     "title": "IGCSE History Paper 2 - Twelve Minute Top Tips (CAIE 0470 / 0977)",
     "resource_type": "YouTubeVideo",
@@ -1354,5 +982,305 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE history collapse surrender Nazi Germany 1945 D-Day landings advance\" on 2026-12-14; trusted channel Imperial War Museums"
+  },
+  {
+    "objective_code": "HI-0470-A.1.3",
+    "title": "The French Revolution: Crash Course World History #29",
+    "resource_type": "YouTubeVideo",
+    "provider": "CrashCourse",
+    "external_url": "https://www.youtube.com/watch?v=lTTvKwCylFY",
+    "youtube_video_id": "lTTvKwCylFY",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE history Reasons failure revolutions\" on 2026-12-14; trusted channel CrashCourse, 10,411,799 views"
+  },
+  {
+    "objective_code": "HI-0470-A.2.1",
+    "title": "Italian and German Unification: Crash Course European History #27",
+    "resource_type": "YouTubeVideo",
+    "provider": "CrashCourse",
+    "external_url": "https://www.youtube.com/watch?v=KSjDe9_jZk8",
+    "youtube_video_id": "KSjDe9_jZk8",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE history Austrian influence over Italy\" on 2026-12-14; trusted channel CrashCourse, 1,575,006 views"
+  },
+  {
+    "objective_code": "HI-0470-A.2.2",
+    "title": "Italian and German Unification: Crash Course European History #27",
+    "resource_type": "YouTubeVideo",
+    "provider": "CrashCourse",
+    "external_url": "https://www.youtube.com/watch?v=KSjDe9_jZk8",
+    "youtube_video_id": "KSjDe9_jZk8",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE history Italian nationalism role Mazzini\" on 2026-12-14; trusted channel CrashCourse, 1,575,006 views"
+  },
+  {
+    "objective_code": "HI-0470-A.2.3",
+    "title": "Italian and German Unification: Crash Course European History #27",
+    "resource_type": "YouTubeVideo",
+    "provider": "CrashCourse",
+    "external_url": "https://www.youtube.com/watch?v=KSjDe9_jZk8",
+    "youtube_video_id": "KSjDe9_jZk8",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE history Events 1848 How was Italy unified?\" on 2026-12-14; trusted channel CrashCourse, 1,575,006 views"
+  },
+  {
+    "objective_code": "HI-0470-A.3.5",
+    "title": "Paper 4 CIE IGCSE History 0470 / 0977 examination tips: revision for History exams",
+    "resource_type": "YouTubeVideo",
+    "provider": "Mr Allsop History",
+    "external_url": "https://www.youtube.com/watch?v=j50HV6I-FW4",
+    "youtube_video_id": "j50HV6I-FW4",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE history Re-establishment Austrian influence Germany 1850\" on 2026-12-14; trusted channel Mr Allsop History, 32,303 views"
+  },
+  {
+    "objective_code": "HI-0470-A.6.1",
+    "title": "The Roads to World War I: Crash Course European History #32",
+    "resource_type": "YouTubeVideo",
+    "provider": "CrashCourse",
+    "external_url": "https://www.youtube.com/watch?v=KGlmlSTn-eM",
+    "youtube_video_id": "KGlmlSTn-eM",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE history origins First World War 1890 1914 Alliance System\" on 2026-12-14; trusted channel CrashCourse, 1,382,054 views"
+  },
+  {
+    "objective_code": "HI-0470-B.1.4",
+    "title": "The Treaty of Versailles, What Did the Big Three Want? 1/2",
+    "resource_type": "YouTubeVideo",
+    "provider": "Simple History",
+    "external_url": "https://www.youtube.com/watch?v=vrYhLNQMRro",
+    "youtube_video_id": "vrYhLNQMRro",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE history Contemporary opinions about Treaty\" on 2026-12-14; trusted channel Simple History, 3,708,204 views"
+  },
+  {
+    "objective_code": "HI-0470-B.3.1",
+    "title": "Road to WW2 revision for GCSE and IGCSE History",
+    "resource_type": "YouTubeVideo",
+    "provider": "Mr Allsop History",
+    "external_url": "https://www.youtube.com/watch?v=vUfRz_dLXO4",
+    "youtube_video_id": "vUfRz_dLXO4",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE history Hitler foreign policy aims\" on 2026-12-14; trusted channel Mr Allsop History, 45,074 views"
+  },
+  {
+    "objective_code": "HI-0470-B.3.6",
+    "title": "Italian and German Unification: Crash Course European History #27",
+    "resource_type": "YouTubeVideo",
+    "provider": "CrashCourse",
+    "external_url": "https://www.youtube.com/watch?v=KSjDe9_jZk8",
+    "youtube_video_id": "KSjDe9_jZk8",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE history German Italian involvement Spanish Civil War\" on 2026-12-14; trusted channel CrashCourse, 1,575,006 views"
+  },
+  {
+    "objective_code": "HI-0470-B.4.1",
+    "title": "The Cold War: Crash Course US History #37",
+    "resource_type": "YouTubeVideo",
+    "provider": "CrashCourse",
+    "external_url": "https://www.youtube.com/watch?v=9C72ISMF_D0",
+    "youtube_video_id": "9C72ISMF_D0",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE history origins Cold War 1945 summit conferences breakdown Soviet\" on 2026-12-14; trusted channel CrashCourse, 5,759,030 views"
+  },
+  {
+    "objective_code": "HI-0470-B.5.1",
+    "title": "The Korean War (1950–53)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Simple History",
+    "external_url": "https://www.youtube.com/watch?v=yxaegqvl4aE",
+    "youtube_video_id": "yxaegqvl4aE",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE history Case studies American reactions North Korea invasion South\" on 2026-12-14; trusted channel Simple History, 10,087,604 views"
+  },
+  {
+    "objective_code": "HI-0470-DA.4.9",
+    "title": "The 'Other' WW1 Peace Treaties: St Germain, Trianon, Neuilly, Sèvres - GCSE & IGCSE History Revision",
+    "resource_type": "YouTubeVideo",
+    "provider": "Mr Allsop History",
+    "external_url": "https://www.youtube.com/watch?v=qpzL6-TQtNU",
+    "youtube_video_id": "qpzL6-TQtNU",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE history Arab Revolt Why did Germany ask for an armistice in 1918?\" on 2026-12-14; trusted channel Mr Allsop History, 67,729 views"
+  },
+  {
+    "objective_code": "HI-0470-DB.1.1",
+    "title": "Why Germany collapsed in WW1",
+    "resource_type": "YouTubeVideo",
+    "provider": "Imperial War Museums",
+    "external_url": "https://www.youtube.com/watch?v=MN0Yoz0cbMQ",
+    "youtube_video_id": "MN0Yoz0cbMQ",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE history did Germany emerge defeat end First World War\" on 2026-12-14; trusted channel Imperial War Museums, 497,970 views"
+  },
+  {
+    "objective_code": "HI-0470-DB.1.3",
+    "title": "Post-World War I Recovery: Crash Course European History #36",
+    "resource_type": "YouTubeVideo",
+    "provider": "CrashCourse",
+    "external_url": "https://www.youtube.com/watch?v=xzWL2XPBHMk",
+    "youtube_video_id": "xzWL2XPBHMk",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE history extent did Republic recover after 1923\" on 2026-12-14; trusted channel CrashCourse, 1,211,378 views"
+  },
+  {
+    "objective_code": "HI-0470-DB.3.12",
+    "title": "World War II, A War for Resources: Crash Course World History #220",
+    "resource_type": "YouTubeVideo",
+    "provider": "CrashCourse",
+    "external_url": "https://www.youtube.com/watch?v=H-2q-QMUIgY",
+    "youtube_video_id": "H-2q-QMUIgY",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE history Impact Second World War Germany conversion war economy\" on 2026-12-14; trusted channel CrashCourse, 2,904,796 views"
+  },
+  {
+    "objective_code": "HI-0470-DC.1.2",
+    "title": "The Russian Revolution (1917)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Simple History",
+    "external_url": "https://www.youtube.com/watch?v=KOK1TMSyKcM",
+    "youtube_video_id": "KOK1TMSyKcM",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE history did Tsar survive 1905 Revolution\" on 2026-12-14; trusted channel Simple History, 4,129,429 views"
+  },
+  {
+    "objective_code": "HI-0470-DC.2.1",
+    "title": "The Russian Revolution (1917)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Simple History",
+    "external_url": "https://www.youtube.com/watch?v=KOK1TMSyKcM",
+    "youtube_video_id": "KOK1TMSyKcM",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE history effectively did Provisional Government rule Russia 1917\" on 2026-12-14; trusted channel Simple History, 4,129,429 views"
+  },
+  {
+    "objective_code": "HI-0470-DC.2.3",
+    "title": "Russian Revolution and Civil War: Crash Course European History #35",
+    "resource_type": "YouTubeVideo",
+    "provider": "CrashCourse",
+    "external_url": "https://www.youtube.com/watch?v=U6KR4cLLVzQ",
+    "youtube_video_id": "U6KR4cLLVzQ",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE history did Bolsheviks win Civil War\" on 2026-12-14; trusted channel CrashCourse, 2,063,692 views"
+  },
+  {
+    "objective_code": "HI-0470-DC.4.1",
+    "title": "The Russian Revolution (1917)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Simple History",
+    "external_url": "https://www.youtube.com/watch?v=KOK1TMSyKcM",
+    "youtube_video_id": "KOK1TMSyKcM",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE history main features Tsarist rule Russian society before First\" on 2026-12-14; trusted channel Simple History, 4,129,429 views"
+  },
+  {
+    "objective_code": "HI-0470-DC.4.3",
+    "title": "The Russian Revolution (1917)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Simple History",
+    "external_url": "https://www.youtube.com/watch?v=KOK1TMSyKcM",
+    "youtube_video_id": "KOK1TMSyKcM",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE history March Revolution 1917\" on 2026-12-14; trusted channel Simple History, 4,129,429 views"
+  },
+  {
+    "objective_code": "HI-0470-DC.4.4",
+    "title": "The Russian Revolution (1917)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Simple History",
+    "external_url": "https://www.youtube.com/watch?v=KOK1TMSyKcM",
+    "youtube_video_id": "KOK1TMSyKcM",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE history Provisional Government Soviets growing power revolutionary groups\" on 2026-12-14; trusted channel Simple History, 4,129,429 views"
+  },
+  {
+    "objective_code": "HI-0470-DD.1.2",
+    "title": "Coal, Steam, and The Industrial Revolution: Crash Course World History #32",
+    "resource_type": "YouTubeVideo",
+    "provider": "CrashCourse",
+    "external_url": "https://www.youtube.com/watch?v=zhL5DCizj5c",
+    "youtube_video_id": "zhL5DCizj5c",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE history did some industries prosper while others did not\" on 2026-12-14; trusted channel CrashCourse, 7,718,333 views"
+  },
+  {
+    "objective_code": "HI-0470-DD.1.3",
+    "title": "The Agricultural Revolution: Crash Course World History #1",
+    "resource_type": "YouTubeVideo",
+    "provider": "CrashCourse",
+    "external_url": "https://www.youtube.com/watch?v=Yocja_N5s1I",
+    "youtube_video_id": "Yocja_N5s1I",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE history did agriculture not share prosperity\" on 2026-12-14; trusted channel CrashCourse, 17,778,736 views"
+  },
+  {
+    "objective_code": "HI-0470-DD.2.2",
+    "title": "Paper 4 CIE IGCSE History 0470 / 0977 examination tips: revision for History exams",
+    "resource_type": "YouTubeVideo",
+    "provider": "Mr Allsop History",
+    "external_url": "https://www.youtube.com/watch?v=j50HV6I-FW4",
+    "youtube_video_id": "j50HV6I-FW4",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE history widespread was intolerance society\" on 2026-12-14; trusted channel Mr Allsop History, 32,303 views"
+  },
+  {
+    "objective_code": "HI-0470-DD.3.2",
+    "title": "Recession, Hyperinflation, and Stagflation: Crash Course Economics #13",
+    "resource_type": "YouTubeVideo",
+    "provider": "CrashCourse",
+    "external_url": "https://www.youtube.com/watch?v=BHw4NStQsT8",
+    "youtube_video_id": "BHw4NStQsT8",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE history impact did Crash have economy\" on 2026-12-14; trusted channel CrashCourse, 1,429,458 views"
   }
 ]

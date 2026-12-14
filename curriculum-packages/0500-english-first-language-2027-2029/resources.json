@@ -108,18 +108,6 @@
     "citation_reference": "YouTube search \"IGCSE english language understanding written texts words phrases them\" on 2026-12-14; trusted channel Save My Exams"
   },
   {
-    "objective_code": "EN-0500-1.1.3",
-    "title": "IGCSE English Language Paper 2: Walkthrough | Sections A & B Timings Explained! | IGCSE Revision",
-    "resource_type": "YouTubeVideo",
-    "provider": "First Rate Tutors",
-    "external_url": "https://www.youtube.com/watch?v=3C5-cWZ_O6g",
-    "youtube_video_id": "3C5-cWZ_O6g",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE english language Develop facts ideas opinions\" on 2026-12-14; trusted channel First Rate Tutors"
-  },
-  {
     "objective_code": "EN-0500-1.1.5",
     "title": "IGCSE English Language A: Paper 1 Walkthrough | Sections A & B Timings Explained! | IGCSE Revision",
     "resource_type": "YouTubeVideo",
@@ -130,18 +118,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE english language Select appropriate information specific purposes\" on 2026-12-14; trusted channel First Rate Tutors"
-  },
-  {
-    "objective_code": "EN-0500-1.1.6",
-    "title": "10 Language & Structure Techniques You'll Find In ANY GCSE English Language Exam (AO2 Marks)",
-    "resource_type": "YouTubeVideo",
-    "provider": "First Rate Tutors",
-    "external_url": "https://www.youtube.com/watch?v=6zXBiAuPQ_Y",
-    "youtube_video_id": "6zXBiAuPQ_Y",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE english language Recognise respond linguistic devices figurative language imagery\" on 2026-12-14; trusted channel First Rate Tutors"
   },
   {
     "objective_code": "EN-0500-2.1.2",
@@ -214,5 +190,41 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE english language Actively engage variety discussions conversations\" on 2026-12-14; trusted channel First Rate Tutors"
+  },
+  {
+    "objective_code": "EN-0500-1.1.3",
+    "title": "How To Write The Perfect GCSE “Article” In 7 Steps! | English Language Paper 2: Question 5 Revision",
+    "resource_type": "YouTubeVideo",
+    "provider": "First Rate Tutors",
+    "external_url": "https://www.youtube.com/watch?v=PftE1A1utU8",
+    "youtube_video_id": "PftE1A1utU8",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE english language Develop facts ideas opinions\" on 2026-12-14; trusted channel First Rate Tutors, 224,755 views"
+  },
+  {
+    "objective_code": "EN-0500-1.1.6",
+    "title": "Five Literature Techniques You'll Find In ANY Unseen Poem | GCSE Poetry Devices + Free Revision Pack",
+    "resource_type": "YouTubeVideo",
+    "provider": "First Rate Tutors",
+    "external_url": "https://www.youtube.com/watch?v=ju7PnJVtztg",
+    "youtube_video_id": "ju7PnJVtztg",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE english language Recognise respond linguistic devices figurative language imagery\" on 2026-12-14; trusted channel First Rate Tutors, 221,850 views"
+  },
+  {
+    "objective_code": "EN-0500-2.1.6",
+    "title": "10 Language & Structure Techniques You'll Find In ANY GCSE English Language Exam (AO2 Marks)",
+    "resource_type": "YouTubeVideo",
+    "provider": "First Rate Tutors",
+    "external_url": "https://www.youtube.com/watch?v=6zXBiAuPQ_Y",
+    "youtube_video_id": "6zXBiAuPQ_Y",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE english language accuracy spelling punctuation grammar\" on 2026-12-14; trusted channel First Rate Tutors, 355,588 views"
   }
 ]

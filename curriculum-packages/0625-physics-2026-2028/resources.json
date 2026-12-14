@@ -217,18 +217,6 @@
   },
   {
     "objective_code": "PH-0625-3.2.2.5",
-    "title": "How Lenses Work",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=0O3NdG0uWM4",
-    "youtube_video_id": "0O3NdG0uWM4",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "Cognito, GCSE Physics - How Lenses Work"
-  },
-  {
-    "objective_code": "PH-0625-3.2.2.5",
     "title": "Physics - Mirrors and Lenses",
     "resource_type": "OpenStaxReading",
     "provider": "OpenStax (Rice University)",
@@ -300,18 +288,6 @@
     "citation_reference": "YouTube search \"IGCSE physics speed distance travelled per unit time equation\" on 2026-12-14; trusted channel FuseSchool - Global Education"
   },
   {
-    "objective_code": "PH-0625-1.2.2",
-    "title": "Speed & Velocity - IGCSE & GCSE Physics | Revision",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=JVatcl_con0",
-    "youtube_video_id": "JVatcl_con0",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics velocity speed given direction\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
     "objective_code": "PH-0625-1.2.9",
     "title": "GCSE Physics - Acceleration - Rate of Change in Velocity | Equations (2027/28 exams)",
     "resource_type": "YouTubeVideo",
@@ -348,18 +324,6 @@
     "citation_reference": "YouTube search \"IGCSE physics Sketch plot distance time speed time graphs\" on 2026-12-14; trusted channel FuseSchool - Global Education"
   },
   {
-    "objective_code": "PH-0625-1.2.5",
-    "title": "Distance-Time Graphs: GCSE Physics (AQA)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=2lSyg3dVt0Y",
-    "youtube_video_id": "2lSyg3dVt0Y",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics qualitatively given data shape distance time graph speed\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
     "objective_code": "PH-0625-1.2.10",
     "title": "GCSE Physics - Distance-Time Graphs",
     "resource_type": "YouTubeVideo",
@@ -382,18 +346,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE physics speed gradient straight- line section distance time graph\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
-    "objective_code": "PH-0625-1.2.7",
-    "title": "Area Under a Velocity-Time Graph: GCSE Physics (AQA)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=dVuuqPsK6d0",
-    "youtube_video_id": "dVuuqPsK6d0",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics area under speed time graph distance travelled motion\" on 2026-12-14; trusted channel Save My Exams"
   },
   {
     "objective_code": "PH-0625-1.2.12",
@@ -468,18 +420,6 @@
     "citation_reference": "YouTube search \"IGCSE physics gravitational field strength force per unit mass equation\" on 2026-12-14; trusted channel The Organic Chemistry Tutor"
   },
   {
-    "objective_code": "PH-0625-1.3.4",
-    "title": "Mass and Weight: GCSE Physics (AQA)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=3VcT6NNKa5A",
-    "youtube_video_id": "3VcT6NNKa5A",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics weights masses may compared balance\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
     "objective_code": "PH-0625-1.4.1",
     "title": "GCSE Physics - Density - Equation | How to Calculate Density Experimentally (2027/28 exams)",
     "resource_type": "YouTubeVideo",
@@ -552,18 +492,6 @@
     "citation_reference": "YouTube search \"IGCSE physics Sketch plot load extension graphs elastic solid associated\" on 2026-12-14; trusted channel Cognito"
   },
   {
-    "objective_code": "PH-0625-1.5.1.11",
-    "title": "Tension Force Physics Problems",
-    "resource_type": "YouTubeVideo",
-    "provider": "The Organic Chemistry Tutor",
-    "external_url": "https://www.youtube.com/watch?v=F5oqJ5t-pa4",
-    "youtube_video_id": "F5oqJ5t-pa4",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics equation force acceleration same direction\" on 2026-12-14; trusted channel The Organic Chemistry Tutor"
-  },
-  {
     "objective_code": "PH-0625-1.5.1.3",
     "title": "GCSE Physics - Free Body Diagrams & How to Calculate Resultant Forces (2027/28 exams)",
     "resource_type": "YouTubeVideo",
@@ -624,18 +552,6 @@
     "citation_reference": "YouTube search \"IGCSE physics solid friction force two surfaces may impede motion\" on 2026-12-14; trusted channel Physics Online"
   },
   {
-    "objective_code": "PH-0625-1.5.1.8",
-    "title": "KS3 Physics - Friction",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=O3Rygva4jdU",
-    "youtube_video_id": "O3Rygva4jdU",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics friction acts object moving through gas air resistance\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
     "objective_code": "PH-0625-1.5.2.1",
     "title": "GCSE Physics - How Moments Work - Spanners and Seesaws",
     "resource_type": "YouTubeVideo",
@@ -672,18 +588,6 @@
     "citation_reference": "YouTube search \"IGCSE physics Apply principle moments situations those more than one\" on 2026-12-14; trusted channel Cognito"
   },
   {
-    "objective_code": "PH-0625-1.5.2.3",
-    "title": "Principle of Moments GCSE / IGCSE Physics Explained - With Sample Answers + Exam Tips",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=PLJ-L6BxUDM",
-    "youtube_video_id": "PLJ-L6BxUDM",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics Apply principle moments situations one force side pivot\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
     "objective_code": "PH-0625-1.5.2.6",
     "title": "GCSE Physics - How Moments Work - Spanners and Seesaws",
     "resource_type": "YouTubeVideo",
@@ -708,18 +612,6 @@
     "citation_reference": "YouTube search \"IGCSE physics there resultant force resultant moment object equilibrium\" on 2026-12-14; trusted channel FuseSchool - Global Education"
   },
   {
-    "objective_code": "PH-0625-1.5.3.1",
-    "title": "GCSE Physics - How Moments Work - Spanners and Seesaws",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=p7QS4cz-Avs",
-    "youtube_video_id": "p7QS4cz-Avs",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics meant centre gravity\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
     "objective_code": "PH-0625-1.5.3.3",
     "title": "GCSE Physics - How Moments Work - Spanners and Seesaws",
     "resource_type": "YouTubeVideo",
@@ -730,18 +622,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE physics qualitatively effect position centre gravity stability simple objects\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
-    "objective_code": "PH-0625-1.6.1",
-    "title": "Momentum - GCSE & IGCSE Physics Revision (With 2 Exam Question Examples)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=6vNqYXxDLoA",
-    "youtube_video_id": "6vNqYXxDLoA",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics momentum mass velocity equation\" on 2026-12-14; trusted channel Save My Exams"
   },
   {
     "objective_code": "PH-0625-1.6.2",
@@ -840,30 +720,6 @@
     "citation_reference": "YouTube search \"IGCSE physics principle conservation energy apply principle simple examples interpretation\" on 2026-12-14; trusted channel Cognito"
   },
   {
-    "objective_code": "PH-0625-1.7.1.6",
-    "title": "KS3 Physics - Conservation of Energy",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=bkooV0Iijl0",
-    "youtube_video_id": "bkooV0Iijl0",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics principle conservation energy apply principle complex examples involving\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
-    "objective_code": "PH-0625-1.7.2.1",
-    "title": "GCSE Physics - Energy Stores, Transferring Energy & Work Done",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=JGwcDCeYRYo",
-    "youtube_video_id": "JGwcDCeYRYo",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics mechanical electrical work done equal energy transferred\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
     "objective_code": "PH-0625-1.7.2.2",
     "title": "Wave Equation | Waves | Physics | FuseSchool",
     "resource_type": "YouTubeVideo",
@@ -886,18 +742,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE physics radiation Sun main source energy all our energy\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
-    "objective_code": "PH-0625-1.7.3.1",
-    "title": "GCSE Physics - Nuclear Fission - How it Works | Nuclear Reactors | Pros & Cons (2027/28 exams)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=JQEZaJX7NVQ",
-    "youtube_video_id": "JQEZaJX7NVQ",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics useful energy may obtained electrical power generated chemical\" on 2026-12-14; trusted channel Cognito"
   },
   {
     "objective_code": "PH-0625-1.7.3.5",
@@ -948,18 +792,6 @@
     "citation_reference": "YouTube search \"IGCSE physics efficiency useful energy output efficiency 100 total energy\" on 2026-12-14; trusted channel FuseSchool - Global Education"
   },
   {
-    "objective_code": "PH-0625-1.7.4.1",
-    "title": "Power GCSE / IGCSE Physics - How to Calculate Power (with Sample Answers)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=ECyKxmurxyw",
-    "youtube_video_id": "ECyKxmurxyw",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics power work done per unit time also energy\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
     "objective_code": "PH-0625-1.8.1",
     "title": "GCSE Physics - Pressure - Equation & How it Works (2027/28 exams)",
     "resource_type": "YouTubeVideo",
@@ -970,18 +802,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE physics pressure force per unit area equation\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
-    "objective_code": "PH-0625-1.8.2",
-    "title": "GCSE Physics - Atmospheric Pressure",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=s8C2RktZtbM",
-    "youtube_video_id": "s8C2RktZtbM",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics pressure varies force area context everyday examples\" on 2026-12-14; trusted channel Cognito"
   },
   {
     "objective_code": "PH-0625-1.8.3",
@@ -1018,18 +838,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE physics terms changes solids liquids gases gas solid solid\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
-    "objective_code": "PH-0625-2.1.2.6",
-    "title": "Elements, Atoms, Molecules, Ions, Ionic and Molecular Compounds, Cations vs Anions, Chemistry",
-    "resource_type": "YouTubeVideo",
-    "provider": "The Organic Chemistry Tutor",
-    "external_url": "https://www.youtube.com/watch?v=pSJeMJaCkVU",
-    "youtube_video_id": "pSJeMJaCkVU",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics forces distances particles atoms molecules ions electrons motion\" on 2026-12-14; trusted channel The Organic Chemistry Tutor"
   },
   {
     "objective_code": "PH-0625-2.1.2.1",
@@ -1104,18 +912,6 @@
     "citation_reference": "YouTube search \"IGCSE physics motion sometimes known Brownian motion terms random collisions\" on 2026-12-14; trusted channel FuseSchool - Global Education"
   },
   {
-    "objective_code": "PH-0625-2.1.3.3",
-    "title": "Boyle's Law Combined Gas Law - GCSE and IGCSE Physics Revision",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=d_53Sz1sFRg",
-    "youtube_video_id": "d_53Sz1sFRg",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics equation constant fixed mass gas constant temperature graphical\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
     "objective_code": "PH-0625-2.1.3.1",
     "title": "GCSE Physics - Factors Affecting Gas Pressure | How Gas Particles Create Pressure (2027/28 exams)",
     "resource_type": "YouTubeVideo",
@@ -1152,18 +948,6 @@
     "citation_reference": "YouTube search \"IGCSE physics terms motion arrangement particles relative order magnitudes expansion\" on 2026-12-14; trusted channel Cognito"
   },
   {
-    "objective_code": "PH-0625-2.2.2.2",
-    "title": "GCSE Physics - Conduction, Convection & Radiation | How Heat Energy is Transferred (2027/28 exams)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=rUnABMRPzvg",
-    "youtube_video_id": "rUnABMRPzvg",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics increase temperature object terms increase average kinetic energies\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
     "objective_code": "PH-0625-2.2.2.3",
     "title": "Specific Heat Capacity  | Matter | Physics | FuseSchool",
     "resource_type": "YouTubeVideo",
@@ -1186,18 +970,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE physics experiments measure specific heat capacity solid liquid\" on 2026-12-14; trusted channel Physics Online"
-  },
-  {
-    "objective_code": "PH-0625-2.2.3.6",
-    "title": "GCSE Physics - Specific Latent Heat - Vaporisation & Fusion | Equation (2027/28 exams)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=VFwf1JldiJA",
-    "youtube_video_id": "VFwf1JldiJA",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics differences boiling evaporation\" on 2026-12-14; trusted channel Cognito"
   },
   {
     "objective_code": "PH-0625-2.2.3.1",
@@ -1488,18 +1260,6 @@
     "citation_reference": "YouTube search \"IGCSE physics equation wave speed\" on 2026-12-14; trusted channel The Organic Chemistry Tutor"
   },
   {
-    "objective_code": "PH-0625-3.1.5",
-    "title": "Transverse & Longitudinal Waves Explained - GCSE IGCSE Physics",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=ZeetWJFZfWg",
-    "youtube_video_id": "ZeetWJFZfWg",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics transverse wave direction vibration right angles direction propagation\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
     "objective_code": "PH-0625-3.1.9",
     "title": "Wave Diffraction",
     "resource_type": "YouTubeVideo",
@@ -1546,18 +1306,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE physics terms normal angle incidence angle reflection\" on 2026-12-14; trusted channel The Organic Chemistry Tutor"
-  },
-  {
-    "objective_code": "PH-0625-3.2.1.3",
-    "title": "Total Internal Reflection of Light and Critical Angle of Refraction Physics",
-    "resource_type": "YouTubeVideo",
-    "provider": "The Organic Chemistry Tutor",
-    "external_url": "https://www.youtube.com/watch?v=5bkiQob8ikc",
-    "youtube_video_id": "5bkiQob8ikc",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics reflection angle incidence equal angle reflection relationship\" on 2026-12-14; trusted channel The Organic Chemistry Tutor"
   },
   {
     "objective_code": "PH-0625-3.2.1.4",
@@ -1608,18 +1356,6 @@
     "citation_reference": "YouTube search \"IGCSE physics experiment refraction light transparent blocks shapes\" on 2026-12-14; trusted channel Cognito"
   },
   {
-    "objective_code": "PH-0625-3.2.2.7",
-    "title": "Trigonometry | SOH CAH TOA | Sin, Cos, Tan",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=WFH_7n7hpHo",
-    "youtube_video_id": "WFH_7n7hpHo",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics equation sin sin\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
     "objective_code": "PH-0625-3.2.2.3",
     "title": "GCSE Physics - Refraction of waves",
     "resource_type": "YouTubeVideo",
@@ -1630,18 +1366,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE physics passage light through transparent material limited boundaries two\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
-    "objective_code": "PH-0625-3.2.2.4",
-    "title": "Total Internal Reflection: GCSE Physics (Edexcel)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=sxAlityiJWY",
-    "youtube_video_id": "sxAlityiJWY",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics meaning critical angle\" on 2026-12-14; trusted channel Save My Exams"
   },
   {
     "objective_code": "PH-0625-3.2.2.8",
@@ -1702,30 +1426,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE physics Draw ray diagrams formation real image converging lens\" on 2026-12-14; trusted channel Bozeman Science"
-  },
-  {
-    "objective_code": "PH-0625-3.2.3.7",
-    "title": "Lenses: GCSE Physics (Edexcel)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=MgUCXKBaCok",
-    "youtube_video_id": "MgUCXKBaCok",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics single lens magnifying glass\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
-    "objective_code": "PH-0625-3.2.3.4",
-    "title": "Real & Virtual Images: GCSE Physics (Edexcel)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=85Tg3LBKHxs",
-    "youtube_video_id": "85Tg3LBKHxs",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics characteristics image terms enlarged same size diminished upright\" on 2026-12-14; trusted channel Save My Exams"
   },
   {
     "objective_code": "PH-0625-3.2.3.5",
@@ -1798,18 +1498,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE physics main regions electromagnetic spectrum order frequency order wavelength\" on 2026-12-14; trusted channel The Organic Chemistry Tutor"
-  },
-  {
-    "objective_code": "PH-0625-3.3.6",
-    "title": "Electromagnetic (EM) Waves | Edexcel IGCSE Physics",
-    "resource_type": "YouTubeVideo",
-    "provider": "Science with Hazel",
-    "external_url": "https://www.youtube.com/watch?v=bcLp25LflB4",
-    "youtube_video_id": "bcLp25LflB4",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics speed electromagnetic waves vacuum approximately same air\" on 2026-12-14; trusted channel Science with Hazel"
   },
   {
     "objective_code": "PH-0625-3.3.2",
@@ -1908,18 +1596,6 @@
     "citation_reference": "YouTube search \"IGCSE physics production sound vibrating sources\" on 2026-12-14; trusted channel FuseSchool - Global Education"
   },
   {
-    "objective_code": "PH-0625-3.4.10",
-    "title": "Sound Waves: GCSE Physics (AQA)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=Ix3hnEcac6w",
-    "youtube_video_id": "Ix3hnEcac6w",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics compression rarefaction Sound\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
     "objective_code": "PH-0625-3.4.3",
     "title": "GCSE Physics - Sound Waves and Hearing",
     "resource_type": "YouTubeVideo",
@@ -1980,18 +1656,6 @@
     "citation_reference": "YouTube search \"IGCSE physics method involving measurement distance time determining speed sound\" on 2026-12-14; trusted channel FuseSchool - Global Education"
   },
   {
-    "objective_code": "PH-0625-3.4.8",
-    "title": "Echo Sounding and Sonar - GCSE Physics",
-    "resource_type": "YouTubeVideo",
-    "provider": "Physics Online",
-    "external_url": "https://www.youtube.com/watch?v=ae-b9h8bEIY",
-    "youtube_video_id": "ae-b9h8bEIY",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics echo reflection sound waves\" on 2026-12-14; trusted channel Physics Online"
-  },
-  {
     "objective_code": "PH-0625-3.4.9",
     "title": "GCSE Physics - Ultrasound - Prenatal Scanning | Industrial Imaging | Sonar (2027/28 exams)",
     "resource_type": "YouTubeVideo",
@@ -2002,18 +1666,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE physics ultrasound sound frequency higher than kHz\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
-    "objective_code": "PH-0625-3.4.12",
-    "title": "Ultrasound Scanning - GCSE Physics",
-    "resource_type": "YouTubeVideo",
-    "provider": "Physics Online",
-    "external_url": "https://www.youtube.com/watch?v=1cYClaFyW7U",
-    "youtube_video_id": "1cYClaFyW7U",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics uses ultrasound non- destructive testing materials medical scanning\" on 2026-12-14; trusted channel Physics Online"
   },
   {
     "objective_code": "PH-0625-4.1.10",
@@ -2086,18 +1738,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE physics magnetic field region magnetic pole experiences force\" on 2026-12-14; trusted channel FuseSchool - Global Education"
-  },
-  {
-    "objective_code": "PH-0625-4.1.11",
-    "title": "Magnetic Fields GCSE and IGCSE Physics - Complete Exam Revision",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=zUeW8U3XGcg",
-    "youtube_video_id": "zUeW8U3XGcg",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics relative strength magnetic field represented spacing magnetic field\" on 2026-12-14; trusted channel Save My Exams"
   },
   {
     "objective_code": "PH-0625-4.1.6",
@@ -2340,18 +1980,6 @@
     "citation_reference": "YouTube search \"IGCSE physics difference direct current alternating current\" on 2026-12-14; trusted channel Cognito"
   },
   {
-    "objective_code": "PH-0625-4.2.3.6",
-    "title": "Electromotive Force and Potential Difference - GCSE/IGCSE Physics Revision Tips",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=itXN3rPiCRI",
-    "youtube_video_id": "itXN3rPiCRI",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics equation Electromotive force and potential difference\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
     "objective_code": "PH-0625-4.2.3.1",
     "title": "Electromotive Force of a Battery, Internal Resistance and Terminal Voltage",
     "resource_type": "YouTubeVideo",
@@ -2424,18 +2052,6 @@
     "citation_reference": "YouTube search \"IGCSE physics voltmeters analogue digital ranges\" on 2026-12-14; trusted channel Cognito"
   },
   {
-    "objective_code": "PH-0625-4.2.4.4",
-    "title": "IV Graphs: GCSE Physics (Edexcel)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=1njMnFSjD7Q",
-    "youtube_video_id": "1njMnFSjD7Q",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics Sketch current voltage graphs resistor constant resistance filament\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
     "objective_code": "PH-0625-4.2.4.1",
     "title": "Resistivity and Resistance Formula, Conductivity, Temperature Coefficient, Physics Problems",
     "resource_type": "YouTubeVideo",
@@ -2458,18 +2074,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE physics experiment resistance voltmeter ammeter appropriate calculations\" on 2026-12-14; trusted channel Physics Online"
-  },
-  {
-    "objective_code": "PH-0625-4.2.4.3",
-    "title": "Electrical Resistance - GCSE/IGCSE Physics (Full Explanation in 5 Minutes)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=dPDSy8Cmo7Q",
-    "youtube_video_id": "dPDSy8Cmo7Q",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics qualitatively relationship resistance metallic wire length cross-sectional area\" on 2026-12-14; trusted channel Save My Exams"
   },
   {
     "objective_code": "PH-0625-4.2.4.5",
@@ -2568,18 +2172,6 @@
     "citation_reference": "YouTube search \"IGCSE physics calculations fact sum currents entering junction parallel circuit\" on 2026-12-14; trusted channel Cognito"
   },
   {
-    "objective_code": "PH-0625-4.3.2.1",
-    "title": "Current and Voltage in a Series Circuit - WORKED EXAMPLE - GCSE Physics",
-    "resource_type": "YouTubeVideo",
-    "provider": "Physics Online",
-    "external_url": "https://www.youtube.com/watch?v=7noWPKFOxik",
-    "youtube_video_id": "7noWPKFOxik",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics current every point series circuit same\" on 2026-12-14; trusted channel Physics Online"
-  },
-  {
     "objective_code": "PH-0625-4.3.2.2",
     "title": "Series and Parallel Circuits | Electricity | Physics | FuseSchool",
     "resource_type": "YouTubeVideo",
@@ -2640,18 +2232,6 @@
     "citation_reference": "YouTube search \"IGCSE physics parallel circuit current source larger than current branch\" on 2026-12-14; trusted channel Cognito"
   },
   {
-    "objective_code": "PH-0625-4.3.2.10",
-    "title": "Resistors in Parallel Calculations - GCSE Physics",
-    "resource_type": "YouTubeVideo",
-    "provider": "Physics Online",
-    "external_url": "https://www.youtube.com/watch?v=YDqUZolQT1k",
-    "youtube_video_id": "YDqUZolQT1k",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics combined resistance two resistors parallel\" on 2026-12-14; trusted channel Physics Online"
-  },
-  {
     "objective_code": "PH-0625-4.3.2.6",
     "title": "Resistors in Series & Parallel - GCSE Science Required Practical",
     "resource_type": "YouTubeVideo",
@@ -2662,18 +2242,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE physics combined resistance two resistors parallel less than either\" on 2026-12-14; trusted channel Malmesbury Education"
-  },
-  {
-    "objective_code": "PH-0625-4.3.2.7",
-    "title": "Lamps in Series and Parallel Circuits Experiment - GCSE Physics Required Practical",
-    "resource_type": "YouTubeVideo",
-    "provider": "Physics Online",
-    "external_url": "https://www.youtube.com/watch?v=CmOH3HjSQAY",
-    "youtube_video_id": "CmOH3HjSQAY",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics advantages connecting lamps parallel lighting circuit\" on 2026-12-14; trusted channel Physics Online"
   },
   {
     "objective_code": "PH-0625-4.3.3.1",
@@ -2796,30 +2364,6 @@
     "citation_reference": "YouTube search \"IGCSE physics experiment electromagnetic induction\" on 2026-12-14; trusted channel Cognito"
   },
   {
-    "objective_code": "PH-0625-4.5.1.5",
-    "title": "GCSE Physics - Motor Effect - How to Find Force Direction & Strength (2027/28 exams)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=XWL8963-AuQ",
-    "youtube_video_id": "XWL8963-AuQ",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics relative directions force field induced current\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
-    "objective_code": "PH-0625-4.5.1.3",
-    "title": "Factors Affecting Electromagnetic Induction: GCSE Physics (Edexcel)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=bJrQf20Yhzc",
-    "youtube_video_id": "bJrQf20Yhzc",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics factors affecting magnitude induced\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
     "objective_code": "PH-0625-4.5.2.1",
     "title": "GCSE Physics - Generator Effect / Electromagnetic Induction (2026/27 exams)",
     "resource_type": "YouTubeVideo",
@@ -2830,18 +2374,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE physics simple form generator rotating coil rotating magnet slip\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
-    "objective_code": "PH-0625-4.5.2.2",
-    "title": "How to Draw a Graph - WORKED EXAMPLE - GCSE Physics",
-    "resource_type": "YouTubeVideo",
-    "provider": "Physics Online",
-    "external_url": "https://www.youtube.com/watch?v=0fYhiy2Q1cs",
-    "youtube_video_id": "0fYhiy2Q1cs",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics Sketch graphs against time simple generators relate position\" on 2026-12-14; trusted channel Physics Online"
   },
   {
     "objective_code": "PH-0625-4.5.3.4",
@@ -2880,18 +2412,6 @@
     "citation_reference": "YouTube search \"IGCSE physics magnetic effect current relays loudspeakers examples application\" on 2026-12-14; trusted channel FuseSchool - Global Education"
   },
   {
-    "objective_code": "PH-0625-4.5.3.5",
-    "title": "Magnetic Effects of Current: GCSE Physics (Edexcel)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=IJWfTddrPcw",
-    "youtube_video_id": "IJWfTddrPcw",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics effect magnetic field around straight wires solenoids changing\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
     "objective_code": "PH-0625-4.5.4.2",
     "title": "Current & Magnetic Fields | Magnetism | Physics | FuseSchool",
     "resource_type": "YouTubeVideo",
@@ -2926,18 +2446,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE physics direction force beams charged particles magnetic field\" on 2026-12-14; trusted channel Bozeman Science"
-  },
-  {
-    "objective_code": "PH-0625-4.5.5.2",
-    "title": "Alternators and Dynamos | Magnetism | Physics | FuseSchool",
-    "resource_type": "YouTubeVideo",
-    "provider": "FuseSchool - Global Education",
-    "external_url": "https://www.youtube.com/watch?v=AdwWgvIAFQA",
-    "youtube_video_id": "AdwWgvIAFQA",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics operation electric motor action split-ring commutator brushes\" on 2026-12-14; trusted channel FuseSchool - Global Education"
   },
   {
     "objective_code": "PH-0625-4.5.5.1",
@@ -2986,18 +2494,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE physics terms primary secondary step-up step-down\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
-    "objective_code": "PH-0625-4.5.6.3",
-    "title": "GCSE Physics - Transformer Calculations (2026/27 exams)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=IxqUjM8cOcU",
-    "youtube_video_id": "IxqUjM8cOcU",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics equation refer primary secondary\" on 2026-12-14; trusted channel Cognito"
   },
   {
     "objective_code": "PH-0625-4.5.6.7",
@@ -3216,18 +2712,6 @@
     "citation_reference": "YouTube search \"IGCSE physics measurements background radiation corrected count rate\" on 2026-12-14; trusted channel Cognito"
   },
   {
-    "objective_code": "PH-0625-5.2.2.2",
-    "title": "Types of Radiation GCSE and IGCSE Physics - Alpha, Beta & Gamma Explained",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=jK8gKC4i02Y",
-    "youtube_video_id": "jK8gKC4i02Y",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics alpha beta gamma emissions nucleus recalling nature relative\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
     "objective_code": "PH-0625-5.2.2.4",
     "title": "GCSE Physics - Alpha, Beta & Gamma Radiation | How Ionising & Penetrating They Are (2027/28 exams)",
     "resource_type": "YouTubeVideo",
@@ -3262,18 +2746,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE physics isotopes element may radioactive due excess neutrons nucleus\" on 2026-12-14; trusted channel FuseSchool - Global Education"
-  },
-  {
-    "objective_code": "PH-0625-5.2.3.4",
-    "title": "How To Calculate The Effective Nuclear Charge of an Electron",
-    "resource_type": "YouTubeVideo",
-    "provider": "The Organic Chemistry Tutor",
-    "external_url": "https://www.youtube.com/watch?v=JDsMR1bHGO4",
-    "youtube_video_id": "JDsMR1bHGO4",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics effect -decay -decay -emissions nucleus increase stability reduction\" on 2026-12-14; trusted channel The Organic Chemistry Tutor"
   },
   {
     "objective_code": "PH-0625-5.2.3.2",
@@ -3336,30 +2808,6 @@
     "citation_reference": "YouTube search \"IGCSE physics type radiation emitted half-life isotope isotope applications household\" on 2026-12-14; trusted channel FuseSchool - Global Education"
   },
   {
-    "objective_code": "PH-0625-5.2.5.1",
-    "title": "Dangers Of Radiation - GCSE and IGCSE Physics",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=_HMpf6-k7fA",
-    "youtube_video_id": "_HMpf6-k7fA",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics effects ionising nuclear radiations living things cell death\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
-    "objective_code": "PH-0625-5.2.5.2",
-    "title": "Uses of Radiation Explained - GCSE and IGCSE Physics Explained (Medical, Industrial & More)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=BsUhX5JAFqQ",
-    "youtube_video_id": "BsUhX5JAFqQ",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics radioactive materials moved stored safe way\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
     "objective_code": "PH-0625-5.2.5.3",
     "title": "GCSE Physics - Alpha, Beta & Gamma Radiation | How Ionising & Penetrating They Are (2027/28 exams)",
     "resource_type": "YouTubeVideo",
@@ -3370,18 +2818,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE physics safety precautions all ionising radiation terms reducing exposure\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
-    "objective_code": "PH-0625-6.1.1.4",
-    "title": "Orbital Speed - IGCSE Physics",
-    "resource_type": "YouTubeVideo",
-    "provider": "Physics Online",
-    "external_url": "https://www.youtube.com/watch?v=qENsPSk_tuE",
-    "youtube_video_id": "qENsPSk_tuE",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics average orbital speed equation average radius orbit orbital\" on 2026-12-14; trusted channel Physics Online"
   },
   {
     "objective_code": "PH-0625-6.1.2.7",
@@ -3408,42 +2844,6 @@
     "citation_reference": "YouTube search \"IGCSE physics Solar System containing one star Sun eight named\" on 2026-12-14; trusted channel Cognito"
   },
   {
-    "objective_code": "PH-0625-6.1.2.3",
-    "title": "Gravitational Field Strength: GCSE Physics (Edexcel)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=_AtOPiZDWx0",
-    "youtube_video_id": "_AtOPiZDWx0",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics strength gravitational field surface planet depends mass planet\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
-    "objective_code": "PH-0625-6.1.2.4",
-    "title": "Astronomical Distances GCSE Physics and IGCSE - Light Years and AU Explained",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=u5qTzJmDFAk",
-    "youtube_video_id": "u5qTzJmDFAk",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics time takes light travel significant distance objects Solar\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
-    "objective_code": "PH-0625-6.1.2.5",
-    "title": "The Solar System in 6 Minutes - GCSE & IGCSE Physics 2025 Exams",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=HT3uXS7JZTw",
-    "youtube_video_id": "HT3uXS7JZTw",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics Sun contains most mass Solar System explains planets\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
     "objective_code": "PH-0625-6.1.2.6",
     "title": "Circular Orbits | Astrophysics | Physics | FuseSchool",
     "resource_type": "YouTubeVideo",
@@ -3468,18 +2868,6 @@
     "citation_reference": "YouTube search \"IGCSE physics strength Sun gravitational field decreases orbital speeds planets\" on 2026-12-14; trusted channel The Organic Chemistry Tutor"
   },
   {
-    "objective_code": "PH-0625-6.1.2.10",
-    "title": "Orbital Motion - GCSE and IGCSE Physics Revision (With Exam Question Solutions)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=RuS9aCbMDDo",
-    "youtube_video_id": "RuS9aCbMDDo",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics object elliptical orbit travels faster closer Sun conservation\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
     "objective_code": "PH-0625-6.2.1.1",
     "title": "GCSE Physics - Life Cycle of Stars | How Stars are Formed & Destroyed (2027/28 exams)",
     "resource_type": "YouTubeVideo",
@@ -3490,18 +2878,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE physics Sun star medium size consisting mostly hydrogen helium\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
-    "objective_code": "PH-0625-6.2.1.2",
-    "title": "Nuclear Fusion in Stars: GCSE Physics (AQA)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=pgxYalazpEI",
-    "youtube_video_id": "pgxYalazpEI",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics stars powered nuclear reactions release energy stable stars\" on 2026-12-14; trusted channel Save My Exams"
   },
   {
     "objective_code": "PH-0625-6.2.2.1",
@@ -3600,18 +2976,6 @@
     "citation_reference": "YouTube search \"IGCSE physics microwave radiation specific frequency observed all points space\" on 2026-12-14; trusted channel Cognito"
   },
   {
-    "objective_code": "PH-0625-6.2.3.6",
-    "title": "Formation of the Solar System - GCSE & IGCSE Physics - With Examples Questions",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=dqrMrr3O914",
-    "youtube_video_id": "dqrMrr3O914",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE physics CMBR was produced shortly after Universe was formed\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
     "objective_code": "PH-0625-6.2.3.7",
     "title": "GCSE Physics - What is Red Shift? (2026/27 exams)",
     "resource_type": "YouTubeVideo",
@@ -3646,5 +3010,929 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE physics current estimate per second\" on 2026-12-14; trusted channel Cognito"
+  },
+  {
+    "objective_code": "PH-0625-1.1.7",
+    "title": "GCSE Physics Revision \"Vector Diagrams\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=PG8wV022Eu0",
+    "youtube_video_id": "PG8wV022Eu0",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics calculation graphically resultant two vectors right angles limited\" on 2026-12-14; trusted channel Freesciencelessons, 686,779 views"
+  },
+  {
+    "objective_code": "PH-0625-1.2.2",
+    "title": "GCSE Physics Revision \"Speed\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=M_0FRIX8wIM",
+    "youtube_video_id": "M_0FRIX8wIM",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics velocity speed given direction\" on 2026-12-14; trusted channel Freesciencelessons, 408,602 views"
+  },
+  {
+    "objective_code": "PH-0625-1.2.5",
+    "title": "GCSE Physics Revision \"Distance-Time Graphs\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=DkCw2C-DkT0",
+    "youtube_video_id": "DkCw2C-DkT0",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics qualitatively given data shape distance time graph speed\" on 2026-12-14; trusted channel Freesciencelessons, 547,157 views"
+  },
+  {
+    "objective_code": "PH-0625-1.2.7",
+    "title": "Area Under Velocity Time Graphs | Forces & Motion | Physics | FuseSchool",
+    "resource_type": "YouTubeVideo",
+    "provider": "FuseSchool - Global Education",
+    "external_url": "https://www.youtube.com/watch?v=V5E_LLUgbjI",
+    "youtube_video_id": "V5E_LLUgbjI",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics area under speed time graph distance travelled motion\" on 2026-12-14; trusted channel FuseSchool - Global Education, 182,321 views"
+  },
+  {
+    "objective_code": "PH-0625-1.3.1",
+    "title": "Measurement & Vectors | IGCSE Physics 0625 | 1. Motion, Forces and Energy (Part 1)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=AFczzxMSQDg",
+    "youtube_video_id": "AFczzxMSQDg",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics mass measure quantity matter object rest relative observer\" on 2026-12-14; trusted channel IGCSE Study Buddy, 23,299 views"
+  },
+  {
+    "objective_code": "PH-0625-1.3.4",
+    "title": "GCSE Physics Revision \"Gravity and Weight\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=W2aBVbcHr_k",
+    "youtube_video_id": "W2aBVbcHr_k",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics weights masses may compared balance\" on 2026-12-14; trusted channel Freesciencelessons, 622,675 views"
+  },
+  {
+    "objective_code": "PH-0625-1.5.1.9",
+    "title": "GCSE Physics - Elasticity, Spring Constant & Hooke's Law | Force Extension Graphs (2027/28 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=abWi5y6bJ9k",
+    "youtube_video_id": "abWi5y6bJ9k",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics spring constant force per unit extension equation\" on 2026-12-14; trusted channel Cognito, 201,674 views"
+  },
+  {
+    "objective_code": "PH-0625-1.5.1.10",
+    "title": "Stress-Strain Curves in Detail - A Level Physics",
+    "resource_type": "YouTubeVideo",
+    "provider": "Physics Online",
+    "external_url": "https://www.youtube.com/watch?v=aaDfHS5JVsU",
+    "youtube_video_id": "aaDfHS5JVsU",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics term limit proportionality load extension graph point graph\" on 2026-12-14; trusted channel Physics Online, 73,477 views"
+  },
+  {
+    "objective_code": "PH-0625-1.5.1.11",
+    "title": "GCSE Physics Revision \"Resultant Forces\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=PL8ATKipoB4",
+    "youtube_video_id": "PL8ATKipoB4",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics equation force acceleration same direction\" on 2026-12-14; trusted channel Freesciencelessons, 801,847 views"
+  },
+  {
+    "objective_code": "PH-0625-1.5.1.7",
+    "title": "Static Friction and Kinetic Friction Physics Problems With Free Body Diagrams",
+    "resource_type": "YouTubeVideo",
+    "provider": "The Organic Chemistry Tutor",
+    "external_url": "https://www.youtube.com/watch?v=RIBeeW1DSZg",
+    "youtube_video_id": "RIBeeW1DSZg",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics friction acts object moving through liquid\" on 2026-12-14; trusted channel The Organic Chemistry Tutor, 1,820,322 views"
+  },
+  {
+    "objective_code": "PH-0625-1.5.1.8",
+    "title": "GCSE Physics - Terminal Velocity - What Affects Air Resistance | Resultant Force & Acceleration",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=k3AYX5INJ_4",
+    "youtube_video_id": "k3AYX5INJ_4",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics friction acts object moving through gas air resistance\" on 2026-12-14; trusted channel Cognito, 118,086 views"
+  },
+  {
+    "objective_code": "PH-0625-1.5.2.3",
+    "title": "GCSE Physics Revision  \"Moments\" (Triple)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=0RXm47J196Q",
+    "youtube_video_id": "0RXm47J196Q",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics Apply principle moments situations one force side pivot\" on 2026-12-14; trusted channel Freesciencelessons, 297,408 views"
+  },
+  {
+    "objective_code": "PH-0625-1.5.3.1",
+    "title": "GCSE Physics Revision \"Gravity and Weight\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=W2aBVbcHr_k",
+    "youtube_video_id": "W2aBVbcHr_k",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics meant centre gravity\" on 2026-12-14; trusted channel Freesciencelessons, 622,675 views"
+  },
+  {
+    "objective_code": "PH-0625-1.6.1",
+    "title": "GCSE Physics Revision \"Momentum\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=ZtQhlwPxE28",
+    "youtube_video_id": "ZtQhlwPxE28",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics momentum mass velocity equation\" on 2026-12-14; trusted channel Freesciencelessons, 589,134 views"
+  },
+  {
+    "objective_code": "PH-0625-1.7.1.6",
+    "title": "Conservation Of Energy | Energy | Physics | FuseSchool",
+    "resource_type": "YouTubeVideo",
+    "provider": "FuseSchool - Global Education",
+    "external_url": "https://www.youtube.com/watch?v=Um04eHOqGlM",
+    "youtube_video_id": "Um04eHOqGlM",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics principle conservation energy apply principle complex examples involving\" on 2026-12-14; trusted channel FuseSchool - Global Education, 168,269 views"
+  },
+  {
+    "objective_code": "PH-0625-1.7.2.1",
+    "title": "GCSE Physics Revision \"Work done and Energy Transfer\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=PY80j_iNT9Y",
+    "youtube_video_id": "PY80j_iNT9Y",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics mechanical electrical work done equal energy transferred\" on 2026-12-14; trusted channel Freesciencelessons, 554,354 views"
+  },
+  {
+    "objective_code": "PH-0625-1.7.3.1",
+    "title": "Energy Sources  | Energy | Physics  | FuseSchool",
+    "resource_type": "YouTubeVideo",
+    "provider": "FuseSchool - Global Education",
+    "external_url": "https://www.youtube.com/watch?v=jo_IRDLLSNU",
+    "youtube_video_id": "jo_IRDLLSNU",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics useful energy may obtained electrical power generated chemical\" on 2026-12-14; trusted channel FuseSchool - Global Education, 263,698 views"
+  },
+  {
+    "objective_code": "PH-0625-1.7.4.1",
+    "title": "GCSE Physics - Power & Work Done - Equations | Calculations (2027/28 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=Pf5EHVxc4XI",
+    "youtube_video_id": "Pf5EHVxc4XI",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics power work done per unit time also energy\" on 2026-12-14; trusted channel Cognito, 138,511 views"
+  },
+  {
+    "objective_code": "PH-0625-1.8.2",
+    "title": "GCSE Physics Revision \"Pressure in Fluids\" (Triple)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=P08-lYPy1hI",
+    "youtube_video_id": "P08-lYPy1hI",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics pressure varies force area context everyday examples\" on 2026-12-14; trusted channel Freesciencelessons, 388,727 views"
+  },
+  {
+    "objective_code": "PH-0625-2.1.1.1",
+    "title": "1. States of Matter (Cambridge IGCSE Chemistry 0620 for 2026, 2027 & 2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=Wia1om7kwP4",
+    "youtube_video_id": "Wia1om7kwP4",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics distinguishing properties solids liquids gases\" on 2026-12-14; trusted channel IGCSE Study Buddy, 575,826 views"
+  },
+  {
+    "objective_code": "PH-0625-2.1.2.6",
+    "title": "GCSE Physics - Speed, Velocity, Distance & Displacement | Scalar & Vector Quantities (2027/28 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=NZvMXcIztuU",
+    "youtube_video_id": "NZvMXcIztuU",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics forces distances particles atoms molecules ions electrons motion\" on 2026-12-14; trusted channel Cognito, 198,503 views"
+  },
+  {
+    "objective_code": "PH-0625-2.1.3.3",
+    "title": "GCSE Physics - Pressure & Volume | pV = Constant Equation (2027/28 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=NxD7L4B7fRE",
+    "youtube_video_id": "NxD7L4B7fRE",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics equation constant fixed mass gas constant temperature graphical\" on 2026-12-14; trusted channel Cognito, 32,438 views"
+  },
+  {
+    "objective_code": "PH-0625-2.2.1.1",
+    "title": "GCSE Physics - Particle Theory & States of Matter | Solids, Liquids & Gases (2027/28 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=zjkBMk5d3tM",
+    "youtube_video_id": "zjkBMk5d3tM",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics qualitatively thermal expansion solids liquids gases constant pressure\" on 2026-12-14; trusted channel Cognito, 124,938 views"
+  },
+  {
+    "objective_code": "PH-0625-2.2.2.1",
+    "title": "GCSE Physics Revision \"Internal Energy\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=5WVT5NR0iLA",
+    "youtube_video_id": "5WVT5NR0iLA",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics rise temperature object increases internal energy\" on 2026-12-14; trusted channel Freesciencelessons, 536,085 views"
+  },
+  {
+    "objective_code": "PH-0625-2.2.2.2",
+    "title": "GCSE Physics - Specific Heat Capacity | Internal Energy & Temperature (2027/28 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=LUHGFLR2p8k",
+    "youtube_video_id": "LUHGFLR2p8k",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics increase temperature object terms increase average kinetic energies\" on 2026-12-14; trusted channel Cognito, 224,825 views"
+  },
+  {
+    "objective_code": "PH-0625-2.2.3.6",
+    "title": "GCSE Physics - Particle Theory & States of Matter | Solids, Liquids & Gases (2027/28 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=zjkBMk5d3tM",
+    "youtube_video_id": "zjkBMk5d3tM",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics differences boiling evaporation\" on 2026-12-14; trusted channel Cognito, 124,938 views"
+  },
+  {
+    "objective_code": "PH-0625-2.2.3.7",
+    "title": "GCSE Physics - Terminal Velocity - What Affects Air Resistance | Resultant Force & Acceleration",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=k3AYX5INJ_4",
+    "youtube_video_id": "k3AYX5INJ_4",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics temperature surface area air movement over surface affect\" on 2026-12-14; trusted channel Cognito, 118,086 views"
+  },
+  {
+    "objective_code": "PH-0625-2.2.3.4",
+    "title": "GCSE Physics - Particle Theory & States of Matter | Solids, Liquids & Gases (2027/28 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=zjkBMk5d3tM",
+    "youtube_video_id": "zjkBMk5d3tM",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics evaporation terms escape more-energetic particles surface liquid\" on 2026-12-14; trusted channel Cognito, 124,938 views"
+  },
+  {
+    "objective_code": "PH-0625-2.3.2.1",
+    "title": "GCSE Physics - Conduction, Convection & Radiation | How Heat Energy is Transferred (2027/28 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=rUnABMRPzvg",
+    "youtube_video_id": "rUnABMRPzvg",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics convection important method thermal energy transfer liquids gases\" on 2026-12-14; trusted channel Cognito, 259,813 views"
+  },
+  {
+    "objective_code": "PH-0625-2.3.3.4",
+    "title": "GCSE Physics - Conduction, Convection & Radiation | How Heat Energy is Transferred (2027/28 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=rUnABMRPzvg",
+    "youtube_video_id": "rUnABMRPzvg",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics object constant temperature needs transfer energy away object\" on 2026-12-14; trusted channel Cognito, 259,813 views"
+  },
+  {
+    "objective_code": "PH-0625-3.1.5",
+    "title": "Transverse & Longitudinal Waves | Waves | Physics | FuseSchool",
+    "resource_type": "YouTubeVideo",
+    "provider": "FuseSchool - Global Education",
+    "external_url": "https://www.youtube.com/watch?v=0Anh9HthWgQ",
+    "youtube_video_id": "0Anh9HthWgQ",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics transverse wave direction vibration right angles direction propagation\" on 2026-12-14; trusted channel FuseSchool - Global Education, 1,996,489 views"
+  },
+  {
+    "objective_code": "PH-0625-3.1.6",
+    "title": "GCSE Physics - Longitudinal & Transverse Waves - Labelling & Calculating Wave Speed (2027/28 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=1DFAy8MXkMA",
+    "youtube_video_id": "1DFAy8MXkMA",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics longitudinal wave direction vibration parallel direction propagation sound\" on 2026-12-14; trusted channel Cognito, 295,638 views"
+  },
+  {
+    "objective_code": "PH-0625-3.1.10",
+    "title": "Wave Behaviour | Waves | Physics | FuseSchool",
+    "resource_type": "YouTubeVideo",
+    "provider": "FuseSchool - Global Education",
+    "external_url": "https://www.youtube.com/watch?v=BL2MtP7j-xk",
+    "youtube_video_id": "BL2MtP7j-xk",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics wavelength affects diffraction edge\" on 2026-12-14; trusted channel FuseSchool - Global Education, 843,123 views"
+  },
+  {
+    "objective_code": "PH-0625-3.2.1.2",
+    "title": "Ray Diagrams",
+    "resource_type": "YouTubeVideo",
+    "provider": "The Organic Chemistry Tutor",
+    "external_url": "https://www.youtube.com/watch?v=dBOzdoIsOEI",
+    "youtube_video_id": "dBOzdoIsOEI",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics formation optical image plane mirror characteristics same size\" on 2026-12-14; trusted channel The Organic Chemistry Tutor, 599,449 views"
+  },
+  {
+    "objective_code": "PH-0625-3.2.1.3",
+    "title": "Measure the Angle of Refraction using a Protractor - WORKED EXAMPLE - GCSE Physics",
+    "resource_type": "YouTubeVideo",
+    "provider": "Physics Online",
+    "external_url": "https://www.youtube.com/watch?v=_OPx3F1r-PM",
+    "youtube_video_id": "_OPx3F1r-PM",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics reflection angle incidence equal angle reflection relationship\" on 2026-12-14; trusted channel Physics Online, 41,206 views"
+  },
+  {
+    "objective_code": "PH-0625-3.2.2.7",
+    "title": "GCSE Physics Revision \"The Wave Equation\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=Aucu7YshyQ0",
+    "youtube_video_id": "Aucu7YshyQ0",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics equation sin sin\" on 2026-12-14; trusted channel Freesciencelessons, 613,918 views"
+  },
+  {
+    "objective_code": "PH-0625-3.2.2.4",
+    "title": "Total Internal Reflection of Light and Critical Angle of Refraction Physics",
+    "resource_type": "YouTubeVideo",
+    "provider": "The Organic Chemistry Tutor",
+    "external_url": "https://www.youtube.com/watch?v=5bkiQob8ikc",
+    "youtube_video_id": "5bkiQob8ikc",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics meaning critical angle\" on 2026-12-14; trusted channel The Organic Chemistry Tutor, 634,081 views"
+  },
+  {
+    "objective_code": "PH-0625-3.2.2.5",
+    "title": "Total Internal Reflection of Light and Critical Angle of Refraction Physics",
+    "resource_type": "YouTubeVideo",
+    "provider": "The Organic Chemistry Tutor",
+    "external_url": "https://www.youtube.com/watch?v=5bkiQob8ikc",
+    "youtube_video_id": "5bkiQob8ikc",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics internal reflection total internal reflection experimental everyday examples\" on 2026-12-14; trusted channel The Organic Chemistry Tutor, 634,081 views"
+  },
+  {
+    "objective_code": "PH-0625-3.2.3.2",
+    "title": "GCSE Physics Revision \"Convex Lenses\" (Triple)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=KNUcS4NaqDw",
+    "youtube_video_id": "KNUcS4NaqDw",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics terms focal length principal axis principal focus focal\" on 2026-12-14; trusted channel Freesciencelessons, 376,920 views"
+  },
+  {
+    "objective_code": "PH-0625-3.2.3.7",
+    "title": "GCSE Physics Revision \"Magnifying Glasses\" (Triple)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=rHgUcbap328",
+    "youtube_video_id": "rHgUcbap328",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics single lens magnifying glass\" on 2026-12-14; trusted channel Freesciencelessons, 173,481 views"
+  },
+  {
+    "objective_code": "PH-0625-3.2.3.4",
+    "title": "GCSE Physics - How Lenses Work - Convex & Concave Lenses | Real & Virtual Images (2027/28 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=0O3NdG0uWM4",
+    "youtube_video_id": "0O3NdG0uWM4",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics characteristics image terms enlarged same size diminished upright\" on 2026-12-14; trusted channel Cognito, 146,163 views"
+  },
+  {
+    "objective_code": "PH-0625-3.3.6",
+    "title": "GCSE Physics Revision \"Electromagnetic Waves\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=u5vkYjV1V1A",
+    "youtube_video_id": "u5vkYjV1V1A",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics speed electromagnetic waves vacuum approximately same air\" on 2026-12-14; trusted channel Freesciencelessons, 670,917 views"
+  },
+  {
+    "objective_code": "PH-0625-3.4.10",
+    "title": "GCSE Physics Revision \"Sound Waves\" (Triple)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=N_07EkzEhVQ",
+    "youtube_video_id": "N_07EkzEhVQ",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics compression rarefaction Sound\" on 2026-12-14; trusted channel Freesciencelessons, 369,999 views"
+  },
+  {
+    "objective_code": "PH-0625-3.4.8",
+    "title": "GCSE Physics - Sound Waves and Hearing",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=s9wZkP64rAc",
+    "youtube_video_id": "s9wZkP64rAc",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics echo reflection sound waves\" on 2026-12-14; trusted channel Cognito, 602,536 views"
+  },
+  {
+    "objective_code": "PH-0625-3.4.12",
+    "title": "GCSE Physics Revision \"Ultrasound\" (Triple)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=l1F6h9skFXU",
+    "youtube_video_id": "l1F6h9skFXU",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics uses ultrasound non- destructive testing materials medical scanning\" on 2026-12-14; trusted channel Freesciencelessons, 276,831 views"
+  },
+  {
+    "objective_code": "PH-0625-4.1.11",
+    "title": "GCSE Physics Revision \"Magnetic Fields\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=FodEDHaEY68",
+    "youtube_video_id": "FodEDHaEY68",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics relative strength magnetic field represented spacing magnetic field\" on 2026-12-14; trusted channel Freesciencelessons, 552,186 views"
+  },
+  {
+    "objective_code": "PH-0625-4.2.3.6",
+    "title": "Internal Resistance of a Battery, EMF, Cell Terminal Voltage, Physics Problems",
+    "resource_type": "YouTubeVideo",
+    "provider": "The Organic Chemistry Tutor",
+    "external_url": "https://www.youtube.com/watch?v=R1QN_0fcZ_8",
+    "youtube_video_id": "R1QN_0fcZ_8",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics equation Electromotive force and potential difference\" on 2026-12-14; trusted channel The Organic Chemistry Tutor, 680,557 views"
+  },
+  {
+    "objective_code": "PH-0625-4.2.4.4",
+    "title": "IV Characteristics of Resistors, Filament Lamps, Diodes and LEDs - A Level Physics",
+    "resource_type": "YouTubeVideo",
+    "provider": "Physics Online",
+    "external_url": "https://www.youtube.com/watch?v=hfPK6Lxdlfg",
+    "youtube_video_id": "hfPK6Lxdlfg",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics Sketch current voltage graphs resistor constant resistance filament\" on 2026-12-14; trusted channel Physics Online, 88,929 views"
+  },
+  {
+    "objective_code": "PH-0625-4.2.4.3",
+    "title": "GCSE Physics Revision \"Required Practical 3: Resistance\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=YsZeZotYVag",
+    "youtube_video_id": "YsZeZotYVag",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics qualitatively relationship resistance metallic wire length cross-sectional area\" on 2026-12-14; trusted channel Freesciencelessons, 872,012 views"
+  },
+  {
+    "objective_code": "PH-0625-4.3.2.1",
+    "title": "GCSE Physics Revision \"Current in Series Circuits\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=CEBfn4ndQWI",
+    "youtube_video_id": "CEBfn4ndQWI",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics current every point series circuit same\" on 2026-12-14; trusted channel Freesciencelessons, 1,466,575 views"
+  },
+  {
+    "objective_code": "PH-0625-4.3.2.10",
+    "title": "GCSE Physics Revision \"Resistors in Series and Parallel",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=vJRXozSVTI8",
+    "youtube_video_id": "vJRXozSVTI8",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics combined resistance two resistors parallel\" on 2026-12-14; trusted channel Freesciencelessons, 566,178 views"
+  },
+  {
+    "objective_code": "PH-0625-4.3.2.7",
+    "title": "Series and Parallel Circuits - Light Bulb Brightness",
+    "resource_type": "YouTubeVideo",
+    "provider": "The Organic Chemistry Tutor",
+    "external_url": "https://www.youtube.com/watch?v=NjgxXcBfIII",
+    "youtube_video_id": "NjgxXcBfIII",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics advantages connecting lamps parallel lighting circuit\" on 2026-12-14; trusted channel The Organic Chemistry Tutor, 303,619 views"
+  },
+  {
+    "objective_code": "PH-0625-4.4.3",
+    "title": "GCSE Physics - Fuses & Earthing | Safety Precautions to Reduce Risks from Surges (2027/28 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=mcvH4JU2stM",
+    "youtube_video_id": "mcvH4JU2stM",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics operation trip switches fuses choose appropriate fuse ratings\" on 2026-12-14; trusted channel Cognito, 50,926 views"
+  },
+  {
+    "objective_code": "PH-0625-4.5.1.5",
+    "title": "Faraday's Law of Electromagnetic Induction, Magnetic Flux & Induced EMF - Physics & Electromagnetism",
+    "resource_type": "YouTubeVideo",
+    "provider": "The Organic Chemistry Tutor",
+    "external_url": "https://www.youtube.com/watch?v=LDOa7UdfcMQ",
+    "youtube_video_id": "LDOa7UdfcMQ",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics relative directions force field induced current\" on 2026-12-14; trusted channel The Organic Chemistry Tutor, 1,197,355 views"
+  },
+  {
+    "objective_code": "PH-0625-4.5.1.3",
+    "title": "GCSE Physics Revision \"The Generator Effect\" (Triple)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=NjgqJahwsG0",
+    "youtube_video_id": "NjgqJahwsG0",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics factors affecting magnitude induced\" on 2026-12-14; trusted channel Freesciencelessons, 458,072 views"
+  },
+  {
+    "objective_code": "PH-0625-4.5.2.2",
+    "title": "GCSE Physics - Distance-Time Graphs",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=RM02SnuJ0MY",
+    "youtube_video_id": "RM02SnuJ0MY",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics Sketch graphs against time simple generators relate position\" on 2026-12-14; trusted channel Cognito, 1,031,967 views"
+  },
+  {
+    "objective_code": "PH-0625-4.5.3.2",
+    "title": "GCSE Physics - Electromagnetism - Wires | Coils | Solenoids | Electromagnets (2027/28 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=LTfP8yPAVFw",
+    "youtube_video_id": "LTfP8yPAVFw",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics experiment pattern magnetic field direction due currents straight\" on 2026-12-14; trusted channel Cognito, 185,183 views"
+  },
+  {
+    "objective_code": "PH-0625-4.5.3.5",
+    "title": "GCSE Physics Revision  \"Electromagnets\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=dMbWkodL12I",
+    "youtube_video_id": "dMbWkodL12I",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics effect magnetic field around straight wires solenoids changing\" on 2026-12-14; trusted channel Freesciencelessons, 468,501 views"
+  },
+  {
+    "objective_code": "PH-0625-4.5.5.2",
+    "title": "GCSE Physics Revision \"The Electric Motor\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=fiQ38p6vb8o",
+    "youtube_video_id": "fiQ38p6vb8o",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics operation electric motor action split-ring commutator brushes\" on 2026-12-14; trusted channel Freesciencelessons, 628,166 views"
+  },
+  {
+    "objective_code": "PH-0625-4.5.6.3",
+    "title": "GCSE Physics - Power & Work Done - Equations | Calculations (2027/28 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=Pf5EHVxc4XI",
+    "youtube_video_id": "Pf5EHVxc4XI",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics equation refer primary secondary\" on 2026-12-14; trusted channel Cognito, 138,507 views"
+  },
+  {
+    "objective_code": "PH-0625-5.2.1.2",
+    "title": "GCSE Physics Revision \"Background Radiation\" (Triple)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=Z7394DMkfQs",
+    "youtube_video_id": "Z7394DMkfQs",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics sources make significant contribution background radiation radon gas\" on 2026-12-14; trusted channel Freesciencelessons, 314,530 views"
+  },
+  {
+    "objective_code": "PH-0625-5.2.1.4",
+    "title": "GCSE Physics Revision \"Half Life\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=wj9BzGFao8k",
+    "youtube_video_id": "wj9BzGFao8k",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics count rate measured counts counts minute\" on 2026-12-14; trusted channel Freesciencelessons, 843,342 views"
+  },
+  {
+    "objective_code": "PH-0625-5.2.2.1",
+    "title": "GCSE Physics Revision \"Radioactivity\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=F_Y1-JieCrg",
+    "youtube_video_id": "F_Y1-JieCrg",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics emission radiation nucleus spontaneous random direction\" on 2026-12-14; trusted channel Freesciencelessons, 869,225 views"
+  },
+  {
+    "objective_code": "PH-0625-5.2.2.2",
+    "title": "Stable and Unstable Nuclei | Radioactivity | Physics | FuseSchool",
+    "resource_type": "YouTubeVideo",
+    "provider": "FuseSchool - Global Education",
+    "external_url": "https://www.youtube.com/watch?v=UtZw9jfIxXM",
+    "youtube_video_id": "UtZw9jfIxXM",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics alpha beta gamma emissions nucleus recalling nature relative\" on 2026-12-14; trusted channel FuseSchool - Global Education, 1,055,451 views"
+  },
+  {
+    "objective_code": "PH-0625-5.2.3.4",
+    "title": "Nucleophiles and Electrophiles",
+    "resource_type": "YouTubeVideo",
+    "provider": "The Organic Chemistry Tutor",
+    "external_url": "https://www.youtube.com/watch?v=9QZj-F-5PV4",
+    "youtube_video_id": "9QZj-F-5PV4",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics effect -decay -decay -emissions nucleus increase stability reduction\" on 2026-12-14; trusted channel The Organic Chemistry Tutor, 1,009,490 views"
+  },
+  {
+    "objective_code": "PH-0625-5.2.5.1",
+    "title": "GCSE Physics - Alpha, Beta & Gamma Radiation | How Ionising & Penetrating They Are (2027/28 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=1ui5YnYkYpc",
+    "youtube_video_id": "1ui5YnYkYpc",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics effects ionising nuclear radiations living things cell death\" on 2026-12-14; trusted channel Cognito, 168,618 views"
+  },
+  {
+    "objective_code": "PH-0625-5.2.5.2",
+    "title": "GCSE Physics - Alpha, Beta & Gamma Radiation | How Ionising & Penetrating They Are (2027/28 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=1ui5YnYkYpc",
+    "youtube_video_id": "1ui5YnYkYpc",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics radioactive materials moved stored safe way\" on 2026-12-14; trusted channel Cognito, 168,618 views"
+  },
+  {
+    "objective_code": "PH-0625-6.1.1.4",
+    "title": "GCSE Physics Revision \"Orbital Motion\" (Triple)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=okMA18ppu98",
+    "youtube_video_id": "okMA18ppu98",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics average orbital speed equation average radius orbit orbital\" on 2026-12-14; trusted channel Freesciencelessons, 288,271 views"
+  },
+  {
+    "objective_code": "PH-0625-6.1.2.8",
+    "title": "GCSE Physics - Orbits - What They Are | How Orbit Size Relates to an Object's Speed (2027/28 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=hH8FLOhxKks",
+    "youtube_video_id": "hH8FLOhxKks",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics planetary data about orbital distance orbital duration density\" on 2026-12-14; trusted channel Cognito, 37,501 views"
+  },
+  {
+    "objective_code": "PH-0625-6.1.2.2",
+    "title": "The Sun, Stars & Universe | What Light Years Are",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=gNNH7ctGDh0",
+    "youtube_video_id": "gNNH7ctGDh0",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics comparison four planets nearest Sun rocky small four\" on 2026-12-14; trusted channel Cognito, 72,649 views"
+  },
+  {
+    "objective_code": "PH-0625-6.1.2.3",
+    "title": "Gravitational Field Strength",
+    "resource_type": "YouTubeVideo",
+    "provider": "Bozeman Science",
+    "external_url": "https://www.youtube.com/watch?v=4a4p9bW9tRI",
+    "youtube_video_id": "4a4p9bW9tRI",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics strength gravitational field surface planet depends mass planet\" on 2026-12-14; trusted channel Bozeman Science, 182,761 views"
+  },
+  {
+    "objective_code": "PH-0625-6.1.2.4",
+    "title": "How Long Does It Take Light To Travel From The Sun to The Earth",
+    "resource_type": "YouTubeVideo",
+    "provider": "The Organic Chemistry Tutor",
+    "external_url": "https://www.youtube.com/watch?v=2htZbZEHnAk",
+    "youtube_video_id": "2htZbZEHnAk",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics time takes light travel significant distance objects Solar\" on 2026-12-14; trusted channel The Organic Chemistry Tutor, 20,366 views"
+  },
+  {
+    "objective_code": "PH-0625-6.1.2.5",
+    "title": "GCSE Physics Revision \"The Solar System\" (Triple)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=mndRVjMovQk",
+    "youtube_video_id": "mndRVjMovQk",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics Sun contains most mass Solar System explains planets\" on 2026-12-14; trusted channel Freesciencelessons, 397,354 views"
+  },
+  {
+    "objective_code": "PH-0625-6.1.2.10",
+    "title": "GCSE Physics - Orbits - What They Are | How Orbit Size Relates to an Object's Speed (2027/28 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=hH8FLOhxKks",
+    "youtube_video_id": "hH8FLOhxKks",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics object elliptical orbit travels faster closer Sun conservation\" on 2026-12-14; trusted channel Cognito, 37,501 views"
+  },
+  {
+    "objective_code": "PH-0625-6.2.1.2",
+    "title": "GCSE Physics Revision \"Nuclear Fission and Nuclear Fusion\" (Triple)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=onkW8BF5I3Q",
+    "youtube_video_id": "onkW8BF5I3Q",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics stars powered nuclear reactions release energy stable stars\" on 2026-12-14; trusted channel Freesciencelessons, 460,047 views"
+  },
+  {
+    "objective_code": "PH-0625-6.2.3.6",
+    "title": "GCSE Physics - Life Cycle of Stars | How Stars are Formed & Destroyed (2027/28 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=V69KZun35K8",
+    "youtube_video_id": "V69KZun35K8",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics CMBR was produced shortly after Universe was formed\" on 2026-12-14; trusted channel Cognito, 130,716 views"
+  },
+  {
+    "objective_code": "PH-0625-6.2.3.9",
+    "title": "GCSE Physics - Orbits - What They Are | How Orbit Size Relates to an Object's Speed (2027/28 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=hH8FLOhxKks",
+    "youtube_video_id": "hH8FLOhxKks",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE physics Hubble constant ratio speed galaxy moving away Earth\" on 2026-12-14; trusted channel Cognito, 37,501 views"
   }
 ]

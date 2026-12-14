@@ -13,18 +13,6 @@
   },
   {
     "objective_code": "BI-0610-17.4.3",
-    "title": "GCSE Biology Revision - Classification",
-    "resource_type": "YouTubeVideo",
-    "provider": "Freesciencelessons",
-    "external_url": "https://www.youtube.com/watch?v=S2O6sVcUtLU",
-    "youtube_video_id": "S2O6sVcUtLU",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "Freesciencelessons, 'Classification'"
-  },
-  {
-    "objective_code": "BI-0610-17.4.3",
     "title": "Introductory and General Biology",
     "resource_type": "LibreTextsReading",
     "provider": "LibreTexts Biology",
@@ -70,18 +58,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "Cognito, GCSE Biology - Cell Types and Cell Structure"
-  },
-  {
-    "objective_code": "BI-0610-2.1.4",
-    "title": "Introduction to Cells: The Grand Cell Tour",
-    "resource_type": "YouTubeVideo",
-    "provider": "Amoeba Sisters",
-    "external_url": "https://www.youtube.com/watch?v=8IlzKri08kk",
-    "youtube_video_id": "8IlzKri08kk",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "Amoeba Sisters, 'Introduction to Cells'"
   },
   {
     "objective_code": "BI-0610-2.1.4",
@@ -300,18 +276,6 @@
     "citation_reference": "YouTube search \"IGCSE biology main features place animals plants appropriate kingdoms\" on 2026-12-14; trusted channel Cognito"
   },
   {
-    "objective_code": "BI-0610-1.3.5",
-    "title": "GCSE Biology - Structure of a Leaf | Plant Cell Organisation (2027/28 exams)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=c9aUWHleZ_k",
-    "youtube_video_id": "c9aUWHleZ_k",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology main features place organisms groups plant kingdom limited\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
     "objective_code": "BI-0610-1.3.2",
     "title": "Animals: Tour of 9 Phyla",
     "resource_type": "YouTubeVideo",
@@ -384,18 +348,6 @@
     "citation_reference": "YouTube search \"IGCSE biology structure bacterial cell limited cell wall cell membrane\" on 2026-12-14; trusted channel Amoeba Sisters"
   },
   {
-    "objective_code": "BI-0610-2.1.3",
-    "title": "Animal and Plant Cells - GCSE Biology (9-1)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Mr Exham Biology",
-    "external_url": "https://www.youtube.com/watch?v=oTOOZ4kov9k",
-    "youtube_video_id": "oTOOZ4kov9k",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology cell structures listed diagrams images plant animal bacterial\" on 2026-12-14; trusted channel Mr Exham Biology"
-  },
-  {
     "objective_code": "BI-0610-2.1.5",
     "title": "GCSE Biology - Mitosis | Chromosomes | Cell Division | Cytokinesis (2027/28 exams)",
     "resource_type": "YouTubeVideo",
@@ -432,18 +384,6 @@
     "citation_reference": "YouTube search \"IGCSE biology meaning terms cell tissue organ organ system organism\" on 2026-12-14; trusted channel Khan Academy"
   },
   {
-    "objective_code": "BI-0610-2.2.1",
-    "title": "Magnification Calculations: GCSE Biology (Edexcel)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=bP9TdbJVH5U",
-    "youtube_video_id": "bP9TdbJVH5U",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology formula magnification image size actual size\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
     "objective_code": "BI-0610-2.2.3",
     "title": "GCSE Biology - How to convert between nm, um, mm, m and km (2026/27 exams)",
     "resource_type": "YouTubeVideo",
@@ -468,18 +408,6 @@
     "citation_reference": "YouTube search \"IGCSE biology diffusion net movement particles region higher concentration region\" on 2026-12-14; trusted channel Cognito"
   },
   {
-    "objective_code": "BI-0610-3.1.2",
-    "title": "Diffusion - IGCSE & GCSE Biology Revision",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=JPgIY7UStnw",
-    "youtube_video_id": "JPgIY7UStnw",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology energy diffusion comes kinetic energy random movement molecules\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
     "objective_code": "BI-0610-3.1.3",
     "title": "Transport in Cells: Diffusion and Osmosis | Cells | Biology | FuseSchool",
     "resource_type": "YouTubeVideo",
@@ -490,18 +418,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE biology some substances move out cells diffusion through cell\" on 2026-12-14; trusted channel FuseSchool - Global Education"
-  },
-  {
-    "objective_code": "BI-0610-3.1.5",
-    "title": "Factors Affecting Rate of Diffusion - GCSE Biology (9-1) 8.4B",
-    "resource_type": "YouTubeVideo",
-    "provider": "Mr Exham Biology",
-    "external_url": "https://www.youtube.com/watch?v=LpvKf1pk1tE",
-    "youtube_video_id": "LpvKf1pk1tE",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology factors influence diffusion limited surface area temperature concentration\" on 2026-12-14; trusted channel Mr Exham Biology"
   },
   {
     "objective_code": "BI-0610-3.2.7",
@@ -718,42 +634,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE biology specificity enzymes terms complementary shape fit active site\" on 2026-12-14; trusted channel Amoeba Sisters"
-  },
-  {
-    "objective_code": "BI-0610-5.1.8",
-    "title": "IGCSE Biology Core Practical 2  -  Effect of Temperature on an Enzyme",
-    "resource_type": "YouTubeVideo",
-    "provider": "Mr Exham Biology",
-    "external_url": "https://www.youtube.com/watch?v=h__y7MXQ9bo",
-    "youtube_video_id": "h__y7MXQ9bo",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology effect changes temperature enzyme activity terms kinetic energy\" on 2026-12-14; trusted channel Mr Exham Biology"
-  },
-  {
-    "objective_code": "BI-0610-5.1.5",
-    "title": "Enzymes and Temperature | IGCSE & GCSE Biology Revision",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=D1HfOehIBX4",
-    "youtube_video_id": "D1HfOehIBX4",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology effect changes temperature enzyme activity reference optimum temperature\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
-    "objective_code": "BI-0610-5.1.9",
-    "title": "Enzymes & pH - GCSE and IGCSE Biology: How pH Affects Enzyme Activity",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=kYtOWHzNmGc",
-    "youtube_video_id": "kYtOWHzNmGc",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology effect changes enzyme activity terms shape fit denaturation\" on 2026-12-14; trusted channel Save My Exams"
   },
   {
     "objective_code": "BI-0610-6.1.1",
@@ -984,18 +864,6 @@
     "citation_reference": "YouTube search \"IGCSE biology structure human teeth limited enamel dentine pulp nerves\" on 2026-12-14; trusted channel Science with Hazel"
   },
   {
-    "objective_code": "BI-0610-7.3.5",
-    "title": "A-Level Biology - Digestion - Physical & Chemical | Structure of Digestive System (2027/28 exams)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=b5Vg1iaPpHw",
-    "youtube_video_id": "b5Vg1iaPpHw",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology functions types human teeth physical digestion food\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
     "objective_code": "BI-0610-7.3.6",
     "title": "What Does The Stomach Do | Physiology | Biology | FuseSchool",
     "resource_type": "YouTubeVideo",
@@ -1032,18 +900,6 @@
     "citation_reference": "YouTube search \"IGCSE biology chemical digestion breakdown large insoluble molecules small soluble\" on 2026-12-14; trusted channel FuseSchool - Global Education"
   },
   {
-    "objective_code": "BI-0610-7.4.2",
-    "title": "A-Level Biology - Absorption - Adaptations of Ileum | Absorption of Glucose & Lipids (2027/28 exams)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=GErAVO8lPQk",
-    "youtube_video_id": "GErAVO8lPQk",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology role chemical digestion producing small soluble molecules absorbed\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
     "objective_code": "BI-0610-7.4.6",
     "title": "Digestive enzymes | Physiology | Biology | FuseSchool",
     "resource_type": "YouTubeVideo",
@@ -1054,30 +910,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE biology digestion starch digestive system amylase breaks down starch\" on 2026-12-14; trusted channel FuseSchool - Global Education"
-  },
-  {
-    "objective_code": "BI-0610-7.4.3",
-    "title": "Enzymes - GCSE Science Required Practical",
-    "resource_type": "YouTubeVideo",
-    "provider": "Malmesbury Education",
-    "external_url": "https://www.youtube.com/watch?v=8Yqbu56ImXk",
-    "youtube_video_id": "8Yqbu56ImXk",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology functions enzymes follows amylase breaks down starch simple\" on 2026-12-14; trusted channel Malmesbury Education"
-  },
-  {
-    "objective_code": "BI-0610-7.4.7",
-    "title": "A-Level Biology - Digestive Enzymes - Carbohydrases | Lipases | Proteases (2027/28 exams)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=PiaaOYGZGQ8",
-    "youtube_video_id": "PiaaOYGZGQ8",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology digestion protein proteases digestive system pepsin breaks down\" on 2026-12-14; trusted channel Cognito"
   },
   {
     "objective_code": "BI-0610-7.4.4",
@@ -1138,18 +970,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE biology significance villi microvilli increasing internal surface area small\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
-    "objective_code": "BI-0610-7.5.4",
-    "title": "A-Level Biology - Absorption - Adaptations of Ileum | Absorption of Glucose & Lipids (2027/28 exams)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=GErAVO8lPQk",
-    "youtube_video_id": "GErAVO8lPQk",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology structure villus Absorption\" on 2026-12-14; trusted channel Cognito"
   },
   {
     "objective_code": "BI-0610-7.5.5",
@@ -1224,18 +1044,6 @@
     "citation_reference": "YouTube search \"IGCSE biology diagrams images root hair cells functions\" on 2026-12-14; trusted channel Cognito"
   },
   {
-    "objective_code": "BI-0610-8.2.2",
-    "title": "GCSE Biology - Specialised Exchange Surfaces (2026/27 exams)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=GXGNR1NCPjE",
-    "youtube_video_id": "GXGNR1NCPjE",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology large surface area root hairs increases uptake water\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
     "objective_code": "BI-0610-8.2.3",
     "title": "A-Level Biology - Water Transport in Plants - Root Pathways | Xylem | Transpiration (2027/28 exams)",
     "resource_type": "YouTubeVideo",
@@ -1246,18 +1054,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE biology pathway taken water through root stem leaf root\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
-    "objective_code": "BI-0610-8.2.4",
-    "title": "Transpiration IGCSE Biology - Explained in Under 5 Minutes!",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=pMCElWSGFsI",
-    "youtube_video_id": "pMCElWSGFsI",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology suitable stain pathway water through above-ground parts plant\" on 2026-12-14; trusted channel Save My Exams"
   },
   {
     "objective_code": "BI-0610-8.3.1",
@@ -1306,18 +1102,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE biology mechanism water moves upwards xylem terms transpiration pull\" on 2026-12-14; trusted channel FuseSchool - Global Education"
-  },
-  {
-    "objective_code": "BI-0610-8.3.6",
-    "title": "Factors Affecting Transpiration: GCSE Biology (Edexcel)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=9tubvSw22Do",
-    "youtube_video_id": "9tubvSw22Do",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology effects rate transpiration varying following factors temperature wind\" on 2026-12-14; trusted channel Save My Exams"
   },
   {
     "objective_code": "BI-0610-8.3.3",
@@ -1440,18 +1224,6 @@
     "citation_reference": "YouTube search \"IGCSE biology diagrams images atrioventricular semilunar valves mammalian heart\" on 2026-12-14; trusted channel Cognito"
   },
   {
-    "objective_code": "BI-0610-9.2.1",
-    "title": "The Heart - IGCSE/GCSE Biology Revision (Including Worked Examples!)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=osYe6_RBpRQ",
-    "youtube_video_id": "osYe6_RBpRQ",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology diagrams images structures mammalian heart limited muscular wall\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
     "objective_code": "BI-0610-9.2.8",
     "title": "The Circulatory System & The Heart (2027/28 Exams)",
     "resource_type": "YouTubeVideo",
@@ -1474,42 +1246,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE biology functioning heart terms contraction muscles atria ventricles action\" on 2026-12-14; trusted channel Amoeba Sisters"
-  },
-  {
-    "objective_code": "BI-0610-9.2.2",
-    "title": "GCSE Biology - The Circulatory System | The Blood (2027/28 exams)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=c-6ZhcHkB4s",
-    "youtube_video_id": "c-6ZhcHkB4s",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology blood pumped away heart arteries returns heart veins\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
-    "objective_code": "BI-0610-9.2.3",
-    "title": "A-Level Biology - How the Heartbeat is Controlled - Pathway of Excitation | ECGs (2027/28 exams)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=Tqs2fQA2ZiI",
-    "youtube_video_id": "Tqs2fQA2ZiI",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology activity heart may monitored ECG pulse rate listening\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
-    "objective_code": "BI-0610-9.2.11",
-    "title": "Learn About Exercise & Heart Rate in 4 Minutes - GCSE & IGCSE Biology Mock Exam Revision",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=GYLeqvHNOZo",
-    "youtube_video_id": "GYLeqvHNOZo",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology effect physical activity heart rate\" on 2026-12-14; trusted channel Save My Exams"
   },
   {
     "objective_code": "BI-0610-9.2.4",
@@ -1546,18 +1282,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE biology structure arteries veins related pressure blood they transport\" on 2026-12-14; trusted channel Mr Exham Biology"
-  },
-  {
-    "objective_code": "BI-0610-9.3.1",
-    "title": "Blood Vessels GCSE & IGCSE Biology - Everything You Need to Know in 4 Minutes",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=VCbo4Dio9qM",
-    "youtube_video_id": "VCbo4Dio9qM",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology structure arteries veins capillaries limited relative thickness wall\" on 2026-12-14; trusted channel Save My Exams"
   },
   {
     "objective_code": "BI-0610-9.3.5",
@@ -1704,18 +1428,6 @@
     "citation_reference": "YouTube search \"IGCSE biology pathogen disease-causing organism\" on 2026-12-14; trusted channel FuseSchool - Global Education"
   },
   {
-    "objective_code": "BI-0610-10.1.2",
-    "title": "Disease | Edexcel IGCSE Human Biology 4HB1",
-    "resource_type": "YouTubeVideo",
-    "provider": "Science with Hazel",
-    "external_url": "https://www.youtube.com/watch?v=IEHnjUckI2s",
-    "youtube_video_id": "IEHnjUckI2s",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology transmissible disease disease pathogen passed one host another\" on 2026-12-14; trusted channel Science with Hazel"
-  },
-  {
     "objective_code": "BI-0610-10.1.3",
     "title": "How are pathogens spread and controlled | Health | Biology | FuseSchool",
     "resource_type": "YouTubeVideo",
@@ -1764,18 +1476,6 @@
     "citation_reference": "YouTube search \"IGCSE biology pathogen has own antigens have specific shapes\" on 2026-12-14; trusted channel Cognito"
   },
   {
-    "objective_code": "BI-0610-10.1.5",
-    "title": "How are pathogens spread and controlled | Health | Biology | FuseSchool",
-    "resource_type": "YouTubeVideo",
-    "provider": "FuseSchool - Global Education",
-    "external_url": "https://www.youtube.com/watch?v=vO51sFre6fg",
-    "youtube_video_id": "vO51sFre6fg",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology importance following controlling spread disease clean water supply\" on 2026-12-14; trusted channel FuseSchool - Global Education"
-  },
-  {
     "objective_code": "BI-0610-10.1.8",
     "title": "A-Level Biology - Antibodies - Structure & Function in the Immune System (2027/28 exams)",
     "resource_type": "YouTubeVideo",
@@ -1786,30 +1486,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE biology antibodies proteins bind antigens leading direct destruction pathogens\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
-    "objective_code": "BI-0610-10.1.9",
-    "title": "Specific Immune Response: GCSE Biology (Edexcel)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=-VjHeqyGuj8",
-    "youtube_video_id": "-VjHeqyGuj8",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology specific antibodies have complementary shapes fit specific antigens\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
-    "objective_code": "BI-0610-10.1.10",
-    "title": "A-Level Biology - Vaccination & Immunity - Types of Immunity | Herd Immunity (2027/28 exams)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=7g9NA42fVtw",
-    "youtube_video_id": "7g9NA42fVtw",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology active immunity gained after infection pathogen vaccination\" on 2026-12-14; trusted channel Cognito"
   },
   {
     "objective_code": "BI-0610-10.1.11",
@@ -1836,18 +1512,6 @@
     "citation_reference": "YouTube search \"IGCSE biology role vaccination controlling spread diseases\" on 2026-12-14; trusted channel Cognito"
   },
   {
-    "objective_code": "BI-0610-10.1.13",
-    "title": "Antibiotics, Antivirals, and Vaccines",
-    "resource_type": "YouTubeVideo",
-    "provider": "Amoeba Sisters",
-    "external_url": "https://www.youtube.com/watch?v=uVUf_pt7Sh0",
-    "youtube_video_id": "uVUf_pt7Sh0",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology passive immunity short-term defence against pathogen antibodies acquired\" on 2026-12-14; trusted channel Amoeba Sisters"
-  },
-  {
     "objective_code": "BI-0610-10.1.16",
     "title": "Cholera | Health | Biology | FuseSchool",
     "resource_type": "YouTubeVideo",
@@ -1870,18 +1534,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE biology cholera bacterium produces toxin causes secretion chloride ions\" on 2026-12-14; trusted channel FuseSchool - Global Education"
-  },
-  {
-    "objective_code": "BI-0610-11.1.1",
-    "title": "Gas Exchange Surfaces GCSE/IGCSE Biology Revision - Explained in 5 Minutes",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=7R_yJPO1Yxk",
-    "youtube_video_id": "7R_yJPO1Yxk",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology features gas exchange surfaces humans limited large surface\" on 2026-12-14; trusted channel Save My Exams"
   },
   {
     "objective_code": "BI-0610-11.1.6",
@@ -1944,18 +1596,6 @@
     "citation_reference": "YouTube search \"IGCSE biology differences composition inspired expired air\" on 2026-12-14; trusted channel Cognito"
   },
   {
-    "objective_code": "BI-0610-11.1.3",
-    "title": "Ventilation Mechanism | How Breathing Works | Inspiration & Expiration (2027/28 exams)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=rsA-4TroH6Y",
-    "youtube_video_id": "rsA-4TroH6Y",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology differences composition inspired expired air limewater test carbon\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
     "objective_code": "BI-0610-11.1.4",
     "title": "GCSE Biology - The Lungs & Gas Exchange (2027/28 exams)",
     "resource_type": "YouTubeVideo",
@@ -1966,18 +1606,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE biology differences composition inspired expired air limited oxygen carbon\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
-    "objective_code": "BI-0610-11.1.5",
-    "title": "Learn About Exercise & Heart Rate in 4 Minutes - GCSE & IGCSE Biology Mock Exam Revision",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=GYLeqvHNOZo",
-    "youtube_video_id": "GYLeqvHNOZo",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology effects physical activity rate depth breathing\" on 2026-12-14; trusted channel Save My Exams"
   },
   {
     "objective_code": "BI-0610-11.1.11",
@@ -2076,18 +1704,6 @@
     "citation_reference": "YouTube search \"IGCSE biology word equation anaerobic respiration yeast glucose alcohol carbon\" on 2026-12-14; trusted channel Cognito"
   },
   {
-    "objective_code": "BI-0610-12.3.5",
-    "title": "Aerobic vs Anaerobic Respiration - Lactic Acid and Ethanol Fermentation",
-    "resource_type": "YouTubeVideo",
-    "provider": "The Organic Chemistry Tutor",
-    "external_url": "https://www.youtube.com/watch?v=B24EzQOvRWk",
-    "youtube_video_id": "B24EzQOvRWk",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology balanced chemical equation anaerobic respiration yeast 2CO\" on 2026-12-14; trusted channel The Organic Chemistry Tutor"
-  },
-  {
     "objective_code": "BI-0610-12.3.6",
     "title": "Anaerobic Respiration in the Muscles | Physiology | Biology | FuseSchool",
     "resource_type": "YouTubeVideo",
@@ -2146,18 +1762,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE biology diagrams images kidneys ureters bladder urethra\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
-    "objective_code": "BI-0610-13.1.4",
-    "title": "How Kidneys Work in 4 Minutes - Function & Structure - IGCSE & GCSE Biology Revision 2024",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=0OjUkZCtdZk",
-    "youtube_video_id": "0OjUkZCtdZk",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology diagrams images structure kidney limited cortex medulla\" on 2026-12-14; trusted channel Save My Exams"
   },
   {
     "objective_code": "BI-0610-13.1.5",
@@ -2256,18 +1860,6 @@
     "citation_reference": "YouTube search \"IGCSE biology simple reflex arc terms receptor sensory neurone relay\" on 2026-12-14; trusted channel FuseSchool - Global Education"
   },
   {
-    "objective_code": "BI-0610-14.1.6",
-    "title": "Reflex Arc Simple Explanation - IGCSE & GCSE Biology 2024 - The Nervous System Explained",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=U11o9BlagPU",
-    "youtube_video_id": "U11o9BlagPU",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology reflex action means automatically rapidly integrating coordinating stimuli\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
     "objective_code": "BI-0610-14.1.7",
     "title": "Psychology - Synaptic Transmission & Neurotransmitters",
     "resource_type": "YouTubeVideo",
@@ -2302,18 +1894,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE biology events synapse impulse stimulates release neurotransmitter molecules vesicles\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
-    "objective_code": "BI-0610-14.1.10",
-    "title": "Nervous System GCSE/IGCSE Biology - Complete Explanation for All Exam Boards",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=zFGheyovn4A",
-    "youtube_video_id": "zFGheyovn4A",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology synapses ensure impulses travel one direction only\" on 2026-12-14; trusted channel Save My Exams"
   },
   {
     "objective_code": "BI-0610-14.2.1",
@@ -2364,18 +1944,6 @@
     "citation_reference": "YouTube search \"IGCSE biology pupil reflex terms antagonistic action circular radial muscles\" on 2026-12-14; trusted channel Cognito"
   },
   {
-    "objective_code": "BI-0610-14.2.4",
-    "title": "The Eye - IGCSE and GCSE Biology | Parts and Functions Explained",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=OqMvviK0Cm4",
-    "youtube_video_id": "OqMvviK0Cm4",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology pupil reflex limited changes light intensity pupil diameter\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
     "objective_code": "BI-0610-14.2.6",
     "title": "GCSE Biology - How the Eye Works (Part 2) - Accommodation",
     "resource_type": "YouTubeVideo",
@@ -2386,18 +1954,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE biology accommodation view near distant objects terms contraction relaxation\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
-    "objective_code": "BI-0610-14.2.7",
-    "title": "Vision: Crash Course Anatomy & Physiology #18",
-    "resource_type": "YouTubeVideo",
-    "provider": "CrashCourse",
-    "external_url": "https://www.youtube.com/watch?v=o0DYP-u1rNM",
-    "youtube_video_id": "o0DYP-u1rNM",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology distribution rods cones retina human\" on 2026-12-14; trusted channel CrashCourse"
   },
   {
     "objective_code": "BI-0610-14.2.8",
@@ -2472,18 +2028,6 @@
     "citation_reference": "YouTube search \"IGCSE biology role adrenaline control metabolic activity limited increasing blood\" on 2026-12-14; trusted channel Cognito"
   },
   {
-    "objective_code": "BI-0610-14.3.3",
-    "title": "Adrenaline: GCSE Biology (Edexcel)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=Es-6RXXihFU",
-    "youtube_video_id": "Es-6RXXihFU",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology adrenaline hormone secreted fight flight situations effects limited\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
     "objective_code": "BI-0610-14.3.4",
     "title": "GCSE Biology - How We Control Our Body Temperature",
     "resource_type": "YouTubeVideo",
@@ -2494,18 +2038,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE biology nervous hormonal control limited speed action duration effect\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
-    "objective_code": "BI-0610-14.4.1",
-    "title": "Homeostasis and Negative/Positive Feedback",
-    "resource_type": "YouTubeVideo",
-    "provider": "Amoeba Sisters",
-    "external_url": "https://www.youtube.com/watch?v=Iz0Q9nTZCw4",
-    "youtube_video_id": "Iz0Q9nTZCw4",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology homeostasis maintenance constant internal environment\" on 2026-12-14; trusted channel Amoeba Sisters"
   },
   {
     "objective_code": "BI-0610-14.4.3",
@@ -2662,18 +2194,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE biology some bacteria resistant antibiotics reduces effectiveness antibiotics\" on 2026-12-14; trusted channel FuseSchool - Global Education"
-  },
-  {
-    "objective_code": "BI-0610-15.1.5",
-    "title": "Antibiotic Resistance: GCSE Biology (Edexcel)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=oSl4dDoK92w",
-    "youtube_video_id": "oSl4dDoK92w",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology antibiotics only essential limit development resistant bacteria MRSA\" on 2026-12-14; trusted channel Save My Exams"
   },
   {
     "objective_code": "BI-0610-15.1.4",
@@ -2868,18 +2388,6 @@
     "citation_reference": "YouTube search \"IGCSE biology growth pollen tube entry ovule followed fertilisation details\" on 2026-12-14; trusted channel Mr Exham Biology"
   },
   {
-    "objective_code": "BI-0610-16.3.6",
-    "title": "GCSE Biology - Meiosis (2027/28 exams)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=nRAwve3OVp4",
-    "youtube_video_id": "nRAwve3OVp4",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology fertilisation occurs pollen nucleus fuses nucleus ovule\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
     "objective_code": "BI-0610-16.3.8",
     "title": "Plant reproduction - Germination - GCSE Biology (9-1)",
     "resource_type": "YouTubeVideo",
@@ -3036,30 +2544,6 @@
     "citation_reference": "YouTube search \"IGCSE biology role hormones controlling menstrual cycle pregnancy limited FSH\" on 2026-12-14; trusted channel Cognito"
   },
   {
-    "objective_code": "BI-0610-16.6.2",
-    "title": "A-Level Biology - HIV - Structure | How it Replicates | How it Causes AIDS (2027/28 exams)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=2mtcB2FnLAw",
-    "youtube_video_id": "2mtcB2FnLAw",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology human immunodeficiency virus pathogen causes STI\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
-    "objective_code": "BI-0610-16.6.3",
-    "title": "A-Level Biology - HIV - Structure | How it Replicates | How it Causes AIDS (2027/28 exams)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=2mtcB2FnLAw",
-    "youtube_video_id": "2mtcB2FnLAw",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology HIV infection may lead AIDS\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
     "objective_code": "BI-0610-16.6.4",
     "title": "GCSE Biology - Communicable Disease | Viruses (2027/28 exams)",
     "resource_type": "YouTubeVideo",
@@ -3120,18 +2604,6 @@
     "citation_reference": "YouTube search \"IGCSE biology allele alternative form gene\" on 2026-12-14; trusted channel Cognito"
   },
   {
-    "objective_code": "BI-0610-17.1.4",
-    "title": "GCSE Biology - Family Trees / Family Pedigrees (2026/27 exams)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=uhKqmNOiPR8",
-    "youtube_video_id": "uhKqmNOiPR8",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology inheritance sex humans reference chromosomes\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
     "objective_code": "BI-0610-17.1.5",
     "title": "How to Read a Codon Chart",
     "resource_type": "YouTubeVideo",
@@ -3166,18 +2638,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE biology DNA controls cell function controlling production proteins enzymes\" on 2026-12-14; trusted channel Amoeba Sisters"
-  },
-  {
-    "objective_code": "BI-0610-17.1.8",
-    "title": "Protein Synthesis: GCSE Biology (Edexcel)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=TftxvmabnGA",
-    "youtube_video_id": "TftxvmabnGA",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology protein made limited gene coding protein remains nucleus\" on 2026-12-14; trusted channel Save My Exams"
   },
   {
     "objective_code": "BI-0610-17.1.9",
@@ -3324,18 +2784,6 @@
     "citation_reference": "YouTube search \"IGCSE biology genotype genetic make-up organism terms alleles present\" on 2026-12-14; trusted channel Amoeba Sisters"
   },
   {
-    "objective_code": "BI-0610-17.4.4",
-    "title": "Genotype, Phenotype & Punnett Squares | 9-1 GCSE and IGCSE Biology | AQA, Edexcel, CIE, OCR, WJEC",
-    "resource_type": "YouTubeVideo",
-    "provider": "Science with Hazel",
-    "external_url": "https://www.youtube.com/watch?v=39YE7hv1D18",
-    "youtube_video_id": "39YE7hv1D18",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology homozygous having two identical alleles particular gene\" on 2026-12-14; trusted channel Science with Hazel"
-  },
-  {
     "objective_code": "BI-0610-17.4.5",
     "title": "GCSE Biology - Genetic Diagrams | Punett Squares (2027/28 exams)",
     "resource_type": "YouTubeVideo",
@@ -3382,18 +2830,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE biology dominant allele allele expressed present genotype\" on 2026-12-14; trusted channel Mr Exham Biology"
-  },
-  {
-    "objective_code": "BI-0610-17.4.9",
-    "title": "GCSE Biology - Inherited Disorders | Polydactyly | Cystic Fibrosis (2027/28 exams)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=3XhzsN8TpTI",
-    "youtube_video_id": "3XhzsN8TpTI",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology recessive allele allele only expressed there dominant allele\" on 2026-12-14; trusted channel Cognito"
   },
   {
     "objective_code": "BI-0610-17.4.10",
@@ -3444,18 +2880,6 @@
     "citation_reference": "YouTube search \"IGCSE biology Punnett squares crosses result more than one genotype\" on 2026-12-14; trusted channel Amoeba Sisters"
   },
   {
-    "objective_code": "BI-0610-17.4.15",
-    "title": "ABO Blood Groups | A LEVEL & IB BIOLOGY",
-    "resource_type": "YouTubeVideo",
-    "provider": "Science with Hazel",
-    "external_url": "https://www.youtube.com/watch?v=Av26O-ulmiM",
-    "youtube_video_id": "Av26O-ulmiM",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology inheritance ABO blood groups phenotypes blood groups alleles\" on 2026-12-14; trusted channel Science with Hazel"
-  },
-  {
     "objective_code": "BI-0610-17.4.16",
     "title": "Punnett Squares and Sex-Linked Traits (OLD VIDEO)",
     "resource_type": "YouTubeVideo",
@@ -3466,18 +2890,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE biology sex-linked characteristic feature gene responsible located sex chromosome\" on 2026-12-14; trusted channel Amoeba Sisters"
-  },
-  {
-    "objective_code": "BI-0610-17.4.17",
-    "title": "Sex-Linked Characteristics: GCSE Biology (Edexcel)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=OxeuPM6Qs6k",
-    "youtube_video_id": "OxeuPM6Qs6k",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology red-green colour blindness example sex linkage\" on 2026-12-14; trusted channel Save My Exams"
   },
   {
     "objective_code": "BI-0610-17.4.18",
@@ -3492,18 +2904,6 @@
     "citation_reference": "YouTube search \"IGCSE biology genetic diagrams predict results monohybrid crosses involving codominance\" on 2026-12-14; trusted channel Amoeba Sisters"
   },
   {
-    "objective_code": "BI-0610-18.1.1",
-    "title": "KS3 Biology - Variation",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=eWn1mO8rNwQ",
-    "youtube_video_id": "eWn1mO8rNwQ",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology variation differences individuals same species\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
     "objective_code": "BI-0610-18.1.3",
     "title": "Variation | Genetics |  Biology | FuseSchool",
     "resource_type": "YouTubeVideo",
@@ -3514,30 +2914,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE biology discontinuous variation results limited number phenotypes intermediates examples\" on 2026-12-14; trusted channel FuseSchool - Global Education"
-  },
-  {
-    "objective_code": "BI-0610-18.1.4",
-    "title": "Mutations (Updated)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Amoeba Sisters",
-    "external_url": "https://www.youtube.com/watch?v=vl6Vlf2thvI",
-    "youtube_video_id": "vl6Vlf2thvI",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology discontinuous variation usually caused genes only continuous variation\" on 2026-12-14; trusted channel Amoeba Sisters"
-  },
-  {
-    "objective_code": "BI-0610-18.1.5",
-    "title": "Inheritance, Variation & Evolution: AQA GCSE Biology",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=Lz8z8k6VOiI",
-    "youtube_video_id": "Lz8z8k6VOiI",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology examples continuous discontinuous variation\" on 2026-12-14; trusted channel Save My Exams"
   },
   {
     "objective_code": "BI-0610-18.1.9",
@@ -3622,18 +2998,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE biology adaptive features hydrophytes xerophytes environments\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
-    "objective_code": "BI-0610-18.3.4",
-    "title": "Natural Selection and Evolution - GCSE & IGCSE Biology Revision (With Model Answer)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=WMvzR_BNw_U",
-    "youtube_video_id": "WMvzR_BNw_U",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology adaptation process resulting natural selection populations become more\" on 2026-12-14; trusted channel Save My Exams"
   },
   {
     "objective_code": "BI-0610-18.3.1",
@@ -3756,54 +3120,6 @@
     "citation_reference": "YouTube search \"IGCSE biology producer organism makes own organic nutrients usually energy\" on 2026-12-14; trusted channel Cognito"
   },
   {
-    "objective_code": "BI-0610-19.2.5",
-    "title": "KS3 Biology - Food Chains",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=L2LpgyQ8Yoc",
-    "youtube_video_id": "L2LpgyQ8Yoc",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology consumer organism gets energy feeding organisms\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
-    "objective_code": "BI-0610-19.2.6",
-    "title": "GCSE Biology - Pyramids of Biomass (2026/27 exams)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=Tn0_L-8amjM",
-    "youtube_video_id": "Tn0_L-8amjM",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology consumers may classed primary secondary tertiary quaternary according\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
-    "objective_code": "BI-0610-19.2.7",
-    "title": "Ecology - Food Chains and Food Webs - GCSE Biology (9-1)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Mr Exham Biology",
-    "external_url": "https://www.youtube.com/watch?v=BKB6-NbaPTE",
-    "youtube_video_id": "BKB6-NbaPTE",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology herbivore animal gets energy eating plants\" on 2026-12-14; trusted channel Mr Exham Biology"
-  },
-  {
-    "objective_code": "BI-0610-19.2.8",
-    "title": "How & What Animals Eat: Crash Course Zoology #4",
-    "resource_type": "YouTubeVideo",
-    "provider": "CrashCourse",
-    "external_url": "https://www.youtube.com/watch?v=aJKkUFR4eDA",
-    "youtube_video_id": "aJKkUFR4eDA",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology carnivore animal gets energy eating animals\" on 2026-12-14; trusted channel CrashCourse"
-  },
-  {
     "objective_code": "BI-0610-19.2.10",
     "title": "Ecology Review: Food Chains & Webs, Relationships, Nitrogen & Carbon Cycles, Effects on Biodiversity",
     "resource_type": "YouTubeVideo",
@@ -3888,30 +3204,6 @@
     "citation_reference": "YouTube search \"IGCSE biology following trophic levels food webs food chains ecological\" on 2026-12-14; trusted channel Cognito"
   },
   {
-    "objective_code": "BI-0610-19.2.17",
-    "title": "Food Chain Energy Transfer and Loss - GCSE Biology (9-1) 9.8B",
-    "resource_type": "YouTubeVideo",
-    "provider": "Mr Exham Biology",
-    "external_url": "https://www.youtube.com/watch?v=snm56bdTFDM",
-    "youtube_video_id": "snm56bdTFDM",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology transfer energy one trophic level another often not\" on 2026-12-14; trusted channel Mr Exham Biology"
-  },
-  {
-    "objective_code": "BI-0610-19.2.18",
-    "title": "Ecology -  Energy Flow - GCSE Biology (9-1)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Mr Exham Biology",
-    "external_url": "https://www.youtube.com/watch?v=gS8XyJQJBZs",
-    "youtube_video_id": "gS8XyJQJBZs",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology terms energy loss food chains usually have fewer\" on 2026-12-14; trusted channel Mr Exham Biology"
-  },
-  {
     "objective_code": "BI-0610-19.2.19",
     "title": "Food Production - Crop Plants and Greenhouses - GCSE Biology (9-1)",
     "resource_type": "YouTubeVideo",
@@ -3972,18 +3264,6 @@
     "citation_reference": "YouTube search \"IGCSE biology population group organisms one species living same area\" on 2026-12-14; trusted channel Cognito"
   },
   {
-    "objective_code": "BI-0610-19.4.2",
-    "title": "Ecology Key Terms: GCSE Biology (Edexcel)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=d4sRPbFjbC4",
-    "youtube_video_id": "d4sRPbFjbC4",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology community all populations species ecosystem\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
     "objective_code": "BI-0610-19.4.3",
     "title": "GCSE Biology - Abiotic & Biotic Factors (2027/28 exams)",
     "resource_type": "YouTubeVideo",
@@ -4018,18 +3298,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE biology lag exponential stationary death phases sigmoid curve population\" on 2026-12-14; trusted channel Khan Academy"
-  },
-  {
-    "objective_code": "BI-0610-19.4.6",
-    "title": "Per capita population growth and exponential growth | Ecology | AP Biology | Khan Academy",
-    "resource_type": "YouTubeVideo",
-    "provider": "Khan Academy",
-    "external_url": "https://www.youtube.com/watch?v=B_qsI4Q1nNk",
-    "youtube_video_id": "B_qsI4Q1nNk",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology graphs diagrams population growth\" on 2026-12-14; trusted channel Khan Academy"
   },
   {
     "objective_code": "BI-0610-20.1.1",
@@ -4140,18 +3408,6 @@
     "citation_reference": "YouTube search \"IGCSE biology effects untreated sewage excess fertiliser aquatic ecosystems\" on 2026-12-14; trusted channel FuseSchool - Global Education"
   },
   {
-    "objective_code": "BI-0610-20.3.2",
-    "title": "Water Pollution & Eutrophication: GCSE Biology (Edexcel)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Save My Exams",
-    "external_url": "https://www.youtube.com/watch?v=VMHHN0TFJaY",
-    "youtube_video_id": "VMHHN0TFJaY",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology effects non-biodegradable plastics aquatic terrestrial ecosystems\" on 2026-12-14; trusted channel Save My Exams"
-  },
-  {
     "objective_code": "BI-0610-20.3.3",
     "title": "GCSE Chemistry - Air Pollution - How Pollutants are Made | Why They're Harmful (2027/28 exams)",
     "resource_type": "YouTubeVideo",
@@ -4222,30 +3478,6 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE biology organisms become endangered extinct climate change habitat destruction\" on 2026-12-14; trusted channel FuseSchool - Global Education"
-  },
-  {
-    "objective_code": "BI-0610-20.4.7",
-    "title": "A-Level Biology - Maintaining Biodiversity - Reasons To Maintain It | Conservation (2027/28 exams)",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=bOwHbhZ9XHQ",
-    "youtube_video_id": "bOwHbhZ9XHQ",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology reasons conservation programmes limited maintaining increasing biodiversity reducing\" on 2026-12-14; trusted channel Cognito"
-  },
-  {
-    "objective_code": "BI-0610-20.4.4",
-    "title": "KS3 Biology - Extinction & Conservation",
-    "resource_type": "YouTubeVideo",
-    "provider": "Cognito",
-    "external_url": "https://www.youtube.com/watch?v=5LYFJtENp90",
-    "youtube_video_id": "5LYFJtENp90",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology endangered species conserved limited monitoring protecting species habitats\" on 2026-12-14; trusted channel Cognito"
   },
   {
     "objective_code": "BI-0610-20.4.8",
@@ -4332,18 +3564,6 @@
     "citation_reference": "YouTube search \"IGCSE biology fermenters large-scale production useful products bacteria fungi insulin\" on 2026-12-14; trusted channel Mr Exham Biology"
   },
   {
-    "objective_code": "BI-0610-21.2.7",
-    "title": "Fermentation",
-    "resource_type": "YouTubeVideo",
-    "provider": "Amoeba Sisters",
-    "external_url": "https://www.youtube.com/watch?v=YbdkbCU20_M",
-    "youtube_video_id": "YbdkbCU20_M",
-    "start_timestamp_seconds": 0,
-    "end_timestamp_seconds": null,
-    "is_sandboxed": true,
-    "citation_reference": "YouTube search \"IGCSE biology conditions need controlled fermenter temperature oxygen nutrient supply\" on 2026-12-14; trusted channel Amoeba Sisters"
-  },
-  {
     "objective_code": "BI-0610-21.3.1",
     "title": "Genetic Engineering",
     "resource_type": "YouTubeVideo",
@@ -4390,5 +3610,1145 @@
     "end_timestamp_seconds": null,
     "is_sandboxed": true,
     "citation_reference": "YouTube search \"IGCSE biology advantages disadvantages genetically modifying crops soya maize rice\" on 2026-12-14; trusted channel FuseSchool - Global Education"
+  },
+  {
+    "objective_code": "BI-0610-1.3.5",
+    "title": "1. Characteristics & Classification of Living Organisms (Cambridge IGCSE Biology 0610 2026, 27 & 28)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=ZCsotMAYErk",
+    "youtube_video_id": "ZCsotMAYErk",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology main features place organisms groups plant kingdom limited\" on 2026-12-14; trusted channel IGCSE Study Buddy, 826,726 views"
+  },
+  {
+    "objective_code": "BI-0610-2.1.3",
+    "title": "2. Organisation of the Organism | Cells & Specialised Cells | IGCSE Biology 0610 (2026-2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=ZpDRk3nFV-4",
+    "youtube_video_id": "ZpDRk3nFV-4",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology cell structures listed diagrams images plant animal bacterial\" on 2026-12-14; trusted channel IGCSE Study Buddy, 250,634 views"
+  },
+  {
+    "objective_code": "BI-0610-2.1.4",
+    "title": "Structure of Bacteria | Cells | Biology | FuseSchool",
+    "resource_type": "YouTubeVideo",
+    "provider": "FuseSchool - Global Education",
+    "external_url": "https://www.youtube.com/watch?v=lzHdQ0n6o7E",
+    "youtube_video_id": "lzHdQ0n6o7E",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology functions structures listed plant animal bacterial cells\" on 2026-12-14; trusted channel FuseSchool - Global Education, 346,473 views"
+  },
+  {
+    "objective_code": "BI-0610-2.2.1",
+    "title": "A-Level Biology - Magnification & Resolution - Object & Image | Calculations (2027/28 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=xVu3WpLh7pY",
+    "youtube_video_id": "xVu3WpLh7pY",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology formula magnification image size actual size\" on 2026-12-14; trusted channel Cognito, 31,146 views"
+  },
+  {
+    "objective_code": "BI-0610-3.1.2",
+    "title": "3. Movement into and out of cells (Cambridge IGCSE Biology 0610 for exams in 2026,2027 and 2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=TZ5jEVTttkE",
+    "youtube_video_id": "TZ5jEVTttkE",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology energy diffusion comes kinetic energy random movement molecules\" on 2026-12-14; trusted channel IGCSE Study Buddy, 274,518 views"
+  },
+  {
+    "objective_code": "BI-0610-3.1.4",
+    "title": "Diffusion",
+    "resource_type": "YouTubeVideo",
+    "provider": "Amoeba Sisters",
+    "external_url": "https://www.youtube.com/watch?v=jhszFBtBPoI",
+    "youtube_video_id": "jhszFBtBPoI",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology importance diffusion gases solutes living organisms\" on 2026-12-14; trusted channel Amoeba Sisters, 2,874,199 views"
+  },
+  {
+    "objective_code": "BI-0610-3.1.5",
+    "title": "Diffusion - GCSE Biology (9-1)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Mr Exham Biology",
+    "external_url": "https://www.youtube.com/watch?v=xU0u7jpmeP8",
+    "youtube_video_id": "xU0u7jpmeP8",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology factors influence diffusion limited surface area temperature concentration\" on 2026-12-14; trusted channel Mr Exham Biology, 48,392 views"
+  },
+  {
+    "objective_code": "BI-0610-4.1.3",
+    "title": "GCSE Biology - Food Tests Practicals (2027/28 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=2fPwfvbBRT0",
+    "youtube_video_id": "2fPwfvbBRT0",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology iodine solution test starch Benedict solution test reducing\" on 2026-12-14; trusted channel Cognito, 347,218 views"
+  },
+  {
+    "objective_code": "BI-0610-5.1.2",
+    "title": "5. Enzymes (Cambridge IGCSE Biology 0610 for exams in 2026, 2027 and 2028) @IGCSEStudyBuddy",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=RFYJELyPogM",
+    "youtube_video_id": "RFYJELyPogM",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology enzymes proteins involved all metabolic reactions they function\" on 2026-12-14; trusted channel IGCSE Study Buddy, 217,145 views"
+  },
+  {
+    "objective_code": "BI-0610-5.1.8",
+    "title": "GCSE Biology Revision \"Effect of Temperature and pH on Enzymes\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=AgMvvybtRL4",
+    "youtube_video_id": "AgMvvybtRL4",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology effect changes temperature enzyme activity terms kinetic energy\" on 2026-12-14; trusted channel Freesciencelessons, 32,694 views"
+  },
+  {
+    "objective_code": "BI-0610-5.1.5",
+    "title": "GCSE Biology - Enzymes - How Temperature and pH Affect Rate of Reaction (2026/27 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=n9He_FK6nao",
+    "youtube_video_id": "n9He_FK6nao",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology effect changes temperature enzyme activity reference optimum temperature\" on 2026-12-14; trusted channel Cognito, 474,907 views"
+  },
+  {
+    "objective_code": "BI-0610-5.1.9",
+    "title": "How Enzymes Denature | Cells | Biology | FuseSchool",
+    "resource_type": "YouTubeVideo",
+    "provider": "FuseSchool - Global Education",
+    "external_url": "https://www.youtube.com/watch?v=IoDEjeRZ0xE",
+    "youtube_video_id": "IoDEjeRZ0xE",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology effect changes enzyme activity terms shape fit denaturation\" on 2026-12-14; trusted channel FuseSchool - Global Education, 275,411 views"
+  },
+  {
+    "objective_code": "BI-0610-6.1.7",
+    "title": "6. Plant Nutrition (Part 1) | Photosynthesis Equation & Minerals | IGCSE Biology 0610 (2026-2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=OH4BAZH9NSM",
+    "youtube_video_id": "OH4BAZH9NSM",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology need chlorophyll light carbon dioxide photosynthesis appropriate controls\" on 2026-12-14; trusted channel IGCSE Study Buddy, 258,518 views"
+  },
+  {
+    "objective_code": "BI-0610-6.2.1",
+    "title": "11. Gas Exchange in Humans (Cambridge IGCSE Biology 0610 for exams in 2026, 2027 and 2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=SU42tMlGNFw",
+    "youtube_video_id": "SU42tMlGNFw",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology most leaves have large surface area thin these\" on 2026-12-14; trusted channel IGCSE Study Buddy, 191,767 views"
+  },
+  {
+    "objective_code": "BI-0610-7.1.3",
+    "title": "10. Diseases and Immunity (Cambridge IGCSE Biology 0610 for exams in 2026, 2027 and 2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=cYT90345GTo",
+    "youtube_video_id": "cYT90345GTo",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology causes scurvy rickets\" on 2026-12-14; trusted channel IGCSE Study Buddy, 213,929 views"
+  },
+  {
+    "objective_code": "BI-0610-7.3.5",
+    "title": "7. Human Nutrition (Part 1) (1/2) (Cambridge IGCSE Biology 0610 for exams in 2026, 2027 and 2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=RLd3JErC8v4",
+    "youtube_video_id": "RLd3JErC8v4",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology functions types human teeth physical digestion food\" on 2026-12-14; trusted channel IGCSE Study Buddy, 265,229 views"
+  },
+  {
+    "objective_code": "BI-0610-7.4.2",
+    "title": "7. Human Nutrition (Part 2) (2/2) (Cambridge IGCSE Biology 0610 for exams in 2026, 2027 and 2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=LdvFR94uUKk",
+    "youtube_video_id": "LdvFR94uUKk",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology role chemical digestion producing small soluble molecules absorbed\" on 2026-12-14; trusted channel IGCSE Study Buddy, 164,755 views"
+  },
+  {
+    "objective_code": "BI-0610-7.4.3",
+    "title": "GCSE Biology Revision \"Required Practical 5: Effect of pH on Amylase\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=qLSkcs8AYxc",
+    "youtube_video_id": "qLSkcs8AYxc",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology functions enzymes follows amylase breaks down starch simple\" on 2026-12-14; trusted channel Freesciencelessons, 60,135 views"
+  },
+  {
+    "objective_code": "BI-0610-7.4.7",
+    "title": "GCSE Biology Revision \"Digestive Enzymes\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=ypHpbHfDJsA",
+    "youtube_video_id": "ypHpbHfDJsA",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology digestion protein proteases digestive system pepsin breaks down\" on 2026-12-14; trusted channel Freesciencelessons, 77,885 views"
+  },
+  {
+    "objective_code": "BI-0610-7.5.4",
+    "title": "GCSE Biology Revision \"Absorption in the Small Intestine\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=5VW5-VXlWic",
+    "youtube_video_id": "5VW5-VXlWic",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology structure villus Absorption\" on 2026-12-14; trusted channel Freesciencelessons, 551,978 views"
+  },
+  {
+    "objective_code": "BI-0610-8.2.2",
+    "title": "8. Transport in Plants (Part 1) (1/2)(Cambridge IGCSE Biology 0610 for exams in 2026, 2027 and 2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=clcn0rKCJpk",
+    "youtube_video_id": "clcn0rKCJpk",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology large surface area root hairs increases uptake water\" on 2026-12-14; trusted channel IGCSE Study Buddy, 214,932 views"
+  },
+  {
+    "objective_code": "BI-0610-8.2.4",
+    "title": "8. Transport in Plants (Part 2) (2/2)(Cambridge IGCSE Biology 0610 for exams in 2026, 2027 and 2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=KfJnsd1WpZ8",
+    "youtube_video_id": "KfJnsd1WpZ8",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology suitable stain pathway water through above-ground parts plant\" on 2026-12-14; trusted channel IGCSE Study Buddy, 143,187 views"
+  },
+  {
+    "objective_code": "BI-0610-8.3.6",
+    "title": "GCSE Biology Revision \"Transpiration\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=9yTDokLRZs0",
+    "youtube_video_id": "9yTDokLRZs0",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology effects rate transpiration varying following factors temperature wind\" on 2026-12-14; trusted channel Freesciencelessons, 731,156 views"
+  },
+  {
+    "objective_code": "BI-0610-9.2.1",
+    "title": "9. Transport in Animals (Part 1)(1/2)(Cambridge IGCSE Biology 0610 for exams in 2026, 2027 and 2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=EeCD_8fIzdo",
+    "youtube_video_id": "EeCD_8fIzdo",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology diagrams images structures mammalian heart limited muscular wall\" on 2026-12-14; trusted channel IGCSE Study Buddy, 264,353 views"
+  },
+  {
+    "objective_code": "BI-0610-9.2.9",
+    "title": "12. Respiration (Cambridge IGCSE Biology 0610 for exams in 2026, 2027 and 2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=VGkAQSQ2Uk8",
+    "youtube_video_id": "VGkAQSQ2Uk8",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology importance septum separating oxygenated deoxygenated blood\" on 2026-12-14; trusted channel IGCSE Study Buddy, 135,819 views"
+  },
+  {
+    "objective_code": "BI-0610-9.2.2",
+    "title": "GCSE Biology Revision \"The Heart and Circulation\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=bpYaKM2hVFY",
+    "youtube_video_id": "bpYaKM2hVFY",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology blood pumped away heart arteries returns heart veins\" on 2026-12-14; trusted channel Freesciencelessons, 1,316,218 views"
+  },
+  {
+    "objective_code": "BI-0610-9.2.3",
+    "title": "Heartbeat and Pulse | Physiology | Biology | FuseSchool",
+    "resource_type": "YouTubeVideo",
+    "provider": "FuseSchool - Global Education",
+    "external_url": "https://www.youtube.com/watch?v=DLmmN0jy-s0",
+    "youtube_video_id": "DLmmN0jy-s0",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology activity heart may monitored ECG pulse rate listening\" on 2026-12-14; trusted channel FuseSchool - Global Education, 392,143 views"
+  },
+  {
+    "objective_code": "BI-0610-9.2.11",
+    "title": "GCSE Biology - Exercise & Oxygen Debt (2027/28 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=3QIvixsepLI",
+    "youtube_video_id": "3QIvixsepLI",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology effect physical activity heart rate\" on 2026-12-14; trusted channel Cognito, 133,413 views"
+  },
+  {
+    "objective_code": "BI-0610-9.2.5",
+    "title": "GCSE Biology Revision \"Cardiovascular Diseases\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=5wSfCZESRHU",
+    "youtube_video_id": "5wSfCZESRHU",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology coronary heart disease terms blockage coronary arteries possible\" on 2026-12-14; trusted channel Freesciencelessons, 605,352 views"
+  },
+  {
+    "objective_code": "BI-0610-9.3.1",
+    "title": "GCSE Biology Revision \"Arteries, Veins and Capillaries\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=Wx-MrhlOFMk",
+    "youtube_video_id": "Wx-MrhlOFMk",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology structure arteries veins capillaries limited relative thickness wall\" on 2026-12-14; trusted channel Freesciencelessons, 700,420 views"
+  },
+  {
+    "objective_code": "BI-0610-10.1.2",
+    "title": "GCSE Biology - Communicable Disease | Bacterial Disease (2027/28 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=-30_21Juyek",
+    "youtube_video_id": "-30_21Juyek",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology transmissible disease disease pathogen passed one host another\" on 2026-12-14; trusted channel Cognito, 86,800 views"
+  },
+  {
+    "objective_code": "BI-0610-10.1.5",
+    "title": "20. Human Influences on Ecosystems(Part 1)(1/2)(Cambridge IGCSE Biology 0610 for 2026,2027 and 2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=YKFyET878-k",
+    "youtube_video_id": "YKFyET878-k",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology importance following controlling spread disease clean water supply\" on 2026-12-14; trusted channel IGCSE Study Buddy, 111,787 views"
+  },
+  {
+    "objective_code": "BI-0610-10.1.9",
+    "title": "GCSE Biology - Monoclonal Antibodies",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=XrUW54Ea598",
+    "youtube_video_id": "XrUW54Ea598",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology specific antibodies have complementary shapes fit specific antigens\" on 2026-12-14; trusted channel Cognito, 345,789 views"
+  },
+  {
+    "objective_code": "BI-0610-10.1.10",
+    "title": "10. Diseases and Immunity (Cambridge IGCSE Biology 0610 for exams in 2026, 2027 and 2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=cYT90345GTo",
+    "youtube_video_id": "cYT90345GTo",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology active immunity gained after infection pathogen vaccination\" on 2026-12-14; trusted channel IGCSE Study Buddy, 213,929 views"
+  },
+  {
+    "objective_code": "BI-0610-10.1.13",
+    "title": "GCSE Biology - Immune System & Defences | Types of White Blood Cell (2027/28 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=k1oCiR9Y2zQ",
+    "youtube_video_id": "k1oCiR9Y2zQ",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology passive immunity short-term defence against pathogen antibodies acquired\" on 2026-12-14; trusted channel Cognito, 178,087 views"
+  },
+  {
+    "objective_code": "BI-0610-10.1.14",
+    "title": "10. Diseases and Immunity (Cambridge IGCSE Biology 0610 for exams in 2026, 2027 and 2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=cYT90345GTo",
+    "youtube_video_id": "cYT90345GTo",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology importance breast-feeding development passive immunity infants\" on 2026-12-14; trusted channel IGCSE Study Buddy, 213,929 views"
+  },
+  {
+    "objective_code": "BI-0610-10.1.15",
+    "title": "GCSE Biology Revision \"The Immune System\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=HSrrPdJDqxM",
+    "youtube_video_id": "HSrrPdJDqxM",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology memory cells not produced passive immunity\" on 2026-12-14; trusted channel Freesciencelessons, 561,490 views"
+  },
+  {
+    "objective_code": "BI-0610-11.1.1",
+    "title": "A-Level Biology - Human Gas Exchange System - Structure | Adaptations (2027/28 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=EfJ98vWYcNQ",
+    "youtube_video_id": "EfJ98vWYcNQ",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology features gas exchange surfaces humans limited large surface\" on 2026-12-14; trusted channel Cognito, 33,861 views"
+  },
+  {
+    "objective_code": "BI-0610-11.1.3",
+    "title": "11. Gas Exchange in Humans (Cambridge IGCSE Biology 0610 for exams in 2026, 2027 and 2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=SU42tMlGNFw",
+    "youtube_video_id": "SU42tMlGNFw",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology differences composition inspired expired air limewater test carbon\" on 2026-12-14; trusted channel IGCSE Study Buddy, 191,767 views"
+  },
+  {
+    "objective_code": "BI-0610-11.1.10",
+    "title": "GCSE Biology - Exercise & Oxygen Debt (2027/28 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=3QIvixsepLI",
+    "youtube_video_id": "3QIvixsepLI",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology link physical activity rate depth breathing terms increased\" on 2026-12-14; trusted channel Cognito, 133,430 views"
+  },
+  {
+    "objective_code": "BI-0610-11.1.5",
+    "title": "GCSE Biology - Exercise & Oxygen Debt (2027/28 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=3QIvixsepLI",
+    "youtube_video_id": "3QIvixsepLI",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology effects physical activity rate depth breathing\" on 2026-12-14; trusted channel Cognito, 133,430 views"
+  },
+  {
+    "objective_code": "BI-0610-12.3.2",
+    "title": "GCSE Biology Revision \"Respiration\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=ZKAaDbTP6Dc",
+    "youtube_video_id": "ZKAaDbTP6Dc",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology anaerobic respiration releases much less energy per glucose\" on 2026-12-14; trusted channel Freesciencelessons, 789,091 views"
+  },
+  {
+    "objective_code": "BI-0610-12.3.5",
+    "title": "Anaerobic respiration by yeast – fermentation | Physiology | Biology | FuseSchool",
+    "resource_type": "YouTubeVideo",
+    "provider": "FuseSchool - Global Education",
+    "external_url": "https://www.youtube.com/watch?v=mhwUc84xBZA",
+    "youtube_video_id": "mhwUc84xBZA",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology balanced chemical equation anaerobic respiration yeast 2CO\" on 2026-12-14; trusted channel FuseSchool - Global Education, 274,413 views"
+  },
+  {
+    "objective_code": "BI-0610-12.3.4",
+    "title": "What Is Anaerobic Respiration | Physiology | Biology | FuseSchool",
+    "resource_type": "YouTubeVideo",
+    "provider": "FuseSchool - Global Education",
+    "external_url": "https://www.youtube.com/watch?v=HZtXLhm7ISA",
+    "youtube_video_id": "HZtXLhm7ISA",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology word equation anaerobic respiration muscles during vigorous exercise\" on 2026-12-14; trusted channel FuseSchool - Global Education, 751,590 views"
+  },
+  {
+    "objective_code": "BI-0610-13.1.4",
+    "title": "13. Excretion in Humans (Cambridge IGCSE Biology 0610 for exams in 2026, 2027 and 2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=0PHpYBhdo3o",
+    "youtube_video_id": "0PHpYBhdo3o",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology diagrams images structure kidney limited cortex medulla\" on 2026-12-14; trusted channel IGCSE Study Buddy, 196,812 views"
+  },
+  {
+    "objective_code": "BI-0610-13.1.8",
+    "title": "19. Organisms & Their Environment (Part 2)(2/2)(Cambridge IGCSE Biology 0610 for 2026,2027 and 2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=uhoao1FSwR0",
+    "youtube_video_id": "uhoao1FSwR0",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology deamination removal nitrogen-containing part amino acids form urea\" on 2026-12-14; trusted channel IGCSE Study Buddy, 100,242 views"
+  },
+  {
+    "objective_code": "BI-0610-13.1.9",
+    "title": "13. Excretion in Humans (Cambridge IGCSE Biology 0610 for exams in 2026, 2027 and 2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=0PHpYBhdo3o",
+    "youtube_video_id": "0PHpYBhdo3o",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology importance excretion limited toxicity urea\" on 2026-12-14; trusted channel IGCSE Study Buddy, 196,812 views"
+  },
+  {
+    "objective_code": "BI-0610-14.1.6",
+    "title": "14.Coordination and Response(Part 1)(1/4)(Cambridge IGCSE Biology 0610 for exams in 2026, 2027,2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=eIuSSpj98uM",
+    "youtube_video_id": "eIuSSpj98uM",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology reflex action means automatically rapidly integrating coordinating stimuli\" on 2026-12-14; trusted channel IGCSE Study Buddy, 290,462 views"
+  },
+  {
+    "objective_code": "BI-0610-14.1.10",
+    "title": "Synapses - GCSE/IGCSE Biology Revision (Everything You Need for Exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Save My Exams",
+    "external_url": "https://www.youtube.com/watch?v=6XsMNd_yXug",
+    "youtube_video_id": "6XsMNd_yXug",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology synapses ensure impulses travel one direction only\" on 2026-12-14; trusted channel Save My Exams, 20,075 views"
+  },
+  {
+    "objective_code": "BI-0610-14.2.4",
+    "title": "GCSE Biology - How the Eye Works (Part 1) - Structure of the Eye & Iris Reflex",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=9SGAicn9rXY",
+    "youtube_video_id": "9SGAicn9rXY",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology pupil reflex limited changes light intensity pupil diameter\" on 2026-12-14; trusted channel Cognito, 717,483 views"
+  },
+  {
+    "objective_code": "BI-0610-14.2.7",
+    "title": "GCSE Biology - How the Eye Works (Part 2) - Accommodation",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=-BqvOucCTYg",
+    "youtube_video_id": "-BqvOucCTYg",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology distribution rods cones retina human\" on 2026-12-14; trusted channel Cognito, 499,626 views"
+  },
+  {
+    "objective_code": "BI-0610-14.3.3",
+    "title": "14. Coordination and Response(Part 3)(3/4)(Cambridge IGCSE Biology 0610 for exams in 2026,2027,2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=qKC-9KIEkuI",
+    "youtube_video_id": "qKC-9KIEkuI",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology adrenaline hormone secreted fight flight situations effects limited\" on 2026-12-14; trusted channel IGCSE Study Buddy, 130,636 views"
+  },
+  {
+    "objective_code": "BI-0610-14.4.1",
+    "title": "Homeostasis and the Skin - GCSE Biology (9-1)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Mr Exham Biology",
+    "external_url": "https://www.youtube.com/watch?v=RFi1PKT9Nms",
+    "youtube_video_id": "RFi1PKT9Nms",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology homeostasis maintenance constant internal environment\" on 2026-12-14; trusted channel Mr Exham Biology, 94,107 views"
+  },
+  {
+    "objective_code": "BI-0610-14.4.6",
+    "title": "Integumentary System",
+    "resource_type": "YouTubeVideo",
+    "provider": "Amoeba Sisters",
+    "external_url": "https://www.youtube.com/watch?v=t1iQHHJ0YyE",
+    "youtube_video_id": "t1iQHHJ0YyE",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology diagrams images skin hairs hair erector muscles sweat\" on 2026-12-14; trusted channel Amoeba Sisters, 1,677,247 views"
+  },
+  {
+    "objective_code": "BI-0610-14.4.7",
+    "title": "14. Coordination and response(Part 4)(4/4)(Cambridge IGCSE Biology 0610 for exams in 2026,2027,2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=BpVaKNkcCO4",
+    "youtube_video_id": "BpVaKNkcCO4",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology maintenance constant internal body temperature mammals terms insulation\" on 2026-12-14; trusted channel IGCSE Study Buddy, 126,044 views"
+  },
+  {
+    "objective_code": "BI-0610-15.1.5",
+    "title": "GCSE Biology Revision \"Evidence for Evolution: Resistant Bacteria\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=L8XYxNqEJqI",
+    "youtube_video_id": "L8XYxNqEJqI",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology antibiotics only essential limit development resistant bacteria MRSA\" on 2026-12-14; trusted channel Freesciencelessons, 260,725 views"
+  },
+  {
+    "objective_code": "BI-0610-16.2.3",
+    "title": "16. Reproduction (Part 1) (1/2) (Cambridge IGCSE Biology 0610 for exams in 2026, 2027 and 2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=KjcqMkXAyok",
+    "youtube_video_id": "KjcqMkXAyok",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology nuclei gametes haploid nucleus zygote diploid\" on 2026-12-14; trusted channel IGCSE Study Buddy, 228,867 views"
+  },
+  {
+    "objective_code": "BI-0610-16.3.6",
+    "title": "GCSE & KS3 Biology - Plant Reproduction | Anatomy & Pollination",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=g2Y_IlEWXyE",
+    "youtube_video_id": "g2Y_IlEWXyE",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology fertilisation occurs pollen nucleus fuses nucleus ovule\" on 2026-12-14; trusted channel Cognito, 101,772 views"
+  },
+  {
+    "objective_code": "BI-0610-16.3.7",
+    "title": "GCSE & KS3 Biology - Plant Reproduction | Anatomy & Pollination",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=g2Y_IlEWXyE",
+    "youtube_video_id": "g2Y_IlEWXyE",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology structural adaptations insect-pollinated wind-pollinated flowers\" on 2026-12-14; trusted channel Cognito, 101,772 views"
+  },
+  {
+    "objective_code": "BI-0610-16.4.7",
+    "title": "16. Reproduction (Part 2) (2/2) (Cambridge IGCSE Biology 0610 for exams in 2026, 2027 and 2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=vL6HlUM8WIU",
+    "youtube_video_id": "vL6HlUM8WIU",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology early development zygote forms embryo ball cells implants\" on 2026-12-14; trusted channel IGCSE Study Buddy, 187,208 views"
+  },
+  {
+    "objective_code": "BI-0610-16.4.10",
+    "title": "16. Reproduction (Part 2) (2/2) (Cambridge IGCSE Biology 0610 for exams in 2026, 2027 and 2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=vL6HlUM8WIU",
+    "youtube_video_id": "vL6HlUM8WIU",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology some pathogens toxins pass across placenta affect fetus\" on 2026-12-14; trusted channel IGCSE Study Buddy, 187,208 views"
+  },
+  {
+    "objective_code": "BI-0610-16.6.1",
+    "title": "16. Reproduction (Part 2) (2/2) (Cambridge IGCSE Biology 0610 for exams in 2026, 2027 and 2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=vL6HlUM8WIU",
+    "youtube_video_id": "vL6HlUM8WIU",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology sexually transmitted infection infection transmitted through sexual contact\" on 2026-12-14; trusted channel IGCSE Study Buddy, 187,208 views"
+  },
+  {
+    "objective_code": "BI-0610-16.6.2",
+    "title": "GCSE Biology Revision \"Measles and HIV\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=K5zFxfbmC1M",
+    "youtube_video_id": "K5zFxfbmC1M",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology human immunodeficiency virus pathogen causes STI\" on 2026-12-14; trusted channel Freesciencelessons, 420,133 views"
+  },
+  {
+    "objective_code": "BI-0610-16.6.3",
+    "title": "10. Diseases and Immunity (Cambridge IGCSE Biology 0610 for exams in 2026, 2027 and 2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=cYT90345GTo",
+    "youtube_video_id": "cYT90345GTo",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology HIV infection may lead AIDS\" on 2026-12-14; trusted channel IGCSE Study Buddy, 213,929 views"
+  },
+  {
+    "objective_code": "BI-0610-17.1.4",
+    "title": "17. Inheritance (Part 1) (1/2) (Cambridge IGCSE Biology 0610 for exams in 2026, 2027 and 2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=AqCGeYWzwnM",
+    "youtube_video_id": "AqCGeYWzwnM",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology inheritance sex humans reference chromosomes\" on 2026-12-14; trusted channel IGCSE Study Buddy, 227,725 views"
+  },
+  {
+    "objective_code": "BI-0610-17.1.8",
+    "title": "GCSE Biology Revision \"Protein Synthesis\" (Triple)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=1GgNNYZ47rk",
+    "youtube_video_id": "1GgNNYZ47rk",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology protein made limited gene coding protein remains nucleus\" on 2026-12-14; trusted channel Freesciencelessons, 630,681 views"
+  },
+  {
+    "objective_code": "BI-0610-17.4.3",
+    "title": "18. Variation and Selection(Part 1)(1/2)(Cambridge IGCSE Biology 0610 for exams in 2026,2027, 2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=dken1moUNKc",
+    "youtube_video_id": "dken1moUNKc",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology phenotype observable features organism\" on 2026-12-14; trusted channel IGCSE Study Buddy, 120,943 views"
+  },
+  {
+    "objective_code": "BI-0610-17.4.4",
+    "title": "GCSE Biology Revision \"Alleles\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=reVLRjZIh3c",
+    "youtube_video_id": "reVLRjZIh3c",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology homozygous having two identical alleles particular gene\" on 2026-12-14; trusted channel Freesciencelessons, 601,376 views"
+  },
+  {
+    "objective_code": "BI-0610-17.4.9",
+    "title": "17. Inheritance (Part 2) (2/2) (Cambridge IGCSE Biology 0610 for exams in 2026, 2027 and 2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=IHkShmHVdpk",
+    "youtube_video_id": "IHkShmHVdpk",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology recessive allele allele only expressed there dominant allele\" on 2026-12-14; trusted channel IGCSE Study Buddy, 117,196 views"
+  },
+  {
+    "objective_code": "BI-0610-17.4.14",
+    "title": "Codominance | Genetics | Biology | FuseSchool",
+    "resource_type": "YouTubeVideo",
+    "provider": "FuseSchool - Global Education",
+    "external_url": "https://www.youtube.com/watch?v=_sWbQadFCso",
+    "youtube_video_id": "_sWbQadFCso",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology codominance situation alleles heterozygous organisms contribute phenotype\" on 2026-12-14; trusted channel FuseSchool - Global Education, 202,504 views"
+  },
+  {
+    "objective_code": "BI-0610-17.4.15",
+    "title": "Multiple Alleles (ABO Blood Types) and Punnett Squares",
+    "resource_type": "YouTubeVideo",
+    "provider": "Amoeba Sisters",
+    "external_url": "https://www.youtube.com/watch?v=9O5JQqlngFY",
+    "youtube_video_id": "9O5JQqlngFY",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology inheritance ABO blood groups phenotypes blood groups alleles\" on 2026-12-14; trusted channel Amoeba Sisters, 3,423,423 views"
+  },
+  {
+    "objective_code": "BI-0610-17.4.17",
+    "title": "17. Inheritance (Part 2) (2/2) (Cambridge IGCSE Biology 0610 for exams in 2026, 2027 and 2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=IHkShmHVdpk",
+    "youtube_video_id": "IHkShmHVdpk",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology red-green colour blindness example sex linkage\" on 2026-12-14; trusted channel IGCSE Study Buddy, 117,196 views"
+  },
+  {
+    "objective_code": "BI-0610-18.1.1",
+    "title": "18. Variation and Selection (Part 2)(2/2)(Cambridge IGCSE Biology 0610 for exams in 2026,2027,2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=hMLuAzzVNrU",
+    "youtube_video_id": "hMLuAzzVNrU",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology variation differences individuals same species\" on 2026-12-14; trusted channel IGCSE Study Buddy, 78,391 views"
+  },
+  {
+    "objective_code": "BI-0610-18.1.2",
+    "title": "GCSE Biology Revision \"Variation\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=_LoPYfhTgeI",
+    "youtube_video_id": "_LoPYfhTgeI",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology continuous variation results range phenotypes two extremes examples\" on 2026-12-14; trusted channel Freesciencelessons, 602,534 views"
+  },
+  {
+    "objective_code": "BI-0610-18.1.4",
+    "title": "18. Variation and Selection(Part 1)(1/2)(Cambridge IGCSE Biology 0610 for exams in 2026,2027, 2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=dken1moUNKc",
+    "youtube_video_id": "dken1moUNKc",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology discontinuous variation usually caused genes only continuous variation\" on 2026-12-14; trusted channel IGCSE Study Buddy, 120,943 views"
+  },
+  {
+    "objective_code": "BI-0610-18.1.5",
+    "title": "18. Variation and Selection(Part 1)(1/2)(Cambridge IGCSE Biology 0610 for exams in 2026,2027, 2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=dken1moUNKc",
+    "youtube_video_id": "dken1moUNKc",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology examples continuous discontinuous variation\" on 2026-12-14; trusted channel IGCSE Study Buddy, 120,943 views"
+  },
+  {
+    "objective_code": "BI-0610-18.1.7",
+    "title": "Variation and Mutation - GCSE Biology (9-1)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Mr Exham Biology",
+    "external_url": "https://www.youtube.com/watch?v=3_wkToMe_RE",
+    "youtube_video_id": "3_wkToMe_RE",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology mutation way new alleles formed\" on 2026-12-14; trusted channel Mr Exham Biology, 55,218 views"
+  },
+  {
+    "objective_code": "BI-0610-18.3.4",
+    "title": "GCSE Biology Revision \"Evolution by Natural Selection\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=7RraYCKvTXc",
+    "youtube_video_id": "7RraYCKvTXc",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology adaptation process resulting natural selection populations become more\" on 2026-12-14; trusted channel Freesciencelessons, 473,130 views"
+  },
+  {
+    "objective_code": "BI-0610-19.2.1",
+    "title": "19. Organisms & Their Environment (Part 1)(1/2)(Cambridge IGCSE Biology 0610 for 2026,2027 and 2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=dnXRbSCi04M",
+    "youtube_video_id": "dnXRbSCi04M",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology food chain showing transfer energy one organism next\" on 2026-12-14; trusted channel IGCSE Study Buddy, 133,869 views"
+  },
+  {
+    "objective_code": "BI-0610-19.2.5",
+    "title": "GCSE Biology Revision \"Food Chains and Predator-Prey Cycles\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=dRFQ8rZCK6Q",
+    "youtube_video_id": "dRFQ8rZCK6Q",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology consumer organism gets energy feeding organisms\" on 2026-12-14; trusted channel Freesciencelessons, 410,675 views"
+  },
+  {
+    "objective_code": "BI-0610-19.2.6",
+    "title": "GCSE Biology Revision \"Trophic Levels\" (Triple)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=AFC5LQ3KnvU",
+    "youtube_video_id": "AFC5LQ3KnvU",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology consumers may classed primary secondary tertiary quaternary according\" on 2026-12-14; trusted channel Freesciencelessons, 134,717 views"
+  },
+  {
+    "objective_code": "BI-0610-19.2.7",
+    "title": "GCSE Biology - Trophic Levels - Producers, Consumers, Herbivores & Carnivores (2026/27 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=D1In8W2qev4",
+    "youtube_video_id": "D1In8W2qev4",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology herbivore animal gets energy eating plants\" on 2026-12-14; trusted channel Cognito, 320,449 views"
+  },
+  {
+    "objective_code": "BI-0610-19.2.8",
+    "title": "GCSE Biology - Trophic Levels - Producers, Consumers, Herbivores & Carnivores (2026/27 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=D1In8W2qev4",
+    "youtube_video_id": "D1In8W2qev4",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology carnivore animal gets energy eating animals\" on 2026-12-14; trusted channel Cognito, 320,449 views"
+  },
+  {
+    "objective_code": "BI-0610-19.2.9",
+    "title": "GCSE Biology Revision \"Decomposition\" (Triple)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=6utMftGxuaI",
+    "youtube_video_id": "6utMftGxuaI",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology decomposer organism gets energy dead waste organic material\" on 2026-12-14; trusted channel Freesciencelessons, 283,314 views"
+  },
+  {
+    "objective_code": "BI-0610-19.2.17",
+    "title": "GCSE Biology - Trophic Levels - Producers, Consumers, Herbivores & Carnivores (2026/27 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=D1In8W2qev4",
+    "youtube_video_id": "D1In8W2qev4",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology transfer energy one trophic level another often not\" on 2026-12-14; trusted channel Cognito, 320,449 views"
+  },
+  {
+    "objective_code": "BI-0610-19.2.18",
+    "title": "GCSE Biology - Trophic Levels - Producers, Consumers, Herbivores & Carnivores (2026/27 exams)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Cognito",
+    "external_url": "https://www.youtube.com/watch?v=D1In8W2qev4",
+    "youtube_video_id": "D1In8W2qev4",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology terms energy loss food chains usually have fewer\" on 2026-12-14; trusted channel Cognito, 320,449 views"
+  },
+  {
+    "objective_code": "BI-0610-19.4.2",
+    "title": "Populations, communities, and ecosystems | Middle school biology | Khan Academy",
+    "resource_type": "YouTubeVideo",
+    "provider": "Khan Academy",
+    "external_url": "https://www.youtube.com/watch?v=xzINev2Bd8s",
+    "youtube_video_id": "xzINev2Bd8s",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology community all populations species ecosystem\" on 2026-12-14; trusted channel Khan Academy, 41,645 views"
+  },
+  {
+    "objective_code": "BI-0610-19.4.6",
+    "title": "Exponential and logistic growth in populations | High school biology | Khan Academy",
+    "resource_type": "YouTubeVideo",
+    "provider": "Khan Academy",
+    "external_url": "https://www.youtube.com/watch?v=KyAKEisg2PQ",
+    "youtube_video_id": "KyAKEisg2PQ",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology graphs diagrams population growth\" on 2026-12-14; trusted channel Khan Academy, 291,968 views"
+  },
+  {
+    "objective_code": "BI-0610-20.3.2",
+    "title": "20. Human Influences on Ecosystems(Part 2)(2/2)(Cambridge IGCSE Biology 0610 for 2026,2027 and 2028)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=0vJ3ihE7H18",
+    "youtube_video_id": "0vJ3ihE7H18",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology effects non-biodegradable plastics aquatic terrestrial ecosystems\" on 2026-12-14; trusted channel IGCSE Study Buddy, 79,174 views"
+  },
+  {
+    "objective_code": "BI-0610-20.4.7",
+    "title": "GCSE Biology Revision \"Maintaining Biodiversity\"",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=d3m73r64N2I",
+    "youtube_video_id": "d3m73r64N2I",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology reasons conservation programmes limited maintaining increasing biodiversity reducing\" on 2026-12-14; trusted channel Freesciencelessons, 240,273 views"
+  },
+  {
+    "objective_code": "BI-0610-20.4.4",
+    "title": "Endangered Species | Environment & Ecology | Biology | FuseSchool",
+    "resource_type": "YouTubeVideo",
+    "provider": "FuseSchool - Global Education",
+    "external_url": "https://www.youtube.com/watch?v=2XdeLpm42i8",
+    "youtube_video_id": "2XdeLpm42i8",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology endangered species conserved limited monitoring protecting species habitats\" on 2026-12-14; trusted channel FuseSchool - Global Education, 207,379 views"
+  },
+  {
+    "objective_code": "BI-0610-20.4.9",
+    "title": "21.Biotechnology & Genetic Modification(Part 1)(1/2)(Cambridge IGCSE Biology 0610 for 2026,'27, '28)",
+    "resource_type": "YouTubeVideo",
+    "provider": "IGCSE Study Buddy",
+    "external_url": "https://www.youtube.com/watch?v=F6r8sFqC0Fs",
+    "youtube_video_id": "F6r8sFqC0Fs",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology risks species population size decreases reducing genetic variation\" on 2026-12-14; trusted channel IGCSE Study Buddy, 139,813 views"
+  },
+  {
+    "objective_code": "BI-0610-21.1.1",
+    "title": "GCSE Biology Revision \"Role of Biotechnology\" (Triple)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Freesciencelessons",
+    "external_url": "https://www.youtube.com/watch?v=6C6lPfQbtek",
+    "youtube_video_id": "6C6lPfQbtek",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology bacteria useful biotechnology genetic modification due rapid reproduction\" on 2026-12-14; trusted channel Freesciencelessons, 151,346 views"
+  },
+  {
+    "objective_code": "BI-0610-21.2.5",
+    "title": "Food Production - Biotechnology - Yoghurt Production - GCSE Biology (9-1)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Mr Exham Biology",
+    "external_url": "https://www.youtube.com/watch?v=ejyhTqAPVtI",
+    "youtube_video_id": "ejyhTqAPVtI",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology lactase produce lactose- free milk\" on 2026-12-14; trusted channel Mr Exham Biology, 90,958 views"
+  },
+  {
+    "objective_code": "BI-0610-21.2.7",
+    "title": "Food Production - Biotechnology - Fermenters - GCSE Biology (9-1)",
+    "resource_type": "YouTubeVideo",
+    "provider": "Mr Exham Biology",
+    "external_url": "https://www.youtube.com/watch?v=Ii-RkMwFSlQ",
+    "youtube_video_id": "Ii-RkMwFSlQ",
+    "start_timestamp_seconds": 0,
+    "end_timestamp_seconds": null,
+    "is_sandboxed": true,
+    "citation_reference": "YouTube search \"IGCSE biology conditions need controlled fermenter temperature oxygen nutrient supply\" on 2026-12-14; trusted channel Mr Exham Biology, 86,805 views"
   }
 ]
