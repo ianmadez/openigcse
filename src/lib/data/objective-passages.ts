@@ -6,11 +6,14 @@ import { createServerClientInstance } from "@/lib/supabase/server";
  * and lets only a parent change status.
  */
 
+export type PassageKind = "read" | "practice";
+
 export type PassageStatus = "suggested" | "confirmed" | "pinned" | "hidden";
 
 export type ObjectivePassage = {
   id: string;
   objectiveId: string;
+  kind: PassageKind;
   bookTitle: string;
   bookCategory: string;
   isMainBook: boolean;
@@ -24,17 +27,20 @@ export type ObjectivePassage = {
 
 const STATUS_ORDER: Record<PassageStatus, number> = { pinned: 0, confirmed: 1, suggested: 2, hidden: 3 };
 
-export async function getPassagesForObjective(objectiveId: string): Promise<ObjectivePassage[]> {
+/** Read passages teach the objective; practice passages are textbook exercises for the Try step. */
+export async function getPassagesForObjective(objectiveId: string, kind?: PassageKind): Promise<ObjectivePassage[]> {
   const supabase = await createServerClientInstance();
   const { data } = await supabase
     .from("objective_passages")
-    .select("id, objective_id, book_title, book_category, is_main_book, page_start, page_end, heading, excerpt, rank, status")
+    .select("id, objective_id, kind, book_title, book_category, is_main_book, page_start, page_end, heading, excerpt, rank, status")
     .eq("objective_id", objectiveId)
     .order("rank", { ascending: true });
-  return (data ?? [])
+  const rows = kind ? (data ?? []).filter((row) => row.kind === kind) : (data ?? []);
+  return rows
     .map((row) => ({
       id: row.id as string,
       objectiveId: row.objective_id as string,
+      kind: row.kind as PassageKind,
       bookTitle: row.book_title as string,
       bookCategory: row.book_category as string,
       isMainBook: Boolean(row.is_main_book),

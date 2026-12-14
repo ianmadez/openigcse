@@ -21,6 +21,7 @@ type Passage = {
   sha256: string;
   book: string;
   category: string;
+  kind: "read" | "practice";
   main: boolean;
   page_start: number;
   page_end: number;
@@ -68,10 +69,10 @@ async function main() {
 
   const { data: kept } = await db
     .from("objective_passages")
-    .select("objective_id, book_sha256, page_start")
+    .select("objective_id, kind, book_sha256, page_start")
     .eq("household_id", householdId)
     .in("status", ["pinned", "hidden"]);
-  const parentChoice = new Set((kept ?? []).map((r) => `${r.objective_id}|${r.book_sha256}|${r.page_start}`));
+  const parentChoice = new Set((kept ?? []).map((r) => `${r.objective_id}|${r.kind}|${r.book_sha256}|${r.page_start}`));
 
   const rows: Array<Record<string, unknown>> = [];
   const missing: string[] = [];
@@ -81,16 +82,20 @@ async function main() {
       missing.push(objective.objective_code);
       continue;
     }
+    const rankByKind = { read: 0, practice: 0 };
     objective.passages
       .filter((p) => p.status !== "rejected")
-      .forEach((p, rank) => {
-        if (parentChoice.has(`${objectiveId}|${p.sha256}|${p.page_start}`)) return;
+      .forEach((p) => {
+        const kind = p.kind ?? "read";
+        const rank = rankByKind[kind]++;
+        if (parentChoice.has(`${objectiveId}|${kind}|${p.sha256}|${p.page_start}`)) return;
         rows.push({
           household_id: householdId,
           objective_id: objectiveId,
           book_sha256: p.sha256,
           book_title: p.book,
           book_category: p.category,
+          kind,
           is_main_book: p.main,
           page_start: p.page_start,
           page_end: p.page_end,
@@ -111,7 +116,7 @@ async function main() {
   for (let i = 0; i < rows.length; i += 200) {
     const { error } = await db
       .from("objective_passages")
-      .upsert(rows.slice(i, i + 200), { onConflict: "household_id,objective_id,book_sha256,page_start" });
+      .upsert(rows.slice(i, i + 200), { onConflict: "household_id,objective_id,kind,book_sha256,page_start" });
     if (error) throw new Error(error.message);
   }
   console.log("  uploaded");

@@ -15,7 +15,8 @@ REPO = Path(__file__).resolve().parent.parent
 DB = REPO / "raw-library" / "_index" / "library.db"
 OUT = REPO / "raw-library" / "_index" / "matches"
 
-KEEP = 5            # passages per objective
+KEEP = 5            # read passages per objective
+KEEP_PRACTICE = 3   # practice passages (exercises, end-of-chapter questions, workbooks) per objective
 CANDIDATE_PAGES = 60
 MAX_SPAN = 4
 CATEGORY_WEIGHT = {"textbooks": 1.0, "notes": 0.95, "workbooks": 0.7, "guides": 0.5, "other": 0.5}
@@ -35,6 +36,16 @@ def terms(*texts):
             if w not in STOP and w not in COMMAND and w not in words:
                 words.append(w)
     return words
+
+def is_practice(head, text, category):
+    """Exercise pages: practice headings, workbooks and guides, or pages dense with numbered sub-questions."""
+    if category in ("workbooks", "guides", "papers"):
+        return True
+    if re.search(r"exercise|question|review|practice|check your|test yourself|end of (chapter|unit)|activity|worked", head):
+        return True
+    text = text or ""
+    markers = len(re.findall(r"(?m)^\s*(?:\(?[a-h]\)|\d{1,2}[.)]|Q\d)\s", text)) + text.count("?")
+    return markers >= 8 and markers * 120 > len(text)
 
 def topic_names(package_dir):
     names = {}
@@ -70,7 +81,7 @@ def main():
         query = " OR ".join(f'"{t}"' for t in query_terms)
         rows = con.execute(
             """select p.sha256, p.page, p.heading, bm25(pages_fts, 4.0, 1.0) as score,
-                      snippet(pages_fts, 1, '[', ']', ' ... ', 40)
+                      snippet(pages_fts, 1, '[', ']', ' ... ', 40), p.text
                  from pages_fts join pages p on p.id = pages_fts.rowid
                 where pages_fts match ? and p.code = ?
                 order by score limit ?""",
@@ -79,46 +90,50 @@ def main():
 
         # bm25 is negative (lower is better); turn it into a positive relevance and weight the book.
         by_book = defaultdict(list)
-        for sha, page, heading, score, snip in rows:
+        for sha, page, heading, score, snip, text in rows:
             b = books[sha]
             weight = CATEGORY_WEIGHT.get(b["category"], 0.5) * (1.35 if b["main"] else 1.0) * (0.8 if b["open"] else 1.0)
             # Pages whose heading names the topic or objective words are strong evidence.
             head = (heading or "").lower()
             if any(t in head for t in main_terms[:4]):
                 weight *= 1.25
-            # Reviews, exercises, glossaries and indexes are keyword-dense but do not teach.
-            if re.search(r"review|exercise|question|glossary|index|key terms|summary|answers|contents|bibliography", head):
-                weight *= 0.45
-            by_book[sha].append((page, -score * weight, heading, snip))
+            # Glossaries, indexes and contents pages are keyword-dense but neither teach nor practise.
+            if re.search(r"glossary|index|contents|bibliography|references|answers to", head):
+                weight *= 0.3
+            kind = "practice" if is_practice(head, text, b["category"]) else "read"
+            by_book[(sha, kind)].append((page, -score * weight, heading, snip))
 
         passages = []
-        for sha, hits in by_book.items():
+        for (sha, kind), hits in by_book.items():
             hits.sort()
             group = [hits[0]]
             for hit in hits[1:]:
                 if hit[0] - group[-1][0] <= 1 and hit[0] - group[0][0] < MAX_SPAN:
                     group.append(hit)
                 else:
-                    passages.append((sha, group)); group = [hit]
-            passages.append((sha, group))
+                    passages.append((sha, kind, group)); group = [hit]
+            passages.append((sha, kind, group))
 
         ranked = sorted(
             ({"book": books[sha]["title"], "file": books[sha]["file"], "sha256": sha,
               "category": books[sha]["category"], "main": bool(books[sha]["main"]),
-              "page_start": g[0][0], "page_end": g[-1][0],
+              "kind": kind, "page_start": g[0][0], "page_end": g[-1][0],
               "heading": max(g, key=lambda h: h[1])[2],
               "score": round(sum(h[1] for h in g) / (1 + 0.15 * (len(g) - 1)), 3),
               "snippet": max(g, key=lambda h: h[1])[3]}
-             for sha, g in passages),
+             for sha, kind, g in passages),
             key=lambda p: -p["score"],
         )
         # At most two passages from one book, so the learner sees more than one voice.
-        picked, per_book = [], defaultdict(int)
-        for p in ranked:
-            if per_book[p["sha256"]] < 2:
-                picked.append(p); per_book[p["sha256"]] += 1
-            if len(picked) == KEEP:
-                break
+        picked = []
+        for kind, keep in (("read", KEEP), ("practice", KEEP_PRACTICE)):
+            per_book, chosen = defaultdict(int), []
+            for p in ranked:
+                if p["kind"] == kind and per_book[p["sha256"]] < 2:
+                    chosen.append(p); per_book[p["sha256"]] += 1
+                if len(chosen) == keep:
+                    break
+            picked += chosen
         for p in picked:
             pages = con.execute(
                 "select page, text from pages where sha256 = ? and page between ? and ? order by page",
