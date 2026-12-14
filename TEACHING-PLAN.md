@@ -81,8 +81,12 @@ Nothing is thrown away and no book is picked over another for the whole subject.
 every book in that subject is a candidate; they compete on relevance to that objective:
 
 - Score = BM25 text relevance x category (textbooks 1.0, notes 0.95, workbooks 0.7, guides 0.5) x 1.35 for the main
-  book x 0.8 for US open-licence books x 1.25 when the page's chapter heading names the topic x 0.45 for reviews,
-  exercises, glossaries and indexes. Past papers are kept out of the Read step.
+  book x 0.8 for US open-licence books x 1.25 when the page's chapter heading names the topic x 0.3 for glossaries,
+  indexes and contents pages.
+- Pages are sorted into two kinds. **Read**: teaching text. **Practice**: textbook exercises, end-of-chapter
+  questions, workbooks and guides (detected by heading, by book category, or by pages dense with numbered
+  sub-questions). Each objective keeps up to 5 Read and 3 Practice passages; Practice feeds the Try step.
+  Current totals: 8,517 Read and 4,646 Practice passages (`kind` column, migration `20261214000003`, to apply).
 - Neighbouring pages merge into one passage (at most 4 pages). Up to 5 passages per objective, at most 2 from one book,
   so the learner gets the main book's explanation plus a second voice (a revision note, another textbook).
 - What the learner sees: pinned, then confirmed, then suggested passages, in rank order; hidden ones never. The lesson
