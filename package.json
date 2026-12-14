@@ -21,6 +21,8 @@
     "import": "tsx scripts/import-package.ts",
     "library:upload": "tsx scripts/library-upload.ts",
     "library:pages": "tsx scripts/library-pages-upload.ts",
+    "videos:find": "tsx scripts/find-videos.ts",
+    "videos:upload": "tsx scripts/upload-videos.ts",
     "verify:phase3": "tsx scripts/verify-phase3.ts",
     "test:unit": "tsx --test src/lib/assessment/scoring.test.ts src/lib/assessment/question.test.ts src/lib/assessment/builder.test.ts src/lib/assessment/sitting.test.ts src/lib/assessment/marking.test.ts src/lib/assessment/evidence.test.ts src/lib/planning/series.test.ts src/lib/storage/rules.test.ts src/lib/learning/resolve.test.ts src/lib/planning/today.test.ts src/lib/data/dates.test.ts src/lib/trivia/module.test.ts src/lib/retention/fsrs.test.ts src/lib/retention/mastery.test.ts src/lib/planning/nextBestActivity.test.ts src/lib/requests/catalog.test.ts src/lib/push/quiet.test.ts src/lib/live/presence.test.ts src/lib/curriculum/schemas.test.ts src/lib/curriculum/lineage.test.ts src/lib/curriculum/review.test.ts src/lib/shell/tabs.test.ts src/lib/offline/queue.test.ts src/lib/data/timetable-shared.test.ts src/lib/planning/course.test.ts src/lib/assessment/csv.test.ts",
     "dev:household": "tsx scripts/dev-household.ts",

@@ -1,6 +1,7 @@
 "use client";
 
 import { ArrowDown, ArrowUp, Check, CircleDot, Clock, Play } from "lucide-react";
+import Link from "next/link";
 import { useState } from "react";
 
 import { SandboxedVideoPlayer, YouTubeNotice } from "@/components/player/SandboxedVideoPlayer";
@@ -314,6 +315,9 @@ export function StudyBlock({ tasks, checkpoints, resources }: StudyBlockProps) {
               Mark done
             </button>
             <StuckButton objectiveCode={active.objectiveCode} objectiveText={active.objectiveText} />
+            <Link href={`/learn/${encodeURIComponent(active.objectiveCode)}`} className="btn-secondary pressable">
+              Open full lesson
+            </Link>
           </div>
         </section>
       )}

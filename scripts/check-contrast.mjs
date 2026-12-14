@@ -170,6 +170,21 @@ const pairs = [
   ["subject-physics", "surface-card", UI, "Physics accent dot on a card"],
   ["subject-humanities", "surface-card", UI, "Humanities accent dot on a card"],
   ["subject-languages", "surface-card", UI, "Languages accent dot on a card"],
+  ["subject-stem", "surface-page", BODY, "STEM ink text on the lesson page"],
+  ["subject-biology", "surface-page", BODY, "Biology ink text on the lesson page"],
+  ["subject-physics", "surface-page", BODY, "Physics ink text on the lesson page"],
+  ["subject-humanities", "surface-page", BODY, "Humanities ink text on the lesson page"],
+  ["subject-languages", "surface-page", BODY, "Languages ink text on the lesson page"],
+  ["text-primary", "subject-stem-surface", BODY, "Lesson title on the STEM header wash"],
+  ["text-secondary", "subject-stem-surface", BODY, "Lesson lead on the STEM header wash"],
+  ["text-primary", "subject-biology-surface", BODY, "Lesson title on the Biology header wash"],
+  ["text-secondary", "subject-biology-surface", BODY, "Lesson lead on the Biology header wash"],
+  ["text-primary", "subject-physics-surface", BODY, "Lesson title on the Physics header wash"],
+  ["text-secondary", "subject-physics-surface", BODY, "Lesson lead on the Physics header wash"],
+  ["text-primary", "subject-humanities-surface", BODY, "Lesson title on the Humanities header wash"],
+  ["text-secondary", "subject-humanities-surface", BODY, "Lesson lead on the Humanities header wash"],
+  ["text-primary", "subject-languages-surface", BODY, "Lesson title on the Languages header wash"],
+  ["text-secondary", "subject-languages-surface", BODY, "Lesson lead on the Languages header wash"],
 ];
 
 const rows = [];

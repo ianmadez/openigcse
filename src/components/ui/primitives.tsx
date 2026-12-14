@@ -126,6 +126,11 @@ const facultyClass: Record<SubjectFaculty, string> = {
   languages: "subject-languages",
 };
 
+/** The faculty colour class (`subject-*`) for a subject code, for surfaces inked in the subject's colour. */
+export function facultyClassFor(code: string) {
+  return facultyClass[facultyFor(code)];
+}
+
 /** Maps a Cambridge subject code onto its faculty colour. */
 export function facultyFor(code: string): SubjectFaculty {
   if (code === "0610") return "biology";

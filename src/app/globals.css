@@ -420,6 +420,42 @@
     --subject-surface: var(--subject-languages-surface);
   }
 
+  /* Lesson page spine: the rail of lesson parts, inked in the subject's faculty colour. */
+  .spine-track {
+    background-color: oklch(var(--border-subtle) / 1);
+  }
+
+  .spine-fill {
+    background-color: oklch(var(--subject-ink) / 1);
+    transition: height 300ms cubic-bezier(0.2, 0, 0, 1), width 300ms cubic-bezier(0.2, 0, 0, 1);
+  }
+
+  .spine-node {
+    border-color: oklch(var(--border-strong) / 1);
+    background-color: oklch(var(--surface-card) / 1);
+    color: oklch(var(--text-muted) / 1);
+  }
+
+  .spine-node[data-state="done"] {
+    border-color: oklch(var(--subject-ink) / 1);
+    background-color: oklch(var(--subject-ink) / 1);
+    color: oklch(var(--surface-card) / 1);
+  }
+
+  .spine-node[data-state="current"] {
+    border-color: oklch(var(--subject-ink) / 1);
+    background-color: oklch(var(--subject-surface) / 1);
+    color: oklch(var(--subject-ink) / 1);
+  }
+
+  .subject-ink {
+    color: oklch(var(--subject-ink) / 1);
+  }
+
+  .subject-wash {
+    background-color: oklch(var(--subject-surface) / 1);
+  }
+
   .stagger > * {
     animation: rise-in 320ms cubic-bezier(0.2, 0, 0, 1) both;
   }

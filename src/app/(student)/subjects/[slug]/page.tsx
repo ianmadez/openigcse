@@ -31,7 +31,12 @@ function LessonRow({ lesson }: { lesson: CourseLesson }) {
         {covered ? <Check className="size-3" strokeWidth={3} /> : lesson.number}
       </span>
       <span className="min-w-0 flex-1">
-        <span className={cn("block", covered ? "text-secondary" : "text-primary")}>{lesson.text}</span>
+        <Link
+          href={`/learn/${encodeURIComponent(lesson.objectiveCode)}`}
+          className={cn("block underline-offset-2 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-line", covered ? "text-secondary" : "text-primary")}
+        >
+          {lesson.text}
+        </Link>
         <span className="block text-caption text-muted">
           Lesson {lesson.number} · {lesson.objectiveCode}
           {lesson.tier && lesson.tier !== "Both" && lesson.tier !== "Untiered" ? ` · ${lesson.tier}` : ""}
@@ -139,6 +144,9 @@ export default async function SubjectPage({ params }: { params: Promise<{ slug: 
           {next && plan && (
             <Panel title={`Next: lesson ${next.number}`} description={next.text} className="mb-4">
               <LessonPlanView plan={plan} />
+              <Link href={`/learn/${encodeURIComponent(next.objectiveCode)}`} className="btn-primary pressable mt-3 w-full sm:w-auto">
+                Open lesson {next.number}
+              </Link>
               <p className="mt-2 text-caption text-muted">
                 This lesson is put into the next {subject.subjectName} period on Today. You do not need to choose it.
               </p>
