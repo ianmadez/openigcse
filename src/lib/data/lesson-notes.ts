@@ -79,3 +79,17 @@ export async function listLessonNotes(): Promise<LessonNoteListItem[]> {
     };
   });
 }
+
+/** Approve several drafts at once (a parent approving a whole unit after spot-checking it). */
+export async function approveLessonNotes(ids: string[], profileId: string | null) {
+  if (ids.length === 0) return { ok: true as const, count: 0 };
+  const supabase = await createServerClientInstance();
+  const now = new Date().toISOString();
+  const { data, error } = await supabase
+    .from("lesson_notes")
+    .update({ status: "approved", approved_by: profileId, approved_at: now, updated_at: now })
+    .in("id", ids)
+    .eq("status", "draft")
+    .select("id");
+  return error ? { ok: false as const, error: error.message } : { ok: true as const, count: data?.length ?? 0 };
+}

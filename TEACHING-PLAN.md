@@ -157,6 +157,13 @@ textbook side panel and hint stepper share one visual system with the rest of th
 
 ## Stage A: teaching notes per lesson
 
+**Status 2026-12-14:** built. Schema `src/lib/lesson-notes/schema.ts`, table `lesson_notes`, `pnpm notes:import`
+(notes plus their check questions as checkpoints), lesson renderer with diagrams and charts, parent review at
+`/parent/notes` with per-unit bulk approve. 4 Biology notes written and live. About 1,750 to go: follow
+[docs/lesson-notes-writing.md](docs/lesson-notes-writing.md) (kick-off prompt, subagent prompt, quality bar).
+`python scripts/notes-todo.py` shows what is left.
+
+
 Written in Claude Code sessions (no API key), a unit at a time, as `lesson-notes/<code>/<objective-id>.json`, imported
 like `pnpm import` into a `lesson_notes` table (draft or approved, blocks jsonb, input hash). Blocks: explanation, key
 terms, step-by-step worked example, common mistakes, command-word exam tip, diagram (Mermaid or SVG), chart, and
