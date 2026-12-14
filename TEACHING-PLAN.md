@@ -75,6 +75,38 @@ Next, in order:
 4. Page images for confirmed passages only (render with PyMuPDF, downscale to WebP, private bucket `library`).
 5. `papers/` and `guides/` split into single questions linked to objectives.
 
+## How several books per subject are reconciled
+
+Nothing is thrown away and no book is picked over another for the whole subject. For each objective, every page of
+every book in that subject is a candidate; they compete on relevance to that objective:
+
+- Score = BM25 text relevance x category (textbooks 1.0, notes 0.95, workbooks 0.7, guides 0.5) x 1.35 for the main
+  book x 0.8 for US open-licence books x 1.25 when the page's chapter heading names the topic x 0.45 for reviews,
+  exercises, glossaries and indexes. Past papers are kept out of the Read step.
+- Neighbouring pages merge into one passage (at most 4 pages). Up to 5 passages per objective, at most 2 from one book,
+  so the learner gets the main book's explanation plus a second voice (a revision note, another textbook).
+- What the learner sees: pinned, then confirmed, then suggested passages, in rank order; hidden ones never. The lesson
+  shows the top one open and the rest as "Also in your library" tabs. A parent can pin, hide or reorder; re-runs never
+  overwrite those choices.
+
+## Parent uploads from the app (dynamic, non-destructive)
+
+Dad or sister adds a book from `/parent/library` and it flows into lessons without touching anything already there:
+
+1. Upload in the browser: pick the PDF and the subject. Text is extracted **in the browser** with `pdfjs-dist`, and
+   scanned pages are OCR'd in the browser with `tesseract.js` (as in touchline-os), so no server time and the PDF never
+   has to be stored if storage is short.
+2. Pages go to Postgres in batches (`library_books`, `library_pages` with a `tsvector`), household-scoped with RLS.
+   Duplicate books are detected by SHA-256 and skipped.
+3. A database function ranks the new book's pages for each of the subject's objectives using the same scoring, and
+   adds rows to `objective_passages` as `suggested`. Existing passages, and every pinned or hidden choice, stay as they
+   are; the new book only competes for the remaining slots or appears under "Also in your library".
+4. Removing a book removes only its passages. The parent sees a progress bar per book (extracting, OCR, matching) and
+   can review what was attached before the learner sees it.
+
+The local pipeline (`scripts/library-*.py`) stays for the bulk library; both write the same `objective_passages`.
+Database budget: page text only, about 3 KB a page, so roughly 30 MB per 10,000 pages.
+
 ## Size and how to keep it cheap
 
 About 2,000 objectives across the ten subjects and 105 usable PDFs (about 25,600 pages).
