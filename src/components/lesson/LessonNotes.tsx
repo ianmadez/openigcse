@@ -114,7 +114,9 @@ function Block({ block }: { block: NoteBlock }) {
           </p>
           <ul className="list-disc space-y-1 pl-5 text-[0.875rem] text-warning-text">
             {block.items.map((item) => (
-              <li key={item}>{item}</li>
+              <li key={item}>
+                <MathMarkdown className="text-[0.875rem] text-warning-text [&_p]:m-0">{item}</MathMarkdown>
+              </li>
             ))}
           </ul>
         </div>

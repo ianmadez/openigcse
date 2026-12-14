@@ -195,8 +195,15 @@ export function BookUploader({ subjects }: { subjects: Array<{ code: string; nam
         </label>
       </div>
 
-      <ActionButton type="button" onClick={run} pending={busy} pendingLabel={STAGE_LABEL[stage]} disabled={!file || !title.trim()} className="mt-4">
-        <Upload aria-hidden="true" className="size-4" strokeWidth={2} />
+      <ActionButton
+        type="button"
+        onClick={run}
+        pending={busy}
+        pendingLabel={STAGE_LABEL[stage]}
+        disabled={!file || !title.trim()}
+        icon={<Upload aria-hidden="true" className="size-4" strokeWidth={2} />}
+        className="mt-4"
+      >
         Add to library
       </ActionButton>
 

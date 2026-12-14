@@ -74,6 +74,16 @@ async function main() {
     .in("status", ["pinned", "hidden"]);
   const parentChoice = new Set((kept ?? []).map((r) => `${r.objective_id}|${r.kind}|${r.book_sha256}|${r.page_start}`));
 
+  // --open-only: only openly licensed books (for staging screenshots that end up in the public repo).
+  const openOnly = process.argv.includes("--open-only");
+  const openShas = new Set(
+    openOnly
+      ? (JSON.parse(readFileSync(path.resolve("raw-library/manifest.json"), "utf8")) as { files: Array<{ sha256: string; open_licence?: boolean }> }).files
+          .filter((f) => f.open_licence)
+          .map((f) => f.sha256)
+      : [],
+  );
+
   const rows: Array<Record<string, unknown>> = [];
   const missing: string[] = [];
   for (const objective of matches.objectives) {
@@ -84,7 +94,7 @@ async function main() {
     }
     const rankByKind = { read: 0, practice: 0 };
     objective.passages
-      .filter((p) => p.status !== "rejected")
+      .filter((p) => p.status !== "rejected" && (!openOnly || openShas.has(p.sha256)))
       .forEach((p) => {
         const kind = p.kind ?? "read";
         const rank = rankByKind[kind]++;

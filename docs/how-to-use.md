@@ -202,6 +202,32 @@ it. The parent approves it or asks for a correction.
 
 Documentaries with questions, just for fun. Not counted towards progress. New ones also show on Today.
 
+## 3.10 Lessons
+
+Every lesson has its own page. Open it from **Subjects** (tap any lesson), from the **Next** lesson on a course, or
+with **Open full lesson** on Today. A lesson is one page that runs top to bottom, like a Khan Academy lesson:
+
+1. **Watch:** a short video from a trusted exam channel, cut to the part that matters.
+2. **Read:** the lesson notes first, then the matching pages from your textbooks. Tabs switch between books.
+   Scanned books show the printed page as a picture; tap it to open it full size.
+3. **Try:** a task to do on paper, the textbook's own exercises, and (for Maths) real past-paper questions with their
+   paper number and marks.
+4. **Check:** quick questions without notes. These are what count towards mastery.
+5. **Up next:** the previous and next lessons.
+
+The bar down the side (along the top on a phone) shows which part you are on. The timer at the top records the lesson
+like **Start** and **Finish** on Today.
+
+Notes marked **Draft** have not been checked by a parent yet. They are still safe to learn from.
+
+![A lesson: the objective, the timer and the five parts down the side](images/lesson-top.png)
+
+![Lesson notes: explanation, a diagram, a worked example, common mistakes and an exam tip](images/lesson-notes.png)
+
+![Read: the textbook pages for the lesson, one tab per book](images/lesson-textbook.png)
+
+![Check: answer without notes; wrong answers can go to the mistake notebook](images/lesson-check.png)
+
 # Chapter 4: The parent's pages
 
 Open **Parent area** in the menu and enter the PIN.
@@ -388,6 +414,37 @@ press **Add these checkpoints**. Published modules show on the learner's Trivia 
 
 **Student view** in the parent menu opens the learner's pages, to see what they see.
 
+## 4.15 Library (the textbooks)
+
+**Library** in the parent menu shows every book the lessons use, grouped by subject, with how many lessons each one
+feeds.
+
+- **To look at a book:** tap it. The book's page lists every part of it that is attached to a lesson: the lesson, the
+  pages, whether it is reading or exercises, and its state (**Shown**, **Pinned**, **Hidden** or **Also in library**).
+- **To read the pages:** tap the lesson's name. The lesson opens at Read or Try, showing the pages exactly as the
+  learner sees them. Only the pages that match lessons are kept, so there is no reader for a whole book.
+- **Pin** puts a passage first in its lesson. **Hide** takes it away from the learner. Both can be undone.
+- **To add a book:** under **Add a book**, choose the PDF, check the title, pick the subject and the kind (textbook,
+  workbook, notes, exam guide, past papers), then press **Add to library**. Keep the tab open: the pages are read on
+  your device (scanned pages take longer), matched to the subject's lessons, and the matching pages saved as pictures.
+  New pages join each lesson as **Also in library**; nothing already there changes.
+- **To remove a book you added:** the bin button beside it. Only what that book added goes.
+
+![Library: add a book, and every book by subject](images/parent-library.png)
+
+![A book: which pages go with which lesson, with Pin and Hide](images/parent-library-book.png)
+
+## 4.16 Lesson notes
+
+**Lesson notes** lists the teaching notes written for lessons, grouped by subject and unit. New notes arrive every two
+weeks for the lessons coming up next. Each one is marked **Draft** until approved.
+
+1. Tap **Read it on the lesson page** to read a note where the learner sees it.
+2. Press **Approve**, or **Approve all drafts** for a whole unit once you have spot-checked a few.
+3. **Back to draft** undoes an approval.
+
+![Lesson notes: drafts by unit, with Approve and Approve all](images/parent-notes.png)
+
 # Chapter 5: A normal school day
 
 Who does what, and when, on an ordinary day.
@@ -488,6 +545,8 @@ A red **"Not saved. …"** line with **Try again** means that change was **not**
 | --- | --- |
 | A video won't play | Check the internet. Some videos can't be embedded by their owner; choose another in Trivia or the lesson |
 | "Videos play through YouTube" under the player | Required by YouTube's terms. Nothing to do |
+| A lesson has no video | No video from a trusted exam channel matched it. Use **Search YouTube** under Watch, or the notes and textbook |
+| A textbook page is hard to read | Tap the page to open it full size, or try another book's tab. A parent can pin the better one in **Library** |
 
 ## 7.9 When to call Ian
 
@@ -512,3 +571,7 @@ The database is backed up every night, and a backup can be restored if something
 - **Pairing:** connecting the learner's device with a six-digit code.
 - **Revoke:** cutting off a device.
 - **Audit log:** a record of parent actions (unlocks, approvals, marks) that nobody can edit.
+- **Lesson page:** one page per objective with Watch, Read, Try, Check and Up next.
+- **Lesson notes:** teaching notes for a lesson; **Draft** until a parent approves them.
+- **Passage:** the pages of a book attached to a lesson, either for reading or as exercises.
+- **Pin / Hide:** a parent's choice to show a passage first, or not at all.
