@@ -6,6 +6,7 @@ import type { ReactNode } from "react";
 import { NeedsSignIn } from "@/components/auth/NeedsSignIn";
 import { LessonCheckpoints } from "@/components/lesson/LessonCheckpoints";
 import { LessonNotes } from "@/components/lesson/LessonNotes";
+import { ExamQuestions } from "@/components/lesson/ExamQuestions";
 import { LessonSpine } from "@/components/lesson/LessonSpine";
 import { PassageReader } from "@/components/lesson/PassageReader";
 import { SandboxedVideoPlayer, YouTubeNotice } from "@/components/player/SandboxedVideoPlayer";
@@ -165,14 +166,22 @@ export default async function LessonRoute({ params }: { params: Promise<{ code: 
               </>
             }
           >
-            {page.practice.length > 0 ? (
-              <>
-                <p className="mb-3 text-caption text-muted">Exercises from your books. Answer them on paper, then check against the text.</p>
-                <PassageReader passages={page.practice} label="Exercises for this lesson" />
-              </>
-            ) : (
-              <Missing>No book exercises are matched to this lesson yet. Use the task above.</Missing>
-            )}
+            <div className="space-y-6">
+              {page.examQuestions.length > 0 && (
+                <div>
+                  <p className="label mb-2">Past paper questions</p>
+                  <ExamQuestions questions={page.examQuestions} />
+                </div>
+              )}
+              {page.practice.length > 0 ? (
+                <div>
+                  <p className="label mb-2">Exercises from your books</p>
+                  <PassageReader passages={page.practice} label="Exercises for this lesson" />
+                </div>
+              ) : (
+                page.examQuestions.length === 0 && <Missing>No book exercises or past paper questions are matched to this lesson yet. Use the task above.</Missing>
+              )}
+            </div>
           </Part>
 
           <Part id="check" step={4} title="Check" lead="Answer without your notes. This is what moves the lesson toward secure.">
