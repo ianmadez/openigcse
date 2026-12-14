@@ -58,6 +58,39 @@ redeploy, test on a phone.
 4. Lesson Learn step shows "Textbook: pages 112-114" with text and page images, and opens the book at that page.
 5. `papers/` and `guides/`: split into single questions linked to objectives for practice and timed papers.
 
+## Size and how to keep it cheap
+
+About 2,000 objectives across the ten subjects and 105 usable PDFs (about 25,600 pages).
+
+- **Machine work, no AI tokens:** extracting, chunking, indexing and first-pass matching are scripts. They run
+  once per book and are re-run only when a file's hash changes.
+- **Session work, where tokens go:** confirming matches and writing notes. Work one topic at a time, reading only
+  the top-ranked passages for that topic's objectives (never whole books), and cache every result by input hash so
+  nothing is redone. Roughly one subject per session or two, biggest first (Biology 430, Physics 370, Maths 301).
+
+## Khan Academy-style lessons (the target experience)
+
+Everything happens inside a lesson page, with no leaving the app: watch, read, try, check, move on. Each lesson is a
+vertical sequence of parts:
+
+1. **Watch:** an embedded YouTube player for the objective (privacy-enhanced `youtube-nocookie.com`, with start and
+   end times so only the relevant minutes play).
+2. **Read:** the teaching notes (Stage A) with diagrams and worked examples, and the matched textbook pages (Stage B)
+   in a side panel.
+3. **Try:** worked example, then a near-identical question with hints revealed one step at a time.
+4. **Check:** checkpoint questions scored in Postgres (already built), feeding mastery and spaced review.
+5. **Up next:** the next lesson, with progress through the unit.
+
+**Videos per lesson.** Resources already support `YouTubeVideo` with timestamps (`curriculum-packages/*/resources.json`,
+16 for Biology today). Fill the rest by script: search YouTube per objective (yt-dlp `ytsearch`, no API key), keep
+only trusted IGCSE channels (Cognito, FuseSchool, Free Science Lessons, Primrose Kitten, Khan Academy, Save My Exams,
+The Organic Chemistry Tutor, Corbettmaths), check each is embeddable through YouTube oEmbed, and confirm the pick in a
+session. Each lesson part can carry its own clip.
+
+**Design.** Built with the `frontend-design` skill on the existing design tokens only (rule 6), mobile checked per
+screen, motion respects reduced motion. Lesson page, video player, notes renderer (diagrams, charts, worked steps),
+textbook side panel and hint stepper share one visual system with the rest of the app.
+
 ## Stage A: teaching notes per lesson
 
 Written in Claude Code sessions (no API key), a unit at a time, as `lesson-notes/<code>/<objective-id>.json`, imported
@@ -82,4 +115,5 @@ Biology, then the rest; 0478 and 0530 first among the thin subjects.
 
 ## Order
 
-1. Finish Stage D setup. 2. Stage B (above). 3. Stage A, grounded in B. 4. Stage C, one feature at a time.
+1. Finish Stage D setup. 2. Stage B (above). 3. Videos per lesson. 4. Stage A, grounded in B. 5. Khan-style lesson
+page design. 6. Stage C, one feature at a time.
