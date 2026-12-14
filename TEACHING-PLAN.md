@@ -65,11 +65,12 @@ passages are uploaded.
 
 Next, in order:
 
-1. **OCR the 18 scanned books (4,035 pages)**, including the main books for 0460, 0470 and 0500:
-   `winget install -e --id UB-Mannheim.TesseractOCR`, then `python scripts/library-index.py --ocr`, then re-run
-   `library-match.py` for the affected codes (0460 0470 0500 0580 0610 0620 0625).
-2. Apply migrations `20261214000001` (reminders only call the app when a period is due) and `20261214000002`
-   (`npx supabase db push --remote`).
+1. Done 2026-12-14: OCR of the 18 scanned books with Tesseract (`library-index.py --ocr`), index now 25,371 text
+   pages; matches re-run. Main book now leads 115/129 Geography and 53/164 History objectives (the rest go to
+   notes covering Core content outside Option B). OCR text is good for search but garbles captions and diagrams,
+   so scanned books must show page images in the lesson, not raw text (step 4, scanned books first).
+2. Migrations through `20261214000003` are on live. CI (`.github/workflows/ci.yml`) runs `db push` on every push to
+   `main`, so no manual push is needed.
 3. Confirm matches topic by topic in a session: read only each objective's top passages, mark `confirmed` or
    `rejected` in the matches JSON, then upload. Biggest subjects first.
 4. Page images for confirmed passages only (render with PyMuPDF, downscale to WebP, private bucket `library`).
