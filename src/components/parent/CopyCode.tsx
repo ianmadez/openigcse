@@ -10,7 +10,7 @@ export function CopyCode({ code }: { code: string }) {
   return (
     <button
       type="button"
-      className="btn-ghost"
+      className="btn-ghost whitespace-nowrap"
       title="Enter this on the device's pairing screen to sign back in"
       aria-label={`Sign-in code ${code}. ${copied ? "Copied" : "Copy"}`}
       onClick={async () => {

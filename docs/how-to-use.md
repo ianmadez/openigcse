@@ -63,6 +63,12 @@ The learner does not use an email. Their device is **paired** instead:
 **A lost or replaced device:** Settings > Student devices > **Revoke**. It is signed out the next time it opens the app.
 Then pair the new one.
 
+**Signed out on the same device?** No need to pair again. Settings > Student devices > **Get sign-in code** next to
+that device (once; after that the code stays on screen). Tap the code to copy it, then type it on the **Pair** page on
+that device. It signs straight back in. The code keeps working until the device is revoked.
+
+![Student devices: 1 the device's sign-in code (tap to copy), 2 Revoke](images/parent-device-code.png)
+
 ## 2.4 Safety limits on signing in
 
 Too many wrong passwords, email links or pairing codes in a short time are refused with "Too many attempts. Try again
@@ -402,7 +408,8 @@ press **Add these checkpoints**. Published modules show on the learner's Trivia 
 - **Learner profile:** name, year group, candidate type and target exam series.
 - **Household region:** country and time zone. "Today" is worked out in this time zone.
 - **Guardian PIN:** change the PIN (2.2).
-- **Student devices:** pair a device or revoke one (2.3).
+- **Student devices:** pair a device or revoke one, and copy a paired device's sign-in code if the learner is signed
+  out (2.3).
 - **Quiet hours:** when the parent's phone stays silent.
 - **Household data:**
   - **Download household data** saves one file with every timetable, plan, mark, message and request, plus links to
@@ -489,7 +496,7 @@ the page, the time and the exact message, and ask Ian.
 | "Too many attempts. Try again in N minutes" | The safety limit (2.4) | Wait the stated minutes |
 | The email link opens on the wrong device or says it did not work | Links work once, on one device, for a short time | Request a new link on the device you want to use |
 | "That code has expired or is not valid" when pairing | The pairing code is old or was already used | Generate a new code in Settings |
-| The learner's device was signed out | The device was revoked | Pair it again (2.3) |
+| The learner's device was signed out | It was signed out, or revoked | Type its sign-in code on the Pair page (2.3); if it was revoked, pair it again |
 | "Sign-in is unavailable right now" | The sign-in check couldn't reach the database | Wait a minute and try again; then check 7.1 step 3 |
 
 ## 7.3 The parent area
@@ -556,6 +563,24 @@ A red **"Not saved. …"** line with **Try again** means that change was **not**
 - Before using **Delete household**.
 
 The database is backed up every night, and a backup can be restored if something is deleted by mistake.
+
+## 7.10 Reporting a problem
+
+Both the learner and the parent can report a problem from inside the app. At the bottom of the menu, under **Parent
+area** (or **Student view**), press **Report a problem**. On a phone it is in **More**.
+
+- **Kind of problem:** broken, wrong content, looks wrong, too slow, an idea, or other.
+- **In one line:** a short summary. It becomes the email subject.
+- **What happened:** the steps, and what you expected instead.
+- **Email (optional):** fill it in if you want a reply.
+- **Send report** (or Ctrl + Enter). The page you came from, the browser and the screen size are attached
+  automatically.
+
+If the report does not send, the reason stays on screen and the button says **Try again**. What you typed is kept,
+even after a refresh, so nothing is lost while offline. After sending, **Back to where I was** returns to the page you
+were on.
+
+![Report a problem: 1 in the menu, 2 kind, 3 one line, 4 what happened, 5 email, 6 Send](images/report-problem.png)
 
 # Chapter 8: Words used in the app
 
