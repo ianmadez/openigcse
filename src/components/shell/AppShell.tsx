@@ -9,6 +9,7 @@ import {
   ClipboardCheck,
   ClipboardList,
   FileQuestion,
+  Flag,
   NotebookText,
   Gauge,
   GraduationCap,
@@ -276,6 +277,14 @@ export function AppShell({ variant, description, learnerName, streakDays, subjec
                     <ArrowUpRight aria-hidden="true" className="ml-auto size-3.5" strokeWidth={2} />
                   </>
                 )}
+              </Link>
+              <Link
+                href={`${variant === "student" ? "/report" : "/parent/report"}?from=${encodeURIComponent(pathname)}`}
+                className="nav-link text-muted"
+                aria-current={pathname.endsWith("/report") ? "page" : undefined}
+              >
+                <Flag aria-hidden="true" className="size-4 shrink-0" strokeWidth={2} />
+                Report a problem
               </Link>
             </div>
           </nav>

@@ -199,6 +199,32 @@ export async function revokeDeviceAction(formData: FormData) {
   revalidatePath(SETTINGS_PATH);
 }
 
+/** Gives a paired device a standing sign-in code, so a signed-out learner gets back in without re-pairing. */
+export async function issueReconnectCodeAction(formData: FormData) {
+  const active = await authorizeGuardian();
+  if (!active) return;
+
+  const deviceId = z.string().uuid().safeParse(formData.get("deviceId"));
+  if (!deviceId.success) return;
+
+  const admin = createAdminClient();
+  const { data: device } = await admin
+    .from("devices")
+    .select("id")
+    .eq("id", deviceId.data)
+    .eq("household_id", active.householdId)
+    .is("revoked_at", null)
+    .not("paired_at", "is", null)
+    .maybeSingle();
+  if (!device) return;
+
+  await admin
+    .from("device_reconnect_codes")
+    .upsert({ device_id: deviceId.data, household_id: active.householdId, code: generatePairingCode() });
+
+  revalidatePath(SETTINGS_PATH);
+}
+
 const deletionSchema = z.object({
   confirm: z.string().trim(),
   pin: z.string().trim().regex(/^\d{4,6}$/, "Enter the guardian PIN."),

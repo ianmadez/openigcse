@@ -114,7 +114,12 @@ export async function redeemPairingCodeAction(_previous: AuthState, formData: Fo
     }>();
 
   if (lookupError) return { error: lookupError.message };
-  if (!device) return { error: "That code has expired or is not valid. Ask the parent for a new one." };
+  if (!device) {
+    const reconnected = await reconnectDevice(admin, code);
+    if (reconnected === "signed-in") redirect("/today");
+    if (reconnected) return { error: reconnected };
+    return { error: "That code has expired or is not valid. Ask the parent for a new one." };
+  }
 
   const email = `device-${device.id}@devices.openigcse.app`;
   const password = randomBytes(24).toString("base64url");
@@ -170,10 +175,47 @@ export async function redeemPairingCodeAction(_previous: AuthState, formData: Fo
 
   if (deviceError) return { error: deviceError.message };
 
+  // The same code keeps working as this device's sign-in code until the parent revokes it.
+  await admin.from("device_reconnect_codes").upsert({ device_id: device.id, household_id: device.household_id, code });
+
   const supabase = await createServerClientInstance();
   const { error: signInError } = await supabase.auth.signInWithPassword({ email, password });
 
   if (signInError) return { error: signInError.message };
 
   redirect("/today");
+}
+
+/**
+ * Signs a paired, unrevoked device back in with its standing sign-in code. The device keeps its auth user; only its
+ * password is rotated. Returns "signed-in", an error message, or null when the code is not a sign-in code.
+ */
+async function reconnectDevice(admin: ReturnType<typeof createAdminClient>, code: string): Promise<string | null> {
+  const { data: rows } = await admin.from("device_reconnect_codes").select("device_id").eq("code", code);
+  if (!rows?.length) return null;
+
+  const { data: device } = await admin
+    .from("devices")
+    .select("id, auth_user_id")
+    .in(
+      "id",
+      rows.map((row) => row.device_id as string),
+    )
+    .is("revoked_at", null)
+    .not("paired_at", "is", null)
+    .not("auth_user_id", "is", null)
+    .limit(1)
+    .maybeSingle<{ id: string; auth_user_id: string }>();
+  if (!device) return "This device was revoked. Ask the parent to pair it again.";
+
+  const password = randomBytes(24).toString("base64url");
+  const { data: user, error: updateError } = await admin.auth.admin.updateUserById(device.auth_user_id, { password });
+  if (updateError || !user.user?.email) return updateError?.message ?? "The device account could not be found.";
+
+  const supabase = await createServerClientInstance();
+  const { error: signInError } = await supabase.auth.signInWithPassword({ email: user.user.email, password });
+  if (signInError) return signInError.message;
+
+  await admin.from("devices").update({ last_seen_at: new Date().toISOString() }).eq("id", device.id);
+  return "signed-in";
 }

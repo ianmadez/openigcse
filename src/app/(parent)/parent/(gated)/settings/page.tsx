@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { ArrowLeft, ShieldCheck, Smartphone } from "lucide-react";
 
-import { revokeDeviceAction } from "@/app/(parent)/parent/(gated)/settings/actions";
+import { CopyCode } from "@/components/parent/CopyCode";
+import { issueReconnectCodeAction, revokeDeviceAction } from "@/app/(parent)/parent/(gated)/settings/actions";
 import {
   HouseholdDataForms,
   HouseholdRegionForm,
@@ -127,6 +128,16 @@ export default async function ParentSettingsPage() {
                           >
                             {state === "active" ? "Paired" : state === "pending" ? "Code open" : "Revoked"}
                           </Status>
+
+                          {state === "active" &&
+                            (device.reconnectCode ? (
+                              <CopyCode code={device.reconnectCode} />
+                            ) : (
+                              <form action={issueReconnectCodeAction}>
+                                <input type="hidden" name="deviceId" value={device.id} />
+                                <SubmitButton variant="ghost">Get sign-in code</SubmitButton>
+                              </form>
+                            ))}
 
                           {!device.revokedAt && (
                             <form action={revokeDeviceAction}>

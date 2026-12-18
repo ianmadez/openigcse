@@ -120,6 +120,7 @@ export type HouseholdSettings = {
     visibility: string | null;
     activeRoute: string | null;
     pairingExpiresAt: string | null;
+    reconnectCode: string | null;
   }[];
   focusPolicy: { isLocked: boolean; allowedRoutes: string[] } | null;
 };
@@ -132,7 +133,7 @@ export async function getHouseholdSettings(): Promise<HouseholdSettings | null> 
   const admin = createAdminClient();
   const householdId = active.householdId;
 
-  const [{ data: household }, { data: profiles }, { data: devices }, { data: policy }] = await Promise.all([
+  const [{ data: household }, { data: profiles }, { data: devices }, { data: policy }, { data: codes }] = await Promise.all([
     admin
       .from("households")
       .select("id, name, country_code, cambridge_admin_zone, timezone, guardian_pin_hash")
@@ -160,7 +161,9 @@ export async function getHouseholdSettings(): Promise<HouseholdSettings | null> 
       .select("is_locked, allowed_routes")
       .eq("household_id", householdId)
       .maybeSingle<{ is_locked: boolean; allowed_routes: string[] }>(),
+    admin.from("device_reconnect_codes").select("device_id, code").eq("household_id", householdId),
   ]);
+  const codeFor = new Map((codes ?? []).map((row) => [row.device_id as string, row.code as string]));
 
   if (!household) return null;
 
@@ -196,6 +199,7 @@ export async function getHouseholdSettings(): Promise<HouseholdSettings | null> 
       visibility: device.visibility_state ?? null,
       activeRoute: device.active_route ?? null,
       pairingExpiresAt: device.pairing_code_expires_at ?? null,
+      reconnectCode: codeFor.get(device.id) ?? null,
     })),
     focusPolicy: policy ? { isLocked: policy.is_locked, allowedRoutes: policy.allowed_routes } : null,
   };
