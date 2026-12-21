@@ -1,0 +1,77 @@
+{
+  "objective_code": "CH-0620-1.1.6",
+  "summary": "Heating a gas makes its particles move faster so it expands; raising the pressure pushes the widely spaced particles closer so its volume falls.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Temperature",
+      "body": "Gas particles are **far apart** and move **randomly** at high speed, hitting the walls of their container.\n\nWhen the temperature rises, the particles gain **kinetic energy** and move **faster**. They hit the walls **more often** and **harder**. If the pressure is kept the same, the gas **expands** (its volume increases) so the particles spread further apart."
+    },
+    {
+      "type": "explanation",
+      "heading": "Pressure",
+      "body": "Because there is a lot of **space between gas particles**, a gas can be compressed. Increasing the pressure **pushes the particles closer together**, so the **volume decreases** (at constant temperature). This is why gases are far more compressible than liquids or solids."
+    },
+    {
+      "type": "worked_example",
+      "question": "A balloon is taken from a warm room into a cold freezer. Explain why it shrinks.",
+      "steps": [
+        "In the cold the gas particles lose kinetic energy and move more slowly.",
+        "They collide with the inside of the balloon less often and with less force.",
+        "The air outside pushes the balloon in until the gas takes up less space."
+      ],
+      "answer": "Slower particles hit the walls less often and less hard, so the gas occupies a smaller volume and the balloon shrinks."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Saying the particles themselves get bigger when a gas is heated: only the spaces between them increase.",
+        "Forgetting to state what is kept constant (pressure or temperature).",
+        "Saying particles stop moving when a gas is cooled."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "For **Explain**, link three things in order: change in particle speed (or spacing), change in collisions with the walls, change in volume."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Why does a gas expand when heated at constant pressure?",
+      "options": [
+        "Its particles get larger",
+        "Its particles move faster and collide with the walls more often and harder",
+        "Its particles attract each other more",
+        "Its particles stop moving"
+      ],
+      "answer": "B",
+      "explanation": "Faster particles hit the walls more often and with more force, so the gas expands to keep the pressure the same."
+    },
+    {
+      "prompt": "Why can a gas be compressed much more than a liquid?",
+      "options": [
+        "Gas particles are smaller",
+        "Gas particles have large spaces between them",
+        "Gas particles do not move",
+        "Gases have no mass"
+      ],
+      "answer": "B",
+      "explanation": "The large spaces between gas particles let pressure push them closer together."
+    },
+    {
+      "prompt": "A syringe of gas is sealed and the plunger is pushed in at constant temperature. The volume:",
+      "options": [
+        "Increases",
+        "Decreases",
+        "Stays the same",
+        "Increases then decreases"
+      ],
+      "answer": "B",
+      "explanation": "Higher pressure pushes the particles closer, so the volume decreases."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0620 syllabus 2026-2028, 1.1.6",
+    "Earl, Cambridge IGCSE Chemistry, ch.1, pp.12-15"
+  ]
+}

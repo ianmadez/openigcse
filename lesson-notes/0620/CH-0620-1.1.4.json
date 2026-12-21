@@ -1,0 +1,70 @@
+{
+  "objective_code": "CH-0620-1.1.4",
+  "summary": "For a fixed amount of gas, raising the temperature increases its volume and raising the pressure decreases its volume.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "body": "The volume of a gas changes much more than that of a solid or liquid.\n\n- **Temperature up** (pressure constant): the **volume increases**; the gas expands.\n- **Temperature down**: the volume decreases; the gas contracts.\n- **Pressure up** (temperature constant): the **volume decreases**; the gas is compressed.\n- **Pressure down**: the volume increases.\n\nWhy it matters: this is why aerosol cans must never be heated."
+    },
+    {
+      "type": "worked_example",
+      "question": "Describe what happens to the volume of air in a syringe when it is placed in hot water.",
+      "steps": [
+        "The temperature of the air increases.",
+        "The plunger is free to move, so the pressure stays about the same.",
+        "The gas expands."
+      ],
+      "answer": "The volume increases and the plunger moves out."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Getting the pressure relationship the wrong way round: higher pressure means **smaller** volume.",
+        "Not saying which condition is kept constant."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "**Describe** questions want the trend only: \"as temperature increases, volume increases\". Save the particle explanation for Explain questions."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "At constant pressure, a gas is cooled. Its volume:",
+      "options": [
+        "Increases",
+        "Decreases",
+        "Stays the same",
+        "Doubles"
+      ],
+      "answer": "B",
+      "explanation": "Lower temperature means the gas contracts."
+    },
+    {
+      "prompt": "At constant temperature, the pressure on a gas is increased. Its volume:",
+      "options": [
+        "Increases",
+        "Stays the same",
+        "Decreases",
+        "Becomes zero"
+      ],
+      "answer": "C",
+      "explanation": "Higher pressure compresses the gas into a smaller volume."
+    },
+    {
+      "prompt": "Which state's volume is most affected by changes in temperature?",
+      "options": [
+        "Solid",
+        "Liquid",
+        "Gas",
+        "All equally"
+      ],
+      "answer": "C",
+      "explanation": "Gases expand and contract far more than solids or liquids."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0620 syllabus 2026-2028, 1.1.4",
+    "Clifford, IGCSE Chemistry self study, pp.150-153"
+  ]
+}

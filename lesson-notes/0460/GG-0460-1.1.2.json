@@ -1,0 +1,84 @@
+{
+  "objective_code": "GG-0460-1.1.2",
+  "summary": "The Bradshaw model shows how a river changes from source to mouth: discharge, width, depth, velocity and load quantity increase, while gradient, roughness and load particle size decrease.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "What the model shows",
+      "body": "The **Bradshaw model** summarises how a river's characteristics change **downstream**, from the **source** to the **mouth**.\n\nAs more **tributaries** join, the river carries more water, so **discharge** rises. The channel gets **wider** and **deeper** to hold it. Because a bigger, smoother channel loses less energy to **friction**, **velocity increases** downstream, even though the **gradient** gets gentler.\n\nThe river carries **more load**, but the pieces are **smaller and rounder**, because attrition has worn them down on the way.\n\nWhy it matters: the model lets you predict what you will measure at any point along a river, and it is the standard comparison for fieldwork results."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        { "term": "Discharge", "meaning": "The volume of water passing a point in a given time, measured in cumecs (cubic metres per second)." },
+        { "term": "Velocity", "meaning": "The speed of the water's flow, in metres per second." },
+        { "term": "Gradient", "meaning": "The steepness of the river bed." },
+        { "term": "Channel bed roughness", "meaning": "How uneven the bed and banks are; rough beds cause more friction." },
+        { "term": "Load", "meaning": "The material (sediment) the river carries." }
+      ]
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 300\" font-family=\"Arial\" font-size=\"13\"><rect width=\"480\" height=\"300\" fill=\"#ffffff\"/><text x=\"20\" y=\"24\" font-weight=\"bold\">Upstream (source)</text><text x=\"330\" y=\"24\" font-weight=\"bold\">Downstream (mouth)</text><line x1=\"20\" y1=\"34\" x2=\"460\" y2=\"34\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"460,34 450,29 450,39\" fill=\"#333\"/><text x=\"20\" y=\"62\" font-weight=\"bold\" fill=\"#1a5fb4\">Increase downstream</text><polygon points=\"200,50 460,40 460,140 200,130\" fill=\"#dbe8f7\" stroke=\"#1a5fb4\"/><text x=\"30\" y=\"84\">Discharge</text><text x=\"30\" y=\"102\">Channel width</text><text x=\"30\" y=\"120\">Channel depth</text><text x=\"30\" y=\"138\">Velocity</text><text x=\"30\" y=\"156\">Load quantity</text><text x=\"20\" y=\"190\" font-weight=\"bold\" fill=\"#a51d2d\">Decrease downstream</text><polygon points=\"200,180 460,230 460,240 200,290\" fill=\"#f7dbdb\" stroke=\"#a51d2d\"/><text x=\"30\" y=\"212\">Gradient</text><text x=\"30\" y=\"230\">Channel bed roughness</text><text x=\"30\" y=\"248\">Load particle size</text><text x=\"30\" y=\"266\">(particles also get rounder)</text></svg>",
+      "caption": "The Bradshaw model: widening wedges show features that increase downstream, narrowing wedges show features that decrease.",
+      "alt": "Two wedges running from source to mouth. A blue wedge widening downstream lists discharge, width, depth, velocity and load quantity. A red wedge narrowing downstream lists gradient, channel bed roughness and load particle size."
+    },
+    {
+      "type": "worked_example",
+      "question": "Explain why river **velocity** increases downstream even though the **gradient** decreases.",
+      "steps": [
+        "State the trend: the Bradshaw model shows velocity increasing downstream.",
+        "Give the cause: downstream the channel is wider, deeper and smoother, so a smaller proportion of the water touches the bed and banks.",
+        "Link to friction: less energy is lost to friction, so more is available to move the water.",
+        "Add discharge: more water from tributaries also adds to the river's energy, outweighing the gentler gradient."
+      ],
+      "answer": "Downstream the channel is larger and smoother, so less energy is lost to friction with the bed and banks, and the greater discharge gives more energy; together these outweigh the gentler gradient, so velocity rises."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Saying velocity is fastest in the steep upper course. Upland streams look fast because of turbulence, but friction with a rough, shallow bed slows the average flow.",
+        "Saying load decreases downstream. The **amount** of load increases; only the **particle size** decreases.",
+        "Listing the changes without explaining them. Explain questions need the reason, such as more tributaries or less friction."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "In fieldwork questions you are often asked whether results **support** the Bradshaw model. Compare each measured variable with the predicted trend, quote figures from the data, and note any site that does not fit (for example a pool or a dam)."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "According to the Bradshaw model, which pair both increase downstream?",
+      "options": ["Gradient and discharge", "Discharge and channel width", "Load particle size and depth", "Channel bed roughness and velocity"],
+      "answer": "B",
+      "explanation": "Discharge and channel width both increase as tributaries add water. Gradient, roughness and particle size decrease."
+    },
+    {
+      "prompt": "What happens to load particle size downstream, and why?",
+      "options": [
+        "It increases because the river has more energy",
+        "It stays the same because load is only deposited at the mouth",
+        "It decreases because attrition wears the particles smaller and rounder",
+        "It decreases because tributaries bring only sand"
+      ],
+      "answer": "C",
+      "explanation": "Particles knock against each other (attrition) as they travel, so they become smaller and rounder downstream."
+    },
+    {
+      "prompt": "Why is velocity usually higher near the mouth than near the source?",
+      "options": [
+        "The gradient is steeper near the mouth",
+        "There is less friction in a wider, deeper, smoother channel",
+        "The river carries less load near the mouth",
+        "Evaporation is lower near the mouth"
+      ],
+      "answer": "B",
+      "explanation": "A larger, smoother channel loses less energy to friction, so water flows faster despite the gentler gradient."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0460 syllabus, 1.1.2",
+    "Geo revision guide, pp. 27-30"
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "objective_code": "EN-0500-1.1.1",
+  "summary": "Show you understand a text by retrieving explicit facts, inferring implicit meaning, and explaining what words and phrases mean in context.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Two levels of understanding",
+      "body": "**Explicit** meaning is stated directly in the text: you can point to it. **Implicit** meaning is suggested: you work it out from clues, which is called **inference**.\n\nExaminers test both. A question that says *identify* or *give* usually wants explicit information; *explain* or *what does this suggest* wants inference.\n\nWhy it matters: every other reading skill, from summary to analysis, rests on reading accurately first."
+    },
+    {
+      "type": "explanation",
+      "heading": "Words in context",
+      "body": "When asked what a word or phrase means, give its meaning **in this passage**, not every dictionary meaning. Use **your own words**: repeating the word you are explaining earns nothing.\n\nA quick method: reread the sentence, swap in your explanation, and check the sentence still makes sense."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Explicit",
+          "meaning": "Stated openly in the text."
+        },
+        {
+          "term": "Implicit",
+          "meaning": "Suggested or implied rather than stated."
+        },
+        {
+          "term": "Inference",
+          "meaning": "A conclusion drawn from evidence in the text."
+        },
+        {
+          "term": "Skim",
+          "meaning": "Read a text quickly to grasp its gist."
+        },
+        {
+          "term": "Scan",
+          "meaning": "Search a text quickly for a particular detail."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "\"The old man shuffled to the door, his hand trembling on the latch.\" What does this suggest about the man? Use your own words.",
+      "steps": [
+        "Find the clues: *shuffled* and *trembling*.",
+        "*Shuffled* means he walks slowly, barely lifting his feet.",
+        "*Trembling* suggests weakness, age or nervousness.",
+        "Combine the clues into one inference, in your own words."
+      ],
+      "answer": "He is frail and unsteady, perhaps nervous about who is at the door."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Copying the word you are asked to explain into your answer.",
+        "Giving a general dictionary meaning that does not fit the passage.",
+        "Answering from your own knowledge instead of the text.",
+        "Lifting long chunks of text when a short, precise answer is wanted."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "Check the line reference and the marks. One mark usually means one precise point. If the question says **in your own words**, any copied key word loses the mark."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "\"She slammed the book shut and stared out of the window.\" What can you infer?",
+      "options": [
+        "She has finished the book happily",
+        "She is frustrated or upset",
+        "She is looking for a friend",
+        "She is tired of reading in the dark"
+      ],
+      "answer": "B",
+      "explanation": "Slammed suggests force and anger; staring away suggests she is upset or distracted."
+    },
+    {
+      "prompt": "Which question is asking for explicit information?",
+      "options": [
+        "What does the writer suggest about the town?",
+        "Explain how the narrator feels.",
+        "Give the name of the ship.",
+        "What is implied by 'cold welcome'?"
+      ],
+      "answer": "C",
+      "explanation": "Give the name asks for a fact stated directly in the text."
+    },
+    {
+      "prompt": "Explaining 'the room was gloomy' in your own words, which answer is best?",
+      "options": [
+        "The room was gloomy",
+        "The room was dark and depressing",
+        "The room was a room",
+        "The room was gloomily lit"
+      ],
+      "answer": "B",
+      "explanation": "It gives the meaning without reusing the key word gloomy."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE First Language English 0500 syllabus 2027-2029, 1.1.1",
+    "Cox, Cambridge IGCSE First Language English Coursebook, pp.157-158"
+  ]
+}

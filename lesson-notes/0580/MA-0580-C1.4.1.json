@@ -1,0 +1,92 @@
+{
+  "objective_code": "MA-0580-C1.4.1",
+  "summary": "Proper fractions, improper fractions, mixed numbers, decimals and percentages are different ways of writing parts of a whole.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "body": "A **proper fraction** has its numerator less than its denominator, e.g. $\\frac{3}{4}$.\n\nAn **improper fraction** has its numerator more than its denominator, e.g. $\\frac{9}{2}$. Another name for it is a **vulgar fraction**.\n\nA **mixed number** is made up of a whole number and a proper fraction, e.g. $4\\frac{1}{2}$.\n\nA **decimal** uses place value after the decimal point, e.g. $0.75$. A **percentage** is a number out of 100, e.g. $75\\%$ means $\\frac{75}{100}$.\n\nWhy it matters: prices, discounts and test scores all use these forms, so you need to read each one fluently."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Numerator",
+          "meaning": "The top number of a fraction: how many parts you have."
+        },
+        {
+          "term": "Denominator",
+          "meaning": "The bottom number: how many equal parts make the whole."
+        },
+        {
+          "term": "Mixed number",
+          "meaning": "A whole number and a proper fraction, e.g. $2\\frac{3}{5}$."
+        },
+        {
+          "term": "Percentage",
+          "meaning": "A number of parts per hundred, written with %."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "Write $\\frac{17}{5}$ as a mixed number, and $3\\frac{2}{7}$ as an improper fraction.",
+      "steps": [
+        "$17 \\div 5 = 3$ remainder $2$, so $\\frac{17}{5} = 3\\frac{2}{5}$.",
+        "For $3\\frac{2}{7}$: multiply the whole number by the denominator, $3 \\times 7 = 21$, then add the numerator: $21 + 2 = 23$.",
+        "Keep the denominator: $\\frac{23}{7}$."
+      ],
+      "answer": "$\\frac{17}{5} = 3\\frac{2}{5}$ and $3\\frac{2}{7} = \\frac{23}{7}$."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Calling $\\frac{9}{2}$ a proper fraction: the numerator is larger, so it is improper.",
+        "Changing $3\\frac{2}{7}$ to $\\frac{3 \\times 2}{7}$ instead of $\\frac{3 \\times 7 + 2}{7}$.",
+        "Reading $5\\%$ as $0.5$ instead of $0.05$."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "If a question asks for a **mixed number**, an improper fraction will not get full marks. Give the form asked for, in its simplest terms."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Which of these is an improper fraction?",
+      "options": [
+        "$\\frac{2}{3}$",
+        "$1\\frac{1}{2}$",
+        "$\\frac{11}{4}$",
+        "$0.4$"
+      ],
+      "answer": "C",
+      "explanation": "Its numerator, 11, is more than its denominator, 4."
+    },
+    {
+      "prompt": "Write $2\\frac{3}{4}$ as an improper fraction.",
+      "options": [
+        "$\\frac{6}{4}$",
+        "$\\frac{11}{4}$",
+        "$\\frac{9}{4}$",
+        "$\\frac{23}{4}$"
+      ],
+      "answer": "B",
+      "explanation": "$2 \\times 4 + 3 = 11$, so $\\frac{11}{4}$."
+    },
+    {
+      "prompt": "What does $30\\%$ mean?",
+      "options": [
+        "30 out of 10",
+        "3 out of 100",
+        "30 out of 100",
+        "0.03"
+      ],
+      "answer": "C",
+      "explanation": "Per cent means out of 100, so $30\\% = \\frac{30}{100}$."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0580 syllabus 2028-2030, C1.4.1",
+    "Pimentel & Wall, Cambridge IGCSE Mathematics Core and Extended, ch.4, pp.40-41"
+  ]
+}

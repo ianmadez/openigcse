@@ -1,0 +1,84 @@
+{
+  "objective_code": "PH-0625-1.1.4",
+  "summary": "A scalar has size (magnitude) only; a vector has size and direction.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "body": "A **scalar quantity** has **magnitude (size) only**. Scalars add by normal addition: 3 kg plus 2 kg is always 5 kg.\n\nA **vector quantity** has **magnitude and direction**. When adding vectors you must take their **direction** into account. Vectors are drawn as **arrows**: the length shows the size and the arrow shows the direction.\n\nWhy it matters: a 10 N push left and a 10 N push right do not make 20 N; they cancel."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Scalar",
+          "meaning": "A quantity with magnitude (size) only, such as mass or speed."
+        },
+        {
+          "term": "Vector",
+          "meaning": "A quantity with magnitude and direction, such as force or velocity."
+        },
+        {
+          "term": "Magnitude",
+          "meaning": "The size of a quantity, a number with a unit."
+        }
+      ]
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 200' font-family='Arial, sans-serif' font-size='13'><rect width='420' height='200' fill='#ffffff'/><defs><marker id='h' markerWidth='10' markerHeight='10' refX='9' refY='5' orient='auto'><path d='M0 0 L10 5 L0 10 Z' fill='#4f46e5'/></marker></defs><g stroke='#4f46e5' stroke-width='3' marker-end='url(#h)'><line x1='40' y1='60' x2='200' y2='60'/><line x1='300' y1='60' x2='220' y2='60'/></g><g fill='#0f172a'><text x='80' y='48'>8 N right</text><text x='230' y='48'>4 N left</text><text x='40' y='120'>Scalars add normally: 8 kg + 4 kg = 12 kg</text><text x='40' y='150'>Vectors use direction: 8 N right + 4 N left</text><text x='40' y='170'>= 4 N to the right</text></g></svg>",
+      "caption": "Opposite vectors partly cancel; scalars just add.",
+      "alt": "An 8 N arrow pointing right and a 4 N arrow pointing left. Text: scalars add normally, 8 kg plus 4 kg is 12 kg; vectors use direction, 8 N right plus 4 N left is 4 N right."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Saying a vector is just a bigger number: it must include a direction.",
+        "Adding opposite forces as if they were scalars.",
+        "Thinking speed and velocity are the same thing: speed is scalar, velocity is vector."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "When asked to state the difference, write both halves: scalar has magnitude only; vector has magnitude **and direction**. One half alone usually scores only one mark."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "What does a vector have that a scalar does not?",
+      "options": [
+        "A unit",
+        "A size",
+        "A direction",
+        "A symbol"
+      ],
+      "answer": "C",
+      "explanation": "Both have magnitude and units; only a vector also has direction."
+    },
+    {
+      "prompt": "Forces of 6 N east and 2 N west act on a box. What is the resultant?",
+      "options": [
+        "8 N east",
+        "4 N east",
+        "4 N west",
+        "8 N west"
+      ],
+      "answer": "B",
+      "explanation": "Opposite directions subtract: 6 - 2 = 4 N, in the direction of the larger force, east."
+    },
+    {
+      "prompt": "Which statement is correct?",
+      "options": [
+        "Velocity is a scalar",
+        "Speed has direction",
+        "Velocity is speed in a given direction",
+        "Mass is a vector"
+      ],
+      "answer": "C",
+      "explanation": "Velocity has magnitude and direction; speed has magnitude only."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0625 syllabus 2026-2028, 1.1.4",
+    "Cambridge IGCSE Physics Revision Guide, pp.48-51"
+  ]
+}

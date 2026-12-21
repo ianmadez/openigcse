@@ -1,0 +1,70 @@
+{
+  "objective_code": "CS-0478-1.1.5",
+  "summary": "A logical shift moves every bit left or right, filling the gap with 0: each place left multiplies by 2 and each place right divides by 2.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Logical binary shifts",
+      "body": "In a **logical shift** every bit moves the stated number of places left or right. Bits that fall off the end are **lost**, and the empty positions are filled with **0**.\n\n- **Left shift** by 1 place: multiplies the value by 2. By $n$ places: multiplies by $2^n$.\n- **Right shift** by 1 place: divides the value by 2. By $n$ places: divides by $2^n$, with any remainder lost.\n\nIf a 1 is shifted off the end, the result is no longer exact: a left shift loses the most significant bits (the answer is wrong), and a right shift loses the least significant bits (precision is lost)."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 440 150' font-family='Arial, sans-serif' font-size='14'><rect width='440' height='150' fill='#ffffff'/><g fill='#eef2ff' stroke='#4f46e5' stroke-width='1.5'><rect x='100' y='20' width='30' height='30'/><rect x='130' y='20' width='30' height='30'/><rect x='160' y='20' width='30' height='30'/><rect x='190' y='20' width='30' height='30'/><rect x='220' y='20' width='30' height='30'/><rect x='250' y='20' width='30' height='30'/><rect x='280' y='20' width='30' height='30'/><rect x='310' y='20' width='30' height='30'/></g><g fill='#ecfdf5' stroke='#059669' stroke-width='1.5'><rect x='100' y='95' width='30' height='30'/><rect x='130' y='95' width='30' height='30'/><rect x='160' y='95' width='30' height='30'/><rect x='190' y='95' width='30' height='30'/><rect x='220' y='95' width='30' height='30'/><rect x='250' y='95' width='30' height='30'/><rect x='280' y='95' width='30' height='30'/><rect x='310' y='95' width='30' height='30'/></g><g fill='#0f172a' text-anchor='middle'><text x='115' y='40'>0</text><text x='145' y='40'>0</text><text x='175' y='40'>0</text><text x='205' y='40'>1</text><text x='235' y='40'>0</text><text x='265' y='40'>1</text><text x='295' y='40'>1</text><text x='325' y='40'>0</text><text x='115' y='115'>0</text><text x='145' y='115'>1</text><text x='175' y='115'>0</text><text x='205' y='115'>1</text><text x='235' y='115'>1</text><text x='265' y='115'>0</text><text x='295' y='115'>0</text><text x='325' y='115'>0</text></g><g fill='#475569' font-size='12'><text x='350' y='40'>= 22</text><text x='350' y='115'>= 88</text><text x='20' y='76'>left shift 2</text><text x='300' y='145' text-anchor='middle'>two 0s fill the right</text></g><path d='M220 55 L160 90' stroke='#334155' stroke-width='1.5' fill='none'/></svg>",
+      "caption": "Shifting 22 left by two places gives 88, which is $22 \\times 4$.",
+      "alt": "Top row 00010110 equals 22. After a logical left shift of two places the bottom row is 01011000 equals 88, with two zeros filling the right."
+    },
+    {
+      "type": "worked_example",
+      "question": "Perform a logical right shift of 3 places on 0110 1100. State the effect.",
+      "steps": [
+        "0110 1100 = 108.",
+        "Move each bit 3 places right; the three right-most bits (100) are lost.",
+        "Fill the three left positions with 0: 0000 1101.",
+        "0000 1101 = 13, and $108 \\div 8 = 13.5$: the remainder is lost."
+      ],
+      "answer": "0000 1101 (13). The value is divided by $2^3 = 8$, and the 0.5 is lost because a 1 was shifted off."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Filling the gaps with 1s, or wrapping the lost bits round to the other end.",
+        "Mixing up directions: left multiplies, right divides.",
+        "Saying a shift of 3 multiplies by 3 instead of by $2^3 = 8$.",
+        "Ignoring that bits shifted off the end are lost, which can make the result wrong."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "Write the full 8-bit result. When asked for the **effect**, state the operation and factor (for example 'multiplied by 4') and mention if any 1s were lost, because then the answer is no longer correct."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "What is the result of a logical left shift of 1 place on 0010 0101?",
+      "options": ["0001 0010", "0100 1010", "0100 1011", "1001 0100"],
+      "answer": "B",
+      "explanation": "Every bit moves one place left and 0 fills the right: 0100 1010 (37 becomes 74)."
+    },
+    {
+      "prompt": "A positive 8-bit integer is shifted logically right by 2 places. What is the effect?",
+      "options": ["Multiplied by 2", "Divided by 2", "Multiplied by 4", "Divided by 4"],
+      "answer": "D",
+      "explanation": "Each place right halves the value, so 2 places divides by $2^2 = 4$."
+    },
+    {
+      "prompt": "Why does a left shift of 2 places on 1100 0001 not give 4 times the value?",
+      "options": [
+        "The 1s at the left are shifted off and lost",
+        "The gaps are filled with 1s",
+        "Left shifts divide the value",
+        "The number is too small"
+      ],
+      "answer": "A",
+      "explanation": "193 × 4 = 772 does not fit in 8 bits; the two left-most 1s are lost, giving 0000 0100 = 4."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0478 syllabus, 1.1.5",
+    "Introduction to Computer Science (OpenStax), 5.3 Machine-Level Information Representation, pp.215-218"
+  ]
+}

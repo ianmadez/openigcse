@@ -1,0 +1,100 @@
+{
+  "objective_code": "MA-0580-C1.6.1",
+  "summary": "Add, subtract, multiply and divide integers, fractions and decimals, working brackets first, then indices, then multiplication and division, then addition and subtraction.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Order of operations",
+      "body": "Work in this order, often remembered as **BIDMAS**: **B**rackets, **I**ndices, **D**ivision and **M**ultiplication (left to right), **A**ddition and **S**ubtraction (left to right).\n\nSo $3 + 4 \\times 2 = 3 + 8 = 11$, but $(3 + 4) \\times 2 = 14$."
+    },
+    {
+      "type": "explanation",
+      "heading": "Fractions and decimals",
+      "body": "- **Add or subtract fractions**: use a common denominator.\n- **Multiply fractions**: multiply numerators and denominators; change mixed numbers to improper fractions first.\n- **Divide by a fraction**: multiply by its reciprocal.\n- **Decimals**: line up the decimal points to add or subtract; for long division, set out as in the worked example."
+    },
+    {
+      "type": "worked_example",
+      "question": "Calculate $7184 \\div 23$ to one decimal place (1 d.p.).",
+      "steps": [
+        "$71 \\div 23 = 3$ r $2$; bring down 8: $28 \\div 23 = 1$ r $5$.",
+        "Bring down 4: $54 \\div 23 = 2$ r $8$. So far $312$.",
+        "Add a decimal point and zeros: $80 \\div 23 = 3$ r $11$; $110 \\div 23 = 4$ r $18$.",
+        "$312.34\\ldots$ rounds to 1 d.p. as $312.3$."
+      ],
+      "answer": "$312.3$"
+    },
+    {
+      "type": "worked_example",
+      "question": "Without a calculator, work out $2\\frac{1}{2} \\times \\frac{4}{5} - \\frac{1}{3}$.",
+      "steps": [
+        "Convert: $2\\frac{1}{2} = \\frac{5}{2}$.",
+        "Multiply first: $\\frac{5}{2} \\times \\frac{4}{5} = \\frac{20}{10} = 2$.",
+        "Subtract: $2 - \\frac{1}{3} = \\frac{6}{3} - \\frac{1}{3} = \\frac{5}{3}$."
+      ],
+      "answer": "$\\frac{5}{3} = 1\\frac{2}{3}$"
+    },
+    {
+      "type": "worked_example",
+      "question": "Work out $-6 \\times (4 - 7) + 10 \\div (-2)$.",
+      "steps": [
+        "Bracket: $4 - 7 = -3$.",
+        "$-6 \\times -3 = 18$ (two negatives give a positive).",
+        "$10 \\div -2 = -5$.",
+        "$18 + (-5) = 13$."
+      ],
+      "answer": "$13$"
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Working left to right regardless of BIDMAS: $3 + 4 \\times 2$ is not 14.",
+        "Adding fractions by adding tops and bottoms: $\\frac{1}{2} + \\frac{1}{3} \\neq \\frac{2}{5}$.",
+        "Multiplying mixed numbers without converting to improper fractions.",
+        "Sign errors with negatives: $-6 \\times -3 = +18$."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "On the non-calculator paper, write every intermediate line. Give fraction answers in their simplest form; for decimals, round only at the end and to the accuracy asked."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Work out $5 + 3 \\times (6 - 2)$.",
+      "options": [
+        "32",
+        "17",
+        "23",
+        "14"
+      ],
+      "answer": "B",
+      "explanation": "Bracket first: 4. Then $3 \\times 4 = 12$, then $5 + 12 = 17$."
+    },
+    {
+      "prompt": "Work out $\\frac{2}{3} \\div \\frac{4}{9}$.",
+      "options": [
+        "$\\frac{8}{27}$",
+        "$\\frac{3}{2}$",
+        "$\\frac{2}{3}$",
+        "$\\frac{6}{12}$"
+      ],
+      "answer": "B",
+      "explanation": "Multiply by the reciprocal: $\\frac{2}{3} \\times \\frac{9}{4} = \\frac{18}{12} = \\frac{3}{2}$."
+    },
+    {
+      "prompt": "Work out $1.2 \\times 0.3$.",
+      "options": [
+        "3.6",
+        "0.036",
+        "0.36",
+        "36"
+      ],
+      "answer": "C",
+      "explanation": "$12 \\times 3 = 36$; there are two decimal places in total, so $0.36$."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0580 syllabus 2028-2030, C1.6.1",
+    "Pimentel & Wall, Cambridge IGCSE Mathematics Core and Extended, ch.4, pp.43-46"
+  ]
+}

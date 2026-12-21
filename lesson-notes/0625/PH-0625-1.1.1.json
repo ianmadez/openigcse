@@ -1,0 +1,102 @@
+{
+  "objective_code": "PH-0625-1.1.1",
+  "summary": "Measure length with a ruler read straight on from the zero mark, and liquid volume with a measuring cylinder read at eye level from the bottom of the meniscus.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Rulers",
+      "body": "Lay the ruler **along** the object and line up one end with the **zero mark** (not the worn end of the ruler). Read the scale with your eye **directly above** the mark to avoid **parallax error**. A metre rule or 30 cm ruler reads to the nearest **millimetre** (0.1 cm)."
+    },
+    {
+      "type": "explanation",
+      "heading": "Measuring cylinders",
+      "body": "**Volume** is the amount of space occupied. Pour the liquid into a measuring cylinder on a flat surface and read the level at the **bottom of the meniscus** (the curved surface), with your eye **level** with it.\n\nFor an **irregular solid**, part-fill the cylinder, note the reading, lower the solid in gently so it is fully under water, and read again. Volume of solid $=$ final reading $-$ first reading. Volumes are in cm³ (1 cm³ = 1 ml)."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Meniscus",
+          "meaning": "The curved surface of a liquid in a narrow tube; read water at its bottom."
+        },
+        {
+          "term": "Parallax error",
+          "meaning": "A reading error caused by viewing a scale from an angle instead of straight on."
+        },
+        {
+          "term": "Displacement",
+          "meaning": "Finding a solid's volume from the rise in liquid level when it is submerged."
+        }
+      ]
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 260' font-family='Arial, sans-serif' font-size='13'><rect width='420' height='260' fill='#ffffff'/><path d='M120 30 L120 230 L200 230 L200 30' fill='none' stroke='#334155' stroke-width='2'/><path d='M121 130 Q160 145 199 130 L199 229 L121 229 Z' fill='#bfdbfe'/><g stroke='#334155'><line x1='200' y1='70' x2='212' y2='70'/><line x1='200' y1='110' x2='212' y2='110'/><line x1='200' y1='150' x2='212' y2='150'/><line x1='200' y1='190' x2='212' y2='190'/></g><g fill='#0f172a'><text x='216' y='74'>60</text><text x='216' y='114'>50</text><text x='216' y='154'>40</text><text x='216' y='194'>30</text><text x='120' y='22'>cm³</text></g><line x1='40' y1='139' x2='300' y2='139' stroke='#059669' stroke-dasharray='5 4' stroke-width='1.5'/><circle cx='30' cy='139' r='7' fill='#059669'/><text x='305' y='135' fill='#059669'>eye level with</text><text x='305' y='151' fill='#059669'>bottom of meniscus</text></svg>",
+      "caption": "Read a measuring cylinder with your eye level with the bottom of the meniscus.",
+      "alt": "Measuring cylinder scaled 30 to 60 cm³ with water whose curved surface dips to about 42. A dashed line from an eye runs level with the bottom of the meniscus."
+    },
+    {
+      "type": "worked_example",
+      "question": "Describe how to find the volume of a small stone using a measuring cylinder.",
+      "steps": [
+        "Pour water into the cylinder until it is about half full and read the volume at the bottom of the meniscus, eye level: say 40 cm³.",
+        "Tie the stone to thread and lower it in until it is completely covered, without splashing.",
+        "Read the new level the same way: say 52 cm³.",
+        "Subtract: $52 - 40 = 12$ cm³."
+      ],
+      "answer": "The volume of the stone is 12 cm³, the volume of water it displaced."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Reading the top of the meniscus instead of the bottom.",
+        "Measuring from the end of the ruler rather than the zero mark.",
+        "Viewing the scale from above or below, giving parallax error.",
+        "Forgetting to subtract the starting volume in the displacement method."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "For **Describe** questions on displacement, give the two readings and the subtraction, and mention reading at eye level from the bottom of the meniscus. That is usually the full set of marks."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Where should you read the level of water in a measuring cylinder?",
+      "options": [
+        "Top of the meniscus, looking down",
+        "Bottom of the meniscus, eye level",
+        "Middle of the meniscus, from the side",
+        "Top of the cylinder"
+      ],
+      "answer": "B",
+      "explanation": "Water curves up at the edges; read the bottom of the meniscus with your eye level with it to avoid parallax."
+    },
+    {
+      "prompt": "Water reads 35 cm³. A key is lowered in and the reading becomes 48 cm³. What is the key's volume?",
+      "options": [
+        "13 cm³",
+        "35 cm³",
+        "48 cm³",
+        "83 cm³"
+      ],
+      "answer": "A",
+      "explanation": "Volume of solid = final - first = 48 - 35 = 13 cm³."
+    },
+    {
+      "prompt": "Why should you look straight at the scale when using a ruler?",
+      "options": [
+        "To read faster",
+        "To avoid parallax error",
+        "To reduce the zero error of the object",
+        "Because the ruler is curved"
+      ],
+      "answer": "B",
+      "explanation": "Viewing at an angle shifts the apparent reading; looking straight on removes parallax error."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0625 syllabus 2026-2028, 1.1.1",
+    "Cambridge IGCSE Physics Revision Guide, pp.16-19"
+  ]
+}

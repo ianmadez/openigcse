@@ -1,0 +1,73 @@
+{
+  "objective_code": "CS-0478-1.1.4",
+  "summary": "Binary addition works column by column with carries, and overflow happens when the result is too big to fit in the 8 bits available.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Adding in binary",
+      "body": "Add from the **right-hand column** to the left, carrying just as in denary. The four rules are:\n\n- $0 + 0 = 0$\n- $0 + 1 = 1$\n- $1 + 1 = 10$ (write 0, carry 1)\n- $1 + 1 + 1 = 11$ (write 1, carry 1)"
+    },
+    {
+      "type": "explanation",
+      "heading": "Overflow",
+      "body": "An 8-bit register can hold values from 0 to **255**. If the sum is greater than 255, a carry is produced out of the most significant (left-most) bit and there is no ninth bit to store it. This is an **overflow error**: the stored result is wrong because the value is too large for the number of bits allocated."
+    },
+    {
+      "type": "worked_example",
+      "question": "Add 0101 1010 and 0011 0111.",
+      "steps": [
+        "Right to left: 0+1 = 1; 1+1 = 0 carry 1; 0+1+1 = 0 carry 1; 1+0+1 = 0 carry 1.",
+        "Next: 1+1+1 = 1 carry 1; 0+1+1 = 0 carry 1; 1+0+1 = 0 carry 1; 0+0+1 = 1.",
+        "Result: 1001 0001.",
+        "Check in denary: 90 + 55 = 145, and 1001 0001 = 128 + 16 + 1 = 145."
+      ],
+      "answer": "1001 0001 (145), no overflow."
+    },
+    {
+      "type": "worked_example",
+      "question": "Add 1100 0000 and 0100 0001. What happens?",
+      "steps": [
+        "192 + 65 = 257, which is more than 255.",
+        "Adding gives a carry out of the left-most column: 1 0000 0001.",
+        "Only 8 bits can be stored, so the register holds 0000 0001."
+      ],
+      "answer": "Overflow occurs: the stored result is 1, not 257."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Forgetting the carry, especially when 1 + 1 + 1 gives 1 carry 1.",
+        "Writing a 9-bit answer without saying it is an overflow.",
+        "Defining overflow as 'too many numbers' instead of a result too large for the bits available."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "Show the carries above the sum so method marks are available. When asked to **explain** overflow, say: the result is larger than **255** (the maximum for 8 bits), so it needs a ninth bit that cannot be stored, and the result is incorrect."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "What is 0011 0011 + 0001 1101?",
+      "options": ["0101 0000", "0100 0000", "0101 0001", "0100 1110"],
+      "answer": "A",
+      "explanation": "51 + 29 = 80, and 80 = 64 + 16 = 0101 0000."
+    },
+    {
+      "prompt": "What is the largest denary value that can be stored in 8 bits?",
+      "options": ["128", "256", "255", "8"],
+      "answer": "C",
+      "explanation": "1111 1111 = 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 = 255."
+    },
+    {
+      "prompt": "Which addition causes an overflow in an 8-bit register?",
+      "options": ["100 + 100", "120 + 135", "200 + 60", "127 + 1"],
+      "answer": "C",
+      "explanation": "200 + 60 = 260, which is above 255. The others are 200, 255 and 128, which all fit."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0478 syllabus, 1.1.4",
+    "Introduction to Computer Science (OpenStax), 5.3 Machine-Level Information Representation, pp.215-218"
+  ]
+}

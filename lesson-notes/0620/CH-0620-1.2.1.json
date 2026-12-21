@@ -1,0 +1,90 @@
+{
+  "objective_code": "CH-0620-1.2.1",
+  "summary": "Diffusion is the net movement of particles from a region of higher concentration to lower concentration, caused by their random motion.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "body": "Particles in liquids and gases move **randomly** and constantly. Because of this, they spread out and mix until they are evenly distributed. This is **diffusion**: the **net movement of particles from a region of higher concentration to a region of lower concentration**.\n\nNo stirring is needed; the particles' own **kinetic energy** does it. Diffusion is **faster in gases** than in liquids because gas particles move faster and have more space between them. It is also faster at higher temperature, because particles move faster.\n\nExamples: a smell spreading across a room; purple potassium manganate(VII) spreading through water."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Diffusion",
+          "meaning": "The net movement of particles from a region of higher concentration to a region of lower concentration, as a result of their random movement."
+        },
+        {
+          "term": "Random motion",
+          "meaning": "Particles moving in all directions, changing direction when they collide."
+        }
+      ]
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 200' font-family='Arial, sans-serif' font-size='12'><rect width='520' height='200' fill='#ffffff'/><g fill='none' stroke='#334155' stroke-width='2'><rect x='30' y='30' width='180' height='130'/><rect x='310' y='30' width='180' height='130'/></g><g fill='#7c3aed'><circle cx='50' cy='50' r='6'/><circle cx='70' cy='70' r='6'/><circle cx='55' cy='95' r='6'/><circle cx='80' cy='120' r='6'/><circle cx='50' cy='140' r='6'/><circle cx='85' cy='45' r='6'/><circle cx='330' cy='60' r='6'/><circle cx='380' cy='130' r='6'/><circle cx='430' cy='50' r='6'/><circle cx='470' cy='110' r='6'/><circle cx='350' cy='140' r='6'/><circle cx='420' cy='95' r='6'/></g><g fill='#0ea5e9'><circle cx='150' cy='60' r='6'/><circle cx='180' cy='90' r='6'/><circle cx='140' cy='130' r='6'/><circle cx='190' cy='140' r='6'/><circle cx='160' cy='45' r='6'/><circle cx='120' cy='100' r='6'/><circle cx='360' cy='95' r='6'/><circle cx='400' cy='45' r='6'/><circle cx='460' cy='145' r='6'/><circle cx='330' cy='115' r='6'/><circle cx='450' cy='75' r='6'/><circle cx='400' cy='150' r='6'/></g><g stroke='#334155' stroke-width='2' fill='#334155'><line x1='230' y1='95' x2='285' y2='95'/><polygon points='285,89 297,95 285,101'/></g><g fill='#0f172a' text-anchor='middle'><text x='120' y='185'>Start: separated</text><text x='400' y='185'>Later: evenly mixed</text><text x='263' y='85'>time</text></g></svg>",
+      "caption": "Random movement mixes two gases until they are evenly spread.",
+      "alt": "Left box: purple particles on the left side and blue particles on the right. Arrow labelled time. Right box: purple and blue particles evenly mixed."
+    },
+    {
+      "type": "worked_example",
+      "question": "A bottle of perfume is opened at the front of a room. Explain why it is soon smelt at the back.",
+      "steps": [
+        "Perfume evaporates, forming gas particles.",
+        "The particles move randomly and collide with air particles.",
+        "There is a net movement from where the perfume is concentrated (the front) to where it is not (the back)."
+      ],
+      "answer": "Perfume particles diffuse through the air from high to low concentration by random movement."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Saying particles \"want\" to spread out or all move one way: each moves randomly; only the **net** movement is from high to low.",
+        "Forgetting that diffusion is faster in gases than in liquids.",
+        "Leaving out the words random movement."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "Use the phrases **random movement of particles** and **from higher to lower concentration** in every diffusion answer."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Which best defines diffusion?",
+      "options": [
+        "Particles moving from low to high concentration",
+        "Net movement of particles from higher to lower concentration due to random motion",
+        "Particles being stirred together",
+        "Particles moving only when heated"
+      ],
+      "answer": "B",
+      "explanation": "Diffusion is the net movement from higher to lower concentration caused by random particle movement."
+    },
+    {
+      "prompt": "Why is diffusion faster in gases than in liquids?",
+      "options": [
+        "Gas particles are bigger",
+        "Gas particles move faster and have more space between them",
+        "Liquids have no particles",
+        "Gas particles are attracted more strongly"
+      ],
+      "answer": "B",
+      "explanation": "Gas particles move faster with more space, so they spread out more quickly."
+    },
+    {
+      "prompt": "What effect does raising the temperature have on the rate of diffusion?",
+      "options": [
+        "It decreases",
+        "It increases",
+        "No effect",
+        "It stops diffusion"
+      ],
+      "answer": "B",
+      "explanation": "Higher temperature gives particles more kinetic energy, so they move and spread faster."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0620 syllabus 2026-2028, 1.2.1",
+    "Earl, Cambridge IGCSE Chemistry, ch.1, pp.17-19"
+  ]
+}

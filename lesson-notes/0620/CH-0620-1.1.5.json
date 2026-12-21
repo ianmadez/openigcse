@@ -1,0 +1,95 @@
+{
+  "objective_code": "CH-0620-1.1.5",
+  "summary": "During a change of state the temperature stays constant because the energy supplied (or released) goes into overcoming (or forming) forces between particles, not into making them move faster.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Energy and particles",
+      "body": "Heating gives particles more **kinetic energy**. In a solid they vibrate faster about fixed positions; in a liquid or gas they move faster.\n\nAt the **melting point** and **boiling point** the energy supplied is used to **overcome the forces of attraction** between particles instead of raising their speed, so the **temperature stays constant** until the change of state is complete.\n\nCooling is the reverse: as a gas condenses or a liquid freezes, forces of attraction form and **energy is given out**, so the temperature again stays constant during the change."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Kinetic particle theory",
+          "meaning": "All matter is made of tiny particles in constant motion; their energy and the forces between them decide the state."
+        },
+        {
+          "term": "Heating curve",
+          "meaning": "A graph of temperature against time as a substance is heated steadily; flat sections show melting and boiling."
+        },
+        {
+          "term": "Cooling curve",
+          "meaning": "A graph of temperature against time as a substance cools; flat sections show condensing and freezing."
+        }
+      ]
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 280' font-family='Arial, sans-serif' font-size='12'><rect width='520' height='280' fill='#ffffff'/><g stroke='#334155' stroke-width='1.5'><line x1='60' y1='240' x2='500' y2='240'/><line x1='60' y1='240' x2='60' y2='20'/></g><polyline fill='none' stroke='#4f46e5' stroke-width='3' points='60,220 130,170 230,170 300,90 420,90 480,40'/><g stroke='#94a3b8' stroke-dasharray='4 4'><line x1='60' y1='170' x2='130' y2='170'/><line x1='60' y1='90' x2='300' y2='90'/></g><g fill='#0f172a'><text x='280' y='268' text-anchor='middle'>Time (heating at a steady rate)</text><text x='20' y='130' transform='rotate(-90 20 130)' text-anchor='middle'>Temperature</text><text x='54' y='174' text-anchor='end'>m.p.</text><text x='54' y='94' text-anchor='end'>b.p.</text><text x='80' y='210'>solid</text><text x='145' y='162'>melting (solid + liquid)</text><text x='255' y='140'>liquid</text><text x='315' y='82'>boiling (liquid + gas)</text><text x='445' y='60'>gas</text></g></svg>",
+      "caption": "A heating curve. The flat sections are changes of state, where the temperature does not rise.",
+      "alt": "Graph of temperature against time. The line rises through solid, is flat at the melting point while melting, rises through liquid, is flat at the boiling point while boiling, then rises through gas."
+    },
+    {
+      "type": "worked_example",
+      "question": "Explain why the temperature of ice stays at 0 °C while it melts, even though it is still being heated.",
+      "steps": [
+        "Heat energy is still being supplied to the ice.",
+        "At the melting point this energy is used to overcome the forces of attraction holding the particles in fixed positions.",
+        "None of it goes into increasing the kinetic energy of the particles, so the temperature does not rise."
+      ],
+      "answer": "The energy overcomes forces between particles rather than speeding them up, so the temperature is constant until all the ice has melted."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Saying the bonds inside molecules break when a substance melts or boils: it is the forces **between** particles that are overcome.",
+        "Saying the particles stop moving or the heat is lost during the flat section.",
+        "Reading the flat part of a cooling curve as boiling instead of condensing or freezing."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "For **Explain** on a heating or cooling curve, name the state on each sloping section, name the change on each flat section, and say where the energy goes: into overcoming (or released by forming) forces of attraction between particles."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "On a heating curve, why is the line flat while a liquid boils?",
+      "options": [
+        "The particles stop moving",
+        "Energy is used to overcome forces of attraction between particles",
+        "No energy is being supplied",
+        "The particles get smaller"
+      ],
+      "answer": "B",
+      "explanation": "At the boiling point the energy supplied overcomes the forces between particles, so their kinetic energy, and the temperature, do not rise."
+    },
+    {
+      "prompt": "On a cooling curve for a gas, the first flat section shows:",
+      "options": [
+        "Melting",
+        "Boiling",
+        "Condensing",
+        "Freezing"
+      ],
+      "answer": "C",
+      "explanation": "Cooling a gas, the first change of state is gas to liquid: condensing."
+    },
+    {
+      "prompt": "What happens to the particles in a solid as it is heated below its melting point?",
+      "options": [
+        "They vibrate faster about fixed positions",
+        "They move freely past each other",
+        "They lose energy",
+        "They spread far apart"
+      ],
+      "answer": "A",
+      "explanation": "Below the melting point the particles stay in fixed positions but vibrate faster as their kinetic energy rises."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0620 syllabus 2026-2028, 1.1.5",
+    "Earl, Cambridge IGCSE Chemistry, ch.1, pp.12-15"
+  ]
+}

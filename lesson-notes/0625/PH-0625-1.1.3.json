@@ -1,0 +1,101 @@
+{
+  "objective_code": "PH-0625-1.1.3",
+  "summary": "To measure something too small or too quick to measure once, measure many of them together and divide by the number.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Measuring multiples",
+      "body": "A ruler cannot measure the thickness of one sheet of paper, and a stopwatch cannot time one fast swing accurately. Instead measure **many together** and **divide**.\n\n- **Small distance:** measure the thickness of 100 sheets, then divide by 100.\n- **Short time:** time 20 oscillations of a pendulum, then divide by 20.\n\nThe measuring error (and your reaction time) is shared across all of them, so the **average value** is far more accurate."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Oscillation",
+          "meaning": "One complete swing of a pendulum: from one side to the other and back again."
+        },
+        {
+          "term": "Period",
+          "meaning": "The time for one complete oscillation, in seconds."
+        }
+      ]
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 240' font-family='Arial, sans-serif' font-size='13'><rect width='420' height='240' fill='#ffffff'/><rect x='120' y='20' width='180' height='12' fill='#94a3b8'/><g stroke='#334155' stroke-width='1.5'><line x1='210' y1='32' x2='210' y2='180'/><line x1='210' y1='32' x2='140' y2='165' stroke-dasharray='5 4'/><line x1='210' y1='32' x2='280' y2='165' stroke-dasharray='5 4'/></g><circle cx='210' cy='190' r='12' fill='#4f46e5'/><circle cx='135' cy='174' r='12' fill='#c7d2fe'/><circle cx='285' cy='174' r='12' fill='#c7d2fe'/><path d='M140 205 Q210 225 280 205' fill='none' stroke='#059669' stroke-width='1.5'/><g fill='#0f172a' text-anchor='middle'><text x='100' y='160'>A</text><text x='320' y='160'>B</text><text x='240' y='120'>string</text><text x='210' y='234' fill='#059669'>one oscillation: A to B and back to A</text></g></svg>",
+      "caption": "One oscillation is a full swing out and back to the starting position.",
+      "alt": "A pendulum hanging from a support, shown at its centre and at extreme positions A and B. One oscillation is labelled as A to B and back to A."
+    },
+    {
+      "type": "worked_example",
+      "question": "A student times 20 oscillations of a pendulum and gets 32.4 s. Determine the period.",
+      "steps": [
+        "Period = total time ÷ number of oscillations.",
+        "$T = \\dfrac{32.4}{20}$",
+        "$T = 1.62$ s"
+      ],
+      "answer": "The period is 1.62 s."
+    },
+    {
+      "type": "worked_example",
+      "question": "A stack of 200 sheets of paper is 2.0 cm thick. Determine the thickness of one sheet.",
+      "steps": [
+        "Thickness of one sheet = total ÷ number of sheets.",
+        "$\\dfrac{2.0}{200} = 0.010$ cm"
+      ],
+      "answer": "0.010 cm (0.10 mm)."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Counting a half swing (A to B) as a full oscillation.",
+        "Forgetting to divide by the number of oscillations or sheets.",
+        "Timing only one or two swings, so reaction time dominates.",
+        "Starting the count at 1 instead of 0 when the stopwatch starts."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "For **Determine** show the division with the total and the number. In method questions, say: time 20 (or more) oscillations, divide by 20, repeat and average; start timing as the bob passes the centre."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Ten oscillations of a pendulum take 15.0 s. What is the period?",
+      "options": [
+        "0.67 s",
+        "1.5 s",
+        "15 s",
+        "150 s"
+      ],
+      "answer": "B",
+      "explanation": "T = 15.0 / 10 = 1.5 s."
+    },
+    {
+      "prompt": "Why time 20 oscillations rather than one?",
+      "options": [
+        "The pendulum swings faster later",
+        "Reaction-time error is spread over many swings",
+        "The period changes each swing",
+        "Stopwatches cannot read below 1 s"
+      ],
+      "answer": "B",
+      "explanation": "The same start/stop error is divided by 20, making the average period more accurate."
+    },
+    {
+      "prompt": "50 identical coins stacked are 10 cm high. What is the thickness of one coin?",
+      "options": [
+        "0.2 cm",
+        "0.5 cm",
+        "5 cm",
+        "500 cm"
+      ],
+      "answer": "A",
+      "explanation": "10 / 50 = 0.2 cm."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0625 syllabus 2026-2028, 1.1.3",
+    "Duncan and Kennett, Cambridge IGCSE Physics (3rd edition), pp.21-23"
+  ]
+}

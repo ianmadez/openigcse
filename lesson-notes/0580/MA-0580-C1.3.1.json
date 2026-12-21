@@ -1,0 +1,103 @@
+{
+  "objective_code": "MA-0580-C1.3.1",
+  "summary": "Squaring multiplies a number by itself, cubing uses it three times, and roots undo these powers.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "body": "The **square** of 5 is $5^2 = 5 \\times 5 = 25$. The **cube** of 5 is $5^3 = 5 \\times 5 \\times 5 = 125$. In general $a^n$ means $n$ copies of $a$ multiplied together; $n$ is the **power** (or index).\n\nA **root** reverses a power. $\\sqrt{25} = 5$ because $5^2 = 25$, and $\\sqrt[3]{125} = 5$ because $5^3 = 125$. Likewise $\\sqrt[4]{81} = 3$ because $3^4 = 81$.\n\nLearn the squares up to $15^2 = 225$ and the cubes of 1 to 5 and 10: they appear on the non-calculator paper."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Square number",
+          "meaning": "A number multiplied by itself, e.g. $7^2 = 49$."
+        },
+        {
+          "term": "Cube number",
+          "meaning": "A number used three times in a product, e.g. $4^3 = 64$."
+        },
+        {
+          "term": "Square root",
+          "meaning": "The number which squared gives the original, e.g. $\\sqrt{49} = 7$."
+        },
+        {
+          "term": "Cube root",
+          "meaning": "The number which cubed gives the original, e.g. $\\sqrt[3]{64} = 4$."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "Without a calculator, find $\\sqrt{144} + 2^3 - \\sqrt[3]{27}$.",
+      "steps": [
+        "$\\sqrt{144} = 12$ because $12^2 = 144$.",
+        "$2^3 = 2 \\times 2 \\times 2 = 8$.",
+        "$\\sqrt[3]{27} = 3$ because $3^3 = 27$.",
+        "$12 + 8 - 3 = 17$."
+      ],
+      "answer": "$17$"
+    },
+    {
+      "type": "worked_example",
+      "question": "Use a calculator to find $\\sqrt[5]{7776}$ and $1.2^4$.",
+      "steps": [
+        "Use the root key: $\\sqrt[5]{7776} = 6$. Check: $6^5 = 7776$.",
+        "Use the power key ($x^y$ or ^): $1.2^4 = 2.0736$."
+      ],
+      "answer": "$6$ and $2.0736$"
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Treating $5^2$ as $5 \\times 2 = 10$ instead of $5 \\times 5 = 25$.",
+        "Treating $2^3$ as $2 \\times 3$.",
+        "Halving for a square root: $\\sqrt{36}$ is 6, not 18.",
+        "Forgetting brackets on a calculator, e.g. typing $-3^2$ when you mean $(-3)^2 = 9$."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "**Calculate** questions want a numerical answer; on the non-calculator paper show each power or root as a separate step so method marks are visible."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "What is $4^3$?",
+      "options": [
+        "12",
+        "16",
+        "64",
+        "81"
+      ],
+      "answer": "C",
+      "explanation": "$4^3 = 4 \\times 4 \\times 4 = 64$."
+    },
+    {
+      "prompt": "What is $\\sqrt[3]{1000}$?",
+      "options": [
+        "10",
+        "100",
+        "333.3",
+        "31.6"
+      ],
+      "answer": "A",
+      "explanation": "$10^3 = 1000$, so the cube root is 10."
+    },
+    {
+      "prompt": "Evaluate $\\sqrt{81} - 2^2$.",
+      "options": [
+        "77",
+        "5",
+        "14.5",
+        "0"
+      ],
+      "answer": "B",
+      "explanation": "$\\sqrt{81} = 9$ and $2^2 = 4$, so $9 - 4 = 5$."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0580 syllabus 2028-2030, C1.3.1",
+    "Pimentel & Wall, Cambridge IGCSE Core Mathematics 4th ed., ch.1, pp.20-22"
+  ]
+}

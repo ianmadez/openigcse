@@ -1,0 +1,90 @@
+{
+  "objective_code": "GG-0460-1.1.5",
+  "summary": "Rivers erode by hydraulic action, abrasion, attrition and solution, transport load by traction, saltation, suspension and solution, and deposit it when they lose energy.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Erode, carry, drop",
+      "body": "A river uses its energy to do three jobs.\n\n**Erosion** wears away the bed and banks:\n- **Hydraulic action**: the force of the water hits the banks and forces air into cracks, breaking material off.\n- **Abrasion**: the load scrapes and rubs against the bed and banks, wearing them away.\n- **Attrition**: pieces of load knock into each other, becoming smaller and rounder.\n- **Solution**: some rocks, such as limestone, dissolve in the slightly acidic water.\n\n**Transportation** carries the load:\n- **Traction**: large boulders roll along the bed.\n- **Saltation**: pebbles and coarse sand bounce along the bed.\n- **Suspension**: fine silt and clay are carried in the water, making it look muddy.\n- **Solution**: dissolved minerals are carried invisibly.\n\n**Deposition** happens when the river **loses energy** (velocity falls) and drops its load, largest particles first. This happens on the inside of bends, when discharge falls, and where the river enters the sea or a lake."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        { "term": "Hydraulic action", "meaning": "Erosion by the sheer force of water, including air forced into cracks in the banks." },
+        { "term": "Abrasion", "meaning": "Erosion as load is scraped against the bed and banks." },
+        { "term": "Attrition", "meaning": "Load particles colliding, becoming smaller and rounder." },
+        { "term": "Solution (erosion)", "meaning": "Soluble rocks dissolving in river water." },
+        { "term": "Traction", "meaning": "Large particles rolled along the river bed." },
+        { "term": "Saltation", "meaning": "Smaller particles bounced along the river bed." },
+        { "term": "Suspension", "meaning": "Fine particles carried within the flow of water." },
+        { "term": "Solution (transport)", "meaning": "Dissolved material carried in the water." },
+        { "term": "Deposition", "meaning": "The dropping of load when the river lacks the energy to carry it." }
+      ]
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 220\" font-family=\"Arial\" font-size=\"12\"><rect width=\"480\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"30\" width=\"480\" height=\"140\" fill=\"#dbe8f7\"/><rect x=\"0\" y=\"170\" width=\"480\" height=\"50\" fill=\"#c9b79c\"/><text x=\"390\" y=\"20\">Flow direction</text><line x1=\"300\" y1=\"16\" x2=\"380\" y2=\"16\" stroke=\"#333\"/><polygon points=\"384,16 374,11 374,21\" fill=\"#333\"/><circle cx=\"60\" cy=\"155\" r=\"15\" fill=\"#7a6a55\"/><text x=\"30\" y=\"128\">Traction</text><text x=\"30\" y=\"142\">(rolling)</text><circle cx=\"170\" cy=\"164\" r=\"6\" fill=\"#7a6a55\"/><path d=\"M150 165 Q160 130 170 158 Q185 125 200 165\" fill=\"none\" stroke=\"#333\" stroke-dasharray=\"3\"/><text x=\"150\" y=\"115\">Saltation</text><text x=\"150\" y=\"129\">(bouncing)</text><circle cx=\"290\" cy=\"80\" r=\"2\" fill=\"#7a6a55\"/><circle cx=\"305\" cy=\"95\" r=\"2\" fill=\"#7a6a55\"/><circle cx=\"320\" cy=\"70\" r=\"2\" fill=\"#7a6a55\"/><circle cx=\"300\" cy=\"110\" r=\"2\" fill=\"#7a6a55\"/><text x=\"270\" y=\"135\">Suspension</text><text x=\"270\" y=\"149\">(carried in water)</text><text x=\"380\" y=\"80\">Solution</text><text x=\"380\" y=\"94\">(dissolved,</text><text x=\"380\" y=\"108\">invisible)</text><text x=\"10\" y=\"200\">River bed</text></svg>",
+      "caption": "The four ways a river transports its load, from largest particles (left) to dissolved material (right).",
+      "alt": "Cross-section of river flow over a bed. A boulder rolls on the bed (traction), a pebble bounces (saltation), fine particles float in the water (suspension) and dissolved material is labelled solution."
+    },
+    {
+      "type": "worked_example",
+      "question": "Describe the difference between **abrasion** and **attrition**.",
+      "steps": [
+        "Define abrasion: load rubs and scrapes against the bed and banks.",
+        "Say what it erodes: the channel itself is worn away.",
+        "Define attrition: load particles hit each other.",
+        "Say what it changes: the load becomes smaller and rounder; the channel is not eroded."
+      ],
+      "answer": "Abrasion is the load scraping against the bed and banks, wearing away the channel; attrition is load particles knocking into each other, making the load smaller and rounder."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Swapping abrasion and attrition. Abrasion wears the **channel**; attrition wears the **load**.",
+        "Using 'solution' only once. It is both an erosion process (rock dissolving) and a transport process (dissolved load carried).",
+        "Swapping traction and saltation. Traction is rolling (big boulders); saltation is bouncing (pebbles, sand).",
+        "Saying deposition happens when the river 'stops'. It happens whenever velocity and energy fall."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "For **Describe** questions on erosion or transport, name the process **and** say what physically happens, for example 'saltation: small pebbles bounce along the bed'. A bare list of names usually earns only half the marks."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Which erosion process makes river load smaller and rounder?",
+      "options": ["Hydraulic action", "Abrasion", "Attrition", "Solution"],
+      "answer": "C",
+      "explanation": "In attrition the particles collide with each other, wearing them smaller and rounder."
+    },
+    {
+      "prompt": "Pebbles bouncing along the river bed are transported by:",
+      "options": ["Traction", "Saltation", "Suspension", "Solution"],
+      "answer": "B",
+      "explanation": "Saltation is a bouncing movement. Traction is rolling of larger boulders."
+    },
+    {
+      "prompt": "When is a river most likely to deposit its load?",
+      "options": [
+        "When discharge increases after heavy rain",
+        "When it flows down a steep gradient",
+        "When its velocity falls, such as on the inside of a bend",
+        "When it erodes soluble rock"
+      ],
+      "answer": "C",
+      "explanation": "Deposition happens when the river loses energy, which happens when velocity falls."
+    },
+    {
+      "prompt": "Which process erodes the banks by the force of water and air trapped in cracks?",
+      "options": ["Hydraulic action", "Attrition", "Traction", "Suspension"],
+      "answer": "A",
+      "explanation": "Hydraulic action is the sheer force of water, including compressed air in cracks breaking material off."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0460 syllabus, 1.1.5",
+    "Cambridge IGCSE Geography 2nd Edition, pp. 112-115"
+  ]
+}

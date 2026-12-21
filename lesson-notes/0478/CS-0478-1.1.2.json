@@ -1,0 +1,85 @@
+{
+  "objective_code": "CS-0478-1.1.2",
+  "summary": "Denary is base 10, binary is base 2 and hexadecimal is base 16, and you convert between them using place values.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Three number systems",
+      "body": "**Denary** (base 10) uses the digits 0 to 9. **Binary** (base 2) uses only 0 and 1, and is how a computer stores all data. **Hexadecimal** (base 16) uses 0 to 9 and then A to F for the values 10 to 15.\n\nIn every system, each column is worth the base times the column to its right. For an 8-bit binary number the place values are **128, 64, 32, 16, 8, 4, 2, 1**. For hexadecimal the place values are **256, 16, 1**."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        { "term": "Denary", "meaning": "Base 10 number system using digits 0 to 9." },
+        { "term": "Binary", "meaning": "Base 2 number system using digits 0 and 1." },
+        { "term": "Hexadecimal", "meaning": "Base 16 number system using 0 to 9 and A (10) to F (15)." },
+        { "term": "Bit", "meaning": "A single binary digit, 0 or 1." },
+        { "term": "Nibble", "meaning": "A group of 4 bits; one hexadecimal digit represents exactly one nibble." }
+      ]
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 130' font-family='Arial, sans-serif' font-size='14'><rect width='520' height='130' fill='#ffffff'/><g fill='#eef2ff' stroke='#4f46e5' stroke-width='1.5'><rect x='20' y='20' width='60' height='34'/><rect x='80' y='20' width='60' height='34'/><rect x='140' y='20' width='60' height='34'/><rect x='200' y='20' width='60' height='34'/><rect x='260' y='20' width='60' height='34'/><rect x='320' y='20' width='60' height='34'/><rect x='380' y='20' width='60' height='34'/><rect x='440' y='20' width='60' height='34'/></g><g fill='#ffffff' stroke='#4f46e5' stroke-width='1.5'><rect x='20' y='54' width='60' height='34'/><rect x='80' y='54' width='60' height='34'/><rect x='140' y='54' width='60' height='34'/><rect x='200' y='54' width='60' height='34'/><rect x='260' y='54' width='60' height='34'/><rect x='320' y='54' width='60' height='34'/><rect x='380' y='54' width='60' height='34'/><rect x='440' y='54' width='60' height='34'/></g><g fill='#0f172a' text-anchor='middle'><text x='50' y='42'>128</text><text x='110' y='42'>64</text><text x='170' y='42'>32</text><text x='230' y='42'>16</text><text x='290' y='42'>8</text><text x='350' y='42'>4</text><text x='410' y='42'>2</text><text x='470' y='42'>1</text><text x='50' y='76'>1</text><text x='110' y='76'>0</text><text x='170' y='76'>1</text><text x='230' y='76'>1</text><text x='290' y='76'>0</text><text x='350' y='76'>1</text><text x='410' y='76'>0</text><text x='470' y='76'>0</text></g><text x='260' y='114' fill='#475569' text-anchor='middle'>128 + 32 + 16 + 4 = 180 in denary = B4 in hexadecimal</text></svg>",
+      "caption": "8-bit place values. Add the place values that hold a 1.",
+      "alt": "Table of place values 128, 64, 32, 16, 8, 4, 2, 1 above the bits 1 0 1 1 0 1 0 0. 128 plus 32 plus 16 plus 4 is 180, which is B4 in hexadecimal."
+    },
+    {
+      "type": "worked_example",
+      "question": "Convert denary 75 to binary and to hexadecimal.",
+      "steps": [
+        "Binary: take the largest place value that fits. 64 fits (75 - 64 = 11), 32 no, 16 no, 8 fits (11 - 8 = 3), 4 no, 2 fits (3 - 2 = 1), 1 fits.",
+        "So 75 = 0100 1011.",
+        "Hexadecimal: split the binary into nibbles: 0100 = 4 and 1011 = 11 = B.",
+        "Check: $4 \\times 16 + 11 = 75$."
+      ],
+      "answer": "75 = 01001011 in binary = 4B in hexadecimal."
+    },
+    {
+      "type": "worked_example",
+      "question": "Convert hexadecimal 3E to binary and to denary.",
+      "steps": [
+        "Each hex digit becomes 4 bits: 3 = 0011, E = 14 = 1110.",
+        "Binary: 00111110.",
+        "Denary: $3 \\times 16 + 14 = 62$."
+      ],
+      "answer": "3E = 00111110 = 62."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Writing fewer than 8 bits when the question asks for an 8-bit answer: pad with leading zeros.",
+        "Forgetting that A to F stand for 10 to 15, or treating hex 10 as ten (it is 16).",
+        "Converting hex to binary with 3 bits per digit instead of 4.",
+        "Reading the binary place values from left to right starting at 1."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "Always show your working, such as the place value table or the nibbles. If a conversion asks for binary, give exactly the number of bits requested. Check each answer by converting it back."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "What is denary 200 in 8-bit binary?",
+      "options": ["11001000", "11000100", "10101000", "11100000"],
+      "answer": "A",
+      "explanation": "200 = 128 + 64 + 8, so the 128, 64 and 8 columns hold 1: 11001000."
+    },
+    {
+      "prompt": "What is binary 1010 1111 in hexadecimal?",
+      "options": ["AE", "FA", "AF", "9F"],
+      "answer": "C",
+      "explanation": "1010 = 10 = A and 1111 = 15 = F, so the answer is AF."
+    },
+    {
+      "prompt": "What is hexadecimal 2C in denary?",
+      "options": ["32", "44", "212", "28"],
+      "answer": "B",
+      "explanation": "$2 \\times 16 + 12 = 44$, because C stands for 12."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0478 syllabus, 1.1.2",
+    "Introduction to Computer Science (OpenStax), 5.3 Machine-Level Information Representation, pp.215-218"
+  ]
+}

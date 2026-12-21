@@ -1,0 +1,100 @@
+{
+  "objective_code": "EN-0500-1.1.3",
+  "summary": "Tell facts from opinions, then develop, analyse and judge the ideas a writer presents and how well they are supported.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Facts, ideas and opinions",
+      "body": "A **fact** can be checked and proved true or false. An **opinion** is a belief or judgement that people may disagree with. An **idea** is a point or argument the writer puts forward.\n\nWriters often mix them, and present opinions as if they were facts."
+    },
+    {
+      "type": "explanation",
+      "heading": "Develop, analyse, evaluate",
+      "body": "- **Develop**: take a point further, with a reason, example or consequence.\n- **Analyse**: break the argument into parts and show how they connect.\n- **Evaluate**: judge how convincing it is. Is the evidence reliable? Is there **bias**? What is left out?\n\nWhy it matters: in directed writing you must respond to the ideas in a text, not just repeat them."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Fact",
+          "meaning": "A statement that can be checked and proved."
+        },
+        {
+          "term": "Opinion",
+          "meaning": "A personal view or judgement."
+        },
+        {
+          "term": "Bias",
+          "meaning": "A one-sided view that favours one position unfairly."
+        },
+        {
+          "term": "Evaluate",
+          "meaning": "Judge the quality, strength or reliability of something."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "\"Our town has 3 parks. Clearly, it is the best place in the country for families.\" Evaluate this argument.",
+      "steps": [
+        "Separate fact from opinion: 3 parks is a fact; best place in the country is an opinion.",
+        "Analyse the link: the writer uses one fact to support a large claim.",
+        "Evaluate: three parks alone do not prove it is the best; schools, safety and cost are ignored.",
+        "The word *clearly* presents opinion as if it were obvious."
+      ],
+      "answer": "The argument is weak: a single fact is stretched into a sweeping opinion, and other evidence is ignored."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Treating confident statements as facts.",
+        "Only repeating the writer's ideas without developing or judging them.",
+        "Agreeing or disagreeing without giving reasons from the text.",
+        "Missing bias or what the writer has left out."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "For high marks in directed writing, **evaluate**: question the evidence, point out contradictions and develop the writer's ideas with your own reasoning, always rooted in the text."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Which is a fact?",
+      "options": [
+        "Football is the most exciting sport",
+        "The match ended 2-1",
+        "The referee was terrible",
+        "Everyone loves the home team"
+      ],
+      "answer": "B",
+      "explanation": "A score can be checked and proved; the others are judgements."
+    },
+    {
+      "prompt": "What does evaluating an argument involve?",
+      "options": [
+        "Copying its main points",
+        "Judging how convincing and well supported it is",
+        "Counting its paragraphs",
+        "Rewriting it in the first person"
+      ],
+      "answer": "B",
+      "explanation": "Evaluation means judging quality, evidence and reliability."
+    },
+    {
+      "prompt": "A writer selling a product only mentions its benefits. This shows:",
+      "options": [
+        "Balance",
+        "Bias",
+        "Inference",
+        "Summary"
+      ],
+      "answer": "B",
+      "explanation": "Presenting only one side is a sign of bias."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE First Language English 0500 syllabus 2027-2029, 1.1.3",
+    "Writing Guide with Handbook, ch.8.1, pp.256-257"
+  ]
+}

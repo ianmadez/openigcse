@@ -1,0 +1,100 @@
+{
+  "objective_code": "EN-0500-1.1.4",
+  "summary": "Explain how a writer's choices of words, images and structure create effects and shape how readers think and feel.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Choices create effects",
+      "body": "Every word a writer uses is a **choice**. To show understanding, you identify a choice and explain its **effect** on the reader: what it makes us see, feel or think.\n\nLook at **word choice** (connotations), **imagery** (similes, metaphors, personification), **sentence structure** (short sentences for tension, lists for abundance) and **sound** (alliteration, onomatopoeia)."
+    },
+    {
+      "type": "explanation",
+      "heading": "Writing about effect",
+      "body": "Use a simple pattern: **quote** a short phrase, **explain** what it means and its connotations, then say what effect it has on the reader.\n\nNaming a technique alone earns little. The marks are for explaining **how** it works.\n\nWhy it matters: understanding how writers influence you also makes you a more persuasive writer yourself."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Connotation",
+          "meaning": "The ideas or feelings a word suggests beyond its literal meaning."
+        },
+        {
+          "term": "Imagery",
+          "meaning": "Descriptive language that creates a picture in the reader's mind."
+        },
+        {
+          "term": "Metaphor",
+          "meaning": "Describing something as if it were something else."
+        },
+        {
+          "term": "Effect",
+          "meaning": "The impact a choice has on the reader."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "\"The city was a beast that never slept.\" Explain how the writer creates an effect.",
+      "steps": [
+        "Identify the choice: a metaphor comparing the city to a beast.",
+        "Connotations of *beast*: wild, powerful, possibly dangerous.",
+        "*Never slept* suggests constant noise and activity.",
+        "State the effect on the reader."
+      ],
+      "answer": "The metaphor makes the city seem alive, restless and threatening, so the reader feels its overwhelming energy and perhaps unease."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Spotting a technique but not explaining its effect.",
+        "Writing vague effects such as 'it makes the reader want to read on'.",
+        "Quoting long passages instead of short, precise phrases.",
+        "Explaining what happens rather than how the language works."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "In the language question, choose the richest words and explore their **connotations** in depth. A few well-explained choices score more than many technique labels."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "\"The wind howled around the house.\" Which technique is used?",
+      "options": [
+        "Simile",
+        "Personification",
+        "Alliteration",
+        "Rhetorical question"
+      ],
+      "answer": "B",
+      "explanation": "Howled gives the wind a living creature's action, which is personification."
+    },
+    {
+      "prompt": "Which comment on language earns most credit?",
+      "options": [
+        "The writer uses a simile.",
+        "There is a metaphor in line 3.",
+        "'Ice-cold stare' suggests hostility, making the reader feel the character is unwelcoming.",
+        "It makes you want to read on."
+      ],
+      "answer": "C",
+      "explanation": "It quotes, explains connotation and states a precise effect."
+    },
+    {
+      "prompt": "A series of very short sentences in a chase scene most likely creates:",
+      "options": [
+        "Calm",
+        "Tension and pace",
+        "Humour",
+        "Confusion about the setting"
+      ],
+      "answer": "B",
+      "explanation": "Short sentences speed up reading and build tension."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE First Language English 0500 syllabus 2027-2029, 1.1.4",
+    "Writing Guide with Handbook, ch.9.5, pp.307-309"
+  ]
+}

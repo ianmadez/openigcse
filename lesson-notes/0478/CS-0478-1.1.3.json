@@ -1,0 +1,77 @@
+{
+  "objective_code": "CS-0478-1.1.3",
+  "summary": "Hexadecimal is a shorter, easier-to-read way for people to write binary, because each hex digit stands for exactly four bits.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Why use hexadecimal?",
+      "body": "Computers only work in **binary**, but long strings of 0s and 1s are hard for people to read, remember and copy. One hexadecimal digit represents **4 bits**, so a byte is just two hex digits: 1101 0011 becomes **D3**.\n\nBenefits for people:\n- **shorter** to write and display\n- **easier to read** and remember\n- **fewer mistakes** when typing or copying\n- **easy to convert** to and from binary, nibble by nibble\n\nHexadecimal does not change how the computer stores data. It is only a representation for humans; the computer still stores binary."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        { "term": "Colour codes", "meaning": "HTML colours such as #FF0000, two hex digits each for red, green and blue." },
+        { "term": "MAC address", "meaning": "A unique network card identifier written as six pairs of hex digits, e.g. 00:1A:2B:3C:4D:5E." },
+        { "term": "IPv6 address", "meaning": "A 128-bit internet address written in hexadecimal groups." },
+        { "term": "Error codes and memory dumps", "meaning": "Error messages and memory contents shown in hex so programmers can read them." },
+        { "term": "Assembly / machine code", "meaning": "Instructions and memory addresses are often shown in hex when debugging." }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "Explain why a programmer might view the byte 1110 0101 as hexadecimal.",
+      "steps": [
+        "Split into nibbles: 1110 = E, 0101 = 5.",
+        "The byte is written as E5: two characters instead of eight.",
+        "This is quicker to read and less likely to be copied wrongly, and it converts straight back to binary."
+      ],
+      "answer": "E5 is shorter and easier for a human to read and check, with fewer errors, while still mapping exactly onto the binary."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Saying hexadecimal uses less memory or makes the computer faster: the computer still stores binary.",
+        "Saying the computer processes data in hexadecimal.",
+        "Giving vague benefits like 'it is easier' without saying for whom (humans) and why (fewer digits, fewer errors)."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "For 'why is hexadecimal used', give a benefit to **people** (shorter, easier to read, fewer errors) and name a real use such as **HTML colour codes**, **MAC addresses**, **IPv6 addresses** or **error codes**. One mark is often for each distinct point."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Why is hexadecimal used instead of binary for MAC addresses?",
+      "options": [
+        "It takes up less storage space in the computer",
+        "It is shorter and easier for humans to read with fewer errors",
+        "Computers process hexadecimal faster than binary",
+        "Binary cannot represent MAC addresses"
+      ],
+      "answer": "B",
+      "explanation": "The computer still stores the address in binary; hex is a human-friendly representation."
+    },
+    {
+      "prompt": "How many bits does one hexadecimal digit represent?",
+      "options": ["2", "4", "8", "16"],
+      "answer": "B",
+      "explanation": "16 = $2^4$, so one hex digit covers exactly 4 bits, a nibble."
+    },
+    {
+      "prompt": "Which of these is a use of hexadecimal?",
+      "options": [
+        "Storing sound samples on disk",
+        "HTML colour codes such as #00FF00",
+        "Counting the bits in a byte",
+        "Compressing images"
+      ],
+      "answer": "B",
+      "explanation": "HTML colour codes use two hex digits each for red, green and blue."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0478 syllabus, 1.1.3",
+    "Introduction to Computer Science (OpenStax), 5.3 Machine-Level Information Representation, pp.215-218"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "objective_code": "BI-0610-1.2.5",
+  "summary": "Classification systems aim to reflect evolutionary relationships, so organisms grouped together share a recent common ancestor.",
+  "blocks": [
+    {"type": "explanation", "heading": "Groups that show ancestry", "body": "Modern classification does not just sort organisms by how they look. It aims to **reflect evolutionary relationships**: organisms in the same group should share a **common ancestor**.\n\nThe more **features** two organisms share, the more **recently** they are likely to have shared an ancestor, so the more **closely related** they are. That is why species in the same **genus** are more closely related than species that only share a class or kingdom.\n\nLooks can mislead. The European blackbird (*Turdus merula*) and the American red-winged blackbird (*Agelaius phoeniceus*) share a common name and look alike, but they are in different genera because they are not closely related."},
+    {"type": "diagram", "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 220' font-family='Arial, sans-serif' font-size='13'><rect width='480' height='220' fill='#ffffff'/><g fill='none' stroke='#334155' stroke-width='2'><path d='M60 190 L240 40'/><path d='M150 115 L240 190'/><path d='M195 152 L330 190'/><path d='M240 40 L420 190'/></g><g fill='#0f172a' text-anchor='middle'><text x='60' y='210'>Species A</text><text x='240' y='210'>Species B</text><text x='330' y='210'>Species C</text><text x='420' y='210'>Species D</text><text x='240' y='28'>Common ancestor</text></g><g fill='#4f46e5' font-size='11'><circle cx='195' cy='152' r='4'/><text x='205' y='148'>recent ancestor of B and C</text></g></svg>",
+      "caption": "A family tree of species: B and C share the most recent ancestor, so they are the most closely related.",
+      "alt": "Branching tree from one common ancestor to species A, B, C and D. B and C branch from a recent shared point; D branched off earliest."},
+    {"type": "worked_example", "question": "Explain why two species placed in the same genus are thought to be closely related.", "steps": ["Species in the same genus share many features.", "Sharing many features suggests they evolved from a recent common ancestor.", "Classification aims to reflect these evolutionary relationships."], "answer": "They share many features because they share a recent common ancestor, and the classification is designed to show this."},
+    {"type": "mistakes", "items": ["Saying organisms are grouped only because they look similar.", "Saying one living species evolved from another living species, instead of both sharing a common ancestor.", "Missing the link: more shared features means a more recent common ancestor."]},
+    {"type": "exam_tip", "body": "**Explain** needs a reason chain: shared features, then common ancestor, then evolutionary relationship. Use the words **common ancestor** and **evolutionary relationships**."}
+  ],
+  "checks": [
+    {"prompt": "What do classification systems aim to reflect?", "options": ["Where organisms live", "Evolutionary relationships", "Organism size", "Economic value"], "answer": "B", "explanation": "Classification aims to reflect evolutionary relationships."},
+    {"prompt": "Two species share many features. What does this suggest?", "options": ["They live in the same habitat", "They share a recent common ancestor", "One is the ancestor of the other", "They are the same species"], "answer": "B", "explanation": "Many shared features suggest a recent common ancestor."},
+    {"prompt": "In the tree in the notes, which two species are most closely related?", "options": ["A and D", "A and B", "B and C", "C and D"], "answer": "C", "explanation": "B and C branch from the most recent shared ancestor."}
+  ],
+  "sources": ["Cambridge IGCSE 0610 syllabus 2026-2028, 1.2.5", "Mackean, Cambridge IGCSE Biology, pp.11-14"]
+}

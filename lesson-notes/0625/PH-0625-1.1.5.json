@@ -1,0 +1,74 @@
+{
+  "objective_code": "PH-0625-1.1.5",
+  "summary": "Distance, speed, time, mass, energy and temperature are scalars: each has size only, no direction.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "body": "Learn these six **scalars**. Each is fully described by a number and a unit, with **no direction**:\n\n- **distance** (m)\n- **speed** (m/s)\n- **time** (s)\n- **mass** (kg)\n- **energy** (J)\n- **temperature** (°C or K)\n\nA quick test: ask \"in which direction?\" If the question makes no sense (which direction is 20 °C?), the quantity is a scalar."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Distance",
+          "meaning": "How far something travels along its path, with no direction."
+        },
+        {
+          "term": "Speed",
+          "meaning": "Distance travelled per unit time, with no direction; the scalar partner of velocity."
+        }
+      ]
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Listing speed as a vector: it is velocity that is the vector.",
+        "Listing mass as a vector because it is linked to weight: weight is the vector, mass is the scalar.",
+        "Thinking a negative temperature has a direction: the minus sign is a value below zero, not a direction."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "Exam questions often give a mixed list and ask which are scalars. Pair them up in your head: speed/velocity, mass/weight. The first of each pair is the scalar."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Which list contains only scalars?",
+      "options": [
+        "Mass, weight, time",
+        "Speed, energy, temperature",
+        "Velocity, distance, mass",
+        "Force, energy, time"
+      ],
+      "answer": "B",
+      "explanation": "Speed, energy and temperature have no direction. Weight, velocity and force are vectors."
+    },
+    {
+      "prompt": "Which of these is a scalar?",
+      "options": [
+        "Acceleration",
+        "Momentum",
+        "Energy",
+        "Force"
+      ],
+      "answer": "C",
+      "explanation": "Energy has magnitude only; the others have direction."
+    },
+    {
+      "prompt": "A car travels at 30 m/s. Which quantity is this, if no direction is given?",
+      "options": [
+        "Velocity, a vector",
+        "Speed, a scalar",
+        "Acceleration, a vector",
+        "Momentum, a vector"
+      ],
+      "answer": "B",
+      "explanation": "Without a direction, 30 m/s is a speed, which is a scalar."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0625 syllabus 2026-2028, 1.1.5",
+    "College Physics 2e (OpenStax), 1.2, pp.36-38"
+  ]
+}

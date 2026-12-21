@@ -1,0 +1,94 @@
+{
+  "objective_code": "PH-0625-1.1.2",
+  "summary": "Choose a clock or stopwatch for long intervals and a digital timer with light gates for very short ones, starting and stopping at clear marked events.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Choosing the right timer",
+      "body": "The SI unit of time is the **second (s)**.\n\n- **Clocks** (analogue or digital) suit long intervals: minutes, hours, days.\n- A **stopwatch** suits intervals of a few seconds or more. It may display 0.01 s, but your **reaction time** (about 0.2 to 0.3 s) at start and stop limits its real accuracy.\n- A **digital timer** started and stopped **electronically**, for example by **light gates** or a switch, removes reaction time and suits **very short** intervals, such as a trolley passing a gate."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Analogue",
+          "meaning": "Shows time by hands moving round a dial."
+        },
+        {
+          "term": "Digital",
+          "meaning": "Shows time as numbers on a display."
+        },
+        {
+          "term": "Reaction time",
+          "meaning": "The delay between seeing an event and pressing the button, about 0.2 to 0.3 s."
+        },
+        {
+          "term": "Light gate",
+          "meaning": "A beam and sensor that starts or stops a timer when an object breaks the beam."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "Describe how to time a ball rolling 1 m down a ramp as accurately as possible.",
+      "steps": [
+        "The interval is short, so reaction time would be a large part of a stopwatch reading.",
+        "Place a light gate at the start and another at the 1 m mark, both connected to a digital timer.",
+        "The ball breaking the first beam starts the timer; breaking the second stops it.",
+        "Repeat several times and take the average."
+      ],
+      "answer": "Use two light gates with a digital timer, repeat and average."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Quoting a hand-timed stopwatch reading to 0.01 s as if it were that accurate.",
+        "Choosing a stopwatch for an interval under a second.",
+        "Not saying what event starts and stops the timer."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "In **Describe** answers name the instrument, say what starts and stops it, and mention reaction time when explaining why electronic timing is better for short intervals."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Which is best for timing a trolley that takes 0.15 s to pass a point?",
+      "options": [
+        "Wall clock",
+        "Hand-operated stopwatch",
+        "Digital timer with a light gate",
+        "Sundial"
+      ],
+      "answer": "C",
+      "explanation": "The interval is shorter than human reaction time, so it must be started and stopped electronically."
+    },
+    {
+      "prompt": "Why is a hand-timed stopwatch reading less accurate than its display suggests?",
+      "options": [
+        "Batteries run down",
+        "Human reaction time adds error at start and stop",
+        "Digital displays round up",
+        "Stopwatches only measure minutes"
+      ],
+      "answer": "B",
+      "explanation": "Reaction time of about 0.2 to 0.3 s affects both pressing to start and to stop."
+    },
+    {
+      "prompt": "What is the SI unit of time?",
+      "options": [
+        "Minute",
+        "Hour",
+        "Second",
+        "Millisecond"
+      ],
+      "answer": "C",
+      "explanation": "The second (s) is the SI base unit of time."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0625 syllabus 2026-2028, 1.1.2",
+    "Duncan and Kennett, Cambridge IGCSE Physics (3rd edition), pp.21-24"
+  ]
+}

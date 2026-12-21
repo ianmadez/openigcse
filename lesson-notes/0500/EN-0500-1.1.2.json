@@ -1,0 +1,96 @@
+{
+  "objective_code": "EN-0500-1.1.2",
+  "summary": "Summarise by selecting only the points relevant to the question and writing them concisely in your own words for the stated purpose.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "What a summary is",
+      "body": "A **summary** gives the main points of a text, briefly. The key is **relevance**: the question tells you the **focus** (for example, *the dangers of the journey*) and you include only points on that focus.\n\n**Use material for a specific context** means shaping what you select for a purpose and reader, such as turning facts from a leaflet into advice for a friend."
+    },
+    {
+      "type": "explanation",
+      "heading": "The method",
+      "body": "1. Underline the focus words in the question.\n2. Read the text and **select** relevant points; ignore examples, repetition and description.\n3. Group similar points together.\n4. Write in **your own words**, in continuous prose, within the word limit.\n\nWhy it matters: summarising is how you show you have understood a whole text, not just parts of it."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Summary",
+          "meaning": "A concise account of the main points relevant to a given focus."
+        },
+        {
+          "term": "Concise",
+          "meaning": "Giving information clearly in few words."
+        },
+        {
+          "term": "Context",
+          "meaning": "The purpose, audience and situation the writing is for."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "Text: \"Camels can survive without water for days because they lose little moisture. Their wide feet stop them sinking in sand, and long eyelashes protect their eyes. Many tourists enjoy riding them.\" Summarise how camels are suited to the desert.",
+      "steps": [
+        "Focus: how camels are suited to the desert.",
+        "Relevant points: little water loss; wide feet on sand; eyelashes protect eyes.",
+        "Tourists riding them is not about adaptation, so leave it out.",
+        "Rewrite concisely in your own words."
+      ],
+      "answer": "Camels conserve water so can go days without drinking, their broad feet keep them from sinking into sand and their long lashes shield their eyes."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Including points that do not match the focus of the question.",
+        "Copying whole sentences from the text.",
+        "Adding your own opinions or an introduction.",
+        "Going well over the word limit, or writing notes when continuous prose is asked for."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "The command word **Summarise** rewards relevant points expressed concisely. Plan your points first, then write; you are marked on selection as well as on how clearly and briefly you write."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "What should you do first when writing a summary?",
+      "options": [
+        "Start writing an introduction",
+        "Identify the focus of the question",
+        "Count the words in the text",
+        "Choose quotations to copy"
+      ],
+      "answer": "B",
+      "explanation": "The focus decides which points are relevant."
+    },
+    {
+      "prompt": "Which of these belongs in a summary?",
+      "options": [
+        "Your opinion of the text",
+        "A long quotation",
+        "A relevant main point in your own words",
+        "A repeated example"
+      ],
+      "answer": "C",
+      "explanation": "Summaries give relevant main points, concisely and in your own words."
+    },
+    {
+      "prompt": "Summarising 'why the bridge closed', which point should be left out?",
+      "options": [
+        "Cracks were found in the supports",
+        "Floods had weakened the banks",
+        "The bridge is painted green",
+        "Inspectors judged it unsafe"
+      ],
+      "answer": "C",
+      "explanation": "The colour has nothing to do with why it closed."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE First Language English 0500 syllabus 2027-2029, 1.1.2",
+    "Cambridge IGCSE First Language English Starter Pack, pp.9-10"
+  ]
+}

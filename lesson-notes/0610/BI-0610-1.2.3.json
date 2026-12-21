@@ -1,0 +1,21 @@
+{
+  "objective_code": "BI-0610-1.2.3",
+  "summary": "The binomial system is an internationally agreed system in which an organism's scientific name has two parts: the genus and the species.",
+  "blocks": [
+    {"type": "explanation", "heading": "Two-part names", "body": "Common names differ between languages and places: one bird may have several names, and one name may mean different organisms in different countries. Using the scientific name **avoids any confusion**.\n\nThe **binomial system** of naming species is an **internationally agreed system** in which the scientific name of an organism is made up of **two parts** showing the **genus** and the **species**.\n\nRules for writing it:\n- the **genus** comes first and starts with a **capital** letter;\n- the **species** comes second and is all **lower case**;\n- the name is printed in *italics* (underlined when handwritten)."},
+    {"type": "key_terms", "terms": [
+      {"term": "Binomial system", "meaning": "An internationally agreed system in which the scientific name of an organism is made up of two parts showing the genus and species."},
+      {"term": "Genus", "meaning": "The first part of the scientific name; a group of closely related species."},
+      {"term": "Species", "meaning": "The second part of the scientific name; identifies one particular kind of organism within the genus."}
+    ]},
+    {"type": "worked_example", "question": "Describe what the name *Turdus merula* (the blackbird) tells you.", "steps": ["The first part, *Turdus*, is the genus, with a capital letter.", "The second part, *merula*, is the species, in lower case.", "Any other bird named *Turdus ...* is in the same genus, so it is closely related."], "answer": "The blackbird is the species *merula* in the genus *Turdus*."},
+    {"type": "mistakes", "items": ["Giving the species part a capital letter (Turdus Merula).", "Putting the species before the genus.", "Forgetting that the system is internationally agreed: that is part of the description examiners want."]},
+    {"type": "exam_tip", "body": "For **Describe**, give both points: it is **internationally agreed**, and the name has **two parts, genus then species**. If you write a name, use a capital for the genus and lower case for the species."}
+  ],
+  "checks": [
+    {"prompt": "In the name *Homo sapiens*, what does *Homo* show?", "options": ["The species", "The genus", "The kingdom", "The family"], "answer": "B", "explanation": "The first part of a binomial name is the genus."},
+    {"prompt": "Which is written correctly?", "options": ["Panthera Leo", "leo Panthera", "Panthera leo", "panthera Leo"], "answer": "C", "explanation": "Genus first with a capital, species second in lower case."},
+    {"prompt": "Why do scientists use binomial names rather than common names?", "options": ["They are shorter", "They are internationally agreed, so they avoid confusion", "They describe the colour of the organism", "Common names are not allowed"], "answer": "B", "explanation": "One agreed name worldwide avoids the confusion of different common names."}
+  ],
+  "sources": ["Cambridge IGCSE 0610 syllabus 2026-2028, 1.2.3", "Mackean, Cambridge IGCSE Biology, pp.10-13"]
+}

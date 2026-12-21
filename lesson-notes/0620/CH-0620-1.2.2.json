@@ -1,0 +1,76 @@
+{
+  "objective_code": "CH-0620-1.2.2",
+  "summary": "Gases with a lower relative molecular mass diffuse faster, because at the same temperature their lighter particles move faster.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "body": "At the same temperature, gas particles of **lower relative molecular mass** ($M_r$) move **faster** on average, so they **diffuse faster**. Heavier particles move more slowly and diffuse more slowly.\n\nThe classic experiment: cotton wool soaked in **ammonia** solution is placed at one end of a long glass tube and cotton wool soaked in concentrated **hydrochloric acid** at the other. The gases meet and react to form a white ring of **ammonium chloride**:\n\n$NH_3 + HCl \\rightarrow NH_4Cl$\n\nThe ring forms **nearer the hydrochloric acid end**, because ammonia ($M_r = 17$) is lighter than hydrogen chloride ($M_r = 36.5$) and travels further in the same time."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 160' font-family='Arial, sans-serif' font-size='12'><rect width='520' height='160' fill='#ffffff'/><rect x='40' y='60' width='440' height='40' rx='6' fill='#f8fafc' stroke='#334155' stroke-width='2'/><rect x='40' y='62' width='30' height='36' fill='#e2e8f0' stroke='#64748b'/><rect x='450' y='62' width='30' height='36' fill='#e2e8f0' stroke='#64748b'/><rect x='340' y='60' width='14' height='40' fill='#cbd5e1' stroke='#475569'/><g fill='#0f172a' text-anchor='middle'><text x='70' y='45'>ammonia</text><text x='70' y='125'>(Mr 17)</text><text x='440' y='45'>hydrochloric acid</text><text x='440' y='125'>(HCl, Mr 36.5)</text><text x='347' y='145'>white ring of ammonium chloride</text></g><g stroke='#4f46e5' stroke-width='2' fill='#4f46e5'><line x1='80' y1='80' x2='320' y2='80'/><polygon points='320,74 332,80 320,86'/><line x1='440' y1='80' x2='372' y2='80'/><polygon points='372,74 360,80 372,86'/></g></svg>",
+      "caption": "Ammonia, the lighter gas, travels further before meeting hydrogen chloride.",
+      "alt": "A horizontal glass tube with ammonia-soaked cotton wool at the left end and hydrochloric acid-soaked cotton wool at the right end. A long arrow from the left and a short arrow from the right meet at a white ring nearer the right end."
+    },
+    {
+      "type": "worked_example",
+      "question": "Explain why the white ring in the ammonia and hydrogen chloride experiment forms closer to the hydrochloric acid end.",
+      "steps": [
+        "Work out $M_r$: $NH_3 = 14 + 3 = 17$; $HCl = 1 + 35.5 = 36.5$.",
+        "Ammonia has the lower $M_r$, so its particles move faster at the same temperature.",
+        "Ammonia therefore diffuses further along the tube in the same time."
+      ],
+      "answer": "Ammonia particles are lighter and diffuse faster, so they travel further and meet the hydrogen chloride nearer its end."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Saying the ring forms nearer the ammonia end.",
+        "Saying the heavier gas diffuses faster.",
+        "Saying lighter particles diffuse faster without saying that they move faster."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "Quote the $M_r$ values when comparing gases, then link: lower $M_r$, faster particles, faster diffusion."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Which gas diffuses fastest at the same temperature?",
+      "options": [
+        "CO₂ (Mr 44)",
+        "O₂ (Mr 32)",
+        "CH₄ (Mr 16)",
+        "Cl₂ (Mr 71)"
+      ],
+      "answer": "C",
+      "explanation": "Methane has the lowest relative molecular mass, so its particles move fastest."
+    },
+    {
+      "prompt": "In the ammonia and hydrochloric acid tube experiment, where does the white ring form?",
+      "options": [
+        "Exactly in the middle",
+        "Nearer the ammonia end",
+        "Nearer the hydrochloric acid end",
+        "At both ends"
+      ],
+      "answer": "C",
+      "explanation": "Ammonia is lighter and diffuses faster, so it travels further before meeting HCl."
+    },
+    {
+      "prompt": "Why does a gas with a lower Mr diffuse faster?",
+      "options": [
+        "Its particles are more attracted to each other",
+        "Its particles move faster at the same temperature",
+        "It has more particles",
+        "It is always at a higher temperature"
+      ],
+      "answer": "B",
+      "explanation": "At the same temperature lighter particles move faster on average, so they spread out faster."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0620 syllabus 2026-2028, 1.2.2"
+  ]
+}

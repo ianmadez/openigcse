@@ -1,0 +1,81 @@
+{
+  "objective_code": "MA-0580-C1.4.2",
+  "summary": "The same value can be written as a fraction, a decimal or a percentage, and you can convert between them.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "body": "$\\frac{1}{4}$, $0.25$ and $25\\%$ are **equivalent**: they are the same amount written in different forms.\n\n- **Fraction to decimal**: divide the numerator by the denominator. $\\frac{3}{8} = 3 \\div 8 = 0.375$.\n- **Decimal to percentage**: multiply by 100. $0.375 = 37.5\\%$.\n- **Percentage to decimal**: divide by 100. $12\\% = 0.12$.\n- **Decimal to fraction**: use place value, then simplify. $0.15 = \\frac{15}{100} = \\frac{3}{20}$.\n- **Percentage to fraction**: write over 100 and simplify. $40\\% = \\frac{40}{100} = \\frac{2}{5}$."
+    },
+    {
+      "type": "worked_example",
+      "question": "Without a calculator, evaluate $\\frac{0.15}{0.04}$ by converting each decimal to a fraction first. Give your answer as a fraction in its simplest form.",
+      "steps": [
+        "$0.15 = \\frac{15}{100}$ and $0.04 = \\frac{4}{100}$.",
+        "$\\frac{15}{100} \\div \\frac{4}{100} = \\frac{15}{100} \\times \\frac{100}{4}$.",
+        "The hundreds cancel: $\\frac{15}{4}$."
+      ],
+      "answer": "$\\frac{15}{4}$ (or $3\\frac{3}{4}$)"
+    },
+    {
+      "type": "worked_example",
+      "question": "Write $\\frac{7}{20}$ as a decimal and as a percentage.",
+      "steps": [
+        "Make the denominator 100: $\\frac{7}{20} = \\frac{35}{100}$.",
+        "$\\frac{35}{100} = 0.35$.",
+        "$0.35 \\times 100 = 35\\%$."
+      ],
+      "answer": "$0.35$ and $35\\%$"
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Writing $0.4$ as $4\\%$ instead of $40\\%$.",
+        "Dividing the wrong way: $\\frac{3}{8}$ is $3 \\div 8$, not $8 \\div 3$.",
+        "Leaving a fraction unsimplified when the question says simplest form."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "To **recognise** equivalent values quickly, convert everything to decimals first, then compare."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Which is equivalent to $\\frac{3}{5}$?",
+      "options": [
+        "$35\\%$",
+        "$0.35$",
+        "$0.6$",
+        "$0.53$"
+      ],
+      "answer": "C",
+      "explanation": "$3 \\div 5 = 0.6$."
+    },
+    {
+      "prompt": "Write $0.125$ as a fraction in its simplest form.",
+      "options": [
+        "$\\frac{1}{8}$",
+        "$\\frac{125}{100}$",
+        "$\\frac{1}{125}$",
+        "$\\frac{5}{8}$"
+      ],
+      "answer": "A",
+      "explanation": "$0.125 = \\frac{125}{1000}$, and dividing top and bottom by 125 gives $\\frac{1}{8}$."
+    },
+    {
+      "prompt": "What is $0.07$ as a percentage?",
+      "options": [
+        "$70\\%$",
+        "$0.7\\%$",
+        "$7\\%$",
+        "$0.07\\%$"
+      ],
+      "answer": "C",
+      "explanation": "Multiply by 100: $0.07 \\times 100 = 7\\%$."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0580 syllabus 2028-2030, C1.4.2",
+    "Pimentel & Wall, Cambridge IGCSE Mathematics Core and Extended, ch.4, pp.48-51"
+  ]
+}

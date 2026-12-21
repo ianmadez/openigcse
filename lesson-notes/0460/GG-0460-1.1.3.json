@@ -1,0 +1,85 @@
+{
+  "objective_code": "GG-0460-1.1.3",
+  "summary": "A drainage basin is an open part of the closed global water cycle: water enters as precipitation, is stored and moved through the basin, and leaves by evapotranspiration or river flow to the sea.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Closed cycle, open basin",
+      "body": "The **water cycle** (hydrological cycle) is a **closed system**: the total amount of water on Earth stays the same; it just moves between the sea, the air and the land.\n\nA **drainage basin** is the area of land drained by one river and its tributaries. It is an **open system**, because water comes in and goes out across its boundary, the **watershed**.\n\n- **Inputs**: precipitation.\n- **Stores**: interception by vegetation, surface water (lakes, puddles), soil moisture, groundwater, the river channel.\n- **Flows (transfers)**: infiltration, percolation, overland flow, throughflow, groundwater flow, channel flow.\n- **Outputs**: evaporation, transpiration (together **evapotranspiration**) and river discharge into the sea.\n\nThe basin is the land part of the water cycle: the water that leaves it evaporates from the sea and returns as precipitation."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        { "term": "Drainage basin", "meaning": "The area of land drained by a river and its tributaries." },
+        { "term": "Watershed", "meaning": "The boundary of a drainage basin, usually a ridge of high land." },
+        { "term": "Closed system", "meaning": "A system with no inputs or outputs; the water cycle as a whole." },
+        { "term": "Open system", "meaning": "A system with inputs and outputs crossing its boundary; a drainage basin." },
+        { "term": "Store", "meaning": "A place where water is held for a time, such as soil or groundwater." },
+        { "term": "Flow (transfer)", "meaning": "A movement of water from one store to another." }
+      ]
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" font-family=\"Arial\" font-size=\"13\"><rect width=\"480\" height=\"280\" fill=\"#ffffff\"/><rect x=\"170\" y=\"10\" width=\"140\" height=\"36\" rx=\"6\" fill=\"#dbe8f7\" stroke=\"#1a5fb4\"/><text x=\"240\" y=\"33\" text-anchor=\"middle\">INPUT: precipitation</text><line x1=\"240\" y1=\"46\" x2=\"240\" y2=\"80\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"240,84 235,74 245,74\" fill=\"#333\"/><rect x=\"110\" y=\"84\" width=\"260\" height=\"110\" rx=\"6\" fill=\"#eef6e8\" stroke=\"#26a269\"/><text x=\"240\" y=\"104\" text-anchor=\"middle\" font-weight=\"bold\">DRAINAGE BASIN</text><text x=\"240\" y=\"124\" text-anchor=\"middle\">Stores: interception, surface,</text><text x=\"240\" y=\"140\" text-anchor=\"middle\">soil, groundwater, channel</text><text x=\"240\" y=\"162\" text-anchor=\"middle\">Flows: infiltration, percolation,</text><text x=\"240\" y=\"178\" text-anchor=\"middle\">overland, through, groundwater flow</text><line x1=\"110\" y1=\"140\" x2=\"60\" y2=\"140\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"56,140 66,135 66,145\" fill=\"#333\"/><text x=\"10\" y=\"125\">OUTPUT:</text><text x=\"10\" y=\"160\">evapo-</text><text x=\"10\" y=\"176\">transpiration</text><line x1=\"240\" y1=\"194\" x2=\"240\" y2=\"226\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"240,230 235,220 245,220\" fill=\"#333\"/><rect x=\"150\" y=\"230\" width=\"180\" height=\"36\" rx=\"6\" fill=\"#dbe8f7\" stroke=\"#1a5fb4\"/><text x=\"240\" y=\"253\" text-anchor=\"middle\">OUTPUT: river to sea</text></svg>",
+      "caption": "The drainage basin as an open system: one input, stores and flows inside, two outputs.",
+      "alt": "Box diagram. Precipitation enters the drainage basin box, which lists stores and flows. Arrows leave as evapotranspiration to the left and river discharge to the sea below."
+    },
+    {
+      "type": "worked_example",
+      "question": "Describe how the drainage basin operates within the water cycle.",
+      "steps": [
+        "Name the input: water enters the basin as precipitation.",
+        "Name stores and flows: it is held in stores such as interception, soil and groundwater, and moves between them by flows such as infiltration, throughflow and groundwater flow.",
+        "Name the outputs: water leaves by evapotranspiration and by river discharge to the sea.",
+        "Link to the cycle: water from the sea evaporates, condenses and falls again as precipitation, so the basin is an open part of the closed global cycle."
+      ],
+      "answer": "Precipitation enters the basin, is stored and transferred through it, and leaves by evapotranspiration or as river flow to the sea, where evaporation returns it to the atmosphere to fall again."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Calling the drainage basin a closed system. Water enters and leaves it, so it is open; only the global water cycle is closed.",
+        "Confusing stores with flows. Groundwater is a store; groundwater flow is the movement of that water.",
+        "Forgetting that outputs include evapotranspiration, not only the river."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "When asked to **describe** the basin system, organise your answer as **inputs, stores, flows, outputs**. Naming at least one of each, in the correct category, picks up the marks quickly."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Why is a drainage basin described as an open system?",
+      "options": [
+        "Its total amount of water never changes",
+        "Water enters and leaves across its boundary",
+        "It has no stores of water",
+        "It is not bounded by a watershed"
+      ],
+      "answer": "B",
+      "explanation": "Precipitation comes in and evapotranspiration and river flow go out, so water crosses the boundary: an open system."
+    },
+    {
+      "prompt": "Which of these is a store, not a flow?",
+      "options": ["Infiltration", "Throughflow", "Soil moisture", "Percolation"],
+      "answer": "C",
+      "explanation": "Soil moisture is water held in the soil. The others describe water moving."
+    },
+    {
+      "prompt": "Which are both outputs of a drainage basin?",
+      "options": [
+        "Precipitation and infiltration",
+        "Evapotranspiration and river discharge to the sea",
+        "Interception and groundwater",
+        "Overland flow and throughflow"
+      ],
+      "answer": "B",
+      "explanation": "Water leaves the basin into the air by evapotranspiration and into the sea by river discharge."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0460 syllabus, 1.1.3",
+    "Cambridge IGCSE Geography 2nd Edition, pp. 120-123"
+  ]
+}

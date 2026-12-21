@@ -1,0 +1,116 @@
+{
+  "objective_code": "MA-0580-C1.2.1",
+  "summary": "A set is a collection of objects, and set notation plus Venn diagrams let you describe which elements belong where.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "body": "A **set** is a well-defined collection of objects, called **elements**, written in curly brackets: $A = \\{2, 4, 6, 12\\}$.\n\nThe **universal set** $\\xi$ contains every element under discussion. A **Venn diagram** draws $\\xi$ as a rectangle and each set as a circle inside it. Elements in the overlap belong to both sets; elements outside every circle belong to neither."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "$x \\in A$",
+          "meaning": "$x$ is an element of set $A$."
+        },
+        {
+          "term": "$x \\notin A$",
+          "meaning": "$x$ is not an element of set $A$."
+        },
+        {
+          "term": "$n(A)$",
+          "meaning": "The number of elements in set $A$."
+        },
+        {
+          "term": "$A'$",
+          "meaning": "The complement of $A$: elements of $\\xi$ not in $A$."
+        },
+        {
+          "term": "$A \\cap B$",
+          "meaning": "Intersection: elements in both $A$ and $B$."
+        },
+        {
+          "term": "$A \\cup B$",
+          "meaning": "Union: elements in $A$ or $B$ or both."
+        },
+        {
+          "term": "$\\varnothing$ or $\\{\\}$",
+          "meaning": "The empty set, with no elements."
+        },
+        {
+          "term": "$A \\subseteq B$",
+          "meaning": "$A$ is a subset of $B$: every element of $A$ is also in $B$."
+        }
+      ]
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 240' font-family='Arial, sans-serif' font-size='14'><rect width='420' height='240' fill='#ffffff'/><rect x='10' y='10' width='400' height='220' fill='none' stroke='#334155' stroke-width='1.5'/><text x='22' y='32' fill='#0f172a'>&#958;</text><circle cx='160' cy='125' r='75' fill='#eef2ff' fill-opacity='0.6' stroke='#4f46e5' stroke-width='1.5'/><circle cx='260' cy='125' r='75' fill='#ecfdf5' fill-opacity='0.6' stroke='#059669' stroke-width='1.5'/><g fill='#0f172a' text-anchor='middle'><text x='110' y='50'>A</text><text x='310' y='50'>B</text><text x='125' y='120'>2</text><text x='135' y='150'>4</text><text x='210' y='120'>6</text><text x='210' y='150'>12</text><text x='285' y='120'>3</text><text x='295' y='150'>9</text><text x='375' y='200'>1</text><text x='50' y='200'>5</text></g></svg>",
+      "caption": "Universal set {1, 2, 3, 4, 5, 6, 9, 12}; A = even numbers, B = multiples of 3.",
+      "alt": "Venn diagram. Universal set rectangle with circles A and B overlapping. A only: 2, 4. Overlap: 6, 12. B only: 3, 9. Outside both: 1, 5."
+    },
+    {
+      "type": "worked_example",
+      "question": "Using the Venn diagram, list $A \\cap B$, $A \\cup B$ and $A'$, and find $n(A \\cup B)$.",
+      "steps": [
+        "$A \\cap B$ is the overlap: $\\{6, 12\\}$.",
+        "$A \\cup B$ is everything inside either circle: $\\{2, 3, 4, 6, 9, 12\\}$.",
+        "$A'$ is everything in $\\xi$ outside circle $A$: $\\{1, 3, 5, 9\\}$.",
+        "Count the union: 6 elements."
+      ],
+      "answer": "$A \\cap B = \\{6, 12\\}$, $A \\cup B = \\{2, 3, 4, 6, 9, 12\\}$, $A' = \\{1, 3, 5, 9\\}$, $n(A \\cup B) = 6$."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Mixing up $\\cap$ (both) and $\\cup$ (either).",
+        "Forgetting the elements outside both circles when listing $A'$ or filling in a diagram.",
+        "Writing $n(A)$ as a list instead of a number.",
+        "Counting an element in the overlap twice when finding $n(A \\cup B)$."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "When filling in a Venn diagram, **start with the overlap**, then each circle, then the region outside. Check the total equals $n(\\xi)$."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "If $P = \\{1, 3, 5, 7\\}$ and $Q = \\{3, 4, 5\\}$, what is $P \\cap Q$?",
+      "options": [
+        "$\\{1, 3, 4, 5, 7\\}$",
+        "$\\{3, 5\\}$",
+        "$\\{1, 7\\}$",
+        "$\\{4\\}$"
+      ],
+      "answer": "B",
+      "explanation": "The intersection holds elements in both sets: 3 and 5."
+    },
+    {
+      "prompt": "Using the same sets, what is $n(P \\cup Q)$?",
+      "options": [
+        "7",
+        "2",
+        "5",
+        "4"
+      ],
+      "answer": "C",
+      "explanation": "$P \\cup Q = \\{1, 3, 4, 5, 7\\}$, which has 5 elements."
+    },
+    {
+      "prompt": "What does $A'$ mean?",
+      "options": [
+        "The elements in both $A$ and $B$",
+        "The number of elements in $A$",
+        "The elements of the universal set not in $A$",
+        "A subset of $A$"
+      ],
+      "answer": "C",
+      "explanation": "$A'$ is the complement of $A$: everything in $\\xi$ outside $A$."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0580 syllabus 2028-2030, C1.2.1",
+    "Pimentel & Wall, Cambridge IGCSE Mathematics Core and Extended, ch.10, pp.99-102"
+  ]
+}

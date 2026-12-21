@@ -1,0 +1,78 @@
+{
+  "objective_code": "PH-0625-1.1.6",
+  "summary": "Force, weight, velocity, acceleration, momentum, electric field strength and gravitational field strength are vectors: each has size and direction.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "body": "Learn these seven **vectors**. Each needs a **direction** as well as a size to describe it fully:\n\n- **force** and **weight** (N): weight is a force that acts **downwards**, towards the centre of the Earth\n- **velocity** (m/s): speed in a given direction\n- **acceleration** (m/s²)\n- **momentum** (kg m/s)\n- **electric field strength**\n- **gravitational field strength** (N/kg): the force acting on unit mass, about 9.8 N/kg **downwards** at the Earth's surface\n\nOn diagrams, vectors are drawn as arrows."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Weight",
+          "meaning": "The gravitational force on an object; a vector acting towards the centre of the Earth."
+        },
+        {
+          "term": "Velocity",
+          "meaning": "Speed in a given direction."
+        },
+        {
+          "term": "Gravitational field strength",
+          "meaning": "Force per unit mass in a gravitational field, in N/kg."
+        }
+      ]
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Confusing weight (vector, N) with mass (scalar, kg).",
+        "Leaving momentum or field strength out of the vector list.",
+        "Giving a velocity without a direction."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "If asked to classify, look for the scalar/vector pairs: mass/weight, speed/velocity. Any force-like quantity, and anything defined from velocity (acceleration, momentum), is a vector."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Which list contains only vectors?",
+      "options": [
+        "Force, mass, velocity",
+        "Weight, momentum, acceleration",
+        "Speed, weight, energy",
+        "Time, force, momentum"
+      ],
+      "answer": "B",
+      "explanation": "Weight, momentum and acceleration all have direction. Mass, speed, energy and time are scalars."
+    },
+    {
+      "prompt": "Why is weight a vector but mass a scalar?",
+      "options": [
+        "Weight is bigger than mass",
+        "Weight is a force with a direction, towards the Earth's centre",
+        "Mass changes on the Moon",
+        "Weight is measured in kg"
+      ],
+      "answer": "B",
+      "explanation": "Weight is a gravitational force and acts in a direction; mass is the amount of matter and has no direction."
+    },
+    {
+      "prompt": "Which is NOT a vector?",
+      "options": [
+        "Gravitational field strength",
+        "Electric field strength",
+        "Temperature",
+        "Momentum"
+      ],
+      "answer": "C",
+      "explanation": "Temperature has magnitude only, so it is a scalar."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0625 syllabus 2026-2028, 1.1.6",
+    "Duncan and Kennett, Cambridge IGCSE Physics (3rd edition), pp.45-47"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "objective_code": "BI-0610-1.2.6",
+  "summary": "The sequences of bases in DNA are compared to classify organisms: the more similar the sequences, the more closely related they are.",
+  "blocks": [
+    {"type": "explanation", "heading": "Classifying with DNA", "body": "Every organism's **DNA** carries a **sequence of bases**. As species evolve, their base sequences change, so species that split from a **common ancestor** recently still have very **similar base sequences**.\n\nScientists compare base sequences between organisms. **The more similar the sequences, the more closely related the organisms**, and the more recently they shared a common ancestor.\n\nThe use of DNA has **revolutionised** classification: it can show relationships that appearance hides, and it has moved some organisms into different groups. For example, the London plane (*Platanus acerifolia*) and the sycamore (*Acer pseudoplatanus*) have similar leaves but are not even in the same genus."},
+    {"type": "key_terms", "terms": [
+      {"term": "Base sequence", "meaning": "The order of bases along a DNA molecule."},
+      {"term": "Common ancestor", "meaning": "An earlier species from which two or more later species evolved."}
+    ]},
+    {"type": "worked_example", "question": "Short DNA sequences: species X AGCTTAGC, species Y AGCTTAGG, species Z TGATCAGG. Which species is most closely related to X? Explain.", "steps": ["Compare X with Y base by base: they differ at 1 position.", "Compare X with Z: they differ at 4 positions.", "Fewer differences means more similar base sequences."], "answer": "Y, because its base sequence is most similar to X, so they share a more recent common ancestor."},
+    {"type": "mistakes", "items": ["Saying related organisms have identical DNA: they have similar, not identical, sequences.", "Comparing the number of bases instead of the order of bases.", "Forgetting to link similarity to a recent common ancestor."]},
+    {"type": "exam_tip", "body": "For **Explain**, give the full chain: compare **base sequences**, more **similar** sequences mean **more closely related**, because they share a **more recent common ancestor**. With data, count the differences and quote them."}
+  ],
+  "checks": [
+    {"prompt": "What is compared in DNA to classify organisms?", "options": ["The length of the DNA only", "The sequence of bases", "The colour of the DNA", "The number of cells"], "answer": "B", "explanation": "Classification uses the sequences of bases in DNA."},
+    {"prompt": "Species P and Q have very similar base sequences. This shows that they:", "options": ["are the same species", "share a recent common ancestor", "live in the same place", "have the same diet"], "answer": "B", "explanation": "Similar base sequences mean a recent common ancestor and close relationship."},
+    {"prompt": "Sequence A is GGCATT. Which sequence is from the most closely related species?", "options": ["GGCATA", "CCGTAA", "TTACGG", "GACTTA"], "answer": "A", "explanation": "GGCATA differs from GGCATT at only one base."}
+  ],
+  "sources": ["Cambridge IGCSE 0610 syllabus 2026-2028, 1.2.6", "Mackean, Cambridge IGCSE Biology, pp.10-13"]
+}

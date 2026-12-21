@@ -1,0 +1,88 @@
+{
+  "objective_code": "CH-0620-1.1.3",
+  "summary": "Melting, boiling and evaporating take a substance to a more spread-out state; freezing and condensing take it back.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "body": "There are three states of matter: **solid**, **liquid** and **gas**. Changing between them is a **physical change**: no new substance is made.\n\n- **Melting**: solid to liquid, at the melting point.\n- **Freezing**: liquid to solid, at the same temperature as melting.\n- **Boiling**: liquid to gas, quickly and throughout the liquid, at the boiling point.\n- **Evaporating**: liquid to gas, slowly and only at the surface, at temperatures **below** the boiling point.\n- **Condensing**: gas to liquid, when a gas is cooled.\n\nMelting, boiling and evaporating take energy in; freezing and condensing give energy out."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Melting point",
+          "meaning": "The temperature at which a solid turns into a liquid; a pure substance has a sharp melting point."
+        },
+        {
+          "term": "Boiling point",
+          "meaning": "The temperature at which a liquid boils, forming bubbles of gas throughout."
+        },
+        {
+          "term": "Evaporation",
+          "meaning": "A liquid changing to a gas at its surface, below the boiling point."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "Describe what happens when steam touches a cold window.",
+      "steps": [
+        "Steam is water as a gas.",
+        "The cold glass cools the gas.",
+        "The gas changes to a liquid, forming droplets."
+      ],
+      "answer": "The steam **condenses** into liquid water on the window."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Mixing up boiling and evaporating: evaporating happens below the boiling point and only at the surface.",
+        "Calling freezing a chemical change.",
+        "Saying melting and freezing happen at different temperatures for a pure substance."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "For **Describe**, name the change and give the direction, for example \"liquid to gas\". Use the exact terms: melting, boiling, evaporating, freezing, condensing."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Which change turns a gas into a liquid?",
+      "options": [
+        "Freezing",
+        "Evaporating",
+        "Condensing",
+        "Melting"
+      ],
+      "answer": "C",
+      "explanation": "Condensing is gas to liquid, on cooling."
+    },
+    {
+      "prompt": "How does evaporating differ from boiling?",
+      "options": [
+        "Evaporating happens only at the surface, below the boiling point",
+        "Evaporating makes a solid",
+        "Evaporating gives out energy",
+        "Evaporating only happens above the boiling point"
+      ],
+      "answer": "A",
+      "explanation": "Evaporation is slow and from the surface at temperatures below the boiling point; boiling happens throughout the liquid at the boiling point."
+    },
+    {
+      "prompt": "Water at 0 °C turning to ice is:",
+      "options": [
+        "Melting",
+        "Freezing",
+        "Condensing",
+        "Boiling"
+      ],
+      "answer": "B",
+      "explanation": "Liquid to solid is freezing."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0620 syllabus 2026-2028, 1.1.3",
+    "Earl, Cambridge IGCSE Chemistry, ch.1, pp.15-17"
+  ]
+}

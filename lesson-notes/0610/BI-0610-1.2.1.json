@@ -1,0 +1,23 @@
+{
+  "objective_code": "BI-0610-1.2.1",
+  "summary": "Organisms can be classified into groups by the features that they share.",
+  "blocks": [
+    {"type": "explanation", "heading": "Grouping by shared features", "body": "There are millions of kinds of living thing. To make sense of them, biologists **classify** them: they put organisms into **groups by the features that they share**.\n\nFor example, all birds have **feathers** and a **beak**; all insects have **six legs** and a body in **three parts**. Organisms in the same group share more features with each other than with organisms in other groups.\n\nWhy it matters: classification makes it easier to identify an organism and to predict what it is like."},
+    {"type": "key_terms", "terms": [
+      {"term": "Classification", "meaning": "Sorting organisms into groups by the features that they share."},
+      {"term": "Feature", "meaning": "A characteristic of an organism that can be observed or measured, such as number of legs or type of body covering."}
+    ]},
+    {"type": "mistakes", "items": [
+      "Grouping by where an organism lives or what it eats instead of by its own features.",
+      "Choosing a feature that looks shared but is not reliable: red blood is found in earthworms as well as humans, but they are not closely related.",
+      "Writing a vague answer such as 'they look alike' instead of naming the shared feature."
+    ]},
+    {"type": "exam_tip", "body": "**State** questions need a short, precise answer. Learn the phrase: organisms are classified into groups **by the features that they share**. If asked for an example, name a specific feature (feathers, six legs)."}
+  ],
+  "checks": [
+    {"prompt": "On what basis are organisms classified into groups?", "options": ["Where they live", "The features that they share", "Their size", "What they eat"], "answer": "B", "explanation": "Classification groups organisms by the features that they share."},
+    {"prompt": "Which feature is shared by all birds?", "options": ["Ability to fly", "Feathers", "Living in trees", "Eating seeds"], "answer": "B", "explanation": "All birds have feathers. Some birds cannot fly, and habitat and diet vary."},
+    {"prompt": "Earthworms and humans both have red blood. Why is this a poor feature for grouping them together?", "options": ["Blood cannot be seen", "They share very few other features, so it misleads", "Only mammals have blood", "Earthworm blood is blue"], "answer": "B", "explanation": "A single shared feature can mislead; good groups share many features."}
+  ],
+  "sources": ["Cambridge IGCSE 0610 syllabus 2026-2028, 1.2.1", "Mackean, Cambridge IGCSE Biology, pp.10-13"]
+}

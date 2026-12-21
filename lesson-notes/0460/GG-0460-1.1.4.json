@@ -1,0 +1,90 @@
+{
+  "objective_code": "GG-0460-1.1.4",
+  "summary": "Water reaches a drainage basin as precipitation, moves through it by interception, infiltration, percolation and four kinds of flow, and leaves by evaporation and transpiration.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Following a raindrop",
+      "body": "**Precipitation** falls. Some is caught by leaves (**interception**). Water that reaches the ground soaks in (**infiltration**) or, if the ground is saturated, impermeable or the rain is very heavy, runs over the surface (**overland flow**).\n\nIn the soil, water moves sideways downslope as **throughflow**, or sinks deeper into the rock (**percolation**) and moves slowly as **groundwater flow**. All these routes eventually feed the river, where water moves as **channel flow**.\n\nWater returns to the air by **evaporation** from surfaces and **transpiration** from plants; together these are **evapotranspiration**.\n\nWhy it matters: the faster routes (overland flow) cause rivers to rise quickly and flood; the slow routes (groundwater flow) keep rivers flowing in dry weather."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        { "term": "Precipitation", "meaning": "Moisture falling from the atmosphere: rain, sleet, snow, hail." },
+        { "term": "Interception", "meaning": "Precipitation caught and held by vegetation before reaching the ground." },
+        { "term": "Infiltration", "meaning": "Water soaking into the soil from the surface." },
+        { "term": "Percolation", "meaning": "Water moving down from the soil into the rock below." },
+        { "term": "Overland flow", "meaning": "Water flowing across the surface of the ground." },
+        { "term": "Throughflow", "meaning": "Water moving sideways through the soil towards the river." },
+        { "term": "Groundwater flow", "meaning": "Slow movement of water through the rock." },
+        { "term": "Channel flow", "meaning": "Water flowing in the river channel." },
+        { "term": "Evaporation", "meaning": "Water changing from liquid to water vapour, from water surfaces and the ground." },
+        { "term": "Transpiration", "meaning": "Loss of water vapour from plants, mainly through their leaves." },
+        { "term": "Evapotranspiration", "meaning": "Evaporation and transpiration combined." }
+      ]
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 300\" font-family=\"Arial\" font-size=\"12\"><rect width=\"480\" height=\"300\" fill=\"#ffffff\"/><polygon points=\"0,120 380,200 480,200 480,300 0,300\" fill=\"#e8dcc8\"/><polygon points=\"0,175 380,240 480,240 480,300 0,300\" fill=\"#c9b79c\"/><rect x=\"400\" y=\"195\" width=\"80\" height=\"14\" fill=\"#7fb2e5\"/><text x=\"405\" y=\"228\">Channel flow</text><rect x=\"70\" y=\"90\" width=\"8\" height=\"45\" fill=\"#7a5230\"/><circle cx=\"74\" cy=\"80\" r=\"26\" fill=\"#8fc77a\"/><text x=\"20\" y=\"20\" fill=\"#1a5fb4\">Precipitation</text><line x1=\"60\" y1=\"26\" x2=\"70\" y2=\"52\" stroke=\"#1a5fb4\"/><line x1=\"150\" y1=\"26\" x2=\"160\" y2=\"120\" stroke=\"#1a5fb4\"/><text x=\"108\" y=\"62\">Interception</text><text x=\"20\" y=\"110\" fill=\"#a51d2d\">Transpiration</text><text x=\"230\" y=\"60\" fill=\"#a51d2d\">Evaporation</text><line x1=\"260\" y1=\"150\" x2=\"260\" y2=\"70\" stroke=\"#a51d2d\" stroke-dasharray=\"4\"/><text x=\"190\" y=\"140\">Overland flow</text><line x1=\"190\" y1=\"148\" x2=\"370\" y2=\"185\" stroke=\"#333\"/><text x=\"150\" y=\"215\">Infiltration / Throughflow (soil)</text><text x=\"150\" y=\"255\">Percolation / Groundwater flow (rock)</text></svg>",
+      "caption": "Processes in a drainage basin on a hillslope.",
+      "alt": "Hillslope cross-section with a tree and river. Labels show precipitation, interception, transpiration, evaporation, overland flow over the surface and channel flow in the river."
+    },
+    {
+      "type": "worked_example",
+      "question": "Explain why overland flow is more likely during a heavy storm after a week of rain.",
+      "steps": [
+        "Recall that water normally infiltrates the soil if it can.",
+        "After a week of rain the soil is already saturated, so there is no space for more water.",
+        "Heavy rain also falls faster than the soil can absorb it (the infiltration rate is exceeded).",
+        "So the extra water cannot infiltrate and flows over the surface instead."
+      ],
+      "answer": "The soil is saturated and the rain is falling faster than the infiltration rate, so water cannot soak in and runs over the surface as overland flow."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Mixing up infiltration and percolation. Infiltration is into the **soil**; percolation is from the soil down into the **rock**.",
+        "Mixing up throughflow and groundwater flow. Throughflow is in the soil; groundwater flow is in the rock and is much slower.",
+        "Treating interception as an output. Intercepted water is held for a while, then drips, flows down stems or evaporates."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "Definition questions want the exact place the water is (surface, soil, rock, channel) and the direction it moves. Say **where** and **which way** in every definition."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "What is percolation?",
+      "options": [
+        "Water soaking into the soil from the surface",
+        "Water moving down from the soil into the rock",
+        "Water flowing over the ground surface",
+        "Water lost from plant leaves"
+      ],
+      "answer": "B",
+      "explanation": "Percolation is the downward movement from soil into rock. Soaking into the soil is infiltration."
+    },
+    {
+      "prompt": "Which process is the slowest way for water to reach the river?",
+      "options": ["Overland flow", "Throughflow", "Groundwater flow", "Channel flow"],
+      "answer": "C",
+      "explanation": "Groundwater flow moves through rock and is very slow, which is why it keeps rivers flowing in dry periods."
+    },
+    {
+      "prompt": "Evapotranspiration is:",
+      "options": [
+        "Evaporation plus transpiration",
+        "Evaporation plus precipitation",
+        "Interception plus transpiration",
+        "Infiltration plus evaporation"
+      ],
+      "answer": "A",
+      "explanation": "It combines water lost by evaporation from surfaces and transpiration from plants."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0460 syllabus, 1.1.4",
+    "Cambridge IGCSE Geography 2nd Edition, pp. 109-112"
+  ]
+}
