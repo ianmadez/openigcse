@@ -59,6 +59,9 @@ export default async function TermPlannerPage({ searchParams }: { searchParams: 
           endsOn: term.endsOn,
           midtermWeekStart: term.midtermWeekStart,
           finalWeekStart: term.finalWeekStart,
+          dailyMinutesCap: term.dailyMinutesCap,
+          studyDays: term.studyDays,
+          schoolDayStart: term.schoolDayStart,
           status: term.status,
         }))}
         termId={termId}

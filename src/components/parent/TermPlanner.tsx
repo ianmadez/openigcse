@@ -24,8 +24,13 @@ type TermRow = {
   endsOn: string;
   midtermWeekStart: string;
   finalWeekStart: string;
+  dailyMinutesCap: number;
+  studyDays: string[];
+  schoolDayStart: string;
   status?: string;
 };
+
+const WEEKDAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
 
 type SubjectChoice = {
   enrolled: boolean;
@@ -128,6 +133,9 @@ export function TermPlanner({ terms, termId, options, enrollments, seriesOptions
           endsOn,
           midtermWeekStart: weekStartOf(startsOn, 6),
           finalWeekStart: weekStartOf(startsOn, 12),
+          dailyMinutesCap: rows.at(-1)?.dailyMinutesCap ?? 120,
+          studyDays: rows.at(-1)?.studyDays ?? WEEKDAYS.slice(0, 5),
+          schoolDayStart: rows.at(-1)?.schoolDayStart ?? "08:00",
         },
       ];
     });
@@ -139,13 +147,16 @@ export function TermPlanner({ terms, termId, options, enrollments, seriesOptions
       const response = await saveTermPlanAction({
         termId,
         applyToAllTerms,
-        terms: termRows.map(({ id, name, startsOn, endsOn, midtermWeekStart, finalWeekStart }) => ({
+        terms: termRows.map(({ id, name, startsOn, endsOn, midtermWeekStart, finalWeekStart, dailyMinutesCap, studyDays, schoolDayStart }) => ({
           ...(id ? { id } : {}),
           name,
           startsOn,
           endsOn,
           midtermWeekStart,
           finalWeekStart,
+          dailyMinutesCap,
+          studyDays: WEEKDAYS.filter((day) => studyDays.includes(day)),
+          schoolDayStart,
         })),
         enrollments: options
           .filter((option) => choices[option.subjectCode]?.enrolled)
@@ -213,6 +224,65 @@ export function TermPlanner({ terms, termId, options, enrollments, seriesOptions
                   onChange={(next) => updateTerm(row.key, next)}
                 />
               </div>
+
+              <div className="mt-3 grid gap-3 sm:grid-cols-2">
+                <label className="block">
+                  <span className="label">Study minutes a day</span>
+                  <input
+                    type="number"
+                    inputMode="numeric"
+                    min={20}
+                    max={600}
+                    step={10}
+                    required
+                    value={row.dailyMinutesCap}
+                    onChange={(event) => updateTerm(row.key, { dailyMinutesCap: Number(event.target.value) })}
+                    className="field mt-1.5"
+                  />
+                  <span className="mt-1 block text-caption text-muted">
+                    About {Math.max(1, Math.floor((row.dailyMinutesCap || 0) / 40))} lessons of 40 minutes, breaks not counted.
+                  </span>
+                </label>
+                <label className="block">
+                  <span className="label">School day starts at</span>
+                  <input
+                    type="time"
+                    required
+                    value={row.schoolDayStart}
+                    onChange={(event) => updateTerm(row.key, { schoolDayStart: event.target.value })}
+                    className="field mt-1.5"
+                  />
+                </label>
+                <fieldset className="sm:col-span-2">
+                  <legend className="label">Study days</legend>
+                  <div className="mt-1.5 flex flex-wrap gap-1.5">
+                    {WEEKDAYS.map((day) => {
+                      const on = row.studyDays.includes(day);
+                      return (
+                        <button
+                          key={day}
+                          type="button"
+                          aria-pressed={on}
+                          onClick={() =>
+                            updateTerm(row.key, {
+                              studyDays: on ? row.studyDays.filter((item) => item !== day) : [...row.studyDays, day],
+                            })
+                          }
+                          className={cn(
+                            "touch-target rounded-lg border px-3 py-1.5 text-caption font-medium",
+                            on ? "border-accent bg-accent-soft text-accent-text" : "border-subtle bg-card text-secondary",
+                          )}
+                        >
+                          {day}
+                        </button>
+                      );
+                    })}
+                  </div>
+                </fieldset>
+              </div>
+              <p className="mt-2 text-caption text-muted">
+                After saving, open Timetable and press Rebuild the week for me to lay the week out again with these numbers.
+              </p>
             </div>
           ))}
         </div>

@@ -10,6 +10,9 @@ export type TermSummary = {
   midtermWeekStart: string | null;
   finalWeekStart: string | null;
   dailyMinutesCap: number;
+  studyDays: string[];
+  /** "HH:MM". */
+  schoolDayStart: string;
   sequence: number;
 };
 
@@ -22,6 +25,8 @@ type TermRow = {
   midterm_exam_start: string | null;
   final_exam_start: string | null;
   daily_minutes_cap: number | null;
+  study_days?: string[] | null;
+  school_day_start?: string | null;
 };
 
 /** The table has no sequence column, so calendar order is the sequence. */
@@ -35,6 +40,8 @@ export function toTermSummary(row: TermRow, index = 0): TermSummary {
     midtermWeekStart: row.midterm_exam_start,
     finalWeekStart: row.final_exam_start,
     dailyMinutesCap: row.daily_minutes_cap ?? 120,
+    studyDays: row.study_days?.length ? row.study_days : ["Mon", "Tue", "Wed", "Thu", "Fri"],
+    schoolDayStart: (row.school_day_start ?? "08:00").slice(0, 5),
     sequence: index + 1,
   };
 }
@@ -43,7 +50,7 @@ export async function getTerms(householdId: string): Promise<TermSummary[]> {
   const supabase = await createServerClientInstance();
   const { data } = await supabase
     .from("academic_terms")
-    .select("id, name, status, start_date, end_date, midterm_exam_start, final_exam_start, daily_minutes_cap")
+    .select("id, name, status, start_date, end_date, midterm_exam_start, final_exam_start, daily_minutes_cap, study_days, school_day_start")
     .eq("household_id", householdId)
     .order("start_date", { ascending: true });
 
@@ -77,6 +84,9 @@ export type TermInput = {
   endsOn: string;
   midtermWeekStart: string | null;
   finalWeekStart: string | null;
+  dailyMinutesCap: number;
+  studyDays: string[];
+  schoolDayStart: string;
 };
 
 /**
@@ -95,6 +105,9 @@ export async function saveTerms(householdId: string, terms: TermInput[]) {
       end_date: term.endsOn,
       midterm_exam_start: term.midtermWeekStart,
       final_exam_start: term.finalWeekStart,
+      daily_minutes_cap: term.dailyMinutesCap,
+      study_days: term.studyDays,
+      school_day_start: term.schoolDayStart,
     };
 
     const { data, error } = term.id

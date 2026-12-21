@@ -2,7 +2,7 @@
 
 *A family guide to the study app. It covers every page, everyday use, and fixes for common problems.*
 
-This handbook describes the app as it stands in December 2026. Read Chapters 1 and 2 once. First-time setup is step
+This handbook describes the app as it stands in December 2026. Read Chapters 1 and 2 once. Chapter 9 answers quick "how do I...?" questions. First-time setup is step
 by step in **4.0** (the parent, do this first) and **3.0** (the learner's device, after that). Then use Chapters 3 and
 4 to look up a page, Chapters 5 and 6 for the daily and weekly routine, and Chapter 7 when something goes wrong.
 
@@ -143,6 +143,14 @@ period picks whatever across all subjects needs it most.
 the device and listed in a yellow banner ("2 changes are held on this device"). They are sent by themselves when the
 connection returns, or press **Send now**. Checks and **I am stuck** need a connection.
 
+> **How do I...?**
+>
+> - **A lesson keeps coming back.** It was skipped or never finished. A lesson only moves on when the learner presses **Finish** on Today (or works through it on the lesson page). Finish it and the next lesson follows.
+> - **Skip a lesson for today.** **Today** > **Skip** on the card > choose a reason. It comes back next time that subject is on.
+> - **Change the order within a period.** **Today** > the up and down arrows on the cards.
+> - **Let the learner ask for help without stopping.** **I am stuck** on the lesson card, or **Ask** > help. Neither breaks the streak.
+> - **Work with no internet.** Today keeps working on the device. Start, Finish, Skip and study time are held and sent later; press **Send now** once the connection is back (3.1).
+
 ## 3.2 Timetable
 
 The learner's week: each day's blocks with their times and subjects. It's read-only; the parent edits it (4.6).
@@ -234,6 +242,12 @@ Notes marked **Draft** have not been checked by a parent yet. They are still saf
 
 ![Check: answer without notes; wrong answers can go to the mistake notebook](images/lesson-check.png)
 
+> **How do I...?**
+>
+> - **Go back over an old lesson.** **Subjects** > the subject > tap the lesson. Every lesson stays open, ticked or not.
+> - **See what is coming next in a subject.** **Subjects** > the subject. The **Next** lesson is marked, and the lessons after it are listed in order.
+> - **A textbook page is hard to read.** Tap the page to open it full size, or switch to another book's tab. A parent can **Pin** the better passage so it comes first (**Library** > the book > **Pin**).
+
 # Chapter 4: The parent's pages
 
 Open **Parent area** in the menu and enter the PIN.
@@ -289,6 +303,13 @@ each subject's lesson number and whether it is on track for the exam, then new r
 
 ![Live: the study device, remote actions and requests](images/parent-live.png)
 
+> **How do I...?**
+>
+> - **Give a break straight away.** Answer the request on **Live** or on the phone notification: **5 min**, **10 min** or **15 min**. The period timer waits until the break ends.
+> - **Send a quick note to the study screen.** **Live** > **Send to screen** > type it > send.
+> - **See whether he is working right now.** **Live**: online or offline, the current period and task, the timer and whether the app is on screen.
+> - **Finish the school day early.** **Live** > **End the school day**.
+
 ## 4.3 Inbox (Messages)
 
 The household chat, the same as the learner's side.
@@ -310,6 +331,12 @@ message says why.
 
 ![The marking desk](images/parent-marking.png)
 
+> **How do I...?**
+>
+> - **Change why a mistake was made.** **Marking desk** > the paper > **Notebook reasons**.
+> - **Leave a comment on a whole paper.** **Marking desk** > **Overall feedback** before **Save marks**.
+> - **Give more time in a paper.** The learner presses **Ask for more time** in the paper; approve it on **Live**. It adds 20 minutes.
+
 ## 4.5 Assessments
 
 **What it's for:** setting quizzes, tests and past papers.
@@ -324,14 +351,20 @@ message says why.
    normal timetable.
 6. **Delete** removes a paper that hasn't been sat.
 
+> **How do I...?**
+>
+> - **Set a weekly quiz on what he has covered.** **Assessments** > new > **Kind**: weekly quiz > **Auto-pick 10 weakest** > **Save** > **Schedule** for Friday. It picks from objectives he has studied and is weakest on.
+> - **An exam on a date instead of normal lessons.** **Assessments** > the paper > **Schedule** > tick **Make the date an exam day**. That day's timetable is replaced by the paper (4.5).
+
 ## 4.6 Timetable
 
 **What it's for:** the school week. The learner's Today page is built from it. You never choose lessons here: each
 subject period automatically gets that subject's next lesson.
 
 - **Build the week for me:** lays out 40-minute lessons for every subject, spread across the study days, with a break
-  after every two lessons and one revision period a week. It uses each subject's weekly minutes and the daily study cap
-  from the term. Pressing it again replaces the week. Onboarding does this for you the first time.
+  after every two lessons and one revision period a week. It uses each subject's weekly minutes and the term's study
+  minutes a day, study days and start time (all set in the Term planner, 4.7). Pressing it again replaces the week.
+  Onboarding does this for you the first time.
 - **Add a block:** choose a chip (a subject, **Revision**, **Break**, **Free study**, **Assessment**), then click the
   grid where it should go. On a phone, tap **Add** and pick a start time.
 - **Change a block:** drag it to move it, or drag its bottom edge to resize it. On a phone, tap or press and hold it to
@@ -347,6 +380,27 @@ subject period automatically gets that subject's next lesson.
 
 ![The parent timetable, with Build the week for me](images/parent-timetable.png)
 
+> **Giving a subject more time.** There are three levers, and they do different things:
+>
+> 1. **More lessons a week** (gets through the course faster): Term planner > raise the subject's **weekly minutes**
+>    by 40 for each extra lesson > **Save plan** > Timetable > **Rebuild the week for me**.
+> 2. **More study time every day** (room for those lessons): Term planner > **Study minutes a day**, for example 120
+>    to 160 > **Save plan** > **Rebuild the week for me**. 120 minutes is three 40-minute lessons; 160 is four.
+> 3. **A longer lesson** (same lesson, more time on it): Timetable > drag the block's bottom edge.
+>
+> If a subject says **Behind** on the Overview, use 1, and 2 if the days are already full.
+
+> **How do I...?**
+>
+> - **Make one period longer without changing the rest.** **Timetable** > drag the bottom edge of the block down. On a phone, tap and hold the block and change its end time. It is still one lesson, with more time on it.
+> - **Move one lesson to another time.** **Timetable** > drag the block. On a phone, tap and hold it and change the day and times. With a keyboard, select it and use the arrow keys.
+> - **Use the same timetable every weekday.** **Timetable** > lay out Monday > **Copy Monday to weekdays**.
+> - **Start the week from scratch.** **Timetable** > **Clear week**, then add blocks by hand, or press **Rebuild the week for me**. Rebuilding replaces the whole week.
+> - **A change to today's timetable is not showing on Today.** **Timetable** > **Build today's plan**. Today builds itself only once a day, so a change made after that needs this button.
+> - **A holiday, a sick day or a trip.** **Timetable** > **Calendar exceptions** > pick the date > **Holiday** or **Sick day** > a reason > tick **Keep the streak** if the day should not break it > **Add override**. Only that date changes.
+> - **A short day just once.** **Calendar exceptions** > **Half day** > set the **study minutes** for that day > **Add override**.
+> - **Ramadan, or a different routine for a few weeks.** Add a **Ramadan schedule** exception for each date, with that day's study minutes. For a long stretch it is quicker to change **Study minutes a day** in the Term planner, rebuild, and change it back afterwards.
+
 ## 4.7 Term planner
 
 Terms and subjects. For each term, pick the **First day** and **How long** (in weeks); the last day is worked out and
@@ -355,7 +409,25 @@ term ("Week 6"), not a date. **Add a term** starts the new one two weeks after t
 DD/MM/YYYY; you can type them or pick them from the calendar. Below the terms, tick the subjects, their entry route,
 weekly minutes and target grade.
 
+Each term also has its own **Study minutes a day** (the hint shows how many 40-minute lessons that is), **School day
+starts at**, and **Study days** (tap a day to switch it on or off). Press **Save plan**, then go to **Timetable** and
+press **Rebuild the week for me** so the week is laid out with the new numbers. A new term copies these from the term
+before it.
+
+![Term planner: 1 minutes a day, 2 start time, 3 study days](images/parent-term-day.png)
+
 ![The term planner: first day and number of weeks](images/parent-term-planner.png)
+
+> **How do I...?**
+>
+> - **Change how many minutes he studies a day (for example 120 or 180).** **Term planner** > the term > **Study minutes a day** > **Save plan**. Then **Timetable** > **Rebuild the week for me**. The hint under the box shows how many 40-minute lessons that makes (120 minutes is 3 lessons a day). Do it for each term that should change (4.7).
+> - **Add Saturday (or any other day) lessons.** **Term planner** > the term > **Study days** > tap **Sat** so it is highlighted > **Save plan** > **Timetable** > **Rebuild the week for me**.
+> - **Start the school day later.** **Term planner** > **School day starts at** > pick the time > **Save plan** > **Rebuild the week for me**.
+> - **Change a term's dates.** **Term planner** > **First day** and **How long** > **Save plan**.
+> - **Mark the mid-term or end-of-term exam week.** **Term planner** > pick the week ("Week 6") > **Save plan**.
+> - **Add the next term.** **Term planner** > **Add a term**. It starts two weeks after the last one and copies its minutes a day, study days and start time.
+> - **Add or drop a subject.** **Term planner** > tick or untick it > **Save plan**. Leave **Use these subjects for every term** ticked to change every term at once. Then **Rebuild the week for me**.
+> - **Change the target grade or exam series.** **Term planner** > the subject's **target grade** and exam series > **Save plan**.
 
 ## 4.8 Questions
 
@@ -375,6 +447,12 @@ that lesson's quick check on Today. Lessons work without any questions, so this 
 row without a prompt is skipped. You can still write a single question with **New question**.
 
 ![Questions, with Add questions in bulk](images/parent-questions.png)
+
+> **How do I...?**
+>
+> - **Turn a batch of new questions into a quiz.** **Questions** > **Add questions in bulk** > ... > tick **Also turn them into a draft quiz** before **Import**. The quiz waits in **Assessments**, ready to schedule.
+> - **Add one question by hand.** **Questions** > **New question**.
+> - **Set a weekly quiz on what he has covered.** **Assessments** > new > **Kind**: weekly quiz > **Auto-pick 10 weakest** > **Save** > **Schedule** for Friday. It picks from objectives he has studied and is weakest on.
 
 ## 4.9 Progress
 
@@ -417,6 +495,14 @@ press **Add these checkpoints**. Published modules show on the learner's Trivia 
   - **Delete household** removes the learner, every record, every file and every account, permanently. It needs the
     PIN and the word DELETE typed out. Download the data first.
 
+> **How do I...?**
+>
+> - **The learner was signed out on his own device.** **Settings** > **Student devices** > **Get sign-in code** (or tap the code already shown to copy it) > type it on that device's **Pair** page (2.4).
+> - **A new or replacement device.** **Settings** > **Student devices** > **Revoke** the old one > pair the new one with a fresh code (2.3).
+> - **Change the parent PIN.** **Settings** > **Guardian PIN** (2.2).
+> - **Stop notifications at night.** **Settings** > **Quiet hours**. The bell still collects everything.
+> - **Keep a copy of everything.** **Settings** > **Download household data**.
+
 ## 4.14 Student view
 
 **Student view** in the parent menu opens the learner's pages, to see what they see.
@@ -440,6 +526,11 @@ feeds.
 ![Library: add a book, and every book by subject](images/parent-library.png)
 
 ![A book: which pages go with which lesson, with Pin and Hide](images/parent-library-book.png)
+
+> **How do I...?**
+>
+> - **Remove a textbook passage that does not fit the lesson.** **Library** > the book > **Hide** next to that lesson. **Show** brings it back.
+> - **A textbook page is hard to read.** Tap the page to open it full size, or switch to another book's tab. A parent can **Pin** the better passage so it comes first (**Library** > the book > **Pin**).
 
 ## 4.16 Lesson notes
 
@@ -600,3 +691,115 @@ were on.
 - **Lesson notes:** teaching notes for a lesson; **Draft** until a parent approves them.
 - **Passage:** the pages of a book attached to a lesson, either for reading or as exercises.
 - **Pin / Hide:** a parent's choice to show a passage first, or not at all.
+
+# Chapter 9: Quick how-tos
+
+Short answers to "how do I...?" for the small jobs that are easy to forget. Each one names the page and the button, and points to the full section.
+
+## 9.1 Time and the timetable
+
+**Change how many minutes he studies a day (for example 120 or 180).** **Term planner** > the term > **Study minutes a day** > **Save plan**. Then **Timetable** > **Rebuild the week for me**. The hint under the box shows how many 40-minute lessons that makes (120 minutes is 3 lessons a day). Do it for each term that should change (4.7).
+
+**Give a subject more time.** **Term planner** > **Subjects and entry routes** > raise that subject's **weekly minutes** (40 minutes is one more lesson a week) > **Save plan** > **Timetable** > **Rebuild the week for me**. If the day is already full, raise **Study minutes a day** too, or the extra lesson has nowhere to go.
+
+**Make one period longer without changing the rest.** **Timetable** > drag the bottom edge of the block down. On a phone, tap and hold the block and change its end time. It is still one lesson, with more time on it.
+
+**Add Saturday (or any other day) lessons.** **Term planner** > the term > **Study days** > tap **Sat** so it is highlighted > **Save plan** > **Timetable** > **Rebuild the week for me**.
+
+**Start the school day later.** **Term planner** > **School day starts at** > pick the time > **Save plan** > **Rebuild the week for me**.
+
+**Move one lesson to another time.** **Timetable** > drag the block. On a phone, tap and hold it and change the day and times. With a keyboard, select it and use the arrow keys.
+
+**Use the same timetable every weekday.** **Timetable** > lay out Monday > **Copy Monday to weekdays**.
+
+**Start the week from scratch.** **Timetable** > **Clear week**, then add blocks by hand, or press **Rebuild the week for me**. Rebuilding replaces the whole week.
+
+**A change to today's timetable is not showing on Today.** **Timetable** > **Build today's plan**. Today builds itself only once a day, so a change made after that needs this button.
+
+**Make the rebuilt week match what you changed.** Rebuild always uses what is saved in the **Term planner**: each subject's weekly minutes, the study minutes a day, the study days and the start time. Change those first, then rebuild.
+
+## 9.2 Days that are different
+
+**A holiday, a sick day or a trip.** **Timetable** > **Calendar exceptions** > pick the date > **Holiday** or **Sick day** > a reason > tick **Keep the streak** if the day should not break it > **Add override**. Only that date changes.
+
+**A short day just once.** **Calendar exceptions** > **Half day** > set the **study minutes** for that day > **Add override**.
+
+**Ramadan, or a different routine for a few weeks.** Add a **Ramadan schedule** exception for each date, with that day's study minutes. For a long stretch it is quicker to change **Study minutes a day** in the Term planner, rebuild, and change it back afterwards.
+
+**An exam on a date instead of normal lessons.** **Assessments** > the paper > **Schedule** > tick **Make the date an exam day**. That day's timetable is replaced by the paper (4.5).
+
+**Finish the school day early.** **Live** > **End the school day**.
+
+## 9.3 Lessons
+
+**A lesson keeps coming back.** It was skipped or never finished. A lesson only moves on when the learner presses **Finish** on Today (or works through it on the lesson page). Finish it and the next lesson follows.
+
+**Go back over an old lesson.** **Subjects** > the subject > tap the lesson. Every lesson stays open, ticked or not.
+
+**See what is coming next in a subject.** **Subjects** > the subject. The **Next** lesson is marked, and the lessons after it are listed in order.
+
+**Skip a lesson for today.** **Today** > **Skip** on the card > choose a reason. It comes back next time that subject is on.
+
+**Change the order within a period.** **Today** > the up and down arrows on the cards.
+
+**A textbook page is hard to read.** Tap the page to open it full size, or switch to another book's tab. A parent can **Pin** the better passage so it comes first (**Library** > the book > **Pin**).
+
+**Remove a textbook passage that does not fit the lesson.** **Library** > the book > **Hide** next to that lesson. **Show** brings it back.
+
+**Check the lesson notes before the learner sees them.** **Lesson notes** > **Read it on the lesson page**. Then **Approve**, or **Approve all drafts** for a unit. Drafts are still shown, labelled **Draft**.
+
+## 9.4 Questions, quizzes and marking
+
+**Set a weekly quiz on what he has covered.** **Assessments** > new > **Kind**: weekly quiz > **Auto-pick 10 weakest** > **Save** > **Schedule** for Friday. It picks from objectives he has studied and is weakest on.
+
+**Turn a batch of new questions into a quiz.** **Questions** > **Add questions in bulk** > ... > tick **Also turn them into a draft quiz** before **Import**. The quiz waits in **Assessments**, ready to schedule.
+
+**Add one question by hand.** **Questions** > **New question**.
+
+**Give more time in a paper.** The learner presses **Ask for more time** in the paper; approve it on **Live**. It adds 20 minutes.
+
+**Change why a mistake was made.** **Marking desk** > the paper > **Notebook reasons**.
+
+**Leave a comment on a whole paper.** **Marking desk** > **Overall feedback** before **Save marks**.
+
+## 9.5 During the day
+
+**Give a break straight away.** Answer the request on **Live** or on the phone notification: **5 min**, **10 min** or **15 min**. The period timer waits until the break ends.
+
+**Send a quick note to the study screen.** **Live** > **Send to screen** > type it > send.
+
+**See whether he is working right now.** **Live**: online or offline, the current period and task, the timer and whether the app is on screen.
+
+**See exactly what the learner sees.** Parent menu > **Student view**.
+
+**Let the learner ask for help without stopping.** **I am stuck** on the lesson card, or **Ask** > help. Neither breaks the streak.
+
+**Stop notifications at night.** **Settings** > **Quiet hours**. The bell still collects everything.
+
+**Work with no internet.** Today keeps working on the device. Start, Finish, Skip and study time are held and sent later; press **Send now** once the connection is back (3.1).
+
+## 9.6 Terms and subjects
+
+**Change a term's dates.** **Term planner** > **First day** and **How long** > **Save plan**.
+
+**Mark the mid-term or end-of-term exam week.** **Term planner** > pick the week ("Week 6") > **Save plan**.
+
+**Add the next term.** **Term planner** > **Add a term**. It starts two weeks after the last one and copies its minutes a day, study days and start time.
+
+**Add or drop a subject.** **Term planner** > tick or untick it > **Save plan**. Leave **Use these subjects for every term** ticked to change every term at once. Then **Rebuild the week for me**.
+
+**Change the target grade or exam series.** **Term planner** > the subject's **target grade** and exam series > **Save plan**.
+
+## 9.7 Devices, accounts and help
+
+**The learner was signed out on his own device.** **Settings** > **Student devices** > **Get sign-in code** (or tap the code already shown to copy it) > type it on that device's **Pair** page (2.4).
+
+**A new or replacement device.** **Settings** > **Student devices** > **Revoke** the old one > pair the new one with a fresh code (2.3).
+
+**Change the parent PIN.** **Settings** > **Guardian PIN** (2.2).
+
+**Keep a copy of everything.** **Settings** > **Download household data**.
+
+**Add a documentary to Trivia.** **Trivia** > **New module** > paste the YouTube link (4.12).
+
+**Something is broken or wrong.** Menu > **Report a problem** (7.10). Say what happened and what you expected; the page you were on is attached for you.

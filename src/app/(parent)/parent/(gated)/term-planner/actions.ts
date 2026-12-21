@@ -18,6 +18,9 @@ const termSchema = z
     endsOn: DATE,
     midtermWeekStart: OPTIONAL_DATE,
     finalWeekStart: OPTIONAL_DATE,
+    dailyMinutesCap: z.number().int().min(20, "A study day needs at least 20 minutes.").max(600, "A study day can be at most 600 minutes."),
+    studyDays: z.array(z.enum(["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"])).min(1, "Tick at least one study day."),
+    schoolDayStart: z.string().regex(/^([01]\d|2[0-3]):[0-5]\d$/, "Pick a start time."),
   })
   .superRefine((term, context) => {
     if (term.endsOn < term.startsOn) {
