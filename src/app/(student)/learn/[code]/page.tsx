@@ -12,7 +12,7 @@ import { PassageReader } from "@/components/lesson/PassageReader";
 import { SandboxedVideoPlayer, YouTubeNotice } from "@/components/player/SandboxedVideoPlayer";
 import { LessonPlanView } from "@/components/student/LessonPlanView";
 import { StudyTimer } from "@/components/student/StudyTimer";
-import { SubjectChip, facultyClassFor } from "@/components/ui/primitives";
+import { EmptyState, SubjectChip, facultyClassFor } from "@/components/ui/primitives";
 import { getLessonPage } from "@/lib/data/lesson-page";
 import { getSetupState } from "@/lib/data/session";
 import { cn } from "@/lib/utils/cn";
@@ -50,7 +50,11 @@ export default async function LessonRoute({ params }: { params: Promise<{ code: 
   const state = await getSetupState();
 
   if (state.status !== "configured" || !state.activeTermId) {
-    return state.status === "signed-out" ? <NeedsSignIn audience="learner" /> : <NeedsSignIn />;
+    return state.status === "configured" ? (
+      <EmptyState title="No term is running">Lessons open once a parent starts the next term.</EmptyState>
+    ) : (
+      <NeedsSignIn audience="learner" />
+    );
   }
 
   const page = await getLessonPage({

@@ -28,14 +28,14 @@ export function Panel({
 }) {
   return (
     <section className={cn("surface p-4 sm:p-5", className)}>
-      {(title || action) && (
+      {(title || action || description) && (
         <div className="mb-3">
           {/* The action sits beside the title only, so on a phone it never squeezes the description. */}
           <div className="flex flex-wrap items-start justify-between gap-x-3 gap-y-2">
             {title && <h2 className="min-w-0 text-heading font-semibold text-primary">{title}</h2>}
             {action && <div className="shrink-0">{action}</div>}
           </div>
-          {description && <p className="mt-1 text-caption text-muted">{description}</p>}
+          {description && <p className={cn("text-caption text-muted", (title || action) && "mt-1")}>{description}</p>}
         </div>
       )}
       {children}

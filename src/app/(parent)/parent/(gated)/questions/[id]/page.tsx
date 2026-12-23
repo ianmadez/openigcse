@@ -33,7 +33,7 @@ export default async function EditQuestionPage({
     return (
       <>
         {heading}
-        <NeedsSignIn reason={state.status === "signed-out" ? "signed-out" : "no-household"} />
+        <NeedsSignIn />
       </>
     );
   }

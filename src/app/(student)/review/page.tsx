@@ -20,10 +20,10 @@ export default async function ReviewPage({ searchParams }: { searchParams: Promi
   if (state.status !== "configured") {
     return (
       <>
-        <PageHeading eyebrow="Spaced review" title="Review">
+        <PageHeading title="Review">
           Objectives due for recall, and the mistakes waiting to be fixed.
         </PageHeading>
-        {state.status === "signed-out" ? <NeedsSignIn audience="learner" /> : <NeedsSignIn />}
+        <NeedsSignIn audience="learner" />
       </>
     );
   }
@@ -45,7 +45,7 @@ export default async function ReviewPage({ searchParams }: { searchParams: Promi
 
   return (
     <>
-      <PageHeading eyebrow="Spaced review" title="Review">
+      <PageHeading title="Review">
         Objectives the schedule says to recall now, and the mistakes you have already made. Clearing these is the
         cheapest way to win marks back.
       </PageHeading>
@@ -73,7 +73,6 @@ export default async function ReviewPage({ searchParams }: { searchParams: Promi
 
       {active === "due" ? (
         <Panel
-          title="Due for review"
           description="Each card moves on its own: a right answer pushes it out, a wrong one brings it back."
         >
           {pendingError && (
@@ -102,7 +101,7 @@ export default async function ReviewPage({ searchParams }: { searchParams: Promi
                 </Callout>
               </div>
 
-              <Panel title="Mistake notebook" description="Grouped exactly as they were written.">
+              <Panel description="Grouped exactly as they were written.">
                 <MistakeList mistakes={mistakes} />
               </Panel>
             </>

@@ -21,7 +21,7 @@ export default async function TriviaModulePage({ params }: { params: Promise<{ d
           <ArrowLeft aria-hidden="true" className="size-3.5" strokeWidth={2} />
           All documentaries
         </Link>
-        {state.status === "signed-out" ? <NeedsSignIn audience="learner" /> : <NeedsSignIn />}
+        <NeedsSignIn audience="learner" />
       </>
     );
   }

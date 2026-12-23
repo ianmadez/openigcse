@@ -61,7 +61,7 @@ export default async function SubjectPage({ params }: { params: Promise<{ slug: 
           <ArrowLeft aria-hidden="true" className="size-3.5" strokeWidth={2} />
           All subjects
         </Link>
-        {state.status === "signed-out" ? <NeedsSignIn audience="learner" /> : <NeedsSignIn />}
+        <NeedsSignIn audience="learner" />
       </>
     );
   }

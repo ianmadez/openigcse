@@ -37,7 +37,7 @@ export default async function AssessmentsPage() {
     return (
       <>
         {heading}
-        <NeedsSignIn reason={state.status === "signed-out" ? "signed-out" : "no-household"} />
+        <NeedsSignIn />
       </>
     );
   }

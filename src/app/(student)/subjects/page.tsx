@@ -50,7 +50,7 @@ export default async function SubjectsPage() {
         <PageHeading eyebrow="Courses" title="Subjects">
           Every subject is a course of lessons in syllabus order.
         </PageHeading>
-        {state.status === "signed-out" ? <NeedsSignIn audience="learner" /> : <NeedsSignIn />}
+        <NeedsSignIn audience="learner" />
       </>
     );
   }

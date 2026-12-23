@@ -25,7 +25,7 @@ export default async function CurriculumPackagesPage() {
     return (
       <>
         {heading}
-        <NeedsSignIn reason={state.status === "signed-out" ? "signed-out" : "no-household"} />
+        <NeedsSignIn />
       </>
     );
   }
@@ -53,7 +53,6 @@ export default async function CurriculumPackagesPage() {
           </EmptyState>
         ) : (
           <Panel
-            title="Packages"
             description="Verified packages can be imported; drafts stay labelled as drafts in the app."
           >
             <ScrollList rows={10} label="Curriculum packages" className="divide-y divide-subtle">

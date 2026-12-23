@@ -26,7 +26,7 @@ export default async function TriviaPage() {
         <PageHeading eyebrow="General knowledge" title="Trivia and documentaries">
           Short films with checkpoints built in, published from the household's trivia tables.
         </PageHeading>
-        {state.status === "signed-out" ? <NeedsSignIn audience="learner" /> : <NeedsSignIn />}
+        <NeedsSignIn audience="learner" />
       </>
     );
   }

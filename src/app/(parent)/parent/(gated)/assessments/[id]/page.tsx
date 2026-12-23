@@ -18,8 +18,8 @@ export default async function AssessmentPage({ params }: { params: Promise<{ id:
   if (state.status !== "configured") {
     return (
       <>
-        <PageHeading eyebrow="Assessments" title="Assessment" />
-        <NeedsSignIn reason={state.status === "signed-out" ? "signed-out" : "no-household"} />
+        <PageHeading title="Assessment" />
+        <NeedsSignIn />
       </>
     );
   }

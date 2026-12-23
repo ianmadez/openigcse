@@ -106,7 +106,6 @@ export function AppShell({ variant, description, learnerName, streakDays, subjec
 
   const nav = variant === "student" ? studentNav : parentNav;
   const home = variant === "student" ? "/today" : "/parent";
-  const current = [...nav].sort((a, b) => b.href.length - a.href.length).find((item) => pathname.startsWith(item.href));
 
   return (
     <SoundProvider>
@@ -316,7 +315,8 @@ export function AppShell({ variant, description, learnerName, streakDays, subjec
               </button>
 
               <div className="min-w-0 flex-1">
-                <p className="truncate text-[0.8125rem] font-medium text-muted">{current?.label ?? "OpenIGCSE"}</p>
+                {/* The page heading names the page; this is only the app's name where the sidebar is hidden. */}
+                <p className="truncate text-[0.8125rem] font-medium text-muted lg:hidden">OpenIGCSE</p>
               </div>
 
               {headerSlot}

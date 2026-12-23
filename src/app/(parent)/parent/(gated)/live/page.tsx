@@ -23,7 +23,7 @@ export default async function LivePage() {
         <PageHeading eyebrow="Live" title="Right now">
           What is happening on the study device, and what you can change from here.
         </PageHeading>
-        <NeedsSignIn reason={state.status === "signed-out" ? "signed-out" : "no-household"} />
+        <NeedsSignIn />
       </>
     );
   }

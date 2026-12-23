@@ -33,7 +33,7 @@ export default async function ParentProgressPage() {
         <PageHeading eyebrow="Progress" title="How the term is tracking">
           Coverage, mastery and what to look at next, per subject.
         </PageHeading>
-        <NeedsSignIn reason={state.status === "signed-out" ? "signed-out" : "no-household"} />
+        <NeedsSignIn />
       </>
     );
   }

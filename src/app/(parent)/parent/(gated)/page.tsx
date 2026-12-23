@@ -31,10 +31,10 @@ export default async function ParentOverviewPage() {
   if (state.status !== "configured") {
     return (
       <>
-        <PageHeading eyebrow="Parent area" title="Parent overview">
+        <PageHeading title="Parent overview">
           Marking, term dates and focus controls, read from the household's own rows.
         </PageHeading>
-        <NeedsSignIn reason={state.status === "signed-out" ? "signed-out" : "no-household"} />
+        <NeedsSignIn />
       </>
     );
   }

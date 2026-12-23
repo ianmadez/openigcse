@@ -21,7 +21,7 @@ export default async function FocusPage() {
         <PageHeading eyebrow="Focus" title="Session limits">
           These settings decide when the learner can study and what the app records while they do.
         </PageHeading>
-        <NeedsSignIn reason={state.status === "signed-out" ? "signed-out" : "no-household"} />
+        <NeedsSignIn />
       </>
     );
   }

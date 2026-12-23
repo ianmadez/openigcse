@@ -31,7 +31,7 @@ export default async function PlanPage() {
         <PageHeading eyebrow="Term" title="Plan">
           Terms, enrolments and scheduled assessments, read from the household's own rows.
         </PageHeading>
-        {state.status === "signed-out" ? <NeedsSignIn audience="learner" /> : <NeedsSignIn />}
+        <NeedsSignIn audience="learner" />
       </>
     );
   }

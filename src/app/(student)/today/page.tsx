@@ -94,7 +94,7 @@ export default async function TodayPage() {
         <PageHeading eyebrow={dateFormat.format(now)} title="Today">
           Your lessons for the day show here once a parent has set things up.
         </PageHeading>
-        {state.status === "signed-out" ? <NeedsSignIn audience="learner" /> : <NeedsSignIn />}
+        <NeedsSignIn audience="learner" />
       </>
     );
   }

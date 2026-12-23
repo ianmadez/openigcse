@@ -20,7 +20,7 @@ export default async function ParentTriviaPage() {
         <PageHeading eyebrow="Parent area" title="Trivia modules">
           Documentaries with timestamped checkpoints, published to the learner&apos;s Trivia page.
         </PageHeading>
-        <NeedsSignIn reason={state.status === "signed-out" ? "signed-out" : "no-household"} />
+        <NeedsSignIn />
       </>
     );
   }

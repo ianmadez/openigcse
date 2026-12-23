@@ -14,10 +14,8 @@ export default async function MessagesPage() {
   if (state.status !== "configured" || state.role !== "student") {
     return (
       <>
-        <PageHeading eyebrow="Messages" title="Messages">
-          The household thread lives on the learner&apos;s own signed-in device.
-        </PageHeading>
-        <NeedsSignIn reason={state.status === "signed-out" ? "signed-out" : "no-household"} />
+        <PageHeading title="Messages" />
+        <NeedsSignIn audience="learner" />
       </>
     );
   }

@@ -18,7 +18,7 @@ export default async function ReviewPackagePage({ params }: { params: Promise<{ 
     return (
       <>
         <PageHeading eyebrow="Curriculum" title="Review package" />
-        <NeedsSignIn reason={state.status === "signed-out" ? "signed-out" : "no-household"} />
+        <NeedsSignIn />
       </>
     );
   }

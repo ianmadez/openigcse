@@ -27,7 +27,7 @@ export default async function ProgressPage() {
         <PageHeading eyebrow="Progress" title="Where you are">
           Minutes, mastery and open mistakes, all derived from the learner's own events.
         </PageHeading>
-        {state.status === "signed-out" ? <NeedsSignIn audience="learner" /> : <NeedsSignIn />}
+        <NeedsSignIn audience="learner" />
       </>
     );
   }

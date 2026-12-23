@@ -15,10 +15,10 @@ export default async function ParentMessagesPage() {
   if (state.status !== "configured" || !context?.profileId || context.role === "student") {
     return (
       <>
-        <PageHeading eyebrow="Messages" title="Messages">
+        <PageHeading title="Messages">
           Sign in with the guardian account to read and send messages.
         </PageHeading>
-        <NeedsSignIn reason={state.status === "signed-out" ? "signed-out" : "no-household"} />
+        <NeedsSignIn />
       </>
     );
   }
