@@ -1,5 +1,6 @@
 "use client";
 
+import { MathText } from "@/components/ui/MathText";
 import { ExternalLink, Save } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useMemo, useRef, useState, useTransition } from "react";
@@ -109,7 +110,7 @@ export function MarkingDesk({ sheet }: { sheet: MarkingSheet }) {
                   )}
                   {item.parts.map((part) => (
                     <p key={part.label} className="text-caption text-secondary">
-                      ({part.label}) {part.prompt} [{part.marks}]
+                      ({part.label}) <MathText>{part.prompt}</MathText> [{part.marks}]
                     </p>
                   ))}
 
@@ -117,9 +118,13 @@ export function MarkingDesk({ sheet }: { sheet: MarkingSheet }) {
                     <p className="label">Learner&apos;s answer</p>
                     {item.options.length > 0 ? (
                       <p className="mt-1 text-[0.875rem] text-primary">
-                        {item.selectedOption
-                          ? `${item.selectedOption}: ${item.options.find((option) => option.letter === item.selectedOption)?.text ?? ""}`
-                          : "No option chosen"}
+                        {item.selectedOption ? (
+                          <>
+                            {item.selectedOption}: <MathText>{item.options.find((option) => option.letter === item.selectedOption)?.text}</MathText>
+                          </>
+                        ) : (
+                          "No option chosen"
+                        )}
                       </p>
                     ) : (
                       <p className="mt-1 whitespace-pre-wrap text-[0.875rem] text-primary">{item.answerText?.trim() || "No written answer"}</p>
@@ -146,7 +151,7 @@ export function MarkingDesk({ sheet }: { sheet: MarkingSheet }) {
                     <div className="mt-1">
                       {item.correctOption ? (
                         <p className="text-[0.875rem] text-primary">
-                          {item.correctOption}: {item.options.find((option) => option.letter === item.correctOption)?.text}
+                          {item.correctOption}: <MathText>{item.options.find((option) => option.letter === item.correctOption)?.text}</MathText>
                         </p>
                       ) : item.modelAnswer ? (
                         <MathMarkdown>{item.modelAnswer}</MathMarkdown>
@@ -155,7 +160,7 @@ export function MarkingDesk({ sheet }: { sheet: MarkingSheet }) {
                       )}
                     </div>
                     <p className="label mt-3">Marking guide</p>
-                    <p className="mt-1 whitespace-pre-wrap text-caption text-secondary">{item.markScheme}</p>
+                    <p className="mt-1 whitespace-pre-line text-caption text-secondary"><MathText>{item.markScheme}</MathText></p>
                   </div>
 
                   <fieldset>

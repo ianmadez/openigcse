@@ -1,5 +1,6 @@
 "use client";
 
+import { MathText } from "@/components/ui/MathText";
 import { Check, Send, Tag } from "lucide-react";
 import { useState, useTransition } from "react";
 
@@ -90,12 +91,12 @@ function MistakeItem({ mistake }: { mistake: Mistake }) {
       </div>
 
       <p className={cn("mt-2 text-[0.875rem] leading-relaxed", done ? "text-muted line-through" : "text-secondary")}>
-        {mistake.note}
+        <MathText>{mistake.note}</MathText>
       </p>
 
       {mode === "retry" && mistake.question && (
         <fieldset className="mt-2.5">
-          <legend className="text-[0.8125rem] font-medium text-primary">Try it again: {mistake.question.prompt}</legend>
+          <legend className="text-[0.8125rem] font-medium text-primary">Try it again: <MathText>{mistake.question.prompt}</MathText></legend>
           <div className="mt-2 grid gap-1.5 sm:grid-cols-2">
             {mistake.question.options.map((item) => (
               <label
@@ -114,7 +115,7 @@ function MistakeItem({ mistake }: { mistake: Mistake }) {
                   className="mt-0.5"
                 />
                 <span>
-                  <span className="font-semibold">{item.letter}.</span> {item.text}
+                  <span className="font-semibold">{item.letter}.</span> <MathText>{item.text}</MathText>
                 </span>
               </label>
             ))}

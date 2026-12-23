@@ -1,5 +1,6 @@
 "use client";
 
+import { MathText } from "@/components/ui/MathText";
 import { Camera, CheckCircle2, ExternalLink, Play, Send, Timer, X } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState, useTransition } from "react";
@@ -251,7 +252,7 @@ export function SittingRunner({ view, serverNow, learnerId }: { view: SittingVie
       )}
       {view.state === "marked" && view.result?.feedback && (
         <Callout tone="info" title="Feedback">
-          {view.result.feedback}
+          <MathText>{view.result.feedback}</MathText>
         </Callout>
       )}
 
@@ -375,7 +376,7 @@ export function SittingRunner({ view, serverNow, learnerId }: { view: SittingVie
                 )}
               </div>
 
-              {mark?.feedback && <p className="text-caption text-secondary">Feedback: {mark.feedback}</p>}
+              {mark?.feedback && <p className="text-caption text-secondary">Feedback: <MathText>{mark.feedback}</MathText></p>}
             </li>
           );
         })}

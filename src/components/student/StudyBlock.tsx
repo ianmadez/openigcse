@@ -1,5 +1,6 @@
 "use client";
 
+import { MathText } from "@/components/ui/MathText";
 import { ArrowDown, ArrowUp, Check, CircleDot, Clock, Play } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
@@ -223,7 +224,7 @@ export function StudyBlock({ tasks, checkpoints, resources }: StudyBlockProps) {
 
           {checkpoint ? (
             <div className="rounded-panel border border-subtle bg-card p-3">
-              <p className="text-[0.8125rem] font-medium text-primary">{checkpoint.prompt}</p>
+              <p className="text-[0.8125rem] font-medium text-primary"><MathText>{checkpoint.prompt}</MathText></p>
 
               <div role="radiogroup" aria-label="Answer options" className="mt-2.5 space-y-1.5">
                 {checkpoint.options.map((option) => {
@@ -249,7 +250,7 @@ export function StudyBlock({ tasks, checkpoints, resources }: StudyBlockProps) {
                       <span aria-hidden="true" className="font-semibold tabular">
                         {option.letter}
                       </span>
-                      <span>{option.text}</span>
+                      <MathText>{option.text}</MathText>
                     </button>
                   );
                 })}
@@ -285,7 +286,7 @@ export function StudyBlock({ tasks, checkpoints, resources }: StudyBlockProps) {
                     )}
                   >
                     <p className="font-semibold">{checkpointMessage(result)}</p>
-                    {result.explanation && <p className="mt-0.5">{result.explanation}</p>}
+                    {result.explanation && <p className="mt-0.5"><MathText>{result.explanation}</MathText></p>}
                   </div>
                   {!result.correct && selected && (
                     <AddToNotebook

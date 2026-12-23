@@ -1,3 +1,4 @@
+import { MathText } from "@/components/ui/MathText";
 import { AlertTriangle, Lightbulb, Sparkles } from "lucide-react";
 
 import { MathMarkdown } from "@/components/ui/MathMarkdown";
@@ -66,7 +67,7 @@ function Block({ block }: { block: NoteBlock }) {
     case "explanation":
       return (
         <div>
-          {block.heading && <h3 className="mb-1.5 font-display text-heading font-semibold text-primary">{block.heading}</h3>}
+          {block.heading && <h3 className="mb-1.5 font-display text-heading font-semibold text-primary"><MathText>{block.heading}</MathText></h3>}
           <MathMarkdown className="text-body text-secondary">{block.body}</MathMarkdown>
         </div>
       );
@@ -77,8 +78,8 @@ function Block({ block }: { block: NoteBlock }) {
           <dl className="grid gap-x-4 gap-y-2 sm:grid-cols-[minmax(7rem,auto)_1fr]">
             {block.terms.map((t) => (
               <div key={t.term} className="contents">
-                <dt className="font-semibold text-primary">{t.term}</dt>
-                <dd className="text-secondary">{t.meaning}</dd>
+                <dt className="font-semibold text-primary"><MathText>{t.term}</MathText></dt>
+                <dd className="text-secondary"><MathText>{t.meaning}</MathText></dd>
               </div>
             ))}
           </dl>
@@ -137,7 +138,7 @@ function Block({ block }: { block: NoteBlock }) {
           {/* Static SVG through a data URI: rendered as an image, so nothing inside it can run. */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={`data:image/svg+xml;charset=utf-8,${encodeURIComponent(block.svg)}`} alt={block.alt} className="mx-auto w-full max-w-xl rounded-md" />
-          <figcaption className="mt-2 text-center text-caption text-muted">{block.caption}</figcaption>
+          <figcaption className="mt-2 text-center text-caption text-muted"><MathText>{block.caption}</MathText></figcaption>
         </figure>
       );
     case "chart":

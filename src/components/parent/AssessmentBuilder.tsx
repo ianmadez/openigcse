@@ -1,5 +1,6 @@
 "use client";
 
+import { MathText } from "@/components/ui/MathText";
 import { DateField } from "@/components/ui/DateField";
 import { Select } from "@/components/ui/Select";
 import { ArrowDown, ArrowUp, CalendarCheck, Plus, Save, Sparkles, Trash2, Undo2, X } from "lucide-react";
@@ -279,7 +280,7 @@ export function AssessmentBuilder({ existing, subjects, bank, tree, zone, today 
                 <li key={question.id} className="flex items-start gap-2 p-3">
                   <span className="w-6 shrink-0 text-caption font-medium text-muted tabular">{index + 1}.</span>
                   <span className="min-w-0 flex-1">
-                    <span className="block text-[0.875rem] text-primary">{question.preview}</span>
+                    <span className="block text-[0.875rem] text-primary"><MathText>{question.preview}</MathText></span>
                     <span className="block text-caption text-muted">
                       {question.objectiveCode} - {KIND_LABEL[question.kind as QuestionKind] ?? question.kind} - {question.marks}{" "}
                       {question.marks === 1 ? "mark" : "marks"}
@@ -380,7 +381,7 @@ export function AssessmentBuilder({ existing, subjects, bank, tree, zone, today 
                   {available.map((question) => (
                     <li key={question.id} className="flex items-start gap-2 p-3">
                       <span className="min-w-0 flex-1">
-                        <span className="block text-[0.875rem] text-primary">{question.preview}</span>
+                        <span className="block text-[0.875rem] text-primary"><MathText>{question.preview}</MathText></span>
                         <span className="block text-caption text-muted">
                           {question.objectiveCode} - {question.marks} {question.marks === 1 ? "mark" : "marks"}
                         </span>

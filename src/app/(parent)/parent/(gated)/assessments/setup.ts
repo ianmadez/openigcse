@@ -1,6 +1,6 @@
 import type { SetupSubject } from "@/components/parent/PaperSetup";
 import { isOpen } from "@/lib/assessment/due";
-import { plainPreview } from "@/lib/assessment/question";
+import { mathPreview } from "@/lib/utils/math";
 import type { AssessmentSummary } from "@/lib/data/assessment-builder";
 import { getObjectiveRatios } from "@/lib/data/events";
 import { NO_SCHOOL } from "@/lib/data/plan";
@@ -48,11 +48,11 @@ export async function setupContext(input: {
       const askedIds = new Set(result.focus.filter((entry) => asked.has(entry.code)).map((entry) => entry.objectiveId));
       return {
         ...result,
-        picked: result.picked.map((question) => ({ ...question, prompt: plainPreview(question.prompt, 160) })),
+        picked: result.picked.map((question) => ({ ...question, prompt: mathPreview(question.prompt, 160) })),
         avoid: questions
           .filter((question) => question.objectiveId && askedIds.has(question.objectiveId))
           .slice(0, AVOID_LIMIT)
-          .map((question) => plainPreview(question.prompt, 120)),
+          .map((question) => mathPreview(question.prompt, 120)),
       };
     };
     return {

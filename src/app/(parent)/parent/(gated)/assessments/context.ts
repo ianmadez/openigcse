@@ -1,5 +1,5 @@
 import type { BankQuestion } from "@/components/parent/AssessmentBuilder";
-import { plainPreview } from "@/lib/assessment/question";
+import { mathPreview } from "@/lib/utils/math";
 import { getEnrolledCurriculum } from "@/lib/data/curriculum";
 import { listQuestions, objectiveTree } from "@/lib/data/question-bank";
 import { createServerClientInstance } from "@/lib/supabase/server";
@@ -16,7 +16,7 @@ export async function builderContext(householdId: string, learnerId: string, ter
   const bank: BankQuestion[] = questions.map((question) => ({
     id: question.id,
     kind: question.kind,
-    preview: plainPreview(question.prompt, 120),
+    preview: mathPreview(question.prompt, 120),
     marks: question.marks,
     subjectCode: question.objective?.subjectCode ?? null,
     objectiveCode: question.objective?.code ?? null,

@@ -1,5 +1,6 @@
 "use client";
 
+import { MathText } from "@/components/ui/MathText";
 import { ArrowRight } from "lucide-react";
 import { useState } from "react";
 
@@ -63,7 +64,7 @@ export function LessonCheckpoints({ checkpoints, kind }: { checkpoints: Checkpoi
       <p className="label tabular">
         Question {index + 1} of {checkpoints.length}
       </p>
-      <p className="mt-1.5 text-[0.9375rem] font-medium leading-snug text-primary">{checkpoint!.prompt}</p>
+      <p className="mt-1.5 text-[0.9375rem] font-medium leading-snug text-primary"><MathText>{checkpoint!.prompt}</MathText></p>
 
       <div role="radiogroup" aria-label="Answer options" className="mt-3 space-y-1.5">
         {checkpoint!.options.map((option) => {
@@ -87,7 +88,7 @@ export function LessonCheckpoints({ checkpoints, kind }: { checkpoints: Checkpoi
               <span aria-hidden="true" className="font-semibold tabular">
                 {option.letter}
               </span>
-              <span>{option.text}</span>
+              <MathText>{option.text}</MathText>
             </button>
           );
         })}
@@ -114,7 +115,7 @@ export function LessonCheckpoints({ checkpoints, kind }: { checkpoints: Checkpoi
             )}
           >
             <p className="font-semibold">{checkpointMessage(result)}</p>
-            {result.explanation && <p className="mt-0.5">{result.explanation}</p>}
+            {result.explanation && <p className="mt-0.5"><MathText>{result.explanation}</MathText></p>}
           </div>
           {!result.correct && selected && (
             <AddToNotebook onAdd={(category) => addCheckpointMistakeAction({ questionId: checkpoint!.id, option: selected, category })} />

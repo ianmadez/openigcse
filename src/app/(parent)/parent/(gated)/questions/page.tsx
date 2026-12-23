@@ -1,3 +1,4 @@
+import { MathText } from "@/components/ui/MathText";
 import { Select } from "@/components/ui/Select";
 import { Filter, Plus } from "lucide-react";
 import Form from "next/form";
@@ -7,8 +8,9 @@ import { SubmitButton } from "@/components/ui/Button";
 
 import { NeedsSignIn } from "@/components/auth/NeedsSignIn";
 import { EmptyState, PageHeading, Status } from "@/components/ui/primitives";
-import { DIFFICULTIES, DIFFICULTY_LABEL, KIND_LABEL, plainPreview, QUESTION_KINDS, TIERS } from "@/lib/assessment/question";
+import { DIFFICULTIES, DIFFICULTY_LABEL, KIND_LABEL, QUESTION_KINDS, TIERS } from "@/lib/assessment/question";
 import { listQuestions, type QuestionFilters } from "@/lib/data/question-bank";
+import { mathPreview } from "@/lib/utils/math";
 import { getSetupState } from "@/lib/data/session";
 import { getStandings } from "@/lib/data/standing";
 import { lessonsAroundNow } from "@/lib/planning/paper";
@@ -199,7 +201,7 @@ export default async function QuestionBankPage({ searchParams }: { searchParams:
                 className="flex flex-wrap items-start justify-between gap-2 p-4 hover:bg-sunken focus-visible:bg-sunken"
               >
                 <span className="min-w-0 flex-1">
-                  <span className="block text-[0.875rem] text-primary">{plainPreview(question.prompt)}</span>
+                  <span className="block text-[0.875rem] text-primary"><MathText>{mathPreview(question.prompt)}</MathText></span>
                   <span className="mt-1 block text-caption text-muted">
                     {question.objective
                       ? `${question.objective.subjectCode} ${question.objective.code} - ${question.objective.topicName}`

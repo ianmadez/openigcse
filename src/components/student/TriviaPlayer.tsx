@@ -1,5 +1,6 @@
 "use client";
 
+import { MathText } from "@/components/ui/MathText";
 import { Check, Clapperboard, Play } from "lucide-react";
 import { useState } from "react";
 
@@ -84,7 +85,7 @@ export function TriviaPlayer({ module }: { module: TriviaModule }) {
           return (
             <div key={question.id} className="surface p-4">
               <div className="flex flex-wrap items-center justify-between gap-2">
-                <p className="text-[0.875rem] font-medium text-primary">{question.prompt}</p>
+                <p className="text-[0.875rem] font-medium text-primary"><MathText>{question.prompt}</MathText></p>
                 <Status tone="neutral">
                   <Clapperboard aria-hidden="true" className="size-3" strokeWidth={2} />
                   {formatTime(question.atSeconds)}
@@ -93,7 +94,7 @@ export function TriviaPlayer({ module }: { module: TriviaModule }) {
 
               {isOpen ? (
                 <>
-                  <div role="radiogroup" aria-label={question.prompt} className="mt-2.5 space-y-1.5">
+                  <div role="radiogroup" aria-label="Answer options" className="mt-2.5 space-y-1.5">
                     {question.options.map((option) => {
                       const selected = chosen === option.letter;
                       const correct = answered && result.correctOption === option.letter;
@@ -123,7 +124,7 @@ export function TriviaPlayer({ module }: { module: TriviaModule }) {
                           <span aria-hidden="true" className="font-semibold tabular">
                             {option.letter}
                           </span>
-                          <span>{option.text}</span>
+                          <MathText>{option.text}</MathText>
                           {correct && <Check aria-hidden="true" className="ml-auto size-4 shrink-0" strokeWidth={2.4} />}
                         </button>
                       );
@@ -160,7 +161,7 @@ export function TriviaPlayer({ module }: { module: TriviaModule }) {
                       )}
                     >
                       <p className="font-semibold">{result.correct ? "Correct." : `Not quite. The answer is ${result.correctOption ?? "shown above"}.`}</p>
-                      {result.explanation && <p className="mt-0.5">{result.explanation}</p>}
+                      {result.explanation && <p className="mt-0.5"><MathText>{result.explanation}</MathText></p>}
                     </div>
                   )}
 

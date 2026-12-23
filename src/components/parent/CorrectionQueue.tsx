@@ -1,5 +1,6 @@
 "use client";
 
+import { MathText } from "@/components/ui/MathText";
 import { Check } from "lucide-react";
 import { useRef, useState, useTransition } from "react";
 
@@ -38,8 +39,8 @@ export function CorrectionQueue({ items }: { items: Mistake[] }) {
         {waiting.map((item) => (
           <li key={item.id} className="py-3 first:pt-0 last:pb-0">
             <p className="chip tabular inline-block">{item.objectiveCode}</p>
-            <p className="mt-2 text-caption text-muted">Question: {item.questionSnapshot}</p>
-            <p className="mt-1 text-[0.875rem] leading-relaxed text-primary">{item.correction}</p>
+            <p className="mt-2 text-caption text-muted">Question: <MathText>{item.questionSnapshot}</MathText></p>
+            <p className="mt-1 text-[0.875rem] leading-relaxed text-primary"><MathText>{item.correction}</MathText></p>
             <ActionButton
               type="button"
               pending={pending}

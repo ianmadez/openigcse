@@ -246,6 +246,10 @@
   .math-markdown > * + * {
     @apply mt-2;
   }
+  /* MathText: one paragraph stays in its line; a second one starts below. */
+  .math-line + .math-line {
+    @apply mt-2 block;
+  }
   .math-markdown ul {
     @apply list-disc pl-5;
   }

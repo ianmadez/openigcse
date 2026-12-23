@@ -1,5 +1,6 @@
 "use client";
 
+import { MathText } from "@/components/ui/MathText";
 import { Check, ClipboardCopy, Send } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
@@ -339,7 +340,7 @@ export function PaperSetup({
                 <ScrollList as="ol" rows={6} label="Questions from the bank" className="mt-2 list-decimal space-y-1.5 pl-5 text-caption text-secondary">
                   {plan.picked.map((question) => (
                     <li key={question.id}>
-                      {question.prompt} [{question.marks}]
+                      <MathText>{question.prompt}</MathText> [{question.marks}]
                     </li>
                   ))}
                 </ScrollList>

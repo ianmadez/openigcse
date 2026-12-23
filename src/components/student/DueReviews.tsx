@@ -1,5 +1,6 @@
 "use client";
 
+import { MathText } from "@/components/ui/MathText";
 import { CheckCircle2 } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
@@ -95,7 +96,7 @@ function DueCard({ item, nowIso }: { item: DueReviewRow; nowIso: string }) {
             )}
           >
             <p className="font-semibold">{checkpointMessage(result)}</p>
-            {result.explanation && <p className="mt-0.5">{result.explanation}</p>}
+            {result.explanation && <p className="mt-0.5"><MathText>{result.explanation}</MathText></p>}
           </div>
           {!result.correct && selected && (
             <AddToNotebook
@@ -111,7 +112,7 @@ function DueCard({ item, nowIso }: { item: DueReviewRow; nowIso: string }) {
         </>
       ) : (
         <>
-          <p className="mt-3 text-[0.8125rem] font-medium text-primary">{item.checkpoint.prompt}</p>
+          <p className="mt-3 text-[0.8125rem] font-medium text-primary"><MathText>{item.checkpoint.prompt}</MathText></p>
 
           <div role="radiogroup" aria-label={`Answers for ${item.objectiveCode}`} className="mt-2 space-y-1.5">
             {item.checkpoint.options.map((option) => {
@@ -132,7 +133,7 @@ function DueCard({ item, nowIso }: { item: DueReviewRow; nowIso: string }) {
                   <span aria-hidden="true" className="font-semibold tabular">
                     {option.letter}
                   </span>
-                  <span>{option.text}</span>
+                  <MathText>{option.text}</MathText>
                 </button>
               );
             })}
