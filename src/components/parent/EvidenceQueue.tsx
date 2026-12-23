@@ -8,6 +8,7 @@ import { reviewEvidenceAction } from "@/app/(parent)/parent/(gated)/evidence-act
 import { ActionButton } from "@/components/ui/Button";
 import { FormMessage } from "@/components/ui/FormMessage";
 import type { EvidenceItem } from "@/lib/data/evidence";
+import { ScrollList } from "@/components/ui/ScrollList";
 
 type Message = { ok: true; message: string } | { ok: false; error: string } | null;
 
@@ -65,10 +66,10 @@ function Review({ item }: { item: EvidenceItem }) {
 export function EvidenceQueue({ items }: { items: EvidenceItem[] }) {
   if (items.length === 0) return <p className="text-caption text-secondary">Nothing waiting for review.</p>;
   return (
-    <ul className="-m-4 divide-y divide-subtle">
+    <ScrollList rows={4} label="Evidence to review" className="-m-4 divide-y divide-subtle">
       {items.map((item) => (
         <Review key={item.id} item={item} />
       ))}
-    </ul>
+    </ScrollList>
   );
 }

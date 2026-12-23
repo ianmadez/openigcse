@@ -10,6 +10,7 @@ import { WriteError } from "@/components/ui/WriteError";
 import { EmptyState, Status } from "@/components/ui/primitives";
 import { ERROR_TAGS } from "@/lib/assessment/marking";
 import type { ErrorTag, Mistake } from "@/lib/data/mistakes";
+import { ScrollList } from "@/components/ui/ScrollList";
 
 /**
  * The learner picks their own reason when they add a checkpoint to the notebook; this is where a
@@ -43,7 +44,7 @@ export function NotebookCategories({ items }: { items: Mistake[] }) {
   };
 
   return (
-    <ul className="divide-y divide-subtle">
+    <ScrollList rows={6} label="Notebook mistakes" className="divide-y divide-subtle">
       {items.map((item) => (
         <li key={item.id} className="py-3 first:pt-0 last:pb-0">
           <div className="flex flex-wrap items-center gap-2">
@@ -91,6 +92,6 @@ export function NotebookCategories({ items }: { items: Mistake[] }) {
           )}
         </li>
       ))}
-    </ul>
+    </ScrollList>
   );
 }

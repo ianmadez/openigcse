@@ -10,6 +10,7 @@ import { ERROR_TAGS } from "@/lib/assessment/marking";
 import type { Mistake } from "@/lib/data/mistakes";
 import { resolveMode, type ResolveMode } from "@/lib/learning/resolve";
 import { cn } from "@/lib/utils/cn";
+import { ScrollList } from "@/components/ui/ScrollList";
 
 const tagTone = {
   ConceptGap: "danger",
@@ -29,11 +30,11 @@ export function MistakeList({ mistakes }: { mistakes: Mistake[] }) {
   }
 
   return (
-    <ul className="divide-y divide-subtle">
+    <ScrollList rows={6} label="Mistakes" className="divide-y divide-subtle">
       {mistakes.map((mistake) => (
         <MistakeItem key={mistake.id} mistake={mistake} />
       ))}
-    </ul>
+    </ScrollList>
   );
 }
 

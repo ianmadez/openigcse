@@ -671,6 +671,10 @@ If the report does not send, the reason stays on screen and the button says **Tr
 even after a refresh, so nothing is lost while offline. After sending, **Back to where I was** returns to the page you
 were on.
 
+**Following up.** The page has three tabs: **New report**, **Open issues** and **Resolved**. The learner and the parent see
+the same reports, earliest first. In the parent area each report has **Mark resolved**, and a resolved one has **Reopen**.
+The reply email is not shown in these lists.
+
 ![Report a problem: 1 in the menu, 2 kind, 3 one line, 4 what happened, 5 email, 6 Send](images/report-problem.png)
 
 # Chapter 8: Words used in the app

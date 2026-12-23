@@ -11,6 +11,7 @@ import { getSetupState } from "@/lib/data/session";
 import { isCovered, type CourseLesson } from "@/lib/planning/course";
 import { lessonPlan } from "@/lib/planning/lesson";
 import { cn } from "@/lib/utils/cn";
+import { ScrollList } from "@/components/ui/ScrollList";
 
 export const dynamic = "force-dynamic";
 
@@ -171,11 +172,11 @@ export default async function SubjectPage({ params }: { params: Promise<{ slug: 
                       strokeWidth={2}
                     />
                   </summary>
-                  <ul className="mt-2 divide-y divide-subtle">
+                  <ScrollList rows={10} label="Lessons in this unit" className="mt-2 divide-y divide-subtle">
                     {unit.lessons.map((lesson) => (
                       <LessonRow key={lesson.objectiveId} lesson={lesson} />
                     ))}
-                  </ul>
+                  </ScrollList>
                 </details>
               );
             })}

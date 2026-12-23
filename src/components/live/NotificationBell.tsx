@@ -8,6 +8,7 @@ import { deletePushSubscriptionAction, markNotificationsReadAction, notification
 import type { AppNotification } from "@/lib/data/notifications";
 import { useRealtime } from "@/lib/live/useRealtime";
 import { cn } from "@/lib/utils/cn";
+import { ScrollList } from "@/components/ui/ScrollList";
 
 const timeFormat = new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit" });
 
@@ -88,7 +89,7 @@ export function NotificationBell({ profileId }: { profileId: string }) {
           {items.length === 0 ? (
             <p className="py-4 text-center text-caption text-muted">Nothing yet.</p>
           ) : (
-            <ul className="scroll-contain max-h-[60vh] space-y-1.5 overflow-y-auto">
+            <ScrollList rows={8} label="Notifications" className="scroll-contain space-y-1.5">
               {items.map((item) => (
                 <li key={item.id}>
                   <Link
@@ -104,7 +105,7 @@ export function NotificationBell({ profileId }: { profileId: string }) {
                   </Link>
                 </li>
               ))}
-            </ul>
+            </ScrollList>
           )}
         </div>
       )}

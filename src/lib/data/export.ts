@@ -32,6 +32,7 @@ export const HOUSEHOLD_TABLES = [
   "requests",
   "messages",
   "notifications",
+  "problem_reports",
   "devices",
   "kiosk_sessions",
   "pin_attempt_logs",

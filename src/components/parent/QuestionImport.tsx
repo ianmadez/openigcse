@@ -10,6 +10,7 @@ import { ActionButton } from "@/components/ui/Button";
 import { Select } from "@/components/ui/Select";
 import { questionPrompt, type PromptObjective } from "@/lib/assessment/aiPrompt";
 import { questionTemplateCsv } from "@/lib/assessment/csv";
+import { ScrollList } from "@/components/ui/ScrollList";
 
 /** Most objectives one prompt should carry; past this an assistant starts skipping rows. */
 const PROMPT_LIMIT = 40;
@@ -205,14 +206,14 @@ export function QuestionImport({
               <p className="text-[0.875rem] text-primary">{result.message}</p>
               {result.skipped > 0 && <p className="text-caption text-muted">{result.skipped} rows without a question were skipped.</p>}
               {result.errors.length > 0 && (
-                <ul className="mt-1.5 max-h-40 space-y-0.5 overflow-auto text-caption text-warning-text">
+                <ScrollList rows={8} label="Import errors" className="mt-1.5 space-y-0.5 text-caption text-warning-text">
                   {result.errors.slice(0, 30).map((error, index) => (
                     <li key={index}>
                       Line {error.line}: {error.message}
                     </li>
                   ))}
                   {result.errors.length > 30 && <li>and {result.errors.length - 30} more.</li>}
-                </ul>
+                </ScrollList>
               )}
               {!result.dryRun && result.quizId && (
                 <Link href={`/parent/assessments/${result.quizId}`} className="btn-secondary pressable mt-2">

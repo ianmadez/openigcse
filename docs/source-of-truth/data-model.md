@@ -11,6 +11,7 @@ Migrations in `supabase/migrations/` are the authority; this is the map. Helper 
 | `profiles`            | Guardian / student rows tied to auth users | Staff               |
 | `devices`, `kiosk_sessions`, `pin_attempt_logs` | Paired devices, PIN lockout | Staff / server |
 | `device_reconnect_codes` | Standing six-digit sign-in code per paired device, parent-read only | Server (service role) |
+| `problem_reports` | Reports from either side; household reads, reporter inserts, parent resolves; reply email never stored | `src/lib/data/problem-reports.ts` |
 | `focus_policies`      | What the study device allows             | Staff                 |
 
 ## Curriculum (global, read-only to households; written by the importer)

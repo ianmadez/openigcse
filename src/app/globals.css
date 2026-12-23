@@ -479,6 +479,11 @@
     animation-delay: 200ms;
   }
 
+  /* ScrollList clips at its edge, so focus rings are drawn inside the rows. */
+  .scroll-list :focus-visible {
+    outline-offset: -2px;
+  }
+
   .scroll-contain {
     overscroll-behavior: contain;
   }

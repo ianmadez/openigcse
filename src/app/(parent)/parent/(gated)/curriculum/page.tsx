@@ -6,6 +6,7 @@ import { CarryOverPanel } from "@/components/parent/CarryOverPanel";
 import { canWritePackages, listPackages } from "@/lib/curriculum/packageStore";
 import { getCarryOverStatus } from "@/lib/data/lineage";
 import { getSetupState } from "@/lib/data/session";
+import { ScrollList } from "@/components/ui/ScrollList";
 
 export const dynamic = "force-dynamic";
 
@@ -55,7 +56,7 @@ export default async function CurriculumPackagesPage() {
             title="Packages"
             description="Verified packages can be imported; drafts stay labelled as drafts in the app."
           >
-            <ul className="divide-y divide-subtle">
+            <ScrollList rows={10} label="Curriculum packages" className="divide-y divide-subtle">
               {packages.map((pkg) => (
                 <li key={pkg.packageId} className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 py-3">
                   {pkg.valid ? (
@@ -88,7 +89,7 @@ export default async function CurriculumPackagesPage() {
                   )}
                 </li>
               ))}
-            </ul>
+            </ScrollList>
           </Panel>
         )}
       </div>

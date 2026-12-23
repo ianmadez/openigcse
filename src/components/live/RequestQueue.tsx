@@ -12,6 +12,7 @@ import { useRealtime } from "@/lib/live/useRealtime";
 import { cn } from "@/lib/utils/cn";
 import { ActionButton } from "@/components/ui/Button";
 import { WriteError } from "@/components/ui/WriteError";
+import { ScrollList } from "@/components/ui/ScrollList";
 
 const timeFormat = new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit" });
 
@@ -45,9 +46,13 @@ export function RequestQueue({ householdId, requests, showRecent = true }: { hou
           No open requests. A new ask appears here the moment it is sent.
         </p>
       )}
-      {pending.map((request) => (
-        <PendingRequest key={request.id} request={request} />
-      ))}
+      {pending.length > 0 && (
+        <ScrollList as="div" rows={4} label="Requests waiting for an answer" className="space-y-2">
+          {pending.map((request) => (
+            <PendingRequest key={request.id} request={request} />
+          ))}
+        </ScrollList>
+      )}
       {showRecent && recent.length > 0 && (
         <ul className="space-y-1 pt-1">
           {recent.map((request) => (

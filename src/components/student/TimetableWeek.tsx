@@ -1,6 +1,7 @@
 import { EmptyState, Status } from "@/components/ui/primitives";
 import type { TimetableSlot } from "@/lib/data/timetable-shared";
 import { cn } from "@/lib/utils/cn";
+import { ScrollList } from "@/components/ui/ScrollList";
 
 const DAYS = [
   { value: 1, short: "Mon", label: "Monday" },
@@ -53,7 +54,7 @@ export function TimetableWeek({
   return (
     <div className="space-y-4">
       {overrides.length > 0 && (
-        <ul className="space-y-1.5">
+        <ScrollList rows={6} label="Days off and changes" className="space-y-1.5">
           {overrides.map((override) => (
             <li key={override.date} className="flex flex-wrap items-center gap-2 text-caption text-secondary">
               <Status tone="info">{override.type.replace("_", " ")}</Status>
@@ -61,7 +62,7 @@ export function TimetableWeek({
               {override.reason && <span className="text-muted">- {override.reason}</span>}
             </li>
           ))}
-        </ul>
+        </ScrollList>
       )}
 
       <div className="grid gap-3 lg:grid-cols-2">

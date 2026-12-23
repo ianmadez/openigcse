@@ -6,6 +6,7 @@ import { NoteStatusButton } from "@/components/parent/NoteStatusButton";
 import { EmptyState, PageHeading, Status } from "@/components/ui/primitives";
 import { listLessonNotes, type LessonNoteListItem } from "@/lib/data/lesson-notes";
 import { getSetupState } from "@/lib/data/session";
+import { ScrollList } from "@/components/ui/ScrollList";
 
 export const dynamic = "force-dynamic";
 
@@ -72,7 +73,7 @@ export default async function ParentNotesPage() {
                     label={`${group.subject} unit ${group.unit}`}
                   />
                 </div>
-                <ul className="surface divide-y divide-subtle">
+                <ScrollList rows={6} label="Lesson notes" className="surface divide-y divide-subtle">
                   {group.notes.map((note) => (
                     <li key={note.id} className="flex flex-col gap-3 p-4 sm:flex-row sm:items-start">
                       <div className="min-w-0 flex-1">
@@ -89,7 +90,7 @@ export default async function ParentNotesPage() {
                       <NoteStatusButton id={note.id} status={note.status} />
                     </li>
                   ))}
-                </ul>
+                </ScrollList>
               </section>
             ))}
           </div>

@@ -27,6 +27,7 @@ import {
   youtubeIdFrom,
 } from "@/lib/trivia/module";
 import { cn } from "@/lib/utils/cn";
+import { ScrollList } from "@/components/ui/ScrollList";
 
 type Draft = {
   id?: string;
@@ -308,7 +309,7 @@ export function TriviaEditor({ modules }: { modules: TriviaEditorModule[] }) {
         {modules.length === 0 ? (
           <EmptyState title="No modules yet">Press New module and paste a YouTube link; the rest fills itself in.</EmptyState>
         ) : (
-          <ul className="divide-y divide-subtle">
+          <ScrollList rows={8} label="Trivia modules" className="divide-y divide-subtle">
             {modules.map((module) => (
               <li key={module.id} className="flex flex-wrap items-center justify-between gap-2 py-3 first:pt-0 last:pb-0">
                 <span className="min-w-0">
@@ -349,7 +350,7 @@ export function TriviaEditor({ modules }: { modules: TriviaEditorModule[] }) {
                 </span>
               </li>
             ))}
-          </ul>
+          </ScrollList>
         )}
       </Panel>
 

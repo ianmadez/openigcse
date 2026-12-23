@@ -8,6 +8,7 @@ import { getObjectiveMastery, getReviewCompliance } from "@/lib/data/mastery";
 import { countByTag, countOpen, getMistakes } from "@/lib/data/mistakes";
 import { getSetupState } from "@/lib/data/session";
 import { readinessOf } from "@/lib/retention/mastery";
+import { ScrollList } from "@/components/ui/ScrollList";
 
 export const dynamic = "force-dynamic";
 
@@ -132,7 +133,7 @@ export default async function ParentProgressPage() {
             )}
 
             {marked.length > 0 && (
-              <ul className="mt-3 divide-y divide-subtle">
+              <ScrollList rows={8} label="Marked assessments" className="mt-3 divide-y divide-subtle">
                 {marked.map((assessment) => (
                   <li key={assessment.id} className="flex items-center justify-between gap-3 py-2 first:pt-0 last:pb-0">
                     <span className="min-w-0 truncate text-[0.875rem] text-secondary">{assessment.title}</span>
@@ -141,7 +142,7 @@ export default async function ParentProgressPage() {
                     </Status>
                   </li>
                 ))}
-              </ul>
+              </ScrollList>
             )}
           </Panel>
 

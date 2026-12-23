@@ -12,6 +12,7 @@ import {
 import { ActionButton, SubmitButton } from "@/components/ui/Button";
 import { EmptyState, Status } from "@/components/ui/primitives";
 import { keepInput, useResetOnSuccess } from "@/lib/utils/keepInput";
+import { ScrollList } from "@/components/ui/ScrollList";
 
 type Override = {
   id: string;
@@ -121,7 +122,7 @@ export function OverridePanel({ overrides, today }: { overrides: Override[]; tod
           A holiday, sick day or half day here replaces the weekly template for that one date.
         </EmptyState>
       ) : (
-        <ul className="divide-y divide-subtle">
+        <ScrollList rows={8} label="Days off and changes" className="divide-y divide-subtle">
           {overrides.map((override) => {
             const type = TYPES.find((entry) => entry.value === override.type);
 
@@ -153,7 +154,7 @@ export function OverridePanel({ overrides, today }: { overrides: Override[]; tod
               </li>
             );
           })}
-        </ul>
+        </ScrollList>
       )}
     </div>
   );

@@ -8,6 +8,7 @@ import { EmptyState, PageHeading, Status, SubjectChip } from "@/components/ui/pr
 import { getEnrolledCurriculum } from "@/lib/data/curriculum";
 import { getLibraryOverview, listLibraryBooks } from "@/lib/data/library";
 import { getSetupState } from "@/lib/data/session";
+import { ScrollList } from "@/components/ui/ScrollList";
 
 export const dynamic = "force-dynamic";
 
@@ -74,7 +75,7 @@ export default async function ParentLibraryPage() {
               <div className="mb-2">
                 <SubjectChip code={code} name={names.get(code) ?? code} />
               </div>
-              <ul className="surface divide-y divide-subtle">
+              <ScrollList rows={10} label="Books" className="surface divide-y divide-subtle">
                 {books.map((book) => {
                   const upload = uploadBySha.get(book.sha256);
                   return (
@@ -99,7 +100,7 @@ export default async function ParentLibraryPage() {
                     </li>
                   );
                 })}
-              </ul>
+              </ScrollList>
             </section>
           ))}
         </div>

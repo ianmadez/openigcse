@@ -12,6 +12,7 @@ import { getSetupState } from "@/lib/data/session";
 import { getTerms } from "@/lib/data/terms";
 import { getTriviaEditorModules } from "@/lib/data/trivia";
 import { cn } from "@/lib/utils/cn";
+import { ScrollList } from "@/components/ui/ScrollList";
 
 export const dynamic = "force-dynamic";
 
@@ -81,13 +82,17 @@ export default async function MarkingDeskPage({ searchParams }: { searchParams: 
             {queue.toMark.length === 0 ? (
               <p className="text-caption text-secondary">Nothing handed in.</p>
             ) : (
-              <ul className="surface divide-y divide-subtle overflow-hidden">{queue.toMark.map((item) => queueLink(item, "To mark"))}</ul>
+              <ScrollList rows={8} label="To mark" className="surface divide-y divide-subtle overflow-hidden">
+                {queue.toMark.map((item) => queueLink(item, "To mark"))}
+              </ScrollList>
             )}
           </div>
           {queue.marked.length > 0 && (
             <div>
               <h2 className="label mb-1.5">Recently marked</h2>
-              <ul className="surface divide-y divide-subtle overflow-hidden">{queue.marked.map((item) => queueLink(item, "Marked"))}</ul>
+              <ScrollList rows={8} label="Marked" className="surface divide-y divide-subtle overflow-hidden">
+                {queue.marked.map((item) => queueLink(item, "Marked"))}
+              </ScrollList>
             </div>
           )}
         </nav>
@@ -144,7 +149,7 @@ export default async function MarkingDeskPage({ searchParams }: { searchParams: 
               No modules in the trivia tables yet. Add one with a YouTube id and at least one checkpoint.
             </p>
           ) : (
-            <ul className="divide-y divide-subtle">
+            <ScrollList rows={8} label="Trivia" className="divide-y divide-subtle">
               {trivia.map((module) => (
                 <li key={module.id} className="flex flex-wrap items-center justify-between gap-2 py-2.5 first:pt-0 last:pb-0">
                   <span className="min-w-0">
@@ -164,7 +169,7 @@ export default async function MarkingDeskPage({ searchParams }: { searchParams: 
                   </span>
                 </li>
               ))}
-            </ul>
+            </ScrollList>
           )}
         </Panel>
       </div>

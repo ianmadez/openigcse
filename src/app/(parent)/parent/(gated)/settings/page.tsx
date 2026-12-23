@@ -16,6 +16,7 @@ import { QuietHoursForm } from "@/components/parent/QuietHoursForm";
 import { getHouseholdSettings } from "@/lib/data/household";
 import { getQuietHours } from "@/lib/data/notifications";
 import { getSetupState } from "@/lib/data/session";
+import { ScrollList } from "@/components/ui/ScrollList";
 
 export const dynamic = "force-dynamic";
 
@@ -103,7 +104,7 @@ export default async function ParentSettingsPage() {
               {settings.devices.length === 0 ? (
                 <p className="text-caption text-muted">No device has been paired yet.</p>
               ) : (
-                <ul className="divide-y divide-subtle">
+                <ScrollList rows={6} label="Student devices" className="divide-y divide-subtle">
                   {settings.devices.map((device) => {
                     const pending = !device.pairedAt && !device.revokedAt;
                     const state = device.revokedAt ? "revoked" : pending ? "pending" : "active";
@@ -149,7 +150,7 @@ export default async function ParentSettingsPage() {
                       </li>
                     );
                   })}
-                </ul>
+                </ScrollList>
               )}
             </div>
           </Panel>

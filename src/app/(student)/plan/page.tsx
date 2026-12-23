@@ -6,6 +6,7 @@ import { getTermAssessments } from "@/lib/data/assessments";
 import { getEnrollments } from "@/lib/data/enrollments";
 import { getSetupState } from "@/lib/data/session";
 import { getTerms } from "@/lib/data/terms";
+import { ScrollList } from "@/components/ui/ScrollList";
 
 export const dynamic = "force-dynamic";
 
@@ -60,7 +61,7 @@ export default async function PlanPage() {
       </PageHeading>
 
       <Panel title="The year" description="Every term on file, in calendar order." className="mb-4">
-        <ul className="divide-y divide-subtle">
+        <ScrollList rows={6} label="Terms" className="divide-y divide-subtle">
           {terms.map((entry) => (
             <li key={entry.id} className="flex flex-wrap items-center justify-between gap-2 py-2.5 first:pt-0 last:pb-0">
               <span className="min-w-0">
@@ -77,7 +78,7 @@ export default async function PlanPage() {
           {terms.length === 0 && (
             <li className="py-2 text-caption text-muted">No terms are saved for this household.</li>
           )}
-        </ul>
+        </ScrollList>
       </Panel>
 
       <div className="grid gap-4 lg:grid-cols-2">
@@ -88,7 +89,7 @@ export default async function PlanPage() {
               marking desk.
             </EmptyState>
           ) : (
-            <ul className="space-y-2.5">
+            <ScrollList rows={6} label="Assessments" className="space-y-2.5">
               {assessments.map((assessment) => (
                 <li key={assessment.id} className="rounded-panel border border-subtle bg-sunken p-3">
                   <div className="flex flex-wrap items-center justify-between gap-2">
@@ -104,7 +105,7 @@ export default async function PlanPage() {
                   </p>
                 </li>
               ))}
-            </ul>
+            </ScrollList>
           )}
         </Panel>
 

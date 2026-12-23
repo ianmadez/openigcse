@@ -265,6 +265,27 @@ async function run() {
   const { error: twice } = await learner.from("day_plan_items").insert({ ...carriedRow, plan_date: "2026-11-25", slot_id: todaySlot, title: "Probe duplicate" });
   check("a carried period cannot be filled a second time", twice?.code === "23505", twice?.message ?? "a duplicate lesson was inserted");
 
+  // ---- problem reports: both sides read them, only a parent resolves
+  const report = { household_id: a.id, reporter_id: a.learner.profileId, category: "Other", summary: "Probe report", details: "Probe" };
+  const { data: filed, error: fileError } = await learner.from("problem_reports").insert(report).select("id, status").single();
+  check("learner files a report, open", !fileError && filed?.status === "open", fileError?.message);
+  const { error: preResolved } = await learner.from("problem_reports").insert({ ...report, status: "resolved", resolved_at: new Date().toISOString() });
+  check("a report cannot be filed as resolved", Boolean(preResolved));
+  const { error: asOther } = await learner.from("problem_reports").insert({ ...report, reporter_id: a.guardian.profileId });
+  check("learner cannot file as someone else", Boolean(asOther));
+  const resolve = { status: "resolved", resolved_at: new Date().toISOString() };
+  const { data: selfResolved } = await learner.from("problem_reports").update(resolve).eq("id", filed?.id).select("id");
+  check("learner cannot resolve a report", (selfResolved ?? []).length === 0);
+  const { error: rewritten } = await a.guardian.client.from("problem_reports").update({ summary: "Changed" }).eq("id", filed?.id);
+  check("a report's words cannot be changed", Boolean(rewritten));
+  const { data: bResolved } = await b.guardian.client.from("problem_reports").update(resolve).eq("id", filed?.id).select("id");
+  const { data: bReports } = await b.learner.client.from("problem_reports").select("id");
+  check("another household sees and changes no report", (bResolved ?? []).length === 0 && (bReports ?? []).length === 0);
+  const { data: parentResolved, error: resolveError } = await a.guardian.client.from("problem_reports").update(resolve).eq("id", filed?.id).select("status");
+  check("parent resolves the report", parentResolved?.[0]?.status === "resolved", resolveError?.message);
+  const { data: learnerSees, error: seesError } = await learner.from("problem_reports").select("status, profiles(display_name)").eq("id", filed?.id).single();
+  check("learner sees it resolved, with the reporter's name", learnerSees?.status === "resolved" && Boolean(learnerSees.profiles), seesError?.message);
+
   // ---- Step 4.2: checkpoints write the right event, trivia is key-free, the notebook takes a checkpoint
   const practice = await learner.rpc("answer_checkpoint", { p_question_id: id("Free checkpoint"), p_option: "B", p_kind: "practice" });
   const { data: practiceEvents } = await admin

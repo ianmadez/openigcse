@@ -8,6 +8,7 @@ import { ActionButton } from "@/components/ui/Button";
 import { WriteError } from "@/components/ui/WriteError";
 import { EmptyState } from "@/components/ui/primitives";
 import type { Mistake } from "@/lib/data/mistakes";
+import { ScrollList } from "@/components/ui/ScrollList";
 
 /** Written corrections the learner sent for mistakes that have no question to retry. */
 export function CorrectionQueue({ items }: { items: Mistake[] }) {
@@ -33,7 +34,7 @@ export function CorrectionQueue({ items }: { items: Mistake[] }) {
 
   return (
     <>
-      <ul className="divide-y divide-subtle">
+      <ScrollList rows={5} label="Corrections waiting" className="divide-y divide-subtle">
         {waiting.map((item) => (
           <li key={item.id} className="py-3 first:pt-0 last:pb-0">
             <p className="chip tabular inline-block">{item.objectiveCode}</p>
@@ -52,7 +53,7 @@ export function CorrectionQueue({ items }: { items: Mistake[] }) {
             </ActionButton>
           </li>
         ))}
-      </ul>
+      </ScrollList>
       <WriteError error={error} onRetry={() => last.current?.()} pending={pending} className="mt-3" />
     </>
   );

@@ -5,6 +5,7 @@ import { ArrowLeft } from "lucide-react";
 import { PassageStatusControls } from "@/components/parent/PassageStatusControls";
 import { PageHeading, Status } from "@/components/ui/primitives";
 import { getBookPassages } from "@/lib/data/library";
+import { ScrollList } from "@/components/ui/ScrollList";
 
 export const dynamic = "force-dynamic";
 
@@ -35,7 +36,7 @@ export default async function BookPage({ params }: { params: Promise<{ sha: stri
         lesson, or hide it.
       </PageHeading>
 
-      <ul className="surface divide-y divide-subtle">
+      <ScrollList rows={10} label="Passages" className="surface divide-y divide-subtle">
         {rows.map((row) => (
           <li key={row.id} className="flex flex-col gap-2 p-3 sm:flex-row sm:items-center sm:p-4">
             <div className="min-w-0 flex-1">
@@ -57,7 +58,7 @@ export default async function BookPage({ params }: { params: Promise<{ sha: stri
             <PassageStatusControls id={row.id} sha256={sha} status={row.status} />
           </li>
         ))}
-      </ul>
+      </ScrollList>
     </>
   );
 }

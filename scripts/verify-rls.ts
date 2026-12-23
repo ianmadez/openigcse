@@ -55,6 +55,7 @@ const TENANT_TABLES = [
   "mistake_notebook",
   "learning_events",
   "evidence_portfolio",
+  "problem_reports",
 ];
 
 type Result = { name: string; ok: boolean; detail: string };

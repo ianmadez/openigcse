@@ -22,6 +22,7 @@ browser ─► src/middleware.ts (refresh Supabase cookie, sign out revoked devi
 | `src/lib/data/*.ts`          | One module per entity. Returns `{ ok: false, error }` instead of throwing on a refused write. |
 | `src/app/**/actions.ts`      | Guard → zod parse → repository → `revalidatePath`. Returns a `Result` the form shows. |
 | `src/components/**`          | Semantic tokens only (`bg-card`, `text-secondary`, ...). Forms show `FormMessage`.   |
+| Lists that grow with data     | Wrap in `src/components/ui/ScrollList.tsx`: `rows` items show, the rest scroll inside.    |
 | `supabase/migrations/*.sql`  | All schema and RLS. Applied with `npx -y supabase@3.2.0 db push --remote`, after a `--dry-run`. |
 | `src/lib/curriculum/registry.ts` | Configuration only: subject codes, names, routes, faculty colour. Never objectives. |
 

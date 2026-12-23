@@ -21,6 +21,7 @@ import { Status } from "@/components/ui/primitives";
 import { ASSESSMENT_KINDS, STATE_LABEL, type SittingState } from "@/lib/assessment/builder";
 import { KIND_LABEL, type QuestionKind } from "@/lib/assessment/question";
 import type { ObjectiveTree } from "@/lib/data/question-bank";
+import { ScrollList } from "@/components/ui/ScrollList";
 
 type Message = { ok: true; message?: string } | { ok: false; error: string } | null;
 
@@ -273,7 +274,7 @@ export function AssessmentBuilder({ existing, subjects, bank, tree, zone, today 
           {chosen.length === 0 ? (
             <p className="text-caption text-secondary">No questions yet. Add them from the bank below{isPastPaper ? " or list the paper's questions" : ""}.</p>
           ) : (
-            <ol className="divide-y divide-subtle rounded-panel border border-subtle">
+            <ScrollList as="ol" rows={8} label="Chosen questions" className="divide-y divide-subtle rounded-panel border border-subtle">
               {chosen.map((question, index) => (
                 <li key={question.id} className="flex items-start gap-2 p-3">
                   <span className="w-6 shrink-0 text-caption font-medium text-muted tabular">{index + 1}.</span>
@@ -299,14 +300,14 @@ export function AssessmentBuilder({ existing, subjects, bank, tree, zone, today 
                   )}
                 </li>
               ))}
-            </ol>
+            </ScrollList>
           )}
 
           {editable && isPastPaper && (
             <div className="rounded-panel border border-subtle bg-sunken p-3">
               <p className="label">Paper questions</p>
               <p className="mt-1 text-caption text-muted">One row per question: its number, its marks and the objective it tests.</p>
-              <div className="mt-2 space-y-1.5">
+              <ScrollList as="div" rows={10} label="Paper questions" className="mt-2 space-y-1.5">
                 {paperRows.map((row, index) => (
                   <div key={index} className="grid grid-cols-[4rem_4.5rem_minmax(0,1fr)_auto] items-center gap-2">
                     <input aria-label="Question number" value={row.number} maxLength={10} onChange={(event) => setPaperRows((rows) => rows.map((item, at) => (at === index ? { ...item, number: event.target.value } : item)))} className="field" />
@@ -324,7 +325,7 @@ export function AssessmentBuilder({ existing, subjects, bank, tree, zone, today 
                     </button>
                   </div>
                 ))}
-              </div>
+              </ScrollList>
               <div className="mt-2 flex flex-wrap gap-2">
                 <button type="button" onClick={() => setPaperRows((rows) => [...rows, { number: String(rows.length + 1), marks: 1, objectiveId: "" }])} className="btn-ghost pressable">
                   <Plus aria-hidden="true" className="size-4" strokeWidth={2} />
@@ -375,7 +376,7 @@ export function AssessmentBuilder({ existing, subjects, bank, tree, zone, today 
               {available.length === 0 ? (
                 <p className="mt-2 text-caption text-secondary">No more {subject?.subjectCode} questions in the bank.</p>
               ) : (
-                <ul className="mt-2 max-h-80 divide-y divide-subtle overflow-y-auto rounded-panel border border-subtle">
+                <ScrollList rows={6} label="Question bank" className="mt-2 divide-y divide-subtle rounded-panel border border-subtle">
                   {available.map((question) => (
                     <li key={question.id} className="flex items-start gap-2 p-3">
                       <span className="min-w-0 flex-1">
@@ -390,7 +391,7 @@ export function AssessmentBuilder({ existing, subjects, bank, tree, zone, today 
                       </button>
                     </li>
                   ))}
-                </ul>
+                </ScrollList>
               )}
             </div>
           )}

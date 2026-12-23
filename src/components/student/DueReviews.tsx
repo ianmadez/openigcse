@@ -13,6 +13,7 @@ import { checkpointMessage } from "@/lib/learning/resolve";
 import { dueLabel } from "@/lib/retention/fsrs";
 import { cn } from "@/lib/utils/cn";
 import { ActionButton } from "@/components/ui/Button";
+import { ScrollList } from "@/components/ui/ScrollList";
 
 export type DueReviewRow = DueReview & { checkpoint: Checkpoint | null };
 
@@ -29,11 +30,11 @@ export function DueReviews({ items, nowIso }: { items: DueReviewRow[]; nowIso: s
   }
 
   return (
-    <ul className="space-y-3">
+    <ScrollList rows={5} label="Due reviews" className="space-y-3">
       {items.map((item) => (
         <DueCard key={item.objectiveId} item={item} nowIso={nowIso} />
       ))}
-    </ul>
+    </ScrollList>
   );
 }
 

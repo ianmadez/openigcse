@@ -8,6 +8,7 @@ import { getAuthContext } from "@/lib/auth/session";
 import { getEnrolledCurriculum } from "@/lib/data/curriculum";
 import { listLearnerEvidence } from "@/lib/data/evidence";
 import { getSetupState } from "@/lib/data/session";
+import { ScrollList } from "@/components/ui/ScrollList";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Evidence" };
@@ -62,7 +63,7 @@ export default async function EvidencePage({ searchParams }: { searchParams: Pro
           {items.length === 0 ? (
             <EmptyState title="Nothing sent yet">Work you send shows here with your parent&apos;s feedback.</EmptyState>
           ) : (
-            <ul className="surface divide-y divide-subtle">
+            <ScrollList rows={6} label="Evidence" className="surface divide-y divide-subtle">
               {items.map((item) => (
                 <li key={item.id} className="space-y-1.5 p-4">
                   <div className="flex flex-wrap items-center justify-between gap-2">
@@ -88,7 +89,7 @@ export default async function EvidencePage({ searchParams }: { searchParams: Pro
                   )}
                 </li>
               ))}
-            </ul>
+            </ScrollList>
           )}
         </section>
       </div>

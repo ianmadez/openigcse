@@ -8,6 +8,7 @@ import { listAssessments } from "@/lib/data/assessment-builder";
 import { todayIso } from "@/lib/data/dates";
 import { getSetupState } from "@/lib/data/session";
 import { getTerms } from "@/lib/data/terms";
+import { ScrollList } from "@/components/ui/ScrollList";
 
 import { builderContext } from "./context";
 
@@ -69,7 +70,7 @@ export default async function AssessmentsPage() {
           {assessments.length === 0 ? (
             <EmptyState title="None yet">The first one you create appears here.</EmptyState>
           ) : (
-            <ul className="surface divide-y divide-subtle">
+            <ScrollList rows={8} label="All assessments" className="surface divide-y divide-subtle">
               {assessments.map((assessment) => (
                 <li key={assessment.id}>
                   <Link
@@ -89,7 +90,7 @@ export default async function AssessmentsPage() {
                   </Link>
                 </li>
               ))}
-            </ul>
+            </ScrollList>
           )}
         </section>
       </div>

@@ -13,6 +13,7 @@ import { getSetupState } from "@/lib/data/session";
 
 import { questionContext } from "./context";
 import { QuestionImport } from "@/components/parent/QuestionImport";
+import { ScrollList } from "@/components/ui/ScrollList";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Question bank" };
@@ -180,7 +181,7 @@ export default async function QuestionBankPage({ searchParams }: { searchParams:
             : "Write the first question. Multiple choice, short answer, structured and calculation questions are all supported."}
         </EmptyState>
       ) : (
-        <ul className="surface divide-y divide-subtle">
+        <ScrollList rows={10} label="Questions" className="surface divide-y divide-subtle">
           {questions.map((question) => (
             <li key={question.id}>
               <Link
@@ -205,7 +206,7 @@ export default async function QuestionBankPage({ searchParams }: { searchParams:
               </Link>
             </li>
           ))}
-        </ul>
+        </ScrollList>
       )}
     </>
   );

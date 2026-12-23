@@ -16,6 +16,7 @@ import { ActionButton } from "@/components/ui/Button";
 import { FormMessage } from "@/components/ui/FormMessage";
 import { Callout, Panel, Status } from "@/components/ui/primitives";
 import type { EntryRoute, LearningObjective, LineageEntry, Route, TopicNode } from "@/lib/curriculum/schemas";
+import { ScrollList } from "@/components/ui/ScrollList";
 
 type Result = { ok: true; message: string } | { ok: false; error: string } | null;
 
@@ -157,7 +158,7 @@ export function PackageReview(props: Props) {
           title="Progress links"
           description="These objectives came from the earlier draft package. Choose where any progress on each should move when the package is imported, or choose none."
         >
-          <ul className="divide-y divide-subtle">
+          <ScrollList rows={6} label="Progress links" className="divide-y divide-subtle">
             {lineage.map((row) => (
               <LinkRow
                 key={row.from_code}
@@ -168,7 +169,7 @@ export function PackageReview(props: Props) {
                 onDecide={(to) => run(() => decideLinkAction(packageId, row.from_code, to))}
               />
             ))}
-          </ul>
+          </ScrollList>
           {props.unmappedResources > 0 && (
             <p className="mt-3 text-caption text-muted">
               {props.unmappedResources} learning resource{props.unmappedResources === 1 ? "" : "s"} from the draft had
@@ -200,7 +201,7 @@ export function PackageReview(props: Props) {
                 <h3 className="text-[0.9375rem] font-semibold text-primary">
                   {sub.topic_code.endsWith(".0") ? sub.name : `${sub.topic_code} ${sub.name}`}
                 </h3>
-                <ol className="mt-2 space-y-3">
+                <ScrollList as="ol" rows={8} label="Objectives" className="mt-2 space-y-3">
                   {(bySubtopic.get(sub.topic_code) ?? []).map((objective) => (
                     <ObjectiveRow
                       key={objective.objective_code}
@@ -213,7 +214,7 @@ export function PackageReview(props: Props) {
                       onSave={(text) => run(() => saveObjectiveAction(packageId, objective.objective_code, text))}
                     />
                   ))}
-                </ol>
+                </ScrollList>
               </section>
             ))}
           </div>

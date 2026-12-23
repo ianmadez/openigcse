@@ -1,4 +1,5 @@
 import { cn } from "@/lib/utils/cn";
+import { ScrollList } from "@/components/ui/ScrollList";
 
 export type MasteryMapObjective = {
   id: string;
@@ -45,7 +46,7 @@ export function MasteryMap({
           <h3 className="text-[0.875rem] font-medium text-primary">
             {subject.code} {subject.name}
           </h3>
-          <ul className="mt-2 grid gap-1.5 sm:grid-cols-2">
+          <ScrollList rows={12} label="Objectives" className="mt-2 grid gap-1.5 sm:grid-cols-2">
             {subject.objectives.map((objective) => {
               const band = masteryBand(objective.mastery, objective.covered);
               return (
@@ -63,7 +64,7 @@ export function MasteryMap({
                 </li>
               );
             })}
-          </ul>
+          </ScrollList>
         </section>
       ))}
     </div>

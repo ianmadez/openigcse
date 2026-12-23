@@ -6,6 +6,7 @@ import { getAuthContext } from "@/lib/auth/session";
 import { listAssessments } from "@/lib/data/assessment-builder";
 import { getSetupState } from "@/lib/data/session";
 import { getTerms } from "@/lib/data/terms";
+import { ScrollList } from "@/components/ui/ScrollList";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Assessments" };
@@ -54,7 +55,7 @@ export default async function LearnerAssessmentsPage() {
             group.rows.length ? (
               <section key={group.title} aria-label={group.title}>
                 <h2 className="mb-2 text-heading font-semibold text-primary">{group.title}</h2>
-                <ul className="surface divide-y divide-subtle">
+                <ScrollList rows={8} label="Assessments" className="surface divide-y divide-subtle">
                   {group.rows.map((assessment) => (
                     <li key={assessment.id}>
                       <Link
@@ -77,7 +78,7 @@ export default async function LearnerAssessmentsPage() {
                       </Link>
                     </li>
                   ))}
-                </ul>
+                </ScrollList>
               </section>
             ) : null,
           )}

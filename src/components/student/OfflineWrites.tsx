@@ -11,6 +11,7 @@ import {
   startPlanItemAction,
 } from "@/app/(student)/learning-actions";
 import { drain, enqueue, isNetworkFailure, parseQueue, type QueuedKind, type QueuedWrite, type SendResult } from "@/lib/offline/queue";
+import { ScrollList } from "@/components/ui/ScrollList";
 
 const KEY = "openigcse-offline-writes";
 
@@ -173,11 +174,15 @@ export function OfflineWritesProvider({ children }: { children: ReactNode }) {
               )}
             </p>
           )}
-          {refused.map((line, index) => (
-            <p key={index} className="text-danger-text">
-              Not saved when the connection came back. {line}
-            </p>
-          ))}
+          {refused.length > 0 && (
+            <ScrollList as="div" rows={4} label="Changes that were not saved">
+              {refused.map((line, index) => (
+                <p key={index} className="text-danger-text">
+                  Not saved when the connection came back. {line}
+                </p>
+              ))}
+            </ScrollList>
+          )}
           {refused.length > 0 && (
             <button type="button" className="btn-ghost touch-target min-h-0 px-2 py-1" onClick={() => setRefused([])}>
               Dismiss

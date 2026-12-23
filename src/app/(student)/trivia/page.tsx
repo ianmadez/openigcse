@@ -5,6 +5,7 @@ import { NeedsSignIn } from "@/components/auth/NeedsSignIn";
 import { EmptyState, PageHeading, Status } from "@/components/ui/primitives";
 import { getSetupState } from "@/lib/data/session";
 import { getTriviaModules } from "@/lib/data/trivia";
+import { ScrollList } from "@/components/ui/ScrollList";
 
 export const dynamic = "force-dynamic";
 
@@ -44,7 +45,7 @@ export default async function TriviaPage() {
           A parent adds modules from the marking desk. Each one needs a video id and at least one checkpoint.
         </EmptyState>
       ) : (
-        <ul className="stagger grid gap-4 sm:grid-cols-2">
+        <ScrollList rows={8} label="Trivia" className="stagger grid gap-4 sm:grid-cols-2">
           {modules.map((module) => (
             <li key={module.id}>
               <Link href={`/trivia/${module.id}`} className="surface lift group flex h-full flex-col gap-3 p-4">
@@ -72,7 +73,7 @@ export default async function TriviaPage() {
               </Link>
             </li>
           ))}
-        </ul>
+        </ScrollList>
       )}
     </>
   );

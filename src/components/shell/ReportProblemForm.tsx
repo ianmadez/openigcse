@@ -4,7 +4,9 @@ import { CheckCircle2, Loader2, Send } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 
+import { saveProblemReportAction } from "@/app/report-actions";
 import { Select } from "@/components/ui/Select";
+import { WriteError } from "@/components/ui/WriteError";
 import { Callout, Panel } from "@/components/ui/primitives";
 
 const ENDPOINT = "https://formspree.io/f/mjyreoko";
@@ -38,6 +40,10 @@ export function ReportProblemForm({ variant, from }: { variant: "student" | "par
   const [restored, setRestored] = useState(false);
   const [state, setState] = useState<"idle" | "sending" | "sent">("idle");
   const [error, setError] = useState<string | null>(null);
+  // The sent report, kept until the list has it, so a failed save can be tried again as it was.
+  const [unlisted, setUnlisted] = useState<Parameters<typeof saveProblemReportAction>[0] | null>(null);
+  const [listError, setListError] = useState<string | null>(null);
+  const [listing, setListing] = useState(false);
   const formRef = useRef<HTMLFormElement>(null);
 
   useEffect(() => {
@@ -55,6 +61,15 @@ export function ReportProblemForm({ variant, from }: { variant: "student" | "par
   }, [draft]);
 
   const set = (key: keyof Draft) => (value: string) => setDraft((d) => ({ ...d, [key]: value }));
+
+  async function addToList(report: Parameters<typeof saveProblemReportAction>[0]) {
+    setListing(true);
+    setListError(null);
+    const result = await saveProblemReportAction(report).catch(() => ({ ok: false as const, error: "The server could not be reached." }));
+    setUnlisted(result.ok ? null : report);
+    if (!result.ok) setListError(`The report was sent, but it is not in Open issues yet. ${result.error}`);
+    setListing(false);
+  }
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -79,6 +94,7 @@ export function ReportProblemForm({ variant, from }: { variant: "student" | "par
         const body = (await response.json().catch(() => null)) as { errors?: Array<{ message: string }> } | null;
         throw new Error(body?.errors?.map((e) => e.message).join(", ") || `The form service answered ${response.status}.`);
       }
+      await addToList({ id: crypto.randomUUID(), category: draft.category, summary: draft.summary, details: draft.details, page: from?.slice(0, 300) ?? null });
       setState("sent");
       setDraft({ ...EMPTY, email: draft.email });
       setRestored(false);
@@ -101,6 +117,7 @@ export function ReportProblemForm({ variant, from }: { variant: "student" | "par
           <p className="text-secondary">
             {draft.email ? `If a reply is needed it will go to ${draft.email}.` : "No email was given, so no reply will follow."}
           </p>
+          <WriteError error={listError} onRetry={() => unlisted && void addToList(unlisted)} pending={listing} />
           <div className="flex flex-wrap gap-2">
             {from && (
               <Link href={from} className="btn-primary">
