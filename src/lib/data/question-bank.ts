@@ -1,5 +1,5 @@
 import { naturalCompare } from "@/lib/utils/natural";
-import { sittingState } from "@/lib/assessment/builder";
+import { isTimed, sittingState } from "@/lib/assessment/builder";
 import type { QuestionInput, QuestionKind, QuestionRow } from "@/lib/assessment/question";
 import { signedUrls } from "@/lib/data/files";
 import { describeObjectives, type ObjectiveLabel } from "@/lib/data/objectives";
@@ -38,7 +38,7 @@ type Row = {
   created_at: string;
 };
 
-const LIMIT = 500;
+const LIMIT = 1000;
 
 /** The household's bank, newest first, with each question's objective and how many assessments use it. */
 export async function listQuestions(householdId: string, filters: QuestionFilters = {}): Promise<QuestionSummary[]> {
@@ -214,7 +214,7 @@ export async function questionUsageStates(questionId: string, now: Date = new Da
   if (ids.length === 0) return [];
 
   const [{ data: assessments }, { data: sittings }] = await Promise.all([
-    supabase.from("term_assessments").select("id, status, duration_minutes").in("id", ids),
+    supabase.from("term_assessments").select("id, status, duration_minutes, assessment_category").in("id", ids),
     supabase.from("assessment_sittings").select("assessment_id, started_at, submitted_at").in("assessment_id", ids),
   ]);
   const sittingById = new Map((sittings ?? []).map((row) => [row.assessment_id, row]));
@@ -224,6 +224,7 @@ export async function questionUsageStates(questionId: string, now: Date = new Da
     return sittingState(
       {
         status: assessment.status ?? "Scheduled",
+        timed: isTimed(assessment.assessment_category),
         durationMinutes: assessment.duration_minutes,
         sitting: sitting ? { startedAt: sitting.started_at, submittedAt: sitting.submitted_at } : null,
       },

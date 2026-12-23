@@ -47,7 +47,7 @@ export default async function ProgressPage() {
   const objectives = subjects.reduce((sum, subject) => sum + subject.counts.objectives, 0);
   // Topics the enrolled objectives sit under, not every topic row (parents included).
   const topics = new Set(subjects.flatMap((subject) => subject.objectives.map((o) => `${subject.subjectCode}:${o.topicCode}`))).size;
-  const next = assessments.find((assessment) => assessment.scheduledFor) ?? null;
+  const next = assessments.find((assessment) => assessment.upcoming && assessment.kind !== "homework") ?? null;
 
   const mapSubjects = subjects.map((subject) => ({
     key: subject.enrollmentId,

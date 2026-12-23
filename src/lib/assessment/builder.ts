@@ -2,7 +2,9 @@ import type { GradeThreshold } from "@/lib/assessment/scoring";
 
 /** Database categories with the names a parent uses. */
 export const ASSESSMENT_KINDS = [
+  { value: "Homework", label: "Homework" },
   { value: "WeeklyQuiz", label: "Weekly quiz" },
+  { value: "MonthlyTest", label: "Monthly assessment" },
   { value: "TopicTest", label: "Topic test" },
   { value: "MidTermExam", label: "Mid-term" },
   { value: "FinalTermExam", label: "Final" },
@@ -39,6 +41,11 @@ export function parseThresholds(
   return { ok: true, thresholds: thresholds.sort((left, right) => right.minPercent - left.minPercent) };
 }
 
+/** Homework has a due date, not a clock: it stays open until it is handed in. */
+export function isTimed(category: string) {
+  return category !== "Homework";
+}
+
 export type SittingState = "draft" | "scheduled" | "in_progress" | "handed_in" | "marked";
 
 export const STATE_LABEL: Record<SittingState, string> = {
@@ -58,6 +65,8 @@ export function sittingState(
   input: {
     status: string;
     durationMinutes: number;
+    /** False for homework, which never runs out of time. */
+    timed: boolean;
     sitting: { startedAt: string; submittedAt: string | null } | null;
   },
   now: Date = new Date(),
@@ -66,6 +75,8 @@ export function sittingState(
   if (input.status === "Draft") return "draft";
   if (!input.sitting) return "scheduled";
   if (input.sitting.submittedAt) return "handed_in";
+
+  if (!input.timed) return "in_progress";
 
   const endsAt = Date.parse(input.sitting.startedAt) + input.durationMinutes * 60_000;
   return now.getTime() >= endsAt ? "handed_in" : "in_progress";

@@ -77,6 +77,7 @@ export async function submitSittingAction(input: unknown): Promise<Result<{ note
 
   revalidatePath(`/assessments/${parsed.data.assessmentId}`);
   revalidatePath("/assessments");
+  revalidatePath("/today");
   revalidatePath("/parent/marking-desk");
   return {
     ok: true,

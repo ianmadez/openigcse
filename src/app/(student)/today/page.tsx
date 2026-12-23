@@ -7,6 +7,10 @@ import { DayStrip } from "@/components/student/DayStrip";
 import { StudyBlock } from "@/components/student/StudyBlock";
 import { TodayPeriods } from "@/components/student/TodayPeriods";
 import { EmptyState, PageHeading, Panel, Status } from "@/components/ui/primitives";
+import { ScrollList } from "@/components/ui/ScrollList";
+import { KIND_NAME } from "@/lib/assessment/builder";
+import { dueLabel, dueWork } from "@/lib/assessment/due";
+import { listAssessments } from "@/lib/data/assessment-builder";
 import { getCommandMeanings } from "@/lib/data/course";
 import { relativeDays, todayIso } from "@/lib/data/dates";
 import { generateDayPlan } from "@/lib/data/plan";
@@ -128,13 +132,15 @@ export default async function TodayPage() {
     }
   }
 
-  const [workspace, trivia] = await Promise.all([
+  const [workspace, trivia, set] = await Promise.all([
     plannedWith && generated === 0 ? Promise.resolve(plannedWith) : getLearnerWorkspace(state.learnerId),
     getLatestTrivia(3).catch(() => []),
+    state.activeTermId ? listAssessments([state.activeTermId]) : Promise.resolve([]),
   ]);
   const plans = await plansFor(periods, workspace);
 
-  const next = workspace.assessments[0];
+  const next = workspace.assessments.find((assessment) => assessment.upcoming && assessment.kind !== "homework");
+  const due = dueWork(set.filter((assessment) => !assessment.studentId || assessment.studentId === state.learnerId), today);
   const lessons = periods.filter((period) => period.itemType !== "break");
   const done = lessons.filter((period) => period.status === "done").length;
   const minutes = lessons.reduce((sum, period) => sum + period.plannedMinutes, 0);
@@ -161,6 +167,30 @@ export default async function TodayPage() {
             {next.title} {relativeDays(next.daysUntil)}
           </Status>
         </div>
+      )}
+
+      {due.length > 0 && (
+        <Panel title="Due work" description="Homework and papers to hand in. The most urgent is first." className="mb-5">
+          <ScrollList rows={5} label="Due work" className="space-y-2">
+            {due.map(({ assessment, daysLeft }) => (
+              <li key={assessment.id}>
+                <Link
+                  href={`/assessments/${assessment.id}`}
+                  className="pressable flex flex-wrap items-center justify-between gap-2 rounded-panel border border-subtle bg-sunken p-3"
+                >
+                  <span className="min-w-0">
+                    <span className="block text-[0.875rem] font-medium text-primary">{assessment.title}</span>
+                    <span className="block text-caption text-muted tabular">
+                      {KIND_NAME[assessment.category] ?? assessment.category} - about {assessment.durationMinutes} min - {assessment.totalMarks} marks
+                      {assessment.state === "in_progress" ? " - started" : ""}
+                    </span>
+                  </span>
+                  <Status tone={daysLeft < 0 ? "danger" : daysLeft <= 1 ? "warning" : "info"}>{dueLabel(daysLeft)}</Status>
+                </Link>
+              </li>
+            ))}
+          </ScrollList>
+        </Panel>
       )}
 
       <DayStrip items={periods} />

@@ -43,7 +43,7 @@ describe("parseThresholds", () => {
 
 describe("sittingState", () => {
   const now = new Date("2026-11-17T10:00:00Z");
-  const base = { status: "Scheduled", durationMinutes: 30, sitting: null };
+  const base = { status: "Scheduled", durationMinutes: 30, timed: true, sitting: null };
 
   test("draft and marked come from the assessment", () => {
     assert.equal(sittingState({ ...base, status: "Draft" }, now), "draft");
@@ -62,6 +62,11 @@ describe("sittingState", () => {
   test("handed in when submitted", () => {
     const sitting = { startedAt: "2026-11-17T09:45:00Z", submittedAt: "2026-11-17T09:55:00Z" };
     assert.equal(sittingState({ ...base, sitting }, now), "handed_in");
+  });
+
+  test("homework never runs out of time", () => {
+    const sitting = { startedAt: "2026-11-15T09:00:00Z", submittedAt: null };
+    assert.equal(sittingState({ ...base, timed: false, sitting }, now), "in_progress");
   });
 
   test("handed in when the time ran out without a submit", () => {

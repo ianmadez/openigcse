@@ -2,7 +2,12 @@ import Link from "next/link";
 import { ArrowRight, Check, ClipboardCheck, LifeBuoy, ShieldCheck, TriangleAlert } from "lucide-react";
 import { AutoWeekButton } from "@/components/parent/AutoWeekButton";
 import { getCourses } from "@/lib/data/course";
-import { getTimetableSlots } from "@/lib/data/timetable";
+import { dayOfWeekFor, getDayPlanItems, getOverrideForDate, getTimetableSlots } from "@/lib/data/timetable";
+import { HomeworkCheck } from "@/components/parent/HomeworkCheck";
+import { homeworkBoard } from "@/lib/assessment/due";
+import { listAssessments } from "@/lib/data/assessment-builder";
+import { todayIso } from "@/lib/data/dates";
+import { NO_SCHOOL } from "@/lib/data/plan";
 import { countRows } from "@/lib/data/household";
 
 import { NeedsSignIn } from "@/components/auth/NeedsSignIn";
@@ -39,14 +44,16 @@ export default async function ParentOverviewPage() {
     );
   }
 
-  const [courses, slots, questionCount, triviaCount] = await Promise.all([
+  const today = todayIso(new Date(), state.timezone);
+  const [courses, slots, override, questionCount, triviaCount] = await Promise.all([
     getCourses(state.learnerId, state.activeTermId),
     state.activeTermId ? getTimetableSlots(state.activeTermId) : Promise.resolve([]),
+    getOverrideForDate(state.householdId, today),
     countRows("question_templates", state.householdId),
     countRows("trivia_modules", state.householdId),
   ]);
 
-  const [subjects, mistakes, assessments, devices, requests, focus, available, evidence] = await Promise.all([
+  const [subjects, mistakes, assessments, devices, requests, focus, available, evidence, setWork, todaysItems] = await Promise.all([
     state.activeTermId ? getEnrolledCurriculum(state.learnerId, state.activeTermId) : Promise.resolve([]),
     getMistakes(state.learnerId),
     state.activeTermId ? getTermAssessments(state.activeTermId) : Promise.resolve([]),
@@ -55,13 +62,24 @@ export default async function ParentOverviewPage() {
     getFocusPolicy(state.householdId),
     getAvailableSubjects(),
     listEvidenceQueue(state.householdId),
+    state.activeTermId ? listAssessments([state.activeTermId]) : Promise.resolve([]),
+    getDayPlanItems(state.learnerId, today),
   ]);
 
   const openMistakes = countOpen(mistakes);
   const corrections = mistakes.filter((mistake) => mistake.status === "open" && mistake.correctionSubmitted);
   const pending = requests.filter((request) => request.status === "pending").length;
-  const nextAssessment = assessments.find((assessment) => assessment.scheduledFor) ?? null;
+  const nextAssessment = assessments.find((assessment) => assessment.upcoming && assessment.kind !== "homework") ?? null;
   const unpaired = available.filter((subject) => !subject.hasPrivateRoute);
+
+  // Homework follows the day: the subjects on today's timetable, then anything still out.
+  const schoolToday = !(override && NO_SCHOOL.has(override.type));
+  const todaysSubjects = slots
+    .filter((slot) => schoolToday && slot.slotType === "subject" && slot.dayOfWeek === dayOfWeekFor(today))
+    .flatMap((slot) => (slot.subjectCode ? [{ code: slot.subjectCode, name: slot.subjectName ?? slot.subjectCode }] : []));
+  const homework = homeworkBoard(todaysSubjects, setWork, today);
+  const todaysLessons = todaysItems.filter((item) => item.itemType === "lesson" || item.objectiveCode);
+  const lessonCount = { done: todaysLessons.filter((item) => item.status === "done").length, total: todaysLessons.length };
 
   // What still needs a parent, in the order a family meets it. Done items drop to a tick.
   const steps = [
@@ -154,6 +172,12 @@ export default async function ParentOverviewPage() {
               ))}
             </ul>
           </Panel>
+        </div>
+      )}
+
+      {courses.length > 0 && (
+        <div className="mb-4">
+          <HomeworkCheck rows={homework} lessons={lessonCount} />
         </div>
       )}
 

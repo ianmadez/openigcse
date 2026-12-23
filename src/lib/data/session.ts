@@ -90,7 +90,7 @@ export const getSetupState = cache(async (): Promise<SetupState> => {
         }>(),
       supabase
         .from("academic_terms")
-        .select("id, name, status, start_date, end_date, midterm_exam_start, final_exam_start, daily_minutes_cap")
+        .select("id, name, status, start_date, end_date, midterm_exam_start, final_exam_start, daily_minutes_cap, study_days")
         .eq("household_id", profile.household_id)
         .order("start_date", { ascending: true }),
     ]);

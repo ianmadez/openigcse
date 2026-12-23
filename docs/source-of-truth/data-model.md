@@ -69,6 +69,7 @@ coverage is any objective with an event. Review compliance comes from `fsrs_revi
 - `households.quiet_hours_start/end`: pushes are held inside this local window.
 - `kiosk_sessions`: one row per learner per local day, written by `record_heartbeat()`; carries route, item, focus,
   timer, idle spell, screen message, day end and digest stamps. `parent_live_action()` drives remote actions.
+- `term_assessments.assessment_category` is `Homework`, `WeeklyQuiz`, `MonthlyTest`, `TopicTest`, `MidTermExam`, `FinalTermExam` or `TimedPastPaper`. Homework has a due date and no clock: `sitting_is_open()` and `save_assessment_marks()` ignore its duration, and it is listed as due work instead of getting a `day_plan_items` row.
 - `assessment_sittings.extra_minutes`: approved "more time"; `sitting_is_open()` and `save_assessment_marks()` add it.
 
 ## Functions

@@ -180,7 +180,7 @@ export async function getLearnerWorkspace(learnerId: string | null, now: Date = 
 
   const nextAssessmentBySubject = new Map<string, Assessment>();
   for (const assessment of assessments) {
-    if (!assessment.subjectCode || !assessment.scheduledFor) continue;
+    if (!assessment.subjectCode || !assessment.upcoming || assessment.kind === "homework") continue;
     const existing = nextAssessmentBySubject.get(assessment.subjectCode);
     if (!existing || existing.scheduledFor > assessment.scheduledFor) {
       nextAssessmentBySubject.set(assessment.subjectCode, assessment);

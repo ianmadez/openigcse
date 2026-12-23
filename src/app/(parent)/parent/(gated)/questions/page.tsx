@@ -10,6 +10,8 @@ import { EmptyState, PageHeading, Status } from "@/components/ui/primitives";
 import { DIFFICULTIES, DIFFICULTY_LABEL, KIND_LABEL, plainPreview, QUESTION_KINDS, TIERS } from "@/lib/assessment/question";
 import { listQuestions, type QuestionFilters } from "@/lib/data/question-bank";
 import { getSetupState } from "@/lib/data/session";
+import { getStandings } from "@/lib/data/standing";
+import { lessonsAroundNow } from "@/lib/planning/paper";
 
 import { questionContext } from "./context";
 import { QuestionImport } from "@/components/parent/QuestionImport";
@@ -42,9 +44,10 @@ export default async function QuestionBankPage({ searchParams }: { searchParams:
     Object.entries(search).filter(([, value]) => typeof value === "string" && value !== ""),
   );
 
-  const [{ tree }, questions] = await Promise.all([
+  const [{ tree }, questions, standings] = await Promise.all([
     questionContext(state.learnerId, state.activeTermId),
     listQuestions(state.householdId, filters),
+    state.activeTermId ? getStandings(state.learnerId, state.activeTermId) : Promise.resolve([]),
   ]);
 
   const subject = tree.find((item) => item.subjectCode === filters.subject);
@@ -57,7 +60,14 @@ export default async function QuestionBankPage({ searchParams }: { searchParams:
   const pickedObjective = objectives.find((item) => item.id === filters.objective);
   const scopeTopics = topic ? [topic] : subject ? subject.topics : [];
   const scopeSubjects = subject ? [subject] : tree;
-  const importObjectives = scopeSubjects.flatMap((item) =>
+  // No topic picked: the prompt covers the lessons around where the learner is, not the whole syllabus.
+  const aroundNow = standings
+    .filter((entry) => !subject || entry.subjectCode === subject.subjectCode)
+    .flatMap((entry) =>
+      lessonsAroundNow(entry.lessons, entry.taughtOn).map((lesson) => ({ subjectCode: entry.subjectCode, code: lesson.objectiveCode, text: lesson.text })),
+    );
+  const picked = Boolean(topic || pickedObjective);
+  const importObjectives = !picked && aroundNow.length > 0 ? aroundNow : scopeSubjects.flatMap((item) =>
     (item === subject ? scopeTopics : item.topics).flatMap((entry) =>
       entry.objectives
         .filter((objective) => !pickedObjective || objective.id === pickedObjective.id)
@@ -69,8 +79,8 @@ export default async function QuestionBankPage({ searchParams }: { searchParams:
     : topic
       ? `${subject?.subjectName} topic ${topic.code} ${topic.name}`
       : subject
-        ? `all of ${subject.subjectName}`
-        : "every enrolled subject";
+        ? `${subject.subjectName}, the lessons just taught and the next ones`
+        : "every subject, the lessons just taught and the next ones";
 
   return (
     <>

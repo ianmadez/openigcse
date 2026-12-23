@@ -1,8 +1,8 @@
-import { daysUntil } from "@/lib/data/dates";
+import { daysUntil, isoDate } from "@/lib/data/dates";
 import { unique } from "@/lib/data/query";
 import { createServerClientInstance } from "@/lib/supabase/server";
 
-export type AssessmentKind = "weekly_quiz" | "topic_test" | "mid_term" | "final" | "past_paper";
+export type AssessmentKind = "homework" | "weekly_quiz" | "monthly_test" | "topic_test" | "mid_term" | "final" | "past_paper";
 
 export type Assessment = {
   id: string;
@@ -17,10 +17,14 @@ export type Assessment = {
   /** Percentage the parent recorded at the marking desk; null until the paper is marked. */
   score: number | null;
   status: "draft" | "scheduled" | "submitted" | "marked";
+  /** Still ahead: scheduled, not handed in, and its date has not passed. */
+  upcoming: boolean;
 };
 
 const KIND: Record<string, AssessmentKind> = {
+  Homework: "homework",
   WeeklyQuiz: "weekly_quiz",
+  MonthlyTest: "monthly_test",
   TopicTest: "topic_test",
   MidTermExam: "mid_term",
   FinalTermExam: "final",
@@ -52,13 +56,18 @@ export async function getTermAssessments(termId: string, now: Date = new Date())
   const routeIds = unique(rows.map((row) => row.entry_route_id).filter((id): id is string => Boolean(id)));
   const componentIds = unique(rows.map((row) => row.component_id).filter((id): id is string => Boolean(id)));
 
-  const [{ data: routes }, { data: components }] = await Promise.all([
+  const [{ data: routes }, { data: components }, { data: sittings }] = await Promise.all([
     routeIds.length
       ? supabase.from("entry_routes").select("id, syllabus_version_id").in("id", routeIds)
       : Promise.resolve({ data: [] as { id: string; syllabus_version_id: string }[] }),
     componentIds.length
       ? supabase.from("components").select("id, component_code").in("id", componentIds)
       : Promise.resolve({ data: [] as { id: string; component_code: string }[] }),
+    supabase
+      .from("assessment_sittings")
+      .select("assessment_id")
+      .in("assessment_id", rows.map((row) => row.id))
+      .not("submitted_at", "is", null),
   ]);
 
   const versionIds = unique((routes ?? []).map((route) => route.syllabus_version_id));
@@ -76,6 +85,9 @@ export async function getTermAssessments(termId: string, now: Date = new Date())
   const routeById = new Map((routes ?? []).map((route) => [route.id, route]));
   const componentById = new Map((components ?? []).map((component) => [component.id, component.component_code]));
 
+  const handedIn = new Set((sittings ?? []).map((sitting) => sitting.assessment_id as string));
+  const today = isoDate(0, now);
+
   return rows.map((row) => {
     const route = row.entry_route_id ? routeById.get(row.entry_route_id) : undefined;
     const version = route ? versionById.get(route.syllabus_version_id) : undefined;
@@ -92,6 +104,7 @@ export async function getTermAssessments(termId: string, now: Date = new Date())
       totalMarks: row.total_marks ?? null,
       score: row.student_score === null || row.student_score === undefined ? null : Number(row.student_score),
       status: STATUS[row.status ?? "Scheduled"] ?? "scheduled",
+      upcoming: (row.status ?? "Scheduled") === "Scheduled" && !handedIn.has(row.id) && Boolean(row.scheduled_date) && row.scheduled_date >= today,
     };
   });
 }

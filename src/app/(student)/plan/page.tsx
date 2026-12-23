@@ -3,6 +3,7 @@ import { CalendarDays, CheckCircle2, Circle } from "lucide-react";
 import { NeedsSignIn } from "@/components/auth/NeedsSignIn";
 import { EmptyState, PageHeading, Panel, Status } from "@/components/ui/primitives";
 import { getTermAssessments } from "@/lib/data/assessments";
+import { relativeDays } from "@/lib/data/dates";
 import { getEnrollments } from "@/lib/data/enrollments";
 import { getSetupState } from "@/lib/data/session";
 import { getTerms } from "@/lib/data/terms";
@@ -15,7 +16,9 @@ export const metadata = { title: "Plan" };
 const dateFormat = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short" });
 
 const kindLabel = {
+  homework: "Homework",
   weekly_quiz: "Weekly quiz",
+  monthly_test: "Monthly assessment",
   topic_test: "Topic test",
   mid_term: "Mid-term",
   final: "Final exam",
@@ -85,8 +88,7 @@ export default async function PlanPage() {
         <Panel title="Assessments" description="Everything the term planner has scheduled.">
           {assessments.length === 0 ? (
             <EmptyState title="Nothing scheduled">
-              Assessments appear here once a parent adds them to this term. Sitting and marking them arrives with the
-              marking desk.
+              Assessments appear here once a parent adds them to this term.
             </EmptyState>
           ) : (
             <ScrollList rows={6} label="Assessments" className="space-y-2.5">
@@ -94,9 +96,11 @@ export default async function PlanPage() {
                 <li key={assessment.id} className="rounded-panel border border-subtle bg-sunken p-3">
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <span className="text-[0.875rem] font-medium text-primary">{assessment.title}</span>
-                    <Status tone={assessment.daysUntil <= 7 ? "warning" : "neutral"}>
-                      {assessment.daysUntil === 0 ? "Today" : `in ${assessment.daysUntil} days`}
-                    </Status>
+                    {assessment.upcoming ? (
+                      <Status tone={assessment.daysUntil <= 7 ? "warning" : "neutral"}>{relativeDays(assessment.daysUntil)}</Status>
+                    ) : assessment.status === "marked" ? (
+                      <Status tone="success">Marked</Status>
+                    ) : null}
                   </div>
                   <p className="mt-1 text-caption text-muted">
                     {kindLabel[assessment.kind]} - {dateFormat.format(new Date(assessment.scheduledFor))}

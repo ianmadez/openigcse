@@ -36,7 +36,7 @@ const ITEM_TYPE: Record<SlotType, "lesson" | "review" | "assessment" | "break"> 
 };
 
 /** A day off produces no plan; the streak survives if the override says so. */
-const NO_SCHOOL = new Set(["holiday", "sick_day"]);
+export const NO_SCHOOL = new Set(["holiday", "sick_day"]);
 
 export async function generateDayPlan(input: {
   learnerId: string;

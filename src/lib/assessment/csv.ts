@@ -94,7 +94,7 @@ export type CsvImportResult = {
  * parent fill in only some rows of the pre-filled template.
  */
 export function questionsFromCsv(text: string, objectives: CsvObjective[]): CsvImportResult {
-  const records = csvRecords(text);
+  const records = csvRecords(text, ["objective", "prompt"]);
   const result: CsvImportResult = { questions: [], skipped: 0, errors: [] };
 
   if (records.length === 0) {

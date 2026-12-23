@@ -15,6 +15,7 @@ import { ActionButton } from "@/components/ui/Button";
 import { WriteError } from "@/components/ui/WriteError";
 import { MathMarkdown } from "@/components/ui/MathMarkdown";
 import { Callout, Status } from "@/components/ui/primitives";
+import { isTimed } from "@/lib/assessment/builder";
 import { pendingResponses, secondsLeft } from "@/lib/assessment/sitting";
 import type { SittingResponse, SittingView } from "@/lib/data/sittings";
 import { ACCEPT } from "@/lib/storage/rules";
@@ -65,6 +66,7 @@ export function SittingRunner({ view, serverNow, learnerId }: { view: SittingVie
   // The server's clock decides; this offset corrects for a device clock that is wrong.
   const skew = useMemo(() => Date.parse(serverNow) - Date.now(), [serverNow]);
   const running = view.state === "in_progress" && !handedIn;
+  const timed = isTimed(view.category);
   const [left, setLeft] = useState(() =>
     view.sitting ? secondsLeft(view.sitting.startedAt, view.durationMinutes, new Date(Date.now() + skew)) : 0,
   );
@@ -120,6 +122,7 @@ export function SittingRunner({ view, serverNow, learnerId }: { view: SittingVie
   useEffect(() => {
     if (!running || !view.sitting) return;
     const tick = window.setInterval(() => {
+      if (!timed) return;
       const next = secondsLeft(view.sitting!.startedAt, view.durationMinutes, new Date(Date.now() + skew));
       setLeft(next);
       if (next === 0) handIn(true);
@@ -137,7 +140,7 @@ export function SittingRunner({ view, serverNow, learnerId }: { view: SittingVie
       document.removeEventListener("visibilitychange", onHide);
       window.removeEventListener("beforeunload", onLeave);
     };
-  }, [running, view.sitting, view.durationMinutes, skew, flush, handIn]);
+  }, [running, timed, view.sitting, view.durationMinutes, skew, flush, handIn]);
 
   const change = (questionId: string, patch: Partial<SittingResponse>) => {
     dirty.current.add(questionId);
@@ -163,11 +166,13 @@ export function SittingRunner({ view, serverNow, learnerId }: { view: SittingVie
       <div className="surface mx-auto max-w-xl space-y-4 p-6 text-center">
         <h1 className="font-display text-title font-semibold text-primary">{view.title}</h1>
         <p className="text-[0.9375rem] text-secondary tabular">
+          {timed ? "" : "About "}
           {view.durationMinutes} minutes - {view.totalMarks} marks
         </p>
         <p className="text-caption text-muted">
-          The timer starts when you press Start and keeps running if you close the page. Answers save every few seconds.
-          When time is up the paper is handed in for you.
+          {timed
+            ? "The timer starts when you press Start and keeps running if you close the page. Answers save every few seconds. When time is up the paper is handed in for you."
+            : "There is no timer. Your answers save as you go, so you can stop and come back. Press Hand in when you have finished."}
         </p>
         {view.paperUrl && (
           <a href={view.paperUrl} target="_blank" rel="noreferrer noopener" className="btn-secondary pressable inline-flex">
@@ -198,7 +203,7 @@ export function SittingRunner({ view, serverNow, learnerId }: { view: SittingVie
   }
 
   const readOnly = !running;
-  const lowTime = running && left <= 300;
+  const lowTime = running && timed && left <= 300;
 
   return (
     <div className="mx-auto max-w-3xl space-y-4">
@@ -207,7 +212,9 @@ export function SittingRunner({ view, serverNow, learnerId }: { view: SittingVie
           <h1 className="truncate text-heading font-semibold text-primary">{view.title}</h1>
           <p className="text-caption text-muted tabular">{view.totalMarks} marks</p>
         </div>
-        {running ? (
+        {running && !timed ? (
+          <Status tone="info">No timer</Status>
+        ) : running ? (
           <div className="flex items-center gap-3">
             <span
               className={cn(

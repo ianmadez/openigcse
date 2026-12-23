@@ -117,6 +117,8 @@ choose what to study: the app does it.
 
 **What you see:**
 - The date, a greeting, and how many lessons are on today and how many are done.
+- **Due work:** homework, and any quiz or test whose day has come. The most urgent is first, and late work stays there
+  until it is handed in.
 - **Your lessons:** one card per period. Each card shows the lesson (one syllabus objective), the minutes, its status
   (Planned, In progress, Done, Skipped) and **Why this**, for example "Lesson 12 of 84, next in the syllabus".
 - **Show the lesson plan** on each card opens a five-step plan: **Warm up** (remember last lesson), **Learn it** (a
@@ -171,7 +173,8 @@ ends.
 
 ## 3.4 Assessments
 
-**What it's for:** papers and quizzes the parent has set.
+**What it's for:** homework, quizzes and papers the parent has set. Homework has no timer: start it, stop, come back, and
+press **Hand in** when it is finished. The steps below are for a timed paper.
 
 1. Open **Assessments** and choose the paper. ("Waiting for marks" means it is handed in and not marked yet.)
 2. Press **Start**. The clock begins.
@@ -286,7 +289,9 @@ Do this first, on your own phone or laptop. Allow about half an hour. Everything
 
 The front page. At the top, **Getting set up** lists the few things only a parent decides (term dates, subjects, the
 school week, the study device, and optionally questions and trivia), ticks what is done and links to the rest. If the
-week has no timetable yet, **Build it for me** lays one out in one press. Below that, **Where each course is** shows
+week has no timetable yet, **Build it for me** lays one out in one press. Below that, **Homework** lists
+the subjects on today's timetable: what is set and when it is due, what is late, what to mark, and a **Set homework**
+button for any subject with none. It works in the morning or when the lessons are done. **Where each course is** shows
 each subject's lesson number and whether it is on track for the exam, then new requests and work to check.
 
 ## 4.2 Live
@@ -339,21 +344,36 @@ message says why.
 
 ## 4.5 Assessments
 
-**What it's for:** setting quizzes, tests and past papers.
+**What it's for:** setting homework, quizzes, tests and past papers.
 
-1. **Assessments** > create one, or open an existing draft.
-2. Fill in **Title**, **Kind** (weekly quiz, topic test, mid-term, final, past paper), **Subject**, **Date** and
-   **Minutes**. **Grade thresholds** are optional: type Cambridge's published percentages for a grade estimate.
-3. Add questions: search the bank under **Add from the bank** and press **Add**, or **Auto-pick 10 weakest** to choose
-   the learner's weakest objectives.
-4. Press **Save**. Scheduling always uses what is saved.
-5. Press **Schedule**. The paper goes onto that day's plan. Tick **Make the date an exam day** to replace that day's
-   normal timetable.
-6. **Delete** removes a paper that hasn't been sat.
+**Set some work (the quick way):**
+1. Press the **subject**. Everything else fills itself in from the lessons already taught.
+2. Choose **Homework**, **Weekly quiz** or **Monthly**.
+
+| | Covers | Marks | Wanted |
+| --- | --- | --- | --- |
+| Homework | The latest one or two lessons | 10, about 20 minutes, no timer | The next study day, so Monday if set on a Friday |
+| Longer homework | The latest three or four lessons | 20, about 40 minutes, no timer | Monday |
+| Weekly quiz | This week's lessons, plus two older weak ones | 20 in 30 minutes | Friday |
+| Monthly | The last four weeks, plus four older weak ones | 40 in 60 minutes, half of it exam level | The last Friday of the month |
+
+3. For homework, press another day if you like: tomorrow, the day after, Monday or next week. Any date from today on
+   works. The title and minutes can be changed too.
+4. **Questions** shows how many marks are ready. Questions already in your bank, and not used before, go on by
+   themselves. If some are missing, press **Copy the prompt**, send it to Claude or ChatGPT, and paste the whole reply
+   back. The prompt already says which lessons, how many questions, how many marks and how hard.
+5. The new questions appear with their answers. Skim them: a wrong answer key is worse than none.
+6. Press **Set it**. Homework goes to **Due work** on the learner's Today page; a quiz goes onto its day.
+
+**Build one by hand** is for topic tests, exams and past papers: fill in the details, add questions with **Add** or
+**Auto-pick 10 weakest** (it only picks from lessons already taught), press **Save**, then **Schedule**. Tick **Make the
+date an exam day** to replace that day's normal timetable. A date that has passed is refused.
+
+**Delete** removes a paper that hasn't been sat.
 
 > **How do I...?**
 >
-> - **Set a weekly quiz on what he has covered.** **Assessments** > new > **Kind**: weekly quiz > **Auto-pick 10 weakest** > **Save** > **Schedule** for Friday. It picks from objectives he has studied and is weakest on.
+> - **Set homework or a weekly quiz.** **Assessments** > the subject > **Homework**, **Weekly quiz** or **Monthly** > **Set it**. What it covers, the title, the date and the bank questions are already filled in (4.5).
 > - **An exam on a date instead of normal lessons.** **Assessments** > the paper > **Schedule** > tick **Make the date an exam day**. That day's timetable is replaced by the paper (4.5).
 
 ## 4.6 Timetable
@@ -435,7 +455,8 @@ The household's question bank. Each question is tagged to a syllabus objective, 
 that lesson's quick check on Today. Lessons work without any questions, so this is optional.
 
 **Adding questions in bulk (the quick way):**
-1. Use the filters to narrow to a subject or one topic. The import follows whatever you have filtered to.
+1. Choose a subject. The prompt covers the last three lessons taught and the next three. Filter to a topic to cover that
+   topic instead.
 2. Open **Add questions in bulk**, choose how many per objective and what kind, and press **Copy prompt**. The prompt
    lists the real syllabus objectives with their codes.
 3. Paste it into Claude or ChatGPT and send. Skim the answers it writes.
@@ -452,7 +473,7 @@ row without a prompt is skipped. You can still write a single question with **Ne
 >
 > - **Turn a batch of new questions into a quiz.** **Questions** > **Add questions in bulk** > ... > tick **Also turn them into a draft quiz** before **Import**. The quiz waits in **Assessments**, ready to schedule.
 > - **Add one question by hand.** **Questions** > **New question**.
-> - **Set a weekly quiz on what he has covered.** **Assessments** > new > **Kind**: weekly quiz > **Auto-pick 10 weakest** > **Save** > **Schedule** for Friday. It picks from objectives he has studied and is weakest on.
+> - **Set homework or a weekly quiz.** **Assessments** > the subject > **Homework**, **Weekly quiz** or **Monthly** > **Set it**. What it covers, the title, the date and the bank questions are already filled in (4.5).
 
 ## 4.9 Progress
 
@@ -554,12 +575,13 @@ Who does what, and when, on an ordinary day.
 | A break | **Ask** > break > Send, then wait for the answer | Tap **10 min** (or 5, 15, Not now) |
 | A quiz | **Assessments** > Start > answer > Hand in | Schedule it the day before (4.5) |
 | After school | Clear **Review** | **Marking desk**: mark anything handed in |
-| End of day | | **Live** > **End the school day** |
+| End of day | Do the **Due work** on Today | **Overview** > **Homework**: set it for each subject taught, then **Live** > **End the school day** |
 
 # Chapter 6: A normal week and term
 
-- **Weekly:** set a quiz for Friday from **Auto-pick 10 weakest**. Mark it within a day or two so the review schedule
+- **Weekly:** set a **Weekly quiz** for Friday in the subjects taught that week (4.5). Mark it within a day or two so the review schedule
   stays accurate. Glance at **Progress**.
+- **Monthly:** set a **Monthly** assessment; it lands on the last Friday.
 - **When a day is different:** add a calendar exception (4.6). Don't redraw the week.
 - **Each term:** check the term's dates in the **Term planner**, and the **Where each course is** panel on the
   Overview. If a subject says **Behind**, give it more weekly minutes and press **Rebuild the week for me**.
@@ -632,6 +654,7 @@ A red **"Not saved. …"** line with **Try again** means that change was **not**
 | What you see | What to do |
 | --- | --- |
 | The learner can't find a paper | It's still a draft. Parent: open it, **Save**, then **Schedule** |
+| "That date has passed" | Choose today or a later date |
 | "Pick a date and save before scheduling" | Fill in **Date**, press **Save**, then **Schedule** |
 | "Add at least one question and save before scheduling" | Add a question, **Save**, then **Schedule** |
 | A paper says "Waiting for marks" | Parent: mark it on the **Marking desk** |
@@ -754,7 +777,7 @@ Short answers to "how do I...?" for the small jobs that are easy to forget. Each
 
 ## 9.4 Questions, quizzes and marking
 
-**Set a weekly quiz on what he has covered.** **Assessments** > new > **Kind**: weekly quiz > **Auto-pick 10 weakest** > **Save** > **Schedule** for Friday. It picks from objectives he has studied and is weakest on.
+**Set homework or a weekly quiz.** **Assessments** > the subject > **Homework**, **Weekly quiz** or **Monthly** > **Set it**. What it covers, the title, the date and the bank questions are already filled in (4.5).
 
 **Turn a batch of new questions into a quiz.** **Questions** > **Add questions in bulk** > ... > tick **Also turn them into a draft quiz** before **Import**. The quiz waits in **Assessments**, ready to schedule.
 

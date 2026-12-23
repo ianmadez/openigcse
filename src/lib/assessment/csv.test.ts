@@ -77,3 +77,25 @@ test("dates read and write as DD/MM/YYYY", () => {
 test("codes sort the way people read them", () => {
   assert.deepEqual(["10.2", "1.10", "1.2", "2.1"].sort(naturalCompare), ["1.2", "1.10", "2.1", "10.2"]);
 });
+
+test("a whole pasted reply works: chat before and after, and a code fence inside an answer", () => {
+  const reply = [
+    'Here are your "questions", as asked:',
+    "",
+    "```csv",
+    "subject,objective,prompt,kind,model_answer,mark_scheme,marks",
+    '0455,X1,"Write a loop, please",Short answer,"Use this:',
+    "```",
+    "FOR i = 1 TO 3",
+    "```",
+    'done",loop; range,2',
+    "0455,NOPE,Bad row,Short answer,x,x,1",
+    "```",
+    "Every answer was checked, twice, by hand, for you, and it is all correct, promise.",
+  ].join("\n");
+  const result = questionsFromCsv(reply, [{ id: "00000000-0000-4000-8000-000000000001", code: "X1", subjectCode: "0455", title: "X" }]);
+  assert.equal(result.questions.length, 1);
+  assert.match(result.questions[0]!.input.modelAnswer, /FOR i = 1 TO 3/);
+  assert.equal(result.errors.length, 1);
+  assert.equal(result.skipped, 0);
+});

@@ -2,10 +2,13 @@ import Link from "next/link";
 
 import { EmptyState, PageHeading, Status } from "@/components/ui/primitives";
 import { KIND_NAME, type SittingState } from "@/lib/assessment/builder";
+import { dueLabel, isOpen } from "@/lib/assessment/due";
 import { getAuthContext } from "@/lib/auth/session";
 import { listAssessments } from "@/lib/data/assessment-builder";
+import { todayIso } from "@/lib/data/dates";
 import { getSetupState } from "@/lib/data/session";
 import { getTerms } from "@/lib/data/terms";
+import { daysBetween } from "@/lib/planning/paper";
 import { ScrollList } from "@/components/ui/ScrollList";
 
 export const dynamic = "force-dynamic";
@@ -24,8 +27,8 @@ const dateFormat = new Intl.DateTimeFormat("en-GB", { weekday: "short", day: "nu
 export default async function LearnerAssessmentsPage() {
   const [state, context] = await Promise.all([getSetupState(), getAuthContext()]);
   const heading = (
-    <PageHeading eyebrow="Assessments" title="Quizzes and tests">
-      Papers your parent has set. The timer only starts when you press Start.
+    <PageHeading eyebrow="Assessments" title="Homework, quizzes and tests">
+      Work your parent has set. Homework has no timer; on a quiz or test it starts when you press Start.
     </PageHeading>
   );
 
@@ -38,7 +41,11 @@ export default async function LearnerAssessmentsPage() {
     (assessment) => assessment.status !== "Draft" && (!assessment.studentId || assessment.studentId === learnerId),
   );
 
-  const open = assessments.filter((assessment) => assessment.state === "scheduled" || assessment.state === "in_progress");
+  const today = todayIso(new Date(), state.timezone);
+  // Soonest first, so the top row is always the one to do next.
+  const open = assessments
+    .filter(isOpen)
+    .sort((left, right) => (left.scheduledDate ?? "9999").localeCompare(right.scheduledDate ?? "9999"));
   const done = assessments.filter((assessment) => assessment.state === "handed_in" || assessment.state === "marked");
 
   return (
@@ -73,7 +80,9 @@ export default async function LearnerAssessmentsPage() {
                         <Status tone={LEARNER_LABEL[assessment.state].tone}>
                           {assessment.state === "marked" && assessment.studentScore !== null
                             ? `Marked - ${assessment.studentScore}%`
-                            : LEARNER_LABEL[assessment.state].label}
+                            : assessment.scheduledDate && isOpen(assessment) && (assessment.category === "Homework" || assessment.scheduledDate < today)
+                              ? dueLabel(daysBetween(today, assessment.scheduledDate))
+                              : LEARNER_LABEL[assessment.state].label}
                         </Status>
                       </Link>
                     </li>

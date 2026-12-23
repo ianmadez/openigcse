@@ -6,8 +6,62 @@
  */
 
 import { QUESTION_CSV_HEADERS } from "@/lib/assessment/csv";
+import type { PaperAsk, PaperFocus } from "@/lib/planning/paper";
 
 export type PromptObjective = { subjectCode: string; code: string; text: string };
+
+const RULES = [
+  "- Multiple choice: fill option_a to option_d, put the correct letter (A, B, C or D) in correct, and make the wrong options plausible mistakes.",
+  "- Short answer and calculation: fill model_answer with the full answer (working and units for calculations) and mark_scheme with one marking point per mark, separated by semicolons.",
+  "- Structured: put the parts in the parts column like: a) Name the organ [1] || b) Explain its role [3]. Give each part's marks in square brackets, make them add up to marks, and fill model_answer and mark_scheme.",
+  "- marks: a whole number. tier: Core, Extended or Both. difficulty: Intro, Standard or Exam level.",
+  "- Maths: write expressions in LaTeX between $ signs, like $x^2 + 3x$.",
+];
+const CSV_RULE = "Wrap any value that contains a comma, a quote or a line break in double quotes, and double any quote inside it.";
+
+/**
+ * The prompt for one paper. The app has already decided what to cover, how many questions and how
+ * hard, from the learner's own progress; the assistant only writes the questions on the list.
+ */
+export function paperPrompt(input: {
+  subjectCode: string;
+  subjectName: string;
+  paperLabel: string;
+  stage: string | null;
+  focus: PaperFocus[];
+  asks: PaperAsk[];
+  /** Questions the learner already has on these objectives, so none comes back reworded. */
+  avoid: string[];
+}) {
+  const marks = input.asks.reduce((sum, ask) => sum + ask.marks, 0);
+  const asked = new Set(input.asks.map((ask) => ask.objectiveCode));
+
+  return [
+    `You are an experienced Cambridge IGCSE ${input.subjectName} (${input.subjectCode}) teacher writing a ${input.paperLabel} for a home-educated learner${input.stage ? ` (${input.stage})` : ""}.`,
+    "",
+    `Write exactly these ${input.asks.length} questions, ${marks} marks in total, in this order:`,
+    ...input.asks.map((ask, index) => `${index + 1}. ${ask.objectiveCode}: ${ask.kind}, ${ask.marks} ${ask.marks === 1 ? "mark" : "marks"}, ${ask.difficulty}`),
+    "",
+    "What those objectives say:",
+    ...input.focus.filter((entry) => asked.has(entry.code)).map((entry) => `- ${entry.code}: ${entry.text}`),
+    "",
+    "Rules:",
+    "- Test only what the objective says. Do not use ideas from later in the syllabus.",
+    "- Standard means the learner must use the idea, not repeat a definition.",
+    "- Exam level means a real Cambridge question: a situation the learner has not seen, data or a scenario to use, and reasoning in more than one step.",
+    ...RULES,
+    "- Copy the objective codes exactly as given. Leave objective_text empty.",
+    "- Work every answer out twice. The parent marks from your answer key.",
+    ...(input.avoid.length
+      ? ["", "The learner already has these questions, so do not repeat or reword them:", ...input.avoid.map((prompt) => `- ${prompt}`)]
+      : []),
+    "",
+    "Output only a CSV file, in one code block, with exactly this header row:",
+    QUESTION_CSV_HEADERS.join(","),
+    CSV_RULE,
+    `The subject column is ${input.subjectCode} on every row.`,
+  ].join("\n");
+}
 
 export function questionPrompt(input: {
   subjectName: string | null;
@@ -34,17 +88,13 @@ export function questionPrompt(input: {
     "",
     "Rules:",
     "- Test only what the objective says, in the style of Cambridge IGCSE exam questions, and use its command word (State, Describe, Explain, Calculate...).",
-    "- Multiple choice: fill option_a to option_d, put the correct letter (A, B, C or D) in correct, and make the wrong options plausible.",
-    "- Short answer and calculation: fill model_answer with the full answer (working and units for calculations) and mark_scheme with one marking point per mark, separated by semicolons.",
-    "- Structured: put the parts in the parts column like: a) Name the organ [1] || b) Explain its role [3]. Give each part's marks in square brackets and fill mark_scheme.",
-    "- marks: a whole number. tier: Core, Extended or Both. difficulty: Intro, Standard or Exam level.",
-    "- Maths: write expressions in LaTeX between $ signs, like $x^2 + 3x$.",
+    ...RULES,
     "- Copy the subject and objective codes exactly as given. Leave objective_text as given or empty.",
     "- If you are not sure a fact is right, leave that question out rather than guess.",
     "",
     "Output only a CSV file, in one code block, with exactly this header row:",
     QUESTION_CSV_HEADERS.join(","),
-    "Wrap any value that contains a comma, a quote or a line break in double quotes, and double any quote inside it.",
+    CSV_RULE,
     "",
     "Objectives (subject,objective,objective_text):",
     ...lines,

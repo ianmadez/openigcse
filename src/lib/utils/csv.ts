@@ -69,14 +69,40 @@ export function headerKey(value: string) {
     .replace(/^_|_$/g, "");
 }
 
-/** Rows as records keyed by normalised header, each with its line number for error messages. */
-export function csvRecords(text: string): Array<{ line: number; values: Record<string, string> }> {
-  const rows = parseCsv(text);
+/**
+ * An assistant's reply rarely is only the file: there is a sentence before it and often one after.
+ * Keeps what runs from the header line to the end of its code block. A fence inside a quoted value
+ * (a program in an answer) is part of the file, so only one outside quotes ends it.
+ */
+function fromHeader(text: string, required: string[]) {
+  const lines = text.split(/\r?\n/);
+  const start = lines.findIndex((line) => {
+    const keys = line.split(",").map(headerKey);
+    return required.every((key) => keys.includes(key));
+  });
+  if (start < 0) return { text, skipped: 0 };
+
+  let quoted = false;
+  let end = start;
+  for (; end < lines.length; end += 1) {
+    if (!quoted && /^\s*```/.test(lines[end]!)) break;
+    if ((lines[end]!.split('"').length - 1) % 2 === 1) quoted = !quoted;
+  }
+  return { text: lines.slice(start, end).join("\n"), skipped: start };
+}
+
+/**
+ * Rows as records keyed by normalised header, each with its line number for error messages. With
+ * `required` headers, anything around the file (chat, a code fence) is ignored.
+ */
+export function csvRecords(text: string, required: string[] = []): Array<{ line: number; values: Record<string, string> }> {
+  const file = required.length ? fromHeader(text, required) : { text, skipped: 0 };
+  const rows = parseCsv(file.text);
   const [header, ...body] = rows;
   if (!header) return [];
   const keys = header.map(headerKey);
   return body.map((cells, index) => ({
-    line: index + 2,
+    line: file.skipped + index + 2,
     values: Object.fromEntries(keys.map((key, position) => [key, (cells[position] ?? "").trim()])),
   }));
 }

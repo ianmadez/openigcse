@@ -1,4 +1,4 @@
-import { sittingState, type SittingState } from "@/lib/assessment/builder";
+import { isTimed, sittingState, type SittingState } from "@/lib/assessment/builder";
 import type { GradeThreshold } from "@/lib/assessment/scoring";
 import { describeObjectives, type ObjectiveLabel } from "@/lib/data/objectives";
 import { unique } from "@/lib/data/query";
@@ -119,7 +119,7 @@ function summarise(
     title: row.title,
     category: row.assessment_category,
     status,
-    state: sittingState({ status, durationMinutes: row.duration_minutes + (sitting?.extraMinutes ?? 0), sitting }, now),
+    state: sittingState({ status, timed: isTimed(row.assessment_category), durationMinutes: row.duration_minutes + (sitting?.extraMinutes ?? 0), sitting }, now),
     subjectCode: subject?.subjectCode ?? null,
     subjectName: subject?.subjectName ?? null,
     scheduledDate: row.scheduled_date,

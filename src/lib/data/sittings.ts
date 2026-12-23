@@ -1,4 +1,4 @@
-import { sittingState, type SittingState } from "@/lib/assessment/builder";
+import { isTimed, sittingState, type SittingState } from "@/lib/assessment/builder";
 import { toSittingQuestion, type SittingQuestion } from "@/lib/assessment/sitting";
 import { signedUrls } from "@/lib/data/files";
 import { createServerClientInstance } from "@/lib/supabase/server";
@@ -56,7 +56,7 @@ export async function getSittingView(assessmentId: string, learnerId: string, no
   const sitting = sittingRow ? { id: sittingRow.id, startedAt: sittingRow.started_at, submittedAt: sittingRow.submitted_at } : null;
   // Approved "more time" requests (Step 5.1) lengthen this sitting only.
   const durationMinutes = assessment.duration_minutes + Number(sittingRow?.extra_minutes ?? 0);
-  const state = sittingState({ status: assessment.status ?? "Scheduled", durationMinutes, sitting }, now);
+  const state = sittingState({ status: assessment.status ?? "Scheduled", timed: isTimed(assessment.assessment_category), durationMinutes, sitting }, now);
 
   const base = {
     assessmentId: assessment.id,

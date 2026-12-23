@@ -270,6 +270,34 @@ async function run() {
     .select("id");
   check("learner cannot reopen a handed-in sitting", (reopened ?? []).length === 0);
 
+  // ---- homework has no clock: long past its minutes it is still open, while a quiz is closed
+  for (const [category, open] of [["Homework", true], ["WeeklyQuiz", false]] as const) {
+    const { data: set } = await a.guardian.client
+      .from("term_assessments")
+      .insert({ academic_term_id: a.termId, student_id: a.learner.profileId, title: `${TAG} ${category} clock`, assessment_category: category, total_marks: 1, duration_minutes: 10, status: "Scheduled" })
+      .select("id")
+      .single();
+    if (!set) {
+      check(`${category} can be set`, false);
+      continue;
+    }
+    await a.guardian.client.from("assessment_items").insert({ assessment_id: set.id, question_template_id: mcq.id, sequence: 1, marks_available: 1 });
+    await learner.from("assessment_sittings").insert({ household_id: a.id, student_id: a.learner.profileId, assessment_id: set.id });
+    // The database owns the start time, so the time runs out by moving the length instead: it ended two days ago.
+    const { data: ended } = await admin.from("term_assessments").update({ duration_minutes: -2880 }).eq("id", set.id).select("id");
+    const { error: lateAnswer } = await learner
+      .from("assessment_responses")
+      .insert({ household_id: a.id, student_id: a.learner.profileId, assessment_id: set.id, question_template_id: mcq.id, selected_option: "A" });
+    check(`two days past its time, a ${category} ${open ? "still takes" : "refuses"} answers`, ended?.length === 1 && Boolean(lateAnswer) !== open, lateAnswer?.message ?? "accepted");
+    if (!open) continue;
+    const marks = { p_assessment_id: set.id, p_student_id: a.learner.profileId, p_marks: [{ questionId: mcq.id, awarded: 1 }] };
+    const { error: early } = await a.guardian.client.rpc("save_assessment_marks", marks);
+    check("homework cannot be marked before it is handed in", Boolean(early), early?.message ?? "accepted");
+    await learner.from("assessment_sittings").update({ submitted_at: new Date().toISOString() }).eq("assessment_id", set.id);
+    const { error: marked } = await a.guardian.client.rpc("save_assessment_marks", marks);
+    check("handed-in homework can be marked", !marked, marked?.message);
+  }
+
   // ---- evidence: a learner cannot approve their own work
   const { data: evidence, error: evidenceError } = await learner
     .from("evidence_portfolio")
