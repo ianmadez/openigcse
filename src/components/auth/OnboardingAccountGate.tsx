@@ -1,5 +1,6 @@
 "use client";
 
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { LogIn, UserPlus } from "lucide-react";
 import { useActionState, useState } from "react";
 
@@ -102,7 +103,7 @@ export function OnboardingAccountGate() {
             state?.error ? "text-danger-text" : state?.message ? "text-success-text" : "invisible",
           )}
         >
-          {state?.error ?? state?.message ?? "placeholder"}
+          {state?.error ? <ErrorLine message={state.error} /> : (state?.message ?? "placeholder")}
         </p>
       </form>
     </div>

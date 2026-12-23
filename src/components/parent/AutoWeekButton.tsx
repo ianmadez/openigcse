@@ -1,5 +1,6 @@
 "use client";
 
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { Wand2 } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useState, useTransition } from "react";
@@ -30,7 +31,7 @@ export function AutoWeekButton() {
       >
         Build it for me
       </ActionButton>
-      {error && <p className="text-caption text-danger-text">{error}</p>}
+      {error && <p className="text-caption text-danger-text"><ErrorLine message={error} /></p>}
     </div>
   );
 }

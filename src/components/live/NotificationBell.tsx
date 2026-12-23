@@ -1,5 +1,6 @@
 "use client";
 
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { Bell, BellOff, BellRing, Loader2 } from "lucide-react";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -83,7 +84,7 @@ export function NotificationBell({ profileId }: { profileId: string }) {
           </div>
           {error && (
             <p role="alert" className="mb-2 text-caption text-danger-text">
-              {error}
+              <ErrorLine message={error} />
             </p>
           )}
           {items.length === 0 ? (
@@ -214,7 +215,7 @@ function PushToggle() {
       </button>
       {error && (
         <span role="alert" className="text-caption text-danger-text">
-          {error}
+          <ErrorLine message={error} />
         </span>
       )}
     </span>

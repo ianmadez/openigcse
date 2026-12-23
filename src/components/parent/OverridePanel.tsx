@@ -1,5 +1,6 @@
 "use client";
 
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { DateField } from "@/components/ui/DateField";
 import { Select } from "@/components/ui/Select";
 import { Plus, Trash2 } from "lucide-react";
@@ -113,7 +114,7 @@ export function OverridePanel({ overrides, today }: { overrides: Override[]; tod
           aria-live="polite"
           className={state?.error ? "text-caption text-danger-text" : "invisible text-caption"}
         >
-          {state?.error ?? "placeholder"}
+          {state?.error ? <ErrorLine message={state.error} /> : "placeholder"}
         </p>
       </form>
 

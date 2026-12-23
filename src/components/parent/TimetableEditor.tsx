@@ -1,5 +1,6 @@
 "use client";
 
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { Select } from "@/components/ui/Select";
 import { CalendarPlus, Copy, Loader2, Pencil, Plus, Trash2, Wand2 } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState, useTransition } from "react";
@@ -668,7 +669,7 @@ export function TimetableEditor({
                     </div>
                     {phoneEdit.error && (
                       <p role="alert" className="text-caption text-danger-text">
-                        {phoneEdit.error}
+                        <ErrorLine message={phoneEdit.error} />
                       </p>
                     )}
                     <div className="flex flex-wrap gap-2">

@@ -1,5 +1,6 @@
 "use client";
 
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { Eye, EyeOff, Pin, PinOff } from "lucide-react";
 import { useState } from "react";
 
@@ -50,7 +51,7 @@ export function PassageStatusControls({ id, sha256, status }: { id: string; sha2
       </div>
       {error && (
         <p role="alert" className="text-caption text-danger-text">
-          Not saved: {error}
+          <ErrorLine prefix="Not saved: " message={error} />
         </p>
       )}
     </div>

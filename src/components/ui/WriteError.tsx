@@ -1,5 +1,6 @@
 "use client";
 
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { RotateCcw } from "lucide-react";
 
 import { cn } from "@/lib/utils/cn";
@@ -27,7 +28,7 @@ export function WriteError({
 
   return (
     <p role="alert" className={cn("flex flex-wrap items-center gap-x-2 gap-y-1 text-caption font-medium text-danger-text", className)}>
-      <span>Not saved. {error}</span>
+      <span><ErrorLine prefix="Not saved. " message={error} /></span>
       <button
         type={onRetry ? "button" : "submit"}
         onClick={onRetry}

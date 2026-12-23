@@ -1,3 +1,4 @@
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { AlarmClock, NotebookPen } from "lucide-react";
 import Link from "next/link";
 
@@ -78,7 +79,7 @@ export default async function ReviewPage({ searchParams }: { searchParams: Promi
           {pendingError && (
             <div className="mb-3">
               <Callout tone="warning" title="The review schedule did not update">
-                {pendingError} The answers are still saved; the schedule catches up on the next review.
+                <ErrorLine message={pendingError} /> The answers are still saved; the schedule catches up on the next review.
               </Callout>
             </div>
           )}

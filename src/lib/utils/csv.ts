@@ -95,7 +95,7 @@ function fromHeader(text: string, required: string[]) {
  * Rows as records keyed by normalised header, each with its line number for error messages. With
  * `required` headers, anything around the file (chat, a code fence) is ignored.
  */
-export function csvRecords(text: string, required: string[] = []): Array<{ line: number; values: Record<string, string> }> {
+export function csvRecords(text: string, required: string[] = []): Array<{ line: number; values: Record<string, string>; cells: string[] }> {
   const file = required.length ? fromHeader(text, required) : { text, skipped: 0 };
   const rows = parseCsv(file.text);
   const [header, ...body] = rows;
@@ -103,6 +103,7 @@ export function csvRecords(text: string, required: string[] = []): Array<{ line:
   const keys = header.map(headerKey);
   return body.map((cells, index) => ({
     line: file.skipped + index + 2,
+    cells: cells.map((cell) => cell.trim()),
     values: Object.fromEntries(keys.map((key, position) => [key, (cells[position] ?? "").trim()])),
   }));
 }

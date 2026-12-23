@@ -1,5 +1,6 @@
 "use client";
 
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { Trash2 } from "lucide-react";
 import { useState } from "react";
 
@@ -29,7 +30,7 @@ export function RemoveBookButton({ bookId, title }: { bookId: string; title: str
       </button>
       {error && (
         <p role="alert" className="text-caption text-danger-text">
-          {error}
+          <ErrorLine message={error} />
         </p>
       )}
     </div>

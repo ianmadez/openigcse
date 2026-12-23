@@ -1,5 +1,6 @@
 "use client";
 
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { MathText } from "@/components/ui/MathText";
 import { ArrowRight } from "lucide-react";
 import { useState } from "react";
@@ -101,7 +102,7 @@ export function LessonCheckpoints({ checkpoints, kind }: { checkpoints: Checkpoi
           </ActionButton>
           {result && !result.ok && (
             <p role="alert" className="mt-2 text-caption text-danger-text">
-              Not checked: {result.error}
+              <ErrorLine prefix="Not checked: " message={result.error} />
             </p>
           )}
         </>

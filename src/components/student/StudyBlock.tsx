@@ -1,5 +1,6 @@
 "use client";
 
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { MathText } from "@/components/ui/MathText";
 import { ArrowDown, ArrowUp, Check, CircleDot, Clock, Play } from "lucide-react";
 import Link from "next/link";
@@ -270,7 +271,7 @@ export function StudyBlock({ tasks, checkpoints, resources }: StudyBlockProps) {
                   </ActionButton>
                   {result && !result.ok && (
                     <p role="alert" className="mt-2 text-caption text-danger-text">
-                      Not checked: {result.error}
+                      <ErrorLine prefix="Not checked: " message={result.error} />
                     </p>
                   )}
                 </>

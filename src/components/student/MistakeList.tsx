@@ -1,5 +1,6 @@
 "use client";
 
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { MathText } from "@/components/ui/MathText";
 import { Check, Send, Tag } from "lucide-react";
 import { useState, useTransition } from "react";
@@ -166,7 +167,7 @@ function MistakeItem({ mistake }: { mistake: Mistake }) {
         aria-live="polite"
         className={message ? cn("mt-2 text-caption", message.tone === "error" ? "text-danger-text" : "text-secondary") : "sr-only"}
       >
-        {message?.text ?? ""}
+        {message?.tone === "error" ? <ErrorLine message={message.text} /> : (message?.text ?? "")}
       </p>
     </li>
   );

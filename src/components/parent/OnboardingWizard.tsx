@@ -1,5 +1,6 @@
 "use client";
 
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { TermDates, type TermDatesValue } from "@/components/parent/TermDates";
 import { addDaysIso, mondayOnOrAfter, suggestTerms, termEndFrom, termWeeks } from "@/lib/planning/autoWeek";
 import { Select } from "@/components/ui/Select";
@@ -414,7 +415,7 @@ export function OnboardingWizard({ coreSubjects, electives, bypass }: Onboarding
           role="alert"
           className="rounded-panel border border-danger/40 bg-danger-soft px-3 py-2 text-caption text-danger-text"
         >
-          {state.error}
+          <ErrorLine message={state.error} />
         </p>
       )}
 

@@ -1,3 +1,4 @@
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { WriteError } from "@/components/ui/WriteError";
 import { cn } from "@/lib/utils/cn";
 
@@ -23,7 +24,7 @@ export function FormMessage({
   if (result && !result.ok) {
     return (
       <p role="alert" className={cn("text-caption font-medium text-danger-text", className)}>
-        {result.error}
+        <ErrorLine message={result.error} />
       </p>
     );
   }

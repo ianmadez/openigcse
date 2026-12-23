@@ -1,5 +1,6 @@
 "use client";
 
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { MathText } from "@/components/ui/MathText";
 import { CheckCircle2 } from "lucide-react";
 import Link from "next/link";
@@ -152,7 +153,7 @@ function DueCard({ item, nowIso }: { item: DueReviewRow; nowIso: string }) {
 
           {result && !result.ok && (
             <p role="alert" className="mt-2 text-caption text-danger-text">
-              Not checked: {result.error}
+              <ErrorLine prefix="Not checked: " message={result.error} />
             </p>
           )}
         </>

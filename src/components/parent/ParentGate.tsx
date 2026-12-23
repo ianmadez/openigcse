@@ -1,5 +1,6 @@
 "use client";
 
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { KeyRound } from "lucide-react";
 import Link from "next/link";
 import { useActionState } from "react";
@@ -60,7 +61,7 @@ export function ParentGate({ hint, needsSetup }: { hint: string | null; needsSet
             aria-live="polite"
             className={state?.error ? "mt-2 text-caption text-danger-text" : "mt-2 invisible text-caption"}
           >
-            {state?.error ?? "placeholder"}
+            {state?.error ? <ErrorLine message={state.error} locked /> : "placeholder"}
           </p>
         </form>
 

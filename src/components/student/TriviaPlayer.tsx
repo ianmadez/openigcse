@@ -1,5 +1,6 @@
 "use client";
 
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { MathText } from "@/components/ui/MathText";
 import { Check, Clapperboard, Play } from "lucide-react";
 import { useState } from "react";
@@ -146,7 +147,7 @@ export function TriviaPlayer({ module }: { module: TriviaModule }) {
 
                   {result && !result.ok && (
                     <p role="alert" className="mt-2 text-caption text-danger-text">
-                      Not checked: {result.error}
+                      <ErrorLine prefix="Not checked: " message={result.error} />
                     </p>
                   )}
 

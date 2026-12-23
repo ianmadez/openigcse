@@ -1,3 +1,4 @@
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { notFound } from "next/navigation";
 
 import { SittingRunner } from "@/components/student/SittingRunner";
@@ -17,7 +18,7 @@ export default async function SittingPage({ params }: { params: Promise<{ id: st
     return (
       <div className="mx-auto max-w-xl">
         <Callout tone="warning" title="Open this on the learner's device">
-          {learner.error}
+          <ErrorLine message={learner.error} />
         </Callout>
       </div>
     );

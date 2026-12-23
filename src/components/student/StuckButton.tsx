@@ -1,5 +1,6 @@
 "use client";
 
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { LifeBuoy } from "lucide-react";
 import { useState } from "react";
 
@@ -54,7 +55,7 @@ export function StuckButton({ objectiveCode, objectiveText, itemId }: { objectiv
     </ActionButton>
     {error && (
       <p role="alert" className="text-caption text-danger-text">
-        {error}
+        <ErrorLine message={error} />
       </p>
     )}
     </>

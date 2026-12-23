@@ -8,6 +8,7 @@ import { saveProblemReportAction } from "@/app/report-actions";
 import { Select } from "@/components/ui/Select";
 import { WriteError } from "@/components/ui/WriteError";
 import { Callout, Panel } from "@/components/ui/primitives";
+import { forgetError, readKeptError, reportFrom } from "@/lib/utils/errors";
 
 const ENDPOINT = "https://formspree.io/f/mjyreoko";
 const DRAFT_KEY = "openigcse:report-draft";
@@ -38,6 +39,7 @@ function readDraft(): Draft {
 export function ReportProblemForm({ variant, from }: { variant: "student" | "parent"; from?: string }) {
   const [draft, setDraft] = useState<Draft>(EMPTY);
   const [restored, setRestored] = useState(false);
+  const [filled, setFilled] = useState(false);
   const [state, setState] = useState<"idle" | "sending" | "sent">("idle");
   const [error, setError] = useState<string | null>(null);
   // The sent report, kept until the list has it, so a failed save can be tried again as it was.
@@ -48,7 +50,15 @@ export function ReportProblemForm({ variant, from }: { variant: "student" | "par
 
   useEffect(() => {
     const saved = readDraft();
-    if (saved.summary || saved.details) setRestored(true);
+    // Arrived from an error's report link: it is already written, under anything typed before.
+    const kept = new URLSearchParams(window.location.search).has("error") ? readKeptError() : null;
+    if (kept && !saved.details.includes(kept.message)) {
+      const report = reportFrom(kept, MAX);
+      saved.category = CATEGORIES[0];
+      saved.summary = report.summary;
+      saved.details = (saved.details ? `${saved.details}\n\n${report.details}` : report.details).slice(0, MAX);
+      setFilled(true);
+    } else if (saved.summary || saved.details) setRestored(true);
     setDraft(saved);
   }, []);
 
@@ -96,6 +106,8 @@ export function ReportProblemForm({ variant, from }: { variant: "student" | "par
       }
       await addToList({ id: crypto.randomUUID(), category: draft.category, summary: draft.summary, details: draft.details, page: from?.slice(0, 300) ?? null });
       setState("sent");
+      setFilled(false);
+      forgetError();
       setDraft({ ...EMPTY, email: draft.email });
       setRestored(false);
     } catch (err) {
@@ -143,6 +155,11 @@ export function ReportProblemForm({ variant, from }: { variant: "student" | "par
         }}
         className="space-y-4"
       >
+        {filled && (
+          <Callout tone="info" title="The error is copied and filled in below">
+            Add what you were doing if you like, then press Send report.
+          </Callout>
+        )}
         {restored && (
           <p className="text-caption text-muted">
             Your unsent draft was restored.{" "}

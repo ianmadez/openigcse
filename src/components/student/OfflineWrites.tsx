@@ -1,5 +1,6 @@
 "use client";
 
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { CloudOff, RefreshCw } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from "react";
@@ -178,7 +179,7 @@ export function OfflineWritesProvider({ children }: { children: ReactNode }) {
             <ScrollList as="div" rows={4} label="Changes that were not saved">
               {refused.map((line, index) => (
                 <p key={index} className="text-danger-text">
-                  Not saved when the connection came back. {line}
+                  <ErrorLine prefix="Not saved when the connection came back. " message={line} />
                 </p>
               ))}
             </ScrollList>

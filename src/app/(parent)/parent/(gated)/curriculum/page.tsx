@@ -1,3 +1,4 @@
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import Link from "next/link";
 
 import { NeedsSignIn } from "@/components/auth/NeedsSignIn";
@@ -44,7 +45,7 @@ export default async function CurriculumPackagesPage() {
         {carryOver.waiting > 0 && <CarryOverPanel links={carryOver.links} waiting={carryOver.waiting} />}
         {carryOver.error && (
           <Callout tone="warning" title="Progress links could not be read">
-            {carryOver.error}
+            <ErrorLine message={carryOver.error} />
           </Callout>
         )}
         {packages.length === 0 ? (

@@ -1,3 +1,4 @@
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { CalendarClock, Clock, Target } from "lucide-react";
 
 import { NeedsSignIn } from "@/components/auth/NeedsSignIn";
@@ -76,8 +77,7 @@ export default async function ProgressPage() {
       {mastery.error && (
         <div className="mb-4">
           <Callout tone="warning" title="Mastery is not being read">
-            {mastery.error} The rest of this page is still live; the mastery map fills in when the database function
-            exists.
+            <ErrorLine message={mastery.error} /> The rest of this page still works.
           </Callout>
         </div>
       )}

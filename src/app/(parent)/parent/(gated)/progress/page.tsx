@@ -1,3 +1,4 @@
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { NeedsSignIn } from "@/components/auth/NeedsSignIn";
 import { Callout, EmptyState, Meter, PageHeading, Panel, Status } from "@/components/ui/primitives";
 import { getTermAssessments } from "@/lib/data/assessments";
@@ -86,7 +87,7 @@ export default async function ParentProgressPage() {
       {readinessError && (
         <div className="mb-4">
           <Callout tone="warning" title="Progress is not fully readable">
-            {readinessError} Everything else on this page is still live.
+            <ErrorLine message={readinessError} /> Everything else on this page is still live.
           </Callout>
         </div>
       )}

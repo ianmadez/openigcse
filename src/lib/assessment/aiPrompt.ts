@@ -6,6 +6,7 @@
  */
 
 import { QUESTION_CSV_HEADERS } from "@/lib/assessment/csv";
+import { toCsv } from "@/lib/utils/csv";
 import type { PaperAsk, PaperFocus } from "@/lib/planning/paper";
 
 export type PromptObjective = { subjectCode: string; code: string; text: string };
@@ -17,7 +18,29 @@ const RULES = [
   "- marks: a whole number. tier: Core, Extended or Both. difficulty: Intro, Standard or Exam level.",
   "- Maths: write expressions in LaTeX between $ signs, like $x^2 + 3x$.",
 ];
-const CSV_RULE = "Wrap any value that contains a comma, a quote or a line break in double quotes, and double any quote inside it.";
+const COLUMNS = QUESTION_CSV_HEADERS.length;
+
+/** One correct row of each kind, built from the header, so the empty columns are shown and not described. */
+function exampleRow(cells: Partial<Record<(typeof QUESTION_CSV_HEADERS)[number], string>>) {
+  return toCsv([QUESTION_CSV_HEADERS.map((header) => cells[header] ?? "")]).trim();
+}
+const EXAMPLES = [
+  exampleRow({ subject: "0000", objective: "CODE", kind: "MCQ", prompt: "Question text", option_a: "First", option_b: "Second", option_c: "Third", option_d: "Fourth", correct: "B", marks: "1", tier: "Both", difficulty: "Standard" }),
+  exampleRow({ subject: "0000", objective: "CODE", kind: "Short answer", prompt: "Question text", model_answer: "The full answer", mark_scheme: "first point; second point", marks: "2", tier: "Both", difficulty: "Standard" }),
+  exampleRow({ subject: "0000", objective: "CODE", kind: "Structured", prompt: "The situation only", model_answer: "a) Answer. b) Answer.", mark_scheme: "a) point; b) point; b) point", marks: "3", tier: "Both", difficulty: "Exam level", parts: "a) First part [1] || b) Second part [2]" }),
+];
+
+/** Extra empty columns push the marks and difficulty out of place, the commonest fault in a reply. */
+const CSV_RULES = [
+  "Wrap any value that contains a comma, a quote or a line break in double quotes, and double any quote inside it.",
+  `Every row must have exactly ${COLUMNS} columns, the same as the header: ${COLUMNS - 1} separating commas, not counting commas inside quotes. An empty column is still one column, so never add or drop a comma.`,
+  "- Multiple choice: after correct come exactly 2 empty columns (model_answer, mark_scheme), then marks.",
+  "- Short answer, calculation and structured: after prompt come exactly 5 empty columns (option_a to option_d, correct), then model_answer.",
+  "- parts is the last column. It is empty unless the question is structured, and the parts are never repeated in prompt.",
+  "The shape of a correct row of each kind (copy the shape, not the words, and leave these rows out):",
+  ...EXAMPLES,
+  `Before you answer, count the columns of every row. If marks, tier and difficulty are not columns 13, 14 and 15, fix the row.`,
+];
 
 /**
  * The prompt for one paper. The app has already decided what to cover, how many questions and how
@@ -58,7 +81,7 @@ export function paperPrompt(input: {
     "",
     "Output only a CSV file, in one code block, with exactly this header row:",
     QUESTION_CSV_HEADERS.join(","),
-    CSV_RULE,
+    ...CSV_RULES,
     `The subject column is ${input.subjectCode} on every row.`,
   ].join("\n");
 }
@@ -94,7 +117,7 @@ export function questionPrompt(input: {
     "",
     "Output only a CSV file, in one code block, with exactly this header row:",
     QUESTION_CSV_HEADERS.join(","),
-    CSV_RULE,
+    ...CSV_RULES,
     "",
     "Objectives (subject,objective,objective_text):",
     ...lines,
@@ -119,5 +142,6 @@ export function triviaPrompt(input: { title: string; provider: string; durationM
     "Output only a CSV in one code block, with exactly this header row:",
     "at,question,a,b,c,d,correct,explanation",
     "Wrap any value that contains a comma in double quotes.",
+    "Every row must have exactly 8 columns, the same as the header. Leave c or d empty when unused, but keep its comma, and count the columns of every row before you answer.",
   ].join("\n");
 }

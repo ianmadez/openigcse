@@ -1,5 +1,6 @@
 "use client";
 
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { Clapperboard, ClipboardCopy, FileSpreadsheet, Link2, Loader2, PencilLine, Plus, Save, Trash2, X } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
@@ -153,6 +154,8 @@ export function TriviaEditor({ modules }: { modules: TriviaEditorModule[] }) {
   const [csvOpen, setCsvOpen] = useState(false);
   const [csvText, setCsvText] = useState("");
   const [csvNote, setCsvNote] = useState<string | null>(null);
+  // Rows that could not be read, with the paste they came from, so a report carries both.
+  const [csvProblem, setCsvProblem] = useState<{ message: string; context: string } | null>(null);
 
   const areas = [...new Set(modules.map((module) => module.topicArea))];
 
@@ -192,6 +195,7 @@ export function TriviaEditor({ modules }: { modules: TriviaEditorModule[] }) {
     setLookup({ state: "idle", message: "" });
     setCsvOpen(false);
     setCsvNote(null);
+    setCsvProblem(null);
   };
 
   // Pasting a link is the whole job: the id is read here, the rest comes from YouTube.
@@ -236,8 +240,10 @@ export function TriviaEditor({ modules }: { modules: TriviaEditorModule[] }) {
 
   const importCheckpoints = () => {
     const { rows, errors } = checkpointsFromCsv(csvRecords(csvText));
+    const first = errors[0];
+    setCsvProblem(first ? { message: `Line ${first.line}: ${first.message}`, context: csvText } : null);
     if (rows.length === 0) {
-      setCsvNote(errors[0] ? `Line ${errors[0].line}: ${errors[0].message}` : "No rows with a question were found under the header.");
+      setCsvNote(first ? null : "No rows with a question were found under the header.");
       return;
     }
     setDraft((current) => {
@@ -249,7 +255,7 @@ export function TriviaEditor({ modules }: { modules: TriviaEditorModule[] }) {
     setCsvOpen(false);
     setCsvNote(
       `Added ${rows.length} ${rows.length === 1 ? "checkpoint" : "checkpoints"}${
-        errors.length ? `; ${errors.length} skipped (line ${errors[0]!.line}: ${errors[0]!.message})` : ""
+        errors.length ? `; ${errors.length} skipped` : ""
       }.`,
     );
   };
@@ -410,7 +416,7 @@ export function TriviaEditor({ modules }: { modules: TriviaEditorModule[] }) {
                   aria-live="polite"
                 >
                   {lookup.state === "busy" && <Loader2 aria-hidden="true" className="size-3.5 animate-spin" strokeWidth={2.2} />}
-                  {lookup.message ||
+                  {lookup.state === "error" && lookup.message ? <ErrorLine message={lookup.message} /> : lookup.message ||
                     (draft.youtubeVideoId ? `Video ${draft.youtubeVideoId}` : "Paste the link and the details below fill in.")}
                 </p>
               </div>
@@ -635,6 +641,11 @@ export function TriviaEditor({ modules }: { modules: TriviaEditorModule[] }) {
                     </label>
                   </div>
                 </div>
+              )}
+              {csvProblem && (
+                <p role="alert" className="text-caption text-danger-text">
+                  <ErrorLine message={csvProblem.message} context={csvProblem.context} />
+                </p>
               )}
               {csvNote && (
                 <p className="text-caption text-secondary" aria-live="polite">

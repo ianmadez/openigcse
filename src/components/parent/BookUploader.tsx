@@ -1,5 +1,6 @@
 "use client";
 
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { Upload } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
@@ -220,7 +221,7 @@ export function BookUploader({ subjects }: { subjects: Array<{ code: string; nam
       )}
       {message && (
         <p role={stage === "failed" ? "alert" : "status"} className={stage === "failed" ? "mt-3 text-caption text-danger-text" : "mt-3 text-caption text-success-text"}>
-          {stage === "failed" ? `Not added: ${message}` : message}
+          {stage === "failed" ? <ErrorLine prefix="Not added: " message={message} /> : message}
         </p>
       )}
     </div>

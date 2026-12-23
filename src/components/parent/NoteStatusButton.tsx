@@ -1,5 +1,6 @@
 "use client";
 
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { useState } from "react";
 
 import { setNoteStatusAction } from "@/app/(parent)/parent/(gated)/notes/actions";
@@ -30,7 +31,7 @@ export function NoteStatusButton({ id, status }: { id: string; status: "draft" |
       </ActionButton>
       {error && (
         <p role="alert" className="text-caption text-danger-text">
-          Not saved: {error}
+          <ErrorLine prefix="Not saved: " message={error} />
         </p>
       )}
     </div>

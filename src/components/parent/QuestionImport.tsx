@@ -1,5 +1,6 @@
 "use client";
 
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { Check, ClipboardCopy, Download, FileUp, Sparkles, Upload } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
@@ -200,7 +201,7 @@ export function QuestionImport({
             </ActionButton>
           </div>
 
-          {result && !result.ok && <p className="mt-2 text-caption text-danger-text">{result.error}</p>}
+          {result && !result.ok && <p className="mt-2 text-caption text-danger-text"><ErrorLine message={result.error} context={text} /></p>}
           {result?.ok && (
             <div className="mt-2 rounded-panel border border-subtle bg-sunken p-3">
               <p className="text-[0.875rem] text-primary">{result.message}</p>
@@ -209,7 +210,7 @@ export function QuestionImport({
                 <ScrollList rows={8} label="Import errors" className="mt-1.5 space-y-0.5 text-caption text-warning-text">
                   {result.errors.slice(0, 30).map((error, index) => (
                     <li key={index}>
-                      Line {error.line}: {error.message}
+                      <ErrorLine message={`Line ${error.line}: ${error.message}`} context={text} />
                     </li>
                   ))}
                   {result.errors.length > 30 && <li>and {result.errors.length - 30} more.</li>}

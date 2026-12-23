@@ -1,5 +1,6 @@
 "use client";
 
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { MathText } from "@/components/ui/MathText";
 import { Check, ClipboardCopy, Send } from "lucide-react";
 import Link from "next/link";
@@ -389,7 +390,7 @@ export function PaperSetup({
                 )}
                 {checkError && (
                   <p role="alert" className="text-caption text-danger-text">
-                    {checkError}
+                    <ErrorLine message={checkError} context={reply} />
                   </p>
                 )}
               </div>
@@ -403,7 +404,7 @@ export function PaperSetup({
                 {checked.problems.length > 0 && (
                   <ScrollList rows={4} label="Rows left out" className="mt-1.5 space-y-0.5 text-caption text-warning-text">
                     {checked.problems.map((problem) => (
-                      <li key={problem}>Left out. {problem}</li>
+                      <li key={problem}><ErrorLine prefix="Left out. " message={problem} context={reply} /></li>
                     ))}
                   </ScrollList>
                 )}

@@ -6,7 +6,8 @@ import { formatDmy, parseDmy } from "../utils/dmy";
 import { naturalCompare } from "../utils/natural";
 import { checkpointsFromCsv, youtubeIdFrom, youtubeStartFrom } from "../trivia/module";
 import { csvRecords } from "../utils/csv";
-import { parseParts, questionTemplateCsv, questionsFromCsv } from "./csv";
+import { questionPrompt, triviaPrompt } from "./aiPrompt";
+import { parseParts, QUESTION_CSV_HEADERS, questionTemplateCsv, questionsFromCsv } from "./csv";
 
 const ID = "11111111-1111-4111-8111-111111111111";
 const objectives = [
@@ -98,4 +99,35 @@ test("a whole pasted reply works: chat before and after, and a code fence inside
   assert.match(result.questions[0]!.input.modelAnswer, /FOR i = 1 TO 3/);
   assert.equal(result.errors.length, 1);
   assert.equal(result.skipped, 0);
+});
+
+/** A real reply, word for word: every row has empty columns too many. */
+const SHIFTED = "subject,objective,objective_text,kind,prompt,option_a,option_b,option_c,option_d,correct,model_answer,mark_scheme,marks,tier,difficulty,parts\n0460,GG-0460-1.1.1,,MCQ,\"A river flows through a valley between two hills. Rain falling on the western slope flows into River A, while rain falling on the eastern slope flows into River B. What determines the boundary between these two drainage basins?\",The confluence of the two rivers,The watershed along the higher ground,The mouth of River A,The deepest part of both river channels,B,,,,,1,Both,Standard,\n0460,GG-0460-1.1.1,,MCQ,\"A small river flows into a larger river. At the point where they meet, the larger river continues downstream. Which feature is found at this meeting point?\",Source,Watershed,Confluence,Mouth,C,,,,,1,Both,Standard,\n0460,GG-0460-1.1.1,,MCQ,\"After heavy rainfall, the water level in a river rises and the water covers more of the channel boundary. Which measurement describes the length of the channel boundary in direct contact with the water?\",Long profile,Wetted perimeter,Watershed,Velocity,B,,,,,1,Both,Standard,\n0460,GG-0460-1.1.1,,Short answer,\"A river channel is approximately rectangular. At one measuring point, its width is 3.2 m, its mean depth is 0.75 m and its mean velocity is 0.5 m/s. Calculate: a) the cross-sectional area of the river [2] b) the discharge of the river [2].\",,,,,,,\"a) Cross-sectional area = width × mean depth = 3.2 × 0.75 = 2.4 m². b) Discharge = cross-sectional area × mean velocity = 2.4 × 0.5 = 1.2 m³/s.\",\"Correct formula for cross-sectional area: width × mean depth; Correct cross-sectional area: 2.4 m²; Correct formula for discharge: cross-sectional area × mean velocity; Correct discharge: 1.2 m³/s with appropriate units.\",4,Both,Standard,\n0460,GG-0460-1.1.1,,Structured,\"A geography learner measures two sections of an unfamiliar river. Section X is upstream of a tributary joining the main river. Section Y is downstream of this meeting point. The measurements are shown below. Section X: width 4 m; mean depth 0.5 m; mean velocity 0.6 m/s. Section Y: width 5 m; mean depth 0.6 m; mean velocity 0.5 m/s. a) Calculate the discharge at Section X. [1] || b) Calculate the discharge at Section Y. [1] || c) Explain why Section Y has a greater discharge despite having a lower mean velocity. [1]\",,,,,,,\"a) Discharge = 4 × 0.5 × 0.6 = 1.2 m³/s. b) Discharge = 5 × 0.6 × 0.5 = 1.5 m³/s. c) Section Y has a greater cross-sectional area (3 m² compared with 2 m²), which more than compensates for its lower velocity, producing a greater discharge.\",Correct discharge at Section X: 1.2 m³/s; Correct discharge at Section Y: 1.5 m³/s; Explains that the greater cross-sectional area at Section Y outweighs its lower mean velocity and produces a greater discharge.,3,Both,Exam level,\"a) Calculate the discharge at Section X [1] || b) Calculate the discharge at Section Y [1] || c) Explain why Section Y has a greater discharge despite having a lower mean velocity [1]\"";
+
+test("a reply with extra empty columns is put back in order", () => {
+  const result = questionsFromCsv(SHIFTED, [{ id: "11111111-1111-4111-8111-111111111111", code: "GG-0460-1.1.1", subjectCode: "0460" }] as Parameters<typeof questionsFromCsv>[1]);
+  assert.deepEqual(result.errors, []);
+  const got = JSON.parse(JSON.stringify(result.questions)) as Array<Record<string, unknown>>;
+  assert.equal(got.length, 5);
+  const all = got.map((question) => JSON.stringify(question));
+  assert.match(all[0]!, /The watershed along the higher ground/);
+  assert.match(all[3]!, /Correct formula for cross-sectional area/);
+  assert.match(all[4]!, /Calculate the discharge at Section X/);
+  assert.doesNotMatch(all[4]!, /\|\|/);
+  if (process.env.SHOW) console.log(JSON.stringify(got, null, 1));
+});
+
+test("a row that cannot be put back in order is still refused, never guessed", () => {
+  const row = `${QUESTION_CSV_HEADERS.join(",")}\n0460,GG-0460-1.1.1,,MCQ,Which?,One,Two,Three,Four,B,,,,,lots,Both,Standard,`;
+  const result = questionsFromCsv(row, [{ id: "11111111-1111-4111-8111-111111111111", code: "GG-0460-1.1.1", subjectCode: "0460" }] as Parameters<typeof questionsFromCsv>[1]);
+  assert.equal(result.questions.length, 0);
+  assert.equal(result.errors.length, 1);
+});
+
+test("the example rows in the prompt have the header's number of columns", () => {
+  const prompt = questionPrompt({ subjectName: "Geography", subjectCode: "0460", objectives: [], count: 5 } as unknown as Parameters<typeof questionPrompt>[0]);
+  const rows = prompt.split("\n").filter((line) => line.startsWith("0000,"));
+  assert.equal(rows.length, 3);
+  for (const row of rows) assert.equal(parseCsv(row)[0]!.length, QUESTION_CSV_HEADERS.length, row);
+  assert.match(triviaPrompt({ title: "", provider: "", durationMinutes: null, link: "", count: 5 }), /exactly 8 columns/);
 });

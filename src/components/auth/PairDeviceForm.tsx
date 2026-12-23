@@ -1,5 +1,6 @@
 "use client";
 
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { Link2, ShieldAlert } from "lucide-react";
 import { useActionState } from "react";
 
@@ -60,7 +61,7 @@ export function PairDeviceForm({ revoked = false }: { revoked?: boolean }) {
         aria-live="polite"
         className={state?.error ? "text-caption text-danger-text" : "invisible text-caption"}
       >
-        {state?.error ?? "placeholder"}
+        {state?.error ? <ErrorLine message={state.error} /> : "placeholder"}
       </p>
     </form>
   );

@@ -1,5 +1,6 @@
 "use client";
 
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { Pause, Play, Square } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
@@ -33,6 +34,7 @@ export function StudyTimer({ objectiveCode, plannedMinutes, onRecorded }: StudyT
   const [seconds, setSeconds] = useState(0);
   const [saved, setSaved] = useState<number | null>(null);
   const [message, setMessage] = useState<string | null>(null);
+  const [error, setError] = useState<string | null>(null);
   const startedAt = useRef<Date | null>(null);
 
   useEffect(() => {
@@ -49,6 +51,7 @@ export function StudyTimer({ objectiveCode, plannedMinutes, onRecorded }: StudyT
   const start = () => {
     startedAt.current = startedAt.current ?? new Date();
     setMessage(null);
+    setError(null);
     setRunning(true);
   };
 
@@ -64,7 +67,7 @@ export function StudyTimer({ objectiveCode, plannedMinutes, onRecorded }: StudyT
       .run("logTime", { objectiveCode, minutes }, () => logLessonTimeAction({ objectiveCode, minutes }))
       .finally(() => setSaving(false));
     if (!result.ok) {
-      setMessage(`Not saved: ${result.error} Press Finish again to retry.`);
+      setError(result.error);
       return;
     }
 
@@ -115,7 +118,7 @@ export function StudyTimer({ objectiveCode, plannedMinutes, onRecorded }: StudyT
       </div>
 
       <p className="mt-1.5 text-caption text-muted" aria-live="polite">
-        {message ??
+        {error ? <><ErrorLine prefix="Not saved: " message={error} /> Press Finish again to retry.</> : message ??
           (saved
             ? `${saved} minutes recorded. Planned block: ${plannedMinutes} minutes.`
             : `Planned block: ${plannedMinutes} minutes.`)}

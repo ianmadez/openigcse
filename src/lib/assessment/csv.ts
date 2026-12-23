@@ -65,6 +65,65 @@ function pick<T extends string>(value: string, allowed: readonly T[], fallback: 
   return allowed.find((item) => item.toLowerCase().replace(/[\s_-]+/g, "") === key) ?? null;
 }
 
+/** The columns before the options, which assistants do get right: subject to prompt. */
+const LEADING = 5;
+const isLetter = (cell: string) => /^[A-D]$/i.test(cell);
+
+/**
+ * Assistants miscount empty cells, and every value after the extra comma then lands in the wrong
+ * column ("Unknown difficulty 1"). The end of a row is recognisable whatever its length: a whole
+ * number of marks, then the tier, then the difficulty. What lies between the prompt and the marks
+ * is put back in order from there. A row that already reads correctly is left alone.
+ */
+function realign(values: Record<string, string>, cells: string[]): Record<string, string> {
+  if (Object.keys(values).join() !== QUESTION_CSV_HEADERS.join()) return values;
+  const tail = (at: number) =>
+    /^\d{1,2}$/.test(cells[at] ?? "") && Boolean(cells[at + 1] && pick(cells[at + 1]!, TIERS, "Both")) && Boolean(cells[at + 2] && pick(cells[at + 2]!, DIFFICULTIES, "Standard"));
+  const choice = kindOf(values.kind ?? "", false) === "MCQ";
+  const inPlace = tail(QUESTION_CSV_HEADERS.indexOf("marks")) && (!choice || isLetter(values.correct ?? ""));
+  if (inPlace) return values;
+
+  let marks = cells.length - 3;
+  while (marks >= LEADING && !tail(marks)) marks -= 1;
+  if (marks < LEADING) return values;
+
+  const middle = cells.slice(LEADING, marks).filter(Boolean);
+  let options: string[] = [];
+  let correct = "";
+  let answers = middle;
+  if (choice) {
+    // The key follows the options: the first lone letter with at least two options before it.
+    const key = middle.findIndex((cell, index) => index >= 2 && isLetter(cell) && !(isLetter(middle[index + 1] ?? "") && index < 4));
+    if (key < 0 || key > 4) return values;
+    options = middle.slice(0, key);
+    correct = middle[key]!;
+    answers = middle.slice(key + 1);
+  }
+  if (answers.length > 2) return values;
+
+  return {
+    ...values,
+    option_a: options[0] ?? "",
+    option_b: options[1] ?? "",
+    option_c: options[2] ?? "",
+    option_d: options[3] ?? "",
+    correct,
+    model_answer: answers[0] ?? "",
+    mark_scheme: answers[1] ?? "",
+    marks: cells[marks]!,
+    tier: cells[marks + 1]!,
+    difficulty: cells[marks + 2]!,
+    parts: cells.slice(marks + 3).find(Boolean) ?? "",
+  };
+}
+
+/** Some replies write the parts into the prompt as well; they belong to the parts column only. */
+function withoutParts(prompt: string) {
+  if (!prompt.includes("||")) return prompt;
+  const start = prompt.search(/(?:^|\s)\(?a\)\s/i);
+  return start > 0 ? prompt.slice(0, start).trim() : prompt;
+}
+
 /** "a) Name the organ [1] || b) Explain its role [3]" into structured parts. */
 export function parseParts(value: string) {
   return value
@@ -106,7 +165,9 @@ export function questionsFromCsv(text: string, objectives: CsvObjective[]): CsvI
     return result;
   }
 
-  for (const { line, values } of records) {
+  for (const record of records) {
+    const { line } = record;
+    const values = realign(record.values, record.cells);
     if (!values.prompt) {
       result.skipped += 1;
       continue;
@@ -168,7 +229,7 @@ export function questionsFromCsv(text: string, objectives: CsvObjective[]): CsvI
       assessmentObjectiveId: null,
       tier,
       difficulty,
-      prompt: values.prompt,
+      prompt: kind === "Structured" ? withoutParts(values.prompt) : values.prompt,
       options: kind === "MCQ" ? options : [],
       correctOption: kind === "MCQ" && (OPTION_LETTERS as readonly string[]).includes(correct) ? correct : null,
       parts: kind === "Structured" ? parseParts(values.parts ?? "") : [],

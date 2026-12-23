@@ -1,5 +1,6 @@
 "use client";
 
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { Select } from "@/components/ui/Select";
 import { Download, KeyRound, Link2, RotateCcw, Save, TabletSmartphone, Trash2 } from "lucide-react";
 import { useActionState } from "react";
@@ -35,7 +36,7 @@ function Feedback({ state }: { state: SettingsState }) {
 
   return (
     <p role="status" aria-live="polite" className={message ? `text-caption ${tone}` : "invisible text-caption"}>
-      {message ?? "placeholder"}
+      {state?.error ? <ErrorLine message={state.error} /> : (message ?? "placeholder")}
     </p>
   );
 }
@@ -339,7 +340,7 @@ export function PairingCodePanel() {
         aria-live="polite"
         className={state?.error ? "text-caption text-danger-text" : "invisible text-caption"}
       >
-        {state?.error ?? "placeholder"}
+        {state?.error ? <ErrorLine message={state.error} /> : "placeholder"}
       </p>
 
       <p className="flex items-start gap-1.5 text-caption text-muted">

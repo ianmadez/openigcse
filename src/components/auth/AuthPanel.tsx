@@ -1,5 +1,6 @@
 "use client";
 
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { KeyRound, Link2, Mail, TabletSmartphone } from "lucide-react";
 import { useActionState, useState } from "react";
 
@@ -91,7 +92,7 @@ export function AuthPanel({ initialMode = "password" }: { initialMode?: Mode }) 
               aria-live="polite"
               className={signInState?.error ? "text-caption text-danger-text" : "invisible text-caption"}
             >
-              {signInState?.error ?? "placeholder"}
+              {signInState?.error ? <ErrorLine message={signInState.error} /> : "placeholder"}
             </p>
           </form>
         </section>
@@ -132,7 +133,7 @@ export function AuthPanel({ initialMode = "password" }: { initialMode?: Mode }) 
                 linkState?.error ? "text-danger-text" : linkState?.message ? "text-success-text" : "invisible",
               )}
             >
-              {linkState?.error ?? linkState?.message ?? "placeholder"}
+              {linkState?.error ? <ErrorLine message={linkState.error} /> : (linkState?.message ?? "placeholder")}
             </p>
           </form>
         </section>

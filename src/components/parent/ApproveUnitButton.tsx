@@ -1,5 +1,6 @@
 "use client";
 
+import { ErrorLine } from "@/components/ui/ErrorLine";
 import { useState } from "react";
 
 import { approveNotesAction } from "@/app/(parent)/parent/(gated)/notes/actions";
@@ -30,7 +31,7 @@ export function ApproveUnitButton({ ids, label }: { ids: string[]; label: string
       </ActionButton>
       {message && (
         <p role={message.ok ? "status" : "alert"} className={message.ok ? "text-caption text-success-text" : "text-caption text-danger-text"}>
-          {message.text}
+          {message.ok ? message.text : <ErrorLine message={message.text} />}
         </p>
       )}
     </div>
