@@ -108,7 +108,7 @@ export async function generateDayPlan(input: {
 
     // Roll a half-finished item forward into the next slot for the same subject
     // instead of re-picking, so the learner continues what they were doing.
-    const carried = isAcademic && slot.subjectId ? await carryOver(supabase, learnerId, date, slot.subjectId) : null;
+    const carried = isAcademic && slot.subjectId ? await carryOver(supabase, learnerId, date, slot.subjectId, { slotId: slot.id, sequence: index }) : null;
 
     if (carried) {
       carriedOver += 1;
@@ -237,13 +237,16 @@ function objectiveIdOf(workspace: Awaited<ReturnType<typeof getLearnerWorkspace>
 
 /**
  * Moves one unfinished item from an earlier day into today, but only if it
- * belongs to the same subject and only once per slot.
+ * belongs to the same subject and only once per slot. The item takes over today's slot, so the
+ * next render finds that slot filled. If another render got there first, the date filter or the
+ * unique index refuses the move, and a lesson already started today is not reset.
  */
 async function carryOver(
   supabase: Awaited<ReturnType<typeof createServerClientInstance>>,
   learnerId: string,
   date: string,
   subjectId: string,
+  into: { slotId: string; sequence: number },
 ) {
   const { data: candidates } = await supabase
     .from("day_plan_items")
@@ -258,10 +261,12 @@ async function carryOver(
   const target = candidates?.[0];
   if (!target) return null;
 
-  const { error } = await supabase
+  const { data: moved, error } = await supabase
     .from("day_plan_items")
-    .update({ plan_date: date, status: "planned" })
-    .eq("id", target.id);
+    .update({ plan_date: date, slot_id: into.slotId, sequence: into.sequence, status: "planned" })
+    .eq("id", target.id)
+    .lt("plan_date", date)
+    .select("id");
 
-  return error ? null : { id: target.id };
+  return error || !moved?.length ? null : { id: target.id };
 }

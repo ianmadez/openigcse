@@ -241,6 +241,30 @@ async function run() {
   const { error: undo } = await learner.from("day_plan_items").update({ status: "planned" }).eq("id", item("Probe lesson one"));
   check("a finished item stays finished", Boolean(undo));
 
+  // ---- carry-over: an unfinished lesson takes over today's period, so a re-render cannot fill it twice
+  const slotRow = (householdId: string, termId: string, day: number) => ({
+    household_id: householdId, academic_term_id: termId, day_of_week: day, start_time: "08:00", end_time: "08:40", slot_type: "subject",
+  });
+  const { data: slots, error: slotsError } = await admin
+    .from("timetable_slots")
+    .insert([slotRow(a.id, a.termId, 2), slotRow(a.id, a.termId, 3), slotRow(b.id, b.termId, 3)])
+    .select("id, household_id, day_of_week");
+  const oldSlot = slots?.find((row) => row.day_of_week === 2)?.id as string;
+  const todaySlot = slots?.find((row) => row.household_id === a.id && row.day_of_week === 3)?.id as string;
+  const otherSlot = slots?.find((row) => row.household_id === b.id)?.id as string;
+  const carriedRow = { household_id: a.id, student_id: a.learner.profileId, plan_date: "2026-11-24", slot_id: oldSlot, item_type: "lesson", title: "Probe carried", planned_minutes: 40 };
+  const { data: carried, error: carriedError } = await admin.from("day_plan_items").insert(carriedRow).select("id").single();
+  check("carry-over seeded", !slotsError && !carriedError, slotsError?.message ?? carriedError?.message);
+
+  const { error: slotOnly } = await learner.from("day_plan_items").update({ slot_id: todaySlot }).eq("id", carried?.id);
+  check("learner cannot change the period without carrying forward", Boolean(slotOnly));
+  const { error: foreignSlot } = await learner.from("day_plan_items").update({ plan_date: "2026-11-25", slot_id: otherSlot }).eq("id", carried?.id);
+  check("learner cannot carry into another household's period", Boolean(foreignSlot));
+  const { error: carryError } = await learner.from("day_plan_items").update({ plan_date: "2026-11-25", slot_id: todaySlot, status: "planned" }).eq("id", carried?.id);
+  check("learner carries an unfinished lesson into today's period", !carryError, carryError?.message);
+  const { error: twice } = await learner.from("day_plan_items").insert({ ...carriedRow, plan_date: "2026-11-25", slot_id: todaySlot, title: "Probe duplicate" });
+  check("a carried period cannot be filled a second time", twice?.code === "23505", twice?.message ?? "a duplicate lesson was inserted");
+
   // ---- Step 4.2: checkpoints write the right event, trivia is key-free, the notebook takes a checkpoint
   const practice = await learner.rpc("answer_checkpoint", { p_question_id: id("Free checkpoint"), p_option: "B", p_kind: "practice" });
   const { data: practiceEvents } = await admin
