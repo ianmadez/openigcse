@@ -48,7 +48,8 @@ Storage: private bucket `household-files`, paths `{household}/{kind}/{profile}/{
 | Table                  | Purpose                                         | Write access today → target |
 | ---------------------- | ----------------------------------------------- | --------------------------- |
 | `learning_events`      | Every study action, typed, with `score_ratio`   | Learner inserts only unscored own rows (lesson time, stuck); scored rows via `answer_checkpoint` / `answer_trivia_checkpoint` / `resolve_mistake` / `save_assessment_marks`; staff all in household |
-| `mistake_notebook`     | Mistakes from marking or the learner            | Learner inserts own `source=student` (marking mistakes, or "Add to my notebook" from a checkpoint); resolves only via `resolve_mistake`; staff all in household, including changing `error_category` |
+| `mistake_notebook`     | Mistakes from marking and wrong quick checks; `streak` of 3 clears one, `next_due_on` is when it returns | Written by `save_assessment_marks` and `answer_checkpoint`; learner inserts own `source=student` (trivia); moves only via `resolve_mistake` / `review_correction`; staff all in household |
+| `mistake_attempts`     | Every go at a mistake: question, choice, right or wrong | Written by `resolve_mistake` only; learner reads own, staff in household |
 | `fsrs_retention_items` | FSRS card per objective                         | Written only by `record_review()`; learners and staff read their own household |
 | `fsrs_review_log`      | One row per folded learning event (idempotency, compliance) | Insert only inside `record_review()`; readable by the learner and staff |
 | `trivia_modules`, `trivia_questions` | Documentary checkpoints, household-scoped | Staff author on `/parent/trivia`; learners read `learner_trivia_questions` (no `correct_letter` or `explanation`) and answer through `answer_trivia_checkpoint` |
@@ -81,7 +82,7 @@ coverage is any objective with an event. Review compliance comes from `fsrs_revi
 | `assessment_sittings_guard`  | Trigger: the server owns `started_at`, `deadline_at` and `submitted_at` |
 | `evidence_portfolio_guard`   | Trigger: learners cannot set status or feedback          |
 | `device_session_state`       | Revoked-device check for middleware                       |
-| `answer_checkpoint(q, option, kind)` | Server-side MCQ check; writes the scored Active_Recall / Application_Question event |
+| `answer_checkpoint(q, option, kind)` | Server-side MCQ check; writes the scored Active_Recall / Application_Question event; a wrong answer enters the notebook, or sets an open mistake on that objective back a step |
 | `answer_trivia_checkpoint(q, option)` | Server-side documentary check; writes an Active_Recall event with no objective (Step 4.2) |
 | `pending_review_events(student, limit)` | Scored events with no FSRS row yet, oldest first (Step 4.3) |
 | `record_review(event, rating, card)` | Claims the event once in `fsrs_review_log` and upserts the card; returns `applied = false` on a replay (Step 4.3) |
@@ -89,4 +90,8 @@ coverage is any objective with an event. Review compliance comes from `fsrs_revi
 | `objective_mastery(student)` | Per objective: recency-weighted event mastery, FSRS retrievability, the 70/30 blend and coverage (Step 4.4) |
 | `review_compliance(student)` | Reviews that had a due date, and how many beat it (Step 4.4) |
 | `finish_plan_item(id, minutes)` | Done + one Exposure_Lesson, idempotent (Step 4.1) |
-| `resolve_mistake(id, option?, correction?)` | Correct retry → resolved + Error_Correction; else correction waits for a parent |
+| `mistake_states(student)` | Each open mistake as correct / waiting / later / redo, with its next question (key-free): unseen first, near the original difficulty plus the streak, one easier after a miss |
+| `resolve_mistake(id, option?, correction?, question?)` | One go. Right: next step in 2 then 6 days, cleared at 3. Wrong: back a step, tomorrow. A fresh question logs Application_Question (counts for mastery and FSRS), a repeated one Error_Correction. Written work: rewritten answer waits for a parent |
+| `review_correction(id, accept, note?)` | Guardian accepts (step one; cleared if the bank has no question) or sends back with a note |
+| `set_mistake_reason(q, category)` | Learner says why a quick check went wrong |
+| `question_content_keys(rows)` / `question_answer(q)` | Fingerprints that keep exact copies out of the bank / the model answer to a practice question not on an unsat paper |

@@ -1,0 +1,95 @@
+{
+  "objective_code": "MA-0580-C1.8.1",
+  "summary": "A number in standard form is $A \\times 10^n$, where $A$ is at least 1 but less than 10 and $n$ is a positive or negative integer.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "What standard form is",
+      "body": "**Standard form** is a short way to write very large and very small numbers. The number is written as\n\n$$A \\times 10^n$$\n\n- $1 \\leqslant A < 10$, so $A$ has exactly **one non-zero digit before the decimal point**.\n- $n$ is an **integer** (a whole number, which can be negative).\n\nWhy it matters: the speed of light is about $3 \\times 10^8$ metres per second. That is easier to read, and harder to miscopy, than $300\\,000\\,000$."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 284' font-family='Arial, sans-serif' font-size='13'><rect width='600' height='284' fill='#ffffff'/><text x='300' y='24' font-size='14' fill='#0f172a' text-anchor='middle' font-weight='bold'>The parts of a number in standard form</text><text x='300' y='82' font-size='40' fill='#0f172a' text-anchor='middle'><tspan fill='#4f46e5'>3.6</tspan> × 10<tspan dy='-14' font-size='24' fill='#059669'>5</tspan></text><line x1='225' y1='94' x2='188' y2='118' stroke='#4f46e5' stroke-width='1.5'/><line x1='383' y1='74' x2='425' y2='106' stroke='#059669' stroke-width='1.5'/><rect x='40' y='120' width='220' height='46' rx='8' fill='#eef2ff' stroke='#4f46e5' stroke-width='1.5'/><text x='150' y='139' font-size='13' fill='#0f172a' text-anchor='middle'>A = 3.6</text><text x='150' y='157' font-size='12' fill='#0f172a' text-anchor='middle'>at least 1 but less than 10</text><rect x='340' y='108' width='220' height='58' rx='8' fill='#ecfdf5' stroke='#059669' stroke-width='1.5'/><text x='450' y='129' font-size='13' fill='#0f172a' text-anchor='middle'>n = 5</text><text x='450' y='146' font-size='12' fill='#0f172a' text-anchor='middle'>an integer: positive for large</text><text x='450' y='161' font-size='12' fill='#0f172a' text-anchor='middle'>numbers, negative for small</text><text x='300' y='200' font-size='14' fill='#0f172a' text-anchor='middle' font-weight='bold'>What the power of 10 is worth</text><rect x='17' y='214' width='74' height='54' rx='8' fill='#ecfdf5' stroke='#059669' stroke-width='1.5'/><text x='54' y='238' font-size='16' fill='#0f172a' text-anchor='middle'>10<tspan dy='-6' font-size='75%'>−3</tspan></text><text x='54' y='259' font-size='13' fill='#0f172a' text-anchor='middle'>0.001</text><rect x='99' y='214' width='74' height='54' rx='8' fill='#ecfdf5' stroke='#059669' stroke-width='1.5'/><text x='136' y='238' font-size='16' fill='#0f172a' text-anchor='middle'>10<tspan dy='-6' font-size='75%'>−2</tspan></text><text x='136' y='259' font-size='13' fill='#0f172a' text-anchor='middle'>0.01</text><rect x='181' y='214' width='74' height='54' rx='8' fill='#ecfdf5' stroke='#059669' stroke-width='1.5'/><text x='218' y='238' font-size='16' fill='#0f172a' text-anchor='middle'>10<tspan dy='-6' font-size='75%'>−1</tspan></text><text x='218' y='259' font-size='13' fill='#0f172a' text-anchor='middle'>0.1</text><rect x='263' y='214' width='74' height='54' rx='8' fill='#fef3c7' stroke='#b45309' stroke-width='1.5'/><text x='300' y='238' font-size='16' fill='#0f172a' text-anchor='middle'>10<tspan dy='-6' font-size='75%'>0</tspan></text><text x='300' y='259' font-size='13' fill='#0f172a' text-anchor='middle'>1</text><rect x='345' y='214' width='74' height='54' rx='8' fill='#eef2ff' stroke='#4f46e5' stroke-width='1.5'/><text x='382' y='238' font-size='16' fill='#0f172a' text-anchor='middle'>10<tspan dy='-6' font-size='75%'>1</tspan></text><text x='382' y='259' font-size='13' fill='#0f172a' text-anchor='middle'>10</text><rect x='427' y='214' width='74' height='54' rx='8' fill='#eef2ff' stroke='#4f46e5' stroke-width='1.5'/><text x='464' y='238' font-size='16' fill='#0f172a' text-anchor='middle'>10<tspan dy='-6' font-size='75%'>2</tspan></text><text x='464' y='259' font-size='13' fill='#0f172a' text-anchor='middle'>100</text><rect x='509' y='214' width='74' height='54' rx='8' fill='#eef2ff' stroke='#4f46e5' stroke-width='1.5'/><text x='546' y='238' font-size='16' fill='#0f172a' text-anchor='middle'>10<tspan dy='-6' font-size='75%'>3</tspan></text><text x='546' y='259' font-size='13' fill='#0f172a' text-anchor='middle'>1000</text></svg>",
+      "caption": "A gives the digits and the power of 10 gives the size. Negative powers of 10 are less than 1.",
+      "alt": "The number 3.6 times 10 to the power 5, with 3.6 labelled A, at least 1 but less than 10, and 5 labelled n, an integer. Below, powers of ten from minus 3 to 3 with values from 0.001 to 1000."
+    },
+    {
+      "type": "explanation",
+      "heading": "Reading the size of the number",
+      "body": "The index tells you the size:\n\n- **Positive $n$:** the number is 10 or more. $3.6 \\times 10^5 = 360\\,000$.\n- **Negative $n$:** the number is between 0 and 1. $3.6 \\times 10^{-2} = 0.036$. It is small, not negative.\n\nTo compare two numbers in standard form, compare the **powers of 10 first**. Look at $A$ only if the powers are equal."
+    },
+    {
+      "type": "worked_example",
+      "question": "Which of these are in standard form? $\\ 45 \\times 10^3,\\quad 6.02 \\times 10^8,\\quad 0.7 \\times 10^{-2},\\quad 1 \\times 10^{-5}$",
+      "steps": [
+        "Check $1 \\leqslant A < 10$ for each one.",
+        "$45 \\times 10^3$: $A = 45$ is not less than 10, so no.",
+        "$6.02 \\times 10^8$: $A = 6.02$ is in range and $n = 8$ is an integer, so yes.",
+        "$0.7 \\times 10^{-2}$: $A = 0.7$ is less than 1, so no.",
+        "$1 \\times 10^{-5}$: $A$ is allowed to equal 1 and $n$ may be negative, so yes."
+      ],
+      "answer": "$6.02 \\times 10^8$ and $1 \\times 10^{-5}$"
+    },
+    {
+      "type": "worked_example",
+      "question": "Write in order, smallest first: $\\ 3.1 \\times 10^5,\\quad 8.4 \\times 10^{-6},\\quad 9 \\times 10^4,\\quad 2.7 \\times 10^5$",
+      "steps": [
+        "Compare the powers of 10: $-6$ is lowest, then $4$, then the two numbers with $5$.",
+        "$3.1 \\times 10^5$ and $2.7 \\times 10^5$ have the same power, so compare $A$: $2.7 < 3.1$."
+      ],
+      "answer": "$8.4 \\times 10^{-6},\\ 9 \\times 10^4,\\ 2.7 \\times 10^5,\\ 3.1 \\times 10^5$"
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Accepting any number times a power of 10. $45 \\times 10^3$ is a correct value, but it is not in standard form.",
+        "Thinking a negative index makes a negative number: $3.6 \\times 10^{-2}$ is $0.036$, which is positive.",
+        "Comparing $A$ first: $9 \\times 10^4$ is smaller than $2.7 \\times 10^5$.",
+        "Copying a calculator display such as 3.6E5. Write $3.6 \\times 10^5$."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "If a question says **give your answer in standard form**, do a last check: is there exactly one non-zero digit before the decimal point? If not, the answer is not yet in standard form."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Which number is written in standard form?",
+      "options": [
+        "$12.5 \\times 10^4$",
+        "$0.45 \\times 10^6$",
+        "$7.03 \\times 10^{-4}$",
+        "$2.6 \\times 5^{10}$"
+      ],
+      "answer": "C",
+      "explanation": "$7.03$ is at least 1 and less than 10, and it is multiplied by an integer power of 10. A negative power is allowed."
+    },
+    {
+      "prompt": "Which is the largest number?",
+      "options": [
+        "$9.9 \\times 10^3$",
+        "$1.2 \\times 10^5$",
+        "$8.7 \\times 10^4$",
+        "$9.5 \\times 10^{-6}$"
+      ],
+      "answer": "B",
+      "explanation": "Compare the powers of 10 first. $10^5$ is the highest power, so $1.2 \\times 10^5$ is the largest."
+    },
+    {
+      "prompt": "$7 \\times 10^n$ is between 0 and 1. Which could be the value of $n$?",
+      "options": [
+        "$-2$",
+        "$0$",
+        "$1$",
+        "$2$"
+      ],
+      "answer": "A",
+      "explanation": "$7 \\times 10^{-2} = 0.07$, which is between 0 and 1. The other values of $n$ give 7, 70 and 700."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0580 syllabus 2028-2030, C1.8.1",
+    "Pimentel & Wall, Cambridge IGCSE Mathematics Core and Extended, ch.7 (Indices and standard form)"
+  ]
+}

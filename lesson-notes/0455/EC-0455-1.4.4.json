@@ -1,0 +1,110 @@
+{
+  "objective_code": "EC-0455-1.4.4",
+  "summary": "A PPC shifts outwards when the quantity or quality of an economy's resources rises, showing economic growth, and shifts inwards when they fall.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "When the limit itself moves",
+      "body": "A PPC is drawn for the resources and technology an economy has **now**. If those change, the maximum it can produce changes too, so the **whole curve shifts** to a new position.\n\n- **Outward shift** (away from the origin): productive capacity has **increased**. This shows **economic growth**.\n- **Inward shift** (towards the origin): productive capacity has **decreased**."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 570 310\" font-family=\"Arial\" font-size=\"13\" fill=\"#222\"><defs><marker id=\"a\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#333\"/></marker><marker id=\"r\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#a51d2d\"/></marker></defs><rect width=\"570\" height=\"310\" fill=\"#ffffff\"/><text x=\"140\" y=\"24\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">Outward shift: growth</text><line x1=\"40\" y1=\"270\" x2=\"40\" y2=\"50\" stroke=\"#333\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><line x1=\"40\" y1=\"270\" x2=\"255\" y2=\"270\" stroke=\"#333\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><path d=\"M40,140 A130,130 0 0 1 170,270\" fill=\"none\" stroke=\"#1a5fb4\" stroke-width=\"3\" /><path d=\"M40,90 A180,180 0 0 1 220,270\" fill=\"none\" stroke=\"#a51d2d\" stroke-width=\"3\" stroke-dasharray=\"7 4\"/><text x=\"78\" y=\"222\" text-anchor=\"start\" fill=\"#1a5fb4\" font-weight=\"bold\">PPC1</text><text x=\"182\" y=\"130\" text-anchor=\"start\" fill=\"#a51d2d\" font-weight=\"bold\">PPC2</text><text x=\"145\" y=\"295\" text-anchor=\"middle\" fill=\"#222\">Capital goods</text><text x=\"26\" y=\"160\" text-anchor=\"middle\" transform=\"rotate(-90 26 160)\">Consumer goods</text><line x1=\"135\" y1=\"175\" x2=\"163\" y2=\"147\" stroke=\"#333\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"425\" y=\"24\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">Inward shift: decline</text><line x1=\"325\" y1=\"270\" x2=\"325\" y2=\"50\" stroke=\"#333\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><line x1=\"325\" y1=\"270\" x2=\"540\" y2=\"270\" stroke=\"#333\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><path d=\"M325,90 A180,180 0 0 1 505,270\" fill=\"none\" stroke=\"#1a5fb4\" stroke-width=\"3\" /><path d=\"M325,140 A130,130 0 0 1 455,270\" fill=\"none\" stroke=\"#a51d2d\" stroke-width=\"3\" stroke-dasharray=\"7 4\"/><text x=\"467\" y=\"130\" text-anchor=\"start\" fill=\"#1a5fb4\" font-weight=\"bold\">PPC1</text><text x=\"363\" y=\"222\" text-anchor=\"start\" fill=\"#a51d2d\" font-weight=\"bold\">PPC2</text><text x=\"430\" y=\"295\" text-anchor=\"middle\" fill=\"#222\">Capital goods</text><text x=\"311\" y=\"160\" text-anchor=\"middle\" transform=\"rotate(-90 311 160)\">Consumer goods</text><line x1=\"449\" y1=\"146\" x2=\"421\" y2=\"174\" stroke=\"#333\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/></svg>",
+      "caption": "In each panel the PPC shifts from PPC1 to PPC2.",
+      "alt": "Two PPC diagrams with capital goods and consumer goods on the axes. In the first, the curve shifts outwards from PPC1 to PPC2, showing growth. In the second, it shifts inwards from PPC1 to PPC2, showing decline."
+    },
+    {
+      "type": "explanation",
+      "heading": "Causes",
+      "body": "The PPC shifts when there is a change in the **quantity** or **quality** of the factors of production.\n\n**Outward shifts**\n- **Investment**: firms buy more machines and build more factories, so there is more capital.\n- **New technology**: the same resources can produce more.\n- **Education and training**: workers become more skilled and more productive.\n- **A larger labour force**: for example, workers move in from other countries (net immigration).\n- **Discovery of new resources**, such as an oil field or mineral deposit.\n\n**Inward shifts**\n- **Natural disasters** such as earthquakes and floods destroy farmland, factories and roads.\n- **War** destroys capital and costs lives.\n- **A smaller labour force**: for example, many workers leave the country (net emigration).\n- **Running out of a natural resource**, such as a mine that has been emptied."
+    },
+    {
+      "type": "explanation",
+      "heading": "Consequences",
+      "body": "After an **outward shift**, the economy can make more of **both** products. If it uses this extra capacity, output and incomes can rise, more jobs may be created, and living standards can improve. Combinations that used to be unattainable can now be reached.\n\nAfter an **inward shift**, the economy can make less. Incomes and living standards are likely to fall, and it becomes harder to provide enough goods and services.\n\nAn outward shift gives the economy the **ability** to produce more. Actual output rises only if the new resources are put to use."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Shift of a PPC",
+          "meaning": "A movement of the whole curve, caused by a change in the quantity or quality of factors of production."
+        },
+        {
+          "term": "Economic growth",
+          "meaning": "An increase in an economy's output over time. An outward shift of the PPC shows growth in what it is able to produce."
+        },
+        {
+          "term": "Productive capacity",
+          "meaning": "The maximum output an economy can produce with its existing resources and technology."
+        },
+        {
+          "term": "Investment",
+          "meaning": "Spending on capital goods, such as machinery and factories."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "Explain how increased government spending on education could shift a country's PPC outwards.",
+      "steps": [
+        "Link the spending to a factor of production: education affects **labour**.",
+        "Say how that factor changes: workers gain knowledge and skills, so the **quality** of labour rises.",
+        "Link quality to output: more skilled workers are more productive, so each can make more in the same time.",
+        "Link this to the curve: the maximum possible output of both products rises, so the whole PPC moves away from the origin."
+      ],
+      "answer": "Education improves workers' skills, which raises the quality and productivity of labour. The economy can now produce more of both products with the same number of workers, so its productive capacity rises and the PPC shifts outwards."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Saying lower unemployment shifts the PPC. It moves the **production point** from inside the curve towards it. The curve stays still because those workers were already counted as available.",
+        "Moving the point along the curve when the question describes new resources or technology. Those change the limit, so draw a **new curve**.",
+        "Listing a cause without explaining it. 'New technology' needs 'so more can be produced with the same resources'."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "If asked to **draw** a shift, show both curves, label them PPC1 and PPC2, and add an arrow for the direction. Then **explain** with a chain: cause, change in the quantity or quality of resources, change in productive capacity, shift."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Which change would shift a country's PPC outwards?",
+      "options": [
+        "Unemployed workers finding jobs in local firms",
+        "A switch of resources from cars to clothing",
+        "Many skilled workers emigrating to other countries",
+        "Firms investing in more advanced machinery"
+      ],
+      "answer": "D",
+      "explanation": "More and better capital raises productive capacity. Finding jobs moves the point towards the curve, and switching resources is a movement along it."
+    },
+    {
+      "prompt": "An earthquake destroys many factories and roads. What is the most likely effect on the PPC?",
+      "options": [
+        "It shifts inwards, as there is less capital",
+        "It shifts outwards, as rebuilding is needed",
+        "It does not move, but output slides along it",
+        "It does not move, as demand has not changed"
+      ],
+      "answer": "A",
+      "explanation": "Factories and roads are capital. Losing them lowers the maximum the economy can produce."
+    },
+    {
+      "prompt": "What does an outward shift of the PPC show?",
+      "options": [
+        "Fewer resources are now being used for both products",
+        "One product has been given up to make more of another",
+        "The economy is now able to produce more than before",
+        "The economy's unemployed workers have all found jobs"
+      ],
+      "answer": "C",
+      "explanation": "The limit has moved outwards, so productive capacity has grown. Whether output rises depends on the resources being used."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE Economics 0455 syllabus, 1.4.4",
+    "Hoang and Ducie, Cambridge IGCSE and O Level Economics, pp. 23-26"
+  ]
+}

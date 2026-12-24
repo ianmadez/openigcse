@@ -141,6 +141,32 @@ async function run() {
   const [mcq, short, structured] = bank as Array<{ id: string; max_marks: number }>;
   if (!mcq || !short || !structured) return;
 
+  // ---- the bank holds one of each question
+  const copyOf = (index: number, change: object = {}) => ({ ...questions[index], ...change });
+  const { error: copyError } = await a.guardian.client.from("question_templates").insert(copyOf(0, { prompt_template: "  Probe   MCQ " }));
+  check("an exact copy of a question is refused", copyError?.code === "23505", copyError?.code ?? "accepted");
+  const { error: reordered } = await a.guardian.client.from("question_templates").insert(
+    copyOf(0, { options_schema: [{ letter: "A", text: "two", correct: false }, { letter: "B", text: "one", correct: true }] }),
+  );
+  check("the same question with its options reordered is refused", reordered?.code === "23505", reordered?.code ?? "accepted");
+  const { data: variant, error: variantError } = await a.guardian.client
+    .from("question_templates")
+    .insert(copyOf(1, { prompt_template: "probe short answer" }))
+    .select("id")
+    .single();
+  check("a question that differs, even by a capital, is accepted", !variantError, variantError?.message);
+  const { data: keys, error: keysError } = await a.guardian.client.rpc("question_content_keys", { p_rows: [questions[2], questions[0]] });
+  const { data: stored } = await a.guardian.client.from("question_templates").select("content_key").eq("id", structured.id).single();
+  check("the fingerprint of an unsaved question matches the saved one", !keysError && keys?.[0]?.content_key === stored?.content_key, keysError?.message);
+
+  // ---- written practice shows its answer, a paper's question does not
+  const { data: practice, error: practiceError } = await a.learner.client.rpc("question_answer", { p_question_id: variant?.id });
+  check("learner can open the answer to a practice question", practice?.[0]?.model_answer === "Probe model", practiceError?.message);
+  const { error: strangerAnswer } = await b.guardian.client.rpc("question_answer", { p_question_id: variant?.id });
+  check("other household cannot open the answer", Boolean(strangerAnswer), strangerAnswer?.message ?? "accepted");
+  const { error: choiceAnswer } = await a.learner.client.rpc("question_answer", { p_question_id: mcq.id });
+  check("a multiple-choice key is never given out", Boolean(choiceAnswer), choiceAnswer?.message ?? "accepted");
+
   const { data: quiz, error: quizError } = await a.guardian.client
     .from("term_assessments")
     .insert({
@@ -166,6 +192,9 @@ async function run() {
     })),
   );
   check("guardian adds the questions to the quiz", !itemsError, itemsError?.message);
+
+  const { error: peek } = await a.learner.client.rpc("question_answer", { p_question_id: short.id });
+  check("learner cannot open the answer while it is on a paper", Boolean(peek), peek?.message ?? "accepted");
 
   // ---- guardian B is kept out
   const { data: bSeesBank } = await b.guardian.client.from("question_templates").select("id").eq("household_id", a.id);

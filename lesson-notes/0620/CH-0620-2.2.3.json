@@ -1,0 +1,96 @@
+{
+  "objective_code": "CH-0620-2.2.3",
+  "summary": "The proton number, also called the atomic number, is the number of protons in the nucleus of an atom, and it tells you which element the atom is.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "The number that identifies an element",
+      "body": "The **proton number** or **atomic number** is **the number of protons in the nucleus of an atom**. The two names mean exactly the same thing.\n\nEvery atom of an element has the **same proton number**. Any atom with 6 protons is carbon; any atom with 7 protons is nitrogen. Change the number of protons and you have a different element.\n\nElements in the Periodic Table are arranged in order of **increasing proton number**."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 625 214' font-family='Arial, sans-serif' font-size='13'><rect width='625' height='214' fill='#ffffff'/><text x='100' y='24' fill='#0f172a' text-anchor='middle' font-weight='bold'>Periodic Table box</text><rect x='40' y='40' width='120' height='130' fill='#f8fafc' stroke='#334155' stroke-width='2'/><text x='100' y='66' fill='#dc2626' text-anchor='middle' font-size='20' font-weight='bold'>11</text><text x='100' y='107' fill='#0f172a' text-anchor='middle' font-size='32' font-weight='bold'>Na</text><text x='100' y='130' fill='#0f172a' text-anchor='middle'>sodium</text><text x='100' y='157' fill='#0f172a' text-anchor='middle' font-size='16'>23</text><line x1='196' y1='60' x2='128.2' y2='60' stroke='#dc2626' stroke-width='2'/><polygon points='118,60 128.2,54.9 128.2,65.1' fill='#dc2626'/><text x='202' y='57' fill='#dc2626' text-anchor='start'>atomic number:</text><text x='202' y='73' fill='#dc2626' text-anchor='start'>11 protons</text><line x1='320' y1='20' x2='320' y2='200' stroke='#94a3b8' stroke-width='1'/><text x='465' y='24' fill='#0f172a' text-anchor='middle' font-weight='bold'>One more proton, a different element</text><circle cx='370' cy='90' r='12' fill='#dc2626' stroke='#334155' stroke-width='1'/><text x='370' y='94.6' fill='#ffffff' text-anchor='middle' font-size='13.2' font-weight='bold'>+</text><text x='370' y='144' fill='#0f172a' text-anchor='middle'>hydrogen</text><text x='370' y='163' fill='#dc2626' text-anchor='middle' font-weight='bold'>1 proton</text><circle cx='454' cy='79' r='12' fill='#dc2626' stroke='#334155' stroke-width='1'/><text x='454' y='83.6' fill='#ffffff' text-anchor='middle' font-size='13.2' font-weight='bold'>+</text><circle cx='476' cy='79' r='12' fill='#64748b' stroke='#334155' stroke-width='1'/><circle cx='454' cy='101' r='12' fill='#64748b' stroke='#334155' stroke-width='1'/><circle cx='476' cy='101' r='12' fill='#dc2626' stroke='#334155' stroke-width='1'/><text x='476' y='105.6' fill='#ffffff' text-anchor='middle' font-size='13.2' font-weight='bold'>+</text><text x='465' y='144' fill='#0f172a' text-anchor='middle'>helium</text><text x='465' y='163' fill='#dc2626' text-anchor='middle' font-weight='bold'>2 protons</text><circle cx='560' cy='90' r='12' fill='#64748b' stroke='#334155' stroke-width='1'/><circle cx='584' cy='90' r='12' fill='#64748b' stroke='#334155' stroke-width='1'/><circle cx='572' cy='110.8' r='12' fill='#dc2626' stroke='#334155' stroke-width='1'/><text x='572' y='115.3' fill='#ffffff' text-anchor='middle' font-size='13.2' font-weight='bold'>+</text><circle cx='548' cy='110.8' r='12' fill='#64748b' stroke='#334155' stroke-width='1'/><circle cx='536' cy='90' r='12' fill='#dc2626' stroke='#334155' stroke-width='1'/><text x='536' y='94.6' fill='#ffffff' text-anchor='middle' font-size='13.2' font-weight='bold'>+</text><circle cx='548' cy='69.2' r='12' fill='#64748b' stroke='#334155' stroke-width='1'/><circle cx='572' cy='69.2' r='12' fill='#dc2626' stroke='#334155' stroke-width='1'/><text x='572' y='73.8' fill='#ffffff' text-anchor='middle' font-size='13.2' font-weight='bold'>+</text><text x='560' y='144' fill='#0f172a' text-anchor='middle'>lithium</text><text x='560' y='163' fill='#dc2626' text-anchor='middle' font-weight='bold'>3 protons</text><circle cx='402' cy='190' r='8' fill='#dc2626' stroke='#334155' stroke-width='1'/><text x='402' y='193' fill='#ffffff' text-anchor='middle' font-size='8.8' font-weight='bold'>+</text><text x='416' y='194' fill='#0f172a' text-anchor='start'>proton</text><circle cx='482' cy='190' r='8' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='496' y='194' fill='#0f172a' text-anchor='start'>neutron</text></svg>",
+      "caption": "In the Cambridge Periodic Table, the atomic number is the number above the symbol. The nuclei on the right show why it identifies the element.",
+      "alt": "Left: Periodic Table box for sodium with atomic number 11 above the symbol Na and 23 below. Right: nuclei of hydrogen, helium and lithium with 1, 2 and 3 protons."
+    },
+    {
+      "type": "explanation",
+      "heading": "Protons and electrons",
+      "body": "An **atom** is neutral, so its number of electrons equals its number of protons. A sodium atom has proton number 11, so it has 11 protons and 11 electrons.\n\nAn atom can gain or lose electrons to become an **ion**. The nucleus is not changed, so the **proton number stays the same**."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Proton number / atomic number",
+          "meaning": "The number of protons in the nucleus of an atom."
+        },
+        {
+          "term": "Ion",
+          "meaning": "A charged particle formed when an atom gains or loses electrons."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "Particle Y has 17 protons, 18 neutrons and 18 electrons. State the proton number of Y and identify the element. Explain your choice.",
+      "steps": [
+        "Proton number counts **protons only**, so it is 17. Ignore the neutrons and electrons.",
+        "Find atomic number 17 in the Periodic Table: it is chlorine.",
+        "There is one more electron than protons, so Y is a chloride ion with a 1− charge. This does not change the element, because the number of protons is still 17."
+      ],
+      "answer": "Proton number 17. Y is chlorine (as a chloride ion), because the number of protons identifies the element."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Defining proton number as \"the number of electrons\". The numbers match in a neutral atom, but not in an ion.",
+        "Leaving out **in the nucleus of an atom** from the definition.",
+        "Reading the larger number in the Periodic Table box. The atomic number is the smaller, whole number above the symbol."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "**Define** needs the exact meaning, not an example. Learn this sentence: **the number of protons in the nucleus of an atom**."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "What is the proton number of an atom?",
+      "options": [
+        "The number of protons and neutrons in its nucleus",
+        "The number of protons and electrons in the atom",
+        "The number of protons in the nucleus of the atom",
+        "The number of neutrons in the nucleus of the atom"
+      ],
+      "answer": "C",
+      "explanation": "Proton number counts protons only. Protons and neutrons added together give the mass number."
+    },
+    {
+      "prompt": "An atom has 12 protons, 13 neutrons and 12 electrons. What is its atomic number?",
+      "options": [
+        "12",
+        "13",
+        "24",
+        "25"
+      ],
+      "answer": "A",
+      "explanation": "The atomic number is the number of protons, which is 12. The total of 25 is the mass number."
+    },
+    {
+      "prompt": "A potassium atom has proton number 19. It loses one electron to form an ion. What is the proton number of the ion?",
+      "options": [
+        "18",
+        "20",
+        "1",
+        "19"
+      ],
+      "answer": "D",
+      "explanation": "Losing an electron does not change the nucleus. The ion still has 19 protons, so it is still potassium."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0620 syllabus 2026-2028, 2.2.3",
+    "Earl, Cambridge IGCSE Chemistry, ch.3, pp.44-46"
+  ]
+}

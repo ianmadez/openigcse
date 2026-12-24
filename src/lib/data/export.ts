@@ -18,6 +18,7 @@ export const HOUSEHOLD_TABLES = [
   "fsrs_retention_items",
   "fsrs_review_log",
   "mistake_notebook",
+  "mistake_attempts",
   "question_templates",
   "term_assessments",
   "assessment_items",

@@ -78,8 +78,7 @@ test("a full school day", async ({ browser }) => {
   const options = learner.getByRole("radiogroup", { name: "Answer options" });
   await options.getByRole("radio").filter({ hasText: "Surplus" }).click();
   await learner.getByRole("button", { name: "Check answer" }).click();
-  await learner.getByRole("button", { name: "Add to my notebook" }).click();
-  await expect(learner.getByRole("button", { name: "Add to my notebook" })).toBeHidden({ timeout: 30_000 });
+  await expect(learner.getByText("This is in your mistake notebook.")).toBeVisible({ timeout: 30_000 });
   await learner.goto("/today", { waitUntil: "networkidle" });
 
   // ---- break request, answered by the parent
@@ -131,6 +130,7 @@ test("a full school day", async ({ browser }) => {
   await expect(learner.getByRole("link", { name: /E2E weekly quiz/ })).not.toContainText("Waiting for marks");
   await learner.getByRole("link", { name: /E2E weekly quiz/ }).click();
   await expect(learner.getByText(/2\s*(\/|of)\s*2/).first()).toBeVisible();
-  await learner.goto("/review", { waitUntil: "networkidle" });
-  await expect(learner.getByRole("tab", { name: "Mistake notebook (1)" })).toBeVisible();
+  // It comes back tomorrow, so nothing is ready yet and it is listed as coming back.
+  await learner.goto("/review?tab=notebook", { waitUntil: "networkidle" });
+  await expect(learner.getByRole("heading", { name: "Coming back (1)" })).toBeVisible();
 });

@@ -1,0 +1,97 @@
+{
+  "objective_code": "BI-0610-1.2.7",
+  "summary": "Organisms that share a more recent ancestor have more similar DNA base sequences, because there has been less time for differences to build up.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Why the sequences become different",
+      "body": "When organisms reproduce, their **DNA** is copied and passed on. Now and then a base changes, which is called a **mutation**. Over many generations these changes build up in the **base sequence**.\n\nWhen one ancestor species splits into two groups that no longer breed with each other, both groups start with almost the same base sequences. From then on, each group collects its **own** changes.\n\n- **Recent ancestor:** little time since the split, so few changes. The base sequences are **more similar**.\n- **Distant ancestor:** a long time since the split, so many changes. The base sequences are **less similar**."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 660 262' font-family='Arial, sans-serif' font-size='13'><rect width='660' height='262' fill='#ffffff'/><path d='M80 130 L200 130' fill='none' stroke='#334155' stroke-width='2'/><path d='M200 130 L200 70 L330 70 M200 130 L200 200 L480 200' fill='none' stroke='#334155' stroke-width='2'/><path d='M330 70 L330 40 L480 40 M330 70 L330 100 L480 100' fill='none' stroke='#334155' stroke-width='2'/><circle cx='200' cy='130' r='6' fill='#b45309'/><circle cx='330' cy='70' r='6' fill='#4f46e5'/><text x='190' y='150' font-size='12' fill='#b45309' text-anchor='end'>distant common</text><text x='190' y='165' font-size='12' fill='#b45309' text-anchor='end'>ancestor</text><text x='320' y='42' font-size='12' fill='#4f46e5' text-anchor='end'>more recent</text><text x='320' y='57' font-size='12' fill='#4f46e5' text-anchor='end'>common ancestor</text><text x='490' y='36' font-size='13' fill='#0f172a' text-anchor='start' font-weight='bold'>Species X</text><text x='496.5' y='56' font-size='13' fill='#0f172a' text-anchor='middle'>A</text><text x='510.5' y='56' font-size='13' fill='#0f172a' text-anchor='middle'>T</text><text x='524.5' y='56' font-size='13' fill='#0f172a' text-anchor='middle'>G</text><text x='538.5' y='56' font-size='13' fill='#0f172a' text-anchor='middle'>C</text><text x='552.5' y='56' font-size='13' fill='#0f172a' text-anchor='middle'>C</text><rect x='560' y='43' width='13' height='17' fill='#fef3c7'/><text x='566.5' y='56' font-size='13' fill='#0f172a' text-anchor='middle'>G</text><text x='580.5' y='56' font-size='13' fill='#0f172a' text-anchor='middle'>T</text><text x='594.5' y='56' font-size='13' fill='#0f172a' text-anchor='middle'>T</text><text x='608.5' y='56' font-size='13' fill='#0f172a' text-anchor='middle'>G</text><text x='622.5' y='56' font-size='13' fill='#0f172a' text-anchor='middle'>A</text><text x='490' y='96' font-size='13' fill='#0f172a' text-anchor='start' font-weight='bold'>Species Y</text><text x='496.5' y='116' font-size='13' fill='#0f172a' text-anchor='middle'>A</text><text x='510.5' y='116' font-size='13' fill='#0f172a' text-anchor='middle'>T</text><text x='524.5' y='116' font-size='13' fill='#0f172a' text-anchor='middle'>G</text><text x='538.5' y='116' font-size='13' fill='#0f172a' text-anchor='middle'>C</text><text x='552.5' y='116' font-size='13' fill='#0f172a' text-anchor='middle'>C</text><text x='566.5' y='116' font-size='13' fill='#0f172a' text-anchor='middle'>A</text><text x='580.5' y='116' font-size='13' fill='#0f172a' text-anchor='middle'>T</text><text x='594.5' y='116' font-size='13' fill='#0f172a' text-anchor='middle'>T</text><rect x='602' y='103' width='13' height='17' fill='#fef3c7'/><text x='608.5' y='116' font-size='13' fill='#0f172a' text-anchor='middle'>C</text><text x='622.5' y='116' font-size='13' fill='#0f172a' text-anchor='middle'>A</text><text x='490' y='196' font-size='13' fill='#0f172a' text-anchor='start' font-weight='bold'>Species Z</text><text x='496.5' y='216' font-size='13' fill='#0f172a' text-anchor='middle'>A</text><rect x='504' y='203' width='13' height='17' fill='#fef3c7'/><text x='510.5' y='216' font-size='13' fill='#0f172a' text-anchor='middle'>C</text><text x='524.5' y='216' font-size='13' fill='#0f172a' text-anchor='middle'>G</text><rect x='532' y='203' width='13' height='17' fill='#fef3c7'/><text x='538.5' y='216' font-size='13' fill='#0f172a' text-anchor='middle'>T</text><text x='552.5' y='216' font-size='13' fill='#0f172a' text-anchor='middle'>C</text><text x='566.5' y='216' font-size='13' fill='#0f172a' text-anchor='middle'>A</text><text x='580.5' y='216' font-size='13' fill='#0f172a' text-anchor='middle'>T</text><rect x='588' y='203' width='13' height='17' fill='#fef3c7'/><text x='594.5' y='216' font-size='13' fill='#0f172a' text-anchor='middle'>A</text><text x='608.5' y='216' font-size='13' fill='#0f172a' text-anchor='middle'>G</text><rect x='616' y='203' width='13' height='17' fill='#fef3c7'/><text x='622.5' y='216' font-size='13' fill='#0f172a' text-anchor='middle'>G</text><line x1='80' y1='232' x2='480' y2='232' stroke='#334155' stroke-width='1.5'/><polygon points='480,232 471.9,228.1 471.9,235.9' fill='#334155'/><text x='280' y='250' font-size='12' fill='#0f172a' text-anchor='middle'>time</text></svg>",
+      "caption": "X and Y split from each other recently, so their sequences are more alike. Shaded bases have changed since the distant ancestor. (Invented sequences.)",
+      "alt": "Branching tree with time running left to right. A distant common ancestor leads to species Z and to a more recent common ancestor of X and Y. X and Y differ at 2 of 10 bases; Z differs from each of them at 5."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Base sequence",
+          "meaning": "The order of the bases A, T, C and G along DNA."
+        },
+        {
+          "term": "Common ancestor",
+          "meaning": "A species in the past from which two or more later species evolved."
+        },
+        {
+          "term": "Closely related",
+          "meaning": "Sharing a more recent common ancestor."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "The same length of DNA was compared in four species. Compared with species P, species Q had 12 base differences, species R had 85 and species S had 240. Which species is most closely related to P? Explain your answer. (Invented data.)",
+      "steps": [
+        "Use the data: Q has the fewest base differences from P, only 12.",
+        "Say what that means: the base sequences of P and Q are the most similar.",
+        "Link it to ancestry: P and Q share a more recent common ancestor than P shares with R or S.",
+        "Give the reason: there has been less time for changes to build up in their DNA since they split."
+      ],
+      "answer": "Q. It has the fewest differences from P (12, compared with 85 and 240), so their base sequences are the most similar. P and Q share the most recent common ancestor, so there has been the least time for changes in the DNA to build up."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Saying the DNA is \"the same\". Closely related species have more similar base sequences, not identical ones.",
+        "Saying only distantly related species have mutations. Changes happen in every group; the difference is how much time they have had to build up.",
+        "Saying species P evolved from species Q. Both living species evolved from a common ancestor.",
+        "Writing \"similar DNA\" without mentioning the **base sequence**."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "**Explain** needs the link, not just the fact. Join the ideas: more recent common ancestor, less time for changes, **more similar base sequences**. Use comparing words such as **more** and **fewer**, and quote numbers if you are given them."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Why do two species with a recent common ancestor have very similar base sequences?",
+      "options": [
+        "They live in the same habitat, so their DNA is alike",
+        "There has been little time for changes to build up",
+        "Their DNA stopped changing after they had split",
+        "They need the same bases because they eat the same food"
+      ],
+      "answer": "B",
+      "explanation": "Both groups began with almost the same sequences, and there has been little time since the split for differences to build up."
+    },
+    {
+      "prompt": "Compared with species K, the number of base differences is: L 40, M 9, N 150, O 72. Which species shares the most distant ancestor with K?",
+      "options": [
+        "Species L",
+        "Species M",
+        "Species N",
+        "Species O"
+      ],
+      "answer": "C",
+      "explanation": "N has the most differences (150), so its base sequence is the least similar and its shared ancestor with K is the most distant."
+    },
+    {
+      "prompt": "In the diagram in the notes, which statement is correct?",
+      "options": [
+        "X and Y are more closely related than X and Z",
+        "Y and Z are more closely related than X and Y",
+        "X and Z have the most similar base sequences",
+        "Species X and species Y evolved from species Z"
+      ],
+      "answer": "A",
+      "explanation": "X and Y share the more recent common ancestor and their sequences differ at the fewest bases. Z is a separate branch, not their ancestor."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0610 syllabus 2026-2028, 1.2.7",
+    "Mackean, Cambridge IGCSE Biology, pp.11-14"
+  ]
+}

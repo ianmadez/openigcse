@@ -1,0 +1,114 @@
+{
+  "objective_code": "EN-0500-1.1.6",
+  "summary": "Name the device if you can, but earn your marks by explaining what the words suggest and how they make the reader see, hear or feel something.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Literal and figurative",
+      "body": "**Literal** language means exactly what it says: *The rain was heavy.* **Figurative** language describes one thing in terms of another, so that we understand it in a new way: *Rain needled the windows.*\n\n**Imagery** is language that creates a picture or appeals to any of the senses: sight, sound, touch, taste or smell."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Simile",
+          "meaning": "A comparison using 'like' or 'as': the bus wheezed like a tired dog."
+        },
+        {
+          "term": "Metaphor",
+          "meaning": "Describing something as if it were something else: the road was a black ribbon."
+        },
+        {
+          "term": "Personification",
+          "meaning": "Giving human actions or feelings to something that is not human: the wind begged to be let in."
+        },
+        {
+          "term": "Onomatopoeia",
+          "meaning": "A word that sounds like what it means: hiss, crackle, thud."
+        },
+        {
+          "term": "Alliteration",
+          "meaning": "Repeating a consonant sound at the start of nearby words: the slow, silent snow."
+        },
+        {
+          "term": "Hyperbole",
+          "meaning": "Deliberate exaggeration for effect: I waited a thousand years."
+        }
+      ]
+    },
+    {
+      "type": "explanation",
+      "heading": "Respond, do not just spot",
+      "body": "Naming a device shows that you noticed it. **Responding** means explaining how it works. Ask three questions:\n\n1. What do the words **mean** here?\n2. What do they **suggest**? These extra associations are called **connotations**.\n3. What does the reader see, hear or feel **because of** that choice?"
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 326\" font-family=\"Arial, sans-serif\"><rect width=\"680\" height=\"326\" fill=\"#ffffff\"/><text x=\"340\" y=\"28\" font-size=\"17\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">Unpacking the image: “Rain needled the windows”</text><rect x=\"30\" y=\"50\" width=\"180\" height=\"60\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"/><text x=\"120\" y=\"75\" font-size=\"13\" fill=\"#4b5563\" text-anchor=\"middle\">What is described</text><text x=\"120\" y=\"97\" font-size=\"18\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">rain</text><rect x=\"470\" y=\"50\" width=\"180\" height=\"60\" rx=\"8\" fill=\"#fef9c3\" stroke=\"#b45309\" stroke-width=\"1.5\"/><text x=\"560\" y=\"75\" font-size=\"13\" fill=\"#4b5563\" text-anchor=\"middle\">What it is compared to</text><text x=\"560\" y=\"97\" font-size=\"18\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">needles</text><line x1=\"210\" y1=\"80\" x2=\"470\" y2=\"80\" stroke=\"#4b5563\" stroke-width=\"2\"/><text x=\"340\" y=\"70\" font-size=\"13\" fill=\"#4b5563\" text-anchor=\"middle\">compared by the verb “needled”</text><line x1=\"120\" y1=\"110\" x2=\"120\" y2=\"134\" stroke=\"#4b5563\" stroke-width=\"2\"/><line x1=\"560\" y1=\"110\" x2=\"560\" y2=\"134\" stroke=\"#4b5563\" stroke-width=\"2\"/><line x1=\"120\" y1=\"134\" x2=\"560\" y2=\"134\" stroke=\"#4b5563\" stroke-width=\"2\"/><line x1=\"340\" y1=\"134\" x2=\"340\" y2=\"151\" stroke=\"#4b5563\" stroke-width=\"2\"/><polygon points=\"334,150 346,150 340,158\" fill=\"#4b5563\"/><rect x=\"130\" y=\"160\" width=\"420\" height=\"60\" rx=\"8\" fill=\"#ffffff\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><text x=\"340\" y=\"185\" font-size=\"13\" fill=\"#4b5563\" text-anchor=\"middle\">Shared qualities</text><text x=\"340\" y=\"207\" font-size=\"17\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">thin, sharp, fast, many at once</text><line x1=\"340\" y1=\"224\" x2=\"340\" y2=\"243\" stroke=\"#4b5563\" stroke-width=\"2\"/><polygon points=\"334,242 346,242 340,250\" fill=\"#4b5563\"/><rect x=\"70\" y=\"252\" width=\"540\" height=\"60\" rx=\"8\" fill=\"#dcfce7\" stroke=\"#166534\" stroke-width=\"1.5\"/><text x=\"340\" y=\"277\" font-size=\"13\" fill=\"#4b5563\" text-anchor=\"middle\">Effect on the reader</text><text x=\"340\" y=\"299\" font-size=\"17\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">the rain seems to attack, so the journey feels hostile</text></svg>",
+      "caption": "Follow the comparison down to its effect. The shared qualities are where your explanation comes from.",
+      "alt": "Diagram linking rain and needles through the verb needled. Shared qualities are thin, sharp, fast and many at once. The effect is that the rain seems to attack, so the journey feels hostile."
+    },
+    {
+      "type": "worked_example",
+      "question": "How does the writer use language to describe the bus journey?\n\n> The old bus wheezed up the hill like a tired dog. Rain needled the windows, and behind us the road was a black ribbon, slipping away.",
+      "steps": [
+        "**'wheezed ... like a tired dog'** is a simile. *Wheezed* is the sound of someone short of breath, so the bus seems old and weak. The dog makes us pity it rather than fear it.",
+        "**'Rain needled'** is a metaphor inside a verb. Needles are thin and sharp, so the rain seems to stab at the glass, and the world outside feels unfriendly.",
+        "**'a black ribbon, slipping away'** is a metaphor. A ribbon is narrow and smooth, and *slipping* suggests something you cannot hold, as if home is being lost.",
+        "Look for a pattern: a weak bus, attacking rain and a disappearing road all make the passengers seem vulnerable."
+      ],
+      "answer": "The writer makes the journey feel uneasy. The bus is frail, 'wheezed' suggesting it can hardly breathe, while the rain 'needled' the glass as if attacking. The road 'slipping away' hints that the passengers are losing their link with home."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Listing devices with no explanation: 'There is a simile and a metaphor.'",
+        "Using empty comments that fit any text, such as 'it makes the reader want to read on'.",
+        "Repeating the image instead of explaining it: 'the rain is like needles because it needled'.",
+        "Calling every comparison a simile. Without 'like' or 'as', it is probably a metaphor.",
+        "Quoting a whole sentence when two or three words carry the effect."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "Choose a few powerful words or phrases and write about each one in depth. Give the **meaning in context**, then the **connotations**, then the **effect**. An accurate explanation without the device's name is worth more than a name without an explanation."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Which device is used in 'Her voice was a blade'?",
+      "options": [
+        "Simile",
+        "Metaphor",
+        "Onomatopoeia",
+        "Alliteration"
+      ],
+      "answer": "B",
+      "explanation": "The voice is described as if it actually were a blade. There is no 'like' or 'as', so it is a metaphor and not a simile."
+    },
+    {
+      "prompt": "Which sentence uses personification?",
+      "options": [
+        "The fire was as orange as a ripe mango",
+        "The fire spat and crackled in the grate",
+        "The fire was hot enough to melt mountains",
+        "The fire sulked and refused to warm us"
+      ],
+      "answer": "D",
+      "explanation": "Sulking and refusing are human behaviour. The others are a simile, sound words and hyperbole."
+    },
+    {
+      "prompt": "'The empty house swallowed our footsteps.' Which comment explains the effect best?",
+      "options": [
+        "'Swallowed' makes the house seem alive, as if it could consume the visitors too",
+        "'Swallowed' is a good word because it makes the reader want to carry on reading",
+        "'Swallowed' tells us that the visitors were walking through an empty old house",
+        "'Swallowed' is a figurative word, and writers often use figurative language here"
+      ],
+      "answer": "A",
+      "explanation": "It explains what the word suggests, a living and threatening house, and how that affects us. The others are vague, retell the sentence or only label it."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE First Language English 0500 syllabus 2027-2029, 1.1.6"
+  ]
+}

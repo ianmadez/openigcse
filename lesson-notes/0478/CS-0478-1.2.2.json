@@ -1,0 +1,111 @@
+{
+  "objective_code": "CS-0478-1.2.2",
+  "summary": "A sound wave is sampled at regular intervals and each measurement is stored in binary; a higher sample rate or resolution is more accurate but makes a larger file.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Why sound must be sampled",
+      "body": "Sound is a wave that changes smoothly all the time: it is **analogue**. A computer can store only binary, so the wave has to be turned into a list of numbers. This is done by **sampling**: measuring the height (**amplitude**) of the wave at regular intervals and storing each measurement as a binary number."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 352\" font-family=\"Arial, sans-serif\"><rect width=\"640\" height=\"352\" fill=\"#ffffff\"/><text x=\"330\" y=\"26\" font-size=\"17\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">Sampling a sound wave with a sample resolution of 3 bits</text><line x1=\"75\" y1=\"255\" x2=\"605\" y2=\"255\" stroke=\"#d1d5db\" stroke-width=\"1\"/><text x=\"64\" y=\"260\" font-size=\"13\" fill=\"#4b5563\" text-anchor=\"end\">0</text><line x1=\"75\" y1=\"228\" x2=\"605\" y2=\"228\" stroke=\"#d1d5db\" stroke-width=\"1\"/><text x=\"64\" y=\"233\" font-size=\"13\" fill=\"#4b5563\" text-anchor=\"end\">1</text><line x1=\"75\" y1=\"201\" x2=\"605\" y2=\"201\" stroke=\"#d1d5db\" stroke-width=\"1\"/><text x=\"64\" y=\"206\" font-size=\"13\" fill=\"#4b5563\" text-anchor=\"end\">2</text><line x1=\"75\" y1=\"174\" x2=\"605\" y2=\"174\" stroke=\"#d1d5db\" stroke-width=\"1\"/><text x=\"64\" y=\"179\" font-size=\"13\" fill=\"#4b5563\" text-anchor=\"end\">3</text><line x1=\"75\" y1=\"147\" x2=\"605\" y2=\"147\" stroke=\"#d1d5db\" stroke-width=\"1\"/><text x=\"64\" y=\"152\" font-size=\"13\" fill=\"#4b5563\" text-anchor=\"end\">4</text><line x1=\"75\" y1=\"120\" x2=\"605\" y2=\"120\" stroke=\"#d1d5db\" stroke-width=\"1\"/><text x=\"64\" y=\"125\" font-size=\"13\" fill=\"#4b5563\" text-anchor=\"end\">5</text><line x1=\"75\" y1=\"93\" x2=\"605\" y2=\"93\" stroke=\"#d1d5db\" stroke-width=\"1\"/><text x=\"64\" y=\"98\" font-size=\"13\" fill=\"#4b5563\" text-anchor=\"end\">6</text><line x1=\"75\" y1=\"66\" x2=\"605\" y2=\"66\" stroke=\"#d1d5db\" stroke-width=\"1\"/><text x=\"64\" y=\"71\" font-size=\"13\" fill=\"#4b5563\" text-anchor=\"end\">7</text><line x1=\"75\" y1=\"58\" x2=\"75\" y2=\"262\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><line x1=\"75\" y1=\"262\" x2=\"605\" y2=\"262\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><text x=\"24\" y=\"160\" font-size=\"14\" fill=\"#4b5563\" text-anchor=\"middle\" transform=\"rotate(-90 24 160)\">Amplitude level</text><line x1=\"90\" y1=\"262\" x2=\"90\" y2=\"174\" stroke=\"#b45309\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/><line x1=\"152\" y1=\"262\" x2=\"152\" y2=\"120\" stroke=\"#b45309\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/><line x1=\"214\" y1=\"262\" x2=\"214\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/><line x1=\"276\" y1=\"262\" x2=\"276\" y2=\"93\" stroke=\"#b45309\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/><line x1=\"338\" y1=\"262\" x2=\"338\" y2=\"147\" stroke=\"#b45309\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/><line x1=\"400\" y1=\"262\" x2=\"400\" y2=\"201\" stroke=\"#b45309\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/><line x1=\"462\" y1=\"262\" x2=\"462\" y2=\"228\" stroke=\"#b45309\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/><line x1=\"524\" y1=\"262\" x2=\"524\" y2=\"201\" stroke=\"#b45309\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/><line x1=\"586\" y1=\"262\" x2=\"586\" y2=\"147\" stroke=\"#b45309\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/><path d=\"M90,174.0 C100.3,164.1 131.3,130.8 152.0,114.6 C172.7,98.4 193.3,80.0 214.0,76.8 C234.7,73.7 255.3,83.1 276.0,95.7 C296.7,108.3 317.3,133.5 338.0,152.4 C358.7,171.3 379.3,195.6 400.0,209.1 C420.7,222.6 441.3,235.2 462.0,233.4 C482.7,231.6 503.3,213.6 524.0,198.3 C544.7,183.0 575.7,151.1 586.0,141.6\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><circle cx=\"90\" cy=\"174\" r=\"6\" fill=\"#b45309\"/><text x=\"90\" y=\"284\" font-size=\"15\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">011</text><circle cx=\"152\" cy=\"120\" r=\"6\" fill=\"#b45309\"/><text x=\"152\" y=\"284\" font-size=\"15\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">101</text><circle cx=\"214\" cy=\"66\" r=\"6\" fill=\"#b45309\"/><text x=\"214\" y=\"284\" font-size=\"15\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">111</text><circle cx=\"276\" cy=\"93\" r=\"6\" fill=\"#b45309\"/><text x=\"276\" y=\"284\" font-size=\"15\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">110</text><circle cx=\"338\" cy=\"147\" r=\"6\" fill=\"#b45309\"/><text x=\"338\" y=\"284\" font-size=\"15\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">100</text><circle cx=\"400\" cy=\"201\" r=\"6\" fill=\"#b45309\"/><text x=\"400\" y=\"284\" font-size=\"15\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">010</text><circle cx=\"462\" cy=\"228\" r=\"6\" fill=\"#b45309\"/><text x=\"462\" y=\"284\" font-size=\"15\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">001</text><circle cx=\"524\" cy=\"201\" r=\"6\" fill=\"#b45309\"/><text x=\"524\" y=\"284\" font-size=\"15\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">010</text><circle cx=\"586\" cy=\"147\" r=\"6\" fill=\"#b45309\"/><text x=\"586\" y=\"284\" font-size=\"15\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">100</text><text x=\"330\" y=\"308\" font-size=\"14\" fill=\"#4b5563\" text-anchor=\"middle\">Time, with one sample at each dashed line. The binary is what gets stored.</text><line x1=\"150\" y1=\"331\" x2=\"185\" y2=\"331\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><text x=\"193\" y=\"336\" font-size=\"14\" fill=\"#1f2937\" text-anchor=\"start\">original sound wave</text><circle cx=\"365\" cy=\"331\" r=\"6\" fill=\"#b45309\"/><text x=\"378\" y=\"336\" font-size=\"14\" fill=\"#1f2937\" text-anchor=\"start\">stored sample</text></svg>",
+      "caption": "The computer keeps only the dots. The wave between them, and any small gap between dot and wave, is lost.",
+      "alt": "A smooth sound wave with nine regular samples. Each sample is rounded to the nearest level from 0 to 7 and stored as 011, 101, 111, 110, 100, 010, 001, 010, 100."
+    },
+    {
+      "type": "explanation",
+      "heading": "Sample rate",
+      "body": "The **sample rate** is the number of samples taken in a second, measured in hertz (Hz). At 44,100 Hz the computer takes 44,100 measurements every second.\n\nA **higher** sample rate puts the dots closer together, so quick changes in the wave are not missed."
+    },
+    {
+      "type": "explanation",
+      "heading": "Sample resolution",
+      "body": "The **sample resolution** is the number of bits per sample. It sets how many different heights can be recorded: 3 bits give $2^3 = 8$ levels, 8 bits give $2^8 = 256$ and 16 bits give $2^{16} = 65\\,536$.\n\nA **higher** sample resolution means each measurement is rounded by less, so it is closer to the true height."
+    },
+    {
+      "type": "explanation",
+      "heading": "The trade-off",
+      "body": "Increasing either one makes the recording **more accurate** and closer to the original sound. It also **increases the file size**, because there are more samples to store, or more bits in each sample."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Sampling",
+          "meaning": "Measuring the amplitude of a sound wave at regular intervals."
+        },
+        {
+          "term": "Sample rate",
+          "meaning": "The number of samples taken in a second."
+        },
+        {
+          "term": "Sample resolution",
+          "meaning": "The number of bits per sample."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "A singer records a song at a sample rate of 8,000 Hz, then records it again at 44,100 Hz. The sample resolution stays the same. Explain two effects of this change.",
+      "steps": [
+        "Say what has changed: many more samples are now taken in each second.",
+        "Effect on the sound: the samples are closer together in time, so less of the wave is missed. The recording is a more accurate copy of the original.",
+        "Effect on the file: every extra sample has to be stored in binary, so more bits are needed for each second of sound.",
+        "Link cause to effect in each sentence, using 'so' or 'because'."
+      ],
+      "answer": "The recording is more accurate because the wave is measured more often. The file size is larger because more samples are stored each second."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Mixing up the two terms. Rate is how **often** you measure. Resolution is how many **bits** each measurement uses.",
+        "Writing 'better quality' alone. Say the recording is more accurate, or closer to the original sound.",
+        "Saying a higher sample rate makes the sound louder. Loudness depends on the amplitude of the wave.",
+        "Giving only the benefit. The larger file size is a separate effect worth its own mark."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "Learn the two definitions exactly: **sample rate** is the number of samples taken in a second, and **sample resolution** is the number of bits per sample. For 'explain the effect', cover accuracy **and** file size."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "What does the sample rate of a recording tell you?",
+      "options": [
+        "The number of bits used for each sample",
+        "The number of samples taken in a second",
+        "The number of seconds the recording lasts",
+        "The number of levels each sample can take"
+      ],
+      "answer": "B",
+      "explanation": "Sample rate is how many samples are taken each second. The number of bits per sample is the sample resolution."
+    },
+    {
+      "prompt": "A sample resolution is changed from 3 bits to 4 bits. What happens to the number of amplitude levels available?",
+      "options": [
+        "It rises from 3 to 4",
+        "It rises from 6 to 8",
+        "It rises from 8 to 16",
+        "It rises from 9 to 16"
+      ],
+      "answer": "C",
+      "explanation": "The number of levels is $2^n$ for $n$ bits. $2^3 = 8$ and $2^4 = 16$, so one extra bit doubles the levels."
+    },
+    {
+      "prompt": "Ravi wants a smaller sound file and accepts a less accurate recording. What should he do?",
+      "options": [
+        "Lower the sample rate",
+        "Raise the sample resolution",
+        "Raise the sample rate",
+        "Take samples more often"
+      ],
+      "answer": "A",
+      "explanation": "A lower sample rate stores fewer samples each second, so the file is smaller but less accurate. The other three choices all make the file larger."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0478 syllabus, 1.2.2"
+  ]
+}

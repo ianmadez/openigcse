@@ -1,0 +1,111 @@
+{
+  "objective_code": "MA-0580-C1.7.1",
+  "summary": "An index says how many of the base are multiplied together; an index of 0 gives 1, and a negative index gives 1 over the positive power.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Positive indices",
+      "body": "In $2^5$ the **base** is $2$ and the **index** (or power) is $5$. A positive index tells you how many of the base to multiply together:\n\n$$2^5 = 2 \\times 2 \\times 2 \\times 2 \\times 2 = 32$$\n\nAn index of $1$ leaves the number as it is: $7^1 = 7$."
+    },
+    {
+      "type": "explanation",
+      "heading": "Zero and negative indices",
+      "body": "Look at the powers of 2 in the diagram. Each time the index goes down by 1, the value is divided by 2. Keep the pattern going past $2^1 = 2$ and you get $2^0 = 1$, then $2^{-1} = \\frac{1}{2}$, then $2^{-2} = \\frac{1}{4}$.\n\nThe same happens with any base except 0:\n\n- **Zero index:** $a^0 = 1$\n- **Negative index:** $a^{-n} = \\frac{1}{a^n}$\n\nSo a minus sign in the index means \"1 over\". It does not make the answer negative."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 180' font-family='Arial, sans-serif' font-size='13'><rect width='600' height='180' fill='#ffffff'/><text x='300' y='24' font-size='14' fill='#0f172a' text-anchor='middle' font-weight='bold'>Powers of 2: each step to the right divides by 2</text><rect x='20' y='70' width='68' height='70' rx='8' fill='#eef2ff' stroke='#4f46e5' stroke-width='1.5'/><text x='54' y='98' font-size='18' fill='#0f172a' text-anchor='middle'>2<tspan dy='-6' font-size='75%'>3</tspan></text><text x='54' y='128' font-size='16' fill='#0f172a' text-anchor='middle'>= 8</text><line x1='54' y1='62' x2='130' y2='62' stroke='#334155' stroke-width='1.5'/><polygon points='130,62 121.9,58.1 121.9,65.9' fill='#334155'/><text x='95' y='53' font-size='12' fill='#0f172a' text-anchor='middle'>÷ 2</text><rect x='102' y='70' width='68' height='70' rx='8' fill='#eef2ff' stroke='#4f46e5' stroke-width='1.5'/><text x='136' y='98' font-size='18' fill='#0f172a' text-anchor='middle'>2<tspan dy='-6' font-size='75%'>2</tspan></text><text x='136' y='128' font-size='16' fill='#0f172a' text-anchor='middle'>= 4</text><line x1='136' y1='62' x2='212' y2='62' stroke='#334155' stroke-width='1.5'/><polygon points='212,62 203.9,58.1 203.9,65.9' fill='#334155'/><text x='177' y='53' font-size='12' fill='#0f172a' text-anchor='middle'>÷ 2</text><rect x='184' y='70' width='68' height='70' rx='8' fill='#eef2ff' stroke='#4f46e5' stroke-width='1.5'/><text x='218' y='98' font-size='18' fill='#0f172a' text-anchor='middle'>2<tspan dy='-6' font-size='75%'>1</tspan></text><text x='218' y='128' font-size='16' fill='#0f172a' text-anchor='middle'>= 2</text><line x1='218' y1='62' x2='294' y2='62' stroke='#334155' stroke-width='1.5'/><polygon points='294,62 285.9,58.1 285.9,65.9' fill='#334155'/><text x='259' y='53' font-size='12' fill='#0f172a' text-anchor='middle'>÷ 2</text><rect x='266' y='70' width='68' height='70' rx='8' fill='#fef3c7' stroke='#b45309' stroke-width='1.5'/><text x='300' y='98' font-size='18' fill='#0f172a' text-anchor='middle'>2<tspan dy='-6' font-size='75%'>0</tspan></text><text x='300' y='128' font-size='16' fill='#0f172a' text-anchor='middle'>= 1</text><line x1='300' y1='62' x2='376' y2='62' stroke='#334155' stroke-width='1.5'/><polygon points='376,62 367.9,58.1 367.9,65.9' fill='#334155'/><text x='341' y='53' font-size='12' fill='#0f172a' text-anchor='middle'>÷ 2</text><rect x='348' y='70' width='68' height='70' rx='8' fill='#ecfdf5' stroke='#059669' stroke-width='1.5'/><text x='382' y='98' font-size='18' fill='#0f172a' text-anchor='middle'>2<tspan dy='-6' font-size='75%'>−1</tspan></text><text x='382' y='128' font-size='16' fill='#0f172a' text-anchor='middle'>= ½</text><line x1='382' y1='62' x2='458' y2='62' stroke='#334155' stroke-width='1.5'/><polygon points='458,62 449.9,58.1 449.9,65.9' fill='#334155'/><text x='423' y='53' font-size='12' fill='#0f172a' text-anchor='middle'>÷ 2</text><rect x='430' y='70' width='68' height='70' rx='8' fill='#ecfdf5' stroke='#059669' stroke-width='1.5'/><text x='464' y='98' font-size='18' fill='#0f172a' text-anchor='middle'>2<tspan dy='-6' font-size='75%'>−2</tspan></text><text x='464' y='128' font-size='16' fill='#0f172a' text-anchor='middle'>= ¼</text><line x1='464' y1='62' x2='540' y2='62' stroke='#334155' stroke-width='1.5'/><polygon points='540,62 531.9,58.1 531.9,65.9' fill='#334155'/><text x='505' y='53' font-size='12' fill='#0f172a' text-anchor='middle'>÷ 2</text><rect x='512' y='70' width='68' height='70' rx='8' fill='#ecfdf5' stroke='#059669' stroke-width='1.5'/><text x='546' y='98' font-size='18' fill='#0f172a' text-anchor='middle'>2<tspan dy='-6' font-size='75%'>−3</tspan></text><text x='546' y='128' font-size='16' fill='#0f172a' text-anchor='middle'>= ⅛</text><text x='143' y='164' font-size='12' fill='#4f46e5' text-anchor='middle'>positive index</text><text x='300' y='164' font-size='12' fill='#b45309' text-anchor='middle'>zero index</text><text x='464' y='164' font-size='12' fill='#059669' text-anchor='middle'>negative index</text></svg>",
+      "caption": "Going down one index always divides by the base, so the zero and negative indices follow from the pattern.",
+      "alt": "Seven boxes in a row: 2 to the power 3 is 8, 2 squared is 4, 2 to the power 1 is 2, 2 to the power 0 is 1, then the powers minus 1, minus 2 and minus 3 give a half, a quarter and an eighth. Each arrow is labelled divide by 2."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Base",
+          "meaning": "The number being multiplied, e.g. $7$ in $7^{-2}$."
+        },
+        {
+          "term": "Index (plural indices)",
+          "meaning": "The small raised number, also called the power or exponent."
+        },
+        {
+          "term": "Reciprocal",
+          "meaning": "1 divided by the number. $a^{-n}$ is the reciprocal of $a^n$."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "Find the value of (a) $7^{-2}$ and (b) $5^0 + 5^2$.",
+      "steps": [
+        "(a) The index is negative, so write 1 over the positive power: $7^{-2} = \\frac{1}{7^2}$.",
+        "Work out the power: $7^2 = 7 \\times 7 = 49$, so $7^{-2} = \\frac{1}{49}$.",
+        "(b) Any number except 0 to the power 0 is 1, so $5^0 = 1$. Also $5^2 = 25$.",
+        "Add: $1 + 25 = 26$."
+      ],
+      "answer": "(a) $\\frac{1}{49}$  (b) $26$"
+    },
+    {
+      "type": "worked_example",
+      "question": "Find the value of $x$ when $3^x = \\frac{1}{81}$.",
+      "steps": [
+        "Write 81 as a power of 3: $3 \\times 3 \\times 3 \\times 3 = 81$, so $81 = 3^4$.",
+        "Then $\\frac{1}{81} = \\frac{1}{3^4}$.",
+        "\"1 over\" a power is a negative index: $\\frac{1}{3^4} = 3^{-4}$."
+      ],
+      "answer": "$x = -4$"
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Multiplying the base by the index: $2^5$ is $32$, not $10$.",
+        "Making the answer negative: $7^{-2} = \\frac{1}{49}$, not $-49$.",
+        "Writing $5^0 = 0$. The value is $1$."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "When a question says **find the value of** $7^{-2}$, finish the calculation. $\\frac{1}{7^2}$ is only the working; $\\frac{1}{49}$ is the answer. Leave it as a fraction, because $\\frac{1}{49}$ is exact and a rounded decimal is not."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "What is the value of $4^{-2}$?",
+      "options": [
+        "$-16$",
+        "$-8$",
+        "$\\frac{1}{16}$",
+        "$\\frac{1}{8}$"
+      ],
+      "answer": "C",
+      "explanation": "$4^{-2} = \\frac{1}{4^2} = \\frac{1}{16}$. The minus sign means 1 over the power, not a negative answer."
+    },
+    {
+      "prompt": "What is the value of $6^0 + 6^1$?",
+      "options": [
+        "$7$",
+        "$6$",
+        "$12$",
+        "$1$"
+      ],
+      "answer": "A",
+      "explanation": "$6^0 = 1$ and $6^1 = 6$, so the total is $7$."
+    },
+    {
+      "prompt": "$2^x = \\frac{1}{32}$. What is the value of $x$?",
+      "options": [
+        "$5$",
+        "$-16$",
+        "$\\frac{1}{5}$",
+        "$-5$"
+      ],
+      "answer": "D",
+      "explanation": "$32 = 2^5$, so $\\frac{1}{32} = \\frac{1}{2^5} = 2^{-5}$ and $x = -5$."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0580 syllabus 2028-2030, C1.7.1",
+    "Pimentel & Wall, Cambridge IGCSE Mathematics Core and Extended, ch.7 (Indices and standard form)"
+  ]
+}

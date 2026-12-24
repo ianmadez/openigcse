@@ -130,8 +130,8 @@ choose what to study: the app does it.
 
 **How to use it:**
 1. Press **Start** on a lesson when you begin, and follow its plan.
-2. Answer any quick checks: pick an option, then **Check answer**. A wrong answer can go to the notebook, and it comes
-   back in Review.
+2. Answer any quick checks: pick an option, then **Check answer**. A wrong answer goes into the mistake
+   notebook by itself, and a new question on the same idea comes back from the next day.
 3. Press **Finish** when done. The lesson counts and the course moves on.
 4. Can't do it? Press **Skip** and choose a reason. A skipped lesson comes back the next day.
 5. Use the up and down arrows to change the order within a period.
@@ -189,7 +189,10 @@ press **Hand in** when it is finished. The steps below are for a timed paper.
 Two tabs:
 - **Due for review:** objectives studied before that are due to be recalled now, timed so they come back just before
   they would be forgotten. A right answer pushes a card further out; a wrong one brings it back sooner.
-- **Mistake notebook:** every mistake, from checkpoints and from marking, grouped by reason. Fix one and mark it resolved.
+- **Mistake notebook:** every lost mark (homework, quizzes, assessments) and every wrong quick check, put there
+  automatically. Each comes back as a **different question on the same idea**. Three right answers on three different days
+  clear it, and the questions get harder along the way; a miss brings an easier one the next day. For written work, first
+  answer the question again and send it to a parent.
 
 The number on each tab says how many are waiting. Clearing these is the quickest way to win marks back.
 
@@ -326,8 +329,8 @@ The household chat, the same as the learner's side.
 1. **To mark** lists papers waiting. Choose one.
 2. Each answer appears beside the model answer and the marking guide.
 3. Press the mark for each question (**0**, **1**, **2** and so on). Add a note for the learner if useful.
-4. Any marks taken off create mistakes in the learner's notebook automatically. **Notebook reasons** lets you change
-   the reason if the learner picked the wrong one.
+4. Any marks taken off create mistakes in the learner's notebook automatically. **Mistake notebook** below shows how
+   close each is to fixed (0 to 3 steps) and lets you change the reason.
 5. Add **Overall feedback** if you like, then **Save marks**. "Marked: 2 of 2" confirms it, and the paper moves out of
    To mark.
 
@@ -336,9 +339,12 @@ message says why.
 
 ![The marking desk](images/parent-marking.png)
 
+**Corrections.** When the learner rewrites an answer, it waits on the parent home page under **Corrections to accept**,
+beside the first answer and what the marks wanted. **Accept** it, or **Send back with a note**.
+
 > **How do I...?**
 >
-> - **Change why a mistake was made.** **Marking desk** > the paper > **Notebook reasons**.
+> - **Change why a mistake was made.** **Marking desk** > **Mistake notebook**.
 > - **Leave a comment on a whole paper.** **Marking desk** > **Overall feedback** before **Save marks**.
 > - **Give more time in a paper.** The learner presses **Ask for more time** in the paper; approve it on **Live**. It adds 20 minutes.
 
@@ -785,7 +791,7 @@ Short answers to "how do I...?" for the small jobs that are easy to forget. Each
 
 **Give more time in a paper.** The learner presses **Ask for more time** in the paper; approve it on **Live**. It adds 20 minutes.
 
-**Change why a mistake was made.** **Marking desk** > the paper > **Notebook reasons**.
+**Change why a mistake was made.** **Marking desk** > **Mistake notebook**.
 
 **Leave a comment on a whole paper.** **Marking desk** > **Overall feedback** before **Save marks**.
 

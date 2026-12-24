@@ -7,6 +7,7 @@ import { NeedsSignIn } from "@/components/auth/NeedsSignIn";
 import { LessonCheckpoints } from "@/components/lesson/LessonCheckpoints";
 import { LessonNotes } from "@/components/lesson/LessonNotes";
 import { ExamQuestions } from "@/components/lesson/ExamQuestions";
+import { WrittenPractice } from "@/components/lesson/WrittenPractice";
 import { LessonSpine } from "@/components/lesson/LessonSpine";
 import { PassageReader } from "@/components/lesson/PassageReader";
 import { SandboxedVideoPlayer, YouTubeNotice } from "@/components/player/SandboxedVideoPlayer";
@@ -169,6 +170,12 @@ export default async function LessonRoute({ params }: { params: Promise<{ code: 
             }
           >
             <div className="space-y-6">
+              {page.written.length > 0 && (
+                <div>
+                  <p className="label mb-2">Exam-style questions</p>
+                  <WrittenPractice questions={page.written} />
+                </div>
+              )}
               {page.examQuestions.length > 0 && (
                 <div>
                   <p className="label mb-2">Past paper questions</p>
@@ -181,7 +188,7 @@ export default async function LessonRoute({ params }: { params: Promise<{ code: 
                   <PassageReader passages={page.practice} label="Exercises for this lesson" />
                 </div>
               ) : (
-                page.examQuestions.length === 0 && <Missing>No book exercises or past paper questions are matched to this lesson yet. Use the task above.</Missing>
+                page.examQuestions.length === 0 && page.written.length === 0 && <Missing>No book exercises or past paper questions are matched to this lesson yet. Use the task above.</Missing>
               )}
             </div>
           </Part>

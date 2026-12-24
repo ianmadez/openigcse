@@ -1,0 +1,105 @@
+{
+  "objective_code": "MA-0580-C1.8.2",
+  "summary": "To write a number in standard form, make $A$ between 1 and 10, then choose the power of 10 that gives back the original size.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Into standard form",
+      "body": "1. Write the digits with the decimal point after the **first non-zero digit**. This is $A$.\n2. Count how many places the digits must move to get back to the original number. This gives $n$.\n3. Choose the sign: numbers of 10 or more have a **positive** index; numbers between 0 and 1 have a **negative** index.\n\nA quick check is place value: $n$ is the power of 10 for the column that holds the first non-zero digit."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 258' font-family='Arial, sans-serif' font-size='13'><rect width='600' height='258' fill='#ffffff'/><text x='300' y='24' font-size='14' fill='#0f172a' text-anchor='middle' font-weight='bold'>Find the column of the first non-zero digit</text><rect x='12' y='40' width='60' height='30' fill='#f1f5f9' stroke='#94a3b8' stroke-width='1'/><text x='42' y='61.0' font-size='14' fill='#0f172a' text-anchor='middle'>10<tspan dy='-6' font-size='75%'>3</tspan></text><rect x='75' y='40' width='60' height='30' fill='#f1f5f9' stroke='#94a3b8' stroke-width='1'/><text x='105' y='61.0' font-size='14' fill='#0f172a' text-anchor='middle'>10<tspan dy='-6' font-size='75%'>2</tspan></text><rect x='138' y='40' width='60' height='30' fill='#f1f5f9' stroke='#94a3b8' stroke-width='1'/><text x='168' y='61.0' font-size='14' fill='#0f172a' text-anchor='middle'>10<tspan dy='-6' font-size='75%'>1</tspan></text><rect x='201' y='40' width='60' height='30' fill='#f1f5f9' stroke='#94a3b8' stroke-width='1'/><text x='231' y='61.0' font-size='14' fill='#0f172a' text-anchor='middle'>10<tspan dy='-6' font-size='75%'>0</tspan></text><rect x='274' y='40' width='60' height='30' fill='#f1f5f9' stroke='#94a3b8' stroke-width='1'/><text x='304' y='61.0' font-size='14' fill='#0f172a' text-anchor='middle'>10<tspan dy='-6' font-size='75%'>−1</tspan></text><rect x='337' y='40' width='60' height='30' fill='#f1f5f9' stroke='#94a3b8' stroke-width='1'/><text x='367' y='61.0' font-size='14' fill='#0f172a' text-anchor='middle'>10<tspan dy='-6' font-size='75%'>−2</tspan></text><rect x='400' y='40' width='60' height='30' fill='#f1f5f9' stroke='#94a3b8' stroke-width='1'/><text x='430' y='61.0' font-size='14' fill='#0f172a' text-anchor='middle'>10<tspan dy='-6' font-size='75%'>−3</tspan></text><rect x='463' y='40' width='60' height='30' fill='#f1f5f9' stroke='#94a3b8' stroke-width='1'/><text x='493' y='61.0' font-size='14' fill='#0f172a' text-anchor='middle'>10<tspan dy='-6' font-size='75%'>−4</tspan></text><rect x='526' y='40' width='60' height='30' fill='#f1f5f9' stroke='#94a3b8' stroke-width='1'/><text x='556' y='61.0' font-size='14' fill='#0f172a' text-anchor='middle'>10<tspan dy='-6' font-size='75%'>−5</tspan></text><rect x='12' y='80' width='60' height='40' fill='#fef3c7' stroke='#b45309' stroke-width='2'/><text x='42' y='106.0' font-size='20' fill='#0f172a' text-anchor='middle'>6</text><rect x='75' y='80' width='60' height='40' fill='#ffffff' stroke='#94a3b8' stroke-width='1'/><text x='105' y='106.0' font-size='20' fill='#0f172a' text-anchor='middle'>2</text><rect x='138' y='80' width='60' height='40' fill='#ffffff' stroke='#94a3b8' stroke-width='1'/><text x='168' y='106.0' font-size='20' fill='#0f172a' text-anchor='middle'>0</text><rect x='201' y='80' width='60' height='40' fill='#ffffff' stroke='#94a3b8' stroke-width='1'/><text x='231' y='106.0' font-size='20' fill='#0f172a' text-anchor='middle'>0</text><rect x='201' y='172' width='60' height='40' fill='#ffffff' stroke='#94a3b8' stroke-width='1'/><text x='231' y='198.0' font-size='20' fill='#0f172a' text-anchor='middle'>0</text><rect x='274' y='172' width='60' height='40' fill='#ffffff' stroke='#94a3b8' stroke-width='1'/><text x='304' y='198.0' font-size='20' fill='#0f172a' text-anchor='middle'>0</text><rect x='337' y='172' width='60' height='40' fill='#ffffff' stroke='#94a3b8' stroke-width='1'/><text x='367' y='198.0' font-size='20' fill='#0f172a' text-anchor='middle'>0</text><rect x='400' y='172' width='60' height='40' fill='#ffffff' stroke='#94a3b8' stroke-width='1'/><text x='430' y='198.0' font-size='20' fill='#0f172a' text-anchor='middle'>0</text><rect x='463' y='172' width='60' height='40' fill='#fef3c7' stroke='#b45309' stroke-width='2'/><text x='493' y='198.0' font-size='20' fill='#0f172a' text-anchor='middle'>4</text><rect x='526' y='172' width='60' height='40' fill='#ffffff' stroke='#94a3b8' stroke-width='1'/><text x='556' y='198.0' font-size='20' fill='#0f172a' text-anchor='middle'>7</text><circle cx='267.5' cy='206' r='3.5' fill='#0f172a'/><text x='300' y='146' font-size='14' fill='#0f172a' text-anchor='middle'>6200: first digit 6 is in the 10<tspan dy='-6' font-size='75%'>3</tspan><tspan dx='5' dy='6'>column, so 6200 = 6.2 ×</tspan><tspan dx='5'>10</tspan><tspan dy='-6' font-size='75%'>3</tspan></text><text x='300' y='240' font-size='14' fill='#0f172a' text-anchor='middle'>0.00047: first non-zero digit 4 is in the 10<tspan dy='-6' font-size='75%'>−4</tspan><tspan dx='5' dy='6'>column, so 0.00047 = 4.7 ×</tspan><tspan dx='5'>10</tspan><tspan dy='-6' font-size='75%'>−4</tspan></text></svg>",
+      "caption": "The column of the first non-zero digit gives the power of 10.",
+      "alt": "Place value columns from 10 to the power 3 down to 10 to the power minus 5. In 6200 the 6 is in the 10 cubed column, giving 6.2 times 10 cubed. In 0.00047 the 4 is in the 10 to the minus 4 column, giving 4.7 times 10 to the minus 4."
+    },
+    {
+      "type": "worked_example",
+      "question": "Write in standard form: (a) $58\\,300$ and (b) $0.000\\,62$.",
+      "steps": [
+        "(a) Put the point after the first non-zero digit: $A = 5.83$.",
+        "$5.83$ must be multiplied by 10 four times to get back to $58\\,300$, so $n = 4$.",
+        "(b) The first non-zero digit is 6, so $A = 6.2$.",
+        "$6.2$ must be divided by 10 four times to get back to $0.000\\,62$, so $n = -4$."
+      ],
+      "answer": "(a) $5.83 \\times 10^4$  (b) $6.2 \\times 10^{-4}$"
+    },
+    {
+      "type": "explanation",
+      "heading": "Out of standard form",
+      "body": "Carry out the multiplication:\n\n- $\\times 10^6$ means multiply by 10 six times, so each digit moves 6 places to the **left** and the number gets bigger.\n- $\\times 10^{-3}$ means divide by 10 three times, so each digit moves 3 places to the **right** and the number gets smaller.\n\nFill any empty columns with zeros."
+    },
+    {
+      "type": "worked_example",
+      "question": "Write as ordinary numbers: (a) $3.05 \\times 10^6$ and (b) $9.1 \\times 10^{-3}$.",
+      "steps": [
+        "(a) $3.05 \\times 1\\,000\\,000$: the 3 moves from the units to the millions column.",
+        "Fill the empty columns with zeros: $3\\,050\\,000$.",
+        "(b) $9.1 \\div 1000$: the 9 moves from the units to the thousandths column.",
+        "Fill the empty columns with zeros: $0.0091$."
+      ],
+      "answer": "(a) $3\\,050\\,000$  (b) $0.0091$"
+    },
+    {
+      "type": "worked_example",
+      "question": "Write $45 \\times 10^3$ in standard form.",
+      "steps": [
+        "$45$ is not less than 10, so rewrite it: $45 = 4.5 \\times 10^1$.",
+        "Then $45 \\times 10^3 = 4.5 \\times 10^1 \\times 10^3$.",
+        "Add the indices: $1 + 3 = 4$."
+      ],
+      "answer": "$4.5 \\times 10^4$"
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Counting zeros instead of places: $3.05 \\times 10^6$ is $3\\,050\\,000$, which does not have six zeros.",
+        "Leaving out the minus sign for a small number: $0.0091$ is $9.1 \\times 10^{-3}$, not $9.1 \\times 10^3$.",
+        "Dropping a zero inside the number: $70\\,400$ is $7.04 \\times 10^4$, not $7.4 \\times 10^4$."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "Check by converting back. If you wrote $0.000\\,62 = 6.2 \\times 10^{-4}$, work out $6.2 \\div 10\\,000$. You should land on the number you started with."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Write $0.0083$ in standard form.",
+      "options": [
+        "$8.3 \\times 10^{3}$",
+        "$8.3 \\times 10^{-2}$",
+        "$83 \\times 10^{-4}$",
+        "$8.3 \\times 10^{-3}$"
+      ],
+      "answer": "D",
+      "explanation": "$A = 8.3$, and the 8 is in the thousandths column, so $n = -3$. $83 \\times 10^{-4}$ has the right value, but 83 is not less than 10."
+    },
+    {
+      "prompt": "Write $6.04 \\times 10^5$ as an ordinary number.",
+      "options": [
+        "$60\\,400$",
+        "$604\\,000$",
+        "$6\\,040\\,000$",
+        "$60\\,400\\,000$"
+      ],
+      "answer": "B",
+      "explanation": "$6.04 \\times 100\\,000 = 604\\,000$. The 6 moves five places, from the units to the hundred thousands column."
+    },
+    {
+      "prompt": "Write $27 \\times 10^4$ in standard form.",
+      "options": [
+        "$2.7 \\times 10^5$",
+        "$2.7 \\times 10^3$",
+        "$2.7 \\times 10^4$",
+        "$0.27 \\times 10^6$"
+      ],
+      "answer": "A",
+      "explanation": "$27 = 2.7 \\times 10^1$, so $27 \\times 10^4 = 2.7 \\times 10^{1+4} = 2.7 \\times 10^5$."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0580 syllabus 2028-2030, C1.8.2",
+    "Pimentel & Wall, Cambridge IGCSE Mathematics Core and Extended, ch.7, pp.75-78"
+  ]
+}

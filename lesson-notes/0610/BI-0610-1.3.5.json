@@ -1,0 +1,105 @@
+{
+  "objective_code": "BI-0610-1.3.5",
+  "summary": "Ferns reproduce by spores and have no flowers; flowering plants make seeds and split into monocotyledons (one cotyledon) and dicotyledons (two).",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Ferns",
+      "body": "Ferns are plants with roots, stems and leaves, but they **do not have flowers** and do not make seeds.\n\n- Their leaves are called **fronds**.\n- They reproduce by **spores**, which are made on the **underside** of the fronds."
+    },
+    {
+      "type": "explanation",
+      "heading": "Flowering plants",
+      "body": "Flowering plants reproduce using **flowers**, and their **seeds** form inside an ovary, which becomes the fruit. They are split into two groups by the number of **cotyledons** (seed leaves) in the seed.\n\n**Monocotyledons**, such as grasses, maize and lilies:\n- **one** cotyledon\n- long, narrow leaves with **parallel veins**\n- flower parts in multiples of **three**\n\n**Dicotyledons**, such as beans, roses and sunflowers:\n- **two** cotyledons\n- broad leaves with a **network of branching veins**\n- flower parts usually in multiples of **four or five**"
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 660 320' font-family='Arial, sans-serif' font-size='13'><rect width='660' height='320' fill='#ffffff'/><text x='105' y='24' font-size='14' fill='#0f172a' text-anchor='middle' font-weight='bold'>Fern</text><text x='330' y='24' font-size='14' fill='#0f172a' text-anchor='middle' font-weight='bold'>Monocotyledon</text><text x='555' y='24' font-size='14' fill='#0f172a' text-anchor='middle' font-weight='bold'>Dicotyledon</text><line x1='217' y1='10' x2='217' y2='316' stroke='#cbd5e1' stroke-width='1.5'/><line x1='443' y1='10' x2='443' y2='316' stroke='#cbd5e1' stroke-width='1.5'/><line x1='105' y1='45' x2='105' y2='245' stroke='#15803d' stroke-width='3'/><path d='M105 65 Q96.0 52 87.0 60 Q96.0 71 105 65' fill='#bbf7d0' stroke='#15803d' stroke-width='1'/><path d='M105 65 Q114.0 52 123.0 60 Q114.0 71 105 65' fill='#bbf7d0' stroke='#15803d' stroke-width='1'/><path d='M105 85 Q93.2 72 81.5 80 Q93.2 91 105 85' fill='#bbf7d0' stroke='#15803d' stroke-width='1'/><path d='M105 85 Q116.8 72 128.5 80 Q116.8 91 105 85' fill='#bbf7d0' stroke='#15803d' stroke-width='1'/><path d='M105 105 Q90.5 92 76.0 100 Q90.5 111 105 105' fill='#bbf7d0' stroke='#15803d' stroke-width='1'/><circle cx='94.8' cy='101' r='2.2' fill='#78350f'/><circle cx='87.0' cy='101' r='2.2' fill='#78350f'/><path d='M105 105 Q119.5 92 134.0 100 Q119.5 111 105 105' fill='#bbf7d0' stroke='#15803d' stroke-width='1'/><circle cx='115.2' cy='101' r='2.2' fill='#78350f'/><circle cx='123.0' cy='101' r='2.2' fill='#78350f'/><path d='M105 125 Q87.8 112 70.5 120 Q87.8 131 105 125' fill='#bbf7d0' stroke='#15803d' stroke-width='1'/><circle cx='92.9' cy='121' r='2.2' fill='#78350f'/><circle cx='83.6' cy='121' r='2.2' fill='#78350f'/><path d='M105 125 Q122.2 112 139.5 120 Q122.2 131 105 125' fill='#bbf7d0' stroke='#15803d' stroke-width='1'/><circle cx='117.1' cy='121' r='2.2' fill='#78350f'/><circle cx='126.4' cy='121' r='2.2' fill='#78350f'/><path d='M105 145 Q85.0 132 65.0 140 Q85.0 151 105 145' fill='#bbf7d0' stroke='#15803d' stroke-width='1'/><circle cx='91.0' cy='141' r='2.2' fill='#78350f'/><circle cx='80.2' cy='141' r='2.2' fill='#78350f'/><path d='M105 145 Q125.0 132 145.0 140 Q125.0 151 105 145' fill='#bbf7d0' stroke='#15803d' stroke-width='1'/><circle cx='119.0' cy='141' r='2.2' fill='#78350f'/><circle cx='129.8' cy='141' r='2.2' fill='#78350f'/><path d='M105 165 Q82.2 152 59.5 160 Q82.2 171 105 165' fill='#bbf7d0' stroke='#15803d' stroke-width='1'/><circle cx='89.1' cy='161' r='2.2' fill='#78350f'/><circle cx='76.8' cy='161' r='2.2' fill='#78350f'/><path d='M105 165 Q127.8 152 150.5 160 Q127.8 171 105 165' fill='#bbf7d0' stroke='#15803d' stroke-width='1'/><circle cx='120.9' cy='161' r='2.2' fill='#78350f'/><circle cx='133.2' cy='161' r='2.2' fill='#78350f'/><path d='M105 185 Q79.5 172 54.0 180 Q79.5 191 105 185' fill='#bbf7d0' stroke='#15803d' stroke-width='1'/><circle cx='87.2' cy='181' r='2.2' fill='#78350f'/><circle cx='73.4' cy='181' r='2.2' fill='#78350f'/><path d='M105 185 Q130.5 172 156.0 180 Q130.5 191 105 185' fill='#bbf7d0' stroke='#15803d' stroke-width='1'/><circle cx='122.8' cy='181' r='2.2' fill='#78350f'/><circle cx='136.6' cy='181' r='2.2' fill='#78350f'/><path d='M105 205 Q76.8 192 48.5 200 Q76.8 211 105 205' fill='#bbf7d0' stroke='#15803d' stroke-width='1'/><circle cx='85.2' cy='201' r='2.2' fill='#78350f'/><circle cx='70.0' cy='201' r='2.2' fill='#78350f'/><path d='M105 205 Q133.2 192 161.5 200 Q133.2 211 105 205' fill='#bbf7d0' stroke='#15803d' stroke-width='1'/><circle cx='124.8' cy='201' r='2.2' fill='#78350f'/><circle cx='140.0' cy='201' r='2.2' fill='#78350f'/><path d='M105 225 Q80.0 212 55.0 220 Q80.0 231 105 225' fill='#bbf7d0' stroke='#15803d' stroke-width='1'/><circle cx='87.5' cy='221' r='2.2' fill='#78350f'/><circle cx='74.0' cy='221' r='2.2' fill='#78350f'/><path d='M105 225 Q130.0 212 155.0 220 Q130.0 231 105 225' fill='#bbf7d0' stroke='#15803d' stroke-width='1'/><circle cx='122.5' cy='221' r='2.2' fill='#78350f'/><circle cx='136.0' cy='221' r='2.2' fill='#78350f'/><text x='105' y='268' font-size='12' fill='#0f172a' text-anchor='middle'>leaf called a frond;</text><text x='105' y='284' font-size='12' fill='#0f172a' text-anchor='middle'>brown dots: spores made</text><text x='105' y='300' font-size='12' fill='#0f172a' text-anchor='middle'>on the underside; no flowers</text><path d='M275 230 Q248 130 275 45 Q302 130 275 230' fill='#bbf7d0' stroke='#15803d' stroke-width='1.5'/><path d='M275 225 Q259 135 275 50' fill='none' stroke='#15803d' stroke-width='1'/><path d='M275 225 Q267 135 275 50' fill='none' stroke='#15803d' stroke-width='1'/><path d='M275 225 Q275 135 275 50' fill='none' stroke='#15803d' stroke-width='1'/><path d='M275 225 Q283 135 275 50' fill='none' stroke='#15803d' stroke-width='1'/><path d='M275 225 Q291 135 275 50' fill='none' stroke='#15803d' stroke-width='1'/><ellipse cx='375' cy='111' rx='15' ry='22' fill='#fbcfe8' stroke='#9d174d' transform='rotate(0 375 135)'/><ellipse cx='375' cy='111' rx='15' ry='22' fill='#fbcfe8' stroke='#9d174d' transform='rotate(120 375 135)'/><ellipse cx='375' cy='111' rx='15' ry='22' fill='#fbcfe8' stroke='#9d174d' transform='rotate(240 375 135)'/><circle cx='375' cy='135' r='8' fill='#fde047' stroke='#a16207'/><text x='275' y='250' font-size='12' fill='#0f172a' text-anchor='middle'>parallel veins</text><text x='375' y='205' font-size='12' fill='#0f172a' text-anchor='middle'>3 petals</text><text x='330' y='284' font-size='12' fill='#0f172a' text-anchor='middle'>one cotyledon in the seed;</text><text x='330' y='300' font-size='12' fill='#0f172a' text-anchor='middle'>long, narrow leaves</text><path d='M500 230 L500 195 Q445 150 500 50 Q555 150 500 195' fill='#bbf7d0' stroke='#15803d' stroke-width='1.5'/><line x1='500' y1='230' x2='500' y2='55' stroke='#15803d' stroke-width='2'/><line x1='500' y1='175' x2='480' y2='158' stroke='#15803d' stroke-width='1'/><line x1='490.0' y1='166.5' x2='485.0' y2='172' stroke='#15803d' stroke-width='0.8'/><line x1='500' y1='175' x2='520' y2='158' stroke='#15803d' stroke-width='1'/><line x1='510.0' y1='166.5' x2='515.0' y2='172' stroke='#15803d' stroke-width='0.8'/><line x1='500' y1='150' x2='475' y2='133' stroke='#15803d' stroke-width='1'/><line x1='487.5' y1='141.5' x2='481.25' y2='147' stroke='#15803d' stroke-width='0.8'/><line x1='500' y1='150' x2='525' y2='133' stroke='#15803d' stroke-width='1'/><line x1='512.5' y1='141.5' x2='518.75' y2='147' stroke='#15803d' stroke-width='0.8'/><line x1='500' y1='125' x2='476' y2='108' stroke='#15803d' stroke-width='1'/><line x1='488.0' y1='116.5' x2='482.0' y2='122' stroke='#15803d' stroke-width='0.8'/><line x1='500' y1='125' x2='524' y2='108' stroke='#15803d' stroke-width='1'/><line x1='512.0' y1='116.5' x2='518.0' y2='122' stroke='#15803d' stroke-width='0.8'/><line x1='500' y1='100' x2='483' y2='83' stroke='#15803d' stroke-width='1'/><line x1='491.5' y1='91.5' x2='487.25' y2='97' stroke='#15803d' stroke-width='0.8'/><line x1='500' y1='100' x2='517' y2='83' stroke='#15803d' stroke-width='1'/><line x1='508.5' y1='91.5' x2='512.75' y2='97' stroke='#15803d' stroke-width='0.8'/><ellipse cx='600' cy='111' rx='12' ry='19' fill='#fbcfe8' stroke='#9d174d' transform='rotate(0 600 135)'/><ellipse cx='600' cy='111' rx='12' ry='19' fill='#fbcfe8' stroke='#9d174d' transform='rotate(72 600 135)'/><ellipse cx='600' cy='111' rx='12' ry='19' fill='#fbcfe8' stroke='#9d174d' transform='rotate(144 600 135)'/><ellipse cx='600' cy='111' rx='12' ry='19' fill='#fbcfe8' stroke='#9d174d' transform='rotate(216 600 135)'/><ellipse cx='600' cy='111' rx='12' ry='19' fill='#fbcfe8' stroke='#9d174d' transform='rotate(288 600 135)'/><circle cx='600' cy='135' r='8' fill='#fde047' stroke='#a16207'/><text x='500' y='250' font-size='12' fill='#0f172a' text-anchor='middle'>network of veins</text><text x='600' y='205' font-size='12' fill='#0f172a' text-anchor='middle'>5 petals</text><text x='555' y='284' font-size='12' fill='#0f172a' text-anchor='middle'>two cotyledons in the seed;</text><text x='555' y='300' font-size='12' fill='#0f172a' text-anchor='middle'>broad leaves</text></svg>",
+      "caption": "Ferns have spores and no flowers. The leaf veins and the number of petals separate the two groups of flowering plants.",
+      "alt": "Three panels. Fern: a frond with brown spore patches on its underside. Monocotyledon: a narrow leaf with parallel veins and a flower with 3 petals. Dicotyledon: a broad leaf with a network of veins and a flower with 5 petals."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Cotyledon",
+          "meaning": "A seed leaf: part of the embryo plant inside a seed."
+        },
+        {
+          "term": "Frond",
+          "meaning": "The leaf of a fern."
+        },
+        {
+          "term": "Spore",
+          "meaning": "A tiny reproductive structure that can grow into a new organism."
+        },
+        {
+          "term": "Parallel veins",
+          "meaning": "Veins that run side by side along the leaf without forming a network."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "A flowering plant has long, narrow leaves and flowers with 6 petals. State which group it belongs to and give two reasons. State one other feature you could check.",
+      "steps": [
+        "Narrow leaves suggest a monocotyledon.",
+        "6 is a multiple of three, so the flower parts also fit monocotyledons.",
+        "Another feature would confirm it: the leaf veins, or the number of cotyledons in a seed."
+      ],
+      "answer": "Monocotyledon, because it has long, narrow leaves and its petals are in a multiple of three. You could check that the leaf veins are parallel (or that the seed has one cotyledon)."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Swapping the prefixes: **mono** means one cotyledon and **di** means two.",
+        "Saying that ferns make seeds. Ferns make **spores**.",
+        "Expecting exactly three petals in every monocotyledon. Six is also a multiple of three.",
+        "Writing only \"has veins\". Every leaf described here has veins; say **parallel** or **network (branching)**."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "When asked for differences between the two groups, compare the **same feature** in both: \"monocotyledons have parallel veins, dicotyledons have a network of veins\". Naming a feature of only one group does not show a difference."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Which feature do ferns have?",
+      "options": [
+        "Seeds made inside a fruit",
+        "Spores made on the fronds",
+        "Flowers with three petals",
+        "Two cotyledons per seed"
+      ],
+      "answer": "B",
+      "explanation": "Ferns have no flowers or seeds. They reproduce by spores made on the underside of the fronds."
+    },
+    {
+      "prompt": "Which description fits a dicotyledon?",
+      "options": [
+        "One cotyledon and parallel leaf veins",
+        "One cotyledon and a network of leaf veins",
+        "Two cotyledons and a network of leaf veins",
+        "Two cotyledons and parallel leaf veins"
+      ],
+      "answer": "C",
+      "explanation": "Dicotyledons have two cotyledons, and their broad leaves have a network of branching veins."
+    },
+    {
+      "prompt": "A flower has 3 sepals and 3 petals. What would you expect its leaves to look like?",
+      "options": [
+        "Long and narrow with parallel veins",
+        "Broad and flat with branching veins",
+        "Divided fronds with spores underneath",
+        "Broad and round with parallel veins"
+      ],
+      "answer": "A",
+      "explanation": "Flower parts in threes suggest a monocotyledon, which has long, narrow leaves with parallel veins."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0610 syllabus 2026-2028, 1.3.5",
+    "Mackean, Cambridge IGCSE Biology, ch.1 (Features of organisms), pp.25-26"
+  ]
+}

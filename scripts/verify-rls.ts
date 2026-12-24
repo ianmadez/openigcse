@@ -53,6 +53,7 @@ const TENANT_TABLES = [
   "assessment_sittings",
   "assessment_responses",
   "mistake_notebook",
+  "mistake_attempts",
   "learning_events",
   "evidence_portfolio",
   "problem_reports",

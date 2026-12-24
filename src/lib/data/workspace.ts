@@ -3,7 +3,6 @@ import { getEnrolledCurriculum, type SubjectCurriculum } from "@/lib/data/curric
 import { isoDate } from "@/lib/data/dates";
 import { getLearningEvents, type LearningEvent } from "@/lib/data/events";
 import { getMistakes, type Mistake } from "@/lib/data/mistakes";
-import { getCheckpoints, type Checkpoint } from "@/lib/data/questions";
 import { getObjectiveMastery } from "@/lib/data/mastery";
 import { getRetention } from "@/lib/data/retention";
 import { getSetupState } from "@/lib/data/session";
@@ -17,7 +16,7 @@ import { rankActivities, type ActivitySignal, type PlannedTask } from "@/lib/pla
  * Every field comes from Postgres under the learner's own session.
  */
 
-export type { Assessment, Checkpoint, DayPlanItem, LearningEvent, Mistake };
+export type { Assessment, DayPlanItem, LearningEvent, Mistake };
 export type { ActivitySignal, PlannedTask };
 
 export type Learner = {
@@ -57,7 +56,6 @@ export type Workspace = {
   planned: PlannedTask[];
   mistakes: Mistake[];
   assessments: Assessment[];
-  checkpoints: Checkpoint[];
   resources: LessonResource[];
   events: LearningEvent[];
   dayPlan: DayPlanItem[];
@@ -77,7 +75,6 @@ function emptyWorkspace(now: Date): Workspace {
     planned: [],
     mistakes: [],
     assessments: [],
-    checkpoints: [],
     resources: [],
     events: [],
     dayPlan: [],
@@ -151,7 +148,6 @@ export async function getLearnerWorkspace(learnerId: string | null, now: Date = 
     }
   }
 
-  const checkpoints = await getCheckpoints([...objectiveCodeById.keys()], objectiveCodeById);
   // Step 4.5: the planner reads the same mastery `/progress` shows
   // (`objective_mastery()`), plus each FSRS card's due date.
   const mastery = new Map(masteryRows.items.map((row) => [row.objectiveId, row.mastery]));
@@ -240,7 +236,6 @@ export async function getLearnerWorkspace(learnerId: string | null, now: Date = 
     planned: rankActivities(signals, 3),
     mistakes,
     assessments,
-    checkpoints,
     resources,
     events,
     dayPlan,

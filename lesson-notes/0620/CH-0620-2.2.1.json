@@ -1,0 +1,100 @@
+{
+  "objective_code": "CH-0620-2.2.1",
+  "summary": "An atom has a central nucleus containing protons and neutrons, surrounded by electrons arranged in shells.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Inside an atom",
+      "body": "Atoms are the tiny particles that make up elements. Every atom has two regions:\n\n- the **nucleus**, at the **centre**, which contains the **protons** and **neutrons**\n- the **shells** around the nucleus, which contain the **electrons**. Shells are also called **energy levels**.\n\nOne exception is worth knowing: most hydrogen atoms have just one proton in the nucleus and no neutrons."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 300' font-family='Arial, sans-serif' font-size='13'><rect width='600' height='300' fill='#ffffff'/><circle cx='190' cy='150' r='70' fill='none' stroke='#94a3b8' stroke-width='1.5'/><circle cx='190' cy='150' r='120' fill='none' stroke='#94a3b8' stroke-width='1.5'/><line x1='185.5' y1='75.5' x2='194.5' y2='84.5' stroke='#2563eb' stroke-width='2.5'/><line x1='185.5' y1='84.5' x2='194.5' y2='75.5' stroke='#2563eb' stroke-width='2.5'/><line x1='185.5' y1='215.5' x2='194.5' y2='224.5' stroke='#2563eb' stroke-width='2.5'/><line x1='185.5' y1='224.5' x2='194.5' y2='215.5' stroke='#2563eb' stroke-width='2.5'/><line x1='185.5' y1='25.5' x2='194.5' y2='34.5' stroke='#2563eb' stroke-width='2.5'/><line x1='185.5' y1='34.5' x2='194.5' y2='25.5' stroke='#2563eb' stroke-width='2.5'/><line x1='185.5' y1='265.5' x2='194.5' y2='274.5' stroke='#2563eb' stroke-width='2.5'/><line x1='185.5' y1='274.5' x2='194.5' y2='265.5' stroke='#2563eb' stroke-width='2.5'/><line x1='305.5' y1='145.5' x2='314.5' y2='154.5' stroke='#2563eb' stroke-width='2.5'/><line x1='305.5' y1='154.5' x2='314.5' y2='145.5' stroke='#2563eb' stroke-width='2.5'/><line x1='65.5' y1='145.5' x2='74.5' y2='154.5' stroke='#2563eb' stroke-width='2.5'/><line x1='65.5' y1='154.5' x2='74.5' y2='145.5' stroke='#2563eb' stroke-width='2.5'/><circle cx='190' cy='138.3' r='10' fill='#64748b' stroke='#334155' stroke-width='1'/><circle cx='200.1' cy='155.9' r='10' fill='#dc2626' stroke='#334155' stroke-width='1'/><text x='200.1' y='159.7' fill='#ffffff' text-anchor='middle' font-size='11' font-weight='bold'>+</text><circle cx='179.9' cy='155.8' r='10' fill='#64748b' stroke='#334155' stroke-width='1'/><circle cx='190' cy='119.5' r='10' fill='#dc2626' stroke='#334155' stroke-width='1'/><text x='190' y='123.3' fill='#ffffff' text-anchor='middle' font-size='11' font-weight='bold'>+</text><circle cx='209.6' cy='126.6' r='10' fill='#64748b' stroke='#334155' stroke-width='1'/><circle cx='220' cy='144.7' r='10' fill='#dc2626' stroke='#334155' stroke-width='1'/><text x='220' y='148.5' fill='#ffffff' text-anchor='middle' font-size='11' font-weight='bold'>+</text><circle cx='216.4' cy='165.2' r='10' fill='#64748b' stroke='#334155' stroke-width='1'/><circle cx='200.4' cy='178.7' r='10' fill='#dc2626' stroke='#334155' stroke-width='1'/><text x='200.4' y='182.5' fill='#ffffff' text-anchor='middle' font-size='11' font-weight='bold'>+</text><circle cx='179.6' cy='178.7' r='10' fill='#64748b' stroke='#334155' stroke-width='1'/><circle cx='163.6' cy='165.3' r='10' fill='#dc2626' stroke='#334155' stroke-width='1'/><text x='163.6' y='169.1' fill='#ffffff' text-anchor='middle' font-size='11' font-weight='bold'>+</text><circle cx='160' cy='144.7' r='10' fill='#64748b' stroke='#334155' stroke-width='1'/><circle cx='170.4' cy='126.6' r='10' fill='#dc2626' stroke='#334155' stroke-width='1'/><text x='170.4' y='130.4' fill='#ffffff' text-anchor='middle' font-size='11' font-weight='bold'>+</text><line x1='222' y1='137' x2='356' y2='84' stroke='#0f172a' stroke-width='1'/><text x='362' y='80' fill='#0f172a' text-anchor='start' font-weight='bold'>nucleus (positive):</text><text x='362' y='97' fill='#0f172a' text-anchor='start'>protons and neutrons</text><line x1='253' y1='180' x2='356' y2='172' stroke='#0f172a' stroke-width='1'/><text x='362' y='176' fill='#0f172a' text-anchor='start'>first shell: 2 electrons</text><line x1='301' y1='194' x2='356' y2='212' stroke='#0f172a' stroke-width='1'/><text x='362' y='216' fill='#0f172a' text-anchor='start'>second shell: 4 electrons</text><circle cx='372' cy='252' r='8' fill='#dc2626' stroke='#334155' stroke-width='1'/><text x='372' y='255' fill='#ffffff' text-anchor='middle' font-size='8.8' font-weight='bold'>+</text><text x='386' y='256' fill='#0f172a' text-anchor='start'>proton</text><circle cx='446' cy='252' r='8' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='460' y='256' fill='#0f172a' text-anchor='start'>neutron</text><line x1='521.5' y1='247.5' x2='530.5' y2='256.5' stroke='#2563eb' stroke-width='2.5'/><line x1='521.5' y1='256.5' x2='530.5' y2='247.5' stroke='#2563eb' stroke-width='2.5'/><text x='537' y='256' fill='#0f172a' text-anchor='start'>electron</text></svg>",
+      "caption": "A carbon atom with 6 protons, 6 neutrons and 6 electrons. It is not to scale: a real nucleus is far smaller compared with the atom.",
+      "alt": "Carbon atom. A central nucleus of 6 protons and 6 neutrons is surrounded by two circular shells: the first holds 2 electrons and the second holds 4."
+    },
+    {
+      "type": "explanation",
+      "heading": "What holds it together",
+      "body": "Protons are **positive** and neutrons have no charge, so the nucleus is **positive**. Electrons are **negative**. Opposite charges attract, and this **electrostatic attraction** keeps the electrons in the atom.\n\nAn atom has **equal numbers of protons and electrons**, so the charges cancel and the atom is **neutral** overall.\n\nThe nucleus is tiny, yet it contains nearly all the atom's mass. Most of the atom is empty space."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Nucleus",
+          "meaning": "The very small, positively charged centre of an atom, containing protons and neutrons."
+        },
+        {
+          "term": "Electron shell",
+          "meaning": "A region around the nucleus where electrons are found; also called an energy level."
+        },
+        {
+          "term": "Neutral",
+          "meaning": "Having no overall charge, because positive and negative charges are equal."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "A lithium atom contains 3 protons, 4 neutrons and 3 electrons. Two electrons are in the first shell and one is in the second. Describe the structure of this atom.",
+      "steps": [
+        "Start at the centre: there is a **nucleus** containing the **3 protons and 4 neutrons**.",
+        "Move outwards: the **3 electrons** surround the nucleus in **shells**, with 2 in the first shell and 1 in the second.",
+        "Check the charge: 3 positive protons and 3 negative electrons cancel, so the atom is neutral."
+      ],
+      "answer": "A central nucleus containing 3 protons and 4 neutrons, surrounded by 3 electrons in two shells: 2 in the first and 1 in the second."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Putting electrons in the nucleus. Only protons and neutrons are found there.",
+        "Saying the nucleus is neutral because the atom is. The nucleus is **positive**; the whole atom is neutral.",
+        "Writing \"electrons go around the outside\" without mentioning **shells**, which is the key word in this objective."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "To **describe** the structure of an atom, work from the centre outwards. Name all three particles and say where each one is: **protons and neutrons in the nucleus, electrons in shells**."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Which particles are found in the nucleus of a carbon atom?",
+      "options": [
+        "Protons and electrons",
+        "Neutrons and electrons",
+        "Electrons only",
+        "Protons and neutrons"
+      ],
+      "answer": "D",
+      "explanation": "The nucleus contains protons and neutrons. The electrons are in shells around it."
+    },
+    {
+      "prompt": "Why does an atom have no overall charge?",
+      "options": [
+        "It has equal numbers of protons and neutrons",
+        "It has equal numbers of protons and electrons",
+        "Its neutrons cancel the charge of its electrons",
+        "Its particles are all without an electric charge"
+      ],
+      "answer": "B",
+      "explanation": "Each positive proton is balanced by one negative electron. Neutrons have no charge, so they cannot cancel anything."
+    },
+    {
+      "prompt": "What keeps the electrons within an atom?",
+      "options": [
+        "Attraction to the positive nucleus",
+        "Attraction to the other electrons",
+        "Repulsion from the positive nucleus",
+        "Attraction to the neutrons alone"
+      ],
+      "answer": "A",
+      "explanation": "Negative electrons are attracted to the positively charged protons in the nucleus. Electrons repel each other."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0620 syllabus 2026-2028, 2.2.1",
+    "Earl, Cambridge IGCSE Chemistry, ch.3, pp.44-46"
+  ]
+}

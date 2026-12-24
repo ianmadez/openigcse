@@ -1,0 +1,114 @@
+{
+  "objective_code": "PH-0625-1.1.7",
+  "summary": "The resultant of two vectors at right angles is the single vector with the same effect, found from Pythagoras' theorem and an angle, or from a scale drawing.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "One arrow in place of two",
+      "body": "The **resultant** is the **single vector that has the same effect as two or more vectors acting together**.\n\nIf two forces pull an object in different directions, you cannot simply add the numbers. A 3 N force and a 4 N force at right angles do not make 7 N, because they are not pulling the same way. Draw them as arrows instead:\n\n- The two vectors form two sides of a **rectangle**.\n- The resultant is the **diagonal**, starting from the point where both vectors start.\n\nYou need both parts of the answer: a **magnitude** (size) and a **direction**."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 580 236' font-family='Arial, sans-serif' font-size='13'><rect width='580' height='236' fill='#ffffff'/><text x='150' y='24' fill='#0f172a' text-anchor='middle' font-weight='bold'>Forces from one point</text><line x1='60' y1='74' x2='228' y2='74' stroke='#94a3b8' stroke-width='1.5' stroke-dasharray='5 4'/><line x1='228' y1='200' x2='228' y2='74' stroke='#94a3b8' stroke-width='1.5' stroke-dasharray='5 4'/><line x1='60' y1='200' x2='216.2' y2='200' stroke='#2563eb' stroke-width='3'/><polygon points='228,200 216.2,205.9 216.2,194.1' fill='#2563eb'/><line x1='60' y1='200' x2='60' y2='85.8' stroke='#15803d' stroke-width='3'/><polygon points='60,74 65.9,85.8 54.1,85.8' fill='#15803d'/><line x1='60' y1='200' x2='217.9' y2='81.6' stroke='#dc2626' stroke-width='3.5'/><polygon points='228,74 221.7,86.6 214.1,76.5' fill='#dc2626'/><text x='144' y='222' fill='#2563eb' text-anchor='middle' font-weight='bold'>4.0 N</text><text x='52' y='142' fill='#15803d' text-anchor='end' font-weight='bold'>3.0 N</text><text x='128' y='118' fill='#dc2626' text-anchor='middle' font-weight='bold'>resultant</text><text x='104' y='193' fill='#0f172a' text-anchor='middle' font-size='15'>θ</text><path d='M 98 200 A 38 38 0 0 0 90.4 177.2' fill='none' stroke='#0f172a' stroke-width='1.5' stroke-linejoin='round'/><text x='440' y='24' fill='#0f172a' text-anchor='middle' font-weight='bold'>Same vectors, tip to tail</text><line x1='340' y1='200' x2='496.2' y2='200' stroke='#2563eb' stroke-width='3'/><polygon points='508,200 496.2,205.9 496.2,194.1' fill='#2563eb'/><line x1='508' y1='200' x2='508' y2='85.8' stroke='#15803d' stroke-width='3'/><polygon points='508,74 513.9,85.8 502.1,85.8' fill='#15803d'/><line x1='340' y1='200' x2='497.9' y2='81.6' stroke='#dc2626' stroke-width='3.5'/><polygon points='508,74 501.7,86.6 494.1,76.5' fill='#dc2626'/><path d='M 494 200 V 186 H 508' fill='none' stroke='#0f172a' stroke-width='1.5' stroke-linejoin='round'/><text x='424' y='222' fill='#2563eb' text-anchor='middle' font-weight='bold'>4.0 N</text><text x='518' y='142' fill='#15803d' text-anchor='start' font-weight='bold'>3.0 N</text><text x='402' y='122' fill='#dc2626' text-anchor='middle' font-weight='bold'>5.0 N</text><text x='386' y='193' fill='#0f172a' text-anchor='middle' font-size='15'>θ</text><path d='M 378 200 A 38 38 0 0 0 370.4 177.2' fill='none' stroke='#0f172a' stroke-width='1.5' stroke-linejoin='round'/></svg>",
+      "caption": "Two ways to draw the same addition. Both give a resultant of 5.0 N at 37° to the 4.0 N force.",
+      "alt": "Left: 4.0 N right and 3.0 N up from one point, with the resultant as the diagonal of the rectangle. Right: the same arrows tip to tail forming a right-angled triangle whose longest side is 5.0 N."
+    },
+    {
+      "type": "explanation",
+      "heading": "Method 1: by calculation",
+      "body": "The two vectors and the resultant make a **right-angled triangle**, with the resultant as the longest side. For vectors $x$ and $y$:\n\n$$R = \\sqrt{x^2 + y^2}$$\n\nFor the direction, use the angle $\\theta$ between the resultant and vector $x$:\n\n$$\\tan\\theta = \\frac{y}{x}$$\n\nHere $y$ is the side **opposite** the angle and $x$ is the side **next to** it. On a calculator, use $\\tan^{-1}$ to get the angle. If you have not met tangents in maths yet, the scale drawing below gives the same angle."
+    },
+    {
+      "type": "explanation",
+      "heading": "Method 2: graphically",
+      "body": "1. Choose a **scale** and write it down, for example 1 cm represents 2 N.\n2. Draw both vectors to scale, at right angles, from the same point.\n3. Complete the rectangle and draw the diagonal from the starting point.\n4. Measure the diagonal and use the scale to convert it back.\n5. Measure the angle with a protractor."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 580 242' font-family='Arial, sans-serif' font-size='13'><rect width='580' height='242' fill='#ffffff'/><text x='300' y='24' fill='#0f172a' text-anchor='middle' font-weight='bold'>Scale: 1 cm represents 2 N</text><line x1='150' y1='42' x2='150' y2='208' stroke='#cbd5e1' stroke-width='1'/><line x1='194' y1='42' x2='194' y2='208' stroke='#cbd5e1' stroke-width='1'/><line x1='238' y1='42' x2='238' y2='208' stroke='#cbd5e1' stroke-width='1'/><line x1='282' y1='42' x2='282' y2='208' stroke='#cbd5e1' stroke-width='1'/><line x1='326' y1='42' x2='326' y2='208' stroke='#cbd5e1' stroke-width='1'/><line x1='370' y1='42' x2='370' y2='208' stroke='#cbd5e1' stroke-width='1'/><line x1='150' y1='208' x2='370' y2='208' stroke='#cbd5e1' stroke-width='1'/><line x1='150' y1='164' x2='370' y2='164' stroke='#cbd5e1' stroke-width='1'/><line x1='150' y1='120' x2='370' y2='120' stroke='#cbd5e1' stroke-width='1'/><line x1='150' y1='76' x2='370' y2='76' stroke='#cbd5e1' stroke-width='1'/><line x1='150' y1='76' x2='326' y2='76' stroke='#0f172a' stroke-width='1.5' stroke-dasharray='5 4'/><line x1='326' y1='208' x2='326' y2='76' stroke='#0f172a' stroke-width='1.5' stroke-dasharray='5 4'/><line x1='150' y1='208' x2='314.2' y2='208' stroke='#2563eb' stroke-width='3'/><polygon points='326,208 314.2,213.9 314.2,202.1' fill='#2563eb'/><line x1='150' y1='208' x2='150' y2='87.8' stroke='#15803d' stroke-width='3'/><polygon points='150,76 155.9,87.8 144.1,87.8' fill='#15803d'/><line x1='150' y1='208' x2='315.9' y2='83.6' stroke='#dc2626' stroke-width='3.5'/><polygon points='326,76 319.7,88.6 312.1,78.5' fill='#dc2626'/><text x='238' y='230' fill='#2563eb' text-anchor='middle' font-weight='bold'>8 N drawn as 4 cm</text><text x='140' y='140' fill='#15803d' text-anchor='end' font-weight='bold'>6 N drawn</text><text x='140' y='156' fill='#15803d' text-anchor='end' font-weight='bold'>as 3 cm</text><text x='392' y='90' fill='#dc2626' text-anchor='start' font-weight='bold'>diagonal = 5 cm</text><text x='392' y='108' fill='#dc2626' text-anchor='start' font-weight='bold'>resultant = 5 × 2 = 10 N</text><text x='392' y='150' fill='#0f172a' text-anchor='start'>measure the angle</text><text x='392' y='167' fill='#0f172a' text-anchor='start'>with a protractor: 37°</text><path d='M 190 208 A 40 40 0 0 0 182 184' fill='none' stroke='#0f172a' stroke-width='1.5' stroke-linejoin='round'/><text x='206' y='194' fill='#0f172a' text-anchor='middle'>37°</text></svg>",
+      "caption": "A scale drawing for forces of 8 N and 6 N. Each square stands for 1 cm on your page.",
+      "alt": "Grid with a 4 cm arrow right for 8 N and a 3 cm arrow up for 6 N. The rectangle's diagonal is 5 cm, representing 10 N, at 37 degrees to the 8 N force."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Resultant",
+          "meaning": "The single vector that has the same effect as two or more vectors acting together."
+        },
+        {
+          "term": "Magnitude",
+          "meaning": "The size of a quantity, with its unit."
+        },
+        {
+          "term": "Right angle",
+          "meaning": "An angle of 90°."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "A boat heads due north at 6.0 m/s through the water. A current carries it due east at 2.5 m/s. Calculate the boat's resultant velocity.",
+      "steps": [
+        "North and east are at right angles, so the resultant is the longest side of a right-angled triangle.",
+        "Magnitude: $R = \\sqrt{6.0^2 + 2.5^2} = \\sqrt{36 + 6.25} = \\sqrt{42.25} = 6.5\\ \\text{m/s}$",
+        "Direction, measured from north: the 6.0 m/s side is next to the angle and the 2.5 m/s side is opposite, so $\\tan\\theta = \\dfrac{2.5}{6.0} = 0.417$.",
+        "$\\theta = \\tan^{-1}(0.417) = 23^\\circ$ to 2 significant figures.",
+        "Sense check: the resultant is bigger than 6.0 but smaller than $6.0 + 2.5 = 8.5$, and it points mostly north. Both fit."
+      ],
+      "answer": "6.5 m/s at 23° east of north."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Adding the magnitudes, for example 3 N + 4 N = 7 N. That only works when both vectors point the same way.",
+        "Giving the size but no direction. A resultant force or velocity is a **vector**, so state the angle and what it is measured from.",
+        "Forgetting to convert a scale drawing back: 5 cm is a length, not a force.",
+        "Leaving out the square root at the end of the calculation."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "**Determine** lets you choose either method unless the question says otherwise. If it says **graphically**, you must make a scale drawing: state the scale, use a sharp pencil and ruler, and draw it large so your readings are accurate."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Forces of 5 N and 12 N act on an object at right angles to each other. What is the magnitude of the resultant force?",
+      "options": [
+        "7 N",
+        "17 N",
+        "13 N",
+        "169 N"
+      ],
+      "answer": "C",
+      "explanation": "R = √(5² + 12²) = √169 = 13 N. Adding gives 17 N, which is only right if the forces act in the same direction."
+    },
+    {
+      "prompt": "On a scale drawing, 1 cm represents 5 m/s. The diagonal of the rectangle measures 6 cm. What is the magnitude of the resultant velocity?",
+      "options": [
+        "30 m/s",
+        "11 m/s",
+        "6 m/s",
+        "1.2 m/s"
+      ],
+      "answer": "A",
+      "explanation": "Each centimetre stands for 5 m/s, so 6 cm represents 6 × 5 = 30 m/s."
+    },
+    {
+      "prompt": "A 10 N force acts to the east and a 10 N force acts to the north on the same object. What is the direction of the resultant?",
+      "options": [
+        "Due north",
+        "Due east",
+        "South-west",
+        "North-east"
+      ],
+      "answer": "D",
+      "explanation": "The two forces are equal, so the diagonal lies exactly halfway between north and east, at 45° to each."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0625 syllabus 2026-2028, 1.1.7",
+    "Cambridge IGCSE Physics Revision Guide, Topic 1: Scalars and vectors, pp.50-52"
+  ]
+}

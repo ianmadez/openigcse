@@ -1,8 +1,23 @@
-import { unique } from "@/lib/data/query";
+import { collect, unique } from "@/lib/data/query";
 import { createServerClientInstance } from "@/lib/supabase/server";
 
 export type ErrorTag =
   "ConceptGap" | "CommandWordMisread" | "CalculationSlip" | "IncompleteExplanation" | "TimePressure";
+
+/**
+ * What an open mistake is waiting for, decided by mistake_states() in Postgres: a rewritten answer,
+ * a parent, another day, or his next question. "done" is resolved.
+ */
+export type MistakeState = "correct" | "waiting" | "later" | "redo" | "done";
+
+export type Redo = {
+  questionId: string;
+  prompt: string;
+  options: Array<{ letter: string; text: string }>;
+  difficulty: "Intro" | "Standard" | "ExamLevel";
+  /** True when the bank had nothing new, so a question he has met is asked again. */
+  seen: boolean;
+};
 
 export type Mistake = {
   id: string;
@@ -12,12 +27,18 @@ export type Mistake = {
   note: string;
   status: "open" | "resolved";
   createdAt: string;
-  /** The stored question to retry, read key-free from learner_questions. */
-  question: { type: string; prompt: string; options: Array<{ letter: string; text: string }> } | null;
-  correctionSubmitted: boolean;
-  /** What the learner wrote for a parent to approve, once submitted. */
+  state: MistakeState;
+  /** Steps cleared, out of STEPS. */
+  streak: number;
+  /** The day it comes back, when that is not today. */
+  nextDueOn: string | null;
+  redo: Redo | null;
+  /** The learner's rewritten answer: sent, or sent back with a note to improve. */
   correction: string | null;
+  parentNote: string | null;
   questionSnapshot: string;
+  wrongAnswer: string | null;
+  modelAnswer: string | null;
   /** Whether a parent logged it at the marking desk or the learner added it from a checkpoint. */
   source: "marking" | "student";
 };
@@ -31,11 +52,23 @@ type MistakeRow = {
   resolved: boolean | null;
   created_at: string;
   question_template_id: string | null;
-  correction_submitted_at: string | null;
   source: string | null;
+  streak: number;
+  next_due_on: string | null;
+  parent_note: string | null;
+  student_wrong_answer: string | null;
+  correct_model_answer: string | null;
 };
 
-type SafeQuestionRow = { id: string; question_type: string; prompt_template: string; options_schema: unknown };
+type StateRow = {
+  mistake_id: string;
+  state: "correct" | "waiting" | "later" | "redo";
+  question_id: string | null;
+  prompt: string | null;
+  options: unknown;
+  difficulty: Redo["difficulty"] | null;
+  seen: boolean | null;
+};
 
 function optionList(value: unknown) {
   if (!Array.isArray(value)) return [];
@@ -57,7 +90,7 @@ export async function getMistakes(learnerId: string): Promise<Mistake[]> {
   const supabase = await createServerClientInstance();
   const { data: rows } = await supabase
     .from("mistake_notebook")
-    .select("id, objective_id, error_category, question_snapshot, student_reflection, resolved, created_at, question_template_id, correction_submitted_at, source")
+    .select("id, objective_id, error_category, question_snapshot, student_reflection, resolved, created_at, question_template_id, source, streak, next_due_on, parent_note, student_wrong_answer, correct_model_answer")
     .eq("student_id", learnerId)
     .order("created_at", { ascending: false });
 
@@ -86,13 +119,19 @@ export async function getMistakes(learnerId: string): Promise<Mistake[]> {
     ? await supabase.from("subjects").select("id, subject_code").in("id", subjectIds)
     : { data: [] as { id: string; subject_code: string }[] };
 
-  const questionIds = unique(
-    (rows as MistakeRow[]).map((row) => row.question_template_id).filter((id): id is string => Boolean(id)),
-  );
-  const { data: questions } = questionIds.length
-    ? await supabase.from("learner_questions").select("id, question_type, prompt_template, options_schema").in("id", questionIds)
-    : { data: [] as SafeQuestionRow[] };
-  const questionById = new Map(((questions ?? []) as SafeQuestionRow[]).map((question) => [question.id, question]));
+  const { data: states, error: stateError } = rows.some((row) => !row.resolved)
+    ? await supabase.rpc("mistake_states", { p_student: learnerId })
+    : { data: [], error: null };
+  if (stateError) throw new Error(`The mistake notebook could not be read: ${stateError.message}`);
+  const stateById = new Map(((states ?? []) as StateRow[]).map((row) => [row.mistake_id, row]));
+
+  // A marked multiple-choice answer is stored as its letter; show the words he picked.
+  const letters = (rows as MistakeRow[]).filter((row) => row.question_template_id && /^[A-D]$/.test(row.student_wrong_answer ?? ""));
+  const originals = await collect(unique(letters.map((row) => row.question_template_id!)), async (batch) => {
+    const { data } = await supabase.from("learner_questions").select("id, options_schema").in("id", batch);
+    return data ?? [];
+  });
+  const optionsById = new Map(originals.map((question) => [question.id as string, optionList(question.options_schema)]));
 
   const subjectById = new Map((subjects ?? []).map((subject) => [subject.id, subject.subject_code]));
   const versionById = new Map((versions ?? []).map((version) => [version.id, version]));
@@ -104,6 +143,7 @@ export async function getMistakes(learnerId: string): Promise<Mistake[]> {
     const topic = objective ? topicById.get(objective.topic_id) : undefined;
     const version = topic ? versionById.get(topic.syllabus_version_id) : undefined;
     const subjectCode = version ? (subjectById.get(version.subject_id) ?? "") : "";
+    const state = stateById.get(row.id);
 
     return {
       id: row.id,
@@ -113,47 +153,94 @@ export async function getMistakes(learnerId: string): Promise<Mistake[]> {
       note: row.student_reflection || row.question_snapshot,
       status: row.resolved ? "resolved" : "open",
       createdAt: row.created_at,
-      question: (() => {
-        const question = row.question_template_id ? questionById.get(row.question_template_id) : undefined;
-        return question
-          ? { type: question.question_type, prompt: question.prompt_template, options: optionList(question.options_schema) }
-          : null;
-      })(),
-      correctionSubmitted: Boolean(row.correction_submitted_at),
-      correction: row.correction_submitted_at ? row.student_reflection : null,
+      state: row.resolved ? "done" : (state?.state ?? "later"),
+      streak: row.streak,
+      nextDueOn: row.next_due_on,
+      redo:
+        state?.state === "redo" && state.question_id
+          ? {
+              questionId: state.question_id,
+              prompt: state.prompt ?? "",
+              options: optionList(state.options),
+              difficulty: state.difficulty ?? "Standard",
+              seen: Boolean(state.seen),
+            }
+          : null,
+      correction: row.student_reflection,
+      parentNote: row.parent_note,
       questionSnapshot: row.question_snapshot,
+      wrongAnswer:
+        (row.question_template_id
+          ? optionsById.get(row.question_template_id)?.find((option) => option.letter === row.student_wrong_answer)?.text
+          : null) ?? (row.student_wrong_answer?.trim() || null),
+      modelAnswer: row.correct_model_answer?.trim() || null,
       source: row.source === "student" ? "student" : "marking",
     };
   });
 }
 
+export type RedoResult = {
+  ok: true;
+  resolved: boolean;
+  awaitingParent: boolean;
+  correct: boolean;
+  correctOption: string | null;
+  explanation: string;
+  streak: number;
+  nextDueOn: string | null;
+};
+
 /**
- * Closes a mistake through resolve_mistake(): a correct retry of its question, or a written
- * correction that waits for a parent. The function, not this code, decides what counts.
+ * One go at a mistake through resolve_mistake(): the answer to its next question, or a rewritten
+ * answer that waits for a parent. The function, not this code, decides what counts.
  */
-export async function resolveMistake(mistakeId: string, attempt: { option?: string; correction?: string }) {
+export async function resolveMistake(
+  mistakeId: string,
+  attempt: { questionId?: string; option?: string; correction?: string },
+): Promise<RedoResult | { ok: false; error: string }> {
   const supabase = await createServerClientInstance();
   const { data, error } = await supabase.rpc("resolve_mistake", {
     p_mistake_id: mistakeId,
     p_option: attempt.option ?? null,
     p_correction: attempt.correction ?? null,
+    p_question_id: attempt.questionId ?? null,
   });
-  if (error) return { ok: false as const, error: error.message };
-  const row = (data as Array<{ resolved: boolean; awaiting_parent: boolean; correct_option: string | null }>)?.[0];
-  return { ok: true as const, resolved: Boolean(row?.resolved), awaitingParent: Boolean(row?.awaiting_parent) };
+  if (error) return { ok: false, error: error.message };
+  const row = (
+    data as Array<{
+      resolved: boolean; awaiting_parent: boolean; correct: boolean | null; correct_option: string | null;
+      explanation: string | null; streak: number; next_due_on: string | null;
+    }>
+  )?.[0];
+  return {
+    ok: true,
+    resolved: Boolean(row?.resolved),
+    awaitingParent: Boolean(row?.awaiting_parent),
+    correct: Boolean(row?.correct),
+    correctOption: row?.correct_option ?? null,
+    explanation: row?.explanation ?? "",
+    streak: row?.streak ?? 0,
+    nextDueOn: row?.next_due_on ?? null,
+  };
 }
 
-/** A guardian accepts the learner's written correction. RLS limits this to their household. */
-export async function approveCorrection(mistakeId: string) {
+/** A guardian accepts a rewritten answer, or sends it back with what is still missing. */
+export async function reviewCorrection(mistakeId: string, accept: boolean, note?: string) {
   const supabase = await createServerClientInstance();
-  const { data, error } = await supabase
-    .from("mistake_notebook")
-    .update({ resolved: true, resolved_at: new Date().toISOString() })
-    .eq("id", mistakeId)
-    .not("correction_submitted_at", "is", null)
-    .select("id");
+  const { data, error } = await supabase.rpc("review_correction", {
+    p_mistake_id: mistakeId,
+    p_accept: accept,
+    p_note: note ?? null,
+  });
   if (error) return { ok: false as const, error: error.message };
-  return data?.length ? { ok: true as const } : { ok: false as const, error: "That correction is not waiting for approval." };
+  return { ok: true as const, resolved: Boolean((data as Array<{ resolved: boolean }>)?.[0]?.resolved) };
+}
+
+/** Why he slipped on a quick check. The entry itself was written when the wrong answer was marked. */
+export async function setMistakeReason(questionId: string, errorTag: ErrorTag) {
+  const supabase = await createServerClientInstance();
+  const { error } = await supabase.rpc("set_mistake_reason", { p_question_id: questionId, p_category: errorTag });
+  return error ? { ok: false as const, error: error.message } : { ok: true as const };
 }
 
 /** A guardian changes the reason on a notebook entry; the learner's own pick is only a first guess. */
@@ -174,38 +261,6 @@ function chosenAnswer(options: Array<{ letter: string; text: string }>, option: 
     text: chosen?.text ?? "",
     snapshot: `you chose ${option}${chosen?.text ? `: ${chosen.text}` : ""}`,
   };
-}
-
-/**
- * "Add to my notebook" from a checkpoint on /today. The row is linked to the question, so it
- * resolves later by a correct retry rather than a written correction.
- */
-export async function addCheckpointMistake(
-  learnerId: string,
-  input: { questionId: string; option: string; errorTag: ErrorTag },
-) {
-  const supabase = await createServerClientInstance();
-  const { data: question } = await supabase
-    .from("learner_questions")
-    .select("id, objective_id, prompt_template, options_schema")
-    .eq("id", input.questionId)
-    .maybeSingle();
-
-  if (!question) return { ok: false as const, error: "That checkpoint is not available." };
-
-  const chosen = chosenAnswer(optionList(question.options_schema), input.option);
-  const { error } = await supabase.from("mistake_notebook").insert({
-    student_id: learnerId,
-    objective_id: question.objective_id,
-    question_template_id: question.id,
-    error_category: input.errorTag,
-    question_snapshot: `${question.prompt_template} - ${chosen.snapshot}`,
-    student_wrong_answer: chosen.text || input.option,
-    correct_model_answer: "",
-    source: "student",
-  });
-
-  return error ? { ok: false as const, error: error.message } : { ok: true as const };
 }
 
 /**
@@ -237,6 +292,20 @@ export async function addTriviaMistake(
   });
 
   return error ? { ok: false as const, error: error.message } : { ok: true as const };
+}
+
+/** Open mistakes per objective, for choosing what the next paper goes back over. */
+export async function openMistakesByObjective(learnerId: string): Promise<Map<string, number>> {
+  const supabase = await createServerClientInstance();
+  const { data } = await supabase.from("mistake_notebook").select("objective_id").eq("student_id", learnerId).not("resolved", "is", true);
+  const counts = new Map<string, number>();
+  for (const row of data ?? []) if (row.objective_id) counts.set(row.objective_id, (counts.get(row.objective_id) ?? 0) + 1);
+  return counts;
+}
+
+/** Mistakes he can do something about today. */
+export function countReady(mistakes: Mistake[]) {
+  return mistakes.filter((mistake) => mistake.state === "redo" || mistake.state === "correct").length;
 }
 
 export function countOpen(mistakes: Mistake[]) {

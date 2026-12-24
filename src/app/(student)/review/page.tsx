@@ -6,10 +6,12 @@ import { NeedsSignIn } from "@/components/auth/NeedsSignIn";
 import { DueReviews } from "@/components/student/DueReviews";
 import { MistakeList } from "@/components/student/MistakeList";
 import { Callout, EmptyState, PageHeading, Panel } from "@/components/ui/primitives";
-import { countOpen, getMistakes } from "@/lib/data/mistakes";
+import { todayIso } from "@/lib/data/dates";
+import { countReady, getMistakes } from "@/lib/data/mistakes";
 import { getCheckpoints } from "@/lib/data/questions";
 import { getDueReviews } from "@/lib/data/retention";
 import { getSetupState } from "@/lib/data/session";
+import { questionsOfTheDay } from "@/lib/learning/rotate";
 
 export const dynamic = "force-dynamic";
 
@@ -32,6 +34,7 @@ export default async function ReviewPage({ searchParams }: { searchParams: Promi
   const { tab } = await searchParams;
   const active = tab === "notebook" ? "notebook" : "due";
   const now = new Date();
+  const today = todayIso(now, state.timezone);
 
   const [{ items: due, pendingError }, mistakes] = await Promise.all([
     getDueReviews(state.learnerId, now),
@@ -40,9 +43,9 @@ export default async function ReviewPage({ searchParams }: { searchParams: Promi
 
   const objectiveCodeById = new Map(due.map((item) => [item.objectiveId, item.objectiveCode]));
   const checkpoints = due.length > 0 ? await getCheckpoints([...objectiveCodeById.keys()], objectiveCodeById) : [];
-  const checkpointByCode = new Map(checkpoints.map((checkpoint) => [checkpoint.objectiveCode, checkpoint]));
+  const checkpointByCode = questionsOfTheDay(checkpoints, today);
   const rows = due.map((item) => ({ ...item, checkpoint: checkpointByCode.get(item.objectiveCode) ?? null }));
-  const open = countOpen(mistakes);
+  const ready = countReady(mistakes);
 
   return (
     <>
@@ -68,7 +71,7 @@ export default async function ReviewPage({ searchParams }: { searchParams: Promi
           className="tab-btn pressable"
         >
           <NotebookPen aria-hidden="true" className="size-3.5" strokeWidth={2} />
-          Mistake notebook ({open})
+          Mistake notebook ({ready})
         </Link>
       </div>
 
@@ -89,23 +92,11 @@ export default async function ReviewPage({ searchParams }: { searchParams: Promi
         <>
           {mistakes.length === 0 ? (
             <EmptyState title="Nothing in the notebook yet">
-              A mistake lands here when a mark is deducted at the marking desk, or when you add a checkpoint you got
-              wrong. Until then there is nothing to clear.
+              Anything you lose a mark on goes in here by itself: homework, quizzes, assessments and quick checks. New
+              questions on the same idea then come back until you have beaten it.
             </EmptyState>
           ) : (
-            <>
-              <div className="mb-5">
-                <Callout tone={open > 0 ? "warning" : "success"} title={`${open} open ${open === 1 ? "mistake" : "mistakes"}`}>
-                  {open > 0
-                    ? "Each one was tagged when a mark was deducted, or when you added it yourself. Fix the note, then mark it resolved."
-                    : "Every mistake in the notebook has been resolved. It comes back if the same objective slips again."}
-                </Callout>
-              </div>
-
-              <Panel description="Grouped exactly as they were written.">
-                <MistakeList mistakes={mistakes} />
-              </Panel>
-            </>
+            <MistakeList mistakes={mistakes} today={today} />
           )}
         </>
       )}

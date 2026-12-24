@@ -1,0 +1,97 @@
+{
+  "objective_code": "CH-0620-2.2.4",
+  "summary": "The mass number, also called the nucleon number, is the total number of protons and neutrons in the nucleus of an atom.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Counting the particles in the nucleus",
+      "body": "Protons and neutrons are both found in the nucleus, so both are called **nucleons**. The **mass number** or **nucleon number** is **the total number of protons and neutrons in the nucleus of an atom**.\n\nIt is called the mass number because each proton and neutron has a relative mass of 1, while the mass of the electrons is negligible. Electrons are **not** counted."
+    },
+    {
+      "type": "explanation",
+      "heading": "Finding the number of neutrons",
+      "body": "$$\\text{mass number} = \\text{number of protons} + \\text{number of neutrons}$$\n\nRearranging gives:\n\n$$\\text{number of neutrons} = \\text{mass number} - \\text{proton number}$$\n\nIn a symbol such as $^{7}_{3}\\text{Li}$, the **mass number is at the top** and the **proton number is at the bottom**."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 580 214' font-family='Arial, sans-serif' font-size='13'><rect width='580' height='214' fill='#ffffff'/><text x='130' y='24' fill='#0f172a' text-anchor='middle' font-weight='bold'>Nucleus of a lithium atom</text><circle cx='130' cy='95' r='17' fill='#64748b' stroke='#334155' stroke-width='1'/><circle cx='164' cy='95' r='17' fill='#64748b' stroke='#334155' stroke-width='1'/><circle cx='147' cy='124.4' r='17' fill='#dc2626' stroke='#334155' stroke-width='1'/><text x='147' y='130.9' fill='#ffffff' text-anchor='middle' font-size='18.7' font-weight='bold'>+</text><circle cx='113' cy='124.4' r='17' fill='#64748b' stroke='#334155' stroke-width='1'/><circle cx='96' cy='95' r='17' fill='#dc2626' stroke='#334155' stroke-width='1'/><text x='96' y='101.5' fill='#ffffff' text-anchor='middle' font-size='18.7' font-weight='bold'>+</text><circle cx='113' cy='65.6' r='17' fill='#64748b' stroke='#334155' stroke-width='1'/><circle cx='147' cy='65.6' r='17' fill='#dc2626' stroke='#334155' stroke-width='1'/><text x='147' y='72' fill='#ffffff' text-anchor='middle' font-size='18.7' font-weight='bold'>+</text><text x='130' y='168' fill='#0f172a' text-anchor='middle'>3 protons + 4 neutrons</text><text x='130' y='187' fill='#0f172a' text-anchor='middle' font-weight='bold'>mass number = 7</text><line x1='265' y1='20' x2='265' y2='200' stroke='#94a3b8' stroke-width='1'/><text x='425' y='24' fill='#0f172a' text-anchor='middle' font-weight='bold'>Written as a symbol</text><text x='400' y='125' fill='#0f172a' text-anchor='start' font-size='58'>Li</text><text x='394' y='88' fill='#0f172a' text-anchor='end' font-size='26' font-weight='bold'>7</text><text x='394' y='133' fill='#dc2626' text-anchor='end' font-size='26' font-weight='bold'>3</text><text x='290' y='76' fill='#0f172a' text-anchor='start'>mass</text><text x='290' y='92' fill='#0f172a' text-anchor='start'>number</text><line x1='338' y1='80' x2='363.8' y2='80' stroke='#334155' stroke-width='2'/><polygon points='374,80 363.8,85.1 363.8,74.9' fill='#334155'/><text x='290' y='121' fill='#dc2626' text-anchor='start'>proton</text><text x='290' y='137' fill='#dc2626' text-anchor='start'>number</text><line x1='338' y1='125' x2='363.8' y2='125' stroke='#dc2626' stroke-width='2'/><polygon points='374,125 363.8,130.1 363.8,119.9' fill='#dc2626'/><text x='425' y='168' fill='#0f172a' text-anchor='middle'>neutrons = 7 − 3 = 4</text><circle cx='367' cy='192' r='7' fill='#dc2626' stroke='#334155' stroke-width='1'/><text x='367' y='194.7' fill='#ffffff' text-anchor='middle' font-size='7.7' font-weight='bold'>+</text><text x='379' y='196' fill='#0f172a' text-anchor='start'>proton</text><circle cx='442' cy='192' r='7' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='454' y='196' fill='#0f172a' text-anchor='start'>neutron</text></svg>",
+      "caption": "Lithium-7: seven particles in the nucleus, so the mass number is 7.",
+      "alt": "Left: lithium nucleus with 3 protons and 4 neutrons, mass number 7. Right: the symbol Li with mass number 7 at the top left and proton number 3 at the bottom left. Neutrons equal 7 minus 3, which is 4."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Mass number / nucleon number",
+          "meaning": "The total number of protons and neutrons in the nucleus of an atom."
+        },
+        {
+          "term": "Nucleon",
+          "meaning": "A particle found in the nucleus: a proton or a neutron."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "An aluminium atom is written $^{27}_{13}\\text{Al}$. Determine the number of protons, neutrons and electrons in this atom.",
+      "steps": [
+        "The bottom number is the proton number, so there are **13 protons**.",
+        "The top number, 27, counts protons and neutrons together. Neutrons $= 27 - 13 = 14$.",
+        "It is a neutral atom, so the number of electrons equals the number of protons: **13 electrons**.",
+        "Check: protons + neutrons $= 13 + 14 = 27$, which matches the mass number."
+      ],
+      "answer": "13 protons, 14 neutrons and 13 electrons."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Giving the mass number as the number of neutrons. Subtract the proton number first.",
+        "Adding electrons to the total. Mass number counts only particles in the nucleus.",
+        "Writing \"the mass of the atom\" as the definition. Mass number is a **count** of protons and neutrons, so it is always a whole number."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "For **define**, include all three parts: **total number**, **protons and neutrons**, **in the nucleus**. For calculations, check that your protons and neutrons add back to the mass number."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "An atom has 15 protons, 16 neutrons and 15 electrons. What is its nucleon number?",
+      "options": [
+        "15",
+        "31",
+        "30",
+        "46"
+      ],
+      "answer": "B",
+      "explanation": "Nucleon number = protons + neutrons = 15 + 16 = 31. The electrons are not counted."
+    },
+    {
+      "prompt": "An atom of chlorine has proton number 17 and mass number 37. How many neutrons does it have?",
+      "options": [
+        "17",
+        "37",
+        "54",
+        "20"
+      ],
+      "answer": "D",
+      "explanation": "Neutrons = mass number − proton number = 37 − 17 = 20."
+    },
+    {
+      "prompt": "Why are electrons not counted in the mass number of an atom?",
+      "options": [
+        "They are not in the nucleus and their mass is negligible",
+        "They are in the nucleus but have no electric charge",
+        "They are cancelled out by the neutrons in the nucleus",
+        "They are always equal in number to the neutrons"
+      ],
+      "answer": "A",
+      "explanation": "Mass number counts the particles in the nucleus. Electrons are in shells and add almost nothing to the mass."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0620 syllabus 2026-2028, 2.2.4",
+    "Earl, Cambridge IGCSE Chemistry, ch.3, pp.44-46"
+  ]
+}

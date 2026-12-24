@@ -6,8 +6,8 @@ import { CheckCircle2 } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
 
-import { addCheckpointMistakeAction, answerCheckpointAction } from "@/app/(student)/learning-actions";
-import { AddToNotebook } from "@/components/student/AddToNotebook";
+import { answerCheckpointAction } from "@/app/(student)/learning-actions";
+import { SlipReason } from "@/components/student/SlipReason";
 import { EmptyState, Meter, Status } from "@/components/ui/primitives";
 import type { Checkpoint } from "@/lib/data/questions";
 import type { DueReview } from "@/lib/data/retention";
@@ -100,11 +100,7 @@ function DueCard({ item, nowIso }: { item: DueReviewRow; nowIso: string }) {
             {result.explanation && <p className="mt-0.5"><MathText>{result.explanation}</MathText></p>}
           </div>
           {!result.correct && selected && (
-            <AddToNotebook
-              onAdd={(category) =>
-                addCheckpointMistakeAction({ questionId: item.checkpoint!.id, option: selected, category })
-              }
-            />
+            <SlipReason questionId={item.checkpoint!.id} />
           )}
           <p className="mt-2 flex items-center gap-1.5 text-caption text-muted">
             <CheckCircle2 aria-hidden="true" className="size-3.5" strokeWidth={2} />

@@ -1,0 +1,120 @@
+{
+  "objective_code": "GG-0460-1.3.2",
+  "summary": "A river floods when more water reaches it than its channel can hold, because of natural causes such as heavy rain and human causes such as deforestation and building.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Too much water, too quickly",
+      "body": "A river **floods** when its **discharge** becomes greater than its channel can hold, so water spills over the banks onto the surrounding land.\n\nThis usually happens when a lot of water arrives **quickly**. Water that infiltrates the soil reaches the river slowly. Water that runs over the surface as **overland flow** reaches it fast. So for every cause, ask: **does it add more water, speed the water up, or leave less room in the channel?**"
+    },
+    {
+      "type": "explanation",
+      "heading": "Natural causes",
+      "body": "- **Heavy rain in a short time**: rain falls faster than the soil can absorb it, so overland flow increases.\n- **Long periods of rain**: the soil becomes **saturated**. No more water can infiltrate, so any further rain runs off.\n- **Snowmelt**: a sudden rise in temperature melts snow and ice, releasing a lot of water. If the ground is still frozen, the water cannot soak in.\n- **Impermeable rock or hard, dry soil**: water cannot soak in easily.\n- **Steep slopes**: water runs downhill quickly, with less time to infiltrate.\n- **Low, flat land near the sea**: high tides and storm surges can hold river water back or push seawater inland."
+    },
+    {
+      "type": "explanation",
+      "heading": "Human causes",
+      "body": "- **Deforestation**: with fewer trees, there is less **interception** and less water is taken up by roots. More rain reaches the ground. Loose soil is washed into the river, which raises its bed and leaves less room for water.\n- **Urbanisation**: concrete and tarmac are impermeable, and drains carry rainwater straight to the river.\n- **Farming**: heavy machinery and too many animals compact the soil, so less water infiltrates.\n- **Changes to the river**: poorly designed bridges or embankments can narrow the channel, and a dam that fails releases a huge volume of water.\n- **Climate change**: burning fossil fuels warms the atmosphere. Warmer air can hold more moisture, so heavy rain is becoming more intense in many places."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 320\" font-family=\"Arial\" font-size=\"13\" fill=\"#222\"><defs><marker id=\"a\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#333\"/></marker><marker id=\"r\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#a51d2d\"/></marker></defs><rect width=\"620\" height=\"320\" fill=\"#ffffff\"/><text x=\"150\" y=\"26\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">Forested land</text><text x=\"468\" y=\"26\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">After building a town</text><line x1=\"40\" y1=\"45\" x2=\"34\" y2=\"62\" stroke=\"#1a5fb4\" stroke-width=\"1.5\"/><line x1=\"60\" y1=\"45\" x2=\"54\" y2=\"62\" stroke=\"#1a5fb4\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"45\" x2=\"74\" y2=\"62\" stroke=\"#1a5fb4\" stroke-width=\"1.5\"/><line x1=\"100\" y1=\"45\" x2=\"94\" y2=\"62\" stroke=\"#1a5fb4\" stroke-width=\"1.5\"/><line x1=\"120\" y1=\"45\" x2=\"114\" y2=\"62\" stroke=\"#1a5fb4\" stroke-width=\"1.5\"/><line x1=\"140\" y1=\"45\" x2=\"134\" y2=\"62\" stroke=\"#1a5fb4\" stroke-width=\"1.5\"/><line x1=\"160\" y1=\"45\" x2=\"154\" y2=\"62\" stroke=\"#1a5fb4\" stroke-width=\"1.5\"/><line x1=\"180\" y1=\"45\" x2=\"174\" y2=\"62\" stroke=\"#1a5fb4\" stroke-width=\"1.5\"/><line x1=\"200\" y1=\"45\" x2=\"194\" y2=\"62\" stroke=\"#1a5fb4\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"45\" x2=\"214\" y2=\"62\" stroke=\"#1a5fb4\" stroke-width=\"1.5\"/><line x1=\"240\" y1=\"45\" x2=\"234\" y2=\"62\" stroke=\"#1a5fb4\" stroke-width=\"1.5\"/><line x1=\"260\" y1=\"45\" x2=\"254\" y2=\"62\" stroke=\"#1a5fb4\" stroke-width=\"1.5\"/><line x1=\"280\" y1=\"45\" x2=\"274\" y2=\"62\" stroke=\"#1a5fb4\" stroke-width=\"1.5\"/><line x1=\"355\" y1=\"45\" x2=\"349\" y2=\"62\" stroke=\"#1a5fb4\" stroke-width=\"1.5\"/><line x1=\"375\" y1=\"45\" x2=\"369\" y2=\"62\" stroke=\"#1a5fb4\" stroke-width=\"1.5\"/><line x1=\"395\" y1=\"45\" x2=\"389\" y2=\"62\" stroke=\"#1a5fb4\" stroke-width=\"1.5\"/><line x1=\"415\" y1=\"45\" x2=\"409\" y2=\"62\" stroke=\"#1a5fb4\" stroke-width=\"1.5\"/><line x1=\"435\" y1=\"45\" x2=\"429\" y2=\"62\" stroke=\"#1a5fb4\" stroke-width=\"1.5\"/><line x1=\"455\" y1=\"45\" x2=\"449\" y2=\"62\" stroke=\"#1a5fb4\" stroke-width=\"1.5\"/><line x1=\"475\" y1=\"45\" x2=\"469\" y2=\"62\" stroke=\"#1a5fb4\" stroke-width=\"1.5\"/><line x1=\"495\" y1=\"45\" x2=\"489\" y2=\"62\" stroke=\"#1a5fb4\" stroke-width=\"1.5\"/><line x1=\"515\" y1=\"45\" x2=\"509\" y2=\"62\" stroke=\"#1a5fb4\" stroke-width=\"1.5\"/><line x1=\"535\" y1=\"45\" x2=\"529\" y2=\"62\" stroke=\"#1a5fb4\" stroke-width=\"1.5\"/><line x1=\"555\" y1=\"45\" x2=\"549\" y2=\"62\" stroke=\"#1a5fb4\" stroke-width=\"1.5\"/><line x1=\"575\" y1=\"45\" x2=\"569\" y2=\"62\" stroke=\"#1a5fb4\" stroke-width=\"1.5\"/><line x1=\"595\" y1=\"45\" x2=\"589\" y2=\"62\" stroke=\"#1a5fb4\" stroke-width=\"1.5\"/><polygon points=\"10,150 240,185 252,215 300,215 300,300 10,300\" fill=\"#e3cfa4\"/><polygon points=\"246,202 252,215 300,215 300,202\" fill=\"#7fb2e5\"/><rect x=\"47\" y=\"128\" width=\"6\" height=\"28\" fill=\"#7a5230\" stroke=\"none\" rx=\"0\"/><circle cx=\"50\" cy=\"116\" r=\"19\" fill=\"#8fc77a\"/><rect x=\"107\" y=\"137\" width=\"6\" height=\"28\" fill=\"#7a5230\" stroke=\"none\" rx=\"0\"/><circle cx=\"110\" cy=\"125\" r=\"19\" fill=\"#8fc77a\"/><rect x=\"167\" y=\"146\" width=\"6\" height=\"28\" fill=\"#7a5230\" stroke=\"none\" rx=\"0\"/><circle cx=\"170\" cy=\"134\" r=\"19\" fill=\"#8fc77a\"/><line x1=\"80\" y1=\"170\" x2=\"80\" y2=\"225\" stroke=\"#1a5fb4\" stroke-width=\"5\"/><line x1=\"140\" y1=\"180\" x2=\"140\" y2=\"232\" stroke=\"#1a5fb4\" stroke-width=\"5\"/><polygon points=\"70,222 90,222 80,238\" fill=\"#1a5fb4\"/><polygon points=\"130,229 150,229 140,245\" fill=\"#1a5fb4\"/><text x=\"110\" y=\"265\" text-anchor=\"middle\" fill=\"#222\">Most water soaks in,</text><text x=\"110\" y=\"281\" text-anchor=\"middle\" fill=\"#222\">so it reaches the river slowly</text><text x=\"272\" y=\"235\" text-anchor=\"middle\" fill=\"#222\">River</text><polygon points=\"325,150 555,185 567,215 612,215 612,300 325,300\" fill=\"#e3cfa4\"/><polygon points=\"325,150 555,185 555,192 325,157\" fill=\"#6b6b6b\"/><polygon points=\"552,185 567,215 612,215 612,185\" fill=\"#7fb2e5\"/><rect x=\"345\" y=\"112\" width=\"34\" height=\"43\" fill=\"#b8b8b8\" stroke=\"#555\" rx=\"0\"/><rect x=\"405\" y=\"105\" width=\"34\" height=\"58\" fill=\"#b8b8b8\" stroke=\"#555\" rx=\"0\"/><rect x=\"465\" y=\"125\" width=\"34\" height=\"48\" fill=\"#b8b8b8\" stroke=\"#555\" rx=\"0\"/><line x1=\"506\" y1=\"166\" x2=\"545\" y2=\"172\" stroke=\"#1a5fb4\" stroke-width=\"5\"/><polygon points=\"541,162 543,182 556,174\" fill=\"#1a5fb4\"/><path d=\"M425,166 V200 H556\" fill=\"none\" stroke=\"#444\" stroke-width=\"5\" /><text x=\"420\" y=\"220\" text-anchor=\"middle\" fill=\"#222\">Drain</text><text x=\"430\" y=\"265\" text-anchor=\"middle\" fill=\"#222\">Little water soaks in,</text><text x=\"430\" y=\"281\" text-anchor=\"middle\" fill=\"#222\">so it reaches the river fast</text><text x=\"588\" y=\"235\" text-anchor=\"middle\" fill=\"#222\">River</text><text x=\"588\" y=\"175\" text-anchor=\"middle\" fill=\"#a51d2d\" font-weight=\"bold\">High</text></svg>",
+      "caption": "The same rain reaches a river faster after trees are replaced by a town.",
+      "alt": "Two hillslopes in the rain. On forested land most water soaks into the soil and reaches the river slowly. In a town, hard surfaces and a drain carry water quickly to the river, and its level is high."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Flood",
+          "meaning": "Water covering land that is normally dry."
+        },
+        {
+          "term": "Discharge",
+          "meaning": "The volume of water passing a point in a river each second, measured in m³/s."
+        },
+        {
+          "term": "Saturated",
+          "meaning": "Full of water, so no more can soak in."
+        },
+        {
+          "term": "Impermeable",
+          "meaning": "Does not let water pass through."
+        },
+        {
+          "term": "Deforestation",
+          "meaning": "The clearing of trees from an area of land."
+        },
+        {
+          "term": "Urbanisation",
+          "meaning": "The increase in the proportion of people living in towns and cities. The towns that grow cover more land with hard surfaces."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "Explain how deforestation can increase the risk of river flooding.",
+      "steps": [
+        "Start with what trees do: their leaves intercept rain, and their roots take up water from the soil.",
+        "Say what changes when they are removed: more rain reaches the ground, and it arrives sooner.",
+        "Follow the water: the soil becomes saturated more quickly, so more water moves as overland flow and reaches the river fast.",
+        "Add a second effect: without roots to hold it, soil is washed into the river. It settles on the bed and leaves less room in the channel.",
+        "Finish at the flood: discharge is more likely to exceed what the channel can hold."
+      ],
+      "answer": "With fewer trees there is less interception and less water taken up by roots, so more water reaches the river quickly as overland flow. Soil washed into the river also reduces the space in its channel. The river is therefore more likely to overflow."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Writing only 'heavy rain'. Explain the link: rain falls faster than it can infiltrate, so overland flow increases and discharge rises quickly.",
+        "Confusing causes with impacts. Destroyed homes are an **impact**; deforestation is a **cause**.",
+        "Saying that people living on a floodplain cause the flood. Living there puts them **at risk**. It is the hard surfaces and drains that send water to the river faster.",
+        "Mixing up human and natural causes. Check which type the question asks for."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "In an **explain** answer, build a chain that ends at the river: cause, less infiltration or interception, more overland flow, higher discharge, flood. Stopping at 'more water' leaves the explanation unfinished."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Why does saturated soil make flooding more likely?",
+      "options": [
+        "It takes up more rain than dry soil can hold",
+        "It causes more rain to fall on the drainage basin",
+        "It holds no more water, so further rain runs off",
+        "It makes the river channel deeper and wider"
+      ],
+      "answer": "C",
+      "explanation": "When the soil is full, rain cannot infiltrate. It moves over the surface and reaches the river quickly."
+    },
+    {
+      "prompt": "Which of these is a human cause of river flooding?",
+      "options": [
+        "Covering fields with roads and car parks",
+        "Rapid melting of snow in the mountains",
+        "Steep valley sides in the upper course",
+        "Impermeable rock beneath thin soils"
+      ],
+      "answer": "A",
+      "explanation": "Roads and car parks are built by people and stop water infiltrating. The others are natural."
+    },
+    {
+      "prompt": "How can deforestation reduce the amount of water a river channel can hold?",
+      "options": [
+        "Tree roots grow into the channel and block it",
+        "Fewer trees means less rain falls on the basin",
+        "More water is intercepted before it can reach it",
+        "Loose soil is washed in and settles on the bed"
+      ],
+      "answer": "D",
+      "explanation": "Without roots to hold it, soil erodes into the river. The bed rises, so there is less space for water."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0460 syllabus, 1.3.2",
+    "Cambridge IGCSE Geography 2nd Edition, pp. 120-123"
+  ]
+}

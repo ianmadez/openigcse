@@ -1,0 +1,96 @@
+{
+  "objective_code": "PH-0625-1.2.2",
+  "summary": "Velocity is speed in a given direction, so two objects with the same speed have different velocities if they move in different directions.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Speed with a direction",
+      "body": "**Velocity** is **speed in a given direction**.\n\n- \"20 m/s\" is a **speed**. It tells you how fast.\n- \"20 m/s due north\" is a **velocity**. It tells you how fast **and which way**.\n\nSpeed is a **scalar** (size only). Velocity is a **vector** (size and direction). Both are measured in m/s."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 630 210' font-family='Arial, sans-serif' font-size='13'><rect width='630' height='210' fill='#ffffff'/><text x='230' y='24' fill='#0f172a' text-anchor='middle' font-weight='bold'>Same speed, different velocities</text><line x1='20' y1='120' x2='440' y2='120' stroke='#334155' stroke-width='2'/><path d='M 76 113 v -9 h 9 l 7 -9 h 16 l 7 9 h 9 v 9 z' fill='#2563eb'/><circle cx='87' cy='114' r='5' fill='#0f172a' stroke='#0f172a' stroke-width='1.5'/><circle cx='113' cy='114' r='5' fill='#0f172a' stroke='#0f172a' stroke-width='1.5'/><line x1='130' y1='104' x2='188.2' y2='104' stroke='#2563eb' stroke-width='3'/><polygon points='200,104 188.2,109.9 188.2,98.1' fill='#2563eb'/><text x='120' y='78' fill='#2563eb' text-anchor='middle' font-weight='bold'>20 m/s to the east</text><text x='120' y='146' fill='#0f172a' text-anchor='middle'>velocity = +20 m/s</text><path d='M 336 113 v -9 h 9 l 7 -9 h 16 l 7 9 h 9 v 9 z' fill='#dc2626'/><circle cx='347' cy='114' r='5' fill='#0f172a' stroke='#0f172a' stroke-width='1.5'/><circle cx='373' cy='114' r='5' fill='#0f172a' stroke='#0f172a' stroke-width='1.5'/><line x1='330' y1='104' x2='271.8' y2='104' stroke='#dc2626' stroke-width='3'/><polygon points='260,104 271.8,98.1 271.8,109.9' fill='#dc2626'/><text x='340' y='78' fill='#dc2626' text-anchor='middle' font-weight='bold'>20 m/s to the west</text><text x='340' y='146' fill='#0f172a' text-anchor='middle'>velocity = −20 m/s</text><line x1='180' y1='178' x2='269.8' y2='178' stroke='#64748b' stroke-width='2'/><polygon points='280,178 269.8,183.1 269.8,172.9' fill='#64748b'/><text x='230' y='198' fill='#0f172a' text-anchor='middle'>chosen positive direction: east</text><line x1='460' y1='20' x2='460' y2='200' stroke='#94a3b8' stroke-width='1'/><text x='545' y='24' fill='#0f172a' text-anchor='middle' font-weight='bold'>Turning a corner</text><path d='M 490 186 V 126 Q 490 106 510 106 H 540' fill='none' stroke='#94a3b8' stroke-width='2' stroke-linejoin='round'/><line x1='490' y1='172' x2='490' y2='133.8' stroke='#15803d' stroke-width='3'/><polygon points='490,122 495.9,133.8 484.1,133.8' fill='#15803d'/><line x1='530' y1='106' x2='568.2' y2='106' stroke='#15803d' stroke-width='3'/><polygon points='580,106 568.2,111.9 568.2,100.1' fill='#15803d'/><text x='500' y='160' fill='#0f172a' text-anchor='start'>15 m/s north</text><text x='560' y='92' fill='#0f172a' text-anchor='middle'>15 m/s east</text></svg>",
+      "caption": "Left: equal speeds in opposite directions are different velocities. Right: turning a corner changes the velocity even though the speed stays at 15 m/s.",
+      "alt": "Left: two cars at 20 m/s, one going east with velocity +20 m/s and one going west with velocity -20 m/s. Right: a path that turns from 15 m/s north to 15 m/s east."
+    },
+    {
+      "type": "explanation",
+      "heading": "When velocity changes",
+      "body": "Velocity changes if the **speed** changes, the **direction** changes, or both do.\n\nA car going round a roundabout at a steady 10 m/s has a constant speed, but its direction keeps changing, so its **velocity is changing** all the time.\n\nFor movement along a straight line, plus and minus signs can show direction. Choose one direction as positive. If east is positive, a car moving west at 20 m/s has a velocity of −20 m/s. The minus sign means \"the opposite way\", not \"slower\"."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Velocity",
+          "meaning": "Speed in a given direction."
+        },
+        {
+          "term": "Constant velocity",
+          "meaning": "Moving at a steady speed in a straight line, so neither speed nor direction changes."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "A car travels due north at 15 m/s. It turns a corner and then travels due east at 15 m/s. Explain whether its speed and its velocity are the same before and after the corner.",
+      "steps": [
+        "**Speed:** compare the sizes. It is 15 m/s before and 15 m/s after, so the speed is the same.",
+        "**Velocity:** compare the size **and** the direction. The size is the same, but the direction has changed from north to east.",
+        "Velocity is speed in a given direction, so a change of direction means a change of velocity."
+      ],
+      "answer": "The speed is the same (15 m/s). The velocity is different, because the direction of motion has changed."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Giving a velocity without a direction, such as \"the velocity is 8 m/s\", when the question tells you which way the object moves.",
+        "Thinking constant speed always means constant velocity. Check the direction too.",
+        "Reading −20 m/s as slower than +5 m/s. The object is moving faster, in the opposite direction."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "To **define** velocity, write **speed in a given direction**. If a question asks for the difference between speed and velocity, the point to make is that velocity has a direction and speed does not."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Which of these is a velocity?",
+      "options": [
+        "12 m/s",
+        "12 m due south",
+        "12 m/s due south",
+        "12 m/s²"
+      ],
+      "answer": "C",
+      "explanation": "A velocity needs a speed and a direction. 12 m/s is only a speed, and 12 m due south is a distance in a direction."
+    },
+    {
+      "prompt": "Two trains travel at 30 m/s on parallel tracks in opposite directions. Which statement is correct?",
+      "options": [
+        "They have different speeds and different velocities",
+        "They have the same speed but different velocities",
+        "They have the same speed and the same velocity",
+        "They have different speeds but the same velocity"
+      ],
+      "answer": "B",
+      "explanation": "Both cover 30 m every second, so the speeds are equal. Their directions are opposite, so the velocities differ."
+    },
+    {
+      "prompt": "A runner goes round a circular track at a constant 6 m/s. What happens to the runner's velocity?",
+      "options": [
+        "It changes, because the direction keeps changing",
+        "It stays the same, because the speed is constant",
+        "It stays the same, because the track is circular",
+        "It changes, because the speed keeps increasing"
+      ],
+      "answer": "A",
+      "explanation": "Velocity is speed in a given direction. On a circular track the direction changes all the time, so the velocity does too."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0625 syllabus 2026-2028, 1.2.2",
+    "OpenStax, Physics, section 2.2 Speed and Velocity, pp.76-79"
+  ]
+}

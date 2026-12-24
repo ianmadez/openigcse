@@ -3,7 +3,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, test } from "node:test";
 
-import { escapeBlocks, mathPreview, normaliseMath } from "./math";
+import { escapeBlocks, mathPreview, keepLines, normaliseMath } from "./math";
 
 describe("normaliseMath", () => {
   const cases: Array<[string, string]> = [
@@ -51,4 +51,18 @@ test("no screen shows question text without drawing its maths", () => {
         .flatMap((line, index) => (raw.test(line.replace(drawn, "")) ? [`${file}:${index + 1}`] : [])),
     );
   assert.deepEqual(offenders, [], "wrap these in <MathText>");
+});
+
+test("code and data keep their lines and their indents", () => {
+  assert.equal(keepLines("Run it.\n\nFOR Day\n  IF x\nNEXT"), "Run it.\n\nFOR Day\\\n\u00a0\u00a0IF x\\\nNEXT");
+  assert.equal(keepLines("1 unit: 5\n2 units: 7"), "1 unit: 5\\\n2 units: 7");
+});
+
+test("lists, tables and set-out sums are left to Markdown", () => {
+  for (const text of ["- a\n- b\n  more", "1. a\n2. b", "| a |\n| - |", "$$\nx = 1\n$$", "one line"]) assert.equal(keepLines(text), text);
+});
+
+test("letters multiplied together are maths, words between prices are money", () => {
+  for (const text of ["so the answer is $4ab$.", "is $5p(3pq + 2q - 1)$", "$6x$, and $6(2x^2 - 3xy)$ are"]) assert.equal(normaliseMath(text), text);
+  assert.equal(normaliseMath("from $5 per kg to $7"), "from \\$5 per kg to \\$7");
 });

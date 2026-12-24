@@ -44,6 +44,15 @@ describe("planPaper", () => {
     );
     assert.deepEqual(result.focus.map((entry) => entry.code), ["EC-5", "EC-4", "EC-2", "EC-3"]);
   });
+  test("an earlier lesson with a mistake still open comes before a weaker one without", () => {
+    const result = planPaper({
+      kind: "WeeklyQuiz", today: "2026-12-24", lessons, bank: [],
+      taughtOn: new Map([["o1", "2026-12-01"], ["o2", "2026-12-02"], ["o3", "2026-12-03"], ["o5", "2026-12-23"]]),
+      ratios: new Map([["o1", 0.9], ["o2", 0.2], ["o3", 0.5]]),
+      mistakes: new Map([["o1", 2]]),
+    });
+    assert.deepEqual(result.focus.map((entry) => [entry.code, entry.why]).slice(1, 3), [["EC-1", "2 mistakes still to fix"], ["EC-2", "Earlier lesson, 20% so far"]]);
+  });
 
   test("the bank and the missing questions always add up to the full paper", () => {
     const bank = [question("a", 4, 3, "Standard"), question("b", 5, 4, "ExamLevel", "Structured"), question("c", 5, 1, "Intro", "MCQ")];

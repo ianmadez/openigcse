@@ -46,7 +46,8 @@ export async function getCheckpoints(objectiveIds: string[], objectiveCodeById: 
       .from("learner_questions")
       .select("id, objective_id, question_type, prompt_template, options_schema")
       .in("objective_id", batch)
-      .eq("question_type", "MCQ");
+      .eq("question_type", "MCQ")
+      .order("id", { ascending: true });
     return (data ?? []) as TemplateRow[];
   });
 

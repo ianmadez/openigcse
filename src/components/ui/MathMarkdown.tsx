@@ -5,7 +5,7 @@ import rehypeKatex from "rehype-katex";
 import remarkMath from "remark-math";
 
 import { cn } from "@/lib/utils/cn";
-import { normaliseMath } from "@/lib/utils/math";
+import { keepLines, normaliseMath } from "@/lib/utils/math";
 
 /**
  * Question text: Markdown with $inline$ and $$display$$ maths. Raw HTML is not
@@ -28,7 +28,7 @@ export function MathMarkdown({ children, className }: { children: string; classN
           ),
         }}
       >
-        {normaliseMath(children)}
+        {keepLines(normaliseMath(children))}
       </ReactMarkdown>
     </div>
   );

@@ -5,6 +5,7 @@ import type { AssessmentSummary } from "@/lib/data/assessment-builder";
 import { getObjectiveRatios } from "@/lib/data/events";
 import { NO_SCHOOL } from "@/lib/data/plan";
 import { listQuestions } from "@/lib/data/question-bank";
+import { openMistakesByObjective } from "@/lib/data/mistakes";
 import { getStandings } from "@/lib/data/standing";
 import type { TermSummary } from "@/lib/data/terms";
 import { getOverrides } from "@/lib/data/timetable";
@@ -23,11 +24,12 @@ export async function setupContext(input: {
   today: string;
   assessments: AssessmentSummary[];
 }) {
-  const [standings, ratios, bank, overrides] = await Promise.all([
+  const [standings, ratios, bank, overrides, mistakes] = await Promise.all([
     getStandings(input.learnerId, input.term.id),
     getObjectiveRatios(input.learnerId),
     listQuestions(input.householdId),
     getOverrides(input.householdId, input.today),
+    openMistakesByObjective(input.learnerId),
   ]);
   const studyDays = input.term.studyDays.flatMap((day) => (day in DAY_NUMBER ? [DAY_NUMBER[day]!] : []));
   const daysOff = new Set(overrides.filter((override) => NO_SCHOOL.has(override.type)).map((override) => override.date));
@@ -43,7 +45,7 @@ export async function setupContext(input: {
 
   const subjects: SetupSubject[] = standings.map((standing) => {
     const plan = (kind: PaperKind, long: boolean) => {
-      const result = planPaper({ kind, long, today: input.today, lessons: standing.lessons, taughtOn: standing.taughtOn, ratios, bank: questions });
+      const result = planPaper({ kind, long, today: input.today, lessons: standing.lessons, taughtOn: standing.taughtOn, ratios, mistakes, bank: questions });
       const asked = new Set(result.asks.map((ask) => ask.objectiveCode));
       const askedIds = new Set(result.focus.filter((entry) => asked.has(entry.code)).map((entry) => entry.objectiveId));
       return {

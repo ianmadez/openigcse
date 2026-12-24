@@ -8,7 +8,7 @@ import { toQuestionRow } from "@/lib/assessment/question";
 import { requireGuardianSession } from "@/lib/auth/guardian-session";
 import { createAssessment, setAssessmentItems } from "@/lib/data/assessment-builder";
 import { getEnrolledCurriculum } from "@/lib/data/curriculum";
-import { saveQuestions } from "@/lib/data/question-bank";
+import { countNewQuestions, saveQuestions } from "@/lib/data/question-bank";
 
 const inputSchema = z.object({
   text: z.string().min(1, "Paste or choose a CSV first.").max(2_000_000, "That file is too large; split it."),
@@ -67,6 +67,9 @@ export async function importQuestionsCsvAction(input: unknown): Promise<ImportRe
   const subjectCodes = [...new Set(rows.map(({ row }) => subjectOf.get(row.objective_id) ?? ""))].filter(Boolean);
 
   if (parsed.data.dryRun || rows.length === 0) {
+    const known = await countNewQuestions(rows.map(({ row }) => row));
+    if (!known.ok) return { ok: false, error: known.error, errors };
+    const copies = rows.length - known.fresh;
     return {
       ok: true,
       dryRun: true,
@@ -78,7 +81,7 @@ export async function importQuestionsCsvAction(input: unknown): Promise<ImportRe
       message:
         rows.length === 0
           ? "No question in the file is ready to import yet."
-          : `${rows.length} ${rows.length === 1 ? "question is" : "questions are"} ready to import${errors.length ? `; ${errors.length} ${errors.length === 1 ? "row needs" : "rows need"} fixing first` : ""}.`,
+          : `${rows.length} ${rows.length === 1 ? "question is" : "questions are"} ready to import${copies ? `, but ${copies} ${copies === 1 ? "is" : "are"} already in the bank and will not be added twice` : ""}${errors.length ? `; ${errors.length} ${errors.length === 1 ? "row needs" : "rows need"} fixing first` : ""}.`,
     };
   }
 
@@ -94,7 +97,8 @@ export async function importQuestionsCsvAction(input: unknown): Promise<ImportRe
         .map(({ row }, index) => ({ row, id: saved.ids[index]! }))
         .filter(({ row }) => subjectOf.get(row.objective_id) === code)
         .slice(0, 60)
-        .map(({ row, id }) => ({ questionId: id, marks: row.max_marks }));
+        .map(({ row, id }) => ({ questionId: id, marks: row.max_marks }))
+        .filter((item, index, all) => all.findIndex((other) => other.questionId === item.questionId) === index);
       const marks = items.reduce((sum, item) => sum + item.marks, 0);
       const created = await createAssessment(activeTermId, learnerId, {
         title: subjectCodes.length > 1 ? `${parsed.data.quizTitle} (${subject.subjectName})` : parsed.data.quizTitle,
@@ -125,7 +129,9 @@ export async function importQuestionsCsvAction(input: unknown): Promise<ImportRe
     errors,
     subjects: subjectCodes,
     quizId,
-    message: `Imported ${rows.length} ${rows.length === 1 ? "question" : "questions"}${quizId ? " and made a draft quiz" : ""}.${
+    message: `Added ${saved.added} ${saved.added === 1 ? "question" : "questions"} to the bank${quizId ? " and made a draft quiz" : ""}.${
+      saved.added < rows.length ? ` ${rows.length - saved.added} already there, so not added twice.` : ""
+    }${
       errors.length ? ` ${errors.length} ${errors.length === 1 ? "row was" : "rows were"} left out.` : ""
     }`,
   };

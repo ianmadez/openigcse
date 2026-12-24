@@ -1,0 +1,115 @@
+{
+  "objective_code": "PH-0625-1.2.4",
+  "summary": "On a distance–time graph the steepness shows the speed and a horizontal line means at rest; on a speed–time graph the height shows the speed and a horizontal line means constant speed.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Read the axes first",
+      "body": "Both graphs have **time** on the horizontal axis. The vertical axis is different, so the same shape can mean two different things.\n\n**Distance–time graph:** the line shows how far the object has travelled.\n\n- **horizontal line**: the distance is not changing, so the object is **at rest**\n- **straight sloping line**: **constant speed**\n- **steeper line**: **faster**"
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 570 312' font-family='Arial, sans-serif' font-size='13'><rect width='570' height='312' fill='#ffffff'/><line x1='80' y1='260' x2='80' y2='50' stroke='#e2e8f0' stroke-width='1'/><text x='80' y='278' fill='#0f172a' text-anchor='middle'>0</text><line x1='170' y1='260' x2='170' y2='50' stroke='#e2e8f0' stroke-width='1'/><text x='170' y='278' fill='#0f172a' text-anchor='middle'>10</text><line x1='260' y1='260' x2='260' y2='50' stroke='#e2e8f0' stroke-width='1'/><text x='260' y='278' fill='#0f172a' text-anchor='middle'>20</text><line x1='350' y1='260' x2='350' y2='50' stroke='#e2e8f0' stroke-width='1'/><text x='350' y='278' fill='#0f172a' text-anchor='middle'>30</text><line x1='440' y1='260' x2='440' y2='50' stroke='#e2e8f0' stroke-width='1'/><text x='440' y='278' fill='#0f172a' text-anchor='middle'>40</text><line x1='530' y1='260' x2='530' y2='50' stroke='#e2e8f0' stroke-width='1'/><text x='530' y='278' fill='#0f172a' text-anchor='middle'>50</text><line x1='80' y1='260' x2='530' y2='260' stroke='#e2e8f0' stroke-width='1'/><line x1='80' y1='230' x2='530' y2='230' stroke='#e2e8f0' stroke-width='1'/><text x='72' y='234' fill='#0f172a' text-anchor='end'>20</text><line x1='80' y1='200' x2='530' y2='200' stroke='#e2e8f0' stroke-width='1'/><text x='72' y='204' fill='#0f172a' text-anchor='end'>40</text><line x1='80' y1='170' x2='530' y2='170' stroke='#e2e8f0' stroke-width='1'/><text x='72' y='174' fill='#0f172a' text-anchor='end'>60</text><line x1='80' y1='140' x2='530' y2='140' stroke='#e2e8f0' stroke-width='1'/><text x='72' y='144' fill='#0f172a' text-anchor='end'>80</text><line x1='80' y1='110' x2='530' y2='110' stroke='#e2e8f0' stroke-width='1'/><text x='72' y='114' fill='#0f172a' text-anchor='end'>100</text><line x1='80' y1='80' x2='530' y2='80' stroke='#e2e8f0' stroke-width='1'/><text x='72' y='84' fill='#0f172a' text-anchor='end'>120</text><line x1='80' y1='50' x2='530' y2='50' stroke='#e2e8f0' stroke-width='1'/><text x='72' y='54' fill='#0f172a' text-anchor='end'>140</text><line x1='80' y1='260' x2='537.8' y2='260' stroke='#334155' stroke-width='2'/><polygon points='548,260 537.8,265.1 537.8,254.9' fill='#334155'/><line x1='80' y1='260' x2='80' y2='42.2' stroke='#334155' stroke-width='2'/><polygon points='80,32 85.1,42.2 74.9,42.2' fill='#334155'/><text x='305' y='300' fill='#0f172a' text-anchor='middle' font-weight='bold'>time / s</text><text x='34' y='155' transform='rotate(-90 34 155)' text-anchor='middle' font-weight='bold' fill='#0f172a'>distance / m</text><path d='M 80.0 260.0 L 260.0 140.0 L 440.0 140.0 L 530.0 50.0' fill='none' stroke='#2563eb' stroke-width='3.5' stroke-linejoin='round'/><line x1='75' y1='255' x2='85' y2='265' stroke='#0f172a' stroke-width='2'/><line x1='75' y1='265' x2='85' y2='255' stroke='#0f172a' stroke-width='2'/><line x1='165' y1='195' x2='175' y2='205' stroke='#0f172a' stroke-width='2'/><line x1='165' y1='205' x2='175' y2='195' stroke='#0f172a' stroke-width='2'/><line x1='255' y1='135' x2='265' y2='145' stroke='#0f172a' stroke-width='2'/><line x1='255' y1='145' x2='265' y2='135' stroke='#0f172a' stroke-width='2'/><line x1='345' y1='135' x2='355' y2='145' stroke='#0f172a' stroke-width='2'/><line x1='345' y1='145' x2='355' y2='135' stroke='#0f172a' stroke-width='2'/><line x1='435' y1='135' x2='445' y2='145' stroke='#0f172a' stroke-width='2'/><line x1='435' y1='145' x2='445' y2='135' stroke='#0f172a' stroke-width='2'/><line x1='525' y1='45' x2='535' y2='55' stroke='#0f172a' stroke-width='2'/><line x1='525' y1='55' x2='535' y2='45' stroke='#0f172a' stroke-width='2'/><text x='195' y='226' fill='#0f172a' text-anchor='start' stroke='#ffffff' stroke-width='5' stroke-linejoin='round' paint-order='stroke'>straight slope:</text><text x='195' y='242' fill='#0f172a' text-anchor='start' stroke='#ffffff' stroke-width='5' stroke-linejoin='round' paint-order='stroke'>constant speed</text><text x='350' y='124' fill='#0f172a' text-anchor='middle' stroke='#ffffff' stroke-width='5' stroke-linejoin='round' paint-order='stroke'>horizontal: at rest</text><text x='450' y='78' fill='#0f172a' text-anchor='end' stroke='#ffffff' stroke-width='5' stroke-linejoin='round' paint-order='stroke'>steeper:</text><text x='450' y='94' fill='#0f172a' text-anchor='end' stroke='#ffffff' stroke-width='5' stroke-linejoin='round' paint-order='stroke'>faster</text></svg>",
+      "caption": "Distance–time graph for a student walking, waiting, then jogging. The crosses are the plotted points.",
+      "alt": "Distance-time graph. Straight line from 0 m at 0 s to 80 m at 20 s, horizontal at 80 m until 40 s, then a steeper straight line to 140 m at 50 s."
+    },
+    {
+      "type": "explanation",
+      "heading": "Speed–time graphs",
+      "body": "**Speed–time graph:** the height of the line shows how fast the object is moving at each moment.\n\n- **line sloping up**: **speeding up** (accelerating)\n- **horizontal line above the axis**: **constant speed**\n- **line sloping down**: **slowing down** (decelerating)\n- **line on the time axis**: speed is zero, so **at rest**\n\nA **straight** sloping line means the speed changes at a steady rate."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 570 302' font-family='Arial, sans-serif' font-size='13'><rect width='570' height='302' fill='#ffffff'/><line x1='80' y1='250' x2='80' y2='70' stroke='#e2e8f0' stroke-width='1'/><text x='80' y='268' fill='#0f172a' text-anchor='middle'>0</text><line x1='170' y1='250' x2='170' y2='70' stroke='#e2e8f0' stroke-width='1'/><text x='170' y='268' fill='#0f172a' text-anchor='middle'>10</text><line x1='260' y1='250' x2='260' y2='70' stroke='#e2e8f0' stroke-width='1'/><text x='260' y='268' fill='#0f172a' text-anchor='middle'>20</text><line x1='350' y1='250' x2='350' y2='70' stroke='#e2e8f0' stroke-width='1'/><text x='350' y='268' fill='#0f172a' text-anchor='middle'>30</text><line x1='440' y1='250' x2='440' y2='70' stroke='#e2e8f0' stroke-width='1'/><text x='440' y='268' fill='#0f172a' text-anchor='middle'>40</text><line x1='530' y1='250' x2='530' y2='70' stroke='#e2e8f0' stroke-width='1'/><text x='530' y='268' fill='#0f172a' text-anchor='middle'>50</text><line x1='80' y1='250' x2='530' y2='250' stroke='#e2e8f0' stroke-width='1'/><line x1='80' y1='214' x2='530' y2='214' stroke='#e2e8f0' stroke-width='1'/><text x='72' y='218' fill='#0f172a' text-anchor='end'>3</text><line x1='80' y1='178' x2='530' y2='178' stroke='#e2e8f0' stroke-width='1'/><text x='72' y='182' fill='#0f172a' text-anchor='end'>6</text><line x1='80' y1='142' x2='530' y2='142' stroke='#e2e8f0' stroke-width='1'/><text x='72' y='146' fill='#0f172a' text-anchor='end'>9</text><line x1='80' y1='106' x2='530' y2='106' stroke='#e2e8f0' stroke-width='1'/><text x='72' y='110' fill='#0f172a' text-anchor='end'>12</text><line x1='80' y1='70' x2='530' y2='70' stroke='#e2e8f0' stroke-width='1'/><text x='72' y='74' fill='#0f172a' text-anchor='end'>15</text><line x1='80' y1='250' x2='537.8' y2='250' stroke='#334155' stroke-width='2'/><polygon points='548,250 537.8,255.1 537.8,244.9' fill='#334155'/><line x1='80' y1='250' x2='80' y2='62.2' stroke='#334155' stroke-width='2'/><polygon points='80,52 85.1,62.2 74.9,62.2' fill='#334155'/><text x='305' y='290' fill='#0f172a' text-anchor='middle' font-weight='bold'>time / s</text><text x='34' y='160' transform='rotate(-90 34 160)' text-anchor='middle' font-weight='bold' fill='#0f172a'>speed / (m/s)</text><path d='M 80.0 250.0 L 170.0 106.0 L 350.0 106.0 L 530.0 250.0' fill='none' stroke='#dc2626' stroke-width='3.5' stroke-linejoin='round'/><text x='155' y='219' fill='#0f172a' text-anchor='start' stroke='#ffffff' stroke-width='5' stroke-linejoin='round' paint-order='stroke'>speeding up</text><text x='260' y='90' fill='#0f172a' text-anchor='middle' stroke='#ffffff' stroke-width='5' stroke-linejoin='round' paint-order='stroke'>horizontal: constant speed</text><text x='430' y='219' fill='#0f172a' text-anchor='end' stroke='#ffffff' stroke-width='5' stroke-linejoin='round' paint-order='stroke'>slowing down</text></svg>",
+      "caption": "Speed–time graph for a tram travelling between two stops.",
+      "alt": "Speed-time graph. Speed rises steadily from 0 to 12 m/s in 10 s, stays at 12 m/s until 30 s, then falls steadily to 0 at 50 s."
+    },
+    {
+      "type": "explanation",
+      "heading": "Curves and sketches",
+      "body": "On a distance–time graph, a **curve** means the speed is changing. Look at whether it gets steeper or less steep."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 630 200' font-family='Arial, sans-serif' font-size='13'><rect width='630' height='200' fill='#ffffff'/><text x='94' y='22' fill='#0f172a' text-anchor='middle' font-weight='bold'>Speeding up</text><line x1='42' y1='150' x2='148.6' y2='150' stroke='#334155' stroke-width='1.5'/><polygon points='158,150 148.6,154.7 148.6,145.3' fill='#334155'/><line x1='42' y1='150' x2='42' y2='51.4' stroke='#334155' stroke-width='1.5'/><polygon points='42,42 46.7,51.4 37.3,51.4' fill='#334155'/><path d='M 42 150 Q 112 150 142 65' fill='none' stroke='#2563eb' stroke-width='3.5' stroke-linejoin='round'/><text x='97' y='167' fill='#0f172a' text-anchor='middle' font-size='12'>time</text><text x='32' y='100' transform='rotate(-90 32 100)' text-anchor='middle' font-size='12' fill='#0f172a'>distance</text><text x='94' y='188' fill='#0f172a' text-anchor='middle' font-size='12'>curve gets steeper</text><text x='249' y='22' fill='#0f172a' text-anchor='middle' font-weight='bold'>Slowing down</text><line x1='197' y1='150' x2='303.6' y2='150' stroke='#334155' stroke-width='1.5'/><polygon points='313,150 303.6,154.7 303.6,145.3' fill='#334155'/><line x1='197' y1='150' x2='197' y2='51.4' stroke='#334155' stroke-width='1.5'/><polygon points='197,42 201.7,51.4 192.3,51.4' fill='#334155'/><path d='M 197 150 Q 227 70 297 65' fill='none' stroke='#2563eb' stroke-width='3.5' stroke-linejoin='round'/><text x='252' y='167' fill='#0f172a' text-anchor='middle' font-size='12'>time</text><text x='187' y='100' transform='rotate(-90 187 100)' text-anchor='middle' font-size='12' fill='#0f172a'>distance</text><text x='249' y='188' fill='#0f172a' text-anchor='middle' font-size='12'>curve gets less steep</text><text x='404' y='22' fill='#0f172a' text-anchor='middle' font-weight='bold'>At rest</text><line x1='352' y1='150' x2='458.6' y2='150' stroke='#334155' stroke-width='1.5'/><polygon points='468,150 458.6,154.7 458.6,145.3' fill='#334155'/><line x1='352' y1='150' x2='352' y2='51.4' stroke='#334155' stroke-width='1.5'/><polygon points='352,42 356.7,51.4 347.3,51.4' fill='#334155'/><path d='M 352 100 H 452' fill='none' stroke='#2563eb' stroke-width='3.5' stroke-linejoin='round'/><text x='407' y='167' fill='#0f172a' text-anchor='middle' font-size='12'>time</text><text x='342' y='100' transform='rotate(-90 342 100)' text-anchor='middle' font-size='12' fill='#0f172a'>distance</text><text x='404' y='188' fill='#0f172a' text-anchor='middle' font-size='12'>horizontal line</text><text x='559' y='22' fill='#0f172a' text-anchor='middle' font-weight='bold'>At rest</text><line x1='507' y1='150' x2='613.6' y2='150' stroke='#334155' stroke-width='1.5'/><polygon points='623,150 613.6,154.7 613.6,145.3' fill='#334155'/><line x1='507' y1='150' x2='507' y2='51.4' stroke='#334155' stroke-width='1.5'/><polygon points='507,42 511.7,51.4 502.3,51.4' fill='#334155'/><path d='M 507 150 H 607' fill='none' stroke='#dc2626' stroke-width='3.5' stroke-linejoin='round'/><text x='562' y='167' fill='#0f172a' text-anchor='middle' font-size='12'>time</text><text x='497' y='100' transform='rotate(-90 497 100)' text-anchor='middle' font-size='12' fill='#0f172a'>speed</text><text x='559' y='188' fill='#0f172a' text-anchor='middle' font-size='12'>line along the time axis</text></svg>",
+      "caption": "Shapes to recognise and sketch. Check the vertical axis: rest looks different on the two kinds of graph.",
+      "alt": "Four small graphs. Distance-time curve getting steeper: speeding up. Distance-time curve getting less steep: slowing down. Horizontal distance-time line: at rest. Speed-time line along the axis: at rest."
+    },
+    {
+      "type": "worked_example",
+      "question": "A student's distance from the start is recorded every 10 s.\n\nTime / s: 0, 10, 20, 30, 40, 50\n\nDistance / m: 0, 40, 80, 80, 80, 140\n\nPlot a distance–time graph and describe the motion.",
+      "steps": [
+        "**Axes:** put time on the horizontal axis and distance on the vertical axis. Label both with units and use even scales that fill most of the grid.",
+        "**Points:** plot each pair with a small, neat cross, for example 20 s across and 80 m up.",
+        "**Line:** join the points with ruled straight lines, because the distance changes steadily in each part. The finished graph is the first diagram above.",
+        "**0 to 20 s:** straight slope, so constant speed. The student covers 80 m in 20 s: $80 \\div 20 = 4\\ \\text{m/s}$.",
+        "**20 to 40 s:** horizontal line, so the student is at rest, 80 m from the start.",
+        "**40 to 50 s:** a steeper straight line, so a faster constant speed: $(140 - 80) \\div 10 = 6\\ \\text{m/s}$."
+      ],
+      "answer": "The student moves at a constant 4 m/s for 20 s, is at rest for 20 s, then moves at a faster constant speed of 6 m/s for 10 s."
+    },
+    {
+      "type": "worked_example",
+      "question": "Use the tram's speed–time graph to describe its motion from 0 to 50 s.",
+      "steps": [
+        "Check the vertical axis: it is **speed**, so a horizontal line means constant speed, not at rest.",
+        "**0 to 10 s:** the line slopes up from 0 to 12 m/s, so the tram speeds up at a steady rate.",
+        "**10 to 30 s:** the line is horizontal at 12 m/s, so the speed is constant.",
+        "**30 to 50 s:** the line slopes down to 0, so the tram slows down steadily and stops at 50 s."
+      ],
+      "answer": "The tram accelerates steadily from rest to 12 m/s in 10 s, travels at a constant 12 m/s for 20 s, then decelerates steadily to rest in 20 s."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Reading a horizontal line on a speed–time graph as \"stopped\". It means constant speed, unless it lies on the time axis.",
+        "Treating the graph as a picture of a hill. A line sloping up does not mean the object is going uphill.",
+        "Using uneven scales or leaving units off the axes when plotting.",
+        "Joining the start and end points with one line and missing the changes between them."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "**Sketch** means show the correct shape with labelled axes; exact plotting is not needed, but mark any values you are given. **Plot** means mark each point accurately on a grid. When you **describe** a graph, go section by section and quote the times and values."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "What does a horizontal line above the time axis show on a speed–time graph?",
+      "options": [
+        "The object is not moving",
+        "The object moves at constant speed",
+        "The object is speeding up steadily",
+        "The object is slowing down steadily"
+      ],
+      "answer": "B",
+      "explanation": "The height gives the speed. If the height does not change, the speed is constant."
+    },
+    {
+      "prompt": "On a distance–time graph, a line curves upwards and gets steeper. What is the object doing?",
+      "options": [
+        "Moving at constant speed",
+        "Slowing down gradually",
+        "Staying at rest",
+        "Speeding up gradually"
+      ],
+      "answer": "D",
+      "explanation": "Steepness on a distance–time graph shows speed. A line that gets steeper means the speed is increasing."
+    },
+    {
+      "prompt": "A distance–time graph is a straight line from (0 s, 0 m) to (10 s, 50 m), then a horizontal line to (15 s, 50 m). Which describes the motion?",
+      "options": [
+        "Constant speed for 10 s, then at rest for 5 s",
+        "Speeding up for 10 s, then at rest for 5 s",
+        "Constant speed for 10 s, then a constant 50 m/s",
+        "Speeding up for 10 s, then slowing for 5 s"
+      ],
+      "answer": "A",
+      "explanation": "A straight slope on a distance–time graph is constant speed, here 5 m/s. A horizontal line means the distance is not changing, so the object is at rest."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0625 syllabus 2026-2028, 1.2.4",
+    "Duncan and Kennett, Cambridge IGCSE Physics (3rd edition), pp.22-24"
+  ]
+}

@@ -203,6 +203,11 @@ Messages, read receipts, the typing indicator, screen messages and End break wer
 verified against a local HTTPS endpoint (`pnpm verify:push`); delivery to a real Android phone and iPhone is still to do
 and belongs with Phase 7's installable app (iOS only delivers push to a home-screen app).
 
+**Mistakes and question bank (24 Dec 2026).** A mistake returns as a different question on the same objective, stepped
+in difficulty and spaced over days, and clears after three right answers; wrong quick checks are captured automatically.
+The bank refuses exact copies. Question files live in `question-bank/` ([how they are written and solved](question-bank-writing.md)).
+How far lesson notes reach is in [lesson-notes-status.md](lesson-notes-status.md).
+
 ## Next, in order
 
 Phase 9 (device lockdown app): soft lock is in; a hard lock needs Windows Pro or an Android tablet. Before the family sets up

@@ -1,0 +1,95 @@
+{
+  "objective_code": "MA-0580-C1.7.2",
+  "summary": "For powers of the same base, add the indices to multiply, subtract them to divide, and multiply them for a power of a power.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "The three rules",
+      "body": "These rules work when the **base is the same**.\n\n- **Multiplying:** add the indices. $a^m \\times a^n = a^{m+n}$\n- **Dividing:** subtract the indices. $a^m \\div a^n = a^{m-n}$\n- **Power of a power:** multiply the indices. $(a^m)^n = a^{m \\times n}$\n\nThe base itself never changes."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 310' font-family='Arial, sans-serif' font-size='13'><rect width='560' height='310' fill='#ffffff'/><text x='280' y='24' font-size='14' fill='#0f172a' text-anchor='middle' font-weight='bold'>Multiplying: count the 2s</text><rect x='40' y='62' width='40' height='40' rx='6' fill='#eef2ff' stroke='#4f46e5' stroke-width='1.5'/><text x='60' y='88' font-size='16' fill='#0f172a' text-anchor='middle'>2</text><rect x='88' y='62' width='40' height='40' rx='6' fill='#eef2ff' stroke='#4f46e5' stroke-width='1.5'/><text x='108' y='88' font-size='16' fill='#0f172a' text-anchor='middle'>2</text><rect x='136' y='62' width='40' height='40' rx='6' fill='#eef2ff' stroke='#4f46e5' stroke-width='1.5'/><text x='156' y='88' font-size='16' fill='#0f172a' text-anchor='middle'>2</text><rect x='230' y='62' width='40' height='40' rx='6' fill='#ecfdf5' stroke='#059669' stroke-width='1.5'/><text x='250' y='88' font-size='16' fill='#0f172a' text-anchor='middle'>2</text><rect x='278' y='62' width='40' height='40' rx='6' fill='#ecfdf5' stroke='#059669' stroke-width='1.5'/><text x='298' y='88' font-size='16' fill='#0f172a' text-anchor='middle'>2</text><rect x='326' y='62' width='40' height='40' rx='6' fill='#ecfdf5' stroke='#059669' stroke-width='1.5'/><text x='346' y='88' font-size='16' fill='#0f172a' text-anchor='middle'>2</text><rect x='374' y='62' width='40' height='40' rx='6' fill='#ecfdf5' stroke='#059669' stroke-width='1.5'/><text x='394' y='88' font-size='16' fill='#0f172a' text-anchor='middle'>2</text><text x='204' y='88' font-size='20' fill='#0f172a' text-anchor='middle'>×</text><text x='108' y='54' font-size='13' fill='#4f46e5' text-anchor='middle'>2<tspan dy='-6' font-size='75%'>3</tspan><tspan dx='5' dy='6'>is three 2s</tspan></text><text x='322' y='54' font-size='13' fill='#059669' text-anchor='middle'>2<tspan dy='-6' font-size='75%'>4</tspan><tspan dx='5' dy='6'>is four 2s</tspan></text><text x='480' y='88' font-size='20' fill='#0f172a' text-anchor='middle'>= 2<tspan dy='-6' font-size='75%'>7</tspan></text><text x='280' y='128' font-size='13' fill='#0f172a' text-anchor='middle'>3 + 4 = 7 twos multiplied together</text><line x1='40' y1='146' x2='520' y2='146' stroke='#cbd5e1' stroke-width='1.5'/><text x='280' y='172' font-size='14' fill='#0f172a' text-anchor='middle' font-weight='bold'>Dividing: cancel the 2s</text><rect x='60' y='190' width='40' height='40' rx='6' fill='#eef2ff' stroke='#4f46e5' stroke-width='1.5'/><text x='80' y='216' font-size='16' fill='#0f172a' text-anchor='middle'>2</text><line x1='66' y1='224' x2='94' y2='196' stroke='#dc2626' stroke-width='2.5'/><rect x='108' y='190' width='40' height='40' rx='6' fill='#eef2ff' stroke='#4f46e5' stroke-width='1.5'/><text x='128' y='216' font-size='16' fill='#0f172a' text-anchor='middle'>2</text><line x1='114' y1='224' x2='142' y2='196' stroke='#dc2626' stroke-width='2.5'/><rect x='156' y='190' width='40' height='40' rx='6' fill='#eef2ff' stroke='#4f46e5' stroke-width='1.5'/><text x='176' y='216' font-size='16' fill='#0f172a' text-anchor='middle'>2</text><line x1='162' y1='224' x2='190' y2='196' stroke='#dc2626' stroke-width='2.5'/><rect x='204' y='190' width='40' height='40' rx='6' fill='#eef2ff' stroke='#4f46e5' stroke-width='1.5'/><text x='224' y='216' font-size='16' fill='#0f172a' text-anchor='middle'>2</text><rect x='252' y='190' width='40' height='40' rx='6' fill='#eef2ff' stroke='#4f46e5' stroke-width='1.5'/><text x='272' y='216' font-size='16' fill='#0f172a' text-anchor='middle'>2</text><line x1='56' y1='240' x2='296' y2='240' stroke='#0f172a' stroke-width='2'/><rect x='108' y='250' width='40' height='40' rx='6' fill='#ecfdf5' stroke='#059669' stroke-width='1.5'/><text x='128' y='276' font-size='16' fill='#0f172a' text-anchor='middle'>2</text><line x1='114' y1='284' x2='142' y2='256' stroke='#dc2626' stroke-width='2.5'/><rect x='156' y='250' width='40' height='40' rx='6' fill='#ecfdf5' stroke='#059669' stroke-width='1.5'/><text x='176' y='276' font-size='16' fill='#0f172a' text-anchor='middle'>2</text><line x1='162' y1='284' x2='190' y2='256' stroke='#dc2626' stroke-width='2.5'/><rect x='204' y='250' width='40' height='40' rx='6' fill='#ecfdf5' stroke='#059669' stroke-width='1.5'/><text x='224' y='276' font-size='16' fill='#0f172a' text-anchor='middle'>2</text><line x1='210' y1='284' x2='238' y2='256' stroke='#dc2626' stroke-width='2.5'/><text x='400' y='238' font-size='20' fill='#0f172a' text-anchor='middle'>2<tspan dy='-6' font-size='75%'>5</tspan><tspan dx='5' dy='6'>÷</tspan><tspan dx='5'>2</tspan><tspan dy='-6' font-size='75%'>3</tspan><tspan dx='5' dy='6'>=</tspan><tspan dx='5'>2</tspan><tspan dy='-6' font-size='75%'>2</tspan></text><text x='400' y='268' font-size='13' fill='#0f172a' text-anchor='middle'>5 − 3 = 2 twos are left</text></svg>",
+      "caption": "Writing the powers out in full shows why you add the indices to multiply and subtract them to divide.",
+      "alt": "Top: three boxes containing 2 times four boxes containing 2 equals 2 to the power 7. Bottom: five 2s over three 2s, with three crossed out on each line, leaving 2 squared."
+    },
+    {
+      "type": "explanation",
+      "heading": "Why a power of a power multiplies",
+      "body": "$(2^3)^2$ means $2^3 \\times 2^3$. That is two lots of three 2s, so $3 \\times 2 = 6$ twos altogether: $(2^3)^2 = 2^6$.\n\nThe rules also work with zero and negative indices. Take care with the signs: $3^2 \\div 3^{-4} = 3^{2-(-4)} = 3^6$."
+    },
+    {
+      "type": "worked_example",
+      "question": "Find the value of (a) $2^{-3} \\times 2^4$, (b) $(2^3)^2$ and (c) $2^3 \\div 2^4$.",
+      "steps": [
+        "(a) Same base, multiplying, so add: $-3 + 4 = 1$. This gives $2^1 = 2$.",
+        "(b) Power of a power, so multiply: $3 \\times 2 = 6$. This gives $2^6 = 64$.",
+        "(c) Same base, dividing, so subtract: $3 - 4 = -1$. This gives $2^{-1} = \\frac{1}{2}$.",
+        "Check (c) by working it out: $2^3 \\div 2^4 = 8 \\div 16 = \\frac{1}{2}$."
+      ],
+      "answer": "(a) $2$  (b) $64$  (c) $\\frac{1}{2}$"
+    },
+    {
+      "type": "worked_example",
+      "question": "Write $\\dfrac{5^6 \\times 5^{-2}}{5^3}$ as a single power of 5, then find its value.",
+      "steps": [
+        "Deal with the top first. Multiplying, so add: $6 + (-2) = 4$. The top is $5^4$.",
+        "Now divide, so subtract: $4 - 3 = 1$.",
+        "$5^1 = 5$."
+      ],
+      "answer": "$5^1 = 5$"
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Multiplying the bases: $3^5 \\times 3^2$ is $3^7$, not $9^7$.",
+        "Multiplying the indices when you should add: $2^3 \\times 2^4$ is $2^7$, not $2^{12}$.",
+        "Using the rules on a sum: $2^3 + 2^4 = 8 + 16 = 24$. It is not $2^7$.",
+        "Using the rules when the bases differ: $2^3 \\times 5^2$ cannot be written as one power by adding indices."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "Read the final instruction. **Write as a single power of 2** wants $2^6$; **find the value** wants $64$. Write the line that combines the indices, such as $2^{-3+4}$, to show your method."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Write $3^5 \\times 3^2$ as a single power.",
+      "options": [
+        "$9^{7}$",
+        "$3^{7}$",
+        "$3^{10}$",
+        "$9^{10}$"
+      ],
+      "answer": "B",
+      "explanation": "The base stays as 3 and the indices are added: $5 + 2 = 7$."
+    },
+    {
+      "prompt": "What is the value of $2^3 \\div 2^5$?",
+      "options": [
+        "$4$",
+        "$-4$",
+        "$\\frac{1}{2}$",
+        "$\\frac{1}{4}$"
+      ],
+      "answer": "D",
+      "explanation": "Subtract the indices: $3 - 5 = -2$. Then $2^{-2} = \\frac{1}{2^2} = \\frac{1}{4}$."
+    },
+    {
+      "prompt": "Which is equal to $(5^4)^3$?",
+      "options": [
+        "$5^{12}$",
+        "$5^{7}$",
+        "$15^{4}$",
+        "$5^{64}$"
+      ],
+      "answer": "A",
+      "explanation": "For a power of a power, multiply the indices: $4 \\times 3 = 12$."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0580 syllabus 2028-2030, C1.7.2",
+    "Pimentel & Wall, Cambridge IGCSE Mathematics Core and Extended, ch.7 (Indices and standard form)"
+  ]
+}

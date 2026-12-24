@@ -4,12 +4,12 @@ import { getEnrolledCurriculum } from "@/lib/data/curriculum";
 import { listQuestions, objectiveTree } from "@/lib/data/question-bank";
 import { createServerClientInstance } from "@/lib/supabase/server";
 
-/** Everything the builder chooses from: enrolled subjects, the bank, objectives, the household's zone. */
-export async function builderContext(householdId: string, learnerId: string, termId: string) {
+/** Everything the builder chooses from: enrolled subjects, one subject's bank, objectives, the household's zone. */
+export async function builderContext(householdId: string, learnerId: string, termId: string, subjectCode?: string | null) {
   const supabase = await createServerClientInstance();
   const [curriculum, questions, { data: household }] = await Promise.all([
     getEnrolledCurriculum(learnerId, termId),
-    listQuestions(householdId),
+    subjectCode ? listQuestions(householdId, { subject: subjectCode }) : Promise.resolve([]),
     supabase.from("households").select("cambridge_admin_zone").eq("id", householdId).maybeSingle(),
   ]);
 

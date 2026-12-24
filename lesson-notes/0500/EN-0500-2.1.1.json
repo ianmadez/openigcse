@@ -1,0 +1,103 @@
+{
+  "objective_code": "EN-0500-2.1.1",
+  "summary": "Bring a moment to life by showing a character's thoughts, feelings and imaginings through precise detail, not by simply naming the emotion.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Three layers of one moment",
+      "body": "A list of events tells the reader what happened. Good writing also lets the reader inside someone's head. For any moment, you can express:\n\n- what is **thought**: opinions, worries, questions, memories\n- what is **felt**: emotions, and the way the body reacts to them\n- what is **imagined**: hopes, fears and pictures the mind creates\n\nThis applies to real experience and to invented characters."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 262\" font-family=\"Arial, sans-serif\"><rect width=\"680\" height=\"262\" fill=\"#ffffff\"/><rect x=\"190\" y=\"16\" width=\"300\" height=\"48\" rx=\"8\" fill=\"#e5e7eb\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><text x=\"340\" y=\"46\" font-size=\"17\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">The phone rings at midnight</text><line x1=\"340\" y1=\"64\" x2=\"340\" y2=\"84\" stroke=\"#4b5563\" stroke-width=\"2\"/><line x1=\"118\" y1=\"84\" x2=\"562\" y2=\"84\" stroke=\"#4b5563\" stroke-width=\"2\"/><line x1=\"118\" y1=\"84\" x2=\"118\" y2=\"99\" stroke=\"#4b5563\" stroke-width=\"2\"/><polygon points=\"112,98 124,98 118,106\" fill=\"#4b5563\"/><rect x=\"13\" y=\"108\" width=\"210\" height=\"136\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"/><text x=\"118\" y=\"134\" font-size=\"18\" fill=\"#1d4ed8\" text-anchor=\"middle\" font-weight=\"bold\">Thought</text><text x=\"118\" y=\"156\" font-size=\"13\" fill=\"#4b5563\" text-anchor=\"middle\">What goes through the mind</text><text x=\"118\" y=\"192\" font-size=\"14\" fill=\"#1f2937\" text-anchor=\"middle\">Nobody rings this late</text><text x=\"118\" y=\"214\" font-size=\"14\" fill=\"#1f2937\" text-anchor=\"middle\">with good news.</text><line x1=\"340\" y1=\"84\" x2=\"340\" y2=\"99\" stroke=\"#4b5563\" stroke-width=\"2\"/><polygon points=\"334,98 346,98 340,106\" fill=\"#4b5563\"/><rect x=\"235\" y=\"108\" width=\"210\" height=\"136\" rx=\"8\" fill=\"#fee2e2\" stroke=\"#991b1b\" stroke-width=\"1.5\"/><text x=\"340\" y=\"134\" font-size=\"18\" fill=\"#991b1b\" text-anchor=\"middle\" font-weight=\"bold\">Felt</text><text x=\"340\" y=\"156\" font-size=\"13\" fill=\"#4b5563\" text-anchor=\"middle\">What the body or heart does</text><text x=\"340\" y=\"192\" font-size=\"14\" fill=\"#1f2937\" text-anchor=\"middle\">My fingers went cold</text><text x=\"340\" y=\"214\" font-size=\"14\" fill=\"#1f2937\" text-anchor=\"middle\">on the blanket.</text><line x1=\"562\" y1=\"84\" x2=\"562\" y2=\"99\" stroke=\"#4b5563\" stroke-width=\"2\"/><polygon points=\"556,98 568,98 562,106\" fill=\"#4b5563\"/><rect x=\"457\" y=\"108\" width=\"210\" height=\"136\" rx=\"8\" fill=\"#fef9c3\" stroke=\"#b45309\" stroke-width=\"1.5\"/><text x=\"562\" y=\"134\" font-size=\"18\" fill=\"#b45309\" text-anchor=\"middle\" font-weight=\"bold\">Imagined</text><text x=\"562\" y=\"156\" font-size=\"13\" fill=\"#4b5563\" text-anchor=\"middle\">What the mind invents</text><text x=\"562\" y=\"192\" font-size=\"14\" fill=\"#1f2937\" text-anchor=\"middle\">I saw a long corridor, one</text><text x=\"562\" y=\"214\" font-size=\"14\" fill=\"#1f2937\" text-anchor=\"middle\">light flickering at the end.</text></svg>",
+      "caption": "One event, three ways in. A strong paragraph often mixes at least two of them.",
+      "alt": "The event, the phone rings at midnight, branches into three boxes. Thought: nobody rings this late with good news. Felt: my fingers went cold on the blanket. Imagined: I saw a long corridor, one light flickering at the end."
+    },
+    {
+      "type": "explanation",
+      "heading": "Show the feeling",
+      "body": "*I was nervous* names a feeling, but the reader does not share it. *I read the same line four times* lets the reader work it out. To show a feeling, use:\n\n- a small **action**: picking at a sleeve, checking a door twice\n- a **physical sensation**: a dry mouth, heavy legs\n- a **detail the character notices**: a frightened person hears the clock; a bored one counts the ceiling tiles\n\nNaming a feeling is fine now and then, when you want to move quickly."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Voice",
+          "meaning": "The personality that comes through in the words a narrator chooses."
+        },
+        {
+          "term": "Show, don't tell",
+          "meaning": "Letting actions and details reveal a feeling instead of stating it."
+        },
+        {
+          "term": "Interior thought",
+          "meaning": "The words that pass through a character's mind."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "Improve this opening so that it expresses thought, feeling and imagination: 'I was waiting for my race. I was really scared. I thought I might lose.'",
+      "steps": [
+        "Choose one precise moment: the swimmer is standing behind the starting block.",
+        "Replace 'really scared' with something the body does: toes curling on wet tiles.",
+        "Turn 'I thought I might lose' into the actual thought, in the character's own voice.",
+        "Add something imagined: a picture of the race going wrong.",
+        "Finish on a short sentence, to match the sudden stop before the start."
+      ],
+      "answer": "*My toes curled against the wet tiles. Lane four. Why had they put me in lane four, where everybody looks? I could already see it: the others climbing out, wrapping themselves in towels, and me still splashing towards the wall while somebody's grandmother clapped to be kind. I pulled my goggles down. The whistle blew.*\n\n**Why it works:** the toes show fear without naming it. The question sounds like a real thought. The imagined grandmother is oddly specific, which makes the embarrassment believable and a little funny."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Stacking up emotion words: 'I was sad, upset, miserable and unhappy.' One exact detail does more.",
+        "Relying on worn-out phrases such as 'my heart was beating like a drum' or 'butterflies in my stomach'.",
+        "Making every feeling extreme. Quiet unease can be more convincing than screaming terror.",
+        "Writing only events: 'then we went, then we saw, then we left', with nobody's thoughts in between."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "In descriptive and narrative writing, choose a **small moment** and stay in it. Before you write, jot down one thing your narrator thinks, one thing they feel and one thing they imagine. Those three notes can grow into a whole paragraph."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Which sentence **shows** that Leila is impatient?",
+      "options": [
+        "Leila was a very impatient person that day",
+        "Leila felt more impatient than ever before",
+        "Leila pressed the lift button for the fifth time",
+        "Leila was impatient because the lift was slow"
+      ],
+      "answer": "C",
+      "explanation": "Pressing the button again and again lets the reader work out the feeling. The other three simply use the word 'impatient'."
+    },
+    {
+      "prompt": "Which sentence expresses something **imagined**?",
+      "options": [
+        "I pictured the letter lying unopened on his desk",
+        "I folded the letter and put it inside my pocket",
+        "I was proud of the letter I had finally written",
+        "I thought the letter was too long to be polite"
+      ],
+      "answer": "A",
+      "explanation": "'I pictured' introduces a scene the narrator creates in their mind. The others give an action, a feeling and an opinion."
+    },
+    {
+      "prompt": "A pupil writes: 'He was nervous about meeting his father.' Which rewrite expresses the feeling most effectively?",
+      "options": [
+        "He was extremely nervous indeed about meeting his father",
+        "His heart beat like a drum as he went to meet his father",
+        "He was meeting his father, and this was making him nervous",
+        "He rehearsed 'Hello, Dad' until the words sounded foreign"
+      ],
+      "answer": "D",
+      "explanation": "The rehearsing shows his nerves through a precise, believable action. The drum is a worn-out phrase, and the other two only name the feeling."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE First Language English 0500 syllabus 2027-2029, 2.1.1",
+    "Cambridge IGCSE First Language English Coursebook (Marian Cox), pp.51-52"
+  ]
+}

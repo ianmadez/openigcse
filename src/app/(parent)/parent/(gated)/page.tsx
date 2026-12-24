@@ -67,7 +67,7 @@ export default async function ParentOverviewPage() {
   ]);
 
   const openMistakes = countOpen(mistakes);
-  const corrections = mistakes.filter((mistake) => mistake.status === "open" && mistake.correctionSubmitted);
+  const corrections = mistakes.filter((mistake) => mistake.state === "waiting");
   const pending = requests.filter((request) => request.status === "pending").length;
   const nextAssessment = assessments.find((assessment) => assessment.upcoming && assessment.kind !== "homework") ?? null;
   const unpaired = available.filter((subject) => !subject.hasPrivateRoute);
@@ -232,7 +232,7 @@ export default async function ParentOverviewPage() {
       <div className="mb-4">
         <Panel
           title="Corrections to accept"
-          description="Mistakes with no question to retry close when you accept the learner's written correction."
+          description="Answers rewritten after losing marks. Accept one and new questions on the same idea follow, or send it back with a note."
           action={<Status tone={corrections.length > 0 ? "warning" : "success"}>{corrections.length} waiting</Status>}
         >
           <CorrectionQueue items={corrections} />

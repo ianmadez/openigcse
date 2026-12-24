@@ -2,6 +2,7 @@ import { redirect } from "next/navigation";
 import type { ReactNode } from "react";
 
 import { AppShell, type NavSubject } from "@/components/shell/AppShell";
+import { ParentLooking } from "@/components/live/ParentLooking";
 import { StudentDock } from "@/components/live/StudentDock";
 import { OfflineWritesProvider } from "@/components/student/OfflineWrites";
 import { getEnrolledCurriculum } from "@/lib/data/curriculum";
@@ -48,6 +49,7 @@ export default async function StudentLayout({ children }: { children: ReactNode 
 
   return (
     <AppShell variant="student" learnerName={learnerName} subjects={subjects} headerSlot={dock}>
+      {state.status === "configured" && state.role !== "student" && <ParentLooking learnerName={state.learnerName.trim()} />}
       <OfflineWritesProvider>{children}</OfflineWritesProvider>
     </AppShell>
   );

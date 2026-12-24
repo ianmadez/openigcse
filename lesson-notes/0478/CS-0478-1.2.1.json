@@ -1,0 +1,108 @@
+{
+  "objective_code": "CS-0478-1.2.1",
+  "summary": "A computer stores text by giving every character a unique binary code from a character set such as ASCII or Unicode.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Why text must become binary",
+      "body": "A computer processes and stores data using only 1s and 0s. It cannot store the shape of a letter you type, so text has to be **converted to binary** before the computer can process it."
+    },
+    {
+      "type": "explanation",
+      "heading": "How: a character set",
+      "body": "A **character set** is a list of characters in which each one has its own unique binary code. When you press a key, the computer stores the code for that character. When it displays the text, it looks the code up and draws the matching character.\n\nLetters, digits, punctuation marks and the space all need codes. Capital and lower-case letters have **different** codes: in ASCII, A is 65 and a is 97."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 290\" font-family=\"Arial, sans-serif\"><rect width=\"640\" height=\"290\" fill=\"#ffffff\"/><text x=\"320\" y=\"28\" font-size=\"17\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">Storing the text  Hi!</text><rect x=\"165\" y=\"50\" width=\"140\" height=\"46\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"/><text x=\"235\" y=\"82\" font-size=\"24\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">H</text><line x1=\"235\" y1=\"100\" x2=\"235\" y2=\"121\" stroke=\"#4b5563\" stroke-width=\"2\"/><polygon points=\"229,120 241,120 235,128\" fill=\"#4b5563\"/><rect x=\"165\" y=\"130\" width=\"140\" height=\"42\" rx=\"6\" fill=\"#fef9c3\" stroke=\"#b45309\" stroke-width=\"1.5\"/><text x=\"235\" y=\"157\" font-size=\"19\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">72</text><line x1=\"235\" y1=\"176\" x2=\"235\" y2=\"197\" stroke=\"#4b5563\" stroke-width=\"2\"/><polygon points=\"229,196 241,196 235,204\" fill=\"#4b5563\"/><rect x=\"165\" y=\"206\" width=\"140\" height=\"42\" rx=\"6\" fill=\"#dcfce7\" stroke=\"#166534\" stroke-width=\"1.5\"/><text x=\"235\" y=\"233\" font-size=\"17\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">0100 1000</text><rect x=\"325\" y=\"50\" width=\"140\" height=\"46\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"/><text x=\"395\" y=\"82\" font-size=\"24\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">i</text><line x1=\"395\" y1=\"100\" x2=\"395\" y2=\"121\" stroke=\"#4b5563\" stroke-width=\"2\"/><polygon points=\"389,120 401,120 395,128\" fill=\"#4b5563\"/><rect x=\"325\" y=\"130\" width=\"140\" height=\"42\" rx=\"6\" fill=\"#fef9c3\" stroke=\"#b45309\" stroke-width=\"1.5\"/><text x=\"395\" y=\"157\" font-size=\"19\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">105</text><line x1=\"395\" y1=\"176\" x2=\"395\" y2=\"197\" stroke=\"#4b5563\" stroke-width=\"2\"/><polygon points=\"389,196 401,196 395,204\" fill=\"#4b5563\"/><rect x=\"325\" y=\"206\" width=\"140\" height=\"42\" rx=\"6\" fill=\"#dcfce7\" stroke=\"#166534\" stroke-width=\"1.5\"/><text x=\"395\" y=\"233\" font-size=\"17\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">0110 1001</text><rect x=\"485\" y=\"50\" width=\"140\" height=\"46\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"/><text x=\"555\" y=\"82\" font-size=\"24\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">!</text><line x1=\"555\" y1=\"100\" x2=\"555\" y2=\"121\" stroke=\"#4b5563\" stroke-width=\"2\"/><polygon points=\"549,120 561,120 555,128\" fill=\"#4b5563\"/><rect x=\"485\" y=\"130\" width=\"140\" height=\"42\" rx=\"6\" fill=\"#fef9c3\" stroke=\"#b45309\" stroke-width=\"1.5\"/><text x=\"555\" y=\"157\" font-size=\"19\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">33</text><line x1=\"555\" y1=\"176\" x2=\"555\" y2=\"197\" stroke=\"#4b5563\" stroke-width=\"2\"/><polygon points=\"549,196 561,196 555,204\" fill=\"#4b5563\"/><rect x=\"485\" y=\"206\" width=\"140\" height=\"42\" rx=\"6\" fill=\"#dcfce7\" stroke=\"#166534\" stroke-width=\"1.5\"/><text x=\"555\" y=\"233\" font-size=\"17\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">0010 0001</text><text x=\"20\" y=\"79\" font-size=\"15\" fill=\"#4b5563\" text-anchor=\"start\">Character</text><text x=\"20\" y=\"157\" font-size=\"15\" fill=\"#4b5563\" text-anchor=\"start\">ASCII code</text><text x=\"20\" y=\"233\" font-size=\"15\" fill=\"#4b5563\" text-anchor=\"start\">Stored binary</text><text x=\"320\" y=\"276\" font-size=\"14\" fill=\"#4b5563\" text-anchor=\"middle\">Every character has its own code, including the exclamation mark.</text></svg>",
+      "caption": "Each character is looked up in the character set, and its code is stored in binary.",
+      "alt": "The characters H, i and exclamation mark shown above their ASCII codes 72, 105 and 33, with the binary versions 0100 1000, 0110 1001 and 0010 0001 underneath."
+    },
+    {
+      "type": "explanation",
+      "heading": "ASCII and Unicode",
+      "body": "**ASCII** (American Standard Code for Information Interchange) uses 7 bits for each character, giving $2^7 = 128$ codes. **Extended ASCII** uses 8 bits, giving $2^8 = 256$. That is enough for English, but not for all the world's writing.\n\n**Unicode** can represent a much greater range of characters and symbols, including different languages and emojis. The cost is that Unicode **requires more bits per character than ASCII**, so the same text can take up more storage."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Character set",
+          "meaning": "All the characters a computer can represent, each with its own unique binary code."
+        },
+        {
+          "term": "ASCII",
+          "meaning": "A character set using 7 bits per character, mainly covering English letters, digits, punctuation and control codes."
+        },
+        {
+          "term": "Unicode",
+          "meaning": "A character set covering many languages, symbols and emojis. It requires more bits per character than ASCII."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "In ASCII, the code for A is 65. The letters follow in order. Show how the word CAB is stored using 8 bits for each character.",
+      "steps": [
+        "Find the codes by counting on from A: B is 66 and C is 67.",
+        "Keep the letters in the order of the word: 67, 65, 66.",
+        "Convert each code: $67 = 64 + 2 + 1$, $65 = 64 + 1$, $66 = 64 + 2$.",
+        "Write each one in 8 bits: 0100 0011, 0100 0001, 0100 0010.",
+        "That is $3 \\times 8 = 24$ bits altogether."
+      ],
+      "answer": "0100 0011  0100 0001  0100 0010"
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Saying Unicode is 'better' without a reason. State what it can do: represent more characters, languages and emojis.",
+        "Forgetting the drawback of Unicode: more bits are needed per character.",
+        "Thinking the text digit 7 is stored as the number 7. As a character it has its own code, which is 55 in ASCII.",
+        "Leaving out spaces and punctuation when counting characters. Each one is stored too."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "If you are asked to **compare** ASCII and Unicode, mention both sides in each point: 'Unicode can represent more characters than ASCII, but it uses more bits for each character.' A point about only one of them is not a comparison."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "What is a character set?",
+      "options": [
+        "The set of fonts installed on a computer",
+        "The set of keys printed on a keyboard",
+        "A list of characters, each with a unique binary code",
+        "A list of words, each with a unique binary code"
+      ],
+      "answer": "C",
+      "explanation": "A character set matches each character to its own binary code. Fonts only change how a character looks."
+    },
+    {
+      "prompt": "The ASCII code for A is 65. How is D stored in 8 bits?",
+      "options": [
+        "0100 0100",
+        "0100 0011",
+        "0100 0101",
+        "0110 0100"
+      ],
+      "answer": "A",
+      "explanation": "Counting on from A: B is 66, C is 67 and D is 68. $68 = 64 + 4$, which is 0100 0100."
+    },
+    {
+      "prompt": "A school changes its message system from ASCII to Unicode. Which statement describes a benefit and a drawback?",
+      "options": [
+        "Messages take less storage, but fewer languages can be used",
+        "Messages can use bold text, but every font must be replaced",
+        "Messages no longer need binary, but they take longer to type",
+        "Messages can include more languages, but need more bits per character"
+      ],
+      "answer": "D",
+      "explanation": "Unicode has codes for many more characters, including other languages and emojis. More codes means more bits for each character."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0478 syllabus, 1.2.1",
+    "Introduction to Computer Science (OpenStax), 5.3 Machine-Level Information Representation, p.218"
+  ]
+}

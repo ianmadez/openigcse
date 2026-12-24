@@ -1,0 +1,117 @@
+{
+  "objective_code": "MA-0580-C1.9.1",
+  "summary": "To round a number, find the last digit you are keeping and look at the next digit: 5 or more rounds up, 4 or less stays the same.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "The rounding rule",
+      "body": "Rounding replaces a number with a simpler one that is close to it. You may be asked to round to the nearest 10, 100 or 1000, to a number of **decimal places**, or to a number of **significant figures**. The method is always the same:\n\n1. Find the last digit you are keeping.\n2. Look at the **next digit** to the right only.\n3. If it is **5 or more**, add 1 to the last digit you keep. If it is **4 or less**, leave that digit alone.\n4. Before the decimal point, fill the empty columns with zeros. After the decimal point, drop the extra digits."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 192' font-family='Arial, sans-serif' font-size='13'><rect width='600' height='192' fill='#ffffff'/><text x='300' y='24' font-size='14' fill='#0f172a' text-anchor='middle' font-weight='bold'>5764 to the nearest thousand</text><line x1='40' y1='100' x2='560' y2='100' stroke='#0f172a' stroke-width='2'/><line x1='60.0' y1='92' x2='60.0' y2='108' stroke='#0f172a' stroke-width='2'/><line x1='108.0' y1='95' x2='108.0' y2='105' stroke='#0f172a' stroke-width='1'/><line x1='156.0' y1='95' x2='156.0' y2='105' stroke='#0f172a' stroke-width='1'/><line x1='204.0' y1='95' x2='204.0' y2='105' stroke='#0f172a' stroke-width='1'/><line x1='252.0' y1='95' x2='252.0' y2='105' stroke='#0f172a' stroke-width='1'/><line x1='300.0' y1='92' x2='300.0' y2='108' stroke='#0f172a' stroke-width='2'/><line x1='348.0' y1='95' x2='348.0' y2='105' stroke='#0f172a' stroke-width='1'/><line x1='396.0' y1='95' x2='396.0' y2='105' stroke='#0f172a' stroke-width='1'/><line x1='444.0' y1='95' x2='444.0' y2='105' stroke='#0f172a' stroke-width='1'/><line x1='492.0' y1='95' x2='492.0' y2='105' stroke='#0f172a' stroke-width='1'/><line x1='540.0' y1='92' x2='540.0' y2='108' stroke='#0f172a' stroke-width='2'/><text x='60.0' y='128' font-size='14' fill='#0f172a' text-anchor='middle'>5000</text><text x='300.0' y='128' font-size='14' fill='#0f172a' text-anchor='middle'>5500</text><text x='300.0' y='146' font-size='12' fill='#475569' text-anchor='middle'>halfway</text><text x='540.0' y='128' font-size='14' fill='#0f172a' text-anchor='middle'>6000</text><circle cx='426.7' cy='100' r='5.5' fill='#4f46e5'/><text x='427' y='60' font-size='14' fill='#4f46e5' text-anchor='middle' font-weight='bold'>5764</text><path d='M432.7 86 Q483.4 62 536.0 86' fill='none' stroke='#4f46e5' stroke-width='2'/><polygon points='540.0,90 528.0,84 536.0,77' fill='#4f46e5'/><text x='300' y='176' font-size='13' fill='#0f172a' text-anchor='middle'>5764 is past halfway, so it is nearer to 6000 than to 5000.</text></svg>",
+      "caption": "Rounding means choosing the nearer end. The halfway point, 5500, decides which.",
+      "alt": "Number line from 5000 to 6000 with 5500 marked halfway. 5764 lies to the right of halfway, with an arrow to 6000."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Decimal places (d.p.)",
+          "meaning": "The number of digits after the decimal point. $3.142$ has 3 decimal places."
+        },
+        {
+          "term": "Significant figures (s.f.)",
+          "meaning": "Digits counted from the **first non-zero digit**. Zeros in front do not count: $0.0605$ has 3 significant figures."
+        },
+        {
+          "term": "Degree of accuracy",
+          "meaning": "How precisely to give the answer, e.g. to the nearest thousand or to 2 decimal places."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "Write 5764 correct to (a) the nearest thousand and (b) 2 significant figures.",
+      "steps": [
+        "(a) The thousands digit is 5 and the next digit is 7. $7$ is 5 or more, so 5 becomes 6: $6000$.",
+        "(b) The first two significant figures are 5 and 7. The next digit is 6, so 7 becomes 8.",
+        "Fill the tens and units columns with zeros to keep the size: $5800$."
+      ],
+      "answer": "(a) $6000$  (b) $5800$"
+    },
+    {
+      "type": "worked_example",
+      "question": "Write $0.06048$ correct to (a) 3 decimal places and (b) 3 significant figures.",
+      "steps": [
+        "(a) The third decimal place is 0: $0.060|48$. The next digit is 4, so it stays: $0.060$.",
+        "Keep the final zero. It shows the answer is given to 3 decimal places.",
+        "(b) Start counting at the first non-zero digit: 6, 0, 4. This gives $0.0604|8$.",
+        "The next digit is 8, so 4 becomes 5: $0.0605$."
+      ],
+      "answer": "(a) $0.060$  (b) $0.0605$"
+    },
+    {
+      "type": "worked_example",
+      "question": "Write $3.997$ correct to 2 decimal places.",
+      "steps": [
+        "Keep two decimal places: $3.99|7$. The next digit is 7, so round up.",
+        "Adding 1 to the last 9 makes 10, so carry 1 to the next column. That is also a 9, so carry again.",
+        "$3.99 + 0.01 = 4.00$."
+      ],
+      "answer": "$4.00$"
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Losing the size of the number: $5764$ to 1 significant figure is $6000$, not $6$.",
+        "Counting zeros at the front as significant: $0.06048$ to 1 significant figure is $0.06$.",
+        "Dropping a final zero: to 2 decimal places, write $4.00$, not $4$.",
+        "Rounding in stages: $3.448$ to 1 decimal place is $3.4$. Going through $3.45$ would wrongly give $3.5$."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "If a question gives no accuracy and the answer is not exact, give **3 significant figures** (angles in degrees to **1 decimal place**). Write the fuller calculator value first, then the rounded one, and keep the unrounded value for any later working."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Write $48\\,271$ correct to 2 significant figures.",
+      "options": [
+        "$48$",
+        "$48\\,300$",
+        "$50\\,000$",
+        "$48\\,000$"
+      ],
+      "answer": "D",
+      "explanation": "Keep 4 and 8. The next digit is 2, so 8 stays the same. Fill the other columns with zeros: $48\\,000$."
+    },
+    {
+      "prompt": "Write $2.3961$ correct to 2 decimal places.",
+      "options": [
+        "$2.39$",
+        "$2.40$",
+        "$2.41$",
+        "$2.396$"
+      ],
+      "answer": "B",
+      "explanation": "The next digit after $2.39$ is 6, so round up: $2.39 + 0.01 = 2.40$. Keep the zero to show 2 decimal places."
+    },
+    {
+      "prompt": "Write $0.007\\,052$ correct to 3 significant figures.",
+      "options": [
+        "$0.00705$",
+        "$0.00710$",
+        "$0.00700$",
+        "$0.007$"
+      ],
+      "answer": "A",
+      "explanation": "Count from the first non-zero digit: 7, 0, 5. The next digit is 2, so the answer is $0.00705$."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0580 syllabus 2028-2030, C1.9.1",
+    "Pimentel & Wall, Cambridge IGCSE Mathematics Core and Extended, ch.2 (Accuracy), pp.23-26"
+  ]
+}

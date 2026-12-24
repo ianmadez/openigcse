@@ -189,19 +189,99 @@ async function run() {
 
   const { data: direct } = await learner.from("mistake_notebook").update({ resolved: true }).eq("id", mistake("mcq")).select("id");
   check("learner cannot resolve directly", (direct ?? []).length === 0);
-  const noAnswer = await learner.rpc("resolve_mistake", { p_mistake_id: mistake("mcq") });
-  check("resolve without a retry is refused", Boolean(noAnswer.error));
-  const badRetry = await learner.rpc("resolve_mistake", { p_mistake_id: mistake("mcq"), p_option: "A" });
-  check("wrong retry leaves it open", badRetry.data?.[0]?.resolved === false, badRetry.error?.message);
-  const goodRetry = await learner.rpc("resolve_mistake", { p_mistake_id: mistake("mcq"), p_option: "B" });
-  check("correct retry resolves it", goodRetry.data?.[0]?.resolved === true, goodRetry.error?.message);
-  const { data: corrections } = await admin.from("learning_events").select("score_ratio").eq("student_id", a.learner.profileId).eq("event_type", "Error_Correction");
-  check("both retries logged as Error_Correction", corrections?.length === 2, JSON.stringify(corrections));
+  {
+    // The wrong checkpoint above put itself in the notebook, due tomorrow, with nobody pressing anything.
+    const { data: slipped } = await admin
+      .from("mistake_notebook")
+      .select("id, next_due_on, student_wrong_answer, streak")
+      .eq("student_id", a.learner.profileId)
+      .eq("source", "student")
+      .eq("question_template_id", id("Free checkpoint"));
+    check("a wrong checkpoint enters the notebook by itself, once", slipped?.length === 1 && slipped[0]!.next_due_on !== null, JSON.stringify(slipped));
+    const reason = await learner.rpc("set_mistake_reason", { p_question_id: id("Free checkpoint"), p_category: "TimePressure" });
+    const { data: reasoned } = await admin.from("mistake_notebook").select("error_category").eq("id", slipped?.[0]?.id).single();
+    check("the learner says why", !reason.error && reasoned?.error_category === "TimePressure", reason.error?.message);
+    await admin.from("mistake_notebook").delete().eq("id", slipped?.[0]?.id);
 
-  const written = await learner.rpc("resolve_mistake", { p_mistake_id: mistake("short"), p_correction: "The answer is M" });
-  check("no-MCQ mistake waits for a parent", written.data?.[0]?.awaiting_parent === true && written.data?.[0]?.resolved === false, written.error?.message);
-  const { data: approved } = await a.guardian.client.from("mistake_notebook").update({ resolved: true, resolved_at: new Date().toISOString() }).eq("id", mistake("short")).select("resolved");
-  check("guardian approves the correction", approved?.[0]?.resolved === true);
+    // Three more questions on the idea, one at each level, for the mistake to come back as.
+    const redoRow = (prompt: string, difficulty: string) => ({
+      household_id: a.id, objective_id: objective, question_type: "MCQ", prompt_template: prompt, difficulty, max_marks: 1, mark_scheme_rubric: "why",
+      options_schema: [{ letter: "A", text: `${prompt} no`, correct: false }, { letter: "B", text: `${prompt} yes`, correct: true }],
+    });
+    const { data: redoBank, error: redoError } = await admin
+      .from("question_templates")
+      .insert([redoRow("Redo intro", "Intro"), redoRow("Redo standard", "Standard"), redoRow("Redo exam", "ExamLevel")])
+      .select("id, prompt_template");
+    if (redoError) throw redoError;
+    const redoId = (prompt: string) => redoBank!.find((row) => row.prompt_template === prompt)!.id as string;
+    type StateRow = { mistake_id: string; state: string; question_id: string | null; prompt: string | null; seen: boolean | null; options: unknown };
+    const stateOf = async (who = learner) => {
+      const { data, error } = await who.rpc("mistake_states", { p_student: a.learner.profileId });
+      return { row: (data as StateRow[] | null)?.find((row) => row.mistake_id === mistake("mcq")), rows: data as StateRow[] | null, error };
+    };
+    const answer = (question: string, option: string) => learner.rpc("resolve_mistake", { p_mistake_id: mistake("mcq"), p_question_id: question, p_option: option });
+    const nextDay = async () => {
+      await admin.from("mistake_notebook").update({ next_due_on: null }).eq("id", mistake("mcq"));
+      await admin.from("mistake_attempts").update({ created_at: new Date(Date.now() - 24 * 60 * 60 * 1000).toISOString() }).eq("mistake_id", mistake("mcq"));
+    };
+
+    const noAnswer = await learner.rpc("resolve_mistake", { p_mistake_id: mistake("mcq") });
+    check("resolve without an answer is refused", Boolean(noAnswer.error));
+    const first = await stateOf();
+    check("the mistake comes back as a new question at its own level", first.row?.state === "redo" && first.row.prompt === "Redo standard" && first.row.seen === false, JSON.stringify(first));
+    check("the next question never carries its key", !JSON.stringify(first.rows).includes("correct\":"), JSON.stringify(first.row?.options));
+    check("a guardian sees the same notebook", (await stateOf(a.guardian.client)).row?.question_id === first.row?.question_id);
+    check("another household is refused the notebook", Boolean((await stateOf(b.guardian.client)).error));
+    const outside = await answer(id("Paper question"), "B");
+    check("a question on an unsat paper cannot stand in", Boolean(outside.error));
+
+    const redoStarted = new Date().toISOString();
+    const one = await answer(redoId("Redo standard"), "B");
+    check("one right answer is a step, not the end", one.data?.[0]?.correct === true && one.data[0].resolved === false && one.data[0].streak === 1, JSON.stringify(one));
+    const { data: fresh } = await admin.from("learning_events").select("event_type").eq("student_id", a.learner.profileId).eq("event_type", "Application_Question").gte("created_at", redoStarted);
+    check("a fresh question counts towards mastery and review", fresh?.length === 1, JSON.stringify(fresh));
+    const early = await answer(redoId("Redo exam"), "B");
+    check("it cannot be rushed the same day", Boolean(early.error) && (await stateOf()).row?.state === "later", early.error?.message);
+
+    await nextDay();
+    check("after a right answer it comes back harder", (await stateOf()).row?.prompt === "Redo exam");
+    const miss = await answer(redoId("Redo exam"), "A");
+    check("a miss drops a step and tells him the answer", miss.data?.[0]?.streak === 0 && miss.data[0].correct_option === "B" && miss.data[0].explanation === "why", JSON.stringify(miss));
+    await nextDay();
+    check("after a miss it comes back easier", (await stateOf()).row?.prompt === "Redo intro");
+    await answer(redoId("Redo intro"), "B");
+    await nextDay();
+    const again = await stateOf();
+    check("with nothing new left, an old question returns and says so", again.row?.state === "redo" && again.row.seen === true, JSON.stringify(again.row));
+    await answer(again.row!.question_id!, "B");
+    const { data: repeats } = await admin.from("learning_events").select("score_ratio").eq("student_id", a.learner.profileId).eq("event_type", "Error_Correction");
+    check("a repeated question is logged as Error_Correction only", repeats?.length === 1, JSON.stringify(repeats));
+    await nextDay();
+    const last = await answer((await stateOf()).row!.question_id!, "B");
+    check("three steps clear it", last.data?.[0]?.resolved === true && last.data[0].streak === 3, JSON.stringify(last));
+    const { data: attempts } = await learner.from("mistake_attempts").select("correct").eq("mistake_id", mistake("mcq"));
+    const { data: otherAttempts } = await b.guardian.client.from("mistake_attempts").select("id");
+    check("every go is kept, for this household only", attempts?.length === 5 && (otherAttempts ?? []).length === 0, JSON.stringify(attempts));
+
+    // Written work: rewrite it, the parent sends it back or accepts, then new questions follow.
+    const rewrite = (text: string) => learner.rpc("resolve_mistake", { p_mistake_id: mistake("short"), p_correction: text });
+    const review = (accept: boolean, note: string | null = null, who = a.guardian.client) => who.rpc("review_correction", { p_mistake_id: mistake("short"), p_accept: accept, p_note: note });
+    const written = await rewrite("The answer is M");
+    check("a written mistake waits for a parent", written.data?.[0]?.awaiting_parent === true && written.data[0].resolved === false, written.error?.message);
+    check("the learner cannot accept their own", Boolean((await review(true, null, learner)).error));
+    check("another household cannot accept it", Boolean((await review(true, null, b.guardian.client)).error));
+    check("sending it back needs a note", Boolean((await review(false)).error));
+    const back = await review(false, "Say why");
+    const { data: returned } = await learner.from("mistake_notebook").select("parent_note, student_reflection, correction_submitted_at").eq("id", mistake("short")).single();
+    check("sent back with a note, his words kept", !back.error && returned?.parent_note === "Say why" && returned.student_reflection === "The answer is M" && returned.correction_submitted_at === null, JSON.stringify(returned));
+    await rewrite("The answer is M because of N");
+    const accepted = await review(true);
+    const { data: stepped } = await admin.from("mistake_notebook").select("streak, resolved, next_due_on").eq("id", mistake("short")).single();
+    check("accepting it is step one, and questions follow", !accepted.error && stepped?.streak === 1 && stepped.resolved === false && Boolean(stepped.next_due_on), accepted.error?.message ?? JSON.stringify(stepped));
+    await admin.from("mistake_notebook").update({ resolved: true, resolved_at: new Date().toISOString() }).eq("id", mistake("short"));
+    await admin.from("learning_events").delete().eq("student_id", a.learner.profileId).gte("created_at", redoStarted);
+    await admin.from("question_templates").delete().in("id", redoBank!.map((row) => row.id));
+  }
 
   // ---- Step 4.1: the learner runs their day
   const { data: items, error: itemsError } = await admin

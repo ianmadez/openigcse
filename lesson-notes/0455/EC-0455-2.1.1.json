@@ -1,0 +1,110 @@
+{
+  "objective_code": "EC-0455-2.1.1",
+  "summary": "A market is any arrangement that brings buyers and sellers together to trade, with buyers creating demand and sellers creating supply.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "More than a place with stalls",
+      "body": "In everyday speech a market is a place with stalls. In economics the word means more. A **market** is **any arrangement that brings buyers and sellers together to exchange goods or services**.\n\nNo building is needed, and the buyer and seller never have to meet. When you download a paid app, you are taking part in a market."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 260\" font-family=\"Arial\" font-size=\"13\" fill=\"#222\"><defs><marker id=\"a\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#333\"/></marker><marker id=\"r\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#a51d2d\"/></marker></defs><rect width=\"560\" height=\"260\" fill=\"#ffffff\"/><rect x=\"20\" y=\"80\" width=\"130\" height=\"100\" fill=\"#dcebfa\" stroke=\"#1a5fb4\" rx=\"8\"/><text x=\"85\" y=\"122\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">BUYERS</text><text x=\"85\" y=\"145\" text-anchor=\"middle\" fill=\"#222\">create demand</text><rect x=\"410\" y=\"80\" width=\"130\" height=\"100\" fill=\"#fdebd3\" stroke=\"#b35900\" rx=\"8\"/><text x=\"475\" y=\"122\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">SELLERS</text><text x=\"475\" y=\"145\" text-anchor=\"middle\" fill=\"#222\">create supply</text><rect x=\"215\" y=\"100\" width=\"130\" height=\"60\" fill=\"#eef5e9\" stroke=\"#4b7f2f\" rx=\"8\"/><text x=\"280\" y=\"126\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">MARKET</text><text x=\"280\" y=\"146\" text-anchor=\"middle\" fill=\"#222\">price agreed</text><path d=\"M475,78 C440,25 120,25 88,76\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\" marker-end=\"url(#a)\"/><text x=\"280\" y=\"26\" text-anchor=\"middle\" fill=\"#222\">Goods and services</text><path d=\"M85,182 C120,235 440,235 472,184\" fill=\"none\" stroke=\"#a51d2d\" stroke-width=\"2\" marker-end=\"url(#r)\"/><text x=\"280\" y=\"245\" text-anchor=\"middle\" fill=\"#a51d2d\">Money (payment)</text><line x1=\"152\" y1=\"130\" x2=\"213\" y2=\"130\" stroke=\"#333\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><line x1=\"408\" y1=\"130\" x2=\"347\" y2=\"130\" stroke=\"#333\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/></svg>",
+      "caption": "Buyers and sellers in a market.",
+      "alt": "Buyers on one side and sellers on the other, both linked to a market in the middle where price is agreed. Goods and services flow from sellers to buyers, and money flows from buyers to sellers."
+    },
+    {
+      "type": "explanation",
+      "heading": "The roles of buyers and sellers",
+      "body": "- **Buyers** (consumers) want a product and are able to pay for it. They create **demand**. They usually look for good value, so they tend to buy more at lower prices.\n- **Sellers** (producers) offer a product for sale. They create **supply**. They usually aim to make a profit, so they tend to offer more at higher prices.\n\nWhen the two sides trade, demand and supply together set the **price**. That price then sends signals. If many more people want electric bikes, their price tends to rise, making them more profitable to sell. Firms respond by moving more labour and capital into making them. This is how markets help to **allocate scarce resources**."
+    },
+    {
+      "type": "explanation",
+      "heading": "Examples of markets",
+      "body": "- **Product markets**: a street market selling vegetables, a supermarket, an online store selling phones.\n- **Labour market**: workers sell their labour and firms buy it. The price is the **wage**.\n- **Foreign exchange market**: people and firms buy and sell currencies. The price is the **exchange rate**.\n- **Stock market**: investors buy and sell shares in companies. The price is the **share price**."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Market",
+          "meaning": "Any arrangement that brings buyers and sellers together to exchange goods or services."
+        },
+        {
+          "term": "Buyers",
+          "meaning": "People, firms or governments that demand a product and pay for it."
+        },
+        {
+          "term": "Sellers",
+          "meaning": "People, firms or governments that supply a product in return for payment."
+        },
+        {
+          "term": "Market system",
+          "meaning": "The method of allocating scarce resources through the market forces of demand and supply."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "A hospital hires ten nurses. Explain why this is an example of a market, and identify the buyer, the seller and the price.",
+      "steps": [
+        "Test it against the definition: are buyers and sellers brought together to exchange something? Yes, labour is exchanged for payment.",
+        "Find who receives the service and pays for it: the hospital. It is the **buyer** of labour.",
+        "Find who provides the service: the nurses. They are the **sellers** of their labour.",
+        "Find what is paid for it: the wage is the **price** of labour."
+      ],
+      "answer": "It is a market because it brings together a buyer and sellers who exchange labour for money. The hospital is the buyer, the nurses are the sellers, and the wage is the price."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Defining a market as 'a place where goods are sold'. A market does not need a physical place, and services are traded too.",
+        "Getting the labour market the wrong way round. **Firms** demand labour and **workers** supply it.",
+        "Mentioning only sellers. A market needs **both** buyers and sellers."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "To **define** a market, include *arrangement*, *buyers and sellers* and *exchange*. If asked to **identify** buyers and sellers in an unfamiliar market, ask who pays (buyer) and who is paid (seller)."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Which is the best definition of a market?",
+      "options": [
+        "A building in which shops sell goods to local people",
+        "An arrangement where buyers and sellers make exchanges",
+        "A government plan for sharing out goods and services",
+        "A group of firms that all produce the same product"
+      ],
+      "answer": "B",
+      "explanation": "A market is any arrangement for exchange. It needs no building and it must include buyers as well as sellers."
+    },
+    {
+      "prompt": "In the labour market, who are the buyers?",
+      "options": [
+        "Workers looking for jobs",
+        "Schools that train workers",
+        "Firms that employ workers",
+        "Shoppers buying the goods"
+      ],
+      "answer": "C",
+      "explanation": "Firms demand labour and pay wages for it. Workers are the sellers."
+    },
+    {
+      "prompt": "What do sellers do in a market?",
+      "options": [
+        "They supply products in return for payment",
+        "They create demand by wanting products",
+        "They set how much buyers are able to spend",
+        "They decide which products people need"
+      ],
+      "answer": "A",
+      "explanation": "Sellers provide the supply. Demand comes from buyers."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE Economics 0455 syllabus, 2.1.1",
+    "Hoang and Ducie, Cambridge IGCSE and O Level Economics, pp. 33-36"
+  ]
+}

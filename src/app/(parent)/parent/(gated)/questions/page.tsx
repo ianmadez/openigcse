@@ -9,7 +9,7 @@ import { SubmitButton } from "@/components/ui/Button";
 import { NeedsSignIn } from "@/components/auth/NeedsSignIn";
 import { EmptyState, PageHeading, Status } from "@/components/ui/primitives";
 import { DIFFICULTIES, DIFFICULTY_LABEL, KIND_LABEL, QUESTION_KINDS, TIERS } from "@/lib/assessment/question";
-import { listQuestions, type QuestionFilters } from "@/lib/data/question-bank";
+import { listQuestionPage, QUESTIONS_PER_PAGE, type QuestionFilters } from "@/lib/data/question-bank";
 import { mathPreview } from "@/lib/utils/math";
 import { getSetupState } from "@/lib/data/session";
 import { getStandings } from "@/lib/data/standing";
@@ -22,7 +22,7 @@ import { ScrollList } from "@/components/ui/ScrollList";
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Question bank" };
 
-type Search = Record<keyof QuestionFilters, string | undefined>;
+type Search = Record<keyof QuestionFilters | "page", string | undefined>;
 
 export default async function QuestionBankPage({ searchParams }: { searchParams: Promise<Partial<Search>> }) {
   const state = await getSetupState();
@@ -43,12 +43,14 @@ export default async function QuestionBankPage({ searchParams }: { searchParams:
 
   const search = await searchParams;
   const filters: QuestionFilters = Object.fromEntries(
-    Object.entries(search).filter(([, value]) => typeof value === "string" && value !== ""),
+    Object.entries(search).filter(([key, value]) => key !== "page" && typeof value === "string" && value !== ""),
   );
+  const page = Math.max(1, Math.floor(Number(search.page)) || 1);
+  const pageLink = (target: number) => `/parent/questions?${new URLSearchParams({ ...(filters as Record<string, string>), page: String(target) })}`;
 
-  const [{ tree }, questions, standings] = await Promise.all([
+  const [{ tree }, { questions, total }, standings] = await Promise.all([
     questionContext(state.learnerId, state.activeTermId),
-    listQuestions(state.householdId, filters),
+    listQuestionPage(state.householdId, filters, page),
     state.activeTermId ? getStandings(state.learnerId, state.activeTermId) : Promise.resolve([]),
   ]);
 
@@ -97,7 +99,7 @@ export default async function QuestionBankPage({ searchParams }: { searchParams:
 
       <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
         <p className="text-caption text-secondary tabular">
-          {questions.length} {questions.length === 1 ? "question" : "questions"}
+          {total} {total === 1 ? "question" : "questions"}
           {filtered ? " match" : " in the bank"}
         </p>
         <Link href="/parent/questions/new" className="btn-primary pressable">
@@ -219,6 +221,16 @@ export default async function QuestionBankPage({ searchParams }: { searchParams:
             </li>
           ))}
         </ScrollList>
+      )}
+
+      {total > QUESTIONS_PER_PAGE && (
+        <nav aria-label="More questions" className="mt-3 flex flex-wrap items-center justify-between gap-3">
+          {page > 1 ? <Link href={pageLink(page - 1)} className="btn-secondary pressable">Newer</Link> : <span />}
+          <span className="text-caption text-muted tabular">
+            Page {page} of {Math.ceil(total / QUESTIONS_PER_PAGE)}
+          </span>
+          {page * QUESTIONS_PER_PAGE < total ? <Link href={pageLink(page + 1)} className="btn-secondary pressable">Older</Link> : <span />}
+        </nav>
       )}
     </>
   );

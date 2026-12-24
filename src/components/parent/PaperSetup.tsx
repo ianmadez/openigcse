@@ -411,10 +411,10 @@ export function PaperSetup({
                 <ScrollList as="ol" rows={4} label="New questions and answers" className="mt-2 space-y-2">
                   {checked.preview.map((question, index) => (
                     <li key={index} className="rounded-panel border border-subtle bg-card p-2.5 text-caption">
-                      <div className="whitespace-pre-line text-primary">
+                      <div className="text-primary">
                         <MathMarkdown>{question.prompt}</MathMarkdown>
                       </div>
-                      <div className="mt-1 whitespace-pre-line text-success-text">
+                      <div className="mt-1 text-success-text">
                         <MathMarkdown>{`Answer: ${question.answer}`}</MathMarkdown>
                       </div>
                       <p className="mt-1 text-muted">

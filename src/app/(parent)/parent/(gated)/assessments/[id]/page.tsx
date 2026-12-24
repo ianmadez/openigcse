@@ -29,7 +29,7 @@ export default async function AssessmentPage({ params }: { params: Promise<{ id:
   const detail = await getAssessmentDetail(id);
   if (!detail) notFound();
 
-  const context = await builderContext(state.householdId, state.learnerId, detail.termId);
+  const context = await builderContext(state.householdId, state.learnerId, detail.termId, detail.subjectCode);
   // A question already on the paper stays visible even if the bank filter would hide it.
   const subjects = context.subjects.some((subject) => subject.routeId === detail.routeId)
     ? context.subjects

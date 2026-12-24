@@ -7,12 +7,13 @@ import Link from "next/link";
 import { useState } from "react";
 
 import { SandboxedVideoPlayer, YouTubeNotice } from "@/components/player/SandboxedVideoPlayer";
-import { AddToNotebook } from "@/components/student/AddToNotebook";
+import { SlipReason } from "@/components/student/SlipReason";
 import { StuckButton } from "@/components/student/StuckButton";
 import { StudyTimer } from "@/components/student/StudyTimer";
 import { EmptyState } from "@/components/ui/primitives";
-import { addCheckpointMistakeAction, answerCheckpointAction } from "@/app/(student)/learning-actions";
-import type { Checkpoint, LessonResource } from "@/lib/data/workspace";
+import { answerCheckpointAction } from "@/app/(student)/learning-actions";
+import type { Checkpoint } from "@/lib/data/questions";
+import type { LessonResource } from "@/lib/data/workspace";
 import { checkpointKind, checkpointMessage } from "@/lib/learning/resolve";
 import type { PlannedTask } from "@/lib/planning/nextBestActivity";
 import { cn } from "@/lib/utils/cn";
@@ -290,11 +291,7 @@ export function StudyBlock({ tasks, checkpoints, resources }: StudyBlockProps) {
                     {result.explanation && <p className="mt-0.5"><MathText>{result.explanation}</MathText></p>}
                   </div>
                   {!result.correct && selected && (
-                    <AddToNotebook
-                      onAdd={(category) =>
-                        addCheckpointMistakeAction({ questionId: checkpoint.id, option: selected, category })
-                      }
-                    />
+                    <SlipReason questionId={checkpoint.id} />
                   )}
                 </>
               )}

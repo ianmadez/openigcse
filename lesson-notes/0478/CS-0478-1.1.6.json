@@ -1,0 +1,117 @@
+{
+  "objective_code": "CS-0478-1.1.6",
+  "summary": "In 8-bit two's complement the left-most bit is worth −128 instead of 128, so one system can store every integer from −128 to 127.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Why a new system is needed",
+      "body": "Ordinary 8-bit binary runs from 0 to 255. It has no way to write a minus sign, because a register holds only 1s and 0s. **Two's complement** solves this by changing the value of one column."
+    },
+    {
+      "type": "explanation",
+      "heading": "The one change: the left-most bit is negative",
+      "body": "The place values become:\n\n$-128 \\quad 64 \\quad 32 \\quad 16 \\quad 8 \\quad 4 \\quad 2 \\quad 1$\n\n- If the left-most bit is **0**, the number is zero or positive, and you read it exactly as before.\n- If the left-most bit is **1**, the number is **negative**: start at $-128$ and add the other columns that contain a 1.\n\nThe largest value is 0111 1111, which is $127$. The smallest is 1000 0000, which is $-128$."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 260\" font-family=\"Arial, sans-serif\"><rect width=\"640\" height=\"260\" fill=\"#ffffff\"/><text x=\"320\" y=\"28\" font-size=\"17\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">The 8-bit number 1001 0110 in two's complement</text><rect x=\"40\" y=\"50\" width=\"70\" height=\"38\" rx=\"0\" fill=\"#fee2e2\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><text x=\"75\" y=\"75\" font-size=\"17\" fill=\"#991b1b\" text-anchor=\"middle\" font-weight=\"bold\">−128</text><rect x=\"40\" y=\"88\" width=\"70\" height=\"44\" rx=\"0\" fill=\"#fef9c3\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><text x=\"75\" y=\"117\" font-size=\"21\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">1</text><line x1=\"75\" y1=\"136\" x2=\"75\" y2=\"155\" stroke=\"#4b5563\" stroke-width=\"2\"/><polygon points=\"69,154 81,154 75,162\" fill=\"#4b5563\"/><text x=\"75\" y=\"182\" font-size=\"17\" fill=\"#991b1b\" text-anchor=\"middle\" font-weight=\"bold\">−128</text><rect x=\"110\" y=\"50\" width=\"70\" height=\"38\" rx=\"0\" fill=\"#dbeafe\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><text x=\"145\" y=\"75\" font-size=\"17\" fill=\"#1d4ed8\" text-anchor=\"middle\" font-weight=\"bold\">64</text><rect x=\"110\" y=\"88\" width=\"70\" height=\"44\" rx=\"0\" fill=\"#ffffff\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><text x=\"145\" y=\"117\" font-size=\"21\" fill=\"#1f2937\" text-anchor=\"middle\">0</text><rect x=\"180\" y=\"50\" width=\"70\" height=\"38\" rx=\"0\" fill=\"#dbeafe\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><text x=\"215\" y=\"75\" font-size=\"17\" fill=\"#1d4ed8\" text-anchor=\"middle\" font-weight=\"bold\">32</text><rect x=\"180\" y=\"88\" width=\"70\" height=\"44\" rx=\"0\" fill=\"#ffffff\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><text x=\"215\" y=\"117\" font-size=\"21\" fill=\"#1f2937\" text-anchor=\"middle\">0</text><rect x=\"250\" y=\"50\" width=\"70\" height=\"38\" rx=\"0\" fill=\"#dbeafe\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><text x=\"285\" y=\"75\" font-size=\"17\" fill=\"#1d4ed8\" text-anchor=\"middle\" font-weight=\"bold\">16</text><rect x=\"250\" y=\"88\" width=\"70\" height=\"44\" rx=\"0\" fill=\"#fef9c3\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><text x=\"285\" y=\"117\" font-size=\"21\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">1</text><line x1=\"285\" y1=\"136\" x2=\"285\" y2=\"155\" stroke=\"#4b5563\" stroke-width=\"2\"/><polygon points=\"279,154 291,154 285,162\" fill=\"#4b5563\"/><text x=\"285\" y=\"182\" font-size=\"17\" fill=\"#1d4ed8\" text-anchor=\"middle\" font-weight=\"bold\">+16</text><rect x=\"320\" y=\"50\" width=\"70\" height=\"38\" rx=\"0\" fill=\"#dbeafe\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><text x=\"355\" y=\"75\" font-size=\"17\" fill=\"#1d4ed8\" text-anchor=\"middle\" font-weight=\"bold\">8</text><rect x=\"320\" y=\"88\" width=\"70\" height=\"44\" rx=\"0\" fill=\"#ffffff\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><text x=\"355\" y=\"117\" font-size=\"21\" fill=\"#1f2937\" text-anchor=\"middle\">0</text><rect x=\"390\" y=\"50\" width=\"70\" height=\"38\" rx=\"0\" fill=\"#dbeafe\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><text x=\"425\" y=\"75\" font-size=\"17\" fill=\"#1d4ed8\" text-anchor=\"middle\" font-weight=\"bold\">4</text><rect x=\"390\" y=\"88\" width=\"70\" height=\"44\" rx=\"0\" fill=\"#fef9c3\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><text x=\"425\" y=\"117\" font-size=\"21\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">1</text><line x1=\"425\" y1=\"136\" x2=\"425\" y2=\"155\" stroke=\"#4b5563\" stroke-width=\"2\"/><polygon points=\"419,154 431,154 425,162\" fill=\"#4b5563\"/><text x=\"425\" y=\"182\" font-size=\"17\" fill=\"#1d4ed8\" text-anchor=\"middle\" font-weight=\"bold\">+4</text><rect x=\"460\" y=\"50\" width=\"70\" height=\"38\" rx=\"0\" fill=\"#dbeafe\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><text x=\"495\" y=\"75\" font-size=\"17\" fill=\"#1d4ed8\" text-anchor=\"middle\" font-weight=\"bold\">2</text><rect x=\"460\" y=\"88\" width=\"70\" height=\"44\" rx=\"0\" fill=\"#fef9c3\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><text x=\"495\" y=\"117\" font-size=\"21\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">1</text><line x1=\"495\" y1=\"136\" x2=\"495\" y2=\"155\" stroke=\"#4b5563\" stroke-width=\"2\"/><polygon points=\"489,154 501,154 495,162\" fill=\"#4b5563\"/><text x=\"495\" y=\"182\" font-size=\"17\" fill=\"#1d4ed8\" text-anchor=\"middle\" font-weight=\"bold\">+2</text><rect x=\"530\" y=\"50\" width=\"70\" height=\"38\" rx=\"0\" fill=\"#dbeafe\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><text x=\"565\" y=\"75\" font-size=\"17\" fill=\"#1d4ed8\" text-anchor=\"middle\" font-weight=\"bold\">1</text><rect x=\"530\" y=\"88\" width=\"70\" height=\"44\" rx=\"0\" fill=\"#ffffff\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><text x=\"565\" y=\"117\" font-size=\"21\" fill=\"#1f2937\" text-anchor=\"middle\">0</text><text x=\"320\" y=\"218\" font-size=\"19\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">−128 + 16 + 4 + 2 = −106</text><text x=\"320\" y=\"244\" font-size=\"14\" fill=\"#4b5563\" text-anchor=\"middle\">Only the left-most place value is negative.</text></svg>",
+      "caption": "Put the bits under the place values, then add the columns that hold a 1.",
+      "alt": "Table of place values from minus 128 to 1 with the bits 1001 0110 underneath. The columns holding 1 give minus 128 plus 16 plus 4 plus 2, which equals minus 106."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Two's complement",
+          "meaning": "A binary number system in which the most significant bit has a negative place value, so both positive and negative integers can be represented."
+        },
+        {
+          "term": "Most significant bit (MSB)",
+          "meaning": "The left-most bit. In 8-bit two's complement it is worth −128."
+        },
+        {
+          "term": "Integer",
+          "meaning": "A whole number: positive, negative or zero."
+        }
+      ]
+    },
+    {
+      "type": "explanation",
+      "heading": "Turning a negative number into binary",
+      "body": "1. Write the **positive** version in 8 bits.\n2. **Invert** every bit: 0 becomes 1 and 1 becomes 0.\n3. **Add 1** to the result.\n\nA positive number needs none of this. Write it in normal binary and make sure the left-most bit is 0."
+    },
+    {
+      "type": "worked_example",
+      "question": "Represent $-37$ as an 8-bit two's complement binary integer.",
+      "steps": [
+        "Write $+37$ in 8 bits: $32 + 4 + 1 = 37$, so it is 0010 0101.",
+        "Invert every bit: 1101 1010.",
+        "Add 1: 1101 1011.",
+        "Check with the place values: $-128 + 64 + 16 + 8 + 2 + 1 = -128 + 91 = -37$. Correct."
+      ],
+      "answer": "1101 1011"
+    },
+    {
+      "type": "worked_example",
+      "question": "Convert the two's complement number 1110 1100 to denary.",
+      "steps": [
+        "The left-most bit is 1, so the number is negative and starts at $-128$.",
+        "The other 1s are in the 64, 32, 8 and 4 columns: $64 + 32 + 8 + 4 = 108$.",
+        "Add them on: $-128 + 108 = -20$."
+      ],
+      "answer": "$-20$"
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Inverting the bits but forgetting to add 1. The answer is then one too small.",
+        "Treating the left-most bit as just a minus sign. 1000 0011 is not −3: it is −128 + 2 + 1 = −125.",
+        "Inverting a positive number. +37 is simply 0010 0101.",
+        "Writing fewer than 8 bits. The leading zeros must be there before you invert."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "When a question says **show your working**, write the inverted line as well as the final line, because each can earn a mark. Then add up the place values to check your answer. It takes seconds and catches a missed carry."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "What denary value does the 8-bit two's complement number 1111 0110 represent?",
+      "options": [
+        "$246$",
+        "$-10$",
+        "$-118$",
+        "$-9$"
+      ],
+      "answer": "B",
+      "explanation": "$-128 + 64 + 32 + 16 + 4 + 2 = -10$. The value 246 comes from treating the left-most column as $+128$."
+    },
+    {
+      "prompt": "Which 8-bit two's complement number represents $-50$?",
+      "options": [
+        "1011 0010",
+        "1100 1101",
+        "0011 0010",
+        "1100 1110"
+      ],
+      "answer": "D",
+      "explanation": "$+50$ is 0011 0010. Inverting gives 1100 1101, and adding 1 gives 1100 1110. Check: $-128 + 64 + 8 + 4 + 2 = -50$."
+    },
+    {
+      "prompt": "What range of integers can be stored in 8-bit two's complement?",
+      "options": [
+        "$-128$ to $127$",
+        "$-127$ to $128$",
+        "$-128$ to $128$",
+        "$-255$ to $255$"
+      ],
+      "answer": "A",
+      "explanation": "1000 0000 is $-128$. The largest number has a 0 on the left and 1s everywhere else: 0111 1111, which is $127$."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0478 syllabus, 1.1.6",
+    "Introduction to Computer Science (OpenStax), 5.3 Machine-Level Information Representation, pp.214-217"
+  ]
+}

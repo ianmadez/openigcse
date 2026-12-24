@@ -1,0 +1,99 @@
+{
+  "objective_code": "PH-0625-1.2.3",
+  "summary": "Average speed is the total distance travelled divided by the total time taken, including any time spent stopped.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "One speed for the whole journey",
+      "body": "On a real journey the speed keeps changing. You speed up, slow down and stop. **Average speed** describes the whole trip with one number:\n\n$$\\text{average speed} = \\frac{\\text{total distance travelled}}{\\text{total time taken}}$$\n\nIt is the constant speed that would cover the same distance in the same time.\n\nThe word **total** matters twice:\n\n- **Total distance**: add up every part of the journey.\n- **Total time**: add up all the time, **including stops**."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 210' font-family='Arial, sans-serif' font-size='13'><rect width='600' height='210' fill='#ffffff'/><text x='310' y='24' fill='#0f172a' text-anchor='middle' font-weight='bold'>A bus journey</text><rect x='30' y='60' width='180' height='34' fill='#2563eb' stroke='#ffffff' stroke-width='2'/><text x='120' y='82' fill='#ffffff' text-anchor='middle' font-weight='bold'>moving</text><text x='120' y='50' fill='#0f172a' text-anchor='middle' font-size='12'>4 km in 10 min</text><rect x='210' y='60' width='90' height='34' fill='#64748b' stroke='#ffffff' stroke-width='2'/><text x='255' y='82' fill='#ffffff' text-anchor='middle' font-weight='bold'>stopped</text><text x='255' y='50' fill='#0f172a' text-anchor='middle' font-size='12'>0 km in 5 min</text><rect x='300' y='60' width='270' height='34' fill='#15803d' stroke='#ffffff' stroke-width='2'/><text x='435' y='82' fill='#ffffff' text-anchor='middle' font-weight='bold'>moving</text><text x='435' y='50' fill='#0f172a' text-anchor='middle' font-size='12'>11 km in 15 min</text><line x1='30' y1='94' x2='30' y2='104' stroke='#334155' stroke-width='1.5'/><text x='30' y='120' fill='#0f172a' text-anchor='middle'>0 min</text><line x1='210' y1='94' x2='210' y2='104' stroke='#334155' stroke-width='1.5'/><text x='210' y='120' fill='#0f172a' text-anchor='middle'>10 min</text><line x1='300' y1='94' x2='300' y2='104' stroke='#334155' stroke-width='1.5'/><text x='300' y='120' fill='#0f172a' text-anchor='middle'>15 min</text><line x1='570' y1='94' x2='570' y2='104' stroke='#334155' stroke-width='1.5'/><text x='570' y='120' fill='#0f172a' text-anchor='middle'>30 min</text><text x='300' y='152' fill='#0f172a' text-anchor='middle'>total distance = 4 + 0 + 11 = 15 km</text><text x='300' y='172' fill='#0f172a' text-anchor='middle'>total time = 10 + 5 + 15 = 30 min = 0.5 h</text><text x='300' y='196' fill='#dc2626' text-anchor='middle' font-weight='bold'>average speed = 15 ÷ 0.5 = 30 km/h</text></svg>",
+      "caption": "The 5 minutes at the bus stop add no distance, but they still count in the total time.",
+      "alt": "Timeline: 4 km in 10 minutes, stopped for 5 minutes, then 11 km in 15 minutes. Total 15 km in 30 minutes, so the average speed is 30 km/h."
+    },
+    {
+      "type": "explanation",
+      "heading": "Do not average the speeds",
+      "body": "In the bus journey the two moving speeds are 24 km/h and 44 km/h. Halfway between them is 34 km/h, but the real average speed is **30 km/h**. Averaging the speeds ignores the stop, and it ignores how long each part lasted.\n\nAlways go back to total distance and total time. The equation rearranges in the usual way:\n\n$$\\text{total distance} = \\text{average speed} \\times \\text{total time}$$"
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Average speed",
+          "meaning": "Total distance travelled divided by total time taken."
+        },
+        {
+          "term": "Total time taken",
+          "meaning": "All the time from the start to the end of the journey, including any stops."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "A student runs 1000 m to the shop at 5.0 m/s and runs back along the same route at 10 m/s, without stopping at the shop. Calculate the average speed for the whole run.",
+      "steps": [
+        "Total distance $= 1000 + 1000 = 2000\\ \\text{m}$",
+        "Time out: $t = \\dfrac{s}{v} = \\dfrac{1000}{5.0} = 200\\ \\text{s}$",
+        "Time back: $t = \\dfrac{1000}{10} = 100\\ \\text{s}$",
+        "Total time $= 200 + 100 = 300\\ \\text{s}$",
+        "Average speed $= \\dfrac{2000}{300} = 6.7\\ \\text{m/s}$ to 2 significant figures.",
+        "Why not 7.5 m/s, halfway between 5.0 and 10? The student spends twice as long at the slower speed, so the average is pulled towards 5.0 m/s."
+      ],
+      "answer": "6.7 m/s"
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Adding the speeds and dividing by two. Use total distance ÷ total time.",
+        "Leaving out the time spent stopped.",
+        "Writing 30 minutes as 0.30 h. Divide minutes by 60: 30 ÷ 60 = 0.5 h."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "For a journey in several parts, write two lines first: **total distance =** and **total time =**. Convert the units there, then divide. This makes your method clear and catches missing stops."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "A coach travels 120 km in 1.5 hours, stops for 0.5 hours, then travels 80 km in 1.0 hour. What is its average speed for the whole journey?",
+      "options": [
+        "80 km/h",
+        "100 km/h",
+        "67 km/h",
+        "40 km/h"
+      ],
+      "answer": "C",
+      "explanation": "Total distance = 200 km. Total time = 1.5 + 0.5 + 1.0 = 3.0 h. 200 ÷ 3.0 = 67 km/h. Leaving out the stop gives 80 km/h."
+    },
+    {
+      "prompt": "A cyclist rides for 40 minutes at an average speed of 18 km/h. How far does the cyclist travel?",
+      "options": [
+        "12 km",
+        "27 km",
+        "7.2 km",
+        "720 km"
+      ],
+      "answer": "A",
+      "explanation": "40 minutes = 40 ÷ 60 = 2/3 hour. Distance = 18 × 2/3 = 12 km."
+    },
+    {
+      "prompt": "A swimmer completes 100 m in 80 s, then another 100 m in 120 s, with no rest. What is the average speed?",
+      "options": [
+        "0.50 m/s",
+        "1.04 m/s",
+        "2.0 m/s",
+        "1.0 m/s"
+      ],
+      "answer": "D",
+      "explanation": "Total distance = 200 m and total time = 200 s, so average speed = 1.0 m/s. Averaging the two speeds gives 1.04 m/s, which is not correct."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0625 syllabus 2026-2028, 1.2.3",
+    "Duncan and Kennett, Cambridge IGCSE Physics (3rd edition), pp.27-29"
+  ]
+}

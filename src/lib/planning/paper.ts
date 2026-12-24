@@ -146,9 +146,12 @@ export function planPaper(input: {
   /** Objective id to the date it was last taught; absent means not taught. */
   taughtOn: Map<string, string>;
   ratios: Map<string, number>;
+  /** Objective id to mistakes not yet fixed. These come back first, as questions he has not seen. */
+  mistakes?: Map<string, number>;
   bank: PaperBankQuestion[];
 }): PaperPlan {
   const { kind, today, lessons, taughtOn, ratios } = input;
+  const slips = (lesson: CourseLesson) => input.mistakes?.get(lesson.objectiveId) ?? 0;
   const recipe = RECIPES[kind];
 
   const taught = lessons
@@ -168,13 +171,15 @@ export function planPaper(input: {
   const recentIds = new Set(recent.map((lesson) => lesson.objectiveId));
   const revisit = taught
     .filter((lesson) => !recentIds.has(lesson.objectiveId))
-    .sort((left, right) => (ratios.get(left.objectiveId) ?? 0) - (ratios.get(right.objectiveId) ?? 0) || left.number - right.number)
+    .sort((left, right) => Number(slips(right) > 0) - Number(slips(left) > 0) || (ratios.get(left.objectiveId) ?? 0) - (ratios.get(right.objectiveId) ?? 0) || left.number - right.number)
     .slice(0, recipe.revisit);
 
   const focus = [
     ...recent.map((lesson) => toFocus(lesson, taughtLabel(lesson))),
     ...revisit.map((lesson) => {
       const ratio = ratios.get(lesson.objectiveId);
+      const open = slips(lesson);
+      if (open > 0) return toFocus(lesson, `${open} ${open === 1 ? "mistake" : "mistakes"} still to fix`);
       return toFocus(lesson, ratio === undefined ? "Earlier lesson, never tested" : `Earlier lesson, ${Math.round(ratio * 100)}% so far`);
     }),
   ];

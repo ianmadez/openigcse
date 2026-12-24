@@ -1,0 +1,101 @@
+{
+  "objective_code": "CH-0620-2.2.2",
+  "summary": "A proton has relative mass 1 and charge +1, a neutron has relative mass 1 and charge 0, and an electron has relative mass of about 1/1837 and charge −1.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Why we use relative values",
+      "body": "Protons, neutrons and electrons are so small that their masses in grams are awkward numbers. Instead we **compare** them. The mass of a proton is called **1**, and the other masses are given relative to it.\n\nCharge works the same way: the charge on a proton is called **+1**. Relative values are comparisons, so they have **no units**."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 220' font-family='Arial, sans-serif' font-size='14'><rect width='600' height='220' fill='#ffffff'/><rect x='20' y='20' width='560' height='36' fill='#e2e8f0' stroke='#334155' stroke-width='2'/><rect x='20' y='20' width='560' height='180' fill='none' stroke='#334155' stroke-width='2'/><line x1='20' y1='56' x2='580' y2='56' stroke='#334155' stroke-width='1'/><line x1='20' y1='104' x2='580' y2='104' stroke='#334155' stroke-width='1'/><line x1='20' y1='152' x2='580' y2='152' stroke='#334155' stroke-width='1'/><line x1='190' y1='20' x2='190' y2='200' stroke='#334155' stroke-width='1'/><line x1='320' y1='20' x2='320' y2='200' stroke='#334155' stroke-width='1'/><line x1='450' y1='20' x2='450' y2='200' stroke='#334155' stroke-width='1'/><text x='105' y='43' fill='#0f172a' text-anchor='middle' font-weight='bold'>Particle</text><text x='255' y='43' fill='#0f172a' text-anchor='middle' font-weight='bold'>Relative mass</text><text x='385' y='43' fill='#0f172a' text-anchor='middle' font-weight='bold'>Relative charge</text><text x='515' y='43' fill='#0f172a' text-anchor='middle' font-weight='bold'>Where it is</text><circle cx='50' cy='80' r='13' fill='#dc2626' stroke='#334155' stroke-width='1'/><text x='50' y='84.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>+</text><text x='76' y='85' fill='#0f172a' text-anchor='start'>proton</text><text x='255' y='85' fill='#0f172a' text-anchor='middle' font-size='15' font-weight='bold'>1</text><text x='385' y='85' fill='#0f172a' text-anchor='middle' font-size='15' font-weight='bold'>+1</text><text x='515' y='85' fill='#0f172a' text-anchor='middle' font-size='15'>nucleus</text><circle cx='50' cy='128' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='76' y='133' fill='#0f172a' text-anchor='start'>neutron</text><text x='255' y='133' fill='#0f172a' text-anchor='middle' font-size='15' font-weight='bold'>1</text><text x='385' y='133' fill='#0f172a' text-anchor='middle' font-size='15' font-weight='bold'>0</text><text x='515' y='133' fill='#0f172a' text-anchor='middle' font-size='15'>nucleus</text><circle cx='50' cy='176' r='7' fill='#2563eb' stroke='#334155' stroke-width='1'/><text x='50' y='178.7' fill='#ffffff' text-anchor='middle' font-size='7.7' font-weight='bold'>−</text><text x='76' y='181' fill='#0f172a' text-anchor='start'>electron</text><text x='255' y='181' fill='#0f172a' text-anchor='middle' font-size='15' font-weight='bold'>1/1837</text><text x='385' y='181' fill='#0f172a' text-anchor='middle' font-size='15' font-weight='bold'>−1</text><text x='515' y='181' fill='#0f172a' text-anchor='middle' font-size='15'>shells</text></svg>",
+      "caption": "The six values to learn. Particle sizes are not to scale.",
+      "alt": "Table. Proton: relative mass 1, relative charge plus 1, in the nucleus. Neutron: relative mass 1, charge 0, in the nucleus. Electron: relative mass 1/1837, charge minus 1, in the shells."
+    },
+    {
+      "type": "explanation",
+      "heading": "Making sense of the numbers",
+      "body": "- A **proton** and a **neutron** have almost the same mass, so both are given the value 1.\n- An **electron** is far lighter. About 1837 electrons would have the same mass as one proton. You may also see the rounded value 1/2000, or the word **negligible**, meaning small enough to ignore.\n- The charges on a proton and an electron are **equal in size but opposite in sign**, so one of each cancels to zero.\n\n**Memory hook:** **p**roton is **p**ositive, **neutr**on is **neutr**al."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Relative mass",
+          "meaning": "The mass of a particle compared with the mass of a proton, which is taken as 1."
+        },
+        {
+          "term": "Relative charge",
+          "meaning": "The charge of a particle compared with the charge on a proton, which is taken as +1."
+        },
+        {
+          "term": "Negligible",
+          "meaning": "So small that it can be ignored."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "A helium atom contains 2 protons, 2 neutrons and 2 electrons. Use relative values to work out (a) its overall charge and (b) its approximate relative mass.",
+      "steps": [
+        "Add the charges: protons $2 \\times (+1) = +2$, neutrons $2 \\times 0 = 0$, electrons $2 \\times (-1) = -2$.",
+        "Overall charge $= +2 + 0 - 2 = 0$, so the atom is neutral.",
+        "Add the masses: protons $2 \\times 1 = 2$ and neutrons $2 \\times 1 = 2$. The mass of the two electrons is negligible.",
+        "Approximate relative mass $= 2 + 2 = 4$."
+      ],
+      "answer": "(a) 0 (b) 4"
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Writing the charge of a proton as \"1\" or \"positive\" when the relative charge is asked for. Give the sign and the number: **+1**.",
+        "Leaving the neutron's charge blank. Write **0**.",
+        "Saying an electron has no mass. Its mass is very small, but it is not zero."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "**State** means give the value with no explanation. This is often a table to complete, so learn all six values and check every charge has its sign."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "A particle has relative mass 1 and relative charge 0. What is it?",
+      "options": [
+        "A proton",
+        "A neutron",
+        "An electron",
+        "A nucleus"
+      ],
+      "answer": "B",
+      "explanation": "A neutron has the same relative mass as a proton, 1, but it has no charge."
+    },
+    {
+      "prompt": "Which row gives the relative charge and relative mass of an electron?",
+      "options": [
+        "Charge −1, mass 1",
+        "Charge +1, mass 1/1837",
+        "Charge −1, mass 1/1837",
+        "Charge 0, mass 1/1837"
+      ],
+      "answer": "C",
+      "explanation": "An electron has a charge of −1 and a mass that is tiny compared with a proton, about 1/1837."
+    },
+    {
+      "prompt": "Particle X contains 3 protons, 4 neutrons and 2 electrons. What is its overall relative charge?",
+      "options": [
+        "+1",
+        "−1",
+        "+3",
+        "+5"
+      ],
+      "answer": "A",
+      "explanation": "The protons give +3 and the electrons give −2. Neutrons add 0, so the total is +3 − 2 = +1."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0620 syllabus 2026-2028, 2.2.2",
+    "Earl, Cambridge IGCSE Chemistry, ch.3, pp.44-47, Table 3.1"
+  ]
+}

@@ -23,7 +23,7 @@ import { todayIso } from "@/lib/data/dates";
 import { getEnrollments } from "@/lib/data/enrollments";
 import { getObjectiveRatios } from "@/lib/data/events";
 import { describeObjectives } from "@/lib/data/objectives";
-import { listQuestions, saveQuestion, saveQuestions } from "@/lib/data/question-bank";
+import { listQuestions, questionsById, saveQuestions } from "@/lib/data/question-bank";
 import { getSetupState } from "@/lib/data/session";
 import { getStandings } from "@/lib/data/standing";
 import { questionsFromCsv } from "@/lib/assessment/csv";
@@ -150,8 +150,7 @@ export async function saveAssessmentAction(input: unknown): Promise<Result<{ tot
   if (!checked.ok) return checked;
 
   // Marks come from the bank, never from the form, and every question must be on this subject.
-  const bank = await listQuestions(guard.session.householdId);
-  const byId = new Map(bank.map((question) => [question.id, question]));
+  const byId = await questionsById(guard.session.householdId, parsed.data.questionIds);
   const items: Array<{ questionId: string; marks: number }> = [];
   const subject = (await getEnrollments(learnerId, detail.termId)).find((row) => row.routeId === checked.fields.routeId);
   for (const questionId of parsed.data.questionIds) {
@@ -254,9 +253,10 @@ export async function addPastPaperQuestionsAction(input: unknown): Promise<Resul
       guard.session.householdId,
     );
     if (!built.ok) return built;
-    const saved = await saveQuestion({ ...built.row, created_by: guard.session.profileId });
+    // The same question of the same paper, listed before, is used again and not stored twice.
+    const saved = await saveQuestions([{ ...built.row, created_by: guard.session.profileId }]);
     if (!saved.ok) return { ok: false, error: `Question ${row.number}: ${saved.error}` };
-    questionIds.push(saved.id);
+    questionIds.push(saved.ids[0]!);
   }
 
   return { ok: true, questionIds, message: `Created ${questionIds.length} paper ${questionIds.length === 1 ? "question" : "questions"}. Save to put them on the paper.` };
@@ -384,7 +384,7 @@ export async function setUpPaperAction(
   if (date < todayIso(new Date(), state.status === "configured" ? state.timezone : null)) {
     return { ok: false, error: "That date has passed. Choose today or later." };
   }
-  const bank = new Map((await listQuestions(householdId)).map((question) => [question.id, question]));
+  const bank = await questionsById(householdId, questionIds);
   const items: Array<{ questionId: string; marks: number }> = [];
   for (const questionId of new Set(questionIds)) {
     const question = bank.get(questionId);
@@ -416,7 +416,9 @@ export async function setUpPaperAction(
   };
   const saved = await saveQuestions(rows.map((row) => ({ ...row, created_by: profileId })));
   if (!saved.ok) return undo(`The questions were not saved: ${saved.error}`);
-  const placed = await setAssessmentItems(created.id, [...items, ...rows.map((row, index) => ({ questionId: saved.ids[index]!, marks: row.max_marks }))]);
+  // A pasted question the bank already had comes back with its own id, so it may be on the paper already.
+  const onPaper = new Map([...items, ...rows.map((row, index) => ({ questionId: saved.ids[index]!, marks: row.max_marks }))].map((item) => [item.questionId, item]));
+  const placed = await setAssessmentItems(created.id, [...onPaper.values()]);
   if (!placed.ok) return undo(`${rows.length ? "The new questions are in the bank, but the" : "The"} paper was not filled: ${placed.error}`);
 
   const detail = await getAssessmentDetail(created.id);

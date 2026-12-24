@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { safeTimeZone } from "@/lib/utils/timezone";
-import { ArrowRight, CalendarClock, Clapperboard } from "lucide-react";
+import { ArrowRight, CalendarClock, Clapperboard, NotebookPen } from "lucide-react";
 
 import { NeedsSignIn } from "@/components/auth/NeedsSignIn";
 import { DayStrip } from "@/components/student/DayStrip";
@@ -13,8 +13,11 @@ import { dueLabel, dueWork } from "@/lib/assessment/due";
 import { listAssessments } from "@/lib/data/assessment-builder";
 import { getCommandMeanings } from "@/lib/data/course";
 import { relativeDays, todayIso } from "@/lib/data/dates";
+import { countReady } from "@/lib/data/mistakes";
 import { generateDayPlan } from "@/lib/data/plan";
+import { getCheckpoints, type Checkpoint } from "@/lib/data/questions";
 import { getSetupState } from "@/lib/data/session";
+import { questionsOfTheDay } from "@/lib/learning/rotate";
 import { getDayPlanItems, type DayPlanItem } from "@/lib/data/timetable";
 import { getLatestTrivia } from "@/lib/data/trivia";
 import { getLearnerWorkspace, type Workspace } from "@/lib/data/workspace";
@@ -43,7 +46,7 @@ function modeFor(item: DayPlanItem, workspace: Workspace): LessonMode {
 }
 
 /** A lesson plan for every period that teaches an objective, built from the syllabus. */
-async function plansFor(items: DayPlanItem[], workspace: Workspace): Promise<Record<string, LessonPlan>> {
+async function plansFor(items: DayPlanItem[], workspace: Workspace, checkpoints: Checkpoint[]): Promise<Record<string, LessonPlan>> {
   const academic = items.filter((item) => item.objectiveCode && item.itemType !== "break");
   if (academic.length === 0) return {};
   const meanings = await getCommandMeanings(workspace.subjects.map((subject) => subject.versionId));
@@ -75,7 +78,7 @@ async function plansFor(items: DayPlanItem[], workspace: Workspace): Promise<Rec
             href: resource.url ?? `https://www.youtube.com/watch?v=${resource.youtubeVideoId}&t=${resource.startSeconds}s`,
           }
         : null,
-      checks: workspace.checkpoints.filter((checkpoint) => checkpoint.objectiveCode === item.objectiveCode).length,
+      checks: checkpoints.filter((checkpoint) => checkpoint.objectiveCode === item.objectiveCode).length,
       previousLesson: position > 0 ? (lessons[position - 1]?.text ?? null) : null,
     });
   }
@@ -137,7 +140,14 @@ export default async function TodayPage() {
     getLatestTrivia(3).catch(() => []),
     state.activeTermId ? listAssessments([state.activeTermId]) : Promise.resolve([]),
   ]);
-  const plans = await plansFor(periods, workspace);
+  // Only today's lessons and the study queue need their questions, not the whole bank.
+  const wanted = new Set([...periods.map((period) => period.objectiveCode), ...workspace.planned.map((task) => task.objectiveCode)]);
+  const codeById = new Map(
+    workspace.subjects.flatMap((subject) => subject.objectives.filter((objective) => wanted.has(objective.code)).map((objective) => [objective.id, objective.code] as const)),
+  );
+  const checkpoints = await getCheckpoints([...codeById.keys()], codeById);
+  const ready = countReady(workspace.mistakes);
+  const plans = await plansFor(periods, workspace, checkpoints);
 
   const next = workspace.assessments.find((assessment) => assessment.upcoming && assessment.kind !== "homework");
   const due = dueWork(set.filter((assessment) => !assessment.studentId || assessment.studentId === state.learnerId), today);
@@ -193,6 +203,24 @@ export default async function TodayPage() {
         </Panel>
       )}
 
+      {ready > 0 && (
+        <Link
+          href="/review?tab=notebook"
+          className="pressable mb-5 flex flex-wrap items-center justify-between gap-2 rounded-panel border border-subtle bg-card p-3.5"
+        >
+          <span className="flex min-w-0 items-start gap-2.5">
+            <NotebookPen aria-hidden="true" className="mt-0.5 size-4 shrink-0 text-accent-text" strokeWidth={2} />
+            <span>
+              <span className="block text-[0.875rem] font-medium text-primary">
+                {ready} {ready === 1 ? "mistake" : "mistakes"} ready to beat
+              </span>
+              <span className="block text-caption text-muted">New questions on ideas you slipped on. About a minute each.</span>
+            </span>
+          </span>
+          <ArrowRight aria-hidden="true" className="size-4 text-muted" strokeWidth={2} />
+        </Link>
+      )}
+
       <DayStrip items={periods} />
 
       {periods.length > 0 ? (
@@ -219,7 +247,7 @@ export default async function TodayPage() {
           description="Quick checks on what needs attention most. Optional once your lessons are done."
           className="mb-5"
         >
-          <StudyBlock tasks={workspace.planned} checkpoints={workspace.checkpoints} resources={workspace.resources} />
+          <StudyBlock tasks={workspace.planned} checkpoints={[...questionsOfTheDay(checkpoints, today).values()]} resources={workspace.resources} />
         </Panel>
       )}
 

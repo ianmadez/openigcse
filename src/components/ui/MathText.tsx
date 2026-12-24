@@ -4,7 +4,7 @@ import ReactMarkdown from "react-markdown";
 import rehypeKatex from "rehype-katex";
 import remarkMath from "remark-math";
 
-import { escapeBlocks, normaliseMath } from "@/lib/utils/math";
+import { escapeBlocks, keepLines, normaliseMath } from "@/lib/utils/math";
 
 /** Unwrapped inside a line. A deny list, because the drawn maths brings many tags of its own (roots are SVG). */
 const BLOCKS = ["a", "img", "ul", "ol", "li", "h1", "h2", "h3", "h4", "h5", "h6", "pre", "blockquote", "hr"];
@@ -25,7 +25,7 @@ export function MathText({ children, className }: { children: string | null | un
         unwrapDisallowed
         components={{ p: ({ children: line }) => <span className="math-line">{line}</span> }}
       >
-        {escapeBlocks(normaliseMath(children))}
+        {keepLines(escapeBlocks(normaliseMath(children)))}
       </ReactMarkdown>
     </span>
   );

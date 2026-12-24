@@ -1,0 +1,110 @@
+{
+  "objective_code": "BI-0610-1.3.1",
+  "summary": "Animals are multicellular with no cell walls or chloroplasts and feed on other organisms; plants are multicellular with cellulose cell walls and make food by photosynthesis.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Two of the kingdoms",
+      "body": "A **kingdom** is one of the largest groups used in classification. To place an organism in the animal or plant kingdom, biologists look at its **cells** and at **how it gets its food**."
+    },
+    {
+      "type": "explanation",
+      "heading": "The animal kingdom",
+      "body": "- **Multicellular:** made of many cells.\n- Cells have a **nucleus** but **no cell wall** and **no chloroplasts**.\n- They cannot make their own food. They **feed on** substances made by other organisms."
+    },
+    {
+      "type": "explanation",
+      "heading": "The plant kingdom",
+      "body": "- **Multicellular:** made of many cells.\n- Cells have a **nucleus** and a **cell wall made of cellulose**.\n- Some cells, such as those in leaves, contain **chloroplasts**.\n- They **make their own food by photosynthesis**."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 630 252' font-family='Arial, sans-serif' font-size='13'><rect width='630' height='252' fill='#ffffff'/><text x='160' y='24' font-size='14' fill='#0f172a' text-anchor='middle' font-weight='bold'>Animal cell</text><text x='470' y='24' font-size='14' fill='#0f172a' text-anchor='middle' font-weight='bold'>Plant cell</text><ellipse cx='150' cy='130' rx='95' ry='72' fill='#fff7ed' stroke='#b45309' stroke-width='2.5'/><circle cx='140' cy='125' r='22' fill='#c7d2fe' stroke='#4f46e5' stroke-width='1.5'/><text x='150' y='222' font-size='12' fill='#0f172a' text-anchor='middle'>nucleus, but no cell wall</text><text x='150' y='238' font-size='12' fill='#0f172a' text-anchor='middle'>and no chloroplasts</text><rect x='365' y='50' width='150' height='160' rx='6' fill='#ffffff' stroke='#059669' stroke-width='7'/><rect x='371' y='56' width='138' height='148' rx='5' fill='#f7fee7' stroke='#b45309' stroke-width='1.5'/><rect x='392' y='78' width='92' height='74' rx='14' fill='#e0f2fe' stroke='#0284c7' stroke-width='1.2'/><circle cx='405' cy='180' r='16' fill='#c7d2fe' stroke='#4f46e5' stroke-width='1.5'/><ellipse cx='440' cy='176' rx='12' ry='6' fill='#22c55e' stroke='#15803d'/><ellipse cx='474' cy='184' rx='12' ry='6' fill='#22c55e' stroke='#15803d'/><ellipse cx='440' cy='66' rx='12' ry='6' fill='#22c55e' stroke='#15803d'/><ellipse cx='400' cy='67' rx='12' ry='6' fill='#22c55e' stroke='#15803d'/><line x1='162' y1='125' x2='268' y2='105' stroke='#334155' stroke-width='1.5'/><text x='272' y='109' font-size='12' fill='#0f172a' text-anchor='start'>nucleus</text><line x1='389' y1='180' x2='318' y2='113' stroke='#334155' stroke-width='1.5'/><line x1='518' y1='90' x2='545' y2='90' stroke='#334155' stroke-width='1.5'/><text x='549' y='87' font-size='12' fill='#0f172a' text-anchor='start'>cell wall</text><text x='549' y='102' font-size='12' fill='#0f172a' text-anchor='start'>(cellulose)</text><line x1='486' y1='184' x2='545' y2='160' stroke='#334155' stroke-width='1.5'/><text x='549' y='164' font-size='12' fill='#0f172a' text-anchor='start'>chloroplast</text><text x='440' y='234' font-size='12' fill='#0f172a' text-anchor='middle'>nucleus, cellulose cell wall, chloroplasts</text></svg>",
+      "caption": "Compare the boundaries and the contents: only the plant cell has a cellulose cell wall and chloroplasts.",
+      "alt": "Two labelled cells. The animal cell is rounded with a nucleus and no cell wall or chloroplasts. The plant cell is rectangular with a thick cellulose cell wall, a nucleus and green chloroplasts."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Multicellular",
+          "meaning": "Made of many cells."
+        },
+        {
+          "term": "Cellulose",
+          "meaning": "The substance that plant cell walls are made of."
+        },
+        {
+          "term": "Chloroplast",
+          "meaning": "The part of a plant cell where photosynthesis takes place."
+        },
+        {
+          "term": "Photosynthesis",
+          "meaning": "The process by which plants make carbohydrates from raw materials using energy from light."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "A coral looks like a small branching plant and stays fixed to a rock. Its cells have no cell walls, and it catches tiny organisms to eat. State the kingdom it belongs to, giving two reasons.",
+      "steps": [
+        "Ignore the plant-like shape and the fact that it stays still. Neither is a main feature of a kingdom.",
+        "Look at the cells: no cell walls, which rules out a plant.",
+        "Look at the feeding: it eats other organisms instead of making its own food."
+      ],
+      "answer": "The animal kingdom, because its cells have no cell walls and it feeds on other organisms."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Using movement as the main feature. Some animals, such as corals, stay fixed in one place.",
+        "Saying that every plant cell has chloroplasts. Root cells grow in the dark soil and do not have them.",
+        "Saying that animal cells have no boundary. They have a cell membrane; what they lack is a cell **wall**.",
+        "Writing only \"plants have cell walls\". Say **cellulose** cell walls, because other kingdoms have cell walls too."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "**State** means give the feature briefly, with no explanation. Give features that decide the kingdom: \"cells have cellulose cell walls\" earns credit, while \"it is green\" or \"it grows\" does not separate the kingdoms."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Which feature do plants have that animals do not?",
+      "options": [
+        "Many cells in the body",
+        "A nucleus in each cell",
+        "Cell walls made of cellulose",
+        "A membrane around the cell"
+      ],
+      "answer": "C",
+      "explanation": "Both groups are multicellular, with nuclei and cell membranes. Only plants have cellulose cell walls."
+    },
+    {
+      "prompt": "Which set of features places an organism in the animal kingdom?",
+      "options": [
+        "Multicellular, no cell walls, feeds on other organisms",
+        "Multicellular, cellulose cell walls, feeds on other organisms",
+        "Multicellular, no cell walls, makes food by photosynthesis",
+        "Multicellular, cellulose cell walls, makes food by photosynthesis"
+      ],
+      "answer": "A",
+      "explanation": "Animals have many cells, no cell walls, and must feed on substances made by other organisms."
+    },
+    {
+      "prompt": "How do plants obtain their food?",
+      "options": [
+        "By absorbing sugars from the soil",
+        "By making it using energy from light",
+        "By digesting small animals and fungi",
+        "By taking it in through the leaf surface"
+      ],
+      "answer": "B",
+      "explanation": "Plants make their own food by photosynthesis, using energy from light."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0610 syllabus 2026-2028, 1.3.1",
+    "Mackean, Cambridge IGCSE Biology, ch.1 (Features of organisms), pp.17-20"
+  ]
+}

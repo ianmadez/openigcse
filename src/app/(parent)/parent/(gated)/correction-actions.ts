@@ -4,20 +4,34 @@ import { revalidatePath } from "next/cache";
 import { z } from "zod";
 
 import { requireGuardianSession } from "@/lib/auth/guardian-session";
-import { approveCorrection } from "@/lib/data/mistakes";
+import { reviewCorrection } from "@/lib/data/mistakes";
 
-/** Accepts a learner's written correction, which resolves the mistake (Step 4.3). */
-export async function approveCorrectionAction(id: string): Promise<{ ok: true; message: string } | { ok: false; error: string }> {
+const decision = z.object({
+  id: z.string().uuid("That is not a mistake id."),
+  accept: z.boolean(),
+  note: z.string().trim().max(1000).optional(),
+});
+
+/** Accepts a learner's rewritten answer, or sends it back with what is still missing. */
+export async function reviewCorrectionAction(
+  input: { id: string; accept: boolean; note?: string },
+): Promise<{ ok: true; message: string } | { ok: false; error: string }> {
   const guard = await requireGuardianSession();
   if (!guard.ok) return guard;
 
-  const parsed = z.string().uuid().safeParse(id);
-  if (!parsed.success) return { ok: false, error: "That is not a mistake id." };
+  const parsed = decision.safeParse(input);
+  if (!parsed.success) return { ok: false, error: parsed.error.issues[0]?.message ?? "Check the note." };
 
-  const saved = await approveCorrection(parsed.data);
+  const saved = await reviewCorrection(parsed.data.id, parsed.data.accept, parsed.data.note);
   if (!saved.ok) return saved;
 
-  revalidatePath("/parent");
   revalidatePath("/review");
-  return { ok: true, message: "Approved. The mistake is resolved." };
+  return {
+    ok: true,
+    message: !parsed.data.accept
+      ? "Sent back with your note."
+      : saved.resolved
+        ? "Accepted. That mistake is fixed."
+        : "Accepted. New questions on the same idea follow, starting in two days.",
+  };
 }

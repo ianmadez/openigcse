@@ -1,0 +1,121 @@
+{
+  "objective_code": "CS-0478-1.2.3",
+  "summary": "An image is stored as a grid of pixels, each with a binary colour code; higher resolution and colour depth improve quality but increase file size.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Why and how an image becomes binary",
+      "body": "A computer can store only 1s and 0s, so a picture has to be broken into pieces that can be numbered. The image is split into a grid of tiny squares called **pixels**. Each pixel has one colour, and each colour has its own **binary code**. The computer stores the codes one after another, row by row."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 286\" font-family=\"Arial, sans-serif\"><rect width=\"640\" height=\"286\" fill=\"#ffffff\"/><text x=\"150\" y=\"30\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">The image: 8 by 6 pixels</text><text x=\"470\" y=\"30\" font-size=\"16\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">The binary stored</text><rect x=\"30\" y=\"48\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#ffffff\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"60\" y=\"48\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"90\" y=\"48\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"120\" y=\"48\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#ffffff\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"150\" y=\"48\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#ffffff\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"180\" y=\"48\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"210\" y=\"48\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"240\" y=\"48\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#ffffff\" stroke=\"#6b7280\" stroke-width=\"1\"/><line x1=\"290\" y1=\"63\" x2=\"355\" y2=\"63\" stroke=\"#4b5563\" stroke-width=\"2\"/><polygon points=\"354,57 354,69 362,63\" fill=\"#4b5563\"/><text x=\"470\" y=\"69\" font-size=\"18\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">0 1 1 0 0 1 1 0</text><rect x=\"30\" y=\"78\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"60\" y=\"78\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"90\" y=\"78\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"120\" y=\"78\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"150\" y=\"78\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"180\" y=\"78\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"210\" y=\"78\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"240\" y=\"78\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><line x1=\"290\" y1=\"93\" x2=\"355\" y2=\"93\" stroke=\"#4b5563\" stroke-width=\"2\"/><polygon points=\"354,87 354,99 362,93\" fill=\"#4b5563\"/><text x=\"470\" y=\"99\" font-size=\"18\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">1 1 1 1 1 1 1 1</text><rect x=\"30\" y=\"108\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"60\" y=\"108\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"90\" y=\"108\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"120\" y=\"108\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"150\" y=\"108\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"180\" y=\"108\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"210\" y=\"108\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"240\" y=\"108\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><line x1=\"290\" y1=\"123\" x2=\"355\" y2=\"123\" stroke=\"#4b5563\" stroke-width=\"2\"/><polygon points=\"354,117 354,129 362,123\" fill=\"#4b5563\"/><text x=\"470\" y=\"129\" font-size=\"18\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">1 1 1 1 1 1 1 1</text><rect x=\"30\" y=\"138\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#ffffff\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"60\" y=\"138\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"90\" y=\"138\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"120\" y=\"138\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"150\" y=\"138\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"180\" y=\"138\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"210\" y=\"138\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"240\" y=\"138\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#ffffff\" stroke=\"#6b7280\" stroke-width=\"1\"/><line x1=\"290\" y1=\"153\" x2=\"355\" y2=\"153\" stroke=\"#4b5563\" stroke-width=\"2\"/><polygon points=\"354,147 354,159 362,153\" fill=\"#4b5563\"/><text x=\"470\" y=\"159\" font-size=\"18\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">0 1 1 1 1 1 1 0</text><rect x=\"30\" y=\"168\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#ffffff\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"60\" y=\"168\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#ffffff\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"90\" y=\"168\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"120\" y=\"168\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"150\" y=\"168\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"180\" y=\"168\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"210\" y=\"168\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#ffffff\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"240\" y=\"168\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#ffffff\" stroke=\"#6b7280\" stroke-width=\"1\"/><line x1=\"290\" y1=\"183\" x2=\"355\" y2=\"183\" stroke=\"#4b5563\" stroke-width=\"2\"/><polygon points=\"354,177 354,189 362,183\" fill=\"#4b5563\"/><text x=\"470\" y=\"189\" font-size=\"18\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">0 0 1 1 1 1 0 0</text><rect x=\"30\" y=\"198\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#ffffff\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"60\" y=\"198\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#ffffff\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"90\" y=\"198\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#ffffff\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"120\" y=\"198\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"150\" y=\"198\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"180\" y=\"198\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#ffffff\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"210\" y=\"198\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#ffffff\" stroke=\"#6b7280\" stroke-width=\"1\"/><rect x=\"240\" y=\"198\" width=\"30\" height=\"30\" rx=\"0\" fill=\"#ffffff\" stroke=\"#6b7280\" stroke-width=\"1\"/><line x1=\"290\" y1=\"213\" x2=\"355\" y2=\"213\" stroke=\"#4b5563\" stroke-width=\"2\"/><polygon points=\"354,207 354,219 362,213\" fill=\"#4b5563\"/><text x=\"470\" y=\"219\" font-size=\"18\" fill=\"#1f2937\" text-anchor=\"middle\" font-weight=\"bold\">0 0 0 1 1 0 0 0</text><rect x=\"100\" y=\"248\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#b91c1c\" stroke=\"#6b7280\" stroke-width=\"1\"/><text x=\"130\" y=\"265\" font-size=\"15\" fill=\"#1f2937\" text-anchor=\"start\">= 1 (red)</text><rect x=\"250\" y=\"248\" width=\"22\" height=\"22\" rx=\"0\" fill=\"#ffffff\" stroke=\"#6b7280\" stroke-width=\"1\"/><text x=\"280\" y=\"265\" font-size=\"15\" fill=\"#1f2937\" text-anchor=\"start\">= 0 (white)</text><text x=\"400\" y=\"265\" font-size=\"15\" fill=\"#1f2937\" text-anchor=\"start\" font-weight=\"bold\">Colour depth: 1 bit</text></svg>",
+      "caption": "With 1 bit per pixel there are only two codes, so only two colours are possible.",
+      "alt": "A red heart drawn on a grid 8 pixels wide and 6 pixels high. Next to each row is its binary code, with 1 for red and 0 for white."
+    },
+    {
+      "type": "explanation",
+      "heading": "Resolution",
+      "body": "The **resolution** is the number of pixels in the image. It is often given as width by height: an image of 800 by 600 has $800 \\times 600 = 480\\,000$ pixels.\n\nWith **more pixels**, the same picture can show finer detail. With too few, curves look like steps and the image appears blocky or **pixelated**."
+    },
+    {
+      "type": "explanation",
+      "heading": "Colour depth",
+      "body": "The **colour depth** is the number of bits used to represent each colour. With $n$ bits there are $2^n$ different codes, so:\n\n- 1 bit gives $2^1 = 2$ colours\n- 2 bits give $2^2 = 4$ colours\n- 8 bits give $2^8 = 256$ colours\n- 24 bits give $2^{24} = 16\\,777\\,216$ colours\n\nA greater colour depth allows more shades, so a sunset can blend smoothly instead of showing bands."
+    },
+    {
+      "type": "explanation",
+      "heading": "The trade-off",
+      "body": "The **quality** of the image and its **file size** both increase as the resolution and the colour depth increase. Higher resolution means more pixels to store. Greater colour depth means more bits for every pixel."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Pixel",
+          "meaning": "The smallest element of an image: one square of a single colour."
+        },
+        {
+          "term": "Resolution",
+          "meaning": "The number of pixels in the image."
+        },
+        {
+          "term": "Colour depth",
+          "meaning": "The number of bits used to represent each colour."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "A game icon uses 20 different colours. What is the smallest colour depth it can have?",
+      "steps": [
+        "Each colour needs its own code, so we need $2^n$ to be at least 20.",
+        "Try 4 bits: $2^4 = 16$. That is four colours short.",
+        "Try 5 bits: $2^5 = 32$. That is enough, with 12 codes unused.",
+        "You cannot use part of a bit, so choose the first whole number that works."
+      ],
+      "answer": "5 bits"
+    },
+    {
+      "type": "worked_example",
+      "question": "A photograph is saved again with a higher colour depth. Its resolution stays the same. Explain the effect on the image and on the file.",
+      "steps": [
+        "More bits per pixel means more possible colour codes.",
+        "The image can therefore show more shades, so its colours are closer to the real scene.",
+        "The number of pixels has not changed, but each one now takes more bits, so the file grows."
+      ],
+      "answer": "The quality improves because more colours can be represented. The file size increases because more bits are stored for each pixel."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Working out colours as 2 × bits. It is 2 to the power of the number of bits: 3 bits give 8 colours, not 6.",
+        "Saying colour depth is 'how many colours there are'. It is the number of **bits** used to represent each colour.",
+        "Claiming that a higher resolution adds colours. It adds pixels, which allow more detail.",
+        "Describing quality only and leaving out the increase in file size."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "Keep cause and effect together: 'A higher resolution means more pixels, **so** there is more detail and the file is larger.' If the question changes only the colour depth, do not write about detail or numbers of pixels."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "An image has a colour depth of 3 bits. How many different colours can it use?",
+      "options": [
+        "3",
+        "6",
+        "9",
+        "8"
+      ],
+      "answer": "D",
+      "explanation": "The number of colours is $2^3 = 8$. Multiplying 2 by 3 is the common mistake."
+    },
+    {
+      "prompt": "A map needs exactly 100 different colours. What is the smallest colour depth that will work?",
+      "options": [
+        "6 bits",
+        "7 bits",
+        "8 bits",
+        "50 bits"
+      ],
+      "answer": "B",
+      "explanation": "$2^6 = 64$ is too few and $2^7 = 128$ is enough. 8 bits would work, but it is not the smallest."
+    },
+    {
+      "prompt": "A photo's resolution is reduced, but its colour depth is unchanged. What is the result?",
+      "options": [
+        "Less detail and a smaller file",
+        "Fewer colours and a smaller file",
+        "Less detail and a larger file",
+        "Fewer colours and a larger file"
+      ],
+      "answer": "A",
+      "explanation": "Fewer pixels show less detail and take less storage. The available colours depend on colour depth, which has not changed."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0478 syllabus, 1.2.3"
+  ]
+}

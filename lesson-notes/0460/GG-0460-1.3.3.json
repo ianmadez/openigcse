@@ -1,0 +1,129 @@
+{
+  "objective_code": "GG-0460-1.3.3",
+  "summary": "River floods harm people, the economy and the environment in the short and long term, but they can also bring benefits such as fertile silt.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Sorting out the damage",
+      "body": "An **impact** is an effect that a flood has. Geographers sort impacts in two ways:\n\n- **By type**: on people (**social**), on money and jobs (**economic**), and on the natural world (**environmental**).\n- **By time**: **short-term** impacts happen during the flood or soon after. **Long-term** impacts last for months or years.\n\nOne impact often leads to another. A flood destroys crops, so farmers lose their income, so they cannot afford seeds for next year."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 322\" font-family=\"Arial\" font-size=\"13\" fill=\"#222\"><defs><marker id=\"a\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#333\"/></marker><marker id=\"r\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#a51d2d\"/></marker></defs><rect width=\"620\" height=\"322\" fill=\"#ffffff\"/><rect x=\"220\" y=\"10\" width=\"180\" height=\"34\" fill=\"#fbe3e6\" stroke=\"#a51d2d\" rx=\"8\"/><text x=\"310\" y=\"32\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">A RIVER FLOODS</text><line x1=\"310\" y1=\"44\" x2=\"110\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><rect x=\"20\" y=\"70\" width=\"180\" height=\"118\" fill=\"#dcebfa\" stroke=\"#1a5fb4\" rx=\"8\"/><text x=\"110\" y=\"90\" text-anchor=\"middle\" fill=\"#1a5fb4\" font-weight=\"bold\">PEOPLE</text><text x=\"110\" y=\"108\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">Short term</text><text x=\"110\" y=\"130\" text-anchor=\"middle\" fill=\"#222\">Deaths and injuries</text><text x=\"110\" y=\"150\" text-anchor=\"middle\" fill=\"#222\">Homes destroyed</text><text x=\"110\" y=\"170\" text-anchor=\"middle\" fill=\"#222\">No clean water</text><line x1=\"110\" y1=\"190\" x2=\"110\" y2=\"212\" stroke=\"#333\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><rect x=\"20\" y=\"214\" width=\"180\" height=\"96\" fill=\"#dcebfa\" stroke=\"#1a5fb4\" rx=\"8\"/><text x=\"110\" y=\"234\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">Long term</text><text x=\"110\" y=\"256\" text-anchor=\"middle\" fill=\"#222\">Disease spreads</text><text x=\"110\" y=\"276\" text-anchor=\"middle\" fill=\"#222\">Families stay homeless</text><text x=\"110\" y=\"296\" text-anchor=\"middle\" fill=\"#222\">Schooling is lost</text><line x1=\"310\" y1=\"44\" x2=\"310\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><rect x=\"220\" y=\"70\" width=\"180\" height=\"118\" fill=\"#fdebd3\" stroke=\"#b35900\" rx=\"8\"/><text x=\"310\" y=\"90\" text-anchor=\"middle\" fill=\"#b35900\" font-weight=\"bold\">ECONOMY</text><text x=\"310\" y=\"108\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">Short term</text><text x=\"310\" y=\"130\" text-anchor=\"middle\" fill=\"#222\">Crops and animals lost</text><text x=\"310\" y=\"150\" text-anchor=\"middle\" fill=\"#222\">Roads and bridges cut</text><text x=\"310\" y=\"170\" text-anchor=\"middle\" fill=\"#222\">Factories close</text><line x1=\"310\" y1=\"190\" x2=\"310\" y2=\"212\" stroke=\"#333\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><rect x=\"220\" y=\"214\" width=\"180\" height=\"96\" fill=\"#fdebd3\" stroke=\"#b35900\" rx=\"8\"/><text x=\"310\" y=\"234\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">Long term</text><text x=\"310\" y=\"256\" text-anchor=\"middle\" fill=\"#222\">Food prices rise</text><text x=\"310\" y=\"276\" text-anchor=\"middle\" fill=\"#222\">Jobs and income lost</text><text x=\"310\" y=\"296\" text-anchor=\"middle\" fill=\"#222\">High repair costs</text><line x1=\"310\" y1=\"44\" x2=\"510\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><rect x=\"420\" y=\"70\" width=\"180\" height=\"118\" fill=\"#e6f2df\" stroke=\"#4b7f2f\" rx=\"8\"/><text x=\"510\" y=\"90\" text-anchor=\"middle\" fill=\"#4b7f2f\" font-weight=\"bold\">ENVIRONMENT</text><text x=\"510\" y=\"108\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">Short term</text><text x=\"510\" y=\"130\" text-anchor=\"middle\" fill=\"#222\">Sewage enters rivers</text><text x=\"510\" y=\"150\" text-anchor=\"middle\" fill=\"#222\">Soil is washed away</text><text x=\"510\" y=\"170\" text-anchor=\"middle\" fill=\"#222\">Habitats damaged</text><line x1=\"510\" y1=\"190\" x2=\"510\" y2=\"212\" stroke=\"#333\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><rect x=\"420\" y=\"214\" width=\"180\" height=\"96\" fill=\"#e6f2df\" stroke=\"#4b7f2f\" rx=\"8\"/><text x=\"510\" y=\"234\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">Long term</text><text x=\"510\" y=\"256\" text-anchor=\"middle\" fill=\"#222\">Farmland polluted</text><text x=\"510\" y=\"276\" text-anchor=\"middle\" fill=\"#222\">Silt makes soil fertile</text><text x=\"510\" y=\"296\" text-anchor=\"middle\" fill=\"#222\">Groundwater refilled</text></svg>",
+      "caption": "How the impacts of a flood develop over time.",
+      "alt": "Flow chart. A flood leads to short-term impacts on people, the economy and the environment, such as deaths, lost crops and sewage in rivers. These lead to long-term impacts such as disease, higher food prices and polluted farmland, but also fertile silt."
+    },
+    {
+      "type": "explanation",
+      "heading": "Negative impacts",
+      "body": "**On people**\n- People may drown or be injured, and many lose their homes.\n- Drinking water is polluted by sewage, so diseases such as **cholera** can spread.\n- Schools and hospitals may close.\n\n**On the economy**\n- Crops and livestock are lost, which leads to food shortages and higher prices.\n- Roads, railways, bridges and power lines are damaged, so goods and workers cannot travel.\n- Businesses close, and rebuilding is expensive.\n\n**On the environment**\n- Sewage, oil and chemicals pollute rivers and farmland.\n- Fast water strips soil from fields and damages wildlife habitats."
+    },
+    {
+      "type": "explanation",
+      "heading": "Positive impacts",
+      "body": "- Floodwater leaves **fertile silt** on the floodplain, which helps crops to grow in later years.\n- Water soaks into the ground and **refills groundwater** stores, which supply wells.\n- Some wetlands and fish **depend on** regular floods for water and breeding areas.\n\nWhy it matters: in places such as Bangladesh, farmers rely on normal seasonal floods. It is the unusually severe ones that cause disaster."
+    },
+    {
+      "type": "explanation",
+      "heading": "Example: Pakistan, 2022",
+      "body": "In 2022, very heavy monsoon rain caused severe floods across Pakistan, including along the River Indus. More than **1,700 people died** and about **33 million people** were affected. Homes, roads, bridges and large areas of crops were destroyed. In the months that followed, standing water helped malaria and other diseases to spread."
+    },
+    {
+      "type": "explanation",
+      "heading": "Why some floods do more harm",
+      "body": "The same size of flood can have very different impacts. They are usually worse where:\n\n- many people live on the floodplain\n- homes are built from weak materials\n- there is little warning\n- people and the government have less money for flood defences, rescue and rebuilding."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Impact",
+          "meaning": "An effect that an event has on people, the economy or the environment."
+        },
+        {
+          "term": "Social impact",
+          "meaning": "An effect on people's lives, health, homes or education."
+        },
+        {
+          "term": "Economic impact",
+          "meaning": "An effect on money, jobs, businesses or trade."
+        },
+        {
+          "term": "Environmental impact",
+          "meaning": "An effect on the natural world, such as soil, water and wildlife."
+        },
+        {
+          "term": "Short-term impact",
+          "meaning": "An effect felt during an event or soon after it."
+        },
+        {
+          "term": "Long-term impact",
+          "meaning": "An effect that lasts for months or years after an event."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "Explain how the flooding of farmland can affect people who do not live near the river.",
+      "steps": [
+        "Start with the direct impact: floodwater destroys crops and drowns livestock.",
+        "Link to supply: less food reaches markets in other areas, especially if roads and bridges are also damaged.",
+        "Link to price: when food is scarce, its price rises.",
+        "Link to people: families in distant towns pay more, and poorer families may not be able to buy enough."
+      ],
+      "answer": "The flood destroys crops and livestock, so less food is sent to markets elsewhere. Food becomes scarce and its price rises, so people far from the river pay more and poorer families may go hungry."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Giving **causes** when the question asks for **impacts**. Heavy rain is a cause; lost homes are an impact.",
+        "Writing 'things were damaged'. Name what was damaged and say how this affected people.",
+        "Forgetting that floods can have **positive** impacts, such as fertile silt.",
+        "Using a case study with no detail. Give the place, the year and at least one specific fact."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "Look for limiting words in the question: *on people*, *on the economy*, *short-term*. An impact of the wrong type earns nothing. For developed points, add 'so' and carry on to the next effect."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Which of these is a long-term economic impact of a flood?",
+      "options": [
+        "People are rescued from the roofs of their homes",
+        "Floodwater covers a main road for one afternoon",
+        "Sewage kills fish in the river during the flood",
+        "Businesses have less income for several years"
+      ],
+      "answer": "D",
+      "explanation": "It concerns money and lasts for years. The others are short-term, and the first and third are not economic."
+    },
+    {
+      "prompt": "Why do diseases such as cholera often spread after a flood?",
+      "options": [
+        "Cold floodwater lowers people's body temperature",
+        "Sewage pollutes the water that people drink",
+        "Silt left on fields makes the crops poisonous",
+        "Damp homes allow the cholera to grow on walls"
+      ],
+      "answer": "B",
+      "explanation": "Cholera spreads through water contaminated with sewage, which is common when floods damage pipes and toilets."
+    },
+    {
+      "prompt": "Which of these is a positive impact of river flooding?",
+      "options": [
+        "Fertile silt is left on farmland",
+        "Topsoil is washed off the fields",
+        "Bridges have to be rebuilt",
+        "Food prices rise in the towns"
+      ],
+      "answer": "A",
+      "explanation": "Silt adds nutrients to the soil and helps later crops. The other three are harmful or costly."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0460 syllabus, 1.3.3",
+    "Cambridge IGCSE Geography 2nd Edition, pp. 120-123"
+  ]
+}

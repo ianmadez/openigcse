@@ -1,3 +1,4 @@
+import { getWrittenPractice, type WrittenQuestion } from "@/lib/data/written-practice";
 import { getCheckpoints, type Checkpoint } from "@/lib/data/questions";
 import { getLessonNote, type LessonNoteView } from "@/lib/data/lesson-notes";
 import { getExamQuestions, type ExamQuestion } from "@/lib/data/exam-questions";
@@ -38,6 +39,7 @@ export type LessonPage = {
   checkpoints: Checkpoint[];
   note: LessonNoteView | null;
   examQuestions: ExamQuestion[];
+  written: WrittenQuestion[];
 };
 
 const IMAGE_TTL_SECONDS = 60 * 60;
@@ -86,12 +88,13 @@ export async function getLessonPage(input: {
     const previous = course.lessons[index - 1] ?? null;
     const next = course.lessons[index + 1] ?? null;
 
-    const [meanings, passages, checkpoints, note, examQuestions] = await Promise.all([
+    const [meanings, passages, checkpoints, note, examQuestions, written] = await Promise.all([
       getCommandMeanings([subject.versionId]),
       getPassagesForObjective(lesson.objectiveId),
       getCheckpoints([lesson.objectiveId], new Map([[lesson.objectiveId, lesson.objectiveCode]])),
       getLessonNote(lesson.objectiveId),
       getExamQuestions(lesson.objectiveId),
+      getWrittenPractice(lesson.objectiveId),
     ]);
     const visible = passages.filter((p) => p.status !== "hidden");
     const [read, practice] = await Promise.all([
@@ -131,6 +134,7 @@ export async function getLessonPage(input: {
       checkpoints,
       note,
       examQuestions,
+      written,
     };
   }
   return null;

@@ -160,7 +160,7 @@ export function MarkingDesk({ sheet }: { sheet: MarkingSheet }) {
                       )}
                     </div>
                     <p className="label mt-3">Marking guide</p>
-                    <p className="mt-1 whitespace-pre-line text-caption text-secondary"><MathText>{item.markScheme}</MathText></p>
+                    <p className="mt-1 text-caption text-secondary"><MathText>{item.markScheme}</MathText></p>
                   </div>
 
                   <fieldset>

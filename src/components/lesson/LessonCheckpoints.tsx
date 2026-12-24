@@ -5,8 +5,8 @@ import { MathText } from "@/components/ui/MathText";
 import { ArrowRight } from "lucide-react";
 import { useState } from "react";
 
-import { addCheckpointMistakeAction, answerCheckpointAction } from "@/app/(student)/learning-actions";
-import { AddToNotebook } from "@/components/student/AddToNotebook";
+import { answerCheckpointAction } from "@/app/(student)/learning-actions";
+import { SlipReason } from "@/components/student/SlipReason";
 import { ActionButton } from "@/components/ui/Button";
 import type { Checkpoint } from "@/lib/data/questions";
 import { checkpointMessage } from "@/lib/learning/resolve";
@@ -119,7 +119,7 @@ export function LessonCheckpoints({ checkpoints, kind }: { checkpoints: Checkpoi
             {result.explanation && <p className="mt-0.5"><MathText>{result.explanation}</MathText></p>}
           </div>
           {!result.correct && selected && (
-            <AddToNotebook onAdd={(category) => addCheckpointMistakeAction({ questionId: checkpoint!.id, option: selected, category })} />
+            <SlipReason questionId={checkpoint!.id} />
           )}
           <button type="button" onClick={advance} className="btn-secondary pressable mt-3 w-full">
             {index + 1 < checkpoints.length ? "Next question" : "See your score"}

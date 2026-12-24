@@ -123,8 +123,8 @@ export default async function MarkingDeskPage({ searchParams }: { searchParams: 
 
       <div className="mt-6 grid items-start gap-4 lg:grid-cols-2">
         <Panel
-          title="Notebook reasons"
-          description="The learner chooses a reason when they add a checkpoint; change it here if it is not the real one."
+          title="Mistake notebook"
+          description="Every lost mark and wrong quick check, and how close each is to fixed. Change a reason if it is not the real one."
           action={
             <Status tone={openMistakes.length > 0 ? "warning" : "success"}>
               {openMistakes.length === 0 ? "None open" : `${openMistakes.length} open`}

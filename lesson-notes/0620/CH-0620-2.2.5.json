@@ -1,0 +1,109 @@
+{
+  "objective_code": "CH-0620-2.2.5",
+  "summary": "To find an electronic configuration, count the electrons and fill the shells from the nucleus outwards: up to 2 in the first shell, 8 in the second and 8 in the third before the fourth is used.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Filling the shells",
+      "body": "The **electronic configuration** shows how many electrons are in each shell, starting nearest the nucleus. For example, **2,8,3** means 2 in the first shell, 8 in the second and 3 in the third.\n\nFor proton numbers 1 to 20:\n\n1. Find the number of electrons. In an **atom**, this equals the **proton number**.\n2. Put up to **2** in the **first** shell.\n3. Put up to **8** in the **second** shell.\n4. Put up to **8** in the **third** shell.\n5. Any left over go in the **fourth** shell. Only potassium (2,8,8,1) and calcium (2,8,8,2) need this."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 624 276' font-family='Arial, sans-serif' font-size='13'><rect width='624' height='276' fill='#ffffff'/><text x='56' y='22' fill='#0f172a' text-anchor='middle' font-weight='bold'>I</text><text x='129' y='22' fill='#0f172a' text-anchor='middle' font-weight='bold'>II</text><text x='202' y='22' fill='#0f172a' text-anchor='middle' font-weight='bold'>III</text><text x='275' y='22' fill='#0f172a' text-anchor='middle' font-weight='bold'>IV</text><text x='348' y='22' fill='#0f172a' text-anchor='middle' font-weight='bold'>V</text><text x='421' y='22' fill='#0f172a' text-anchor='middle' font-weight='bold'>VI</text><text x='494' y='22' fill='#0f172a' text-anchor='middle' font-weight='bold'>VII</text><text x='567' y='22' fill='#0f172a' text-anchor='middle' font-weight='bold'>VIII</text><rect x='20' y='32' width='73' height='58' fill='#f8fafc' stroke='#94a3b8' stroke-width='1'/><text x='27' y='48' fill='#dc2626' text-anchor='start' font-size='11'>1</text><text x='56' y='60' fill='#0f172a' text-anchor='middle' font-size='17' font-weight='bold'>H</text><text x='56' y='80' fill='#2563eb' text-anchor='middle' font-weight='bold'>1</text><rect x='531' y='32' width='73' height='58' fill='#f8fafc' stroke='#94a3b8' stroke-width='1'/><text x='538' y='48' fill='#dc2626' text-anchor='start' font-size='11'>2</text><text x='567' y='60' fill='#0f172a' text-anchor='middle' font-size='17' font-weight='bold'>He</text><text x='567' y='80' fill='#2563eb' text-anchor='middle' font-weight='bold'>2</text><rect x='20' y='90' width='73' height='58' fill='#f8fafc' stroke='#94a3b8' stroke-width='1'/><text x='27' y='106' fill='#dc2626' text-anchor='start' font-size='11'>3</text><text x='56' y='118' fill='#0f172a' text-anchor='middle' font-size='17' font-weight='bold'>Li</text><text x='56' y='138' fill='#2563eb' text-anchor='middle' font-weight='bold'>2,1</text><rect x='93' y='90' width='73' height='58' fill='#f8fafc' stroke='#94a3b8' stroke-width='1'/><text x='100' y='106' fill='#dc2626' text-anchor='start' font-size='11'>4</text><text x='129' y='118' fill='#0f172a' text-anchor='middle' font-size='17' font-weight='bold'>Be</text><text x='129' y='138' fill='#2563eb' text-anchor='middle' font-weight='bold'>2,2</text><rect x='166' y='90' width='73' height='58' fill='#f8fafc' stroke='#94a3b8' stroke-width='1'/><text x='173' y='106' fill='#dc2626' text-anchor='start' font-size='11'>5</text><text x='202' y='118' fill='#0f172a' text-anchor='middle' font-size='17' font-weight='bold'>B</text><text x='202' y='138' fill='#2563eb' text-anchor='middle' font-weight='bold'>2,3</text><rect x='239' y='90' width='73' height='58' fill='#f8fafc' stroke='#94a3b8' stroke-width='1'/><text x='246' y='106' fill='#dc2626' text-anchor='start' font-size='11'>6</text><text x='275' y='118' fill='#0f172a' text-anchor='middle' font-size='17' font-weight='bold'>C</text><text x='275' y='138' fill='#2563eb' text-anchor='middle' font-weight='bold'>2,4</text><rect x='312' y='90' width='73' height='58' fill='#f8fafc' stroke='#94a3b8' stroke-width='1'/><text x='319' y='106' fill='#dc2626' text-anchor='start' font-size='11'>7</text><text x='348' y='118' fill='#0f172a' text-anchor='middle' font-size='17' font-weight='bold'>N</text><text x='348' y='138' fill='#2563eb' text-anchor='middle' font-weight='bold'>2,5</text><rect x='385' y='90' width='73' height='58' fill='#f8fafc' stroke='#94a3b8' stroke-width='1'/><text x='392' y='106' fill='#dc2626' text-anchor='start' font-size='11'>8</text><text x='421' y='118' fill='#0f172a' text-anchor='middle' font-size='17' font-weight='bold'>O</text><text x='421' y='138' fill='#2563eb' text-anchor='middle' font-weight='bold'>2,6</text><rect x='458' y='90' width='73' height='58' fill='#f8fafc' stroke='#94a3b8' stroke-width='1'/><text x='465' y='106' fill='#dc2626' text-anchor='start' font-size='11'>9</text><text x='494' y='118' fill='#0f172a' text-anchor='middle' font-size='17' font-weight='bold'>F</text><text x='494' y='138' fill='#2563eb' text-anchor='middle' font-weight='bold'>2,7</text><rect x='531' y='90' width='73' height='58' fill='#f8fafc' stroke='#94a3b8' stroke-width='1'/><text x='538' y='106' fill='#dc2626' text-anchor='start' font-size='11'>10</text><text x='567' y='118' fill='#0f172a' text-anchor='middle' font-size='17' font-weight='bold'>Ne</text><text x='567' y='138' fill='#2563eb' text-anchor='middle' font-weight='bold'>2,8</text><rect x='20' y='148' width='73' height='58' fill='#f8fafc' stroke='#94a3b8' stroke-width='1'/><text x='27' y='164' fill='#dc2626' text-anchor='start' font-size='11'>11</text><text x='56' y='176' fill='#0f172a' text-anchor='middle' font-size='17' font-weight='bold'>Na</text><text x='56' y='196' fill='#2563eb' text-anchor='middle' font-weight='bold'>2,8,1</text><rect x='93' y='148' width='73' height='58' fill='#f8fafc' stroke='#94a3b8' stroke-width='1'/><text x='100' y='164' fill='#dc2626' text-anchor='start' font-size='11'>12</text><text x='129' y='176' fill='#0f172a' text-anchor='middle' font-size='17' font-weight='bold'>Mg</text><text x='129' y='196' fill='#2563eb' text-anchor='middle' font-weight='bold'>2,8,2</text><rect x='166' y='148' width='73' height='58' fill='#f8fafc' stroke='#94a3b8' stroke-width='1'/><text x='173' y='164' fill='#dc2626' text-anchor='start' font-size='11'>13</text><text x='202' y='176' fill='#0f172a' text-anchor='middle' font-size='17' font-weight='bold'>Al</text><text x='202' y='196' fill='#2563eb' text-anchor='middle' font-weight='bold'>2,8,3</text><rect x='239' y='148' width='73' height='58' fill='#f8fafc' stroke='#94a3b8' stroke-width='1'/><text x='246' y='164' fill='#dc2626' text-anchor='start' font-size='11'>14</text><text x='275' y='176' fill='#0f172a' text-anchor='middle' font-size='17' font-weight='bold'>Si</text><text x='275' y='196' fill='#2563eb' text-anchor='middle' font-weight='bold'>2,8,4</text><rect x='312' y='148' width='73' height='58' fill='#f8fafc' stroke='#94a3b8' stroke-width='1'/><text x='319' y='164' fill='#dc2626' text-anchor='start' font-size='11'>15</text><text x='348' y='176' fill='#0f172a' text-anchor='middle' font-size='17' font-weight='bold'>P</text><text x='348' y='196' fill='#2563eb' text-anchor='middle' font-weight='bold'>2,8,5</text><rect x='385' y='148' width='73' height='58' fill='#f8fafc' stroke='#94a3b8' stroke-width='1'/><text x='392' y='164' fill='#dc2626' text-anchor='start' font-size='11'>16</text><text x='421' y='176' fill='#0f172a' text-anchor='middle' font-size='17' font-weight='bold'>S</text><text x='421' y='196' fill='#2563eb' text-anchor='middle' font-weight='bold'>2,8,6</text><rect x='458' y='148' width='73' height='58' fill='#f8fafc' stroke='#94a3b8' stroke-width='1'/><text x='465' y='164' fill='#dc2626' text-anchor='start' font-size='11'>17</text><text x='494' y='176' fill='#0f172a' text-anchor='middle' font-size='17' font-weight='bold'>Cl</text><text x='494' y='196' fill='#2563eb' text-anchor='middle' font-weight='bold'>2,8,7</text><rect x='531' y='148' width='73' height='58' fill='#f8fafc' stroke='#94a3b8' stroke-width='1'/><text x='538' y='164' fill='#dc2626' text-anchor='start' font-size='11'>18</text><text x='567' y='176' fill='#0f172a' text-anchor='middle' font-size='17' font-weight='bold'>Ar</text><text x='567' y='196' fill='#2563eb' text-anchor='middle' font-weight='bold'>2,8,8</text><rect x='20' y='206' width='73' height='58' fill='#f8fafc' stroke='#94a3b8' stroke-width='1'/><text x='27' y='222' fill='#dc2626' text-anchor='start' font-size='11'>19</text><text x='56' y='234' fill='#0f172a' text-anchor='middle' font-size='17' font-weight='bold'>K</text><text x='56' y='254' fill='#2563eb' text-anchor='middle' font-weight='bold'>2,8,8,1</text><rect x='93' y='206' width='73' height='58' fill='#f8fafc' stroke='#94a3b8' stroke-width='1'/><text x='100' y='222' fill='#dc2626' text-anchor='start' font-size='11'>20</text><text x='129' y='234' fill='#0f172a' text-anchor='middle' font-size='17' font-weight='bold'>Ca</text><text x='129' y='254' fill='#2563eb' text-anchor='middle' font-weight='bold'>2,8,8,2</text><text x='205' y='57' fill='#dc2626' text-anchor='start'>red: proton number</text><text x='205' y='76' fill='#2563eb' text-anchor='start'>blue: electronic configuration</text></svg>",
+      "caption": "Electronic configurations of the first 20 elements, set out by group as in the Periodic Table.",
+      "alt": "Grid of elements 1 to 20 with configurations, from hydrogen 1 and helium 2, through lithium 2,1 to neon 2,8, and sodium 2,8,1 to argon 2,8,8, ending with potassium 2,8,8,1 and calcium 2,8,8,2."
+    },
+    {
+      "type": "explanation",
+      "heading": "Ions",
+      "body": "An **ion** forms when an atom loses or gains electrons in its **outer shell**. Use the charge to correct the electron count:\n\n- **positive ion**: electrons have been **lost**, so **subtract**. Na⁺ has $11 - 1 = 10$ electrons: 2,8.\n- **negative ion**: electrons have been **gained**, so **add**. Cl⁻ has $17 + 1 = 18$ electrons: 2,8,8.\n\nThe proton number does not change. Common ions of these elements usually have a **full outer shell**, like a noble gas, which is a useful check. H⁺ is a special case: it has no electrons at all."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 272' font-family='Arial, sans-serif' font-size='13'><rect width='560' height='272' fill='#ffffff'/><circle cx='130' cy='125' r='36' fill='none' stroke='#94a3b8' stroke-width='1.5'/><circle cx='130' cy='125' r='60' fill='none' stroke='#94a3b8' stroke-width='1.5'/><circle cx='130' cy='125' r='86' fill='none' stroke='#94a3b8' stroke-width='1.5'/><line x1='125.5' y1='84.5' x2='134.5' y2='93.5' stroke='#2563eb' stroke-width='2.5'/><line x1='125.5' y1='93.5' x2='134.5' y2='84.5' stroke='#2563eb' stroke-width='2.5'/><line x1='125.5' y1='156.5' x2='134.5' y2='165.5' stroke='#2563eb' stroke-width='2.5'/><line x1='125.5' y1='165.5' x2='134.5' y2='156.5' stroke='#2563eb' stroke-width='2.5'/><line x1='114.1' y1='61.6' x2='123.1' y2='70.6' stroke='#2563eb' stroke-width='2.5'/><line x1='114.1' y1='70.6' x2='123.1' y2='61.6' stroke='#2563eb' stroke-width='2.5'/><line x1='136.9' y1='61.6' x2='145.9' y2='70.6' stroke='#2563eb' stroke-width='2.5'/><line x1='136.9' y1='70.6' x2='145.9' y2='61.6' stroke='#2563eb' stroke-width='2.5'/><line x1='184.4' y1='109.1' x2='193.4' y2='118.1' stroke='#2563eb' stroke-width='2.5'/><line x1='184.4' y1='118.1' x2='193.4' y2='109.1' stroke='#2563eb' stroke-width='2.5'/><line x1='184.4' y1='131.9' x2='193.4' y2='140.9' stroke='#2563eb' stroke-width='2.5'/><line x1='184.4' y1='140.9' x2='193.4' y2='131.9' stroke='#2563eb' stroke-width='2.5'/><line x1='136.9' y1='179.4' x2='145.9' y2='188.4' stroke='#2563eb' stroke-width='2.5'/><line x1='136.9' y1='188.4' x2='145.9' y2='179.4' stroke='#2563eb' stroke-width='2.5'/><line x1='114.1' y1='179.4' x2='123.1' y2='188.4' stroke='#2563eb' stroke-width='2.5'/><line x1='114.1' y1='188.4' x2='123.1' y2='179.4' stroke='#2563eb' stroke-width='2.5'/><line x1='66.6' y1='131.9' x2='75.6' y2='140.9' stroke='#2563eb' stroke-width='2.5'/><line x1='66.6' y1='140.9' x2='75.6' y2='131.9' stroke='#2563eb' stroke-width='2.5'/><line x1='66.6' y1='109.1' x2='75.6' y2='118.1' stroke='#2563eb' stroke-width='2.5'/><line x1='66.6' y1='118.1' x2='75.6' y2='109.1' stroke='#2563eb' stroke-width='2.5'/><line x1='125.5' y1='34.5' x2='134.5' y2='43.5' stroke='#2563eb' stroke-width='2.5'/><line x1='125.5' y1='43.5' x2='134.5' y2='34.5' stroke='#2563eb' stroke-width='2.5'/><circle cx='130' cy='125' r='19' fill='#fee2e2' stroke='#dc2626' stroke-width='1.5'/><text x='130' y='130' fill='#0f172a' text-anchor='middle' font-weight='bold'>11+</text><text x='130' y='240' fill='#0f172a' text-anchor='middle' font-weight='bold'>sodium atom, Na</text><text x='130' y='259' fill='#0f172a' text-anchor='middle'>2,8,1</text><line x1='250' y1='125' x2='314.8' y2='125' stroke='#334155' stroke-width='2'/><polygon points='325,125 314.8,130.1 314.8,119.9' fill='#334155'/><text x='287' y='97' fill='#0f172a' text-anchor='middle'>loses 1</text><text x='287' y='113' fill='#0f172a' text-anchor='middle'>electron</text><circle cx='430' cy='125' r='36' fill='none' stroke='#94a3b8' stroke-width='1.5'/><circle cx='430' cy='125' r='60' fill='none' stroke='#94a3b8' stroke-width='1.5'/><line x1='425.5' y1='84.5' x2='434.5' y2='93.5' stroke='#2563eb' stroke-width='2.5'/><line x1='425.5' y1='93.5' x2='434.5' y2='84.5' stroke='#2563eb' stroke-width='2.5'/><line x1='425.5' y1='156.5' x2='434.5' y2='165.5' stroke='#2563eb' stroke-width='2.5'/><line x1='425.5' y1='165.5' x2='434.5' y2='156.5' stroke='#2563eb' stroke-width='2.5'/><line x1='414.1' y1='61.6' x2='423.1' y2='70.6' stroke='#2563eb' stroke-width='2.5'/><line x1='414.1' y1='70.6' x2='423.1' y2='61.6' stroke='#2563eb' stroke-width='2.5'/><line x1='436.9' y1='61.6' x2='445.9' y2='70.6' stroke='#2563eb' stroke-width='2.5'/><line x1='436.9' y1='70.6' x2='445.9' y2='61.6' stroke='#2563eb' stroke-width='2.5'/><line x1='484.4' y1='109.1' x2='493.4' y2='118.1' stroke='#2563eb' stroke-width='2.5'/><line x1='484.4' y1='118.1' x2='493.4' y2='109.1' stroke='#2563eb' stroke-width='2.5'/><line x1='484.4' y1='131.9' x2='493.4' y2='140.9' stroke='#2563eb' stroke-width='2.5'/><line x1='484.4' y1='140.9' x2='493.4' y2='131.9' stroke='#2563eb' stroke-width='2.5'/><line x1='436.9' y1='179.4' x2='445.9' y2='188.4' stroke='#2563eb' stroke-width='2.5'/><line x1='436.9' y1='188.4' x2='445.9' y2='179.4' stroke='#2563eb' stroke-width='2.5'/><line x1='414.1' y1='179.4' x2='423.1' y2='188.4' stroke='#2563eb' stroke-width='2.5'/><line x1='414.1' y1='188.4' x2='423.1' y2='179.4' stroke='#2563eb' stroke-width='2.5'/><line x1='366.6' y1='131.9' x2='375.6' y2='140.9' stroke='#2563eb' stroke-width='2.5'/><line x1='366.6' y1='140.9' x2='375.6' y2='131.9' stroke='#2563eb' stroke-width='2.5'/><line x1='366.6' y1='109.1' x2='375.6' y2='118.1' stroke='#2563eb' stroke-width='2.5'/><line x1='366.6' y1='118.1' x2='375.6' y2='109.1' stroke='#2563eb' stroke-width='2.5'/><circle cx='430' cy='125' r='19' fill='#fee2e2' stroke='#dc2626' stroke-width='1.5'/><text x='430' y='130' fill='#0f172a' text-anchor='middle' font-weight='bold'>11+</text><path d='M 362 50 H 350 V 200 H 362' fill='none' stroke='#0f172a' stroke-width='2' stroke-linejoin='round'/><path d='M 498 50 H 510 V 200 H 498' fill='none' stroke='#0f172a' stroke-width='2' stroke-linejoin='round'/><text x='522' y='60' fill='#0f172a' text-anchor='middle' font-size='20' font-weight='bold'>+</text><text x='430' y='240' fill='#0f172a' text-anchor='middle' font-weight='bold'>sodium ion, Na<tspan dy='-5' font-size='11'>+</tspan></text><text x='430' y='259' fill='#0f172a' text-anchor='middle'>2,8</text></svg>",
+      "caption": "A sodium atom loses its one outer electron, leaving 2,8. The nucleus still has 11 protons, so the ion has a 1+ charge.",
+      "alt": "Left: sodium atom with nucleus 11+ and electrons 2,8,1. Arrow labelled loses 1 electron. Right: sodium ion in square brackets with a plus sign, nucleus 11+ and electrons 2,8."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Electronic configuration",
+          "meaning": "The arrangement of electrons in the shells of an atom or ion, written from the inner shell outwards, for example 2,8,3."
+        },
+        {
+          "term": "Outer shell",
+          "meaning": "The occupied shell furthest from the nucleus."
+        },
+        {
+          "term": "Ion",
+          "meaning": "A charged particle formed when an atom gains or loses electrons."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "Determine the electronic configuration of (a) a sulfur atom and (b) a sulfide ion, S²⁻. The proton number of sulfur is 16.",
+      "steps": [
+        "(a) A sulfur atom is neutral, so it has 16 electrons.",
+        "First shell takes 2, leaving $16 - 2 = 14$. Second shell takes 8, leaving $14 - 8 = 6$. The last 6 go in the third shell: 2,8,6.",
+        "(b) A charge of 2− means the ion has **gained 2 electrons**, so it has $16 + 2 = 18$.",
+        "The two extra electrons go in the outer shell: $6 + 2 = 8$, giving 2,8,8.",
+        "Check by adding: $2 + 8 + 6 = 16$ and $2 + 8 + 8 = 18$."
+      ],
+      "answer": "(a) 2,8,6 (b) 2,8,8"
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Adding electrons for a positive ion. A positive charge means electrons were **lost**.",
+        "Writing potassium as 2,8,9. The third shell takes 8 here, then the 19th electron starts the fourth shell: 2,8,8,1.",
+        "Using the mass number to count electrons. Use the **proton number**, the smaller of the two.",
+        "Giving the configuration of the atom when the question asks for the **ion**. Look for a charge on the symbol."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "For **determine**, show the electron count first, then the configuration. Add up your numbers at the end: they must equal the total number of electrons."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "What is the electronic configuration of a phosphorus atom, proton number 15?",
+      "options": [
+        "2,8,5",
+        "2,5,8",
+        "8,5,2",
+        "2,8,8"
+      ],
+      "answer": "A",
+      "explanation": "Place 2 in the first shell and 8 in the second. That leaves 15 − 10 = 5 for the third shell."
+    },
+    {
+      "prompt": "What is the electronic configuration of a magnesium ion, Mg²⁺? The proton number of magnesium is 12.",
+      "options": [
+        "2,8,2",
+        "2,8,4",
+        "2,8",
+        "2,6"
+      ],
+      "answer": "C",
+      "explanation": "The 2+ charge means two electrons have been lost, so the ion has 12 − 2 = 10 electrons: 2,8."
+    },
+    {
+      "prompt": "A particle has the electronic configuration 2,8,8 and a charge of 1+. Which element is it?",
+      "options": [
+        "Argon, proton number 18",
+        "Potassium, proton number 19",
+        "Chlorine, proton number 17",
+        "Calcium, proton number 20"
+      ],
+      "answer": "B",
+      "explanation": "It has 18 electrons after losing one, so the atom had 19. Proton number 19 is potassium."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0620 syllabus 2026-2028, 2.2.5",
+    "OpenStax, Chemistry 2e, section 6.4, pp.292-295"
+  ]
+}

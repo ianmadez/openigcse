@@ -1,0 +1,105 @@
+{
+  "objective_code": "BI-0610-1.3.4",
+  "summary": "All organisms fit into five kingdoms (animal, plant, fungus, prokaryote, protoctist), separated by their cells and how they feed.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "What separates the kingdoms",
+      "body": "Four questions do most of the work: Is the organism made of **one cell or many**? Do its cells have a **nucleus**? Do they have a **cell wall**, and is it made of cellulose? Does it **make its own food** or feed on other organisms?"
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 236' font-family='Arial, sans-serif' font-size='13'><rect width='640' height='236' fill='#ffffff'/><rect x='10' y='10' width='100' height='36' fill='#e0e7ff' stroke='#94a3b8'/><text x='60.0' y='33' font-size='13' fill='#0f172a' text-anchor='middle' font-weight='bold'>Kingdom</text><rect x='110' y='10' width='130' height='36' fill='#e0e7ff' stroke='#94a3b8'/><text x='175.0' y='33' font-size='13' fill='#0f172a' text-anchor='middle' font-weight='bold'>Cells</text><rect x='240' y='10' width='85' height='36' fill='#e0e7ff' stroke='#94a3b8'/><text x='282.5' y='33' font-size='13' fill='#0f172a' text-anchor='middle' font-weight='bold'>Nucleus?</text><rect x='325' y='10' width='175' height='36' fill='#e0e7ff' stroke='#94a3b8'/><text x='412.5' y='33' font-size='13' fill='#0f172a' text-anchor='middle' font-weight='bold'>Cell wall</text><rect x='500' y='10' width='130' height='36' fill='#e0e7ff' stroke='#94a3b8'/><text x='565.0' y='33' font-size='13' fill='#0f172a' text-anchor='middle' font-weight='bold'>Chloroplasts?</text><rect x='10' y='46' width='100' height='36' fill='#f8fafc' stroke='#94a3b8'/><text x='60.0' y='69' font-size='13' fill='#0f172a' text-anchor='middle' font-weight='bold'>Animal</text><rect x='110' y='46' width='130' height='36' fill='#ffffff' stroke='#94a3b8'/><text x='175.0' y='69' font-size='13' fill='#0f172a' text-anchor='middle'>many</text><rect x='240' y='46' width='85' height='36' fill='#ffffff' stroke='#94a3b8'/><text x='282.5' y='69' font-size='13' fill='#0f172a' text-anchor='middle'>yes</text><rect x='325' y='46' width='175' height='36' fill='#ffffff' stroke='#94a3b8'/><text x='412.5' y='69' font-size='13' fill='#0f172a' text-anchor='middle'>none</text><rect x='500' y='46' width='130' height='36' fill='#ffffff' stroke='#94a3b8'/><text x='565.0' y='69' font-size='13' fill='#0f172a' text-anchor='middle'>no</text><rect x='10' y='82' width='100' height='36' fill='#f8fafc' stroke='#94a3b8'/><text x='60.0' y='105' font-size='13' fill='#0f172a' text-anchor='middle' font-weight='bold'>Plant</text><rect x='110' y='82' width='130' height='36' fill='#ffffff' stroke='#94a3b8'/><text x='175.0' y='105' font-size='13' fill='#0f172a' text-anchor='middle'>many</text><rect x='240' y='82' width='85' height='36' fill='#ffffff' stroke='#94a3b8'/><text x='282.5' y='105' font-size='13' fill='#0f172a' text-anchor='middle'>yes</text><rect x='325' y='82' width='175' height='36' fill='#ecfdf5' stroke='#94a3b8'/><text x='412.5' y='105' font-size='13' fill='#0f172a' text-anchor='middle'>cellulose</text><rect x='500' y='82' width='130' height='36' fill='#ecfdf5' stroke='#94a3b8'/><text x='565.0' y='105' font-size='13' fill='#0f172a' text-anchor='middle'>yes, in some cells</text><rect x='10' y='118' width='100' height='36' fill='#f8fafc' stroke='#94a3b8'/><text x='60.0' y='141' font-size='13' fill='#0f172a' text-anchor='middle' font-weight='bold'>Fungus</text><rect x='110' y='118' width='130' height='36' fill='#ffffff' stroke='#94a3b8'/><text x='175.0' y='141' font-size='13' fill='#0f172a' text-anchor='middle'>most have many</text><rect x='240' y='118' width='85' height='36' fill='#ffffff' stroke='#94a3b8'/><text x='282.5' y='141' font-size='13' fill='#0f172a' text-anchor='middle'>yes</text><rect x='325' y='118' width='175' height='36' fill='#ffffff' stroke='#94a3b8'/><text x='412.5' y='141' font-size='13' fill='#0f172a' text-anchor='middle'>not cellulose</text><rect x='500' y='118' width='130' height='36' fill='#ffffff' stroke='#94a3b8'/><text x='565.0' y='141' font-size='13' fill='#0f172a' text-anchor='middle'>no</text><rect x='10' y='154' width='100' height='36' fill='#f8fafc' stroke='#94a3b8'/><text x='60.0' y='177' font-size='13' fill='#0f172a' text-anchor='middle' font-weight='bold'>Prokaryote</text><rect x='110' y='154' width='130' height='36' fill='#ffffff' stroke='#94a3b8'/><text x='175.0' y='177' font-size='13' fill='#0f172a' text-anchor='middle'>one</text><rect x='240' y='154' width='85' height='36' fill='#fef3c7' stroke='#94a3b8'/><text x='282.5' y='177' font-size='13' fill='#0f172a' text-anchor='middle'>no</text><rect x='325' y='154' width='175' height='36' fill='#ffffff' stroke='#94a3b8'/><text x='412.5' y='177' font-size='13' fill='#0f172a' text-anchor='middle'>not cellulose</text><rect x='500' y='154' width='130' height='36' fill='#ffffff' stroke='#94a3b8'/><text x='565.0' y='177' font-size='13' fill='#0f172a' text-anchor='middle'>no</text><rect x='10' y='190' width='100' height='36' fill='#f8fafc' stroke='#94a3b8'/><text x='60.0' y='213' font-size='13' fill='#0f172a' text-anchor='middle' font-weight='bold'>Protoctist</text><rect x='110' y='190' width='130' height='36' fill='#ffffff' stroke='#94a3b8'/><text x='175.0' y='213' font-size='13' fill='#0f172a' text-anchor='middle'>most have one</text><rect x='240' y='190' width='85' height='36' fill='#ffffff' stroke='#94a3b8'/><text x='282.5' y='213' font-size='13' fill='#0f172a' text-anchor='middle'>yes</text><rect x='325' y='190' width='175' height='36' fill='#ffffff' stroke='#94a3b8'/><text x='412.5' y='213' font-size='13' fill='#0f172a' text-anchor='middle'>some have one</text><rect x='500' y='190' width='130' height='36' fill='#ffffff' stroke='#94a3b8'/><text x='565.0' y='213' font-size='13' fill='#0f172a' text-anchor='middle'>in some</text></svg>",
+      "caption": "The main features of the five kingdoms. Prokaryotes are the only kingdom without a nucleus.",
+      "alt": "Table of five kingdoms. Animal: many cells, nucleus, no cell wall, no chloroplasts. Plant: many cells, nucleus, cellulose wall, chloroplasts in some cells. Fungus: most have many cells, nucleus, non-cellulose wall, no chloroplasts. Prokaryote: one cell, no nucleus, non-cellulose wall. Protoctist: most one cell, nucleus, some with walls or chloroplasts."
+    },
+    {
+      "type": "explanation",
+      "heading": "The kingdoms in more detail",
+      "body": "- **Animal:** multicellular; no cell walls or chloroplasts; feeds on other organisms.\n- **Plant:** multicellular; cellulose cell walls; makes its own food by photosynthesis.\n- **Fungus:** cell walls **not** made of cellulose; no chloroplasts, so no photosynthesis. Most are made of fine threads called **hyphae** and reproduce by **spores**. They feed on dead or living material by digesting it outside their cells and absorbing the products. Examples: mushrooms, moulds, and yeast, which is single-celled.\n- **Prokaryote:** single cells with **no nucleus** and no mitochondria; cell walls not made of cellulose; DNA in a circular strand. Example: bacteria.\n- **Protoctist:** most are single cells **with a nucleus**. Some have chloroplasts and photosynthesise; others feed on other organisms. Examples: *Amoeba* and *Paramecium*."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Unicellular",
+          "meaning": "Made of only one cell."
+        },
+        {
+          "term": "Hyphae",
+          "meaning": "The fine threads that make up the body of most fungi."
+        },
+        {
+          "term": "Spores",
+          "meaning": "Tiny reproductive structures, released by fungi, that can grow into new individuals."
+        },
+        {
+          "term": "Prokaryote",
+          "meaning": "A single-celled organism whose cell has no nucleus."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "Mushrooms grow from the ground and do not move, so people once grouped them with plants. State two features that place a mushroom in the fungus kingdom instead.",
+      "steps": [
+        "Choose features that plants do not share. \"Has cell walls\" alone is not enough, because plants have them too.",
+        "Compare the walls: plant cell walls are cellulose; fungal cell walls are not.",
+        "Compare the feeding: plants photosynthesise using chloroplasts; fungi have no chloroplasts and absorb digested food."
+      ],
+      "answer": "Its cell walls are not made of cellulose, and it has no chloroplasts, so it cannot photosynthesise. (Being made of hyphae would also be correct.)"
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Mixing up prokaryotes and protoctists. Both are often single cells, but only protoctists have a **nucleus**.",
+        "Calling fungi plants. Fungi have no chloroplasts, and their cell walls are not made of cellulose.",
+        "Saying prokaryotes have no DNA. They have DNA, but it is not inside a nucleus.",
+        "Saying all protoctists photosynthesise. Only some have chloroplasts; *Amoeba* does not."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "**State** answers can be short, but they must be exact. For prokaryotes, \"no nucleus\" is the key feature. For fungi, write \"cell wall **not made of cellulose**\", because \"has a cell wall\" is also true of plants."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Which feature is found in prokaryotes but in no other kingdom?",
+      "options": [
+        "A cell wall around the cell",
+        "Cells that have no nucleus",
+        "A body made of one cell",
+        "Cells without chloroplasts"
+      ],
+      "answer": "B",
+      "explanation": "Only prokaryotes have cells without a nucleus. Cell walls, single cells and a lack of chloroplasts all occur in other kingdoms."
+    },
+    {
+      "prompt": "An organism is made of hyphae, has cell walls that are not cellulose, and has no chloroplasts. Which kingdom is it in?",
+      "options": [
+        "Plant",
+        "Protoctist",
+        "Prokaryote",
+        "Fungus"
+      ],
+      "answer": "D",
+      "explanation": "Hyphae and cell walls not made of cellulose, with no chloroplasts, are features of fungi."
+    },
+    {
+      "prompt": "A pond organism is a single cell with a nucleus and chloroplasts. Which kingdom does it belong to?",
+      "options": [
+        "Protoctist",
+        "Prokaryote",
+        "Fungus",
+        "Plant"
+      ],
+      "answer": "A",
+      "explanation": "The nucleus rules out prokaryotes, the chloroplasts rule out fungi, and plants are multicellular. Many protoctists are single cells and some have chloroplasts."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0610 syllabus 2026-2028, 1.3.4",
+    "Mackean, Cambridge IGCSE Biology, ch.1 (Features of organisms), pp.25-28"
+  ]
+}

@@ -58,6 +58,9 @@ type Props = {
   today: string;
 };
 
+/** Drawing every sum in a whole subject's bank at once would stall the page. */
+const SHOWN = 60;
+
 export function AssessmentBuilder({ existing, subjects, bank, tree, zone, today }: Props) {
   const router = useRouter();
   const [pending, startTransition] = useTransition();
@@ -375,10 +378,12 @@ export function AssessmentBuilder({ existing, subjects, bank, tree, zone, today 
                 </ActionButton>
               </div>
               {available.length === 0 ? (
-                <p className="mt-2 text-caption text-secondary">No more {subject?.subjectCode} questions in the bank.</p>
+                <p className="mt-2 text-caption text-secondary">
+                  {fields.routeId !== existing?.routeId ? `Save first to see the ${subject?.subjectCode} questions.` : search.trim() ? "No question matches that search." : `No more ${subject?.subjectCode} questions in the bank.`}
+                </p>
               ) : (
                 <ScrollList rows={6} label="Question bank" className="mt-2 divide-y divide-subtle rounded-panel border border-subtle">
-                  {available.map((question) => (
+                  {available.slice(0, SHOWN).map((question) => (
                     <li key={question.id} className="flex items-start gap-2 p-3">
                       <span className="min-w-0 flex-1">
                         <span className="block text-[0.875rem] text-primary"><MathText>{question.preview}</MathText></span>
@@ -393,6 +398,11 @@ export function AssessmentBuilder({ existing, subjects, bank, tree, zone, today 
                     </li>
                   ))}
                 </ScrollList>
+              )}
+              {available.length > SHOWN && (
+                <p className="mt-1.5 text-caption text-muted">
+                  Showing {SHOWN} of {available.length}. Search for a topic or objective to narrow it down.
+                </p>
               )}
             </div>
           )}

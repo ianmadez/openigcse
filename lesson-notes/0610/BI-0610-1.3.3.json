@@ -1,0 +1,90 @@
+{
+  "objective_code": "BI-0610-1.3.3",
+  "summary": "To classify an organism, choose its kingdom first, then use its visible features to narrow it down to one group.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Work from big groups to small ones",
+      "body": "To **classify** an organism means to place it in the correct group. Start with the largest group and work down:\n\n1. **Kingdom:** plant or animal? Check for cell walls and for how it feeds.\n2. **Animals:** is there a backbone? If so, it is a **vertebrate**.\n3. **No backbone:** if it has an exoskeleton and jointed legs, it is an **arthropod**.\n4. **Smaller group:** use body covering for vertebrates; use legs, body parts and antennae for arthropods."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 636 290' font-family='Arial, sans-serif' font-size='13'><rect width='636' height='290' fill='#ffffff'/><rect x='170' y='12' width='300' height='28' rx='8' fill='#eef2ff' stroke='#4f46e5' stroke-width='1.5'/><text x='320.0' y='32' font-size='12' fill='#0f172a' text-anchor='middle' font-weight='bold'>Cellulose cell walls? Makes its own food?</text><line x1='400' y1='40' x2='530' y2='68' stroke='#334155' stroke-width='1.5'/><polygon points='530,68 522.9,62.5 521.3,70.1' fill='#334155'/><text x='490' y='50' font-size='12' fill='#059669' text-anchor='middle'>yes</text><rect x='470' y='70' width='140' height='28' rx='8' fill='#ecfdf5' stroke='#059669' stroke-width='1.5'/><text x='540.0' y='90' font-size='12' fill='#0f172a' text-anchor='middle' font-weight='bold'>Plant kingdom</text><line x1='270' y1='40' x2='230' y2='68' stroke='#334155' stroke-width='1.5'/><polygon points='230,68 238.9,66.6 234.4,60.1' fill='#334155'/><text x='236' y='54' font-size='12' fill='#b45309' text-anchor='end'>no</text><rect x='100' y='70' width='260' height='28' rx='8' fill='#eef2ff' stroke='#4f46e5' stroke-width='1.5'/><text x='230.0' y='90' font-size='12' fill='#0f172a' text-anchor='middle' font-weight='bold'>Animal kingdom: has a backbone?</text><line x1='180' y1='98' x2='150' y2='126' stroke='#334155' stroke-width='1.5'/><polygon points='150,126 158.6,123.3 153.3,117.6' fill='#334155'/><text x='154' y='112' font-size='12' fill='#059669' text-anchor='end'>yes</text><rect x='16' y='128' width='270' height='108' rx='8' fill='#ecfdf5' stroke='#059669' stroke-width='1.5'/><text x='151.0' y='148' font-size='12' fill='#0f172a' text-anchor='middle' font-weight='bold'>Vertebrate: look at the body</text><text x='151.0' y='164' font-size='12' fill='#0f172a' text-anchor='middle'>fur or hair: mammal</text><text x='151.0' y='180' font-size='12' fill='#0f172a' text-anchor='middle'>feathers: bird</text><text x='151.0' y='196' font-size='12' fill='#0f172a' text-anchor='middle'>dry, scaly skin: reptile</text><text x='151.0' y='212' font-size='12' fill='#0f172a' text-anchor='middle'>moist skin, no scales: amphibian</text><text x='151.0' y='228' font-size='12' fill='#0f172a' text-anchor='middle'>wet scales, fins and gills: fish</text><line x1='290' y1='98' x2='400' y2='126' stroke='#334155' stroke-width='1.5'/><polygon points='400,126 393.1,120.2 391.2,127.8' fill='#334155'/><text x='366' y='110' font-size='12' fill='#b45309' text-anchor='middle'>no</text><rect x='320' y='128' width='300' height='28' rx='8' fill='#eef2ff' stroke='#4f46e5' stroke-width='1.5'/><text x='470.0' y='148' font-size='12' fill='#0f172a' text-anchor='middle' font-weight='bold'>Exoskeleton and jointed legs?</text><line x1='470' y1='156' x2='470' y2='184' stroke='#334155' stroke-width='1.5'/><polygon points='470,184 473.9,175.9 466.1,175.9' fill='#334155'/><text x='480' y='174' font-size='12' fill='#059669' text-anchor='start'>yes</text><rect x='320' y='186' width='300' height='92' rx='8' fill='#ecfdf5' stroke='#059669' stroke-width='1.5'/><text x='470.0' y='206' font-size='11.5' fill='#0f172a' text-anchor='middle' font-weight='bold'>Arthropod: count the legs</text><text x='470.0' y='222' font-size='11.5' fill='#0f172a' text-anchor='middle'>3 pairs: insect</text><text x='470.0' y='238' font-size='11.5' fill='#0f172a' text-anchor='middle'>4 pairs: arachnid</text><text x='470.0' y='254' font-size='11.5' fill='#0f172a' text-anchor='middle'>more than 4 pairs, 2 pairs of antennae: crustacean</text><text x='470.0' y='270' font-size='11.5' fill='#0f172a' text-anchor='middle'>many similar segments with legs: myriapod</text></svg>",
+      "caption": "Answer each question in turn. The body covering or the number of legs then gives the group.",
+      "alt": "Flow chart. Cellulose cell walls and making food lead to plants. Animals with a backbone are vertebrates, sorted by skin into mammal, bird, reptile, amphibian or fish. Animals with an exoskeleton and jointed legs are arthropods, sorted by legs into insect, arachnid, crustacean or myriapod."
+    },
+    {
+      "type": "worked_example",
+      "question": "An animal has a backbone, dry scaly skin and no legs. It lays eggs with leathery shells on land. Classify it as fully as you can, giving reasons.",
+      "steps": [
+        "It has a backbone, so it is a vertebrate.",
+        "Dry scaly skin rules out mammals (hair), birds (feathers) and amphibians (moist skin without scales).",
+        "Fish have wet scales, fins and gills. This animal lays its eggs on land.",
+        "Leathery-shelled eggs laid on land fit the remaining class. The missing legs do not matter: snakes are in this class."
+      ],
+      "answer": "A vertebrate, in the reptile class, because it has dry scaly skin and lays leathery-shelled eggs on land."
+    },
+    {
+      "type": "worked_example",
+      "question": "A woodlouse has an exoskeleton, 7 pairs of jointed legs and 2 pairs of antennae. Which arthropod group does it belong to?",
+      "steps": [
+        "7 pairs of legs rules out insects (3 pairs) and arachnids (4 pairs).",
+        "Myriapods have only 1 pair of antennae.",
+        "More than 4 pairs of legs together with 2 pairs of antennae leaves one group."
+      ],
+      "answer": "Crustaceans, because it has more than 4 pairs of legs and 2 pairs of antennae."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Classifying by where it lives. Dolphins live in the sea but have mammary glands, so they are mammals, not fish.",
+        "Classifying by flight. Bats fly but have fur, so they are mammals, not birds.",
+        "Counting legs when the question says **pairs** of legs: 8 legs is 4 pairs.",
+        "Using one feature that several groups share. Birds and reptiles both lay eggs, so look for feathers or dry scaly skin."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "When you are shown a picture, use only features you can **see** in it. Give the group, then the feature that proves it: \"arachnid, because it has 4 pairs of legs\". If two marks are available, give two different features."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "An animal has 3 pairs of jointed legs, 3 body parts and 1 pair of antennae. Which group is it in?",
+      "options": [
+        "Arachnids",
+        "Crustaceans",
+        "Myriapods",
+        "Insects"
+      ],
+      "answer": "D",
+      "explanation": "Three pairs of legs, three body parts and one pair of antennae are the features of insects."
+    },
+    {
+      "prompt": "A bat has wings, fur and mammary glands. Why is it classified as a mammal?",
+      "options": [
+        "It has fur and mammary glands",
+        "It has wings and is able to fly",
+        "It has a backbone and a skull",
+        "It has two legs and two wings"
+      ],
+      "answer": "A",
+      "explanation": "Fur and mammary glands are found only in mammals. Wings and a backbone are not limited to mammals."
+    },
+    {
+      "prompt": "An animal has a backbone and moist skin without scales. Its young live in water. Which class is it in?",
+      "options": [
+        "Fish",
+        "Reptiles",
+        "Amphibians",
+        "Mammals"
+      ],
+      "answer": "C",
+      "explanation": "Moist skin without scales and young that live in water are features of amphibians. Fish have scales and reptiles have dry scaly skin."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0610 syllabus 2026-2028, 1.3.3",
+    "Mackean, Cambridge IGCSE Biology, ch.1, pp.29-32"
+  ]
+}

@@ -1,4 +1,4 @@
-import { unique } from "@/lib/data/query";
+import { collect, unique } from "@/lib/data/query";
 import { createServerClientInstance } from "@/lib/supabase/server";
 
 export type ObjectiveLabel = {
@@ -25,15 +25,17 @@ export async function describeObjectives(objectiveIds: string[]): Promise<Map<st
   if (ids.length === 0) return labels;
 
   const supabase = await createServerClientInstance();
-  const { data: objectives } = await supabase
-    .from("learning_objectives")
-    .select("id, objective_code, summary_title, topic_id")
-    .in("id", ids);
+  // In batches: a full bank touches well over a thousand objectives, too many ids for one address.
+  const objectives = await collect<{ id: string; objective_code: string; summary_title: string | null; topic_id: string }>(
+    ids,
+    async (batch) => (await supabase.from("learning_objectives").select("id, objective_code, summary_title, topic_id").in("id", batch)).data,
+  );
 
   const topicIds = unique((objectives ?? []).map((row) => row.topic_id as string));
-  const { data: topics } = topicIds.length
-    ? await supabase.from("topics").select("id, topic_code, name, syllabus_version_id").in("id", topicIds)
-    : { data: [] };
+  const topics = await collect<{ id: string; topic_code: string; name: string; syllabus_version_id: string }>(
+    topicIds,
+    async (batch) => (await supabase.from("topics").select("id, topic_code, name, syllabus_version_id").in("id", batch)).data,
+  );
 
   const versionIds = unique((topics ?? []).map((row) => row.syllabus_version_id as string));
   const { data: versions } = versionIds.length

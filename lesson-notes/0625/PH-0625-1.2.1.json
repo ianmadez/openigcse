@@ -1,0 +1,101 @@
+{
+  "objective_code": "PH-0625-1.2.1",
+  "summary": "Speed is the distance travelled per unit time, calculated with v = s/t.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "What speed means",
+      "body": "**Speed** is the **distance travelled per unit time**. \"Per unit time\" means **in each one unit of time**, such as each second or each hour.\n\nA speed of 5 m/s means that 5 metres are covered every second.\n\n$$v = \\frac{s}{t}$$\n\n- $v$ = speed, in metres per second (m/s)\n- $s$ = distance travelled, in metres (m)\n- $t$ = time taken, in seconds (s)\n\nWatch the letters: in this equation $s$ stands for **distance**, not speed."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 620 200' font-family='Arial, sans-serif' font-size='13'><rect width='620' height='200' fill='#ffffff'/><line x1='30' y1='110' x2='590' y2='110' stroke='#334155' stroke-width='2'/><path d='M 36 103 v -9 h 9 l 7 -9 h 16 l 7 9 h 9 v 9 z' fill='#2563eb'/><circle cx='47' cy='104' r='5' fill='#0f172a' stroke='#0f172a' stroke-width='1.5'/><circle cx='73' cy='104' r='5' fill='#0f172a' stroke='#0f172a' stroke-width='1.5'/><line x1='60' y1='110' x2='60' y2='120' stroke='#334155' stroke-width='2'/><text x='60' y='137' fill='#0f172a' text-anchor='middle' font-weight='bold'>0 m</text><text x='60' y='72' fill='#dc2626' text-anchor='middle' font-weight='bold'>0 s</text><line x1='120' y1='165' x2='168.6' y2='165' stroke='#64748b' stroke-width='1.5'/><polygon points='178,165 168.6,169.7 168.6,160.3' fill='#64748b'/><line x1='120' y1='165' x2='71.4' y2='165' stroke='#64748b' stroke-width='1.5'/><polygon points='62,165 71.4,160.3 71.4,169.7' fill='#64748b'/><text x='120' y='184' fill='#0f172a' text-anchor='middle'>5 m</text><path d='M 156 103 v -9 h 9 l 7 -9 h 16 l 7 9 h 9 v 9 z' fill='#2563eb'/><circle cx='167' cy='104' r='5' fill='#0f172a' stroke='#0f172a' stroke-width='1.5'/><circle cx='193' cy='104' r='5' fill='#0f172a' stroke='#0f172a' stroke-width='1.5'/><line x1='180' y1='110' x2='180' y2='120' stroke='#334155' stroke-width='2'/><text x='180' y='137' fill='#0f172a' text-anchor='middle' font-weight='bold'>5 m</text><text x='180' y='72' fill='#dc2626' text-anchor='middle' font-weight='bold'>1 s</text><line x1='240' y1='165' x2='288.6' y2='165' stroke='#64748b' stroke-width='1.5'/><polygon points='298,165 288.6,169.7 288.6,160.3' fill='#64748b'/><line x1='240' y1='165' x2='191.4' y2='165' stroke='#64748b' stroke-width='1.5'/><polygon points='182,165 191.4,160.3 191.4,169.7' fill='#64748b'/><text x='240' y='184' fill='#0f172a' text-anchor='middle'>5 m</text><path d='M 276 103 v -9 h 9 l 7 -9 h 16 l 7 9 h 9 v 9 z' fill='#2563eb'/><circle cx='287' cy='104' r='5' fill='#0f172a' stroke='#0f172a' stroke-width='1.5'/><circle cx='313' cy='104' r='5' fill='#0f172a' stroke='#0f172a' stroke-width='1.5'/><line x1='300' y1='110' x2='300' y2='120' stroke='#334155' stroke-width='2'/><text x='300' y='137' fill='#0f172a' text-anchor='middle' font-weight='bold'>10 m</text><text x='300' y='72' fill='#dc2626' text-anchor='middle' font-weight='bold'>2 s</text><line x1='360' y1='165' x2='408.6' y2='165' stroke='#64748b' stroke-width='1.5'/><polygon points='418,165 408.6,169.7 408.6,160.3' fill='#64748b'/><line x1='360' y1='165' x2='311.4' y2='165' stroke='#64748b' stroke-width='1.5'/><polygon points='302,165 311.4,160.3 311.4,169.7' fill='#64748b'/><text x='360' y='184' fill='#0f172a' text-anchor='middle'>5 m</text><path d='M 396 103 v -9 h 9 l 7 -9 h 16 l 7 9 h 9 v 9 z' fill='#2563eb'/><circle cx='407' cy='104' r='5' fill='#0f172a' stroke='#0f172a' stroke-width='1.5'/><circle cx='433' cy='104' r='5' fill='#0f172a' stroke='#0f172a' stroke-width='1.5'/><line x1='420' y1='110' x2='420' y2='120' stroke='#334155' stroke-width='2'/><text x='420' y='137' fill='#0f172a' text-anchor='middle' font-weight='bold'>15 m</text><text x='420' y='72' fill='#dc2626' text-anchor='middle' font-weight='bold'>3 s</text><line x1='480' y1='165' x2='528.6' y2='165' stroke='#64748b' stroke-width='1.5'/><polygon points='538,165 528.6,169.7 528.6,160.3' fill='#64748b'/><line x1='480' y1='165' x2='431.4' y2='165' stroke='#64748b' stroke-width='1.5'/><polygon points='422,165 431.4,160.3 431.4,169.7' fill='#64748b'/><text x='480' y='184' fill='#0f172a' text-anchor='middle'>5 m</text><path d='M 516 103 v -9 h 9 l 7 -9 h 16 l 7 9 h 9 v 9 z' fill='#2563eb'/><circle cx='527' cy='104' r='5' fill='#0f172a' stroke='#0f172a' stroke-width='1.5'/><circle cx='553' cy='104' r='5' fill='#0f172a' stroke='#0f172a' stroke-width='1.5'/><line x1='540' y1='110' x2='540' y2='120' stroke='#334155' stroke-width='2'/><text x='540' y='137' fill='#0f172a' text-anchor='middle' font-weight='bold'>20 m</text><text x='540' y='72' fill='#dc2626' text-anchor='middle' font-weight='bold'>4 s</text><text x='310' y='28' fill='#0f172a' text-anchor='middle' font-weight='bold'>The same distance is covered in every second</text><text x='310' y='48' fill='#0f172a' text-anchor='middle'>speed = 20 m ÷ 4 s = 5 m/s</text></svg>",
+      "caption": "A car moving at a constant 5 m/s, shown every second.",
+      "alt": "A car at five positions on a road: 0 m at 0 s, 5 m at 1 s, 10 m at 2 s, 15 m at 3 s and 20 m at 4 s. Each gap is 5 m."
+    },
+    {
+      "type": "explanation",
+      "heading": "Using the equation",
+      "body": "Rearrange it to find the other quantities:\n\n$$s = v \\times t \\qquad\\qquad t = \\frac{s}{v}$$\n\n**Units must match.** For an answer in m/s, use metres and seconds. If distances are in kilometres and times in hours, the speed is in km/h.\n\nTo change km/h to m/s, turn kilometres into metres and hours into seconds:\n\n$$72\\ \\text{km/h} = \\frac{72 \\times 1000\\ \\text{m}}{3600\\ \\text{s}} = 20\\ \\text{m/s}$$"
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Speed",
+          "meaning": "Distance travelled per unit time."
+        },
+        {
+          "term": "Per unit time",
+          "meaning": "In each one unit of time, for example in each second."
+        },
+        {
+          "term": "Metre per second (m/s)",
+          "meaning": "The standard unit of speed: the number of metres travelled in each second."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "(a) A cyclist travels 150 m in 12 s at constant speed. Calculate the speed. (b) A car travels at 20 m/s for 1.5 minutes. Calculate the distance travelled.",
+      "steps": [
+        "(a) Write the equation: $v = \\dfrac{s}{t}$",
+        "Substitute: $v = \\dfrac{150}{12} = 12.5\\ \\text{m/s}$",
+        "(b) The speed is in metres per **second**, so change the time to seconds: $1.5 \\times 60 = 90\\ \\text{s}$.",
+        "Rearrange and substitute: $s = v \\times t = 20 \\times 90 = 1800\\ \\text{m}$"
+      ],
+      "answer": "(a) 12.5 m/s (b) 1800 m"
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Using minutes in a calculation that needs m/s. Multiply minutes by 60 first.",
+        "Dividing time by distance. The unit is a reminder: metres **per** second means metres ÷ seconds.",
+        "Defining speed as \"how fast something moves\". That is too vague for a definition."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "**Define** speed with the exact phrase **distance travelled per unit time**. In calculations, write the equation, the substitution and the answer with its unit, so that your method can earn marks even if you slip on the arithmetic."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "A runner covers 400 m in 50 s. What is the runner's speed?",
+      "options": [
+        "0.125 m/s",
+        "8.0 m/s",
+        "350 m/s",
+        "20 000 m/s"
+      ],
+      "answer": "B",
+      "explanation": "v = s/t = 400 ÷ 50 = 8.0 m/s. Dividing the wrong way round gives 0.125."
+    },
+    {
+      "prompt": "A robot moves at a constant speed of 3 m/s for 2 minutes. How far does it travel?",
+      "options": [
+        "1.5 m",
+        "6 m",
+        "40 m",
+        "360 m"
+      ],
+      "answer": "D",
+      "explanation": "Change the time to seconds: 2 × 60 = 120 s. Then s = v × t = 3 × 120 = 360 m."
+    },
+    {
+      "prompt": "A train travels 90 km at a constant speed of 60 km/h. How long does this take?",
+      "options": [
+        "1.5 hours",
+        "0.67 hours",
+        "30 hours",
+        "150 hours"
+      ],
+      "answer": "A",
+      "explanation": "t = s/v = 90 ÷ 60 = 1.5 hours. The units already match, so no conversion is needed."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0625 syllabus 2026-2028, 1.2.1",
+    "Duncan and Kennett, Cambridge IGCSE Physics (3rd edition), pp.22-23"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "objective_code": "CH-0620-2.1.1",
+  "summary": "An element contains only one type of atom, a compound contains different elements chemically bonded together, and a mixture contains substances that are not chemically bonded together.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Three kinds of substance",
+      "body": "Look at what is inside and ask: how many types of atom are there, and are they chemically joined?\n\n- An **element** contains only **one type of atom**. It cannot be split into anything simpler by a chemical reaction. Examples: iron, sulfur, oxygen.\n- A **compound** contains **two or more different elements chemically bonded together**, always in the same fixed proportions. Examples: water (H₂O), carbon dioxide (CO₂).\n- A **mixture** contains **two or more substances that are not chemically bonded together**. They can be present in any amounts. Examples: air, sea water."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 620 226' font-family='Arial, sans-serif' font-size='13'><rect width='620' height='226' fill='#ffffff'/><rect x='20' y='34' width='180' height='140' fill='none' stroke='#334155' stroke-width='2'/><text x='110' y='22' fill='#0f172a' text-anchor='middle' font-weight='bold'>Element: iron</text><rect x='220' y='34' width='180' height='140' fill='none' stroke='#334155' stroke-width='2'/><text x='310' y='22' fill='#0f172a' text-anchor='middle' font-weight='bold'>Mixture: iron and sulfur</text><rect x='420' y='34' width='180' height='140' fill='none' stroke='#334155' stroke-width='2'/><text x='510' y='22' fill='#0f172a' text-anchor='middle' font-weight='bold'>Compound: iron(II) sulfide</text><circle cx='45' cy='65' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='45' y='69.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='45' cy='91' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='45' y='95.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='45' cy='117' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='45' y='121.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='45' cy='143' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='45' y='147.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='71' cy='65' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='71' y='69.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='71' cy='91' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='71' y='95.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='71' cy='117' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='71' y='121.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='71' cy='143' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='71' y='147.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='97' cy='65' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='97' y='69.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='97' cy='91' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='97' y='95.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='97' cy='117' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='97' y='121.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='97' cy='143' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='97' y='147.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='123' cy='65' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='123' y='69.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='123' cy='91' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='123' y='95.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='123' cy='117' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='123' y='121.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='123' cy='143' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='123' y='147.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='149' cy='65' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='149' y='69.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='149' cy='91' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='149' y='95.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='149' cy='117' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='149' y='121.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='149' cy='143' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='149' y='147.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='175' cy='65' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='175' y='69.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='175' cy='91' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='175' y='95.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='175' cy='117' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='175' y='121.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='175' cy='143' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='175' y='147.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='243' cy='56' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='243' y='60.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='269' cy='56' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='269' y='60.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='256' cy='79' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='256' y='83.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='308' cy='62' r='13' fill='#eab308' stroke='#334155' stroke-width='1'/><text x='308' y='66.9' fill='#0f172a' text-anchor='middle' font-size='14.3' font-weight='bold'>S</text><circle cx='334' cy='62' r='13' fill='#eab308' stroke='#334155' stroke-width='1'/><text x='334' y='66.9' fill='#0f172a' text-anchor='middle' font-size='14.3' font-weight='bold'>S</text><circle cx='321' cy='85' r='13' fill='#eab308' stroke='#334155' stroke-width='1'/><text x='321' y='89.9' fill='#0f172a' text-anchor='middle' font-size='14.3' font-weight='bold'>S</text><circle cx='370' cy='60' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='370' y='64.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='370' cy='86' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='370' y='90.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='246' cy='122' r='13' fill='#eab308' stroke='#334155' stroke-width='1'/><text x='246' y='126.9' fill='#0f172a' text-anchor='middle' font-size='14.3' font-weight='bold'>S</text><circle cx='246' cy='148' r='13' fill='#eab308' stroke='#334155' stroke-width='1'/><text x='246' y='152.9' fill='#0f172a' text-anchor='middle' font-size='14.3' font-weight='bold'>S</text><circle cx='272' cy='135' r='13' fill='#eab308' stroke='#334155' stroke-width='1'/><text x='272' y='139.9' fill='#0f172a' text-anchor='middle' font-size='14.3' font-weight='bold'>S</text><circle cx='312' cy='128' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='312' y='132.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='338' cy='128' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='338' y='132.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='325' cy='151' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='325' y='155.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='377' cy='125' r='13' fill='#eab308' stroke='#334155' stroke-width='1'/><text x='377' y='129.9' fill='#0f172a' text-anchor='middle' font-size='14.3' font-weight='bold'>S</text><circle cx='377' cy='151' r='13' fill='#eab308' stroke='#334155' stroke-width='1'/><text x='377' y='155.9' fill='#0f172a' text-anchor='middle' font-size='14.3' font-weight='bold'>S</text><circle cx='445' cy='65' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='445' y='69.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='445' cy='91' r='13' fill='#eab308' stroke='#334155' stroke-width='1'/><text x='445' y='95.9' fill='#0f172a' text-anchor='middle' font-size='14.3' font-weight='bold'>S</text><circle cx='445' cy='117' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='445' y='121.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='445' cy='143' r='13' fill='#eab308' stroke='#334155' stroke-width='1'/><text x='445' y='147.9' fill='#0f172a' text-anchor='middle' font-size='14.3' font-weight='bold'>S</text><circle cx='471' cy='65' r='13' fill='#eab308' stroke='#334155' stroke-width='1'/><text x='471' y='69.9' fill='#0f172a' text-anchor='middle' font-size='14.3' font-weight='bold'>S</text><circle cx='471' cy='91' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='471' y='95.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='471' cy='117' r='13' fill='#eab308' stroke='#334155' stroke-width='1'/><text x='471' y='121.9' fill='#0f172a' text-anchor='middle' font-size='14.3' font-weight='bold'>S</text><circle cx='471' cy='143' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='471' y='147.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='497' cy='65' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='497' y='69.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='497' cy='91' r='13' fill='#eab308' stroke='#334155' stroke-width='1'/><text x='497' y='95.9' fill='#0f172a' text-anchor='middle' font-size='14.3' font-weight='bold'>S</text><circle cx='497' cy='117' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='497' y='121.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='497' cy='143' r='13' fill='#eab308' stroke='#334155' stroke-width='1'/><text x='497' y='147.9' fill='#0f172a' text-anchor='middle' font-size='14.3' font-weight='bold'>S</text><circle cx='523' cy='65' r='13' fill='#eab308' stroke='#334155' stroke-width='1'/><text x='523' y='69.9' fill='#0f172a' text-anchor='middle' font-size='14.3' font-weight='bold'>S</text><circle cx='523' cy='91' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='523' y='95.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='523' cy='117' r='13' fill='#eab308' stroke='#334155' stroke-width='1'/><text x='523' y='121.9' fill='#0f172a' text-anchor='middle' font-size='14.3' font-weight='bold'>S</text><circle cx='523' cy='143' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='523' y='147.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='549' cy='65' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='549' y='69.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='549' cy='91' r='13' fill='#eab308' stroke='#334155' stroke-width='1'/><text x='549' y='95.9' fill='#0f172a' text-anchor='middle' font-size='14.3' font-weight='bold'>S</text><circle cx='549' cy='117' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='549' y='121.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='549' cy='143' r='13' fill='#eab308' stroke='#334155' stroke-width='1'/><text x='549' y='147.9' fill='#0f172a' text-anchor='middle' font-size='14.3' font-weight='bold'>S</text><circle cx='575' cy='65' r='13' fill='#eab308' stroke='#334155' stroke-width='1'/><text x='575' y='69.9' fill='#0f172a' text-anchor='middle' font-size='14.3' font-weight='bold'>S</text><circle cx='575' cy='91' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='575' y='95.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><circle cx='575' cy='117' r='13' fill='#eab308' stroke='#334155' stroke-width='1'/><text x='575' y='121.9' fill='#0f172a' text-anchor='middle' font-size='14.3' font-weight='bold'>S</text><circle cx='575' cy='143' r='13' fill='#64748b' stroke='#334155' stroke-width='1'/><text x='575' y='147.9' fill='#ffffff' text-anchor='middle' font-size='14.3' font-weight='bold'>Fe</text><text x='110' y='196' fill='#0f172a' text-anchor='middle'>one type of atom</text><text x='110' y='214' fill='#0f172a' text-anchor='middle'>cannot be split chemically</text><text x='310' y='196' fill='#0f172a' text-anchor='middle'>elements not bonded together</text><text x='310' y='214' fill='#0f172a' text-anchor='middle'>any proportions</text><text x='510' y='196' fill='#0f172a' text-anchor='middle'>elements chemically bonded</text><text x='510' y='214' fill='#0f172a' text-anchor='middle'>fixed proportions</text></svg>",
+      "caption": "Iron and sulfur atoms appear in both the mixture and the compound. Only in the compound are they bonded in a fixed 1 : 1 pattern.",
+      "alt": "Three boxes. Element: only iron atoms. Mixture: separate groups of iron atoms and sulfur atoms. Compound: iron and sulfur alternating in a regular bonded arrangement."
+    },
+    {
+      "type": "explanation",
+      "heading": "How a compound differs from a mixture",
+      "body": "- **Making it:** a compound forms in a **chemical reaction**, which usually gives out or takes in noticeable heat. A mixture forms by simply putting substances together.\n- **Properties:** a compound has **new properties**, different from those of its elements. In a mixture, each substance **keeps its own properties**.\n- **Separating it:** a mixture can be separated by **physical methods** such as filtration, distillation or using a magnet. A compound can only be broken down by a **chemical reaction**.\n- **Proportions:** fixed in a compound, variable in a mixture."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Element",
+          "meaning": "A substance containing only one type of atom, which cannot be split into anything simpler by chemical means."
+        },
+        {
+          "term": "Compound",
+          "meaning": "A substance containing two or more different elements chemically bonded together in fixed proportions."
+        },
+        {
+          "term": "Mixture",
+          "meaning": "Two or more substances together that are not chemically bonded, and can be separated by physical methods."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "Iron filings and yellow sulfur powder are stirred together. Half of the mixture is then heated strongly and becomes a black solid, iron(II) sulfide. Describe **three** differences between the unheated mixture and the black solid.",
+      "steps": [
+        "**Bonding:** in the unheated mixture the iron and sulfur are not joined. Heating makes them react, $\\text{Fe} + \\text{S} \\rightarrow \\text{FeS}$, so in the black solid they are chemically bonded.",
+        "**Separating:** a magnet pulls the iron out of the mixture, because the iron still has its own properties. A magnet cannot pull iron out of iron(II) sulfide.",
+        "**Proportions:** the mixture could be made with any amounts of iron and sulfur. Iron(II) sulfide always has one iron for every one sulfur, as its formula FeS shows."
+      ],
+      "answer": "The mixture is not chemically bonded, can be separated with a magnet and has variable proportions. Iron(II) sulfide is chemically bonded, cannot be separated with a magnet and has fixed proportions."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Calling oxygen gas (O₂) a compound because its atoms are bonded. Both atoms are oxygen, so it is an **element**. A compound needs different elements.",
+        "Writing that a compound is elements \"mixed together\". Write **chemically bonded** or **chemically combined**.",
+        "Saying a mixture must contain elements. It can contain compounds too: sea water contains water and salts."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "When asked to **describe differences**, write about both substances in the same sentence: \"The mixture can be separated physically, **but** the compound can only be split by a chemical reaction.\" Describing one side alone leaves the comparison unfinished."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Which substance is a compound?",
+      "options": [
+        "Air, which contains nitrogen and oxygen",
+        "Oxygen, with molecules of formula O₂",
+        "Water, with molecules of formula H₂O",
+        "Brass, which contains copper and zinc"
+      ],
+      "answer": "C",
+      "explanation": "Water contains two different elements, hydrogen and oxygen, chemically bonded. Oxygen is an element; air and brass are mixtures."
+    },
+    {
+      "prompt": "Salt is dissolved in water. Which statement shows that salt solution is a mixture?",
+      "options": [
+        "The salt can be recovered by evaporating the water",
+        "The salt and water always have fixed proportions",
+        "The salt and water have formed a new substance",
+        "The salt has been split into simpler substances"
+      ],
+      "answer": "A",
+      "explanation": "Evaporation is a physical method. Because it separates the salt from the water, the two were not chemically bonded to each other."
+    },
+    {
+      "prompt": "Hydrogen burns in oxygen to form water. Why are the properties of water different from those of hydrogen and oxygen?",
+      "options": [
+        "The hydrogen and oxygen are closely mixed",
+        "The hydrogen and oxygen have become one element",
+        "The hydrogen and oxygen are in variable amounts",
+        "The hydrogen and oxygen are chemically bonded"
+      ],
+      "answer": "D",
+      "explanation": "The elements have reacted to form a compound. A compound has its own properties, different from those of the elements in it."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0620 syllabus 2026-2028, 2.1.1",
+    "Earl, Cambridge IGCSE Chemistry, ch.2, pp.27-30"
+  ]
+}

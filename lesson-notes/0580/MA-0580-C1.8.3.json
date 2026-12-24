@@ -1,0 +1,104 @@
+{
+  "objective_code": "MA-0580-C1.8.3",
+  "summary": "To multiply or divide in standard form, work with the numbers and the powers of 10 separately, then adjust so that A is between 1 and 10.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Multiplying and dividing",
+      "body": "Multiplication can be done in any order, so group the numbers together and the powers of 10 together.\n\n- **Multiply:** multiply the $A$ values and **add** the indices.\n- **Divide:** divide the $A$ values and **subtract** the indices.\n\nThen check that $1 \\leqslant A < 10$. If not, adjust:\n\n- $15 \\times 10^{10} = 1.5 \\times 10^1 \\times 10^{10} = 1.5 \\times 10^{11}$\n- $0.25 \\times 10^{-4} = 2.5 \\times 10^{-1} \\times 10^{-4} = 2.5 \\times 10^{-5}$"
+    },
+    {
+      "type": "worked_example",
+      "question": "Work out $(3 \\times 10^4) \\times (5 \\times 10^6)$. Give your answer in standard form.",
+      "steps": [
+        "Group the parts: $(3 \\times 5) \\times (10^4 \\times 10^6)$.",
+        "Multiply the numbers and add the indices: $15 \\times 10^{10}$.",
+        "$15$ is not less than 10, so write $15 = 1.5 \\times 10^1$.",
+        "$1.5 \\times 10^1 \\times 10^{10} = 1.5 \\times 10^{11}$."
+      ],
+      "answer": "$1.5 \\times 10^{11}$"
+    },
+    {
+      "type": "explanation",
+      "heading": "Adding and subtracting",
+      "body": "You can only add or subtract the $A$ values when the **powers of 10 are the same**. Change one number so that the powers match, or write both as ordinary numbers.\n\nThis is like adding 4 hundreds and 3 tens: the answer is not 7 of anything until both are in the same units."
+    },
+    {
+      "type": "worked_example",
+      "question": "Work out $4.2 \\times 10^5 + 3 \\times 10^4$. Give your answer in standard form.",
+      "steps": [
+        "The powers are different, so rewrite the smaller number with $10^5$: $3 \\times 10^4 = 0.3 \\times 10^5$.",
+        "Now add the $A$ values: $4.2 + 0.3 = 4.5$.",
+        "Check with ordinary numbers: $420\\,000 + 30\\,000 = 450\\,000$, which is $4.5 \\times 10^5$."
+      ],
+      "answer": "$4.5 \\times 10^5$"
+    },
+    {
+      "type": "worked_example",
+      "question": "Light travels at $3.0 \\times 10^8$ m/s. The Sun is about $1.5 \\times 10^{11}$ m from the Earth. How long does light take to travel from the Sun to the Earth?",
+      "steps": [
+        "Time = distance ÷ speed, so work out $(1.5 \\times 10^{11}) \\div (3.0 \\times 10^8)$.",
+        "Divide the numbers: $1.5 \\div 3.0 = 0.5$. Subtract the indices: $11 - 8 = 3$.",
+        "$0.5 \\times 10^3 = 500$."
+      ],
+      "answer": "About $500$ seconds, or $5 \\times 10^2$ s in standard form."
+    },
+    {
+      "type": "explanation",
+      "heading": "On a calculator",
+      "body": "Use the standard form key, usually marked $\\times 10^x$ or EXP. For $3 \\times 10^4$, press 3, the key, then 4. The key already includes \"times 10\", so do not type $\\times\\, 10$ as well.\n\nCore candidates are expected to calculate with standard form only on Paper 3, the calculator paper. Knowing the method still lets you spot a mistyped answer."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Adding the $A$ values when the powers differ: $4.2 \\times 10^5 + 3 \\times 10^4$ is not $7.2 \\times 10^9$.",
+        "Stopping at $15 \\times 10^{10}$ when the question asks for standard form.",
+        "Adjusting the wrong way: $0.25 \\times 10^{-4}$ is $2.5 \\times 10^{-5}$, not $2.5 \\times 10^{-3}$.",
+        "Slipping with a negative index when dividing: $10^3 \\div 10^{-2} = 10^{3-(-2)} = 10^5$."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "Write down the calculation before you use the calculator, for example $(1.5 \\times 10^{11}) \\div (3.0 \\times 10^8)$. It shows your method if you mistype. Put brackets round a number in standard form when you divide by it."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "Work out $(4 \\times 10^5) \\times (6 \\times 10^3)$ in standard form.",
+      "options": [
+        "$2.4 \\times 10^{8}$",
+        "$2.4 \\times 10^{9}$",
+        "$2.4 \\times 10^{15}$",
+        "$2.4 \\times 10^{16}$"
+      ],
+      "answer": "B",
+      "explanation": "$4 \\times 6 = 24$ and $10^5 \\times 10^3 = 10^8$. Then $24 \\times 10^8 = 2.4 \\times 10^9$."
+    },
+    {
+      "prompt": "Work out $7 \\times 10^4 + 5 \\times 10^3$ in standard form.",
+      "options": [
+        "$1.2 \\times 10^{8}$",
+        "$1.2 \\times 10^{5}$",
+        "$7.5 \\times 10^{4}$",
+        "$7.5 \\times 10^{7}$"
+      ],
+      "answer": "C",
+      "explanation": "Match the powers: $5 \\times 10^3 = 0.5 \\times 10^4$. Then $7 + 0.5 = 7.5$, so the answer is $7.5 \\times 10^4$."
+    },
+    {
+      "prompt": "Work out $(3 \\times 10^2) \\div (6 \\times 10^6)$ in standard form.",
+      "options": [
+        "$5 \\times 10^{-5}$",
+        "$5 \\times 10^{-4}$",
+        "$5 \\times 10^{-3}$",
+        "$2 \\times 10^{4}$"
+      ],
+      "answer": "A",
+      "explanation": "$3 \\div 6 = 0.5$ and $10^2 \\div 10^6 = 10^{-4}$. Then $0.5 \\times 10^{-4} = 5 \\times 10^{-5}$."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0580 syllabus 2028-2030, C1.8.3",
+    "Pimentel & Wall, Cambridge IGCSE Mathematics Core and Extended, ch.7, pp.73-76"
+  ]
+}

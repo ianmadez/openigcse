@@ -35,7 +35,7 @@ function markBare(text: string) {
 function isMoney(inside: string) {
   if (!/^\d/.test(inside)) return false;
   if (/[\s\-–,/(]$/.test(inside)) return true;
-  return /[a-zA-Z]{2,}/.test(inside.replace(/\\text\{[^}]*\}/g, "").replace(/\\[a-zA-Z]+/g, ""));
+  return /(?<![-+=×*/^(<>,]) [a-zA-Z]{2,}|^\d[\d.,]*[a-zA-Z]{4,}/.test(inside.replace(/\\text\{[^}]*\}/g, "").replace(/\\[a-zA-Z]+/g, ""));
 }
 
 type Segment = { math: boolean; text: string };
@@ -101,4 +101,26 @@ export function mathPreview(source: string, max = 140) {
 /** Text that sits inside a line must not turn into a list or a heading: "16." or "- 5" stays as typed. */
 export function escapeBlocks(text: string) {
   return text.replace(/^([ \t]*)([-+*>]|#+)(?=\s|$)/gm, "$1\\$2").replace(/^([ \t]*\d+)([.)])(?=\s|$)/gm, "$1\\$2");
+}
+
+const OWN_LINE = /^\s*(?:[-+*]\s|\d+[.)]\s|#{1,6}\s|[>|]|```)/;
+
+/**
+ * Markdown runs lines together and drops the spaces that indent them, which ruins code, data and
+ * dialogue set out line by line. This keeps both, and leaves lists, tables and set-out sums alone.
+ */
+export function keepLines(text: string) {
+  let inBlock = false;
+  let afterMarker = false;
+  const lines = text.split("\n").map((line) => {
+    const fences = (line.match(/\$\$|```/g) ?? []).length;
+    const touched = inBlock || fences > 0;
+    if (fences % 2 === 1) inBlock = !inBlock;
+    if (!line.trim()) afterMarker = false;
+    const marker = !touched && OWN_LINE.test(line);
+    const plain = !touched && !marker && !afterMarker && line.trim() !== "";
+    if (marker) afterMarker = true;
+    return { plain, line: plain ? line.trimEnd().replace(/^[ \t]+/, (gap) => "\u00a0".repeat(gap.replace(/\t/g, "    ").length)) : line };
+  });
+  return lines.map(({ plain, line }, index) => (plain && lines[index + 1]?.plain ? `${line}\\` : line)).join("\n");
 }

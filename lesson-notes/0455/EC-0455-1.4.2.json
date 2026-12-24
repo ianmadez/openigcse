@@ -1,0 +1,101 @@
+{
+  "objective_code": "EC-0455-1.4.2",
+  "summary": "A point on the PPC uses all resources fully and efficiently, a point inside it does not, and a point beyond it cannot be reached with existing resources.",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "Where is the economy producing?",
+      "body": "The PPC is the limit of what an economy can produce now. Where the economy's production point sits, compared with that limit, tells you how well it is using its resources. There are three possibilities: **on** the curve, **under** it (inside) and **beyond** it (outside)."
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 360\" font-family=\"Arial\" font-size=\"13\" fill=\"#222\"><defs><marker id=\"a\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#333\"/></marker><marker id=\"r\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#a51d2d\"/></marker></defs><rect width=\"480\" height=\"360\" fill=\"#ffffff\"/><line x1=\"70\" y1=\"310\" x2=\"70\" y2=\"30\" stroke=\"#333\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><line x1=\"70\" y1=\"310\" x2=\"410\" y2=\"310\" stroke=\"#333\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><path d=\"M70,60 A300,250 0 0 1 370,310\" fill=\"none\" stroke=\"#1a5fb4\" stroke-width=\"3\" /><circle cx=\"250\" cy=\"110\" r=\"5\" fill=\"#a51d2d\"/><circle cx=\"310\" cy=\"160\" r=\"5\" fill=\"#a51d2d\"/><circle cx=\"190\" cy=\"210\" r=\"5\" fill=\"#b35900\"/><circle cx=\"340\" cy=\"92\" r=\"5\" fill=\"#6a2c91\"/><text x=\"260\" y=\"104\" text-anchor=\"start\" fill=\"#222\" font-weight=\"bold\">A</text><text x=\"320\" y=\"154\" text-anchor=\"start\" fill=\"#222\" font-weight=\"bold\">B</text><text x=\"190\" y=\"235\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">C</text><text x=\"190\" y=\"252\" text-anchor=\"middle\" fill=\"#222\">(inside the curve)</text><text x=\"340\" y=\"60\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">D</text><text x=\"340\" y=\"76\" text-anchor=\"middle\" fill=\"#222\">(beyond the curve)</text><text x=\"376\" y=\"300\" text-anchor=\"start\" fill=\"#1a5fb4\" font-weight=\"bold\">PPC</text><text x=\"240\" y=\"340\" text-anchor=\"middle\" fill=\"#222\">Capital goods</text><text x=\"40\" y=\"180\" text-anchor=\"middle\" transform=\"rotate(-90 40 180)\">Consumer goods</text></svg>",
+      "caption": "Production points on, inside and beyond a PPC.",
+      "alt": "PPC with capital goods and consumer goods on the axes. Points A and B lie on the curve, C lies inside the curve and D lies beyond it."
+    },
+    {
+      "type": "explanation",
+      "heading": "What each position means",
+      "body": "**On the PPC (A and B).** All resources are used **fully and efficiently**. Output is at its maximum. To make more of one product, the economy must make less of the other.\n\n**Under the PPC (C).** Resources are **unused or used inefficiently**. For example, workers may be unemployed, factories may be standing empty, or workers may be in jobs that do not suit their skills. The economy could make more of **both** products without needing any extra resources.\n\n**Beyond the PPC (D).** This is **unattainable at present**. The economy does not have enough resources, or good enough technology, to produce this combination. It can be reached only if the economy grows and the whole PPC shifts outwards."
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Productive capacity",
+          "meaning": "The maximum output an economy can produce with its existing resources and technology."
+        },
+        {
+          "term": "Unemployed resources",
+          "meaning": "Factors of production that are available but not being used, such as workers without jobs."
+        },
+        {
+          "term": "Unattainable",
+          "meaning": "Cannot be reached with the resources and technology the economy has now."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "An economy is producing on its PPC. A fall in sales then causes many firms to close and their workers to lose their jobs. Explain what happens to the economy's production point.",
+      "steps": [
+        "Start with the position given: on the PPC, so all resources were being fully used.",
+        "Identify what changed. Workers and factories are now unused, so output of goods falls.",
+        "Ask whether the limit itself has moved. The workers and factories still exist, so the economy **could** still make as much as before. The PPC stays where it is.",
+        "Lower output with the same PPC means the production point is now inside the curve."
+      ],
+      "answer": "The production point moves from on the PPC to a point inside it. Labour and capital are now unemployed, so the economy makes less than its maximum, but the PPC itself does not move because the resources still exist."
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Saying a point inside the PPC is impossible. It **is** possible, but it wastes resources. Only points **beyond** the curve are unattainable.",
+        "Saying unemployment shifts the PPC inwards. The workers are still available, so the **production point** moves inside a curve that has not moved.",
+        "Saying one point on the curve is more efficient than another. Every point on the curve uses all resources; they differ only in the mix of products."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "When asked about the **significance** of a point, give its position **and** what that says about resources. 'C is inside the PPC' only describes the diagram. Add 'so some resources, such as labour, are unemployed or used inefficiently' to explain it."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "An economy is producing at a point inside its PPC. What does this show?",
+      "options": [
+        "Its technology has recently improved",
+        "Its output cannot be increased",
+        "Some of its resources are not fully used",
+        "All of its workers are employed"
+      ],
+      "answer": "C",
+      "explanation": "Output is below the maximum, so some resources are idle or used inefficiently."
+    },
+    {
+      "prompt": "Why can an economy not produce at a point beyond its PPC today?",
+      "options": [
+        "It lacks the resources or technology needed",
+        "Too many of its workers are unemployed",
+        "Its people do not want that many goods",
+        "It is making too much of one product"
+      ],
+      "answer": "A",
+      "explanation": "The PPC marks the maximum possible with existing resources and technology. Going further needs economic growth."
+    },
+    {
+      "prompt": "Which move lets an economy make more of both products without gaining any new resources?",
+      "options": [
+        "From one end of the PPC to the other",
+        "From a point on the PPC to one beyond it",
+        "From a point on the PPC to one inside it",
+        "From a point inside the PPC to one on it"
+      ],
+      "answer": "D",
+      "explanation": "Bringing idle resources back into use raises output of both products until the curve is reached."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE Economics 0455 syllabus, 1.4.2",
+    "Hoang and Ducie, Cambridge IGCSE and O Level Economics, pp. 23-26"
+  ]
+}

@@ -14,6 +14,9 @@ Read on demand, not all up front:
 - [docs/done-work.md](docs/done-work.md): roadmap step checklist. [docs/phases/](docs/phases/): one summary per merged phase.
 - [docs/syllabus-pdfs.md](docs/syllabus-pdfs.md): downloading the Cambridge PDFs (never committed), extracting and
   importing them, and switching syllabus editions as the learner moves up a year.
+- [docs/lesson-notes-status.md](docs/lesson-notes-status.md): how far ahead lesson notes reach. **Whenever Ian asks about
+  notes, first run `OPENIGCSE_TARGET=production pnpm notes:horizon`** and answer from the fresh table; keep every subject
+  two weeks ahead. Writing rules: [notes](docs/lesson-notes-writing.md), [questions](docs/question-bank-writing.md).
 - [docs/progress.md](docs/progress.md): honest gaps. [docs/working-practices.md](docs/working-practices.md): fetching rules.
 - [README.md](README.md): product tour.
 

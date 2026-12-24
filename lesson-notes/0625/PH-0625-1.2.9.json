@@ -1,0 +1,111 @@
+{
+  "objective_code": "PH-0625-1.2.9",
+  "summary": "Acceleration is the change in velocity per unit time, calculated with a = Δv/Δt and measured in m/s².",
+  "blocks": [
+    {
+      "type": "explanation",
+      "heading": "How quickly velocity changes",
+      "body": "**Acceleration** is the **change in velocity per unit time**. It tells you how much the velocity changes in each second.\n\n$$a = \\frac{\\Delta v}{\\Delta t}$$\n\n- $a$ = acceleration, in metres per second squared (m/s²)\n- $\\Delta v$ = change in velocity, in m/s\n- $\\Delta t$ = time taken for the change, in s\n\nThe symbol $\\Delta$ (delta) means **\"change in\"**. It is not a separate number. Work out the change like this:\n\n$$\\Delta v = \\text{final velocity} - \\text{initial velocity}$$"
+    },
+    {
+      "type": "diagram",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 200' font-family='Arial, sans-serif' font-size='13'><rect width='640' height='200' fill='#ffffff'/><text x='320' y='24' fill='#0f172a' text-anchor='middle' font-weight='bold'>Velocity increases by 3 m/s every second: acceleration = 3 m/s²</text><line x1='15' y1='130' x2='625' y2='130' stroke='#334155' stroke-width='2'/><path d='M 26 123 v -9 h 9 l 7 -9 h 16 l 7 9 h 9 v 9 z' fill='#2563eb'/><circle cx='37' cy='124' r='5' fill='#0f172a' stroke='#0f172a' stroke-width='1.5'/><circle cx='63' cy='124' r='5' fill='#0f172a' stroke='#0f172a' stroke-width='1.5'/><line x1='78' y1='114' x2='83.2' y2='114' stroke='#dc2626' stroke-width='3'/><polygon points='95,114 83.2,119.9 83.2,108.1' fill='#dc2626'/><text x='50' y='72' fill='#dc2626' text-anchor='middle' font-weight='bold'>2 m/s</text><text x='50' y='152' fill='#0f172a' text-anchor='middle'>t = 0 s</text><path d='M 107 123 v -9 h 9 l 7 -9 h 16 l 7 9 h 9 v 9 z' fill='#2563eb'/><circle cx='118' cy='124' r='5' fill='#0f172a' stroke='#0f172a' stroke-width='1.5'/><circle cx='144' cy='124' r='5' fill='#0f172a' stroke='#0f172a' stroke-width='1.5'/><line x1='159' y1='114' x2='189.7' y2='114' stroke='#dc2626' stroke-width='3'/><polygon points='201.5,114 189.7,119.9 189.7,108.1' fill='#dc2626'/><text x='131' y='72' fill='#dc2626' text-anchor='middle' font-weight='bold'>5 m/s</text><text x='131' y='152' fill='#0f172a' text-anchor='middle'>t = 1 s</text><path d='M 257 123 v -9 h 9 l 7 -9 h 16 l 7 9 h 9 v 9 z' fill='#2563eb'/><circle cx='268' cy='124' r='5' fill='#0f172a' stroke='#0f172a' stroke-width='1.5'/><circle cx='294' cy='124' r='5' fill='#0f172a' stroke='#0f172a' stroke-width='1.5'/><line x1='309' y1='114' x2='365.2' y2='114' stroke='#dc2626' stroke-width='3'/><polygon points='377,114 365.2,119.9 365.2,108.1' fill='#dc2626'/><text x='281' y='72' fill='#dc2626' text-anchor='middle' font-weight='bold'>8 m/s</text><text x='281' y='152' fill='#0f172a' text-anchor='middle'>t = 2 s</text><path d='M 476 123 v -9 h 9 l 7 -9 h 16 l 7 9 h 9 v 9 z' fill='#2563eb'/><circle cx='487' cy='124' r='5' fill='#0f172a' stroke='#0f172a' stroke-width='1.5'/><circle cx='513' cy='124' r='5' fill='#0f172a' stroke='#0f172a' stroke-width='1.5'/><line x1='528' y1='114' x2='609.7' y2='114' stroke='#dc2626' stroke-width='3'/><polygon points='621.5,114 609.7,119.9 609.7,108.1' fill='#dc2626'/><text x='500' y='72' fill='#dc2626' text-anchor='middle' font-weight='bold'>11 m/s</text><text x='500' y='152' fill='#0f172a' text-anchor='middle'>t = 3 s</text><text x='90.5' y='185' fill='#0f172a' text-anchor='middle' font-weight='bold'>+3 m/s</text><line x1='58' y1='167' x2='113.6' y2='167' stroke='#64748b' stroke-width='1.5'/><polygon points='123,167 113.6,171.7 113.6,162.3' fill='#64748b'/><text x='206' y='185' fill='#0f172a' text-anchor='middle' font-weight='bold'>+3 m/s</text><line x1='139' y1='167' x2='263.6' y2='167' stroke='#64748b' stroke-width='1.5'/><polygon points='273,167 263.6,171.7 263.6,162.3' fill='#64748b'/><text x='390.5' y='185' fill='#0f172a' text-anchor='middle' font-weight='bold'>+3 m/s</text><line x1='289' y1='167' x2='482.6' y2='167' stroke='#64748b' stroke-width='1.5'/><polygon points='492,167 482.6,171.7 482.6,162.3' fill='#64748b'/></svg>",
+      "caption": "A car with a constant acceleration of 3 m/s². The red velocity arrows grow by the same amount each second.",
+      "alt": "A car at 0, 1, 2 and 3 seconds with velocities 2, 5, 8 and 11 m/s. Each second the velocity increases by 3 m/s."
+    },
+    {
+      "type": "explanation",
+      "heading": "Units and signs",
+      "body": "An acceleration of 3 m/s² means the velocity changes by **3 m/s every second**. That is why seconds appear twice in the unit.\n\nIf an object moving forwards **slows down**, its final velocity is smaller than its initial velocity. $\\Delta v$ is then **negative**, and so is the acceleration. If the velocity is constant, $\\Delta v = 0$ and the acceleration is zero, however fast the object is moving.\n\nRearranged, the equation gives:\n\n$$\\Delta v = a \\times \\Delta t \\qquad\\qquad \\Delta t = \\frac{\\Delta v}{a}$$"
+    },
+    {
+      "type": "key_terms",
+      "terms": [
+        {
+          "term": "Acceleration",
+          "meaning": "Change in velocity per unit time."
+        },
+        {
+          "term": "Δ (delta)",
+          "meaning": "A symbol meaning \"change in\": final value minus initial value."
+        },
+        {
+          "term": "Metre per second squared (m/s²)",
+          "meaning": "The unit of acceleration: the change in velocity, in m/s, in each second."
+        }
+      ]
+    },
+    {
+      "type": "worked_example",
+      "question": "(a) A car speeds up from 8.0 m/s to 20 m/s in 6.0 s along a straight road. Calculate its acceleration. (b) It later brakes from 15 m/s to rest in 5.0 s. Calculate its acceleration while braking.",
+      "steps": [
+        "(a) Find the change in velocity: $\\Delta v = 20 - 8.0 = 12\\ \\text{m/s}$",
+        "Use the equation: $a = \\dfrac{\\Delta v}{\\Delta t} = \\dfrac{12}{6.0} = 2.0\\ \\text{m/s}^2$",
+        "(b) \"To rest\" means the final velocity is 0: $\\Delta v = 0 - 15 = -15\\ \\text{m/s}$",
+        "$a = \\dfrac{-15}{5.0} = -3.0\\ \\text{m/s}^2$. The minus sign shows that the car is slowing down."
+      ],
+      "answer": "(a) 2.0 m/s² (b) −3.0 m/s²"
+    },
+    {
+      "type": "worked_example",
+      "question": "A cyclist moving at 3.0 m/s accelerates at 0.50 m/s² for 8.0 s in a straight line. Calculate the final velocity.",
+      "steps": [
+        "Find the change in velocity: $\\Delta v = a \\times \\Delta t = 0.50 \\times 8.0 = 4.0\\ \\text{m/s}$",
+        "This is the **increase**, not the final velocity. Add it to the starting value: $3.0 + 4.0 = 7.0\\ \\text{m/s}$"
+      ],
+      "answer": "7.0 m/s"
+    },
+    {
+      "type": "mistakes",
+      "items": [
+        "Dividing the final velocity by the time. Subtract the initial velocity first, unless the object starts from rest.",
+        "Writing the unit as m/s. Acceleration is in **m/s²**.",
+        "Thinking a fast object must have a large acceleration. A plane at a constant 250 m/s in a straight line has zero acceleration.",
+        "Stopping at Δv when the question asks for the final velocity."
+      ]
+    },
+    {
+      "type": "exam_tip",
+      "body": "For **define**, write **change in velocity per unit time**; \"getting faster\" is not enough. In calculations, look for the phrases **from rest** (initial velocity 0) and **to rest** (final velocity 0), because they give you a value without a number."
+    }
+  ],
+  "checks": [
+    {
+      "prompt": "A motorcycle accelerates from 10 m/s to 25 m/s in 5.0 s. What is its acceleration?",
+      "options": [
+        "2.0 m/s²",
+        "5.0 m/s²",
+        "7.0 m/s²",
+        "3.0 m/s²"
+      ],
+      "answer": "D",
+      "explanation": "Δv = 25 − 10 = 15 m/s, so a = 15 ÷ 5.0 = 3.0 m/s². Using only the final velocity gives 5.0, which is wrong."
+    },
+    {
+      "prompt": "What does an acceleration of 4 m/s² mean?",
+      "options": [
+        "The object travels 4 metres in every second",
+        "The velocity changes by 4 m/s in every second",
+        "The velocity is 4 m/s for the whole journey",
+        "The velocity changes by 1 m/s every 4 seconds"
+      ],
+      "answer": "B",
+      "explanation": "Acceleration is the change in velocity per unit time, so the velocity changes by 4 m/s each second."
+    },
+    {
+      "prompt": "A ball rolling at 6.0 m/s in a straight line comes to rest in 4.0 s. What is its acceleration?",
+      "options": [
+        "−1.5 m/s²",
+        "+1.5 m/s²",
+        "−24 m/s²",
+        "−0.67 m/s²"
+      ],
+      "answer": "A",
+      "explanation": "Δv = 0 − 6.0 = −6.0 m/s, so a = −6.0 ÷ 4.0 = −1.5 m/s². It is negative because the ball slows down."
+    }
+  ],
+  "sources": [
+    "Cambridge IGCSE 0625 syllabus 2026-2028, 1.2.9",
+    "Duncan and Kennett, Cambridge IGCSE Physics (3rd edition), pp.22-23"
+  ]
+}

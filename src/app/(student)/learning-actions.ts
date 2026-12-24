@@ -6,9 +6,10 @@ import { z } from "zod";
 import { requireLearnerSession } from "@/lib/auth/learner-session";
 import { ERROR_TAG_VALUES } from "@/lib/assessment/marking";
 import { answerCheckpoint, answerTriviaCheckpoint, flagStuck, logLessonTime } from "@/lib/data/events";
-import { addCheckpointMistake, addTriviaMistake } from "@/lib/data/mistakes";
+import { addTriviaMistake, setMistakeReason } from "@/lib/data/mistakes";
 import { recordPendingReviews } from "@/lib/data/retention";
 import { finishPlanItem, reorderPeriod, skipPlanItem, startPlanItem } from "@/lib/data/timetable";
+import { getWrittenAnswer } from "@/lib/data/written-practice";
 import { SKIP_REASONS } from "@/lib/planning/today";
 
 /**
@@ -76,22 +77,13 @@ const notebookInput = z.object({
   category: z.enum(ERROR_TAG_VALUES),
 });
 
-export async function addCheckpointMistakeAction(input: { questionId: string; option: string; category: string }) {
+/** Why he got a quick check wrong. The wrong answer put itself in the notebook. */
+export async function setMistakeReasonAction(input: { questionId: string; category: string }) {
   const guard = await requireLearnerSession();
   if (!guard.ok) return guard;
-  const parsed = notebookInput.safeParse(input);
-  if (!parsed.success) return { ok: false as const, error: "Pick a category first." };
-
-  const result = await addCheckpointMistake(guard.learnerId, {
-    questionId: parsed.data.questionId,
-    option: parsed.data.option,
-    errorTag: parsed.data.category,
-  });
-  if (result.ok) {
-    revalidatePath("/review");
-    revalidatePath("/today");
-  }
-  return result;
+  const parsed = notebookInput.omit({ option: true }).safeParse(input);
+  if (!parsed.success) return { ok: false as const, error: "Pick a reason first." };
+  return setMistakeReason(parsed.data.questionId, parsed.data.category);
 }
 
 export async function addTriviaMistakeAction(input: { questionId: string; option: string; category: string }) {
@@ -152,4 +144,11 @@ export async function reorderPeriodAction(moves: Array<{ id: string; sequence: n
   const result = await reorderPeriod(guard.learnerId, parsed.data);
   if (result.ok) revalidatePath("/today");
   return result;
+}
+
+/** The model answer to a written practice question. Whoever may see it is decided in Postgres by question_answer(). */
+export async function showAnswerAction(questionId: string) {
+  const parsed = z.string().uuid().safeParse(questionId);
+  if (!parsed.success) return { ok: false as const, error: "That question could not be read." };
+  return getWrittenAnswer(parsed.data);
 }

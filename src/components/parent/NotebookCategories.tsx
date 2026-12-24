@@ -5,7 +5,9 @@ import { Save, Tag } from "lucide-react";
 import { useState, useTransition } from "react";
 
 import { recategoriseMistakeAction } from "@/app/(parent)/parent/(gated)/marking-desk/actions";
+import { StepMeter } from "@/components/student/StepMeter";
 import { ActionButton } from "@/components/ui/Button";
+import { MathText } from "@/components/ui/MathText";
 import { WriteError } from "@/components/ui/WriteError";
 import { EmptyState, Status } from "@/components/ui/primitives";
 import { ERROR_TAGS } from "@/lib/assessment/marking";
@@ -50,12 +52,13 @@ export function NotebookCategories({ items }: { items: Mistake[] }) {
           <div className="flex flex-wrap items-center gap-2">
             <span className="chip tabular">{item.objectiveCode}</span>
             <Status tone={item.source === "student" ? "info" : "neutral"}>
-              {item.source === "student" ? "Learner added" : "Marked"}
+              {item.source === "student" ? "Quick check" : "Marked work"}
             </Status>
+            <StepMeter done={item.streak} />
             {saved.includes(item.id) && <Status tone="success">Reason changed</Status>}
           </div>
 
-          <p className="mt-1.5 line-clamp-2 text-caption leading-relaxed text-secondary">{item.note}</p>
+          <p className="mt-1.5 line-clamp-2 text-caption leading-relaxed text-secondary"><MathText>{item.questionSnapshot}</MathText></p>
 
           <div className="mt-2 flex flex-wrap items-center gap-2">
             <label className="flex items-center gap-1.5 text-caption text-secondary">
