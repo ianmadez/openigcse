@@ -1,0 +1,1584 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.5.3",
+  "difficulty": "Intro",
+  "prompt": "Geologists discover a large deposit of lithium in a country, and mining begins. What is the main cause of the economic growth that is likely to follow?",
+  "options": [
+   "A decrease in the level of taxation",
+   "An increase in the quantity of resources",
+   "A decrease in the cost of borrowing",
+   "An increase in the quality of labour"
+  ],
+  "answer": "B",
+  "explanation": "The newly discovered deposit adds to the natural resources, or land, that the country can use. Nothing in the information suggests that workers are better trained or that loans and taxes have changed."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.5.3",
+  "difficulty": "Standard",
+  "prompt": "A country's real GDP grows by 6% a year, but many families in its cities say that their living standards are falling. Which effect of the growth would best explain this view?",
+  "options": [
+   "A wider range of jobs offered by new factories",
+   "Heavy traffic and air pollution from new factories",
+   "A larger choice of goods in the city's shops",
+   "Higher tax revenue being spent on city hospitals"
+  ],
+  "answer": "B",
+  "explanation": "Growth can harm health and quality of life when it brings pollution and overcrowding, and real GDP does not show this. More jobs, better hospitals and more choice are benefits of growth."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EC-0455-4.5.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A country's economy grows by 5% a year for ten years. Consumer spending doubles, firms open new electronics factories, and the share of electricity produced from coal rises from 30% to 55%.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain how higher consumer spending can cause economic growth.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Analyse two benefits of this economic growth for the country's people.",
+    "marks": 4
+   },
+   {
+    "label": "c",
+    "prompt": "Discuss whether the country should continue to aim for rapid economic growth.",
+    "marks": 6
+   }
+  ],
+  "model_answer": "(a) Consumer spending is part of total demand. When it rises, firms sell more, so they raise output, and real GDP increases.\n(b) New factories need workers, so unemployment falls and more families have a regular income. They can afford better food, housing and healthcare. The government also collects more tax from higher incomes and spending without raising tax rates. It can use this to improve schools and hospitals.\n(c) Rapid growth would continue to create jobs and reduce poverty. It would provide tax revenue for public services, and new technology in the factories may raise productivity. However, the growth relies more and more on coal, which causes air pollution, damages health and adds to climate change. Coal is also non-renewable. The gains may go mainly to factory owners and city workers, so the gap between rich and poor may widen. The country should continue to aim for growth if many people are still poor, but it would be better to accept a slightly lower rate and invest in cleaner energy so that the growth can last.",
+  "mark_scheme": "(a) Higher consumer spending raises total demand (1); so firms increase output or real GDP rises (1). (b) More jobs or higher incomes (1); so people can buy more goods and services or poverty falls (1); higher tax revenue (1); so public services can be improved (1). (c) Growth raises employment or incomes (1); developed, for example lower poverty or more tax revenue (1); pollution or health costs from coal (1); developed, for example non-renewable resources used up or future growth harmed (1); benefits may be unevenly shared, or inflation may rise (1); supported judgement (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.5.4",
+  "difficulty": "Standard",
+  "prompt": "A country's real GDP changes by the following amounts over six quarters:\nQuarter 1: +0.4%\nQuarter 2: -0.3%\nQuarter 3: +0.2%\nQuarter 4: -0.5%\nQuarter 5: -0.1%\nQuarter 6: +0.6%\nAt the end of which quarter could the economy first be said to have been in recession?",
+  "options": [
+   "Quarter 2",
+   "Quarter 3",
+   "Quarter 4",
+   "Quarter 5"
+  ],
+  "answer": "D",
+  "explanation": "A recession is a fall in real GDP for two quarters in a row or more. Output fell in quarter 2 but then recovered. It fell in both quarter 4 and quarter 5, so the definition is first met at the end of quarter 5."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.5.4",
+  "difficulty": "Standard",
+  "prompt": "How is a recession most likely to affect a government's budget if tax rates and benefit rates do not change?",
+  "options": [
+   "Tax revenue falls and spending on benefits falls",
+   "Tax revenue rises and spending on benefits rises",
+   "Tax revenue falls and spending on benefits rises",
+   "Tax revenue rises and spending on benefits falls"
+  ],
+  "answer": "C",
+  "explanation": "Incomes, profits and spending fall, so less tax is collected at the same rates. More people lose their jobs and claim benefits, so a budget deficit is likely to grow."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-4.5.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A war in a country destroys power stations, and many skilled workers move abroad. At the same time, frightened households cut their spending. Analyse how these events could cause a recession.",
+  "marks": 6,
+  "model_answer": "The loss of power stations reduces the quantity of capital. Factories cannot operate all day without electricity, so they produce less. Skilled workers moving abroad reduces the quantity of labour and also the average quality of the workers who remain, so productivity falls. Together these reduce the total supply of goods and services. Lower household spending reduces total demand. Shops order less, firms cut output and some make workers redundant, and those workers then spend less as well. With both supply and demand falling, real GDP is likely to fall for two quarters or more, which is a recession.",
+  "mark_scheme": "Quantity of capital falls (1); so firms can produce less (1); quantity or quality of labour falls (1); so output or productivity falls (1); lower household spending reduces total demand, so firms cut output or jobs (1); real GDP falls for at least two consecutive quarters, which is a recession (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.5.5",
+  "difficulty": "ExamLevel",
+  "prompt": "An economy has almost no spare workers or machines, and prices are beginning to rise faster. Which policy is most likely to promote long-run growth without adding much to inflation?",
+  "options": [
+   "Increasing the money supply available for loans",
+   "Cutting the rate of interest paid by households",
+   "Lowering the sales tax paid by consumers",
+   "Improving the skills of the labour force"
+  ],
+  "answer": "D",
+  "explanation": "The economy is close to its maximum output, so it needs more productive capacity. Training raises capacity, while the other three measures raise demand that firms cannot meet, which pushes prices up."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.5.5",
+  "difficulty": "Standard",
+  "prompt": "A country in recession has already cut its interest rate to 0.1%, but firms are still not investing. Which policy is now most likely to raise total demand quickly?",
+  "options": [
+   "A higher income tax rate for all full-time workers",
+   "Tighter limits on lending by commercial banks",
+   "Higher government spending on repairing bridges",
+   "A further small cut in the rate of interest"
+  ],
+  "answer": "C",
+  "explanation": "Government spending adds directly to demand even if firms lack confidence. There is almost no room to cut interest rates further, and higher taxes or less lending would reduce demand."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-4.5.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A government wants to increase its country's economic growth rate. It is considering cutting the tax on company profits from 30% to 20%. Discuss whether this would be an effective policy.",
+  "marks": 8,
+  "model_answer": "The tax cut would leave firms with more profit after tax. They could use it to buy better equipment or to pay for research, which would raise both total demand now and productive capacity later. A higher reward for success may also encourage new firms to start, and a low tax rate may attract multinational companies, bringing jobs and new technology.\n\nHowever, firms do not have to invest the extra profit. They may pay it to shareholders, some of whom live abroad. If firms expect weak sales, they will not expand whatever the tax rate. The government will probably collect less tax at first, so it may have to spend less on schools and roads, which also support growth. Other countries might cut their taxes too, which would remove the advantage.\n\nThe policy would work best when firms are confident and need funds. If the country's main problem is poor skills or unreliable electricity, spending on education and infrastructure would be more effective, although slower.",
+  "mark_scheme": "Firms keep more profit, so can invest more (1); which raises total demand or productive capacity (1); encourages new firms or enterprise (1); attracts multinational companies (1); extra profit may be saved or paid to shareholders, or low confidence limits investment (1); tax revenue may fall, with an opportunity cost (1); another limit, or a comparison with an alternative policy (1); supported judgement (1). Maximum 7 marks for a one-sided answer with a judgement."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.6.1",
+  "difficulty": "Intro",
+  "prompt": "Which person would be counted as unemployed?",
+  "options": [
+   "A cook without a job who is applying for work",
+   "A parent who has chosen to stay at home",
+   "A student who will look for work after exams",
+   "A retired nurse who does no paid work"
+  ],
+  "answer": "A",
+  "explanation": "To be unemployed a person must be without a job, and be willing and able to work and looking for it. The other three are not looking for a job, so they are outside the labour force."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.6.1",
+  "difficulty": "Standard",
+  "prompt": "A government says that its economy has reached full employment, but 3% of the labour force is unemployed. What is the best explanation?",
+  "options": [
+   "Some people of working age are in education",
+   "The government has counted retired people",
+   "Some people are always moving between jobs",
+   "The government has counted part-time workers"
+  ],
+  "answer": "C",
+  "explanation": "Full employment means the lowest level of unemployment that is possible, not zero, because there will always be some people changing jobs. Students and retired people are not in the labour force."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-4.6.1",
+  "difficulty": "Intro",
+  "prompt": "Define unemployment. Explain why a country with 2 million adults who do not have a job may have far fewer than 2 million unemployed people.",
+  "marks": 3,
+  "model_answer": "Unemployment is when people who are willing and able to work, and are looking for a job, cannot find one. Many adults without a job are not looking for work. For example, they may be retired, studying full time or caring for children at home. These people are economically inactive, so they are not counted as unemployed.",
+  "mark_scheme": "Unemployed people are without a job but willing and able to work (1); and are looking for work (1); many adults without a job, for example retired people or full-time students, are not in the labour force so are not counted (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.6.2",
+  "difficulty": "Standard",
+  "prompt": "A country has 40 million people of working age. Of these, 27 million are employed and 3 million are unemployed. What is its unemployment rate?",
+  "options": [
+   "7.5%",
+   "10%",
+   "11.1%",
+   "25%"
+  ],
+  "answer": "B",
+  "explanation": "The labour force is 27 million + 3 million = 30 million, and 3 ÷ 30 × 100 = 10%. Dividing by all people of working age gives 7.5%, and dividing by the number employed gives 11.1%."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.6.2",
+  "difficulty": "ExamLevel",
+  "prompt": "In a labour force survey, 200,000 people who were unemployed last year say that they have given up looking for work. No other figures have changed. What happens to the measured unemployment rate?",
+  "options": [
+   "It falls, because more people have found jobs",
+   "It is unchanged, as the same people lack jobs",
+   "It rises, because fewer people have jobs",
+   "It falls, although no more people have jobs"
+  ],
+  "answer": "D",
+  "explanation": "People who stop looking for work are no longer counted as unemployed or as part of the labour force. The rate falls even though employment has not risen, so the figure can give too favourable a picture."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EC-0455-4.6.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A labour force survey in a country finds that 18.4 million people are employed and 1.6 million are unemployed. A year later, 0.5 million more people are employed and the labour force has grown to 21 million.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how a labour force survey is used to measure unemployment.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the unemployment rate in the first year.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Calculate the unemployment rate in the second year.",
+    "marks": 2
+   },
+   {
+    "label": "d",
+    "prompt": "Explain how employment and unemployment could both rise in the same year.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) A sample of households is asked questions about work. People who have no job but are available for work and have looked for it recently are counted as unemployed, and the results are used to estimate the total for the country.\n(b) Labour force = 18.4 + 1.6 = 20 million. Unemployment rate = 1.6 ÷ 20 × 100 = 8%.\n(c) Employed = 18.9 million, so unemployed = 21 - 18.9 = 2.1 million. Unemployment rate = 2.1 ÷ 21 × 100 = 10%.\n(d) The labour force grew by 1 million, for example because of immigration or young people leaving school. Only half a million extra jobs were filled, so the others joined the unemployed.",
+  "mark_scheme": "(a) A sample of people or households is questioned (1); those without work, available and looking for work are counted as unemployed (1). (b) Labour force of 20 million (1); 8% (1). (c) 2.1 million unemployed (1); 10% (1). (d) The labour force grew, or a reason such as immigration or school leavers (1); by more than the number of new jobs (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.6.3",
+  "difficulty": "Intro",
+  "prompt": "Customers now use a mobile app for most of their banking. Banks close branches, and many counter staff cannot find work because employers want digital skills. What type of unemployment is this?",
+  "options": [
+   "Structural",
+   "Seasonal",
+   "Cyclical",
+   "Frictional"
+  ],
+  "answer": "A",
+  "explanation": "A lasting change in technology has reduced demand for the skills of counter staff. It would be cyclical if the jobs had been lost because of low total demand in a recession."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.6.3",
+  "difficulty": "Standard",
+  "prompt": "In one year, sales fall in nearly every industry in a country, and unemployment rises in all of its regions. Which type of unemployment is mainly responsible?",
+  "options": [
+   "Cyclical",
+   "Seasonal",
+   "Structural",
+   "Frictional"
+  ],
+  "answer": "A",
+  "explanation": "A fall in sales across the whole economy points to a lack of total demand, which causes cyclical unemployment. Structural unemployment would affect certain industries or regions much more than others."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EC-0455-4.6.3",
+  "difficulty": "Standard",
+  "prompt": "Three people in the same country have no job.\nKwame picked olives until the harvest ended in December.\nIngrid resigned from a design firm last week and has three interviews arranged.\nRavi was a typesetter, but newspapers now use software to do his work.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Identify the type of unemployment that each person is experiencing.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why Ravi may be unemployed for longer than Ingrid.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) Kwame: seasonal unemployment. Ingrid: frictional unemployment. Ravi: structural unemployment.\n(b) Ravi's skills are no longer needed because software has replaced his job, so there are few vacancies that he can fill. He will have to learn new skills before he can change occupation, and this takes time. Ingrid already has skills that employers want, so she only needs to choose between vacancies.",
+  "mark_scheme": "(a) Kwame seasonal (1); Ingrid frictional (1); Ravi structural (1). (b) Demand for Ravi's skills has fallen permanently, or he is occupationally immobile (1); he needs retraining, which takes time (1); Ingrid's skills are still in demand, so she is between jobs only for a short time (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.6.4",
+  "difficulty": "Intro",
+  "prompt": "How might a firm that wants to expand benefit from high unemployment in its area?",
+  "options": [
+   "It can sell more goods to local people",
+   "It can recruit workers more easily",
+   "It can pay a lower rate of tax on its profits",
+   "It can expect its workers to demand more pay"
+  ],
+  "answer": "B",
+  "explanation": "With many people looking for work, vacancies are filled quickly and there is less pressure to raise wages. Local sales are likely to fall, because unemployed people have less to spend."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.6.4",
+  "difficulty": "Standard",
+  "prompt": "What does a high level of unemployment mean for an economy's position on its production possibility curve (PPC) diagram?",
+  "options": [
+   "It is producing at the end of one PPC axis",
+   "It is producing at a point outside its PPC",
+   "It is producing at a point inside its PPC",
+   "It is moving along its PPC to a new point"
+  ],
+  "answer": "C",
+  "explanation": "Workers who could be producing are not being used, so output is below the maximum possible. A point outside the PPC cannot be reached with present resources."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-4.6.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A shipyard that employed 6,000 people in a coastal town closes. Two years later most of the workers are still without a job. Analyse the consequences for the workers and for the government.",
+  "marks": 6,
+  "model_answer": "The workers have lost their wages, so they can afford fewer goods and services and may use up savings or fall into debt. After two years their skills may be out of date and they may lose confidence, which makes it harder to find work. Some may suffer poor health because of stress. The government receives less income tax from the workers and less sales tax because spending in the town falls. It also has to pay more in unemployment benefits and perhaps healthcare. Its budget position worsens, so it may have to borrow more or spend less on other services, such as schools.",
+  "mark_scheme": "Workers' incomes fall (1); so living standards fall or debt rises (1); long unemployment leads to loss of skills, confidence or health, making it harder to find work (1); government tax revenue falls (1); spending on benefits rises (1); so the budget position worsens or there is an opportunity cost (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.6.5",
+  "difficulty": "Standard",
+  "prompt": "Which policy is most likely to reduce frictional unemployment?",
+  "options": [
+   "A lower interest rate for firms and families",
+   "A free website listing all job vacancies",
+   "A tax on goods imported from other countries",
+   "A long training course in a different trade"
+  ],
+  "answer": "B",
+  "explanation": "Frictionally unemployed people are between jobs, so better information shortens their search. Lower interest rates act on cyclical unemployment, and retraining is meant for structural unemployment."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.6.5",
+  "difficulty": "Standard",
+  "prompt": "A government pays for unemployed steelworkers to retrain as heating engineers, but few of them find jobs. Which fact would best explain why the policy was not effective?",
+  "options": [
+   "The economy was in a deep recession",
+   "The courses were offered free of charge",
+   "There was a shortage of heating engineers",
+   "The steelworks had closed permanently"
+  ],
+  "answer": "A",
+  "explanation": "Retraining helps only if firms are hiring. In a recession low total demand means few vacancies even for people with the right skills. Free courses and a shortage of engineers would have helped the policy."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-4.6.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A country has an unemployment rate of 12% because consumers and firms have sharply reduced their spending. Discuss whether cutting interest rates is the best policy to reduce this unemployment.",
+  "marks": 8,
+  "model_answer": "The cause is a lack of total demand, and lower interest rates are aimed at demand. Loans become cheaper, so firms may invest and families may buy cars and homes. People with existing loans have lower repayments and more to spend. The exchange rate may fall as well, which makes exports cheaper. As sales rise, firms need more workers, so cyclical unemployment falls.\n\nHowever, spending has fallen sharply, which suggests that confidence is low. People who fear losing their jobs may save rather than borrow, and firms will not invest if they cannot sell what they already make. Banks may also be unwilling to lend. It can take many months before lower rates affect jobs.\n\nHigher government spending might be a better choice, because it adds directly to demand and creates jobs even when confidence is low, although it may increase the budget deficit. The best policy is likely to be a mixture of the two, with interest rate cuts more effective once confidence begins to return.",
+  "mark_scheme": "Lower interest rates make borrowing cheaper (1); so consumer spending or investment rises (1); total demand rises and firms employ more workers (1); another channel, for example lower exchange rate or lower repayments on existing loans (1); low confidence may prevent borrowing (1); time lag, or banks unwilling to lend (1); compares with an alternative such as higher government spending (1); supported judgement (1). Maximum 7 marks for a one-sided answer with a judgement."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.7.1",
+  "difficulty": "Standard",
+  "prompt": "A country's inflation rate is 8% in one year, 5% in the next and 2% in the year after that. What is happening to the general price level?",
+  "options": [
+   "It is rising by the same amount each year",
+   "It is falling by the same amount each year",
+   "It is falling, and more slowly each year",
+   "It is rising, but more slowly each year"
+  ],
+  "answer": "D",
+  "explanation": "A positive inflation rate means that prices are still going up, so a falling rate means a slower rise. The price level would fall only if the rate became negative, which is deflation."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.7.1",
+  "difficulty": "Intro",
+  "prompt": "Which situation is an example of inflation?",
+  "options": [
+   "A rise in the price of cocoa after a poor harvest",
+   "A rise in the total output of an economy",
+   "A sustained fall in the general price level",
+   "A sustained rise in the general price level"
+  ],
+  "answer": "D",
+  "explanation": "Inflation is about prices as a whole, not the price of one product, and it continues over a period of time. A sustained fall in the general price level is deflation."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-4.7.1",
+  "difficulty": "Intro",
+  "prompt": "A student says: \"The price of tablets has fallen every year for five years, so the country must have deflation.\" Explain why this conclusion may be wrong.",
+  "marks": 3,
+  "model_answer": "Deflation is a sustained fall in the general price level, which means the average price of goods and services across the economy. Tablets are only one product. Their price may have fallen because technology has improved, while food, rent and transport have become more expensive, so the country could have inflation at the same time.",
+  "mark_scheme": "Deflation is a sustained fall in the general or average price level (1); the price of tablets is the price of only one product (1); other prices may have risen, so there could be inflation (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.7.2",
+  "difficulty": "ExamLevel",
+  "prompt": "In a consumer prices index (CPI), food has a weight of 40% and all other items have a weight of 60%. Food prices rise by 10% and the prices of all other items rise by 5%. What is the rate of inflation?",
+  "options": [
+   "7%",
+   "7.5%",
+   "10%",
+   "15%"
+  ],
+  "answer": "A",
+  "explanation": "The weighted rise is 0.40 × 10% + 0.60 × 5% = 4% + 3% = 7%. The simple average of the two price rises is 7.5%, but that ignores the fact that people spend less on food than on other items."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.7.2",
+  "difficulty": "Standard",
+  "prompt": "A country's consumer prices index (CPI) rises from 120 to 126 in one year. What is its rate of inflation for that year?",
+  "options": [
+   "5%",
+   "6%",
+   "20%",
+   "26%"
+  ],
+  "answer": "A",
+  "explanation": "The index has risen by 6 points from 120, and 6 ÷ 120 × 100 = 5%. An index rise of 6 points equals 6% only when the index starts at 100."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EC-0455-4.7.2",
+  "difficulty": "Standard",
+  "prompt": "A country's statistics office is preparing its consumer prices index (CPI). It uses a base year in which the index is 100.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how the office decides which products to include and what weight to give each one.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "The CPI is 108 in the third year and 113.4 in the fourth year. Calculate the rate of inflation in the fourth year.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why the CPI may not show how rising prices affect a particular household.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The office surveys households to find out what they buy. Products that a typical household buys are put in a basket. A product that takes a larger share of household spending, such as rent, is given a larger weight than one that takes a small share, such as salt.\n(b) (113.4 - 108) ÷ 108 × 100 = 5.4 ÷ 108 × 100 = 5%.\n(c) The basket is based on a typical household. A family that spends far more than average on petrol will be hit harder when petrol prices rise than the CPI suggests.",
+  "mark_scheme": "(a) A survey of household spending is carried out (1); products bought by a typical household are included in a basket (1); weights reflect the share of spending on each product (1). (b) 5.4 ÷ 108 (1); 5% (1). (c) The CPI is based on a typical or average household (1); a household with a different spending pattern will face a different rise in its cost of living (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.7.3",
+  "difficulty": "Standard",
+  "prompt": "A country imports most of its fuel, and its currency falls sharply in value. Transport firms raise their fares, and shops then raise their prices. What type of inflation is this?",
+  "options": [
+   "Demand-pull, because firms' costs have risen",
+   "Demand-pull, because total demand has risen",
+   "Cost-push, because firms' costs have risen",
+   "Cost-push, because total demand has risen"
+  ],
+  "answer": "C",
+  "explanation": "A weaker currency makes imported fuel dearer. Firms pass the higher cost on in higher prices, so the pressure comes from costs and not from extra spending."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.7.3",
+  "difficulty": "Standard",
+  "prompt": "Which event is most likely to cause demand-pull inflation in an economy that is close to full employment?",
+  "options": [
+   "A large increase in government spending",
+   "A large increase in tax on factory fuel",
+   "A large increase in the pay of all miners",
+   "A large increase in the world price of wheat"
+  ],
+  "answer": "A",
+  "explanation": "Extra government spending raises total demand when firms cannot easily produce more, so prices are pulled up. Dearer wheat, fuel or labour raises firms' costs, which leads to cost-push inflation."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-4.7.3",
+  "difficulty": "Standard",
+  "prompt": "Explain why a rapid increase in consumer spending is more likely to cause inflation when an economy is close to full employment than when it has many unemployed workers.",
+  "marks": 4,
+  "model_answer": "When consumer spending rises, total demand rises. If many workers and machines are unemployed, firms can use them to increase output, so they can meet the extra demand without raising prices much. Close to full employment there are few spare resources. Firms cannot increase output easily, so there is too much demand for the goods available and prices are pulled up. Firms may also raise wages to attract workers from each other, which increases their costs.",
+  "mark_scheme": "Higher consumer spending raises total demand (1); with unemployed resources firms can raise output to meet it (1); near full employment output cannot rise easily or resources are scarce (1); so demand exceeds supply and prices rise, which is demand-pull inflation (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.7.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A family borrows \\$10,000 for five years at a fixed interest rate of 4% a year. Soon afterwards the inflation rate rises to 9% and stays there. Who gains and who loses?",
+  "options": [
+   "The family and the lender both gain",
+   "The family gains and the lender loses",
+   "The family loses and the lender gains",
+   "The family and the lender both lose"
+  ],
+  "answer": "B",
+  "explanation": "The money repaid buys less than the money that was borrowed, and the 4% interest does not make up for prices rising by 9%. The real cost of the loan to the family falls, at the lender's expense."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.7.4",
+  "difficulty": "Standard",
+  "prompt": "A country's inflation rate is 8%, while the inflation rate of its main trading partners is 2%. If exchange rates do not change, what is the most likely effect on the country?",
+  "options": [
+   "Its current account moves towards a surplus",
+   "Its exporters gain a larger share of markets",
+   "Its exports become less competitive abroad",
+   "Its imports become less attractive at home"
+  ],
+  "answer": "C",
+  "explanation": "Its prices are rising faster than those of its partners, so its exports become relatively expensive. Imports look cheaper to its own consumers, and the current account is likely to worsen."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EC-0455-4.7.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A country's inflation rate rises from 3% to 10% in a year. Hassan is retired and receives a fixed pension of \\$600 a month. Leila is a lawyer whose pay rises by 12%. A local restaurant has to print new menus every month.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain what happens to the purchasing power of Hassan's pension.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why Leila may be better off in spite of the inflation.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Identify the type of cost that inflation creates for the restaurant and explain it.",
+    "marks": 2
+   },
+   {
+    "label": "d",
+    "prompt": "Explain how high inflation could reduce investment in the country.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Hassan still receives \\$600 a month, but prices are 10% higher. His pension buys fewer goods and services than before, so its purchasing power falls.\n(b) Leila's pay has risen by 12%, which is more than the 10% rise in prices. Her real income has increased by about 2%.\n(c) The restaurant faces menu costs. These are the costs of changing prices, such as printing new menus and altering the till each time.\n(d) When prices are rising quickly, firms find it difficult to predict their future costs and revenue. This uncertainty makes projects more risky, so firms may delay buying new equipment.",
+  "mark_scheme": "(a) The pension is fixed while prices rise (1); so it buys fewer goods or its real value falls (1). (b) Her pay rises by more than prices (1); so her real income rises (1). (c) Menu costs (1); the cost of having to change prices often (1). (d) Uncertainty about future costs, prices or profit (1); so firms delay or cancel investment (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.7.5",
+  "difficulty": "Standard",
+  "prompt": "Which pair of policies would both help to reduce demand-pull inflation?",
+  "options": [
+   "Lower income tax and a lower interest rate",
+   "Higher income tax and a lower interest rate",
+   "Lower income tax and a higher interest rate",
+   "Higher income tax and a higher interest rate"
+  ],
+  "answer": "D",
+  "explanation": "Higher income tax leaves people with less to spend, and a higher interest rate discourages borrowing and encourages saving. A lower tax or a lower interest rate would raise demand."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.7.5",
+  "difficulty": "Standard",
+  "prompt": "A government limits the pay rises of state employees to 1% during a period of high inflation. Prices continue to rise by 9%. Which fact best explains why the policy did little to reduce inflation?",
+  "options": [
+   "Most of the state employees spent less in shops",
+   "Most households expected prices to stop rising",
+   "Most of the price rises came from dearer imports",
+   "Most private firms also held down their pay rises"
+  ],
+  "answer": "C",
+  "explanation": "Limiting pay does not reduce the cost of imported food and fuel, so prices kept rising. Lower spending, smaller private pay rises and lower expected inflation would all have helped the policy to work."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-4.7.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A country's inflation rate is 11%. Consumer spending has grown quickly, and world food prices have also risen. Discuss whether raising the rate of interest would be an effective way to control inflation in this country.",
+  "marks": 8,
+  "model_answer": "A higher interest rate would deal with the part of inflation caused by fast-growing spending. Borrowing becomes more expensive and saving more rewarding, so consumers buy less on credit. Families with loans have larger repayments and less to spend. Total demand grows more slowly, so firms find it harder to raise prices. The currency may also appreciate as people abroad want to save in the country. This makes imports, including food, cheaper.\n\nHowever, part of the inflation is cost-push. A higher interest rate cannot lower world food prices, and people still have to buy food. Firms with loans face higher costs, which they may pass on. Investment may fall, which lowers growth and may cause unemployment. It may also take a year or more for the policy to have its full effect.\n\nRaising the interest rate is likely to be partly effective. It will reduce demand-pull pressure, but the government may also need supply-side measures, such as helping farmers to grow more food, to reduce costs in the long run.",
+  "mark_scheme": "Higher interest rate discourages borrowing or encourages saving (1); so consumer spending and total demand fall or grow more slowly (1); demand-pull pressure on prices falls (1); currency may appreciate, making imports cheaper (1); it does not remove the cost-push cause, world food prices (1); it may reduce investment, growth or employment (1); a time lag, firms' higher loan costs or a comparison with another policy (1); supported judgement (1). Maximum 7 marks for a one-sided answer with a judgement."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-5.1.1",
+  "difficulty": "Standard",
+  "prompt": "A country's real GDP is \\$90 billion and its population is 15 million. Ten years later its real GDP is \\$120 billion and its population is 24 million. What has happened to real GDP per head?",
+  "options": [
+   "It has fallen by \\$1,000",
+   "It has fallen by \\$2,250",
+   "It has risen by \\$2,000",
+   "It has risen by \\$1,000"
+  ],
+  "answer": "A",
+  "explanation": "Real GDP per head was \\$90 billion ÷ 15 million = \\$6,000 and is now \\$120 billion ÷ 24 million = \\$5,000. Total output rose, but the population grew faster. A rise of \\$2,000 would ignore the growth in population."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-5.1.1",
+  "difficulty": "Standard",
+  "prompt": "Two countries have the same real GDP per head, but country X has a much higher Human Development Index (HDI) than country Y. Which fact could explain the difference?",
+  "options": [
+   "Children in X spend more years at school",
+   "Cities in X have much lower air pollution",
+   "People in X have more freedom to vote",
+   "Workers in X enjoy more hours of leisure"
+  ],
+  "answer": "A",
+  "explanation": "The HDI combines income per head with education and life expectancy, so more years of schooling would raise it. Leisure, pollution and political freedom affect living standards, but the HDI does not measure them directly."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-5.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Analyse why the Human Development Index (HDI) may be a better indicator of living standards than real GDP per head, but still does not give a complete picture.",
+  "marks": 6,
+  "model_answer": "Real GDP per head measures only average output or income. The HDI includes income per head but adds two other components: education, measured by years of schooling, and health, measured by life expectancy. These matter because people who live long lives and are educated have better opportunities, even if their incomes are modest. The HDI is therefore broader. However, it is still an average, so it hides differences between rich and poor, or between men and women. It also leaves out things that affect daily life, such as pollution, crime and working hours, so two countries with the same HDI may offer very different living standards.",
+  "mark_scheme": "Real GDP per head considers only output or income (1); the HDI also includes education (1); and life expectancy or health (1); explains why this makes it a wider measure of living standards (1); the HDI is an average, so hides inequality (1); it leaves out other influences, for example pollution, crime or leisure (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-5.1.2",
+  "difficulty": "Standard",
+  "prompt": "In country P the richest 10% of people receive 24% of total income. In country Q they receive 51%. Real GDP per head is the same in both. What can be concluded?",
+  "options": [
+   "Average income is higher in Q than in P",
+   "Total output is greater in Q than in P",
+   "Income is more evenly distributed in P",
+   "Every person in P is richer than those in Q"
+  ],
+  "answer": "C",
+  "explanation": "The richest group takes a much smaller share of income in P, so income is shared more evenly there. Average income is the same, and nothing is known about population, so total output cannot be compared."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-5.1.2",
+  "difficulty": "Standard",
+  "prompt": "Within one country, average incomes in the capital are three times those in a mountain region. Which fact is most likely to cause this difference?",
+  "options": [
+   "The mountain region pays the same tax rates",
+   "The mountain region has a smaller population",
+   "The capital has more high-skilled service jobs",
+   "The capital has a higher price for housing"
+  ],
+  "answer": "C",
+  "explanation": "High-skilled service jobs usually pay much more than small-scale farming or casual work. A small population does not by itself make average income low, and dearer housing is more a result of high incomes than a cause."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EC-0455-5.1.2",
+  "difficulty": "Standard",
+  "prompt": "Country R has a real GDP per head of \\$4,000, one doctor for every 3,000 people and an adult literacy rate of 62%. Country S has a real GDP per head of \\$31,000, one doctor for every 300 people and an adult literacy rate of 99%.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain how the literacy rates could help to cause the difference in real GDP per head.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain how the difference in the number of doctors could affect living standards.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why some people in country R may have a higher living standard than some people in country S.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Workers who can read and write are easier to train and can do more skilled jobs. Productivity is therefore higher in S, so its output and incomes per head are higher.\n(b) People in S can see a doctor more quickly, so illnesses are treated earlier. They live longer and healthier lives, which is part of a high living standard.\n(c) Real GDP per head is an average, and income is not shared equally. A successful business owner in R may earn far more than an unemployed person in S.",
+  "mark_scheme": "(a) Higher literacy raises skills or productivity (1); so output or incomes per head are higher (1). (b) Better access to healthcare (1); so people are healthier or live longer (1). (c) Real GDP per head is an average (1); income is unevenly distributed, so a rich person in R may earn more than a poor person in S (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-5.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "In one country the income of every person, rich or poor, doubles in real terms over 20 years. What is the most likely effect on poverty?",
+  "options": [
+   "Absolute poverty falls, relative poverty is unchanged",
+   "Absolute poverty falls, relative poverty also falls",
+   "Absolute poverty rises, relative poverty is unchanged",
+   "Absolute poverty is unchanged, relative poverty falls"
+  ],
+  "answer": "A",
+  "explanation": "More people can now afford basic needs, so absolute poverty falls. Each person's income compared with the average is the same as before, so relative poverty does not change."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-5.2.1",
+  "difficulty": "Intro",
+  "prompt": "Which person is living in absolute poverty?",
+  "options": [
+   "Someone who has less income than they had last year",
+   "Someone who cannot afford a holiday like their neighbours",
+   "Someone who cannot afford enough food and clean water",
+   "Someone who earns less than half of the average income"
+  ],
+  "answer": "C",
+  "explanation": "Absolute poverty means being unable to afford basic needs such as food, clean water and shelter. Being poor compared with the average, or with neighbours, is relative poverty."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-5.2.1",
+  "difficulty": "Standard",
+  "prompt": "Marta lives in a high-income country. She has a small heated flat and enough to eat, but her income is well below average and she cannot afford internet access or school trips for her children. Explain whether Marta is in absolute or relative poverty.",
+  "marks": 4,
+  "model_answer": "Marta is not in absolute poverty, because she can afford her basic needs: she has shelter, warmth and food. She is in relative poverty, because her income is low compared with other people in her country. Her family cannot take part in activities that most people there regard as normal, such as using the internet at home and going on school trips.",
+  "mark_scheme": "Absolute poverty is being unable to afford basic needs (1); Marta has food and shelter, so she is not in absolute poverty (1); relative poverty is having a low income compared with others in the same country (1); she cannot afford things that most people there consider normal, so she is in relative poverty (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-5.2.2",
+  "difficulty": "Intro",
+  "prompt": "Bui works 50 hours a week in a laundry but cannot afford enough food for her two children. Which cause of poverty does this best show?",
+  "options": [
+   "Unemployment",
+   "Low wages",
+   "Poor health",
+   "Old age"
+  ],
+  "answer": "B",
+  "explanation": "Bui has a full-time job, so the problem is what she is paid and not a lack of work. Having a job does not always protect a family from poverty."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-5.2.2",
+  "difficulty": "Intro",
+  "prompt": "Rainfall in a farming region has been far below normal for five years. Families who used to sell cattle now have none left. Which cause of poverty is most important here?",
+  "options": [
+   "A lack of skilled jobs",
+   "A low minimum wage",
+   "An ageing population",
+   "An environmental factor"
+  ],
+  "answer": "D",
+  "explanation": "Long drought has destroyed the grazing land and the animals that families depended on for income. Wages, skills and age are not mentioned as the source of the problem."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-5.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Analyse how illness can cause poverty, and how poverty can then cause more illness.",
+  "marks": 5,
+  "model_answer": "A worker who is seriously ill may be unable to work and so loses their wages. If there is no free healthcare, the family also has to pay for treatment, perhaps by borrowing or selling land or tools that it uses to earn an income. The family becomes poorer. It can then afford less nutritious food and may live in crowded housing without clean water. This makes further illness more likely, so the family works less and earns less again. A cycle of poverty is created that is hard to escape.",
+  "mark_scheme": "Illness prevents people from working or lowers productivity (1); so income falls (1); medical costs use up savings or lead to debt (1); poverty means poor food, housing, water or access to healthcare (1); which causes more illness and lowers earnings again, creating a cycle (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-5.2.3",
+  "difficulty": "Standard",
+  "prompt": "A government wants to redistribute income from high earners to low earners. Which pair of measures would do this most directly?",
+  "options": [
+   "A higher sales tax on all food and higher state benefits",
+   "A higher sales tax on all food and lower state benefits",
+   "A more progressive income tax and lower state benefits",
+   "A more progressive income tax and higher state benefits"
+  ],
+  "answer": "D",
+  "explanation": "A more progressive tax takes a larger share from high incomes, and benefits raise low incomes. A sales tax on food takes a larger share of income from the poor, because they spend more of their income on food."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-5.2.3",
+  "difficulty": "Standard",
+  "prompt": "A country raises its national minimum wage in order to reduce poverty. Which group is least likely to be helped?",
+  "options": [
+   "Young people with low-paid shop work",
+   "Cleaners who are paid the old minimum wage",
+   "Retired people who live on a small pension",
+   "Parents with part-time jobs in fast food"
+  ],
+  "answer": "C",
+  "explanation": "A minimum wage raises the income only of people who have paid jobs. Poverty among retired people needs other policies, such as higher state pensions."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EC-0455-5.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "In a low-income country, 35% of people live in absolute poverty. Most of them are farm workers who left school before the age of 12. The government has \\$500 million to spend. It can either give cash benefits to the poorest families or build and staff new schools.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain how cash benefits could reduce poverty.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain one disadvantage of using cash benefits.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Discuss whether spending the money on schools would be a better way to reduce poverty.",
+    "marks": 6
+   }
+  ],
+  "model_answer": "(a) The benefits raise the incomes of the poorest families straight away, so they can buy more food, medicine and clothing.\n(b) The benefits must be paid every year. This has an opportunity cost, because the money cannot be used for hospitals or roads.\n(c) Education deals with an important cause of poverty in this country. Children who stay at school longer gain skills, so they can get better-paid jobs outside farming. Their higher productivity also attracts firms and raises economic growth, which creates more jobs, and the effect lasts for their whole working lives. However, children will not start work for many years, so families who are hungry now are not helped. Some children may not attend because their parents need them to work on farms. There must also be jobs for them when they leave school. Schools are the better long-run policy, but some cash benefits are needed as well, perhaps paid on condition that children attend school.",
+  "mark_scheme": "(a) Benefits raise the income of poor families (1); so they can afford more basic needs (1). (b) Identifies a disadvantage, for example cost to the government or less incentive to work (1); explains it, for example opportunity cost (1). (c) Education raises skills or qualifications (1); so people can obtain better-paid jobs (1); it has lasting effects or raises productivity and growth (1); benefits take many years to appear (1); another limit, for example children needed for farm work, lack of teachers or lack of jobs (1); supported judgement (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-5.3.1",
+  "difficulty": "Standard",
+  "prompt": "In one year a country has a birth rate of 18 per 1,000 people, a death rate of 10 per 1,000 and net migration of -3 per 1,000. By what percentage does its population grow?",
+  "options": [
+   "0.5%",
+   "0.8%",
+   "1.1%",
+   "5%"
+  ],
+  "answer": "A",
+  "explanation": "Growth per 1,000 people is 18 - 10 - 3 = 5, and 5 per 1,000 is 0.5%. Leaving out migration gives 0.8%, and adding it instead of subtracting it gives 1.1%."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-5.3.1",
+  "difficulty": "Standard",
+  "prompt": "A high-income country with very good hospitals has a higher death rate than a poorer country. What is the most likely reason?",
+  "options": [
+   "It has a lower life expectancy at birth",
+   "It has a larger proportion of old people",
+   "It has a higher rate of infant mortality",
+   "It has a smaller proportion of old people"
+  ],
+  "answer": "B",
+  "explanation": "The death rate is the number of deaths per 1,000 people in a year. Where many people are elderly there are more deaths, even with good healthcare. Good hospitals make high infant mortality and low life expectancy unlikely."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-5.3.1",
+  "difficulty": "Standard",
+  "prompt": "Explain two reasons why birth rates are often lower in high-income countries than in low-income countries.",
+  "marks": 4,
+  "model_answer": "First, women in high-income countries usually stay longer in education and have better job opportunities. Leaving work to bring up children means giving up a good income, so many have fewer children and have them later. Second, children in low-income countries may be needed to work on family farms or to support their parents in old age. In high-income countries there are state pensions and children must attend school, so parents have less financial reason to have a large family.",
+  "mark_scheme": "Identifies one reason, for example more education and careers for women (1); explains how it lowers the birth rate (1); identifies a second reason, for example less need for children's income, pensions, lower infant mortality or better access to contraception (1); explains how it lowers the birth rate (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-5.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "An island's resources and technology do not change. Average output per head would be \\$7,000 with a population of 2 million, \\$9,000 with 3 million, \\$9,500 with 4 million and \\$8,800 with 5 million. The population is now 5 million. What does this suggest?",
+  "options": [
+   "The island has its highest living standards",
+   "The island has its optimum population",
+   "The island is overpopulated",
+   "The island is underpopulated"
+  ],
+  "answer": "C",
+  "explanation": "The optimum population is the size at which output per head is highest, here about 4 million. With 5 million people output per head is lower, so there are too many people for the resources available."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-5.3.2",
+  "difficulty": "Standard",
+  "prompt": "The share of a country's population aged over 65 is rising quickly, and its birth rate is falling. What is the most likely effect in the next few years?",
+  "options": [
+   "More pension spending for each worker to support",
+   "More school places needed for each teacher to fill",
+   "More income tax revenue from each retired person",
+   "More young workers entering the country's labour force"
+  ],
+  "answer": "A",
+  "explanation": "An ageing population means more dependants and fewer workers paying tax to support them. With fewer births, the need for school places falls and the number of young workers will shrink."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EC-0455-5.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "The population of a small country rises from 4 million to 5 million in ten years. Most of the increase is caused by the immigration of people aged between 20 and 35, and two-thirds of the immigrants are men.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Define optimum population.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Explain one effect that the change in gender distribution could have on the country.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Discuss whether the increase in population will benefit the country's economy.",
+    "marks": 6
+   }
+  ],
+  "model_answer": "(a) Optimum population is the population size at which output per head is at its maximum, given the resources available.\n(b) There will be more men than women among young adults. With relatively few women, the number of births may stay low, so the natural increase in population will be small.\n(c) The immigrants are of working age, so the labour force grows. Firms can fill vacancies, output rises and the government collects more income tax. As they are young, they need little healthcare and no pensions, so the ratio of dependants to workers falls. However, a rise of 25% in ten years could put pressure on housing, roads and hospitals. If jobs are scarce, unemployment may rise or wages may fall. Some immigrants may also send much of their income to families abroad, which reduces spending in the country. The increase is likely to be beneficial if the country was below its optimum population and had vacancies, but less so if land and housing were already short.",
+  "mark_scheme": "(a) The population size at which output per head is highest (1). (b) Identifies an effect, for example a low birth rate or more workers for certain occupations (1); explains the link to there being more men than women (1). (c) Larger labour force raises output (1); more tax revenue or fewer dependants per worker (1); developed point on skills, vacancies or demand (1); pressure on housing, services or land (1); possible unemployment, lower wages or money sent abroad (1); supported judgement, for example whether the country was below its optimum population (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-5.4.1",
+  "difficulty": "Standard",
+  "prompt": "In one country, 60% of workers are in agriculture but they produce only 20% of total output. What does this show about agriculture there?",
+  "options": [
+   "Agriculture produces less in total every year",
+   "Output per worker is lower than in other sectors",
+   "Agriculture produces more in total than industry",
+   "Output per worker is higher than in other sectors"
+  ],
+  "answer": "B",
+  "explanation": "If 60% of workers produce 20% of output, the average farm worker produces much less than a worker elsewhere. The figures do not compare agriculture with industry alone or show any change over time."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-5.4.1",
+  "difficulty": "Standard",
+  "prompt": "Why might a low level of saving help to keep a country's income low?",
+  "options": [
+   "Households have less to spend on basic goods",
+   "Banks have to charge less interest on loans",
+   "Banks have less money to lend for investment",
+   "Households have to pay more tax on savings"
+  ],
+  "answer": "C",
+  "explanation": "Low saving means that few funds are available for firms to borrow, so less capital is bought and productivity stays low. Low incomes then make it hard to save, which continues the cycle."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EC-0455-5.4.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Country M has a population growth rate of 2.9% a year. Investment is 12% of GDP, and 58% of its workers are in the primary sector. Country N has a population growth rate of 0.4% a year. Investment is 31% of GDP, and 4% of its workers are in the primary sector.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Identify which country is likely to have the higher income per head and give one piece of evidence.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain how the difference in investment could affect productivity in the two countries.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Analyse why country M's rapid population growth may make it difficult to raise living standards.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) Country N, because only 4% of its workers are in the primary sector, and high-income countries usually have large secondary and tertiary sectors.\n(b) Country N spends a much larger share of its GDP on capital goods such as machines and roads. Its workers have more and newer equipment, so each worker produces more. In country M, investment may be only just enough to replace old capital, so output per worker grows slowly.\n(c) If real GDP grows by less than 2.9% a year, output per head falls. Rapid growth usually means that there are many children, so each worker has to support more dependants and families can save little. The government must spend more just to provide the same number of school places and clinics per person, which leaves less to improve their quality. There may also be too few jobs for the young people who enter the labour force each year.",
+  "mark_scheme": "(a) Country N (1); a relevant piece of evidence, for example small primary sector or high investment (1). (b) Higher investment gives workers more or better capital in N (1); so output per worker is higher or rises faster (1); low investment in M limits its productivity growth (1). (c) GDP must grow faster than population for output per head to rise (1); many children mean a high number of dependants or low saving (1); more spending needed on schools and healthcare to keep the same standard (1); pressure on jobs, land or resources (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.1.1",
+  "difficulty": "Intro",
+  "prompt": "What is the best economic basis for a country to specialise in producing flowers for export?",
+  "options": [
+   "It can grow them in larger quantities than its people need",
+   "It can buy them from other countries at a lower price",
+   "It can grow them without the use of any imported goods",
+   "It can grow them at a lower cost than other countries can"
+  ],
+  "answer": "D",
+  "explanation": "A country gains by using its resources where they are most productive compared with other countries. Having a surplus does not show that the resources could not be better used to make something else."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.1.1",
+  "difficulty": "Standard",
+  "prompt": "A small island country earns 85% of its export revenue from vanilla. Which event shows most clearly the danger of such specialisation?",
+  "options": [
+   "A plant disease destroys most of the vanilla crop",
+   "A new machine reduces the cost of drying vanilla",
+   "A rise in foreign incomes increases sales of vanilla",
+   "A new road reduces the time needed to reach the port"
+  ],
+  "answer": "A",
+  "explanation": "When a country depends on one product, a failed crop or a fall in demand cuts most of its export revenue and many jobs at once. The other events would help the vanilla industry."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "EC-0455-6.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "With all its resources, country J can produce either 60 million tonnes of rice or 20 million cars a year. Country K can produce either 30 million tonnes of rice or 30 million cars. Calculate the opportunity cost of one car in each country and explain which country should specialise in cars.",
+  "marks": 4,
+  "model_answer": "In country J, 20 million cars cost 60 million tonnes of rice, so one car costs 60 ÷ 20 = 3 tonnes of rice.\nIn country K, 30 million cars cost 30 million tonnes of rice, so one car costs 30 ÷ 30 = 1 tonne of rice.\nCountry K should specialise in cars, because it gives up less rice for each car that it makes. Its resources are better suited to car production.",
+  "mark_scheme": "One car costs 3 tonnes of rice in J (1); one car costs 1 tonne of rice in K (1); K should specialise in cars (1); because it gives up less rice, or has the lower opportunity cost (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.1.2",
+  "difficulty": "Intro",
+  "prompt": "Which situation is an example of free trade?",
+  "options": [
+   "Goods are exported with help from government subsidies",
+   "Goods are given to other countries without any payment",
+   "Goods are sold abroad only by firms owned by the state",
+   "Goods move between countries without tariffs or quotas"
+  ],
+  "answer": "D",
+  "explanation": "Free trade is international trade without restrictions or protection. The goods are still paid for, and a subsidy to exporters interferes with trade."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.1.2",
+  "difficulty": "Standard",
+  "prompt": "Two countries remove all barriers to trade between them. Which group is most likely to lose in the short run?",
+  "options": [
+   "Firms that use imported parts to make their own products",
+   "Workers in firms with higher costs than foreign rivals",
+   "Workers in firms that already export most of their output",
+   "Consumers who buy many of the goods that are imported"
+  ],
+  "answer": "B",
+  "explanation": "High-cost firms can no longer hide behind tariffs, so they may lose sales and cut jobs. Exporters gain a larger market, and buyers of imported goods and parts pay lower prices."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-6.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Analyse how free trade can benefit both consumers and firms in a country.",
+  "marks": 6,
+  "model_answer": "Consumers can buy goods from all over the world without paying tariffs, so prices are lower and there is more choice. For instance, they can buy fruit that does not grow in their own climate. Foreign competition also gives home firms a reason to improve quality. Firms benefit because they can sell to a much larger market. Producing more allows them to gain economies of scale, which lowers their average costs. They can also buy raw materials and machinery from the cheapest supplier in the world, so their costs of production fall and they are better able to compete.",
+  "mark_scheme": "Consumers pay lower prices without tariffs or because of competition (1); greater choice or variety (1); better quality as firms compete (1); firms have access to a larger market (1); so they can gain economies of scale or higher revenue (1); firms can import cheaper raw materials or equipment, lowering costs (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.2.1",
+  "difficulty": "Intro",
+  "prompt": "What is meant by globalisation?",
+  "options": [
+   "The process by which countries become equal in average income",
+   "The process by which governments protect their own industries",
+   "The process by which countries become more closely connected",
+   "The process by which one country gains control over others"
+  ],
+  "answer": "C",
+  "explanation": "Globalisation is the growing connection between countries through trade, investment, communication and the movement of people. It does not mean that all countries have the same income or government."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.2.1",
+  "difficulty": "Standard",
+  "prompt": "Which change is the clearest sign of increasing globalisation?",
+  "options": [
+   "A rising number of countries limit foreign investment",
+   "A rising share of world output is sold in local markets",
+   "A rising share of world output is sold across borders",
+   "A rising number of countries produce all their own food"
+  ],
+  "answer": "C",
+  "explanation": "When more of what the world produces crosses borders, economies depend more on one another. Producing only for local markets or limiting foreign investment makes countries less connected."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-6.2.1",
+  "difficulty": "Intro",
+  "prompt": "Define globalisation. Use the following information to show how it can be seen in one product: a pair of headphones is designed in Denmark, uses parts from Malaysia, is assembled in Vietnam and is sold in Brazil.",
+  "marks": 3,
+  "model_answer": "Globalisation is the process by which economies become more connected and dependent on each other through trade, investment and communication. The headphones show this because their production is spread across Denmark, Malaysia and Vietnam, with each country doing one part of the work. The finished product is then sold in Brazil, so consumers there depend on firms and workers in several other countries.",
+  "mark_scheme": "Globalisation is the growing connection or interdependence between countries (1); production is spread over several countries (1); the product or its parts are traded internationally, linking consumers and producers in different countries (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.2.2",
+  "difficulty": "Standard",
+  "prompt": "The use of very large container ships has cut the cost of sending a television from Asia to Africa. What is the most likely effect on globalisation?",
+  "options": [
+   "It decreases, as distant firms can compete on price",
+   "It decreases, as firms sell only to nearby customers",
+   "It increases, as distant firms can compete on price",
+   "It increases, as firms sell only to nearby customers"
+  ],
+  "answer": "C",
+  "explanation": "Lower transport costs mean that goods made far away can be sold at prices close to those of local goods. International trade grows and economies become more connected."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A clothing company moves its factories from a high-income country to a low-income country. Which pair of effects on income distribution is most likely?",
+  "options": [
+   "Low-skilled wages rise at home, wages rise in the host country",
+   "Low-skilled wages fall at home, wages fall in the host country",
+   "Low-skilled wages fall at home, wages rise in the host country",
+   "Low-skilled wages rise at home, wages fall in the host country"
+  ],
+  "answer": "C",
+  "explanation": "Demand for low-skilled workers falls in the country that loses the factories and rises in the country that gains them. Globalisation can therefore widen the income gap inside a rich country while narrowing the gap between countries."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EC-0455-6.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Between 2010 and 2025, a country cut its average tariff from 24% to 6%, and the share of its people with fast internet access rose from 11% to 78%. Its exports of computer services grew eightfold, and its forests were cleared more quickly to grow crops for export.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain how the two changes described could have increased globalisation.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Analyse one advantage and one disadvantage of these changes for the country's development.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) Lower tariffs make imported goods cheaper, so trade between this country and others increases. Fast internet reduces the cost of communicating. Firms can deliver computer services to customers abroad within seconds, so services can be traded over long distances.\n(b) An advantage is the growth of exports of computer services. This creates skilled jobs and higher incomes, and the government can collect more tax to spend on education and healthcare. A disadvantage is that forests are being cleared. This damages the soil and wildlife and adds to climate change, so farm output may fall in the future and the development may not be sustainable.",
+  "mark_scheme": "(a) Lower tariffs reduce the price of imports (1); so international trade rises (1); faster internet lowers communication costs (1); so services can be sold to, or work done for, other countries (1). (b) Advantage identified, for example skilled jobs or higher export revenue (1); linked to development, for example incomes, tax revenue or education (1); disadvantage identified, for example deforestation or more competition for home firms (1); linked to development, for example lower future output or unsustainable growth (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.2.3",
+  "difficulty": "Intro",
+  "prompt": "What makes a company a multinational company (MNC)?",
+  "options": [
+   "It exports its products to many countries",
+   "It produces in more than one country",
+   "It employs workers of many nationalities",
+   "It buys raw materials from other countries"
+  ],
+  "answer": "B",
+  "explanation": "An MNC has factories, offices or other operations in at least two countries. A firm that exports or uses imported materials may produce in only one country."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.2.3",
+  "difficulty": "Standard",
+  "prompt": "A Japanese company builds a tractor factory in Zambia. What is a likely disadvantage of this for Zambia, the host country?",
+  "options": [
+   "Profits from the factory may be sent to Japan",
+   "Local workers may be trained to use new machines",
+   "Tax revenue from company profits may increase",
+   "Fewer tractors may need to be imported from abroad"
+  ],
+  "answer": "A",
+  "explanation": "Profit sent to the home country flows out of the host country and may not be spent there. Training, lower imports and higher tax revenue are all possible benefits for the host."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-6.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A low-income country is offered a large new copper mine by a foreign multinational company (MNC). Discuss whether the government should welcome the MNC.",
+  "marks": 8,
+  "model_answer": "The mine would create jobs directly and also for local firms that supply food, transport and repairs. Workers may learn skills that they can use elsewhere. The government would gain tax revenue to spend on schools and healthcare, and exports of copper would improve the current account. The MNC may also build roads and power lines that other firms can use.\n\nHowever, the MNC may bring its own managers and engineers, leaving only low-paid work for local people. Much of the profit may be sent to its home country. The mine could pollute rivers and damage farmland, and copper is non-renewable, so jobs may disappear when it runs out. Because the MNC is large, it may press the government for low taxes and weak safety rules.\n\nThe government should welcome the mine if it can make a good agreement on tax, training and environmental protection. If it is too weak to enforce such rules, the costs could be greater than the benefits.",
+  "mark_scheme": "Creates jobs or raises incomes (1); raises tax revenue or export revenue (1); brings skills, technology or infrastructure (1); developed benefit, for example better public services or work for local suppliers (1); profits sent abroad or the best jobs go to foreign workers (1); pollution or loss of non-renewable resources (1); MNC may have power to obtain low taxes or weak regulation (1); supported judgement (1). Maximum 7 marks for a one-sided answer with a judgement."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.2.4",
+  "difficulty": "Intro",
+  "prompt": "A government allows no more than 20,000 tonnes of foreign cheese to enter the country each year. Which method of protection is it using?",
+  "options": [
+   "A tariff",
+   "An embargo",
+   "An import quota",
+   "A subsidy"
+  ],
+  "answer": "C",
+  "explanation": "A quota is a limit on the quantity that may be imported. An embargo would ban the cheese completely, and a tariff would tax it without setting a maximum amount."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A country's farms sell onions at \\$1.10 per kg. Imported onions cost \\$0.90 per kg before any protection. Which measure would make home-grown onions cheaper than imported ones?",
+  "options": [
+   "A subsidy of \\$0.25 per kg to home farms",
+   "A subsidy of \\$0.10 per kg to home farms",
+   "A tariff of \\$0.15 per kg on imports",
+   "A tariff of 20% on the price of imports"
+  ],
+  "answer": "A",
+  "explanation": "The \\$0.25 subsidy could bring the home price down to \\$0.85, below \\$0.90. A tariff of \\$0.15 raises imports to \\$1.05, a 20% tariff raises them to \\$1.08, and a \\$0.10 subsidy brings the home price down only to \\$1.00."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-6.2.4",
+  "difficulty": "Standard",
+  "prompt": "Explain how a tariff and a subsidy can each protect a country's bicycle producers from foreign competition.",
+  "marks": 4,
+  "model_answer": "A tariff is a tax on imports. If it is placed on foreign bicycles, their price in the country rises, so some consumers switch to bicycles made at home. A subsidy is a payment by the government to home producers. It lowers their costs of production, so they can sell bicycles at a lower price and compete better with imported ones.",
+  "mark_scheme": "A tariff is a tax on imports (1); it raises the price of foreign bicycles so demand switches to home producers (1); a subsidy is a government payment to home producers (1); it lowers their costs or prices so they can compete with imports (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.2.5",
+  "difficulty": "Standard",
+  "prompt": "A country has just started to produce solar panels. Its firms are small and have high average costs, but these are expected to fall as the firms grow. Which argument for protection applies best?",
+  "options": [
+   "To prevent the dumping of goods",
+   "To protect a declining industry",
+   "To restrict a demerit good",
+   "To protect an infant industry"
+  ],
+  "answer": "D",
+  "explanation": "New firms may need time to gain economies of scale before they can compete with established foreign producers. A declining, or sunset, industry is an old one whose sales are falling."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.2.5",
+  "difficulty": "Standard",
+  "prompt": "Foreign firms are selling glass in a country at a price below what it costs them to produce it. A tariff on this glass would be introduced for which reason?",
+  "options": [
+   "To protect a strategic industry",
+   "To restrict a demerit good",
+   "To prevent dumping",
+   "To raise the quality of imports"
+  ],
+  "answer": "C",
+  "explanation": "Dumping is selling goods abroad below their cost of production, often to drive out local firms. Once those firms have closed, the foreign firms may raise their prices."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-6.2.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A country buys nearly all of its wheat from abroad. Its shoe industry, which employs 90,000 people in one region, is losing sales to cheaper foreign shoes. Analyse the arguments for restricting imports of wheat and of shoes.",
+  "marks": 6,
+  "model_answer": "Wheat is a basic food, so growing it may be regarded as a strategic industry. If a war or a poor world harvest stopped imports, people could go hungry. Restricting imports would encourage home farmers to grow more, so the country would depend less on others. Shoes are produced by a declining industry. If it closed quickly, 90,000 workers in one region could lose their jobs together, and many would find it hard to move to other work. Limiting imports would allow the industry to shrink slowly while workers retrain. In both cases, fewer imports would also reduce spending on foreign goods, which could reduce a deficit on the current account.",
+  "mark_scheme": "Wheat is a strategic product or basic need (1); imports could be interrupted by war or shortage (1); restriction would encourage home production and greater security (1); shoe making is a declining industry or a major employer in the region (1); protection avoids sudden large-scale unemployment and gives time to adjust (1); restricting either import could reduce a current account deficit, or a tariff would raise tax revenue (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.2.6",
+  "difficulty": "Standard",
+  "prompt": "A country puts a tariff on imported steel. Which home firms are most likely to be harmed by this?",
+  "options": [
+   "Firms that make ships from steel",
+   "Firms that build machines from wood",
+   "Firms that produce steel at home",
+   "Firms that supply coal to steelworks"
+  ],
+  "answer": "A",
+  "explanation": "The tariff raises the price of steel, so firms that use it, such as shipbuilders, have higher costs. Home steel producers and their suppliers are likely to sell more."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.2.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Country F places a quota on beef from country G. Soon afterwards, country G places a tariff on machinery from country F. What is this an example of, and who is likely to lose in country F?",
+  "options": [
+   "Dumping, and farmers who produce beef",
+   "Retaliation, and workers who make machinery",
+   "Dumping, and workers who make machinery",
+   "Retaliation, and farmers who produce beef"
+  ],
+  "answer": "B",
+  "explanation": "Country G has responded to a trade restriction with one of its own, so machinery exporters in F lose sales. Beef farmers in F gain, because they face less foreign competition."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EC-0455-6.2.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A country imports 5 million umbrellas a year at \\$4 each. It introduces a tariff of \\$1 on each umbrella, and the price to consumers rises to \\$5. Imports fall to 3 million a year, and home firms increase their output by 1.2 million.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the tariff revenue that the government receives in a year.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate by how much the total number of umbrellas bought in the country has fallen.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain one effect of the tariff on the country that exports the umbrellas.",
+    "marks": 2
+   },
+   {
+    "label": "d",
+    "prompt": "Discuss whether the tariff benefits the country that introduced it.",
+    "marks": 6
+   }
+  ],
+  "model_answer": "(a) 3 million × \\$1 = \\$3 million.\n(b) Imports fall by 2 million and home output rises by 1.2 million, so the total bought falls by 0.8 million.\n(c) Its umbrella firms lose sales of 2 million a year, so they are likely to employ fewer workers and unemployment may rise.\n(d) Home umbrella firms gain, because they sell 1.2 million more. They may hire more workers. The government receives \\$3 million, which it can spend on public services, and spending on imports falls, which helps the current account. However, consumers pay \\$5 instead of \\$4 and buy fewer umbrellas, so their living standards fall slightly. Protected firms have less reason to become efficient. The exporting country may also place tariffs on this country's products, so other industries could lose jobs. The tariff helps producers and the government, but whether the country gains overall depends on whether home firms become competitive and on whether other countries respond.",
+  "mark_scheme": "(a) \\$3 million (1). (b) Imports fall by 2 million (1); total falls by 0.8 million (1). (c) Export sales or revenue fall (1); so output, employment or its current account worsens (1). (d) Home producers sell more or employ more workers (1); tax revenue rises or import spending falls (1); consumers pay higher prices or have less choice (1); home firms may stay inefficient (1); risk of retaliation (1); supported judgement (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.3.1",
+  "difficulty": "Intro",
+  "prompt": "What is a foreign exchange rate?",
+  "options": [
+   "The cost of borrowing money from another country",
+   "The price of one country's exports in another",
+   "The amount of foreign currency held by a bank",
+   "The price of one currency in terms of another"
+  ],
+  "answer": "D",
+  "explanation": "An exchange rate shows how much of one currency must be given up to buy one unit of another. The cost of borrowing is an interest rate."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.3.1",
+  "difficulty": "Standard",
+  "prompt": "The exchange rate between two currencies is 1 euro = 160 yen. What is the price of a 40,000 yen hotel room in euros?",
+  "options": [
+   "250 euros",
+   "400 euros",
+   "640 euros",
+   "6,400 euros"
+  ],
+  "answer": "A",
+  "explanation": "Each euro buys 160 yen, so 40,000 ÷ 160 = 250 euros. To change yen into euros you divide by the rate."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "EC-0455-6.3.1",
+  "difficulty": "Standard",
+  "prompt": "A traveller changes 900 pounds into Canadian dollars at a rate of 1 pound = 1.70 Canadian dollars. She spends 1,020 Canadian dollars and changes the rest back into pounds at a rate of 1 pound = 1.70 Canadian dollars. Define foreign exchange rate and calculate how many pounds she receives.",
+  "marks": 4,
+  "model_answer": "A foreign exchange rate is the price of one currency in terms of another currency.\n900 × 1.70 = 1,530 Canadian dollars.\n1,530 - 1,020 = 510 Canadian dollars left.\n510 ÷ 1.70 = 300 pounds.",
+  "mark_scheme": "The price of one currency in terms of another (1); 1,530 Canadian dollars (1); 510 Canadian dollars left (1); 300 pounds (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.3.2",
+  "difficulty": "Intro",
+  "prompt": "A nurse from the Philippines works in Norway and sends part of her wages home to her parents. Why does this lead to currency being exchanged?",
+  "options": [
+   "To send a worker's remittance",
+   "To pay for imported services",
+   "To invest in capital goods",
+   "To speculate on the exchange rate"
+  ],
+  "answer": "A",
+  "explanation": "Her Norwegian kroner must be changed into Philippine pesos before her parents can spend them. Money sent home by people working abroad is called workers' remittances."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.3.2",
+  "difficulty": "Standard",
+  "prompt": "Investors expect the Mexican peso to rise in value next month. What are speculators most likely to do now, and why?",
+  "options": [
+   "Sell pesos, to buy them later at a higher price",
+   "Sell pesos, to stop the exchange rate from rising",
+   "Buy pesos, to sell them later at a higher price",
+   "Buy pesos, to pay for goods imported from Mexico"
+  ],
+  "answer": "C",
+  "explanation": "Speculators aim to profit from changes in price, so they buy a currency before it rises and sell it afterwards. Paying for imports is a reason linked to trade, and influencing the rate is an aim of governments."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-6.3.2",
+  "difficulty": "Standard",
+  "prompt": "A Polish firm buys a packing machine from Switzerland. A Swiss company owns a hotel in Poland that makes a profit. The Swiss central bank sells Swiss francs. Explain why each of these leads to Swiss francs being bought or sold.",
+  "marks": 3,
+  "model_answer": "The Polish firm must buy Swiss francs, because the maker of the machine wants to be paid in its own currency. The Swiss company earns its hotel profit in Polish zloty, so it sells zloty and buys francs in order to send the profit home. The central bank is intervening in the currency market. It sells francs to increase their supply and lower their exchange rate.",
+  "mark_scheme": "The Polish firm buys francs to pay for an imported capital good (1); the Swiss company buys francs to bring its profit home (1); the central bank sells francs to influence, or lower, the exchange rate (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.3.3",
+  "difficulty": "Standard",
+  "prompt": "South Korea's currency, the won, has a floating exchange rate. Which change would cause the won to appreciate?",
+  "options": [
+   "South Koreans take more holidays abroad",
+   "South Korean firms buy more foreign oil",
+   "Foreigners buy more South Korean phones",
+   "Speculators decide to sell their won"
+  ],
+  "answer": "C",
+  "explanation": "Foreign buyers need won to pay for South Korean exports, so demand for the currency rises and so does its price. Holidays abroad, imports and sales by speculators all increase the supply of won."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "The value of a floating currency changes from 1 crown = 0.50 US dollars to 1 crown = 0.40 US dollars. Which statement describes this change and a possible cause?",
+  "options": [
+   "Depreciation, after a fall in home interest rates",
+   "Appreciation, after a rise in home interest rates",
+   "Appreciation, after a fall in home interest rates",
+   "Depreciation, after a rise in home interest rates"
+  ],
+  "answer": "A",
+  "explanation": "One crown now buys fewer dollars, so it has depreciated. Lower interest rates make it less rewarding to save in the country, so demand for the crown falls and its supply rises."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EC-0455-6.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "In the market for a currency called the rand, the quantities demanded and supplied each day depend on its price in US dollars:\n\\$0.05: 90 million demanded, 50 million supplied\n\\$0.06: 70 million demanded, 70 million supplied\n\\$0.07: 50 million demanded, 90 million supplied",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Define floating exchange rate.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Identify the equilibrium exchange rate and explain why the rate would not stay at \\$0.05.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "The country's demand for foreign cars increases. Explain the effect on the exchange rate of the rand.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) A floating exchange rate is one that is determined by the demand for and supply of the currency, without government intervention.\n(b) The equilibrium rate is \\$0.06, where 70 million rand are both demanded and supplied. At \\$0.05, 90 million are demanded but only 50 million are supplied. This shortage of 40 million causes buyers to offer more, so the price rises towards \\$0.06.\n(c) To buy more foreign cars, importers need more foreign currency, so they sell more rand. The supply of rand on the market increases. With demand unchanged, the price of the rand falls below \\$0.06, which is a depreciation.",
+  "mark_scheme": "(a) A rate determined by demand for and supply of the currency (1). (b) \\$0.06 (1); at \\$0.05 demand is greater than supply, or there is a shortage of 40 million (1); so the price is pushed up (1). (c) More rand are sold to buy foreign currency (1); supply of rand increases (1); the rand depreciates or its price falls (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.3.4",
+  "difficulty": "Standard",
+  "prompt": "A British bicycle costs 400 pounds. The exchange rate changes from 1 pound = \\$1.50 to 1 pound = \\$1.25. What happens to the price of the bicycle in the USA?",
+  "options": [
+   "It falls from \\$600 to \\$500",
+   "It rises from \\$500 to \\$600",
+   "It rises from \\$267 to \\$320",
+   "It falls from \\$320 to \\$267"
+  ],
+  "answer": "A",
+  "explanation": "The dollar price was 400 × 1.50 = \\$600 and is now 400 × 1.25 = \\$500. When the pound depreciates, British exports become cheaper for foreign buyers. The other figures come from dividing by the rate."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A country's currency depreciates. The country has no oil of its own, and its demand for imported oil is very price-inelastic. What is the most likely effect on its imports of oil?",
+  "options": [
+   "The price falls, and total spending on oil falls",
+   "The price rises, and total spending on oil falls",
+   "The price falls, and total spending on oil rises",
+   "The price rises, and total spending on oil rises"
+  ],
+  "answer": "D",
+  "explanation": "A weaker currency makes imports dearer in home currency. Because buyers can hardly reduce the quantity, they spend more in total. Spending would fall only if demand were price-elastic."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "EC-0455-6.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A Turkish firm sells rugs to the USA for 6,000 lira each. The exchange rate changes from \\$1 = 30 lira to \\$1 = 40 lira. As a result, the number of rugs sold in the USA rises from 500 to 700 a month. Calculate the change in the dollar price of a rug and the change in the firm's monthly revenue in lira.",
+  "marks": 4,
+  "model_answer": "Old dollar price = 6,000 ÷ 30 = \\$200.\nNew dollar price = 6,000 ÷ 40 = \\$150, so the price falls by \\$50.\nOld revenue = 500 × 6,000 = 3,000,000 lira. New revenue = 700 × 6,000 = 4,200,000 lira.\nRevenue rises by 1,200,000 lira a month.",
+  "mark_scheme": "Old price of \\$200 or new price of \\$150 (1); dollar price falls by \\$50 (1); one correct revenue figure, 3,000,000 or 4,200,000 lira, or 200 extra rugs × 6,000 (1); revenue rises by 1,200,000 lira (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.4.1",
+  "difficulty": "Intro",
+  "prompt": "Tourists from Germany stay in hotels in Morocco. Where does their spending appear in Morocco's current account?",
+  "options": [
+   "As a receipt in primary income",
+   "As an import in trade in services",
+   "As a receipt in secondary income",
+   "As an export in trade in services"
+  ],
+  "answer": "D",
+  "explanation": "The hotels sell a service to foreigners, and money flows into Morocco, so it is an export of services. Primary income covers wages, profit, interest and dividends, and secondary income covers transfers with nothing given in return."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.4.1",
+  "difficulty": "Standard",
+  "prompt": "A country receives \\$3 billion in dividends from its people's shares in foreign companies and gives \\$2 billion in emergency aid to other countries. How do these affect its current account?",
+  "options": [
+   "Trade in services rises, primary income falls",
+   "Secondary income rises, primary income falls",
+   "Primary income falls, secondary income rises",
+   "Primary income rises, secondary income falls"
+  ],
+  "answer": "D",
+  "explanation": "Dividends are a return on investment, so they are received as primary income. Aid is a transfer for which nothing is given in return, so it is a payment under secondary income."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "EC-0455-6.4.1",
+  "difficulty": "ExamLevel",
+  "prompt": "In one year a country's current account includes the following, in billions of dollars:\nExports of goods: 210\nImports of goods: 265\nExports of services: 98\nImports of services: 61\nNet primary income: -14\nNet secondary income: 9\nCalculate the balance of trade in goods, the balance of trade in services and the current account balance.",
+  "marks": 4,
+  "model_answer": "Balance of trade in goods = 210 - 265 = -\\$55 billion.\nBalance of trade in services = 98 - 61 = \\$37 billion.\nCurrent account balance = -55 + 37 - 14 + 9 = -\\$23 billion, which is a deficit of \\$23 billion.",
+  "mark_scheme": "Trade in goods deficit of \\$55 billion (1); trade in services surplus of \\$37 billion (1); adds the four balances together (1); current account deficit of \\$23 billion (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.4.2",
+  "difficulty": "Standard",
+  "prompt": "A country's current account deficit becomes larger during a period of rapid growth in household incomes. What is the most likely reason?",
+  "options": [
+   "Households buy more foreign goods",
+   "Households buy more home-made goods",
+   "Foreign firms send it more dividends",
+   "Foreign households buy more of its goods"
+  ],
+  "answer": "A",
+  "explanation": "When incomes rise, people spend more, and part of this goes on imports. More exports and larger dividends from abroad would bring money in and reduce the deficit."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.4.2",
+  "difficulty": "ExamLevel",
+  "prompt": "The world price of coffee falls by 30%. Coffee makes up most of the exports of country H. Country L exports machinery and imports all of its coffee. World demand for coffee is price-inelastic. What is the most likely effect?",
+  "options": [
+   "The current accounts of H and L are both likely to improve",
+   "The current accounts of H and L are both likely to worsen",
+   "The current account of H worsens and that of L improves",
+   "The current account of H improves and that of L worsens"
+  ],
+  "answer": "C",
+  "explanation": "With price-inelastic demand, the lower price reduces the export revenue of H, because the quantity sold rises only a little. L spends less on imported coffee, so its position improves."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-6.4.2",
+  "difficulty": "Standard",
+  "prompt": "Explain two reasons why a country might have a surplus on the current account of its balance of payments.",
+  "marks": 4,
+  "model_answer": "First, the country's firms may be very productive, so they can make high-quality goods at low cost. Foreign demand for its exports is then high, and export revenue is greater than spending on imports. Second, its people may own many shares and companies abroad. The profit and dividends that they receive from other countries are recorded as primary income, which can be larger than the payments flowing out.",
+  "mark_scheme": "Identifies one reason, for example high productivity or a low exchange rate (1); explains how it raises exports or reduces imports (1); identifies a second reason, for example investment income, remittances or high incomes abroad (1); explains how it brings more money into the current account (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.4.3",
+  "difficulty": "Standard",
+  "prompt": "A country with a floating exchange rate has a large and growing current account deficit. What is the most likely effect on its currency?",
+  "options": [
+   "It appreciates, as more of it is bought to pay for exports",
+   "It depreciates, as more of it is bought to pay for exports",
+   "It appreciates, as more of it is sold to buy imports",
+   "It depreciates, as more of it is sold to buy imports"
+  ],
+  "answer": "D",
+  "explanation": "To pay for imports, people sell their own currency to obtain foreign currency. If this is greater than the foreign demand for the country's exports, the supply of its currency exceeds demand and its price falls."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.4.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A country is close to full employment, and foreign demand for its exports rises so much that its current account surplus doubles. What is the most likely problem for its economy?",
+  "options": [
+   "Higher demand-pull inflation",
+   "Higher cyclical unemployment",
+   "A lower foreign exchange rate",
+   "A lower level of real GDP"
+  ],
+  "answer": "A",
+  "explanation": "Exports add to total demand. With few spare resources, firms cannot raise output enough, so prices are pulled up. A rise in exports would tend to raise GDP, employment and the exchange rate."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-6.4.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A country's spending on imports has been greater than its export revenue for several years, and its current account deficit is now 7% of GDP. Analyse the possible effects on the country's GDP, employment and exchange rate.",
+  "marks": 6,
+  "model_answer": "More is being spent on imports than is earned from exports, so net exports are negative and total demand for the country's own output is lower. GDP is therefore likely to be lower, or to grow more slowly, than if the current account were balanced. Home firms that lose sales to foreign rivals need fewer workers, so unemployment may rise in those industries. To pay for the imports, people sell the country's currency, which increases its supply on the foreign exchange market. If the rate is floating, the currency is likely to depreciate. This makes imports dearer, but it also makes exports cheaper, so the deficit may shrink in the future.",
+  "mark_scheme": "Spending on imports is greater than export revenue, so total demand for home output is lower (1); GDP falls or grows more slowly (1); home firms sell less (1); so employment falls (1); more of the currency is sold to buy imports (1); so the exchange rate falls or depreciates (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.4.4",
+  "difficulty": "Standard",
+  "prompt": "Which policy could reduce a current account deficit by making consumers switch from foreign goods to home-produced goods?",
+  "options": [
+   "Raising the value of the home currency",
+   "Cutting the rate of tax on all incomes",
+   "Placing a tariff on imported furniture",
+   "Removing the quota on imported toys"
+  ],
+  "answer": "C",
+  "explanation": "A tariff makes foreign goods dearer than home-made ones. Lower income tax raises spending on imports, and removing a quota or having a stronger currency makes it easier or cheaper to import."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-6.4.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A country lets its currency depreciate in order to reduce its current account deficit, but in the first year the deficit becomes larger. What is the most likely explanation?",
+  "options": [
+   "Buyers at home had to pay less for goods from abroad",
+   "Buyers at home and abroad quickly found cheaper products",
+   "Buyers abroad had to pay more for the country's exports",
+   "Buyers at home and abroad were slow to change their habits"
+  ],
+  "answer": "D",
+  "explanation": "Imports cost more at once, but people and firms take time to change suppliers, so spending on imports rises at first. A depreciation makes exports cheaper abroad and imports dearer at home, not the reverse."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EC-0455-6.4.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A country has a current account deficit of \\$18 billion. Its goods cost more than similar foreign goods because its factories use old machinery. The government is considering two policies: raising income tax, or giving grants to firms that buy modern equipment.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain how raising income tax could reduce the deficit.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain one disadvantage of using higher income tax for this purpose.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Discuss whether grants for modern equipment would be a better policy than higher income tax.",
+    "marks": 6
+   }
+  ],
+  "model_answer": "(a) Higher income tax reduces disposable income, so households spend less. Some of the goods they stop buying are imports, so spending on imports falls.\n(b) Households also buy fewer home-produced goods. Home firms sell less, so output and employment may fall.\n(c) Grants deal with the cause of the deficit. Modern machinery raises productivity and lowers the cost of each unit, so firms can sell exports at lower prices and compete with imports at home. This can improve the current account for many years and also supports growth and jobs. However, firms need time to install the equipment, so the deficit may not fall soon. If the machinery is bought from abroad, imports will rise at first. The grants also cost the government money that could be used elsewhere, whereas a higher tax raises revenue and works faster. Overall, grants are the better long-run policy because high costs are the main problem, although a small tax rise might be useful if the deficit has to be reduced quickly.",
+  "mark_scheme": "(a) Disposable income or spending falls (1); so spending on imports falls (1). (b) Identifies a disadvantage, for example lower demand for home goods or less incentive to work (1); explains its effect, such as lower output or employment (1). (c) New equipment raises productivity or lowers unit cost (1); so exports or home goods become more competitive (1); the improvement can last or also supports growth (1); takes time to work or the machinery may be imported (1); cost to the government, or income tax works faster (1); supported judgement (1)."
+ }
+]

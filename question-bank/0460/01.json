@@ -1,0 +1,1567 @@
+[
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-1.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A learner measured one river at three sites and compared the results with the Bradshaw model.\nSite 1, 2 km from the source: discharge 0.3 m³/s, mean depth 0.2 m, mean pebble length 140 mm.\nSite 2, 9 km from the source: discharge 1.1 m³/s, mean depth 0.5 m, mean pebble length 95 mm.\nSite 3, 16 km from the source: discharge 2.6 m³/s, mean depth 0.4 m, mean pebble length 120 mm.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Identify the two measurements at Site 3 that do not fit the Bradshaw model.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Suggest one reason for each of these two unexpected results.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why discharge still increases at every site, as the model predicts.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Mean depth does not fit because it falls from 0.5 m to 0.4 m when it should increase. Mean pebble length does not fit because it rises from 95 mm to 120 mm when it should decrease.\n(b) The depth may have been measured where the channel is unusually wide, so the water is spread out and shallow. The larger pebbles may have been brought in by a tributary or by a bank collapse just upstream, so they have not yet been worn down.\n(c) The area of land draining to the river gets larger downstream, so it collects more water. Tributaries join the main channel and add their discharge to it.",
+  "mark_scheme": "(a) mean depth, as it falls instead of rising (1); mean pebble length, as it rises instead of falling (1). (b) depth: channel is wider here, or the reading was taken on a shallow section such as a riffle (1); pebbles: fresh angular or large load added by a tributary, bank collapse or landslide (1). (c) larger drainage area collects more water (1); tributaries or groundwater add water to the channel (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-1.1.2",
+  "difficulty": "Standard",
+  "prompt": "A large dam is built halfway along a river. It traps almost all the sediment and releases only a small, steady flow of water.\n\nPredict how the load quantity and the discharge just below the dam will differ from the pattern in the Bradshaw model. Give a reason for each.",
+  "marks": 4,
+  "model_answer": "The Bradshaw model shows load quantity increasing downstream, but just below the dam it will fall sharply. This is because the still water of the reservoir makes the river deposit its load behind the dam. The model also shows discharge increasing downstream, but here it will be lower than it is above the dam. This is because water is being held back in the reservoir and only a small amount is released.",
+  "mark_scheme": "load quantity falls instead of increasing (1); sediment is deposited in the still water behind the dam (1); discharge falls instead of increasing (1); water is stored in the reservoir, or lost from it by evaporation or abstraction (1)"
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "GG-0460-1.1.3",
+  "difficulty": "Standard",
+  "prompt": "Over one year a drainage basin received 1450 mm of precipitation. Evapotranspiration was 520 mm, and 890 mm left the basin as river discharge.\n\nCalculate the change in the amount of water stored in the basin. State whether the stores gained or lost water.",
+  "marks": 3,
+  "model_answer": "Total outputs = 520 + 890 = 1410 mm.\nChange in storage = input − outputs = 1450 − 1410 = 40 mm.\nThe input was greater than the outputs, so the stores gained 40 mm of water.",
+  "mark_scheme": "adds the two outputs to get 1410 mm (1); subtracts from the input to get 40 mm (1); states that the stores gained water (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-1.1.3",
+  "difficulty": "Standard",
+  "prompt": "Rain falls on the upper Zambezi basin in Zambia in January. Some of this water flows into the Indian Ocean in Mozambique months later, while some never reaches the ocean by river.\n\nExplain how both parts of this statement can be true. Use the terms input, store, transfer and output in your answer.",
+  "marks": 5,
+  "model_answer": "The rain is an input to the drainage basin. Some of it soaks into the ground and is held in stores such as soil moisture, groundwater, wetlands and lakes, which delays it. It then moves by transfers such as throughflow, groundwater flow and channel flow until it leaves at the mouth, so it can take months. The rest never reaches the ocean by river because it is evaporated from water surfaces or transpired by plants. This is also an output, and it returns the water to the atmosphere, where it can condense and fall as rain again.",
+  "mark_scheme": "precipitation identified as the input (1); water held in a named store such as soil, groundwater, wetland or lake (1); store or slow movement linked to the delay (1); named transfer carries water to the river and on to the mouth (1); evaporation or transpiration is an output that returns water to the atmosphere before it reaches the sea (1)"
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "GG-0460-1.1.4",
+  "difficulty": "Standard",
+  "prompt": "A rain gauge in an open field collected 25 mm of rain during a storm in July. Gauges under the trees of a nearby deciduous wood collected 17 mm. In a similar 25 mm storm in January, the gauges under the trees collected 22 mm.\n\n(a) Calculate the percentage of rainfall intercepted in the July storm.\n(b) Calculate the percentage intercepted in the January storm.\n(c) Explain the difference.",
+  "marks": 4,
+  "model_answer": "(a) Intercepted = 25 − 17 = 8 mm. 8 ÷ 25 × 100 = 32%.\n(b) Intercepted = 25 − 22 = 3 mm. 3 ÷ 25 × 100 = 12%.\n(c) Deciduous trees lose their leaves in winter. In January there is a much smaller leaf surface to catch the rain, so more of it falls straight to the ground.",
+  "mark_scheme": "(a) 32% (1); (b) 12% (1); (c) trees have no leaves in January (1); so less surface area to catch and hold rainfall (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-1.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "The same 40 mm storm fell on two drainage basins of equal size and shape.\nBasin P has pine forest growing on deep sandy soil. Its river reached its highest level 14 hours after the rain.\nBasin Q has bare ploughed fields on compacted clay soil. Its river reached its highest level 3 hours after the rain.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Name the process that carried most of the water quickly to the river in Basin Q.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Explain how the forest and the soil in Basin P slowed the movement of water to the river.",
+    "marks": 4
+   },
+   {
+    "label": "c",
+    "prompt": "Suggest how the river in Basin P would compare with the river in Basin Q after three weeks without rain. Give a reason.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Overland flow (surface runoff).\n(b) The pine needles and branches intercepted some of the rain, so it dripped slowly to the ground or evaporated. Tree roots opened up the soil and the sandy soil has large spaces between its grains, so water infiltrated easily. The water then travelled to the river as throughflow and groundwater flow, which are much slower than flow over the surface.\n(c) The river in Basin P would have more water flowing in it. Water stored in the soil and rock would still be feeding it slowly as groundwater flow, but little water entered the ground in Basin Q.",
+  "mark_scheme": "(a) overland flow or surface runoff (1). (b) trees intercept rain (1); so it reaches the ground slowly or is evaporated (1); sandy soil or roots allow rapid infiltration (1); water then moves by slower throughflow or groundwater flow (1). (c) river P has a higher flow (1); fed by groundwater or throughflow from water stored underground (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-1.1.5",
+  "difficulty": "Standard",
+  "prompt": "During a flood, a mountain river moves boulders, sand grains, clay particles and dissolved minerals at the same time. Two days later the flow has almost returned to normal.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how each of the four parts of the load is transported during the flood.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "State which part of the load is deposited first as the flood ends, and explain why.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The boulders are rolled and dragged along the bed by traction. The sand grains bounce along the bed by saltation. The clay particles are carried within the flow by suspension. The minerals are carried invisibly in the water by solution.\n(b) The boulders are deposited first. They are the heaviest part of the load, so they need the most energy to move, and the river loses energy as its velocity and discharge fall.",
+  "mark_scheme": "(a) boulders rolled along the bed, traction (1); sand bounced, saltation (1); clay carried in the flow, suspension (1); minerals dissolved, solution (1). (b) boulders (1); heaviest, so need the most energy, which falls as velocity drops (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-1.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A slow-flowing river crosses an area of limestone. The water is perfectly clear and there are no pebbles on its bed, yet each litre contains 180 mg of dissolved calcium carbonate.\n\nA learner writes: 'This river is not eroding or transporting anything.' Explain why the learner is wrong, and why other types of erosion are weak here.",
+  "marks": 4,
+  "model_answer": "The river is eroding its channel by solution, because slightly acidic river water dissolves the calcium carbonate in the limestone. The dissolved minerals are being transported downstream in solution, which cannot be seen, so the water looks clear. Abrasion is weak because there is no sand or pebble load to scrape the bed and banks. Hydraulic action is also weak because the slow water does not have enough force to break rock away.",
+  "mark_scheme": "limestone or calcium carbonate is dissolved by acidic water, solution (1); load is carried dissolved, so it is invisible (1); no pebbles or sand to cause abrasion (or attrition) (1); slow flow gives too little force for hydraulic action (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-1.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A walker follows a small river up into the mountains. The valley has steep sides and a narrow floor. Ridges of hard rock stick out from alternate sides, so the walker can see only a short distance ahead. In the rocky bed there are smooth, round holes with pebbles inside them.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain how the valley got its steep sides and narrow floor.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Name the ridges, and explain why the river winds between them instead of cutting through them.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain how the round holes were formed.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) The river is high above sea level, so most of its energy is used to erode downwards. This vertical erosion cuts a deep, narrow channel by abrasion and hydraulic action. Weathering then loosens rock on the valley sides, and it moves down the slopes, which gives the valley a V shape.\n(b) They are interlocking spurs. The river is small here and does not have enough energy to erode sideways through the hard rock, so it flows around it.\n(c) The holes are potholes. Fast, swirling water is caught in small hollows in the bed. It spins pebbles round inside the hollows, and these scrape the rock by abrasion, so the holes become deeper, wider and smoother over time.",
+  "mark_scheme": "(a) river mainly erodes downwards, or vertical erosion (1); by a named process such as abrasion or hydraulic action (1); valley sides weathered and material moves downslope (1). (b) interlocking spurs (1); little energy for sideways erosion of resistant rock (1). (c) swirling water or eddies in hollows (1); pebbles are spun round (1); abrasion deepens and widens the holes (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-1.2.1",
+  "difficulty": "Standard",
+  "prompt": "Surveys of a meander on a lowland river measured the width of the narrow neck of land between its two outer bends. It was 140 m in 1950, 80 m in 1985 and 35 m in 2020.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain why the neck became narrower.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Describe how an oxbow lake could form here in the future.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) The fastest water flows around the outside of each bend, where the channel is deepest. This gives it the energy to erode the outer banks by hydraulic action and abrasion. The outer banks on both sides of the neck are worn back towards each other.\n(b) During a flood the river will have enough energy to break through the last part of the neck. It will then follow the new, straighter route because this is steeper and shorter. Deposition along the edges of the new channel will seal off the ends of the old bend, leaving an oxbow lake.",
+  "mark_scheme": "(a) fastest flow on the outside of the bends (1); outer banks eroded by hydraulic action or abrasion (1); erosion on both sides of the neck brings the bends together (1). (b) river cuts through the neck, usually in a flood (1); water takes the shorter, straighter route (1); deposition seals the ends of the old meander (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-1.3.1",
+  "difficulty": "Intro",
+  "prompt": "A farmer is choosing between two fields of the same price. One is on the flat floodplain beside a river. The other is on a steep valley side 2 km away.\n\nDescribe two opportunities and two hazards of choosing the floodplain field.",
+  "marks": 4,
+  "model_answer": "The floodplain field has deep, fertile soil because floods have left layers of silt, and there is river water close by to irrigate crops in dry months. However, floods could drown the crops and carry away livestock. The river bank could also be eroded, so part of the field might be lost.",
+  "mark_scheme": "Any two opportunities: fertile alluvium or silt (1); water for irrigation or livestock (1); flat land, easier to plough or use machines (1); fish or river transport (1). Any two hazards: flooding destroys crops or property, or kills livestock (1); bank erosion removes land (1); waterborne disease or mosquitoes (1); drowning or danger from wild animals (1). Maximum 4 marks, 2 for each side"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-1.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Millions of people farm and fish in the Mekong Delta in southern Vietnam, a low-lying area that floods during the wet season.\n\n'The opportunities of living beside a large river outweigh the hazards.' To what extent do you agree with this statement for farming families in a place like the Mekong Delta?",
+  "marks": 6,
+  "model_answer": "I mostly agree. The yearly floods spread silt over the fields, which keeps the soil fertile and allows farmers to grow large amounts of rice. River water irrigates the fields in the dry season, so more than one crop can be grown in a year. The channels also provide fish for food and for sale, and boats can carry goods to market where roads are poor.\n\nHowever, very high floods can destroy the rice crop, damage homes and drown people. Standing water can also spread disease. Poorer families suffer most because they may have no savings or insurance to help them recover.\n\nOverall, the opportunities outweigh the hazards in most years, because normal floods are expected and actually help farming. This is not true in an extreme flood, when a family can lose its whole income, so it depends on how well protected people are.",
+  "mark_scheme": "Up to 3 marks for opportunities, explained: silt gives fertile soil and high yields (1); water for irrigation allows extra crops (1); fish for food or income (1); water transport for goods (1). Up to 2 marks for hazards, explained: loss of crops or homes (1); drowning, disease or lack of money to recover (1). 1 mark for a supported judgement that says how far or on what it depends (1). Maximum 6 marks"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-1.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Two storms, each bringing 60 mm of rain, fell on the same drainage basin 35 years apart.\nIn 1985, 8% of the basin was built on. The river peaked at 48 m³/s, 9 hours after the heaviest rain.\nIn 2020, 31% of the basin was built on. The river peaked at 72 m³/s, 5 hours after the heaviest rain.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the percentage increase in the peak discharge between 1985 and 2020.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain how the growth of the built-up area could have caused both changes in the river.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) Increase = 72 − 48 = 24 m³/s. 24 ÷ 48 × 100 = 50%.\n(b) Concrete, tarmac and roofs are impermeable, so rain cannot infiltrate. More of the rain therefore becomes overland flow, which raises the peak discharge. Gutters, drains and storm sewers carry this water straight to the river, so it arrives sooner. Trees and grass were removed for building, so less rain is intercepted and more water reaches the river at once.",
+  "mark_scheme": "(a) finds the increase of 24 m³/s or shows 24 ÷ 48 (1); 50% (1). (b) impermeable surfaces reduce infiltration (1); more overland flow gives a higher peak (1); drains and sewers move water rapidly to the river, so the peak comes sooner (1); loss of vegetation reduces interception or water uptake (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-1.3.2",
+  "difficulty": "Standard",
+  "prompt": "One April, a river in a cold inland region flooded several towns although only 6 mm of rain had fallen that week. Winter snow had been unusually deep, temperatures rose suddenly to 14 °C, and the ground was still frozen.\n\nExplain why the river flooded.",
+  "marks": 3,
+  "model_answer": "The sudden warm weather melted the deep snow quickly, releasing a whole winter of stored water in a few days. The frozen ground was impermeable, so the meltwater could not infiltrate. It ran over the surface to the river as overland flow, and the discharge became greater than the channel could hold.",
+  "mark_scheme": "rapid melting released a large amount of water stored as snow (1); frozen ground prevented infiltration (1); rapid overland flow took discharge above the capacity of the channel (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-1.3.3",
+  "difficulty": "Standard",
+  "prompt": "A flood covers a farming district for ten days, just before the maize harvest. The main road bridge is washed away.\n\nExplain how these two events could continue to harm people for many months after the water has gone.",
+  "marks": 4,
+  "model_answer": "The maize crop will rot under water, so families have no food store for the coming year and may go hungry. They also have no crop to sell, so they cannot afford seed, school fees or repairs. Without the bridge, it is difficult for food aid, medicines and building materials to reach the district. Workers and traders cannot travel to town, so they lose income until the bridge is rebuilt.",
+  "mark_scheme": "loss of harvest leads to food shortage or higher food prices (1); loss of income from crop sales with a consequence such as debt or no seed (1); aid, medical help or repair materials delayed without the bridge (1); trade, jobs or schooling disrupted until it is rebuilt (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-1.3.3",
+  "difficulty": "Standard",
+  "prompt": "Two towns were flooded in the same year, and 12 000 homes were flooded in each.\nTown X is in a high-income country. There were 2 deaths and damage of \\$900 million.\nTown Y is in a low-income country. There were 140 deaths and damage of \\$60 million.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Suggest two reasons why the death toll was higher in Town Y.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Suggest why the cost of damage was higher in Town X.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why the people of Town Y may take longer to recover even though their losses cost less.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Town Y may not have had a warning system, so people were not evacuated in time. It may also have had fewer rescue teams and hospitals.\n(b) Homes in Town X are likely to contain more expensive possessions, such as cars and electrical goods. Its buildings, factories and roads also cost more to repair.\n(c) A loss of \\$60 million may be a much larger share of what the people of Town Y own. Few of them will have insurance or savings, and the government has less money to pay for rebuilding.",
+  "mark_scheme": "(a) any two: poor warning or evacuation (1); fewer rescue or medical services (1); weaker houses (1); disease from dirty water (1). (b) possessions and homes worth more (1); expensive infrastructure, businesses or repair costs (1). (c) loss is a larger share of income or wealth (1); little insurance, savings or government money for rebuilding (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-1.3.4",
+  "difficulty": "Standard",
+  "prompt": "A riverside town must reduce its flood risk without increasing the risk for the villages downstream. Which strategy fits this aim best?",
+  "options": [
+   "Lining the town's channel with concrete",
+   "Restoring wetlands upstream of the town",
+   "Straightening the channel through the town",
+   "Raising the embankments along the town"
+  ],
+  "answer": "B",
+  "explanation": "Wetlands store water and release it slowly, so the peak is lower for the town and for the villages. The other three strategies move water past the town faster or keep it in the channel, which passes a higher peak downstream."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-1.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A city compares four flood schemes over 50 years.\nEmbankments: cost \\$4 million, prevent \\$10 million of damage.\nUpstream dam: cost \\$30 million, prevents \\$42 million of damage.\nFloodplain zoning: cost \\$1 million, prevents \\$3 million of damage.\nDredging: cost \\$2 million, prevents \\$3 million of damage.\n\nWhich scheme prevents the most damage for each dollar spent?",
+  "options": [
+   "Floodplain zoning",
+   "Dredging",
+   "Upstream dam",
+   "Embankments"
+  ],
+  "answer": "A",
+  "explanation": "Zoning prevents 3 ÷ 1 = \\$3.00 of damage per dollar. Embankments give \\$2.50, dredging \\$1.50 and the dam \\$1.40. The dam prevents the most damage in total, but that is not what the question asks."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-1.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "The government of a country with frequent river floods has enough money for one project: a large dam in the hills, or planting trees across the upper drainage basin.\n\nEvaluate the two strategies and recommend one.",
+  "marks": 6,
+  "model_answer": "A dam gives strong control of floods because it holds back water during heavy rain and releases it slowly. It can also provide hydroelectric power and irrigation water, which helps to pay for it. However, it is very expensive, its reservoir floods farmland and forces people to move, and it fills up with sediment over time.\n\nPlanting trees is cheaper and more sustainable. Trees intercept rain, take up water and hold soil in place, so less water and silt reach the river. They also provide habitats. However, they take many years to grow, use land that farmers may want, and cannot stop the largest floods once the soil is saturated.\n\nI would recommend the trees if the country has little money, because they lower the risk for the whole basin without displacing people. If a large city is in danger now, the dam would be the better choice because it works as soon as it is finished.",
+  "mark_scheme": "Up to 2 marks for the dam: stores and controls water, or brings power or irrigation (1); high cost, displaces people, silts up or harms habitats (1). Up to 2 marks for trees: intercept or take up water, or reduce soil erosion, cheaply or sustainably (1); slow to take effect, use up land, or cannot stop extreme floods (1). Up to 2 marks for the judgement: clear recommendation (1); justified by comparing the two (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-1.3.5",
+  "difficulty": "Standard",
+  "prompt": "Water samples were taken from a stream after heavy rain. Nitrate was 2 mg per litre where the stream left a nature reserve and 14 mg per litre after it had passed through maize fields. There were no houses or factories. What is the most likely cause of the increase?",
+  "options": [
+   "Soil particles eroded from bare ground",
+   "Plastic sheeting left on the field edge",
+   "Pesticide sprayed to protect the crop",
+   "Fertiliser washed off the soil by runoff"
+  ],
+  "answer": "D",
+  "explanation": "Nitrate is a main ingredient of fertiliser and is very soluble, so rain washes it off fields into streams. Pesticides, soil and plastic are also farm pollutants, but they would not raise the nitrate reading this much."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-1.3.5",
+  "difficulty": "Intro",
+  "prompt": "River water is tested above and below an industrial site. Below the site the water is 9 °C warmer, but its chemistry is unchanged. Which activity at the site best explains this?",
+  "options": [
+   "Washing the pulp used to make paper",
+   "Tanning animal hides to make leather",
+   "Cooling the steam in a power station",
+   "Rinsing the dye from finished fabric"
+  ],
+  "answer": "C",
+  "explanation": "Power stations take in river water to cool steam and return it warm but otherwise unchanged. This is thermal pollution. Tanning, pulp washing and dye rinsing would all add chemicals to the water."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-1.3.5",
+  "difficulty": "Standard",
+  "prompt": "The population of a riverside city doubles in 15 years, faster than new services can be built. Many of the new residents live in informal settlements, and several new factories open.\n\nExplain how this growth could increase pollution in the river.",
+  "marks": 4,
+  "model_answer": "The informal settlements may have no sewers, so human waste runs or is emptied directly into the river. Existing sewage works may be overloaded by the larger population, so untreated sewage overflows into the water. If rubbish is not collected, people dump it on the banks and it washes into the river. The new factories may release chemicals or heavy metals to save money, especially if the city does not have enough inspectors to enforce the law.",
+  "mark_scheme": "no sewers in informal settlements, so raw sewage enters the river (1); sewage works overloaded and overflow (1); uncollected rubbish washed or dumped into the river (1); factories discharge untreated chemicals or waste, or laws are weakly enforced (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-1.3.6",
+  "difficulty": "Intro",
+  "prompt": "Fertiliser drains into a slow river and algae spread across the surface. Three weeks later hundreds of fish are dead. What killed most of the fish?",
+  "options": [
+   "Algae ate the small insects fish feed on",
+   "Algae released a gas that poisons all fish",
+   "Fertiliser burned the gills of the fish",
+   "Bacteria used up the oxygen in the water"
+  ],
+  "answer": "D",
+  "explanation": "The algae block light and then die. Bacteria multiply as they decompose the dead algae and use up the dissolved oxygen, so the fish suffocate. The fertiliser does not usually poison the fish directly."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-1.3.6",
+  "difficulty": "Standard",
+  "prompt": "Gold miners release mercury into a river. The amount in the water is too low to harm anyone who drinks it, yet people in a fishing village 60 km downstream show signs of mercury poisoning. What is the best explanation?",
+  "options": [
+   "Mercury evaporates and is breathed in",
+   "Mercury becomes stronger as it flows",
+   "Mercury dissolves more in warm water",
+   "Mercury builds up along the food chain"
+  ],
+  "answer": "D",
+  "explanation": "Small organisms absorb mercury, small fish eat many of them, and large fish eat many small fish, so the concentration rises at each step. Villagers who often eat large fish take in a harmful dose even though the water itself contains little."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-1.3.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Dissolved oxygen was measured along a river that receives untreated sewage from a town.\n1 km upstream of the sewage pipe: 9 mg per litre.\n1 km downstream of the pipe: 3 mg per litre.\n10 km downstream: 5 mg per litre.\n25 km downstream: 8 mg per litre.\nTrout need at least 6 mg per litre.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how dissolved oxygen changes along the river.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why trout are likely to be found at only two of the four sites.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain two impacts the sewage could have on people living 1 km downstream of the pipe.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) Oxygen is high at 9 mg per litre above the pipe, then drops sharply to 3 mg per litre just below it. It then rises steadily and has almost recovered to 8 mg per litre 25 km downstream.\n(b) Only the site upstream of the pipe and the site 25 km downstream have more than the 6 mg per litre that trout need. At the other two sites bacteria are using up oxygen as they break down the sewage, so trout would suffocate or swim away.\n(c) People who drink the water or wash in it could catch diseases such as cholera or typhoid because sewage carries bacteria. People who fish for a living could lose their income because the fish have died or are unsafe to sell.",
+  "mark_scheme": "(a) falls sharply below the pipe (1); then rises or recovers with distance, with a figure used (1). (b) only the 9 and 8 mg per litre sites are above 6 mg per litre (1); bacteria breaking down sewage use up oxygen at the others (1). (c) two impacts, each identified (1) and explained (1), such as waterborne disease from drinking or washing, lost fishing income, cost of buying or treating clean water, fewer visitors because of smell"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-1.3.7",
+  "difficulty": "Standard",
+  "prompt": "Which farming change would do most to stop fertiliser reaching a stream while the farmer still grows crops on most of the land?",
+  "options": [
+   "Ploughing furrows straight down towards the stream",
+   "Leaving a strip of unploughed plants by the stream",
+   "Spreading all the fertiliser just before heavy rain",
+   "Digging more drains to dry the fields beside it"
+  ],
+  "answer": "B",
+  "explanation": "A strip of plants slows runoff and takes up nutrients before they reach the water, and it uses only a little land. Furrows running downhill, extra drains and spreading before rain would all speed fertiliser into the stream."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-1.3.7",
+  "difficulty": "ExamLevel",
+  "prompt": "A factory is fined \\$20 000 each year for releasing untreated waste into a river. A treatment plant would cost it \\$150 000 a year to run. The pollution has continued for eight years. What is the main weakness of the way this pollution is being managed?",
+  "options": [
+   "Treatment plants cannot clean waste from factories",
+   "The fine is collected too often to change anything",
+   "The factory has no way of knowing it causes harm",
+   "Paying the fine is cheaper than treating the waste"
+  ],
+  "answer": "D",
+  "explanation": "The factory saves \\$130 000 a year by polluting and paying. A fine only changes behaviour when it costs more than cleaning up, or when it is backed by the threat of closure."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-1.3.7",
+  "difficulty": "ExamLevel",
+  "prompt": "A polluted river runs through a large town. Two strategies are suggested: building a sewage treatment works, or paying teams to remove rubbish from the river every month.\n\nEvaluate how effective and how sustainable each strategy would be.",
+  "marks": 6,
+  "model_answer": "A sewage treatment works would tackle the cause of the pollution, because waste is cleaned before it enters the river. Oxygen levels would rise, fish could return and fewer people would catch waterborne diseases. It would last for decades. However, it is very expensive to build and needs skilled workers, electricity and money to run, so it could fail if the town cannot afford these.\n\nRemoving rubbish is cheap, creates jobs and quickly makes the river look better. It also reduces blockages that cause flooding. However, it does not remove sewage or dissolved chemicals, and the rubbish will return if people keep dumping it, so it never ends.\n\nThe treatment works is more effective and more sustainable in the long term because it stops pollution at its source. Removing rubbish is useful as well, but it only becomes sustainable if the town also collects household waste and teaches people not to dump it.",
+  "mark_scheme": "Up to 2 marks for the treatment works: treats waste before it reaches the river, with a benefit (1); high cost, or needs skills and power to keep running (1). Up to 2 marks for rubbish removal: cheap, quick, jobs or fewer blockages (1); does not remove sewage or chemicals, or must be repeated (1). Up to 2 marks for evaluation: judges which is more effective or sustainable (1); supports this by reference to cause against symptom, cost or time (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-1.3.8",
+  "difficulty": "Standard",
+  "prompt": "In May 2011 engineers opened the Morganza Spillway on the flooded Mississippi River, sending water over farmland in Louisiana. What was the main reason for doing this?",
+  "options": [
+   "To deposit fresh silt on the farmland for new crops",
+   "To lower the river for the cities further downstream",
+   "To let large cargo ships pass the damaged levées",
+   "To refill reservoirs after a long period of drought"
+  ],
+  "answer": "B",
+  "explanation": "The spillway diverted water away from the main channel so that the levées at Baton Rouge and New Orleans were less likely to be overtopped. Farmland was sacrificed to protect places with far more people and property."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-1.3.8",
+  "difficulty": "ExamLevel",
+  "prompt": "The 2010 Indus floods began with exceptional monsoon rain in northern Pakistan in late July. Places near the sea in Sindh were flooded weeks later, although little rain had fallen there. What does this show?",
+  "options": [
+   "The floods in Sindh were caused by a high tide",
+   "Downstream areas had time to receive a warning",
+   "The river slowed because it had no tributaries",
+   "Rainfall in the north had no effect in the south"
+  ],
+  "answer": "B",
+  "explanation": "The flood peak took weeks to travel down the long river, so rain in the north flooded the south later. That delay gives time for warnings and evacuation, which is why forecasting is so useful on long rivers."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-1.3.8",
+  "difficulty": "ExamLevel",
+  "prompt": "Choose one flood on a named river that you have studied. Name the river before you answer.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain the natural and human causes of the flood.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Describe the impacts of the flood on people and property.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Assess how successful one strategy used to manage flooding on this river has been, or is likely to be.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "River Valency, Boscastle, England, 16 August 2004.\n(a) About 200 mm of rain fell in one day, most of it in a few hours. The valley sides are steep and the ground was already wet, so water ran quickly over the surface. The River Jordan joins the Valency in the village, which added to the discharge. People had also built on the narrow valley floor, and cars and trees carried by the flood blocked a low bridge, so water backed up into the streets.\n(b) About 100 people had to be rescued by helicopter, although nobody died. Dozens of cars were swept towards the harbour, and homes and shops were flooded or destroyed. The village depends on tourism, so businesses lost income while repairs were made.\n(c) After the flood the river channel was widened and deepened, and a low bridge was replaced so that it is less likely to be blocked. This lets much more water pass safely and it has reduced the risk while keeping the look of the village for tourists. However, it cost millions of pounds and it could still be overwhelmed by a storm as extreme as the one in 2004.",
+  "mark_scheme": "(a) causes specific to the named river, to include at least one natural and one human for full marks: heavy or prolonged rain, with detail (1); relief, soil, rock or tributaries (1); buildings on the floodplain, deforestation or urban surfaces (1); blocked bridges or other further developed cause (1). (b) any three impacts: deaths, injury or rescue (1); damage to homes or infrastructure (1); economic loss (1); disease, displacement or crop loss (1). (c) strategy described for the river (1); evidence or reason for success (1); limitation or overall judgement (1). Maximum 7 of 10 marks if no river is named"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-1.3.9",
+  "difficulty": "Standard",
+  "prompt": "In 1986 a fire at a chemical warehouse near Basel, Switzerland, sent pesticides into the River Rhine and killed fish for hundreds of kilometres downstream. Why did managing the river after this need an international plan?",
+  "options": [
+   "The pesticides had been made in Germany",
+   "The Rhine flows through several countries",
+   "The fish were owned by foreign companies",
+   "The river has no water treatment works"
+  ],
+  "answer": "B",
+  "explanation": "Pollution released in Switzerland reached France, Germany and the Netherlands, so no single country could protect the river alone. The countries agreed the Rhine Action Programme in 1987."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-1.3.9",
+  "difficulty": "ExamLevel",
+  "prompt": "Many textile factories have released dyes into the Citarum River in Indonesia. In 2018 the government began using soldiers to find and seal illegal waste pipes. Which problem would sealing the pipes leave unsolved?",
+  "options": [
+   "Dyes entering the river through the sealed pipes",
+   "Loss of colour in the water beside the factories",
+   "Lack of evidence that factories pollute the water",
+   "Household waste dumped by riverside communities"
+  ],
+  "answer": "D",
+  "explanation": "Sealing pipes targets factories only. Millions of people live near the river, and rubbish and sewage from homes also pollute it, so waste collection and sanitation are needed too."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-1.3.9",
+  "difficulty": "ExamLevel",
+  "prompt": "Choose one named river that has been polluted. Name the river before you answer.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain two causes of the pollution.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Explain one impact of the pollution on people and one on the natural environment.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Evaluate how sustainable the strategies used to manage the pollution are.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "River Ganges, India.\n(a) Many towns and cities beside the river have grown faster than their sewers, so untreated sewage flows straight into it. Tanneries in Kanpur use chromium to turn hides into leather, and some of this toxic metal has entered the river in their waste water.\n(b) People who bathe in or drink the water can catch diseases such as typhoid and cholera. Polluted water harms wildlife, including the endangered Ganges river dolphin.\n(c) In 2014 the government launched the Namami Gange programme, which has paid for new sewage treatment works, river surface cleaning and checks on factories. Treatment works are sustainable because they stop sewage reaching the river for many years. However, they need constant electricity, money and maintenance, and the cities keep growing, so capacity can be too small. Closing or moving polluting factories cuts toxic waste but can cost workers their jobs. Overall, the strategies can be sustainable only if they are maintained and if people and factories change their behaviour.",
+  "mark_scheme": "(a) two causes relevant to the named river, each identified (1) and explained (1). (b) impact on people, such as disease or lost income (1); impact on the environment, such as low oxygen, fish deaths or harm to a species (1). (c) named or described strategy (1); why it is sustainable or effective (1); why it is limited, such as cost, maintenance, jobs or growth (1); overall judgement on sustainability (1). Maximum 7 of 10 marks if no river is named"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-2.1.1",
+  "difficulty": "Intro",
+  "prompt": "A beach runs from west to east, with the sea to the south. The prevailing wind blows from the south-west. In which direction does longshore drift carry the sand?",
+  "options": [
+   "Towards the east",
+   "Towards the north",
+   "Towards the south",
+   "Towards the west"
+  ],
+  "answer": "A",
+  "explanation": "Waves driven by a south-westerly wind move up the beach towards the north-east, and gravity pulls the backwash straight back to the south. The zigzag moves sand eastwards along the beach."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-2.1.1",
+  "difficulty": "Intro",
+  "prompt": "Seawater slowly dissolves the minerals in a chalk cliff, even on calm days with no pebbles in the water. Which type of erosion is this?",
+  "options": [
+   "Corrosion",
+   "Corrasion",
+   "Hydraulic action",
+   "Attrition"
+  ],
+  "answer": "A",
+  "explanation": "Corrosion is chemical erosion: seawater dissolves soluble rock such as chalk. Corrasion sounds similar but means pebbles being thrown at the cliff, which needs waves with energy and a load."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-2.1.1",
+  "difficulty": "Standard",
+  "prompt": "A wooden groyne runs from a sea wall out into the sea. On its western side the sand is 2.1 m deep against the wood. On its eastern side it is 0.6 m deep.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State the direction of longshore drift at this beach.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Explain how longshore drift and the groyne produced this difference in depth.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) From west to east.\n(b) The prevailing wind makes waves approach the beach at an angle, so the swash carries sand diagonally up the beach. The backwash returns straight down the slope because of gravity. This repeated zigzag movement carries sand along the beach towards the east. The groyne blocks the moving sand, so it is deposited on the western side, while the eastern side receives little new sand to replace what waves remove.",
+  "mark_scheme": "(a) west to east (1). (b) waves or swash approach at an angle because of the prevailing wind (1); backwash returns straight down the beach under gravity (1); zigzag movement carries sand eastwards (1); groyne traps sand on the west and starves the east (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-2.1.2",
+  "difficulty": "Standard",
+  "prompt": "After a week of steep storm waves breaking 14 times a minute, a beach has become lower and narrower. Which feature of the waves best explains this?",
+  "options": [
+   "The waves had a long distance between crests",
+   "The backwash was stronger than the swash",
+   "The waves lost their energy far from the shore",
+   "The swash was stronger than the backwash"
+  ],
+  "answer": "B",
+  "explanation": "Frequent, steep waves are destructive. Their backwash is stronger than their swash, so it drags sand down the beach and out to sea. A strong swash and widely spaced crests belong to constructive waves, which build beaches up."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-2.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Waves approach a coast where a headland lies between two bays. Why are waves at the headland usually higher than the waves in the bays?",
+  "options": [
+   "The water in front of the headland is far deeper",
+   "The rock of the headland is softer than the bays",
+   "Refraction bends the waves towards both the bays",
+   "Refraction bends the waves towards the headland"
+  ],
+  "answer": "D",
+  "explanation": "Waves slow first in the shallow water off the headland and bend around it, so their energy is concentrated there. In the bays the energy is spread out, so waves are lower and deposition is likely."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "GG-0460-2.1.2",
+  "difficulty": "Standard",
+  "prompt": "A learner counted waves breaking on the same beach on two days.\nMonday: 42 waves in 6 minutes.\nThursday: 75 waves in 5 minutes.\n\nCalculate the wave frequency per minute on each day, then use your answers to identify the wave type on each day and state what each would do to the beach.",
+  "marks": 4,
+  "model_answer": "Monday: 42 ÷ 6 = 7 waves per minute.\nThursday: 75 ÷ 5 = 15 waves per minute.\nMonday's waves have a low frequency, so they are constructive. Their strong swash would build the beach up. Thursday's waves have a high frequency, so they are destructive. Their strong backwash would remove sand from the beach.",
+  "mark_scheme": "Monday 7 per minute (1); Thursday 15 per minute (1); Monday constructive, builds up the beach (1); Thursday destructive, removes beach material (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-2.2.1",
+  "difficulty": "Intro",
+  "prompt": "A painting from 1810 shows an arch at the end of a chalk headland. By 1900 there was only a tall pillar of rock standing in the sea. What had the arch become?",
+  "options": [
+   "A stack",
+   "A stump",
+   "A spit",
+   "A cave"
+  ],
+  "answer": "A",
+  "explanation": "Weathering and erosion made the roof of the arch too weak to support itself. When it fell, the outer side was left as a separate pillar called a stack. It becomes a stump only when it is later worn down close to sea level."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-2.2.1",
+  "difficulty": "Standard",
+  "prompt": "A wave-cut platform at the foot of a cliff becomes wider each century. How is this likely to affect the cliff, if sea level stays the same?",
+  "options": [
+   "It will become an arch as the platform collapses",
+   "It will retreat more slowly as waves lose energy",
+   "It will retreat faster as waves gain more energy",
+   "It will grow taller as the platform is worn down"
+  ],
+  "answer": "B",
+  "explanation": "Waves have to cross a wider area of shallow water, so friction takes more of their energy before they reach the cliff. They undercut it less often and retreat slows."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-2.2.1",
+  "difficulty": "Standard",
+  "prompt": "A coastline suddenly changes direction at the mouth of a river estuary. A long, narrow ridge of sand now extends 2 km from the headland across part of the estuary, and its end is curved.\n\nExplain how this landform was created.",
+  "marks": 5,
+  "model_answer": "This landform is a spit. Waves approach the coast at an angle because of the prevailing wind, so longshore drift moves sand along the beach. Where the coastline changes direction, the sand continues to be carried out into the open water of the estuary. The water here is more sheltered and slower, so the waves lose energy and deposit the sand, which builds up above sea level over time. Waves from a second wind direction, or bent by refraction, push the end inland and make it curved. The river current stops the spit from growing right across the estuary.",
+  "mark_scheme": "Any five: sand moved by longshore drift (1); caused by waves approaching at an angle with the prevailing wind (1); drift continues in the same direction where the coast turns (1); energy is lost in sheltered water, causing deposition (1); material builds up above sea level over time (1); end curved by waves from a second direction or by refraction (1); river flow prevents it from closing the estuary (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-2.2.2",
+  "difficulty": "Standard",
+  "prompt": "On a coast facing south, bands of rock run from west to east, parallel to the shore. The outer band is hard limestone and the band behind it is soft clay. Waves have broken through the limestone in one place. Which feature is most likely to form there?",
+  "options": [
+   "A row of headlands and long open bays",
+   "A rounded cove with a narrow entrance",
+   "A river delta with several channels",
+   "A sand spit with a curved outer end"
+  ],
+  "answer": "B",
+  "explanation": "This is a concordant coast. Once the sea breaks through the hard outer band, it erodes the soft clay behind it quickly in all directions, giving a rounded cove. Alternating headlands and bays form on a discordant coast."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-2.2.2",
+  "difficulty": "Intro",
+  "prompt": "Which description matches a discordant coastline?",
+  "options": [
+   "Bands of rock meet the sea at right angles",
+   "Bands of rock lie parallel to the shoreline",
+   "Hard rock lies on top of soft rock in cliffs",
+   "One type of rock is found along the coast"
+  ],
+  "answer": "A",
+  "explanation": "On a discordant coast the rock bands run at right angles to the sea, so hard and soft rock are both exposed to waves. Bands parallel to the shore make a concordant coast."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-2.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Bands of granite and shale alternate along a coast and meet the sea at right angles. Five thousand years ago the coast was almost straight. Today there are granite headlands with shale bays between them, and there is a wide sandy beach in each bay.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain why headlands and bays have formed.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why the bays are now being eroded more slowly than they were at first.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) Shale is softer than granite, so it is eroded more quickly by hydraulic action and corrasion. The shale was worn back to form bays, while the resistant granite was left sticking out into the sea as headlands.\n(b) As the headlands stick out, waves are refracted around them, so energy is concentrated on the headlands. In the bays wave energy is spread out and the waves are weaker. Sand has been deposited there, and the wide beach absorbs wave energy and protects the shale behind it.",
+  "mark_scheme": "(a) shale is less resistant than granite (1); eroded faster by a named process (1); shale forms bays while granite is left as headlands (1). (b) refraction concentrates energy on the headlands (1); weaker waves with spread-out energy in the bays (1); beach deposited there absorbs wave energy and protects the rock (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-2.3.1",
+  "difficulty": "Intro",
+  "prompt": "A country imports all its crude oil. Why would a company choose a flat coastal site with deep water for its new oil refinery?",
+  "options": [
+   "Crude oil keeps better in a damp sea climate",
+   "Waves can be used to separate the crude oil",
+   "Coastal land is always cheaper than farmland",
+   "Large tankers can unload next to the refinery"
+  ],
+  "answer": "D",
+  "explanation": "Oil is bulky and cheap to move by sea, so unloading it straight into the refinery saves the cost of carrying it inland. Coastal land is often expensive, so price is not a reliable reason."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-2.3.1",
+  "difficulty": "Standard",
+  "prompt": "A small island has sandy beaches, but its hotels are full for only five months a year. Which plan would do most to give local people income in the other seven months?",
+  "options": [
+   "Building a freezer plant for a year-round fishery",
+   "Building another hotel on the same sandy beach",
+   "Raising room prices during the busiest months",
+   "Opening the beach bars for longer each summer"
+  ],
+  "answer": "A",
+  "explanation": "A fishery with cold storage uses a different coastal opportunity that does not depend on the tourist season. The other plans increase income only in months when visitors already come."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-2.3.1",
+  "difficulty": "Standard",
+  "prompt": "A new ferry terminal opens in a coastal fishing village and links it to a city two hours away.\n\nExplain how this one development could create several opportunities for the people of the village.",
+  "marks": 4,
+  "model_answer": "Fishers can send fresh catches to the city quickly, so they can sell more and at better prices. Day visitors can arrive to use the beach, which creates work in cafés, shops and boat trips. There will be jobs in building and running the terminal itself. Residents can also travel to the city for work, college or hospital treatment while still living in the village.",
+  "mark_scheme": "fish or goods reach a larger market (1); tourism grows, with jobs or businesses named (1); jobs in construction or running the port (1); access to work, education or health care in the city (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-2.3.2",
+  "difficulty": "Standard",
+  "prompt": "A cyclone is due to reach a low-lying coast on Friday. At which time would the storm surge flood the largest area?",
+  "options": [
+   "At low tide during a spring tide",
+   "At low tide during a neap tide",
+   "At high tide during a spring tide",
+   "At high tide during a neap tide"
+  ],
+  "answer": "C",
+  "explanation": "The surge is added on top of the tide. Spring tides have the highest high water, so a surge at that moment reaches furthest inland. Neap high tides are lower."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-2.3.2",
+  "difficulty": "Standard",
+  "prompt": "Farmers on a coastal plain have pumped more and more water from their wells to irrigate vegetables. The crops are now dying, although they receive plenty of water. What is the most likely reason?",
+  "options": [
+   "Seawater has moved into the groundwater",
+   "Sea spray has blocked sunlight from the leaves",
+   "Longshore drift has buried the fields in sand",
+   "Waves have removed soil from the fields"
+  ],
+  "answer": "A",
+  "explanation": "Pumping too much fresh water lowers the water table, so salt water moves in from the sea to replace it. Most vegetables cannot tolerate salty water. This is called saltwater intrusion."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "GG-0460-2.3.2",
+  "difficulty": "Standard",
+  "prompt": "A house stands 36 m from the edge of a soft clay cliff. The cliff has retreated by 30 m in the last 20 years.\n\nCalculate how many years it would take for the cliff edge to reach the house at this rate, and suggest two reasons why the house could be lost much sooner.",
+  "marks": 4,
+  "model_answer": "Rate of retreat = 30 ÷ 20 = 1.5 m per year.\nTime = 36 ÷ 1.5 = 24 years.\nThe house could be lost sooner because retreat is not steady: one severe storm could remove several metres at once. Heavy rain could also soak into the clay, making it heavy and slippery, so that a large section slumps.",
+  "mark_scheme": "rate of 1.5 m per year (1); 24 years (1); any two reasons: a single storm removes many metres (1); heavy rain causes slumping (1); rising sea level lets waves reach the cliff more often (1); loss of the beach, or defences built updrift, reduces protection (1). Maximum 2 marks for reasons"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-2.3.3",
+  "difficulty": "Standard",
+  "prompt": "A resort built six groynes and its beach grew wider. Ten years later, cliffs 3 km along the coast began to retreat three times faster. What links the two events?",
+  "options": [
+   "Groynes make the sea much deeper along the coast",
+   "Groynes reflect the waves directly onto the cliffs",
+   "Sand that once drifted to the cliffs is now trapped",
+   "Extra visitors at the resort have worn away the cliffs"
+  ],
+  "answer": "C",
+  "explanation": "Groynes stop longshore drift, so the beach below the cliffs is no longer supplied with sand. Without a beach to absorb wave energy, the cliffs are attacked more often."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-2.3.3",
+  "difficulty": "Standard",
+  "prompt": "A sea wall costs \\$6000 per metre. A village needs an 800 m wall to protect homes and farmland worth \\$3.5 million. On cost alone, which conclusion is correct?",
+  "options": [
+   "The wall costs \\$1.3 million less than it protects",
+   "The wall costs \\$1.3 million more than it protects",
+   "The wall costs \\$4.8 million more than it protects",
+   "The wall costs \\$3.0 million less than it protects"
+  ],
+  "answer": "B",
+  "explanation": "The wall would cost 6000 × 800 = \\$4.8 million. This is \\$1.3 million more than the \\$3.5 million it protects, so managed retreat may be considered instead."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-2.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A seaside town is choosing between two ways of protecting its coast for the next 60 years.\nA concrete sea wall would cost \\$9 million and last for 60 years.\nBeach nourishment would cost \\$2 million each time and must be repeated every 4 years.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the total cost of beach nourishment over 60 years.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Evaluate the two strategies for a town that depends on beach tourism.",
+    "marks": 6
+   }
+  ],
+  "model_answer": "(a) Number of times = 60 ÷ 4 = 15. Total cost = 15 × 2 = \\$30 million.\n(b) The sea wall is a hard engineering strategy. It is cheaper over 60 years, gives strong protection from erosion and flooding, and can carry a promenade for visitors. However, it looks unnatural and can make the beach harder to reach. Waves reflected from the wall may also scour away sand, so the town could lose the beach that visitors come for.\nBeach nourishment is a soft engineering strategy. It keeps a wide, natural-looking beach which absorbs wave energy and attracts tourists. However, it costs more than three times as much in total, a single storm can remove the new sand, and dredging it can damage habitats on the sea bed.\nFor this town I would choose nourishment, as long as tourism earns enough to pay for it, because without a beach the town would lose its main income. If money is short, a wall combined with less frequent nourishment would be a reasonable compromise.",
+  "mark_scheme": "(a) 60 ÷ 4 = 15 times (1); \\$30 million (1). (b) wall: strong, long-lasting protection or lower total cost (1); wall: ugly, blocks access, reflects waves or loses the beach (1); nourishment: natural beach absorbs waves and supports tourism (1); nourishment: must be repeated, costly, or harms the sea bed (1); clear recommendation for this town (1); justified by weighing the evidence, for example cost against tourist income (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-2.3.4",
+  "difficulty": "Standard",
+  "prompt": "The sea near the Equator is warm enough for tropical storms all year, yet they almost never form within 5° of it. Why?",
+  "options": [
+   "The Coriolis force there is too weak to spin the storm",
+   "The sea there is too shallow to supply water vapour",
+   "The air there is too dry for thunderstorms to develop",
+   "The winds there are too strong for clouds to develop"
+  ],
+  "answer": "A",
+  "explanation": "The Earth's rotation makes moving air curve and spin, but this effect is close to zero at the Equator. Without it, air rushes straight into the low pressure and the storm cannot start to rotate."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-2.3.4",
+  "difficulty": "Intro",
+  "prompt": "The same type of storm has different names in different parts of the world. Which pair is correct?",
+  "options": [
+   "Japan and typhoon",
+   "Bangladesh and hurricane",
+   "Mexico and typhoon",
+   "Philippines and hurricane"
+  ],
+  "answer": "A",
+  "explanation": "Tropical storms in the north-west Pacific, including Japan and the Philippines, are called typhoons. They are hurricanes in the Atlantic and north-east Pacific, and cyclones in the Indian Ocean."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-2.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A tropical storm loses strength soon after it reaches land. In one storm, however, most deaths happened in hill villages 150 km inland, two days after landfall, when wind speeds had already halved.\n\nExplain why the storm weakened and why it was still deadly inland.",
+  "marks": 4,
+  "model_answer": "The storm weakened because over land it was cut off from the warm ocean, which supplies the water vapour and heat that power it. Friction with the ground also slowed the winds. However, the storm still carried a great deal of moisture, which fell as very heavy rain, especially where air was forced to rise over the hills. This caused flash floods in the valleys and landslides on the steep, saturated slopes, which buried or swept away houses.",
+  "mark_scheme": "loses its supply of warm water, water vapour or heat (1); friction with land slows the winds (1); still brings heavy rain, increased by the hills (1); rain causes flash floods or landslides that kill people (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-2.3.5",
+  "difficulty": "Standard",
+  "prompt": "After a cyclone, a survey finds that 90% of families received the warning in time, but most stayed at home because they feared losing their cattle. Which action would save most lives next time?",
+  "options": [
+   "Launching another satellite to track the storms",
+   "Raising the wind speed used to define a cyclone",
+   "Building shelters with raised pens for animals",
+   "Sending the same warning message twice as often"
+  ],
+  "answer": "C",
+  "explanation": "The warnings already work, so better tracking or more messages would not solve the problem. People will move if their animals, which are their livelihood, can be kept safe too."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-2.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Forecasters can say where a tropical storm will come ashore to within about 300 km three days ahead, and to within about 80 km one day ahead. What difficulty does this cause for people planning an evacuation?",
+  "options": [
+   "Early forecasts are too narrow to include the danger",
+   "Waiting for accuracy leaves less time to move people",
+   "Warnings are useful only after a storm has landed",
+   "Storms always change direction on the final day"
+  ],
+  "answer": "B",
+  "explanation": "An early order moves many people who turn out not to be in the storm's path, which costs money and trust. A later order is more accurate, but there may not be enough time to clear roads and fill shelters."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-2.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "In November 2013 Typhoon Haiyan struck the Philippines. It had been forecast, and many people had been told to evacuate, but more than 6000 people died, many of them in a storm surge several metres high.\n\nUsing this example, evaluate how far prediction alone can reduce the impacts of tropical storms.",
+  "marks": 6,
+  "model_answer": "Prediction is valuable. Satellites and computer models can show the likely path and strength of a storm days ahead, so people can be warned, boats can be brought in and supplies can be prepared. Without the forecast, even more people might have died in Typhoon Haiyan.\n\nHowever, prediction does not stop the wind or the sea. People must understand the warning, and many did not realise how dangerous a storm surge would be. They also need somewhere safe to go, as a shelter near the coast may itself be flooded. Weak houses will still be destroyed even if everyone leaves.\n\nPrediction therefore works only as part of a wider plan. It needs education and evacuation drills, strong shelters on high ground, and protection such as sea walls or mangroves. I think it is essential for saving lives, but it does little to reduce damage to property.",
+  "mark_scheme": "Up to 2 marks for the value of prediction: tracking gives time to warn or evacuate (1); supplies or emergency services prepared (1). Up to 3 marks for limits: warning may be misunderstood or ignored (1); safe shelters or transport are needed (1); buildings and crops are still damaged (1); path or surge height is uncertain (1). 1 mark for a supported judgement about prediction alone (1). Maximum 6 marks, with at least one use of the Haiyan evidence for full marks"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-2.3.6",
+  "difficulty": "Intro",
+  "prompt": "Two bays on the same tropical coast have water at 26 °C. One has a coral reef. The other, where a large muddy river enters the sea, has none. What best explains the difference?",
+  "options": [
+   "Mud blocks the light that the coral needs",
+   "Mud makes the seawater far too salty",
+   "The river water makes the sea too warm",
+   "The river brings fish that eat the coral"
+  ],
+  "answer": "A",
+  "explanation": "Algae living inside coral need sunlight to make food, so coral grows in clear, shallow water. Mud blocks light and smothers coral. River water also makes the sea less salty, not more, which is another problem for coral."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-2.3.6",
+  "difficulty": "Standard",
+  "prompt": "A company clears 200 hectares of mangroves to dig shrimp ponds. Which impact on nearby fishers is most likely?",
+  "options": [
+   "Larger catches, because the water becomes clearer",
+   "Larger catches, because the shrimp feed on the fish",
+   "Smaller catches, because the sea becomes too fresh",
+   "Smaller catches, because young fish lose shelter"
+  ],
+  "answer": "D",
+  "explanation": "Mangrove roots act as a nursery where young fish shelter from predators. When the trees are removed, fewer fish survive to adulthood, so catches along the coast fall."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-2.3.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A conservation group has money to protect a coral reef. Its scientists suggest spending half of it on replanting mangroves on the shore behind the reef.\n\nExplain how this could help the reef, and give one threat to the reef that it would not solve.",
+  "marks": 4,
+  "model_answer": "Mangrove roots slow down water flowing off the land, so mud settles before it reaches the reef. This keeps the water clear enough for sunlight to reach the coral. Mangroves are also a nursery for young fish, some of which move to the reef when they are older and keep it healthy by eating seaweed. However, replanting mangroves would not stop the sea from warming because of climate change, which causes coral bleaching.",
+  "mark_scheme": "roots trap sediment or pollutants from the land (1); water stays clear, so coral gets light and is not smothered (1); nursery for fish that live on the reef (1); threat not solved, such as warming and bleaching, ocean acidification, overfishing or anchor damage (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-2.3.7",
+  "difficulty": "Standard",
+  "prompt": "In 1999 the lighthouse at Cape Hatteras, USA, was moved about 880 m inland on rails because the sea had come close to its base. What kind of response to coastal erosion was this?",
+  "options": [
+   "Rebuilding the beach by soft engineering",
+   "Holding the shoreline with hard defences",
+   "Retreating from the eroding shoreline",
+   "Advancing the shoreline out into the sea"
+  ],
+  "answer": "C",
+  "explanation": "The erosion was allowed to continue and the building was moved out of its way. This is a form of managed retreat, which can be cheaper and more sustainable than defending a sandy coast for ever."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-2.3.7",
+  "difficulty": "Standard",
+  "prompt": "A cyclone that hit Odisha, India, in 1999 killed about 10 000 people. A powerful cyclone, Phailin, hit the same coast in 2013 and killed fewer than 50. Which change best explains the difference?",
+  "options": [
+   "Cyclones no longer brought storm surges after 1999",
+   "Most of the coast was protected by a sea wall by 2013",
+   "The population of the coast was much smaller in 2013",
+   "Close to a million people were evacuated in 2013"
+  ],
+  "answer": "D",
+  "explanation": "After 1999 Odisha built shelters, improved warnings and trained communities, so nearly a million people were moved before Phailin arrived. Preparation cut deaths although homes and crops were still damaged."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-2.3.7",
+  "difficulty": "ExamLevel",
+  "prompt": "Choose one named country or coastal area that is affected by both coastal erosion and tropical storms. Name it before you answer.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain the causes of coastal erosion in your chosen area.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Describe two impacts of this erosion on local people.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Evaluate the strategies used to protect this coast from tropical storms and erosion.",
+    "marks": 5
+   }
+  ],
+  "model_answer": "Bangladesh.\n(a) Much of the coast is made of soft silt and sand laid down by large rivers, so it is easily eroded. Powerful waves and storm surges during cyclones remove large amounts of land. In places mangroves have been cut down for farming and shrimp ponds, so there are no roots to hold the soil or absorb wave energy.\n(b) Families on islands such as Kutubdia have lost farmland and homes to the sea. Many have been forced to move to towns such as Cox's Bazar, where they may live in crowded settlements.\n(c) Earth embankments protect farmland from high tides and smaller surges, but they are eroded and need constant repair, and they can trap flood water behind them. Mangroves have been planted along the coast since the 1960s. This is sustainable because the trees trap sediment, absorb wave energy and provide fish and wood, but they take years to grow. Concrete cyclone shelters and volunteers who pass on warnings have greatly reduced deaths, although they do not protect homes or crops. Overall, shelters and warnings have been most successful at saving lives, while mangroves are the most sustainable way to slow erosion.",
+  "mark_scheme": "(a) causes specific to the area: weak rock or sediment (1); storm waves, surge or rising sea level (1); human cause such as mangrove clearance, sand mining or defences updrift (1). (b) two impacts, such as lost land or homes (1); migration, lost income or damaged infrastructure (1). (c) two strategies described for the area (2); strength of one explained (1); weakness of one explained (1); supported judgement, including sustainability (1). Maximum 7 of 10 marks if no country or area is named"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-2.3.8",
+  "difficulty": "Standard",
+  "prompt": "Belize banned oil exploration in its waters, and in 2018 its barrier reef was removed from the list of World Heritage sites in danger. Why might a government give up possible oil income to protect a reef?",
+  "options": [
+   "Oil cannot be transported from a country with a reef",
+   "A World Heritage site must stay closed to all visitors",
+   "Reefs produce the oil, so drilling would remove them",
+   "Fishing and tourism can earn money for much longer"
+  ],
+  "answer": "D",
+  "explanation": "A healthy reef can support fishing and tourism year after year, and it protects the coast from waves. An oil spill could destroy those benefits, and oil runs out."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-2.3.8",
+  "difficulty": "ExamLevel",
+  "prompt": "In the Mexican state of Quintana Roo, an insurance policy pays out quickly when a hurricane with very strong winds crosses the reef. Trained divers then use the money to reattach broken coral. Which threat to the reef does this scheme address?",
+  "options": [
+   "Physical damage caused by storm waves",
+   "Overfishing by boats from other countries",
+   "Disease carried by sewage from the hotels",
+   "Bleaching caused by unusually warm water"
+  ],
+  "answer": "A",
+  "explanation": "The payment is triggered by hurricane winds and pays for repairs to broken coral. It does nothing about warming, sewage or overfishing, which need different strategies."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-2.3.8",
+  "difficulty": "ExamLevel",
+  "prompt": "Choose one coral reef in a named country or coastal area. Name it before you answer.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain why the reef is important to people and to the environment.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Explain two threats to the reef.",
+    "marks": 4
+   },
+   {
+    "label": "c",
+    "prompt": "Assess how well one management strategy protects the reef.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "Great Barrier Reef, Australia.\n(a) The reef supports thousands of jobs in tourism, such as diving and boat trips, and earns billions of dollars for Australia. It also provides a habitat for a huge variety of fish, corals and turtles. In addition, it absorbs wave energy and so shelters the coast of Queensland from erosion.\n(b) Climate change warms the sea. When the water is too warm for several weeks, coral expels the algae that feed it and turns white, and it may die. This happened over large areas in 2016 and 2017. Fertiliser and soil washed from farms, such as sugar cane fields, also reach the reef in rivers. The mud blocks light, and the nutrients help seaweed and coral-eating starfish to spread.\n(c) The reef is a marine park divided into zones, and fishing is banned in about one third of it. This allows fish numbers to recover, and some of these fish spread into areas where fishing is allowed. However, zoning cannot keep warm water out, so it does not prevent bleaching. It is successful against overfishing but must be combined with cuts in greenhouse gas emissions.",
+  "mark_scheme": "(a) three reasons, with at least one for people and one for the environment: tourism or fishing income (1); biodiversity or habitat (1); coastal protection (1). (b) two threats, each identified (1) and explained (1). (c) strategy described for the named reef (1); evidence or reason that it works (1); limitation or judgement (1). Maximum 7 of 10 marks if no reef is named"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-3.1.1",
+  "difficulty": "Intro",
+  "prompt": "Which of these describes the location of the Antarctic ecosystem?",
+  "options": [
+   "A continent around the South Pole, ringed by the Southern Ocean",
+   "A continent around the North Pole, ringed by the Arctic Ocean",
+   "A chain of islands lying between the tropics and the South Pole",
+   "A frozen ocean around the South Pole, ringed by continents"
+  ],
+  "answer": "A",
+  "explanation": "Antarctica is land covered by ice and surrounded by the Southern Ocean. The Arctic is the opposite: a frozen ocean surrounded by land."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-3.1.1",
+  "difficulty": "Standard",
+  "prompt": "A research ship takes the shortest sea route from another continent to Antarctica. Where does it leave from?",
+  "options": [
+   "The south-west coast of Australia",
+   "The southern coast of New Zealand",
+   "The southern tip of South Africa",
+   "The southern tip of South America"
+  ],
+  "answer": "D",
+  "explanation": "The Antarctic Peninsula reaches north towards South America, and the Drake Passage between them is only about 1000 km wide at its narrowest. The other places are several times further away."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-3.1.1",
+  "difficulty": "Intro",
+  "prompt": "Describe the location of the Antarctic ecosystem. Refer to latitude, the surrounding ocean and the nearest continent.",
+  "marks": 3,
+  "model_answer": "The Antarctic ecosystem is centred on the South Pole, and most of the continent lies south of the Antarctic Circle at about 66.5° S. It is completely surrounded by the Southern Ocean. The nearest continent is South America, which lies across the Drake Passage from the Antarctic Peninsula.",
+  "mark_scheme": "around the South Pole or mostly south of the Antarctic Circle, 66.5° S (1); surrounded by the Southern Ocean (1); nearest continent is South America, or separated from it by the Drake Passage (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-3.1.2",
+  "difficulty": "Standard",
+  "prompt": "Vostok research station is about 3500 m above sea level and more than 1000 km from the coast. McMurdo station is on the coast. Why is Vostok much colder?",
+  "options": [
+   "It is nearer to the warm air of the tropics",
+   "It receives far more snowfall in winter",
+   "It has lower air pressure caused by storms",
+   "It is higher and further from the ocean"
+  ],
+  "answer": "D",
+  "explanation": "Temperature falls with height, and places far from the sea miss the ocean's warming influence. Vostok recorded −89.2 °C in 1983. Its snowfall is in fact very low."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-3.1.2",
+  "difficulty": "Standard",
+  "prompt": "The centre of Antarctica receives less precipitation than many hot deserts. What is the main reason?",
+  "options": [
+   "Warm, rising air creates low pressure and few clouds",
+   "Mountains at the coast melt the snow as it passes over",
+   "Strong sunlight evaporates the snow before it lands",
+   "Cold, sinking air creates high pressure and few clouds"
+  ],
+  "answer": "D",
+  "explanation": "Dense, cold air sinks over the continent and forms high pressure. Sinking air does not cool and condense into clouds, and very cold air holds little water vapour, so little snow falls."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-3.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "In December the South Pole has daylight for 24 hours a day, but the average temperature is still below −25 °C.\n\nExplain why the continuous daylight does not make the South Pole warm.",
+  "marks": 4,
+  "model_answer": "At the South Pole the sun is always low in the sky, even in December. Its rays strike the surface at a low angle, so the energy is spread over a large area. The rays also pass through a greater thickness of atmosphere, which absorbs and scatters some of the energy. When sunlight reaches the ground, the white ice and snow reflect most of it back instead of absorbing it. In addition, the Pole is about 2800 m above sea level, and air is colder at high altitude.",
+  "mark_scheme": "low angle of the sun because of the high latitude (1); energy spread over a larger area (1); more atmosphere to pass through, so energy is lost (1); ice and snow reflect most of the sunlight (1); high altitude lowers the temperature (1). Maximum 4 marks"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-3.1.3",
+  "difficulty": "Standard",
+  "prompt": "Antarctica's largest animal that lives on land all year is a wingless insect about 6 mm long, yet the seas around it feed whales. What does this suggest about the ecosystem?",
+  "options": [
+   "Large animals on land have been overhunted",
+   "The sea produces far more food than the land",
+   "Insects are the main food of Antarctic whales",
+   "The land is warmer than the surrounding sea"
+  ],
+  "answer": "B",
+  "explanation": "Ice covers about 98% of the land, so very few plants grow there to feed animals. The sea is rich in plant plankton and krill, which support fish, penguins, seals and whales."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-3.1.3",
+  "difficulty": "Standard",
+  "prompt": "Krill feed on tiny algae. Fish, penguins, seals and whales all eat krill. What would probably happen first if krill numbers fell sharply?",
+  "options": [
+   "Algae would decrease and penguins would increase",
+   "Algae and penguins would both decrease quickly",
+   "Algae would increase and penguins would decrease",
+   "Algae and penguins would both increase quickly"
+  ],
+  "answer": "C",
+  "explanation": "With fewer krill grazing, more algae would survive. Penguins and other krill eaters would lose their main food, so fewer would survive and breed. Krill are a key link because so many species rely on them directly."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-3.1.3",
+  "difficulty": "Standard",
+  "prompt": "Compare the land and the sea as parts of the Antarctic ecosystem. Refer to conditions, plants and animals in your answer.",
+  "marks": 4,
+  "model_answer": "The land is almost entirely covered by ice and is extremely cold and dry, whereas the sea stays close to −2 °C or above and always provides liquid water beneath the ice. Mainly mosses and lichens grow on the small patches of bare rock, with only two species of flowering plant, while the sea contains huge amounts of algae. Very few animals live on land all year, only tiny ones such as insects and mites, whereas the sea supports krill, fish, seals and whales. Penguins link the two because they feed in the sea but breed on land or ice.",
+  "mark_scheme": "land is colder, drier or ice-covered, while the sea is less extreme (1); few or only simple plants (mosses, lichens) on land, but abundant algae in the sea (1); tiny invertebrates on land, but krill, fish, seals or whales in the sea (1); biodiversity or food is much greater in the sea, or animals such as penguins link the two (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-3.1.4",
+  "difficulty": "Standard",
+  "prompt": "Most Antarctic lichens grow on dark rocks that face north. Why is this the best place for them?",
+  "options": [
+   "Dark rock facing the wind keeps the lichens dry",
+   "North-facing rock has the deepest and richest soil",
+   "Dark rock facing the sun warms up and melts snow",
+   "North-facing rock is coldest, which kills predators"
+  ],
+  "answer": "C",
+  "explanation": "In the southern hemisphere the midday sun is in the north, so these rocks receive most sunlight. Dark surfaces absorb the heat and melt nearby snow, which gives lichens the liquid water they need."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-3.1.4",
+  "difficulty": "Intro",
+  "prompt": "Male emperor penguins stand in a tight huddle through the winter and slowly change places. How does this help them survive?",
+  "options": [
+   "The birds shelter their nests of moss from snow",
+   "Each bird loses less heat and takes turns inside",
+   "The birds melt the ice beneath them to find fish",
+   "Each bird sees predators sooner from the outside"
+  ],
+  "answer": "B",
+  "explanation": "A huddle reduces the surface each penguin exposes to the wind, and moving round shares the cold outer places. They need this protection because they fast for weeks while each keeps an egg warm on his feet."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-3.1.4",
+  "difficulty": "Standard",
+  "prompt": "Algae grow on the underside of Antarctic sea ice. In winter young krill shelter beneath the ice and feed on the algae. Many animals, including Weddell seals, feed in the water below it.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Identify one abiotic factor and one biotic factor in this information.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain how a winter with little sea ice could affect whales the following summer.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Explain one way in which seals are adapted to living in Antarctica.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Sea ice is an abiotic factor. Krill are a biotic factor.\n(b) With less sea ice there would be less surface for algae to grow on, so young krill would have less food and shelter. Fewer krill would survive the winter. In summer the whales that feed on krill would find less food, so they might be in poor condition and produce fewer young.\n(c) Seals have a thick layer of blubber under the skin. This insulates them, so they lose less body heat in the freezing water, and it also acts as a store of energy.",
+  "mark_scheme": "(a) abiotic: sea ice, water or winter temperature (1); biotic: algae, krill or seals (1). (b) fewer algae or less shelter under the ice (1); fewer krill survive (1); less food for whales, with a consequence (1). (c) adaptation such as blubber, streamlined body or keeping breathing holes open with teeth (1); how it helps survival (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-3.2.1",
+  "difficulty": "Standard",
+  "prompt": "Most tourists visit Antarctica between November and March and land at a few ice-free sites on the Peninsula. Why does this pattern make their impact worse?",
+  "options": [
+   "Storms at those sites peak in those months",
+   "Wildlife breeds at those sites in those months",
+   "Scientists leave those sites in those months",
+   "Ice at those sites is thickest in those months"
+  ],
+  "answer": "B",
+  "explanation": "Ice-free ground is rare, and penguins and seals need it to breed in the short summer. Visitors are concentrated in the same places at the same time, so nests can be disturbed and slow-growing moss trampled."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-3.2.1",
+  "difficulty": "Intro",
+  "prompt": "Which threat to Antarctica is caused mainly by activities on other continents?",
+  "options": [
+   "Rubbish left at research stations",
+   "Fuel leaking from supply vessels",
+   "Trampling of moss by tour groups",
+   "Warming from burning fossil fuels"
+  ],
+  "answer": "D",
+  "explanation": "Almost all greenhouse gases are released outside Antarctica, but the warming they cause melts its ice. The other threats come from people who are in Antarctica, so visitors there can control them."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-3.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "'Tourism is the greatest threat to Antarctica.' To what extent do you agree?",
+  "marks": 6,
+  "model_answer": "Tourism does threaten Antarctica. Visitors can disturb breeding penguins, trample mosses that take decades to recover, and carry in seeds or diseases on their boots. Cruise ships may spill fuel, which breaks down very slowly in the cold.\n\nHowever, most of these impacts are local, because tourists visit only a small part of the continent for a few months each year, and tour companies follow rules on numbers and behaviour. Climate change affects a much larger area. Warmer air and sea melt ice shelves and reduce sea ice, which krill depend on, so the whole food web could be damaged. Fishing for krill also takes food away from penguins and whales.\n\nI therefore disagree with the statement. Tourism is a real threat at a few sites, but climate change is greater because it affects the entire ecosystem and cannot be controlled by rules made for Antarctica alone.",
+  "mark_scheme": "Up to 2 marks for tourism as a threat, explained: disturbance or trampling (1); fuel spills, invasive species or disease (1); its limits, such as being local, seasonal or regulated (1). Up to 3 marks for other threats, explained: climate change reduces ice (1); effect on krill or the food web (1); fishing or possible resource exploitation (1). 1 mark for a supported judgement about extent (1). Maximum 6 marks"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-3.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A huge Antarctic ice shelf, which was already floating on the sea, breaks up. Sea level barely changes at first but rises faster in later years. Why?",
+  "options": [
+   "More snow falls on the sea once the ice has gone",
+   "The broken ice takes many years to begin to float",
+   "Glaciers behind it flow into the sea more quickly",
+   "The sea floor sinks slowly once the ice has gone"
+  ],
+  "answer": "C",
+  "explanation": "Floating ice already displaces its own weight of water, so its loss adds little. The shelf had been holding back glaciers on the land, and once it has gone they move faster and add new ice to the ocean."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-3.2.2",
+  "difficulty": "Standard",
+  "prompt": "When sea ice around Antarctica melts, more dark ocean is exposed. How does this affect the climate?",
+  "options": [
+   "More sunlight is absorbed, so warming increases",
+   "More sunlight is reflected, so cooling increases",
+   "More sunlight is reflected, so warming increases",
+   "More sunlight is absorbed, so cooling increases"
+  ],
+  "answer": "A",
+  "explanation": "White ice reflects most sunlight, but dark water absorbs it and becomes warmer. The extra heat melts more ice, so the process feeds itself."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-3.2.2",
+  "difficulty": "Standard",
+  "prompt": "Explain how the destruction of the Antarctic ecosystem could affect people who live thousands of kilometres away.",
+  "marks": 4,
+  "model_answer": "If ice on the land melts, the water flows into the ocean and raises sea level. People in low-lying places such as the Netherlands or the Maldives would then face more flooding or have to move. Losing krill and fish would damage the marine food web, so countries whose boats fish in the Southern Ocean would lose food, jobs and income. Less white ice would also mean that less sunlight is reflected, which would increase global warming and make droughts and heatwaves worse elsewhere.",
+  "mark_scheme": "melting land ice raises sea level (1); consequence for people on low coasts, such as flooding or migration (1); loss of krill or fish reduces food, jobs or income (1); less reflection of sunlight increases global warming or changes weather (1); loss of scientific knowledge, such as ice core records (1). Maximum 4 marks"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-3.2.3",
+  "difficulty": "Intro",
+  "prompt": "A country plans to build a new runway for its Antarctic research station. Why must it first carry out an environmental impact assessment?",
+  "options": [
+   "To decide how much money tourists will be charged",
+   "To prove that the country owns the land it will use",
+   "To measure how much pollution the runway has caused",
+   "To find and reduce possible harm before work begins"
+  ],
+  "answer": "D",
+  "explanation": "An assessment predicts effects on wildlife, ice and water before any damage is done, so the plan can be changed or stopped. Measuring pollution afterwards would be monitoring, not assessment."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-3.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "The environmental protocol to the Antarctic Treaty bans mining for minerals except for scientific research. Which development would put this ban under the greatest pressure?",
+  "options": [
+   "A fall in the number of tourists who visit Antarctica",
+   "A world shortage that makes minerals far more valuable",
+   "A rise in the thickness of ice over the mineral deposits",
+   "A new source of cheap minerals found on other continents"
+  ],
+  "answer": "B",
+  "explanation": "Antarctic mining would be very difficult and costly, so there is little reason to break the ban while minerals are available elsewhere. Scarcity and high prices would make it more tempting to change the rules."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-3.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "The Antarctic Treaty was signed by 12 countries in 1959 and many more have joined since. It keeps the continent for peaceful and scientific use. A later protocol, agreed in 1991, bans mining and requires environmental impact assessments.\n\nEvaluate how successful these agreements are in protecting the Antarctic ecosystem.",
+  "marks": 6,
+  "model_answer": "The agreements have been successful in several ways. There has been no war in Antarctica, and countries share scientific results instead of competing for land. The ban on mining has prevented pollution from mines and spills from drilling. Impact assessments mean that harm from new buildings is considered before work begins, and waste must be removed.\n\nHowever, there are limits. No police force patrols the continent, so the agreements depend on each country controlling its own citizens. Countries that have not joined are not bound by them. Decisions need everyone to agree, so new protected areas can be blocked by one or two members. Most importantly, the agreements cannot stop climate change, because the greenhouse gases come from the rest of the world.\n\nOverall, they have been very successful at preventing damage from activities inside Antarctica, but they cannot protect the ecosystem from its greatest threat without global cuts in emissions.",
+  "mark_scheme": "Up to 3 marks for successes, explained: peaceful use and scientific co-operation (1); mining ban prevents pollution or habitat loss (1); assessments or waste rules reduce harm (1). Up to 3 marks for limits, explained: difficult to enforce, or relies on co-operation (1); not all countries have signed, or agreement can be blocked (1); cannot stop climate change (1). 1 mark for a supported overall judgement (1). Maximum 6 marks, with both sides needed for more than 4"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-3.3.1",
+  "difficulty": "Standard",
+  "prompt": "Which location is most likely to have natural tropical rainforest?",
+  "options": [
+   "1° S, at 4800 m in the Andes of Ecuador",
+   "2° S, on low land in the middle of Africa",
+   "23° S, on the west coast of southern Africa",
+   "30° N, on low land in the middle of Africa"
+  ],
+  "answer": "B",
+  "explanation": "Rainforest needs heat and heavy rain all year, found on low land near the Equator. At 4800 m it is too cold even near the Equator, and the places at 23° S and 30° N are in the Namib and Sahara deserts."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-3.3.1",
+  "difficulty": "Intro",
+  "prompt": "Which group of countries all contain large areas of tropical rainforest?",
+  "options": [
+   "Brazil, Gabon and Mongolia",
+   "Brazil, Gabon and Indonesia",
+   "Egypt, Gabon and Indonesia",
+   "Brazil, Spain and Indonesia"
+  ],
+  "answer": "B",
+  "explanation": "Brazil, Gabon and Indonesia all lie on the Equator and represent the three main rainforest regions: South America, central Africa and South-East Asia. Egypt, Spain and Mongolia are too dry or too far north."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-3.3.1",
+  "difficulty": "Standard",
+  "prompt": "Describe the global distribution of tropical rainforests, and give one reason why some places on the Equator do not have rainforest.",
+  "marks": 4,
+  "model_answer": "Most tropical rainforests are found in a belt close to the Equator, between the Tropic of Cancer and the Tropic of Capricorn. The largest area is in the Amazon basin in South America. There are also large areas in the Congo basin in central Africa and in South-East Asia, including Indonesia. Some places on the Equator have no rainforest because they are high in the mountains, such as parts of the Andes, where it is too cold.",
+  "mark_scheme": "in a belt near the Equator or between the Tropics (1); Amazon basin or South America (1); Congo basin or central Africa, or South-East Asia (1); reason for absence, such as high altitude, too little rain in East Africa, or forest cleared by people (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-3.3.2",
+  "difficulty": "Standard",
+  "prompt": "The average temperature in a rainforest town is 26 °C in its coolest month and 28 °C in its warmest. The temperature usually ranges from 22 °C at night to 32 °C in the afternoon. Which statement is correct?",
+  "options": [
+   "The daily range and the annual range are equal",
+   "The daily range is two times the annual range",
+   "The annual range is five times the daily range",
+   "The daily range is five times the annual range"
+  ],
+  "answer": "D",
+  "explanation": "The annual range is 28 − 26 = 2 °C and the daily range is 32 − 22 = 10 °C. The sun is high all year near the Equator, so there are no real seasons and nights bring the biggest change in temperature."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-3.3.2",
+  "difficulty": "Intro",
+  "prompt": "Why is there usually low air pressure near the Equator?",
+  "options": [
+   "Cold air from the poles rises there",
+   "Heavy rainfall pushes the air down",
+   "Strong heating makes the air rise",
+   "Strong heating makes the air sink"
+  ],
+  "answer": "C",
+  "explanation": "The overhead sun heats the ground strongly, which warms the air above it. The warm air expands, becomes less dense and rises, leaving low pressure at the surface."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-3.3.2",
+  "difficulty": "Standard",
+  "prompt": "On most days in a town in the Congo basin the morning is clear and hot. By mid-afternoon there is a heavy thunderstorm, and by evening the sky is clear again.\n\nExplain this daily pattern of weather.",
+  "marks": 5,
+  "model_answer": "In the morning the sun, which is high in the sky, heats the ground strongly. Water evaporates from rivers and wet soil and is transpired by the trees. The ground warms the moist air, which becomes less dense and rises. As it rises it cools, and the water vapour condenses to form tall cumulonimbus clouds. By the afternoon the droplets are large enough to fall as heavy convectional rain. In the evening there is less heating, so the air stops rising and the clouds clear.",
+  "mark_scheme": "strong heating of the ground by a high sun (1); evaporation or transpiration adds moisture to the air (1); warm air rises (1); air cools and water vapour condenses to form clouds (1); heavy convectional rain falls in the afternoon, and heating stops in the evening (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-3.3.3",
+  "difficulty": "Intro",
+  "prompt": "Only about 2% of sunlight reaches the floor of an undisturbed rainforest. When a giant tree falls, young plants grow rapidly in the gap. What had been limiting their growth?",
+  "options": [
+   "A lack of warm air",
+   "A shortage of light",
+   "A shortage of water",
+   "A lack of oxygen"
+  ],
+  "answer": "B",
+  "explanation": "The canopy shades the forest floor, so seedlings can wait for years with very little growth. When a tree falls, light reaches the ground and the plants race upwards. Heat, water and oxygen were available all along."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-3.3.3",
+  "difficulty": "Intro",
+  "prompt": "A rainforest tree is 50 m tall. Its crown stands above the trees around it, in full sun and strong wind. Which layer does it belong to?",
+  "options": [
+   "Understorey layer",
+   "Canopy layer",
+   "Shrub layer",
+   "Emergent layer"
+  ],
+  "answer": "D",
+  "explanation": "Emergents are the scattered tallest trees that rise above the canopy. The canopy is the continuous layer of crowns below them, usually about 30 to 40 m high."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-3.3.3",
+  "difficulty": "Standard",
+  "prompt": "A scientist climbs from the floor of a rainforest to the canopy.\n\nDescribe how light, wind, humidity and the amount of animal life would change during the climb.",
+  "marks": 4,
+  "model_answer": "It would become much brighter, because the leaves of the canopy take in most of the sunlight. It would also become windier, as the trees below shelter the forest floor. The air would become less humid, because the sun and wind dry the leaves near the top. There would be more animals, such as monkeys, birds and insects, because most of the leaves, fruit and flowers are in the canopy.",
+  "mark_scheme": "light increases (1); wind increases (1); humidity decreases (1); more animal life or a greater number of species in the canopy (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-3.3.4",
+  "difficulty": "Intro",
+  "prompt": "Many rainforest leaves have a smooth, waxy surface and a long pointed tip. What is the main benefit to the plant?",
+  "options": [
+   "Insects are trapped, so the leaf gains nutrients",
+   "Rain runs off quickly, so fewer fungi can grow",
+   "Rain is collected, so the leaf can store water",
+   "Sunlight is reflected, so the leaf remains cool"
+  ],
+  "answer": "B",
+  "explanation": "It rains almost every day, and a wet leaf encourages fungi and algae that block sunlight and cause decay. The drip tip and wax allow water to drain away fast."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-3.3.4",
+  "difficulty": "Standard",
+  "prompt": "The hard seed pods of the Brazil nut tree are opened mainly by a ground-living rodent, the agouti, which buries some of the seeds and forgets them. If hunters removed most agoutis, what would happen over many years?",
+  "options": [
+   "Fewer young Brazil nut trees would replace old ones",
+   "Brazil nut trees would start to produce softer pods",
+   "Adult Brazil nut trees would die within a few months",
+   "More Brazil nut trees would grow from unopened pods"
+  ],
+  "answer": "A",
+  "explanation": "Without agoutis most seeds would stay locked in their pods beneath the parent tree. The adult trees could live on for centuries, but few seedlings would grow to replace them."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-3.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A farmer clears a hectare of rainforest and plants maize on it without using fertiliser. The harvest is 2.4 tonnes in the first year, 1.1 tonnes in the second year and 0.5 tonnes in the third.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain how nutrients are recycled in the rainforest before it is cleared.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why the maize harvest falls so quickly.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) Leaves, branches and dead animals fall to the forest floor all year. Fungi and bacteria break them down very quickly because it is hot and humid. The nutrients released into the soil are taken up straight away by the shallow roots of the trees.\n(b) When the trees are removed there is no more falling leaf litter to supply new nutrients. Heavy rain hits the bare soil and washes nutrients down and out of reach by leaching, and it also erodes the topsoil. The maize takes up most of the nutrients that are left, and they are removed from the field when it is harvested.",
+  "mark_scheme": "(a) leaf litter and dead matter fall to the ground (1); rapid decomposition in hot, wet conditions (1); nutrients quickly taken up by roots (1). (b) supply of litter has ended (1); leaching or soil erosion by heavy rain (1); crop takes up nutrients that are removed at harvest (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-3.4.1",
+  "difficulty": "Standard",
+  "prompt": "In 1990 a single road was built through an area of rainforest. By 2010 strips of cleared land branched off it on both sides like the bones of a fish. What best explains this pattern?",
+  "options": [
+   "Fires started by lightning spread along the road",
+   "Trees near the road were killed by exhaust fumes",
+   "Rivers were diverted to run beside the new road",
+   "Settlers used side tracks to reach new farm plots"
+  ],
+  "answer": "D",
+  "explanation": "The road allowed people in. Farmers, loggers and ranchers cut side tracks from it and cleared land along each one. The road itself removed few trees, but it opened up the forest."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-3.4.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Two hydroelectric dams are planned in rainforest.\nDam J would produce 250 MW and flood 2000 km².\nDam K would produce 3000 MW and flood 600 km².\n\nHow does the area of forest flooded for each megawatt compare?",
+  "options": [
+   "Dam J floods 8 times as much as Dam K",
+   "Dam J floods 3 times as much as Dam K",
+   "Dam J floods 40 times as much as Dam K",
+   "Dam J floods 12 times as much as Dam K"
+  ],
+  "answer": "C",
+  "explanation": "Dam J floods 2000 ÷ 250 = 8 km² per megawatt. Dam K floods 600 ÷ 3000 = 0.2 km² per megawatt. 8 ÷ 0.2 = 40. A dam on flat land spreads a wide, shallow reservoir and drowns far more forest for its power."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-3.4.1",
+  "difficulty": "Standard",
+  "prompt": "A company opens an iron ore mine in a rainforest. The mine itself covers 5 km², but over the next 20 years 300 km² of the surrounding forest is lost.\n\nExplain why so much more forest is lost than the area of the mine.",
+  "marks": 4,
+  "model_answer": "Roads or a railway must be built through the forest to carry the ore to the coast. These open up the forest, so loggers and farmers can move in and clear more land. Workers and their families need houses, shops and schools, so a town grows near the mine. The town needs food, so trees are cleared for crops and cattle. Forest may also be cut for fuel or flooded for a dam to supply the mine with power.",
+  "mark_scheme": "Any four: transport routes cut through the forest (1); routes give access to loggers, farmers or settlers (1); settlement for workers (1); land cleared to grow food or raise cattle (1); trees used for fuel or building (1); reservoir or power supply for the mine (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-3.4.2",
+  "difficulty": "Standard",
+  "prompt": "After a large area of rainforest is cleared, farms hundreds of kilometres downwind begin to receive less rain. Why?",
+  "options": [
+   "Bare soil draws more moisture from the wind",
+   "Fewer trees are left to block the moving clouds",
+   "Fewer trees return water vapour to the air",
+   "Smoke from the fires cools the farms downwind"
+  ],
+  "answer": "C",
+  "explanation": "Rainforest trees draw up water and release it by transpiration. Winds carry this moisture to other areas, where it falls as rain. When the forest is cleared, more water runs off to rivers and less is recycled."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-3.4.2",
+  "difficulty": "Standard",
+  "prompt": "Ten years after the forest on its valley sides was cleared, a hydroelectric reservoir holds much less water than before, although rainfall has not changed. What is the most likely cause?",
+  "options": [
+   "Extra infiltration has filled the rocks with water",
+   "Eroded soil has settled on the reservoir floor",
+   "Leaves from the forest have blocked the turbines",
+   "Tree roots have drawn water from the reservoir"
+  ],
+  "answer": "B",
+  "explanation": "With no canopy or roots to protect it, soil is washed down the slopes by heavy rain. Rivers carry it into the still water of the reservoir, where it is deposited and takes up space."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-3.4.2",
+  "difficulty": "ExamLevel",
+  "prompt": "'The destruction of tropical rainforest is a problem only for the people who live there.' To what extent do you agree?",
+  "marks": 6,
+  "model_answer": "People who live in the rainforest are badly affected. Indigenous groups lose their homes, food, medicines and way of life when trees are cleared. Soil is washed into rivers, so there are fewer fish and floods are more likely.\n\nHowever, the effects spread much further. Trees store carbon, and when they are burned carbon dioxide is released. This adds to the enhanced greenhouse effect, so people all over the world face rising temperatures and sea levels. Species that live nowhere else may become extinct, so plants that could have provided new medicines are lost to everyone.\n\nI disagree with the statement. Local people feel the impacts first and most directly, but the loss of carbon stores and biodiversity makes this a global problem. It should also be remembered that some local people gain jobs and income from clearing, so they do not all see it as a problem.",
+  "mark_scheme": "Up to 2 marks for local impacts, explained: loss of homes, resources or culture (1); soil erosion, flooding or river damage (1). Up to 3 marks for wider impacts, explained: carbon dioxide released or carbon store lost (1); consequence for the global climate (1); extinction or loss of medicines (1); less rainfall in other regions (1). 1 mark for a supported judgement (1). Maximum 6 marks"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-3.4.3",
+  "difficulty": "Intro",
+  "prompt": "A logging company wants its use of a rainforest to be sustainable. Which plan is best?",
+  "options": [
+   "Cut every tree on one large block and then move on",
+   "Cut all the valuable trees now and none afterwards",
+   "Cut only the young trees and leave the oldest ones",
+   "Cut a few mature trees per hectare every 30 years"
+  ],
+  "answer": "D",
+  "explanation": "Taking a few mature trees and waiting for decades keeps the canopy largely intact and gives younger trees time to replace those removed. Cutting young trees would leave nothing to take the place of the old ones."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-3.4.3",
+  "difficulty": "Standard",
+  "prompt": "A forest becomes a national park and local families are no longer allowed to hunt, farm or collect wood there. Illegal clearing increases. Which change would deal best with the cause?",
+  "options": [
+   "Give families paid work linked to protecting the forest",
+   "Remove the park and give the land to logging companies",
+   "Extend the park boundary to include all the nearby farms",
+   "Put up more signs that show the edge of the national park"
+  ],
+  "answer": "A",
+  "explanation": "Families clear the forest because they have lost their income and resources. Work as rangers or guides replaces that income and gives them a reason to keep the trees standing."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-3.4.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A government wants to protect its remaining rainforest. It is considering two strategies: small-scale ecotourism lodges run by local communities, or an agreement in which richer countries cancel some of its debt if the forest is conserved.\n\nEvaluate the two strategies.",
+  "marks": 6,
+  "model_answer": "Ecotourism gives local people jobs as guides, cooks and drivers, so the forest is worth more to them standing than cut down. It also teaches visitors why the forest matters. However, small lodges protect only a small area, incomes fall if tourists stop coming, and too many visitors can disturb wildlife and produce waste.\n\nReducing debt can protect a much larger area, because the government no longer needs to sell as much timber or land to repay loans, and some of the money saved can pay for rangers. However, local people may not benefit directly, so illegal clearing may continue. It also relies on the government keeping its promise after the debt has been cancelled.\n\nThe debt agreement could have more impact because of its scale, but ecotourism is more likely to be sustainable because local people gain from it. The best plan would be to use the money saved from debt to support community projects.",
+  "mark_scheme": "Up to 2 marks for ecotourism: benefit such as local income or education, linked to conservation (1); limit such as small scale, unreliable numbers or disturbance (1). Up to 2 marks for reducing debt: benefit such as large area, less pressure to sell timber or funds for rangers (1); limit such as weak enforcement or little local benefit (1). Up to 2 marks for evaluation: comparison by scale, reliability or sustainability (1); supported conclusion (1)"
+ }
+]

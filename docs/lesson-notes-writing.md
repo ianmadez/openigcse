@@ -55,3 +55,5 @@ Order (thinnest books and videos first): 0530, 0460, 0500, 0478, 0470, 0455, 061
 
 About 1,750 notes. With 6 to 8 subagents in parallel, roughly 8 to 12 notes a minute: 3 to 6 hours of running time,
 usually split over 2 to 4 sittings by subscription usage limits. Every step is resumable from the files.
+
+How far the notes reach, and how to brief the next two weeks: [lesson-notes-status.md](lesson-notes-status.md).

@@ -1,0 +1,1552 @@
+[
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-1.2.5",
+  "difficulty": "Standard",
+  "prompt": "Swifts and swallows look very alike. Both have long, narrow wings and catch insects in flight. Biologists place swifts in the same order as hummingbirds, but place swallows in the same order as sparrows. Explain why swifts and swallows are not grouped together.",
+  "marks": 3,
+  "model_answer": "Classification systems aim to reflect evolutionary relationships, not just how similar organisms look. Swifts share a more recent common ancestor with hummingbirds than they do with swallows. The narrow wings of swifts and swallows evolved separately because both birds catch insects in the air, so they are not evidence of close relationship.",
+  "mark_scheme": "classification aims to reflect evolutionary relationships (1); swifts share a more recent common ancestor with hummingbirds than with swallows (1); similar wings are an adaptation to the same way of life and evolved separately, so do not show close relationship (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-1.2.5",
+  "difficulty": "ExamLevel",
+  "prompt": "The hyrax is a small, furry African mammal that looks rather like a large guinea pig. It was once grouped with rodents. Fossil and DNA evidence now shows that the hyrax shares a more recent ancestor with elephants than with rodents.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain how the hyrax should be classified now.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "A student says, 'The hyrax has not changed, so its classification should not change either.' Explain why the student is wrong.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The hyrax should be placed closer to elephants than to rodents, because it shares a more recent ancestor with elephants and classification aims to reflect evolutionary relationships.\n(b) A classification is based on the evidence available at the time. When new evidence, such as DNA base sequences, gives a better picture of an organism's ancestry, the groups are changed so that they still reflect evolutionary relationships.",
+  "mark_scheme": "(a) grouped more closely with elephants than with rodents (1); because groups should reflect evolutionary relationships or shared recent ancestry (1)\n(b) new evidence about ancestry can be found, for example from fossils or DNA (1); the classification is changed so that it reflects evolutionary relationships more accurately (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-1.2.1",
+  "difficulty": "Intro",
+  "prompt": "A market trader sorts her plants into three groups: 'food', 'medicine' and 'decoration'. Explain why a biologist would not classify plants in this way.",
+  "marks": 2,
+  "model_answer": "Biologists classify organisms by the features that they share, such as the structure of their leaves and flowers. The trader's groups are based on how people use the plants, so plants in the same group may have very few features in common.",
+  "mark_scheme": "biologists group organisms by features that they share (1); the trader's groups are based on human use, so plants in one group may share few features, or one plant could fit several groups (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-1.2.1",
+  "difficulty": "Standard",
+  "prompt": "A pupil finds four animals on a rocky shore.\nP: no legs; soft body; shell in two halves.\nQ: jointed legs; hard outer skeleton; two pairs of antennae.\nR: no legs; soft body; one coiled shell.\nS: jointed legs; hard outer skeleton; two pairs of antennae; large claws.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Sort the four animals into two groups and state the features shared by the members of each group.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "The pupil's friend puts Q and R together because both were brown and were found under the same stone. Give one reason why this is a poor way to classify them.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) P and R form one group because both have a soft body with a shell and no legs. Q and S form the other group because both have jointed legs, a hard outer skeleton and two pairs of antennae.\n(b) Colour and the place where an animal is found do not tell you about its body structure, and Q and R share almost no body features.",
+  "mark_scheme": "(a) P with R, and Q with S (1); P and R share a soft body, a shell or no legs (1); Q and S share jointed legs, a hard outer skeleton or two pairs of antennae (1)\n(b) colour or place found is not a shared structural feature, or unrelated animals can have the same colour or home (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-1.2.2",
+  "difficulty": "Standard",
+  "prompt": "A Great Dane can be 80 cm tall at the shoulder and a Chihuahua only 20 cm, yet biologists place all domestic dogs in one species. Dogs of mixed breed regularly have puppies of their own. Explain why all domestic dogs belong to the same species.",
+  "marks": 2,
+  "model_answer": "A species is a group of organisms that can reproduce to produce fertile offspring. Dogs of different breeds can reproduce together, and their mixed-breed puppies grow up to have puppies of their own, so the offspring are fertile. Differences in size do not make the breeds separate species.",
+  "mark_scheme": "different breeds can reproduce with each other (1); the offspring are fertile, shown by mixed-breed dogs having puppies (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-1.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Two populations of field cricket, A and B, look identical. A scientist breeds them in the same laboratory.\nA males with A females: 240 eggs, 205 hatch, and the adults produce young.\nA males with B females: 240 eggs, 31 hatch, and none of the adults produce young.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State whether A and B belong to the same species. Use the results to support your answer.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why the scientist also paired A males with A females.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why the scientist could not answer the question just by looking at the crickets.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) A and B are different species. Although a few of the eggs from A and B hatched, none of the adults that grew from them could produce young, so the offspring were not fertile.\n(b) This shows that the crickets can breed normally in the laboratory, so the failure of the A and B offspring was not caused by the laboratory conditions.\n(c) Organisms that look the same can still belong to different species. What matters is whether they can reproduce to produce fertile offspring.",
+  "mark_scheme": "(a) A and B are different species (1); their offspring did not produce young, so were not fertile (1)\n(b) shows that crickets breed normally in these conditions, so the conditions did not cause the failure (1)\n(c) similar appearance does not prove same species, as the test is whether fertile offspring are produced (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-1.2.3",
+  "difficulty": "Intro",
+  "prompt": "A student writes this caption for a photograph of an African wild dog: 'Lycaon Pictus. Lycaon is the species and Pictus is the genus.' Identify the mistakes in the caption and correct them.",
+  "marks": 3,
+  "model_answer": "The second word should start with a small letter, so the name is Lycaon pictus. The student has also swapped the two parts. Lycaon is the genus and pictus is the species.",
+  "mark_scheme": "second word should begin with a small letter: pictus (1); Lycaon is the genus (1); pictus is the species (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-1.2.3",
+  "difficulty": "Standard",
+  "prompt": "Three garden birds have these scientific names.\nEuropean robin: Erithacus rubecula\nAmerican robin: Turdus migratorius\nCommon blackbird: Turdus merula",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Identify the two birds that are placed in the same genus and explain how the names show this.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Birdwatchers in London and in New York each report seeing 'a robin'. Explain how using scientific names would prevent a misunderstanding.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The American robin and the common blackbird are in the same genus. The first part of a scientific name is the genus, and both names start with Turdus.\n(b) The word 'robin' is used for two different species. The binomial system is agreed internationally, so each species has only one scientific name, and Erithacus rubecula cannot be mistaken for Turdus migratorius.",
+  "mark_scheme": "(a) American robin and common blackbird (1); the first part of the name, Turdus, is the genus and is the same in both (1)\n(b) the common name is used for two different species (1); each species has its own scientific name that is agreed and used internationally (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-1.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A student uses this key to identify animals from leaf litter.\n1. Has legs: go to 2. No legs: go to 3.\n2. Three pairs of legs: beetle. More than three pairs of legs: go to 4.\n3. Has a shell: snail. No shell: earthworm.\n4. Four pairs of legs: spider. More than four pairs of legs: go to 5.\n5. Seven pairs of legs: woodlouse. Fifteen or more pairs of legs: centipede.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Animal W has no legs and a coiled shell. Animal X is grey and has seven pairs of legs. Identify W and X.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "The student then finds a millipede, which has 40 pairs of legs, with two pairs on most body segments. Explain what happens when the student uses the key, and suggest how the key could be improved.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) W is a snail and X is a woodlouse.\n(b) The millipede has more than fifteen pairs of legs, so the key wrongly names it as a centipede. The key needs another step after 5: 'One pair of legs on each body segment: centipede. Two pairs of legs on most body segments: millipede.'",
+  "mark_scheme": "(a) W is a snail (1); X is a woodlouse (1)\n(b) the key names it as a centipede (1); add a further step with two contrasting choices (1); the step uses the number of pairs of legs on each segment (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-1.2.4",
+  "difficulty": "Standard",
+  "prompt": "Four leaves are collected in a park.\nLeaf A: needle-shaped.\nLeaf B: broad, divided into leaflets.\nLeaf C: broad, undivided, with a toothed edge.\nLeaf D: broad, undivided, with a smooth edge.\nConstruct a dichotomous key to identify the four leaves.",
+  "marks": 4,
+  "model_answer": "1. Needle-shaped: leaf A. Broad: go to 2.\n2. Divided into leaflets: leaf B. Undivided: go to 3.\n3. Toothed edge: leaf C. Smooth edge: leaf D.",
+  "mark_scheme": "every step offers exactly two contrasting choices (1); choices use the features given, such as shape, division and edge (1); each choice leads to a leaf or to a numbered next step (1); all four leaves are identified correctly (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-1.2.6",
+  "difficulty": "ExamLevel",
+  "prompt": "The same section of DNA was read from three species of beetle.\nSpecies P: ATGCCTGAACTG\nSpecies Q: ATGCCTGATCTG\nSpecies R: ATGACTGTTCAG",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Count the number of bases that differ between P and Q, and between P and R.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain which species should be classified as the closest relative of P.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Suggest why biologists would compare a much longer section of DNA before making a decision.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) P and Q differ at 1 base. P and R differ at 4 bases.\n(b) Q is the closest relative of P, because its base sequence is the more similar to that of P. The more similar the base sequences, the more closely related the species.\n(c) With only 12 bases, one or two chance differences could change the conclusion. A longer sequence gives more evidence, so the result is more reliable.",
+  "mark_scheme": "(a) P and Q: 1 (1); P and R: 4 (1)\n(b) Q (1); more similar base sequences show a closer relationship (1)\n(c) more bases give more evidence, so chance differences have less effect on the conclusion (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-1.2.6",
+  "difficulty": "Standard",
+  "prompt": "All African elephants were once classified as one species. Biologists now recognise two: the savannah elephant and the smaller forest elephant. Explain how the sequences of bases in DNA could be used to support this change.",
+  "marks": 3,
+  "model_answer": "DNA is taken from many savannah elephants and forest elephants and the sequence of bases in the same section is read for each one. The sequences are compared. If the sequences from the two kinds of elephant are consistently different from each other, while elephants of the same kind have very similar sequences, this supports placing them in two separate species.",
+  "mark_scheme": "read or obtain the base sequences of the same section of DNA from both kinds of elephant (1); compare the sequences to find the differences (1); clear differences between the two kinds, larger than those within each kind, support separate species (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-1.2.7",
+  "difficulty": "Standard",
+  "prompt": "A scientist compared one section of dog DNA with the same section from three other mammals. The percentage of bases that matched the dog was: grey wolf 99.8%, red fox 95%, domestic cat 84%. Explain what these results suggest about the ancestors that the dog shares with each of the other animals.",
+  "marks": 3,
+  "model_answer": "The wolf has the base sequence most similar to the dog's, so the dog shares its most recent ancestor with the wolf. The fox sequence is less similar, so the ancestor of dogs and foxes lived longer ago. The cat sequence is the least similar, so the dog and the cat share only a more distant ancestor.",
+  "mark_scheme": "the more similar the base sequences, the more recent the shared ancestor (1); dog and wolf share the most recent ancestor (1); dog and cat share the most distant ancestor, with the fox in between (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-1.2.7",
+  "difficulty": "ExamLevel",
+  "prompt": "Lizards L, M and N live on three islands. L and M separated from a shared ancestor about 2 million years ago. The ancestor of L and M separated from the ancestor of N about 9 million years ago. When 1000 bases of DNA are compared, the three pairs of species differ by 12, 58 and 60 bases.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State which number of differences belongs to L and M, and give a reason.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Suggest why the other two numbers are almost the same.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) L and M differ by 12 bases, because they share the most recent ancestor and so have the most similar base sequences.\n(b) The other numbers compare L with N and M with N. L and M both share the same distant ancestor with N, so there has been the same length of time for differences in the bases to build up.",
+  "mark_scheme": "(a) 12 (1); they share a more recent ancestor, so their sequences are more similar (1)\n(b) L and M share the same distant ancestor with N (1); so there has been the same length of time for differences to build up (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-1.3.4",
+  "difficulty": "Standard",
+  "prompt": "Mushrooms were once classified as plants because they grow from the ground and do not move around. State three features of fungi that separate them from the plant kingdom.",
+  "marks": 3,
+  "model_answer": "The cells of fungi do not contain chloroplasts, so they cannot photosynthesise. Their cell walls are not made of cellulose. They feed by releasing enzymes onto dead or living organic material and absorbing the digested food. Many are made of fine threads called hyphae.",
+  "mark_scheme": "any three from: no chloroplasts or chlorophyll, or no photosynthesis; cell walls not made of cellulose, or made of chitin; feed as saprotrophs or parasites, or digest food outside their cells; body made of hyphae or mycelium (1) each"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-1.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Some organisms in the soil consist of only one cell. Three examples are a soil bacterium, a soil amoeba and a yeast.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State the kingdom of the bacterium and the kingdom of the amoeba.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Describe one feature that separates these two kingdoms.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "A student writes, 'Any single-celled organism with a nucleus must be a protoctist.' Use one of the three organisms to show that this is wrong.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The bacterium is a prokaryote and the amoeba is a protoctist.\n(b) The amoeba has a nucleus, but the bacterium has no nucleus and its DNA lies free in the cytoplasm.\n(c) A yeast is a single cell with a nucleus, but it belongs to the fungus kingdom.",
+  "mark_scheme": "(a) bacterium: prokaryote (1); amoeba: protoctist (1)\n(b) amoeba cell has a nucleus (1); bacterium has no nucleus, or has circular DNA free in the cytoplasm (1)\n(c) yeast is single-celled with a nucleus but is a fungus (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-1.3.1",
+  "difficulty": "Intro",
+  "prompt": "A sea anemone is fixed to a rock and looks like a flower. It uses its tentacles to catch small fish. State three features you would expect that place the sea anemone in the animal kingdom and not the plant kingdom.",
+  "marks": 3,
+  "model_answer": "The sea anemone feeds on other organisms and does not make its own food. Its cells have no cell walls, and they do not contain chloroplasts.",
+  "mark_scheme": "feeds on other organisms or cannot photosynthesise (1); cells have no cell walls (1); cells have no chloroplasts or chlorophyll (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-1.3.1",
+  "difficulty": "Standard",
+  "prompt": "The leaves of a sundew are covered with sticky hairs that trap and digest insects. Explain why the sundew is still classified as a plant and not as an animal.",
+  "marks": 3,
+  "model_answer": "The cells of a sundew have cellulose cell walls and contain chloroplasts. It uses light to make its own food by photosynthesis. Animals have none of these features. Catching insects does not change the features of its cells.",
+  "mark_scheme": "cells have cellulose cell walls (1); cells contain chloroplasts or chlorophyll (1); makes its own food by photosynthesis (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-1.3.5",
+  "difficulty": "Intro",
+  "prompt": "A lawn is made of grass, which is a monocotyledon. A gardener finds seedlings of daisies and clover, which are dicotyledons, growing in it. State three ways in which a dicotyledon differs from a monocotyledon.",
+  "marks": 3,
+  "model_answer": "A dicotyledon has two cotyledons in each seed, but a monocotyledon has only one. The veins in dicotyledon leaves form a branching network, but monocotyledon leaves have parallel veins. Dicotyledon flowers usually have parts in fours or fives, but monocotyledon flowers have parts in threes.",
+  "mark_scheme": "any three from: two cotyledons, not one; leaves with branching or net-like veins, not parallel veins; broad leaves, not narrow; flower parts in multiples of four or five, not three (1) each"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-1.3.5",
+  "difficulty": "Standard",
+  "prompt": "A shop sells a leafy houseplant that has no flowers. The owner wants to know whether it is a fern or a flowering plant that is not in flower. Describe what the owner should look for on the leaves to show that it is a fern, and state two structures that a flowering plant can produce but a fern never does.",
+  "marks": 3,
+  "model_answer": "The owner should look on the underside of the leaves for small brown patches, which are the structures that make spores. Ferns reproduce by spores. A fern never produces flowers or seeds.",
+  "mark_scheme": "spore-producing structures, seen as brown patches or dots on the underside of the leaves (1); any two from: flowers; seeds; fruits (1) each"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-1.3.2",
+  "difficulty": "Standard",
+  "prompt": "A shrimp and a grasshopper are both arthropods. State one feature that shows both are arthropods, and describe three differences between a crustacean such as the shrimp and an insect such as the grasshopper.",
+  "marks": 4,
+  "model_answer": "Both have jointed legs and an exoskeleton. The shrimp has two pairs of antennae, but the grasshopper has one pair. The shrimp has more than four pairs of legs, but the grasshopper has three pairs. The grasshopper usually has wings, but the shrimp has none.",
+  "mark_scheme": "both have jointed legs, an exoskeleton or a segmented body (1); any three from: two pairs of antennae in the crustacean but one pair in the insect; more than four pairs of legs in the crustacean but three pairs in the insect; no wings in the crustacean but wings in many insects; a body in three parts in the insect only (1) each"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-1.3.2",
+  "difficulty": "Standard",
+  "prompt": "A pangolin eats ants and is covered in hard, overlapping scales. It has a few hairs between the scales, gives birth to live young and feeds them on milk.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain why a visitor to a zoo might place the pangolin in the wrong group.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Use the information to give two features that show the pangolin is a mammal.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Fish also have scales. State two features of fish that a pangolin does not have.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The pangolin is covered in scales, and scaly skin is a feature of reptiles.\n(b) It has hair and it feeds its young on milk from mammary glands.\n(c) Fish have fins, and they have gills for gas exchange.",
+  "mark_scheme": "(a) scaly skin is a feature of reptiles (1)\n(b) has hair (1); feeds young on milk or has mammary glands (1)\n(c) fins (1); gills (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-1.3.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A biologist studies three organisms from a pond.\nX: a single cell with a nucleus and chloroplasts; it swims.\nY: a single cell with a cell wall but no nucleus.\nZ: a mass of fine branching threads with cell walls and many nuclei, but no chloroplasts, growing over a dead fly.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Classify X into a kingdom and give one piece of evidence.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Classify Y into a kingdom and give one piece of evidence.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Classify Z into a kingdom and give one piece of evidence.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) X is a protoctist. It is a single cell that has a nucleus.\n(b) Y is a prokaryote, because its cell has no nucleus.\n(c) Z is a fungus, because it is made of threads (hyphae) that have cell walls but no chloroplasts and it feeds on dead material.",
+  "mark_scheme": "(a) protoctist (1); single-celled with a nucleus (1)\n(b) prokaryote (1); no nucleus (1)\n(c) fungus (1); made of hyphae, or has cell walls but no chloroplasts, or feeds on dead organic material (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-1.3.6",
+  "difficulty": "Standard",
+  "prompt": "A label on a dried plant in a museum reads: 'Green stem. Long, narrow leaves with parallel veins. Flower with six petals. Seeds in a dry capsule.' Classify this plant as fully as you can, giving evidence for each step.",
+  "marks": 4,
+  "model_answer": "It belongs to the plant kingdom because it is green, so its cells contain chloroplasts. It is a flowering plant and not a fern, because it has a flower and seeds. It is a monocotyledon, because its leaves have parallel veins and its six petals are a multiple of three.",
+  "mark_scheme": "plant kingdom, because it is green or contains chlorophyll (1); flowering plant, because it has a flower or seeds (1); monocotyledon (1); evidence of parallel veins, narrow leaves or petals in a multiple of three (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-1.3.3",
+  "difficulty": "Standard",
+  "prompt": "Three animals are brought to a wildlife rescue centre.\nP: wings, fur and external ears.\nQ: long body with no legs, dry scaly skin and lungs.\nR: long body with no legs, scales, fins and gills.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Classify P into its vertebrate group and explain why its wings do not place it with the birds.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Q and R have the same body shape. Classify each one and give a feature that separates them.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) P is a mammal because it has fur and external ears. Birds have feathers, and P has none, so wings alone do not make it a bird.\n(b) Q is a reptile and R is a fish. R has gills and fins, but Q has lungs and no fins.",
+  "mark_scheme": "(a) mammal (1); it has fur or external ears and no feathers (1)\n(b) Q is a reptile (1); R is a fish (1); R has gills or fins, but Q does not (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-1.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A camper finds an animal with a long, flat body. It has 23 body segments with a pair of jointed legs on nearly all of them, and one pair of antennae. One friend says it is an insect because it has antennae. Another says it is an arachnid because it has a venomous bite. Classify the animal and explain why both friends are wrong.",
+  "marks": 4,
+  "model_answer": "The animal is a myriapod, because it has a long body made of many segments, with legs on nearly all of them. It is not an insect, because insects have only three pairs of legs. It is not an arachnid, because arachnids have four pairs of legs and no antennae.",
+  "mark_scheme": "myriapod (1); many body segments with legs on nearly all of them (1); not an insect, as insects have three pairs of legs or three body parts (1); not an arachnid, as arachnids have four pairs of legs or no antennae (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-1.3.7",
+  "difficulty": "Intro",
+  "prompt": "Many different types of virus are broken up and the parts of each are identified. Which two parts would be found in every type of virus?",
+  "options": [
+   "A cell wall and ribosomes",
+   "A protein coat and genetic material",
+   "A protein coat and cytoplasm",
+   "A cell membrane and genetic material"
+  ],
+  "answer": "B",
+  "explanation": "Every virus has genetic material inside a protein coat. A virus is not a cell, so cytoplasm, ribosomes and a cell wall are not features of viruses."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-1.3.7",
+  "difficulty": "Standard",
+  "prompt": "A scientist uses an electron microscope to examine a tiny particle from a sick pig. Which observation would show that the particle is a virus and not a bacterium?",
+  "options": [
+   "It has genetic material but no nucleus",
+   "It has a cell wall but no chloroplasts",
+   "It has a protein coat but no cytoplasm",
+   "It has ribosomes but no mitochondria"
+  ],
+  "answer": "C",
+  "explanation": "A bacterium is a cell, so it always has cytoplasm; a virus is only genetic material in a protein coat. Having genetic material but no nucleus is true of bacteria as well, so it does not separate the two."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-1.3.7",
+  "difficulty": "ExamLevel",
+  "prompt": "A student draws a virus and labels four parts: protein coat, genetic material, ribosomes and cell membrane. Identify the two labels that should be removed and explain why viruses are not placed in any of the five kingdoms.",
+  "marks": 3,
+  "model_answer": "The labels 'ribosomes' and 'cell membrane' should be removed. A virus has only genetic material and a protein coat, so it is not a cell. All the organisms in the five kingdoms are made of cells, so viruses do not fit into any of them.",
+  "mark_scheme": "remove ribosomes (1); remove cell membrane (1); viruses are not made of cells, but organisms in all five kingdoms are (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-2.1.1",
+  "difficulty": "Intro",
+  "prompt": "How do the vacuoles in a typical plant cell differ from those in an animal cell?",
+  "options": [
+   "Plant cells have a vacuole around the nucleus; animal cells have one around the cytoplasm",
+   "Plant cells have many small temporary vacuoles; animal cells have one large permanent one",
+   "Plant cells have one large permanent vacuole; animal cells have only small temporary ones",
+   "Plant cells have a vacuole filled with air; animal cells have one filled with cell sap"
+  ],
+  "answer": "C",
+  "explanation": "A mature plant cell has a large, permanent vacuole containing cell sap. Any vacuoles in an animal cell are small and temporary."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-2.1.1",
+  "difficulty": "Standard",
+  "prompt": "A cell has a cell membrane, cytoplasm, a nucleus, mitochondria, ribosomes and a cell wall. It has no chloroplasts. A student has to decide whether it came from a rat or a radish. Which conclusion is correct?",
+  "options": [
+   "Radish, because it has a cell wall",
+   "Radish, because it has ribosomes",
+   "Rat, because it has no chloroplasts",
+   "Rat, because it has mitochondria"
+  ],
+  "answer": "A",
+  "explanation": "Animal cells never have a cell wall, so the cell is from the radish. Many plant cells, such as those in roots, have no chloroplasts, and mitochondria are found in both plant and animal cells."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-2.1.1",
+  "difficulty": "Standard",
+  "prompt": "Compare the structure of a cell from a spinach leaf with the structure of a cell from a cow's liver. Give two similarities and two differences.",
+  "marks": 4,
+  "model_answer": "Both cells have a nucleus and both have a cell membrane around the cytoplasm. The spinach cell has a cell wall outside its membrane, but the liver cell has no cell wall. The spinach cell contains chloroplasts, but the liver cell does not.",
+  "mark_scheme": "two similarities from: both have a nucleus, a cell membrane, cytoplasm, mitochondria or ribosomes (1) each; two differences from: only the spinach cell has a cell wall, chloroplasts or a large permanent vacuole (1) each"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-2.1.2",
+  "difficulty": "Standard",
+  "prompt": "Which description of the DNA in a cell of the bacterium that causes cholera is correct?",
+  "options": [
+   "A circle of DNA lies in the cytoplasm, and there may also be plasmids",
+   "Threads of DNA lie in the nucleus, and there are never any plasmids",
+   "A circle of DNA lies in the nucleus, and there may also be plasmids",
+   "A circle of DNA lies in the cell wall, and there are never any plasmids"
+  ],
+  "answer": "A",
+  "explanation": "Bacteria have no nucleus. Their main DNA is a circle that lies in the cytoplasm, and many also have small extra rings of DNA called plasmids."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-2.1.2",
+  "difficulty": "Standard",
+  "prompt": "An enzyme is used to remove the cell wall from a living soil bacterium. Which structure is now on the outside of the cell?",
+  "options": [
+   "Plasmid",
+   "Cell membrane",
+   "Nuclear membrane",
+   "Cytoplasm"
+  ],
+  "answer": "B",
+  "explanation": "The cell membrane lies just inside the cell wall and surrounds the cytoplasm. Bacteria have no nucleus, so there is no nuclear membrane."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-2.1.2",
+  "difficulty": "Standard",
+  "prompt": "Milk is turned into yoghurt by rod-shaped bacteria. Describe the structure of one of these bacterial cells, including where each part is found.",
+  "marks": 4,
+  "model_answer": "The cell has a cell wall on the outside, with a cell membrane just inside it. The membrane surrounds the cytoplasm, which contains many ribosomes. The main DNA is a single circle lying free in the cytoplasm, because there is no nucleus. There may also be small rings of DNA called plasmids.",
+  "mark_scheme": "cell wall on the outside with the cell membrane inside it (1); cytoplasm containing ribosomes (1); circular DNA free in the cytoplasm (1); plasmids, as small separate rings of DNA (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-2.1.3",
+  "difficulty": "Standard",
+  "prompt": "An electron micrograph of a heart muscle cell contains hundreds of sausage-shaped structures. Each has a smooth outer membrane and an inner membrane that is folded many times. What are these structures?",
+  "options": [
+   "Vacuoles",
+   "Nuclei",
+   "Ribosomes",
+   "Mitochondria"
+  ],
+  "answer": "D",
+  "explanation": "Mitochondria are recognised by their oval or sausage shape and folded inner membrane. Ribosomes are much smaller and look like dots, with no membranes."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-2.1.3",
+  "difficulty": "Standard",
+  "prompt": "On a drawing of a plant cell, a label line ends exactly on the thin line that is pressed against the inside of the cell wall. Which structure is being labelled?",
+  "options": [
+   "Cytoplasm",
+   "Vacuole",
+   "Chloroplast",
+   "Cell membrane"
+  ],
+  "answer": "D",
+  "explanation": "The cell membrane is a thin layer just inside the cell wall. The cytoplasm is the region inside the membrane, not a line."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-2.1.3",
+  "difficulty": "Standard",
+  "prompt": "A student describes two images of cells.\nImage 1: a cell with a thick, straight-sided boundary, many green oval bodies and a large clear region in the centre.\nImage 2: a rod-shaped cell with no nucleus; inside are one large loop of thread-like material and two much smaller rings.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Identify the type of cell in each image.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Name the green oval bodies and the large clear region in image 1.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Name the large loop and the smaller rings in image 2.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Image 1 is a plant cell and image 2 is a bacterial cell.\n(b) The green oval bodies are chloroplasts and the clear region is the vacuole.\n(c) The large loop is the circular DNA and the smaller rings are plasmids.",
+  "mark_scheme": "(a) image 1: plant cell (1); image 2: bacterial cell (1)\n(b) chloroplasts (1); vacuole (1)\n(c) circular DNA (1); plasmids (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-2.1.4",
+  "difficulty": "Standard",
+  "prompt": "A poison stops the mitochondria in a cell from working. Which job of the cell is stopped directly?",
+  "options": [
+   "Joining amino acids to make proteins",
+   "Controlling which substances enter the cell",
+   "Holding the genetic information of the cell",
+   "Releasing energy by aerobic respiration"
+  ],
+  "answer": "D",
+  "explanation": "Aerobic respiration takes place in mitochondria. Proteins are made at ribosomes, the cell membrane controls what enters, and the nucleus holds the genetic material."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-2.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "An antibiotic stops a bacterium from making proteins. It does not damage the cell wall, the cell membrane or the DNA. On which structure does the antibiotic act?",
+  "options": [
+   "Ribosomes",
+   "Plasmids",
+   "Mitochondria",
+   "Nucleus"
+  ],
+  "answer": "A",
+  "explanation": "Proteins are made at ribosomes. Plasmids are DNA, which is not damaged, and bacteria have neither mitochondria nor a nucleus."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-2.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "The red pigment in a beetroot cell is dissolved in the cell sap. When a slice of beetroot is heated in water to 70 °C, the membranes in its cells are damaged. The water turns red, but the slice keeps its shape.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Name the structure in the cell that contains the cell sap.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Use the function of the cell membrane to explain why the water turns red only after heating.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Name the structure that helps the slice to keep its shape and state its function.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The vacuole.\n(b) The cell membrane controls which substances enter and leave the cell. In an unheated cell it keeps the pigment inside. When heat damages it, the pigment can pass out into the water.\n(c) The cell wall, which supports the cell and gives it a fixed shape.",
+  "mark_scheme": "(a) vacuole (1)\n(b) the cell membrane controls what enters and leaves the cell (1); the damaged membrane no longer keeps the pigment in (1)\n(c) cell wall (1); supports the cell or gives it shape (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-2.1.5",
+  "difficulty": "Intro",
+  "prompt": "A graze on a child's knee is covered by new skin after a week. Where do the new skin cells come from?",
+  "options": [
+   "Nutrients that join together to form cells",
+   "Division of skin cells that are already there",
+   "Blood cells that harden when they dry",
+   "Skin cells that stretch to cover the gap"
+  ],
+  "answer": "B",
+  "explanation": "New cells are only produced when existing cells divide. Cells do stretch and blood does dry to form a scab, but neither of these makes new skin cells."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-2.1.5",
+  "difficulty": "Standard",
+  "prompt": "One bacterium lands on a piece of cooked chicken. It divides into two every 20 minutes, and so do all the cells that it produces. How many bacteria will there be after 2 hours?",
+  "options": [
+   "6",
+   "12",
+   "36",
+   "64"
+  ],
+  "answer": "D",
+  "explanation": "There are 6 divisions in 2 hours. The number doubles each time: 2, 4, 8, 16, 32, 64. Multiplying 6 by 2 to get 12 misses the fact that every new cell also divides."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-2.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Two sealed flasks of soup are boiled to kill all cells. Flask 1 is left sealed and stays clear for a month. A few living bacteria are added to flask 2, which turns cloudy with bacteria in two days. A student says, 'The soup in flask 2 turned into bacteria.' Explain why the results do not support the student.",
+  "marks": 3,
+  "model_answer": "Flask 1 held the same soup, but no bacteria appeared in it, so soup cannot turn into cells by itself. Flask 2 became cloudy only because living bacteria had been added. These cells divided many times, because new cells are produced by the division of existing cells.",
+  "mark_scheme": "no cells appeared in flask 1, although it contained the same soup (1); living cells were added to flask 2 (1); the new bacteria were produced by division of these existing cells (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-2.1.6",
+  "difficulty": "Intro",
+  "prompt": "Chemicals in smoke stop the ciliated cells in the trachea from working. Which process is affected directly?",
+  "options": [
+   "Transport of oxygen in the blood",
+   "Absorption of water from the air",
+   "Conduction of electrical impulses",
+   "Movement of mucus along the airway"
+  ],
+  "answer": "D",
+  "explanation": "The cilia on these cells beat to move mucus along the trachea and bronchi. Oxygen is transported by red blood cells, and impulses are conducted by neurones."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-2.1.6",
+  "difficulty": "Standard",
+  "prompt": "After an accident, a patient cannot feel anything that touches one fingertip. The skin has healed and blood flows normally. Which cells are most likely to be damaged?",
+  "options": [
+   "Neurones",
+   "Red blood cells",
+   "Egg cells",
+   "Ciliated cells"
+  ],
+  "answer": "A",
+  "explanation": "Neurones conduct the electrical impulses that carry information about touch. Blood flow is normal, so a lack of red blood cells is not the cause."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-2.1.6",
+  "difficulty": "Standard",
+  "prompt": "Name the specialised cell affected in each case and state the function that is lost.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Cabbage seedlings are pulled roughly from the soil. Tiny extensions are torn from the surface of the young roots.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "A fungus kills the layer of tall, green cells near the upper surface of a rose leaf.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "A disease of the bone marrow leaves a man pale and short of oxygen when he climbs stairs.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Root hair cells are damaged, so the seedling absorbs less water and fewer mineral ions.\n(b) Palisade mesophyll cells are killed, so there is less photosynthesis.\n(c) He has too few red blood cells, so less oxygen is transported around his body.",
+  "mark_scheme": "(a) root hair cells (1); absorption of water or mineral ions (1)\n(b) palisade mesophyll cells (1); photosynthesis (1)\n(c) red blood cells (1); transport of oxygen (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-2.1.7",
+  "difficulty": "Standard",
+  "prompt": "Which list goes from the smallest level of organisation to the largest?",
+  "options": [
+   "Nervous tissue, neurone, brain, nervous system",
+   "Neurone, nervous tissue, nervous system, brain",
+   "Neurone, brain, nervous tissue, nervous system",
+   "Neurone, nervous tissue, brain, nervous system"
+  ],
+  "answer": "D",
+  "explanation": "The order is cell, tissue, organ, organ system. A neurone is a cell, the brain is an organ, and the brain is one part of the nervous system."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-2.1.7",
+  "difficulty": "Standard",
+  "prompt": "The stomach has muscle that churns food, a lining that releases gastric juice, and other tissues that hold it together. What does this show about the stomach?",
+  "options": [
+   "It is an organ, because different tissues work together",
+   "It is an organ system, because it does several jobs",
+   "It is a tissue, because its cells work together",
+   "It is an organism, because it can work on its own"
+  ],
+  "answer": "A",
+  "explanation": "An organ is a structure made of a group of tissues that work together to perform a function. A tissue contains similar cells, and an organ system contains several organs."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-2.1.7",
+  "difficulty": "ExamLevel",
+  "prompt": "A student writes, 'A leaf is a tissue because it is made of many cells. A single-celled Amoeba cannot be an organism because it has no organs.' Explain why both statements are wrong.",
+  "marks": 4,
+  "model_answer": "A tissue is a group of similar cells that work together to perform one function. A leaf contains several different tissues, such as epidermis and mesophyll, working together for photosynthesis, so it is an organ. An organism is a living individual. The single cell of an Amoeba carries out all the characteristics of life, so it is a complete organism even though it has no organs.",
+  "mark_scheme": "a tissue is a group of similar cells with the same function (1); a leaf is an organ, as it contains several tissues working together (1); an organism is an individual living thing (1); the single cell of Amoeba carries out all the processes of life (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-2.2.1",
+  "difficulty": "Intro",
+  "prompt": "A book gives the magnification of a drawing of a mite. A student measures the length of the drawing. How can the student find the actual length of the mite?",
+  "options": [
+   "Magnification − image length",
+   "Image length ÷ magnification",
+   "Image length × magnification",
+   "Magnification ÷ image length"
+  ],
+  "answer": "B",
+  "explanation": "Magnification = image size ÷ actual size, so actual size = image size ÷ magnification. Multiplying would give a mite even larger than the drawing."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-2.2.1",
+  "difficulty": "Standard",
+  "prompt": "A ladybird is 5 mm long. A student's drawing of it is 60 mm long. What is the magnification of the drawing?",
+  "options": [
+   "0.08",
+   "12",
+   "55",
+   "300"
+  ],
+  "answer": "B",
+  "explanation": "Magnification = image size ÷ actual size = 60 ÷ 5 = 12. Dividing the wrong way round gives 0.08, which would mean the drawing is smaller than the insect."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "BI-0610-2.2.1",
+  "difficulty": "Standard",
+  "prompt": "A photograph of a flea has a magnification of ×25. The flea in the photograph is 62.5 mm long. State the formula for magnification and use it to calculate the actual length of the flea.",
+  "marks": 3,
+  "model_answer": "Magnification = image size ÷ actual size, so actual size = image size ÷ magnification.\nActual length = 62.5 ÷ 25 = 2.5 mm.",
+  "mark_scheme": "magnification = image size ÷ actual size (1); 62.5 ÷ 25 (1); 2.5 mm (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-2.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A baobab fruit is drawn at a magnification of ×0.25. The drawing is 60 mm long. What is the actual length of the fruit?",
+  "options": [
+   "15 mm",
+   "60 mm",
+   "240 mm",
+   "1500 mm"
+  ],
+  "answer": "C",
+  "explanation": "Actual size = image size ÷ magnification = 60 ÷ 0.25 = 240 mm. A magnification below 1 means that the drawing is smaller than the real object, so an answer of 15 mm cannot be right."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-2.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "In a photograph of a water flea, a scale bar labelled 0.2 mm is 10 mm long. The water flea in the photograph is 75 mm long. What is its actual length?",
+  "options": [
+   "0.67 mm",
+   "1.5 mm",
+   "7.5 mm",
+   "15 mm"
+  ],
+  "answer": "B",
+  "explanation": "The magnification is 10 ÷ 0.2 = 50, so the actual length is 75 ÷ 50 = 1.5 mm. Dividing 75 by 10 ignores what the scale bar stands for."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-2.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A student draws the wing of a fruit fly. The drawing is 96 mm long. The actual wing is 2.4 mm long.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the magnification of the drawing.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "One vein is 1.8 mm wide on the drawing. Calculate the actual width of the vein in millimetres.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "The student writes the magnification as '×40 mm'. Explain why this is wrong.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Magnification = image size ÷ actual size = 96 ÷ 2.4 = ×40\n(b) Actual width = image size ÷ magnification = 1.8 ÷ 40 = 0.045 mm\n(c) Magnification is a ratio of two lengths measured in the same unit, so the units cancel and it has no unit.",
+  "mark_scheme": "(a) 96 ÷ 2.4 (1); ×40 (1)\n(b) 1.8 ÷ 40, or 1.8 ÷ the answer to (a) (1); 0.045 mm (1)\n(c) magnification has no unit, because it is one length divided by another (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-2.2.3",
+  "difficulty": "Intro",
+  "prompt": "A human red blood cell is 0.007 mm in diameter. What is this in micrometres?",
+  "options": [
+   "0.000007 μm",
+   "0.7 μm",
+   "7 μm",
+   "70 μm"
+  ],
+  "answer": "C",
+  "explanation": "1 mm = 1000 μm, so 0.007 × 1000 = 7 μm. Dividing by 1000 gives an impossibly small cell."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-2.2.3",
+  "difficulty": "Standard",
+  "prompt": "Four cells are measured. Which cell is the longest?",
+  "options": [
+   "An egg cell 0.12 mm long",
+   "A pond protoctist 0.4 mm long",
+   "A leaf cell 95 μm long",
+   "A sperm cell 55 μm long"
+  ],
+  "answer": "B",
+  "explanation": "In micrometres the lengths are 400, 55, 120 and 95, so the protoctist is the longest. Comparing 55 with 0.4 without changing the units gives the wrong order."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "BI-0610-2.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "In an electron micrograph with a magnification of ×6000, a chloroplast is 30 mm long. Calculate the actual length of the chloroplast in micrometres.",
+  "marks": 3,
+  "model_answer": "Actual length = image size ÷ magnification = 30 ÷ 6000 = 0.005 mm.\n1 mm = 1000 μm, so 0.005 mm × 1000 = 5 μm.",
+  "mark_scheme": "30 ÷ 6000, or 0.005 mm (1); multiplies by 1000 to convert to μm (1); 5 μm (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.1.1",
+  "difficulty": "Standard",
+  "prompt": "A drop of blue ink is added to still water. After a day the water is evenly blue and the colour no longer changes. Which statement describes the ink particles now?",
+  "options": [
+   "They have used up all of their energy and settled in the water",
+   "They move at random, with no net movement in any direction",
+   "They move back towards the place where the drop was added",
+   "They have stopped moving because they are evenly spread"
+  ],
+  "answer": "B",
+  "explanation": "Particles never stop their random movement. Once the concentration is the same everywhere, equal numbers move each way, so there is no net movement."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "The concentration of carbon dioxide is 6 units in one cell and 2 units in the cell next to it. Which statement describes the movement of carbon dioxide molecules between the cells?",
+  "options": [
+   "They move both ways, but more move from 6 units to 2 units",
+   "They move both ways, but more move from 2 units to 6 units",
+   "They move only from 2 units to 6 units",
+   "They move only from 6 units to 2 units"
+  ],
+  "answer": "A",
+  "explanation": "Each molecule moves at random, so some go each way. More leave the region of higher concentration, so the net movement is down the gradient, from 6 units to 2 units."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-3.1.1",
+  "difficulty": "Standard",
+  "prompt": "A bowl of cut pineapple is placed in one corner of a room where the air is completely still. After some time it can be smelled in the opposite corner. Explain how the smell reaches the opposite corner.",
+  "marks": 3,
+  "model_answer": "Molecules from the pineapple enter the air, so their concentration is high near the bowl and low in the rest of the room. The molecules move at random. This causes a net movement from the region of higher concentration to the region of lower concentration, down the concentration gradient, until some reach the far corner. This is diffusion.",
+  "mark_scheme": "the concentration of the molecules is higher near the pineapple than across the room (1); the molecules move at random (1); net movement from higher to lower concentration, or down the concentration gradient, by diffusion (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.1.2",
+  "difficulty": "Intro",
+  "prompt": "Oxygen dissolved in the sea diffuses into the gill cells of a tuna. Where does the energy for this diffusion come from?",
+  "options": [
+   "The beating of the tuna's heart",
+   "The kinetic energy of the oxygen molecules",
+   "Respiration in the gill cells",
+   "Light energy absorbed by the sea"
+  ],
+  "answer": "B",
+  "explanation": "Molecules move at random because they have kinetic energy, and this movement causes diffusion. Cells do not have to supply energy from respiration."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.1.2",
+  "difficulty": "Standard",
+  "prompt": "A small dissolved dye diffuses into living cells. The cells are then treated with a poison that stops respiration. More dye is added outside the cells. What happens to the dye?",
+  "options": [
+   "It stops moving, because the poison takes its energy",
+   "It stays outside, because diffusion needs respiration",
+   "It still diffuses in, because its particles have kinetic energy",
+   "It is pumped out, because the cells have no energy"
+  ],
+  "answer": "C",
+  "explanation": "Diffusion depends on the kinetic energy of the dye particles, not on energy from the cell. Stopping respiration therefore does not stop it."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-3.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A student writes, 'Diffusion does not need any energy.' Explain what is correct and what is wrong about this statement. Support your answer with an example of diffusion that does not involve living cells.",
+  "marks": 3,
+  "model_answer": "It is correct that diffusion does not need energy from respiration. However, diffusion does depend on energy, because particles spread out as a result of the kinetic energy of their random movement. For example, the smell of perfume spreads through the air, where there are no cells to supply energy.",
+  "mark_scheme": "diffusion does not use energy released by respiration (1); it depends on the kinetic energy of the random movement of particles (1); suitable non-living example, such as perfume spreading through air or a dye spreading in water (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.1.3",
+  "difficulty": "Intro",
+  "prompt": "A jellyfish cell is surrounded by sea water. The oxygen concentration is 9 units in the water and 4 units in the cell. The carbon dioxide concentration is 1 unit in the water and 7 units in the cell. What is the net movement of the gases?",
+  "options": [
+   "Oxygen moves in and carbon dioxide moves out",
+   "Oxygen and carbon dioxide both move out",
+   "Oxygen and carbon dioxide both move in",
+   "Oxygen moves out and carbon dioxide moves in"
+  ],
+  "answer": "A",
+  "explanation": "Each gas diffuses through the cell membrane down its own concentration gradient: oxygen from 9 to 4 units and carbon dioxide from 7 to 1 unit."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.1.3",
+  "difficulty": "Intro",
+  "prompt": "Oxygen diffuses from the fluid around a muscle cell into its cytoplasm. Which structure must the oxygen pass through?",
+  "options": [
+   "Nucleus",
+   "Vacuole",
+   "Cell membrane",
+   "Cell wall"
+  ],
+  "answer": "C",
+  "explanation": "Every cell is surrounded by a cell membrane, so substances must pass through it to enter. Muscle cells are animal cells and have no cell wall."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-3.1.3",
+  "difficulty": "Standard",
+  "prompt": "Liver cells make a waste substance called urea. Urea molecules are small and pass into the blood flowing past the cells.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Name the process by which urea leaves a liver cell and the structure that it passes through.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why urea continues to leave the liver cells for as long as the blood is flowing.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Urea leaves by diffusion through the cell membrane.\n(b) The liver cells keep making urea, and flowing blood keeps carrying it away. The concentration of urea therefore stays higher in the cells than in the blood, so there is always a concentration gradient.",
+  "mark_scheme": "(a) diffusion (1); cell membrane (1)\n(b) urea is always being made in the cells or carried away by the blood (1); so its concentration stays higher in the cells than in the blood (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.1.4",
+  "difficulty": "Intro",
+  "prompt": "Which process in a living organism depends directly on the diffusion of a gas?",
+  "options": [
+   "Mucus being carried up the trachea",
+   "Blood being pushed along an artery",
+   "Food passing down the oesophagus",
+   "Carbon dioxide reaching the cells inside a leaf"
+  ],
+  "answer": "D",
+  "explanation": "Carbon dioxide diffuses from the air through the stomata to the mesophyll cells. The other movements are caused by muscles or cilia pushing material along."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.1.4",
+  "difficulty": "Standard",
+  "prompt": "In a patient with pneumonia, fluid collects in the air sacs of the lungs, so less oxygen diffuses into the blood. What is the most direct effect on the patient's muscles?",
+  "options": [
+   "Their cells take in oxygen from the fluid instead",
+   "Their cells receive less oxygen for respiration",
+   "Their cells receive less glucose from the blood",
+   "Their cells release more energy than normal"
+  ],
+  "answer": "B",
+  "explanation": "Oxygen has to diffuse into the blood before it can reach the muscle cells, where it is used in aerobic respiration. Glucose enters the blood from the gut, not from the lungs."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-3.1.4",
+  "difficulty": "Standard",
+  "prompt": "A fetus cannot breathe or eat, but its blood flows close to its mother's blood in the placenta. Describe how diffusion of gases and solutes keeps the fetus alive.",
+  "marks": 4,
+  "model_answer": "Oxygen diffuses from the mother's blood to the blood of the fetus and is used in respiration. Dissolved nutrients such as glucose also diffuse to the fetus, for energy and growth. Carbon dioxide and urea diffuse the other way, from the fetus to the mother, so that these waste products do not build up to harmful levels.",
+  "mark_scheme": "oxygen diffuses from mother to fetus for respiration (1); glucose or amino acids diffuse from mother to fetus for energy or growth (1); carbon dioxide or urea diffuses from fetus to mother (1); so toxic waste does not build up in the fetus (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Four blocks of jelly each have a volume of 8 cm³. They are placed in a dye at the same time. Into which block will the dye spread to the centre in the shortest time?",
+  "options": [
+   "0.5 cm × 4 cm × 4 cm",
+   "1 cm × 1 cm × 8 cm",
+   "1 cm × 2 cm × 4 cm",
+   "2 cm × 2 cm × 2 cm"
+  ],
+  "answer": "A",
+  "explanation": "The block that is 0.5 cm thick has the largest surface area (40 cm²) and the shortest distance to the centre (0.25 cm). The cube has the smallest surface area (24 cm²) and the longest distance."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.1.5",
+  "difficulty": "Standard",
+  "prompt": "A student measures how long a purple dye takes to spread 2 cm through jelly at 10 °C, 25 °C and 40 °C. Which of these must be the same in every test?",
+  "options": [
+   "The temperature of the jelly",
+   "The concentration of the dye",
+   "The speed at which the dye spreads",
+   "The time taken to spread 2 cm"
+  ],
+  "answer": "B",
+  "explanation": "Concentration gradient also affects the rate of diffusion, so the dye must have the same concentration each time. Temperature is the factor being changed, and time is what is measured."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-3.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Ammonia gas turns damp red litmus paper blue. Ammonia is released at one end of a long glass tube in a room at 20 °C. The time for litmus paper to turn blue is measured at different distances.\n10 cm: 12 s\n20 cm: 48 s\n30 cm: 108 s",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the effect of distance on the time taken for ammonia to arrive. Use the figures in your answer.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Predict how the times would change if the room were at 30 °C, and explain your prediction.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Suggest one way to make the results more reliable.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The further the ammonia has to diffuse, the longer it takes. The time is not proportional to the distance: doubling the distance from 10 cm to 20 cm makes the time four times as long, from 12 s to 48 s.\n(b) The times would be shorter. At a higher temperature the ammonia molecules have more kinetic energy and move faster, so diffusion is faster.\n(c) Repeat the measurement at each distance and calculate a mean, leaving out any anomalous results.",
+  "mark_scheme": "(a) time increases as distance increases (1); supported by figures, such as doubling the distance from 10 cm to 20 cm makes the time four times as long (1)\n(b) times would be shorter (1); molecules have more kinetic energy, so move or diffuse faster (1)\n(c) repeat at each distance and calculate a mean, or identify anomalous results (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.2.7",
+  "difficulty": "Standard",
+  "prompt": "A partially permeable membrane separates two sucrose solutions. Solution 1 is 0.1 mol/dm³ and solution 2 is 0.8 mol/dm³. What is the net movement of water?",
+  "options": [
+   "From 2 to 1, because 2 has the higher water potential",
+   "From 1 to 2, because 1 has the lower water potential",
+   "From 1 to 2, because 1 has the higher water potential",
+   "From 2 to 1, because 2 has the lower water potential"
+  ],
+  "answer": "C",
+  "explanation": "The dilute solution has the higher water potential, and water moves from higher to lower water potential. A common mistake is to think that a concentrated sucrose solution has a high water potential."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.2.7",
+  "difficulty": "ExamLevel",
+  "prompt": "Three plant cells touch each other in a row: P, then Q, then R. The sap in P is the most dilute and the sap in R is the most concentrated. What is the net movement of water?",
+  "options": [
+   "From P to Q and from R to Q",
+   "From P to Q and from Q to R",
+   "From R to Q and from Q to P",
+   "From Q to P and from Q to R"
+  ],
+  "answer": "B",
+  "explanation": "The most dilute sap has the highest water potential, so the water potential falls from P to Q to R. Water moves down this gradient, from each cell to the next."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-3.2.7",
+  "difficulty": "Standard",
+  "prompt": "The shell of a hen's egg can be dissolved in vinegar, leaving the egg inside a thin, partially permeable membrane. When this egg is placed in thick sugar syrup for a day, it shrinks. Explain why, using the term water potential.",
+  "marks": 4,
+  "model_answer": "The syrup is a very concentrated solution, so it has a lower water potential than the contents of the egg. There is a net movement of water molecules from the higher water potential inside the egg to the lower water potential in the syrup. The water passes through the partially permeable membrane by osmosis, so the egg loses volume.",
+  "mark_scheme": "the syrup has a lower water potential than the egg contents (1); net movement of water molecules out of the egg, from higher to lower water potential (1); through the partially permeable membrane (1); by osmosis (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.2.1",
+  "difficulty": "Intro",
+  "prompt": "Which waste substance is carried to the kidneys dissolved in the water of the blood plasma?",
+  "options": [
+   "Urea",
+   "Starch",
+   "Fibre",
+   "Glycogen"
+  ],
+  "answer": "A",
+  "explanation": "Urea is a small, soluble waste substance, so it dissolves in the plasma and is excreted in urine. Starch, fibre and glycogen are insoluble large molecules that are not waste products carried in the blood."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.2.1",
+  "difficulty": "Standard",
+  "prompt": "Dry starch powder and dry amylase powder are mixed, but no starch is digested. When water is added, digestion begins. Why is the water needed?",
+  "options": [
+   "Water cools the mixture so that the amylase can work",
+   "Water supplies the energy that the amylase needs",
+   "Water changes starch into sugar without the amylase",
+   "Enzyme and food molecules can only meet and react in water"
+  ],
+  "answer": "D",
+  "explanation": "Digestion takes place in solution, where enzyme and food molecules can move about and meet. Water alone digests almost no starch, and enzymes do not get energy from water."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-3.2.1",
+  "difficulty": "Standard",
+  "prompt": "A marathon runner loses a lot of water as sweat. Describe why the runner's body needs water as a solvent for digestion, for transport and for excretion.",
+  "marks": 3,
+  "model_answer": "In digestion, the small molecules that are produced, such as glucose, dissolve in water so that they can be absorbed. In transport, substances such as glucose are carried around the body dissolved in the water of the blood plasma. In excretion, waste substances such as urea are dissolved in water and leave the body in urine.",
+  "mark_scheme": "digestion: digested food molecules dissolve so that they can be absorbed, or enzymes work in solution (1); transport: named substance is carried dissolved in blood plasma (1); excretion: urea or excess salts are removed dissolved in urine (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.2.2",
+  "difficulty": "Standard",
+  "prompt": "Why is a cell membrane described as partially permeable?",
+  "options": [
+   "It lets substances through for only part of the day",
+   "It lets every dissolved substance through but stops water",
+   "It lets water through but stops some larger molecules",
+   "It lets water in but does not let water out"
+  ],
+  "answer": "C",
+  "explanation": "A partially permeable membrane allows small molecules such as water to pass but not larger ones such as sucrose. Water can cross it in both directions."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.2.2",
+  "difficulty": "Standard",
+  "prompt": "Which of these is an example of osmosis?",
+  "options": [
+   "Rainwater entering a ripe cherry through its cell membranes",
+   "Rainwater running down the stalk of a cherry",
+   "Sugar spreading through water from a crushed cherry",
+   "Water evaporating from the surface of a wet cherry"
+  ],
+  "answer": "A",
+  "explanation": "Osmosis is the diffusion of water through a partially permeable membrane. Evaporation and running down a stalk do not involve a membrane, and sugar is not water."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-3.2.2",
+  "difficulty": "Standard",
+  "prompt": "State one way in which osmosis is like the diffusion of oxygen into a cell, and two ways in which osmosis is a special case of diffusion.",
+  "marks": 3,
+  "model_answer": "In both processes there is a net movement of molecules caused by their random movement, with no energy needed from respiration. Osmosis is special because only the movement of water is called osmosis, and because it always takes place through a partially permeable membrane.",
+  "mark_scheme": "similarity: both are net movement due to random movement of molecules, down a gradient, or need no energy from respiration (1); osmosis is the movement of water only (1); osmosis needs a partially permeable membrane (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.2.3",
+  "difficulty": "Standard",
+  "prompt": "Red blood cells are placed in distilled water. They swell and burst. What causes this?",
+  "options": [
+   "Salts enter the cells by osmosis through the cell membrane",
+   "Salts leave the cells by osmosis through the cell wall",
+   "Water enters the cells by osmosis through the cell membrane",
+   "Water enters the cells by osmosis through the cell wall"
+  ],
+  "answer": "C",
+  "explanation": "Distilled water is more dilute than the cytoplasm, so water enters by osmosis. Red blood cells have no cell wall to stop them bursting, and osmosis is the movement of water, not of salts."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Paramecium is a single-celled organism that lives in fresh water. It collects the water that enters its cell and pumps it out six times a minute. What happens when it is moved to slightly salty water?",
+  "options": [
+   "It pumps less often, because less salt enters by osmosis",
+   "It pumps more often, because salt makes water leave the cell",
+   "It pumps less often, because less water enters by osmosis",
+   "It pumps more often, because more water enters by osmosis"
+  ],
+  "answer": "C",
+  "explanation": "The salty water is closer in concentration to the cytoplasm, so less water moves into the cell by osmosis and there is less to pump out."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-3.2.3",
+  "difficulty": "Standard",
+  "prompt": "A student places cells from the lining of the cheek in a concentrated salt solution and watches them through a microscope. The cells become smaller. Explain this observation.",
+  "marks": 3,
+  "model_answer": "The salt solution is more concentrated than the cytoplasm of the cheek cells. Water moves out of the cells by osmosis through the cell membrane. The cells have lost water, so their volume decreases.",
+  "mark_scheme": "the salt solution is more concentrated than the cytoplasm (1); water moves out of the cells by osmosis (1); through the cell membrane, which is partially permeable (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.2.4",
+  "difficulty": "Standard",
+  "prompt": "A bag of dialysis tubing filled with sucrose solution has a mass of 15.0 g. After 30 minutes in distilled water its mass is 18.0 g. What is the percentage increase in mass?",
+  "options": [
+   "3.0%",
+   "16.7%",
+   "20.0%",
+   "120.0%"
+  ],
+  "answer": "C",
+  "explanation": "The increase is 3.0 g, and 3.0 ÷ 15.0 × 100 = 20.0%. Dividing by the final mass instead of the starting mass gives 16.7%."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Dialysis tubing containing sucrose solution is tied to a narrow glass tube and lowered into a beaker of water. The liquid rises up the glass tube. Which control would show that the sucrose caused the rise?",
+  "options": [
+   "The same apparatus with a wider glass tube",
+   "The same apparatus with stronger sucrose solution",
+   "The same apparatus with water inside the tubing",
+   "The same apparatus left for twice as long"
+  ],
+  "answer": "C",
+  "explanation": "A control changes only the factor being tested. With water in place of the sucrose solution there is no concentration difference, so the liquid should not rise."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-3.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Four dialysis tubing bags contain sucrose solutions of different concentration. Each bag is weighed and left in a separate beaker of the same sucrose solution, X. The changes in mass after one hour are:\n0.0 mol/dm³: −9%\n0.2 mol/dm³: −3%\n0.4 mol/dm³: +3%\n0.6 mol/dm³: +9%",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain why the bag containing 0.6 mol/dm³ sucrose gained mass.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Estimate the concentration of solution X and give a reason.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why the outside of each bag should be dried with a paper towel before weighing.",
+    "marks": 1
+   },
+   {
+    "label": "d",
+    "prompt": "Give one reason for calculating the percentage change in mass and not just the change in grams.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The solution in the bag was more concentrated than solution X, so water moved into the bag by osmosis through the partially permeable tubing.\n(b) About 0.3 mol/dm³. At this concentration the mass would not change, because the solutions inside and outside the bag would have the same concentration.\n(c) Drops of solution on the outside would add to the mass, but they have not entered the bag by osmosis.\n(d) The bags may not all have had the same starting mass, so percentages allow a fair comparison.",
+  "mark_scheme": "(a) the solution in the bag was more concentrated than X (1); water moved into the bag by osmosis (1)\n(b) 0.3 mol/dm³ (1); no change in mass, or no net movement of water, when the concentrations are equal (1)\n(c) liquid on the outside would increase the measured mass (1)\n(d) starting masses may differ, so percentage change allows a fair comparison (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.2.8",
+  "difficulty": "Intro",
+  "prompt": "Cells from a red rhubarb stalk are placed in a strong salt solution. Through a microscope, the red contents of each cell are seen to have shrunk away from the cell wall. Which word describes these cells?",
+  "options": [
+   "Dissolved",
+   "Turgid",
+   "Denatured",
+   "Plasmolysed"
+  ],
+  "answer": "D",
+  "explanation": "When so much water leaves that the cell membrane pulls away from the cell wall, the cell is plasmolysed. A turgid cell is full of water, with its contents pressed against the wall."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.2.8",
+  "difficulty": "ExamLevel",
+  "prompt": "A plasmolysed plant cell is placed in distilled water. What happens?",
+  "options": [
+   "Water enters, the membrane meets the wall and turgor pressure rises",
+   "Water leaves, the membrane meets the wall and turgor pressure rises",
+   "Water enters, the membrane leaves the wall and turgor pressure falls",
+   "Water leaves, the membrane leaves the wall and turgor pressure falls"
+  ],
+  "answer": "A",
+  "explanation": "Distilled water has the highest water potential, so water enters the cell by osmosis. The contents swell until they press against the cell wall, and the cell becomes turgid."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-3.2.8",
+  "difficulty": "ExamLevel",
+  "prompt": "The leaf of a moss is only one cell thick, so its cells are easy to watch. A moss leaf is moved from distilled water to a concentrated sucrose solution. Explain what happens to its cells. Use the terms turgid, turgor pressure, flaccid and plasmolysis in your answer.",
+  "marks": 5,
+  "model_answer": "In distilled water the cells are turgid, because water has entered by osmosis and the contents press outwards on the cell wall. This is turgor pressure. The sucrose solution has a lower water potential than the cells, so water leaves the cells by osmosis. The turgor pressure falls and the cells become flaccid. As more water leaves, the cell membrane pulls away from the cell wall. This is plasmolysis.",
+  "mark_scheme": "cells in distilled water are turgid, or contents press on the cell wall (1); sucrose solution has a lower water potential, so water leaves by osmosis (1); turgor pressure falls (1); cells become flaccid (1); plasmolysis occurs, with the membrane pulling away from the wall (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.2.5",
+  "difficulty": "Standard",
+  "prompt": "Carrot sticks 50 mm long are left in four salt solutions of different concentration. Their final lengths are 54 mm in W, 50 mm in X, 47 mm in Y and 44 mm in Z. Which solution was the most concentrated?",
+  "options": [
+   "Solution X",
+   "Solution Z",
+   "Solution Y",
+   "Solution W"
+  ],
+  "answer": "B",
+  "explanation": "The more concentrated the solution outside, the more water leaves the cells and the shorter the stick becomes. The stick in W grew longer, so W was more dilute than the cell contents."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.2.5",
+  "difficulty": "Intro",
+  "prompt": "Limp sticks of celery are left overnight in a bowl of cold tap water. What are they like in the morning, and why?",
+  "options": [
+   "Firm, because water left the cells",
+   "Firm, because water entered the cells",
+   "Soft, because water left the cells",
+   "Soft, because water entered the cells"
+  ],
+  "answer": "B",
+  "explanation": "Tap water is more dilute than the cell contents, so water enters by osmosis. The cells swell and press on their walls, which makes the celery firm."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-3.2.5",
+  "difficulty": "Standard",
+  "prompt": "Two identical cylinders are cut from a sweet potato. Each has a mass of 4.0 g. After two hours, the cylinder in distilled water has a mass of 4.6 g and the cylinder in concentrated sugar solution has a mass of 3.4 g.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the percentage change in mass of each cylinder.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain the result for the cylinder in sugar solution, and describe how this cylinder would feel.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) In water: (4.6 − 4.0) ÷ 4.0 × 100 = +15%.\nIn sugar solution: (3.4 − 4.0) ÷ 4.0 × 100 = −15%.\n(b) The sugar solution was more concentrated than the contents of the cells, so water left the cells by osmosis through their membranes. With less water inside them, the cells no longer press firmly on their walls, so the cylinder would feel soft and bendy.",
+  "mark_scheme": "(a) increase of 15% in water (1); decrease of 15% in sugar solution (1)\n(b) the sugar solution was more concentrated than the cell contents (1); water left the cells by osmosis (1); the cylinder would feel soft or bendy (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.2.9",
+  "difficulty": "ExamLevel",
+  "prompt": "A gardener puts far too much fertiliser in a pot of basil. The soil is wet, but the basil wilts. What is the explanation?",
+  "options": [
+   "The soil water has a higher water potential than the root cells, so roots lose water",
+   "The soil water has a lower water potential than the root cells, so roots lose water",
+   "The soil water has a higher water potential than the root cells, so roots gain water",
+   "The soil water has a lower water potential than the root cells, so roots gain water"
+  ],
+  "answer": "B",
+  "explanation": "Dissolved fertiliser lowers the water potential of the soil water. When it falls below that of the root cells, water moves out of the roots by osmosis, so the plant wilts even in wet soil."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.2.9",
+  "difficulty": "Standard",
+  "prompt": "A trout lives in a river. Its blood is more concentrated than river water. What is the effect of this on the trout?",
+  "options": [
+   "Salts enter its body by osmosis, so it must remove the excess",
+   "There is no net movement of water, as fish skin stops osmosis",
+   "Water leaves its body by osmosis, so it must drink to replace it",
+   "Water enters its body by osmosis, so it must remove the excess"
+  ],
+  "answer": "D",
+  "explanation": "River water has a higher water potential than the blood, so water enters through surfaces such as the gills. Freshwater fish therefore produce a lot of dilute urine."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-3.2.9",
+  "difficulty": "ExamLevel",
+  "prompt": "Mangrove trees grow in mud that is soaked with sea water. The root cells of some mangroves contain a very high concentration of salts. Explain how this helps these trees to take up water.",
+  "marks": 4,
+  "model_answer": "Sea water contains a lot of dissolved salt, so the water in the mud has a low water potential. The high concentration of salts in the root cells makes their water potential lower still. Water therefore moves by osmosis from the mud, where the water potential is higher, through the partially permeable cell membranes into the root cells.",
+  "mark_scheme": "the salty mud has a low water potential (1); salts in the root cells make their water potential even lower than that of the mud (1); water enters by osmosis from higher to lower water potential (1); through partially permeable cell membranes (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.2.6",
+  "difficulty": "Intro",
+  "prompt": "A young lettuce plant has no wood, but its leaves are held firmly upright. What supports them?",
+  "options": [
+   "Water in the cells pressing outwards on the cell walls",
+   "Water in the cells pulling inwards on the cell walls",
+   "Air in the cells pressing outwards on the cell membranes",
+   "Cell membranes that are stiff and cannot bend"
+  ],
+  "answer": "A",
+  "explanation": "Cells that are full of water press outwards on their strong cell walls, which makes the leaf firm. Cell membranes are thin and flexible, so they cannot give support by themselves."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.2.6",
+  "difficulty": "Standard",
+  "prompt": "Animal tissues cannot be supported by water pressure in the same way as the leaves of a plant. Why not?",
+  "options": [
+   "Animal cells have no cytoplasm to hold the water",
+   "Animal cells have no cell wall for the contents to press on",
+   "Animal cells have membranes that water cannot pass through",
+   "Animal cells have a nucleus that takes up too much space"
+  ],
+  "answer": "B",
+  "explanation": "Support comes from the contents of the cell pressing on a strong cell wall. An animal cell that takes in too much water simply swells and can burst."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-3.2.6",
+  "difficulty": "Standard",
+  "prompt": "On a hot afternoon the leaves of a pumpkin plant droop. By the next morning they are firm again, although nobody has watered the plant. Explain these observations.",
+  "marks": 3,
+  "model_answer": "In the hot afternoon the leaves lose water faster than the roots can replace it. The cells contain less water, so there is less pressure on the cell walls and the leaves droop. At night less water is lost, and the roots take up water from the soil. The cells fill with water and press outwards on their cell walls again, which supports the leaves.",
+  "mark_scheme": "water is lost faster than it is replaced in the afternoon (1); less water in the cells means less pressure on the cell walls, so the leaves are not supported (1); the cells refill overnight and press outwards on the cell walls again (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.3.2",
+  "difficulty": "Standard",
+  "prompt": "Why can most plants not rely on diffusion to take in enough nitrate ions from the soil?",
+  "options": [
+   "The concentration is usually lower in the soil water than in the root cells",
+   "The concentration is usually higher in the soil water than in the root cells",
+   "Nitrate ions have no kinetic energy when they are in the soil",
+   "Nitrate ions cannot dissolve in the water found in the soil"
+  ],
+  "answer": "A",
+  "explanation": "Diffusion only gives a net movement from higher to lower concentration. Root hair cells already contain more nitrate than the soil water, so uptake must use active transport."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "After a flood, the soil in a field of barley has no air spaces for several days. The uptake of mineral ions by the root hairs falls sharply. Why?",
+  "options": [
+   "Less oxygen means less respiration, so less energy for active transport",
+   "More water means faster osmosis, so the ions are pushed out of the roots",
+   "More water means more respiration, so the ions are used up too quickly",
+   "Less oxygen means less diffusion of water, so the ions cannot dissolve"
+  ],
+  "answer": "A",
+  "explanation": "Root hairs take up ions by active transport, which needs energy from respiration. Without air in the soil, the roots receive little oxygen and release much less energy."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-3.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "As fluid passes along a kidney tubule, all of its glucose is normally returned to the blood. Explain why active transport is needed for this, and why diffusion alone would not be enough.",
+  "marks": 4,
+  "model_answer": "At first, glucose could move out of the tubule by diffusion. As glucose leaves, its concentration in the tubule falls until it is no higher than in the blood, so there would be no net diffusion and some glucose would be lost in the urine. Active transport can move the remaining glucose against the concentration gradient, using energy from respiration.",
+  "mark_scheme": "net diffusion stops when the concentrations are equal (1); so some glucose would remain in the tubule and be lost in urine (1); active transport moves glucose against the concentration gradient, or from lower to higher concentration (1); using energy from respiration (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.3.1",
+  "difficulty": "Intro",
+  "prompt": "What is needed for active transport but not for diffusion?",
+  "options": [
+   "Particles that can move",
+   "A concentration gradient",
+   "A liquid or a gas",
+   "Energy from respiration"
+  ],
+  "answer": "D",
+  "explanation": "Active transport moves particles against the concentration gradient, so the cell must supply energy from respiration. Diffusion uses only the random movement of the particles."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.3.1",
+  "difficulty": "Standard",
+  "prompt": "The cells of some seaweeds contain iodide ions at a concentration thousands of times higher than in the sea, and they continue to take in more. Which process is this, and in which direction do the ions move?",
+  "options": [
+   "Active transport, from lower to higher concentration",
+   "Diffusion, from higher to lower concentration",
+   "Active transport, from higher to lower concentration",
+   "Diffusion, from lower to higher concentration"
+  ],
+  "answer": "A",
+  "explanation": "The ions move from the sea, where they are at low concentration, into cells where the concentration is already high. This is against the gradient, so it must be active transport."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-3.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "The concentration of potassium ions inside the cells of a freshwater alga is 54 units. In the pond water around the cells it is 0.1 units. The cells keep taking in potassium ions.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Name the process that moves the potassium ions into the cells and explain how the figures show this.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "A chemical that stops respiration is added to the water. Predict what happens to the uptake of potassium ions and explain your answer.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) The process is active transport. The ions move from 0.1 units outside to 54 units inside, which is from a lower to a higher concentration, against the concentration gradient.\n(b) Uptake of potassium ions stops. Active transport needs energy, and this energy is released by respiration, so without respiration the ions cannot be moved against the gradient.",
+  "mark_scheme": "(a) active transport (1); movement is from a lower concentration of 0.1 units to a higher concentration of 54 units, or against the gradient (1)\n(b) uptake stops or falls greatly (1); active transport needs energy (1); the energy is released by respiration (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.3.3",
+  "difficulty": "Intro",
+  "prompt": "During active transport, an ion is moved from one side of a cell membrane to the other. What moves it?",
+  "options": [
+   "A cellulose fibre in the cell wall",
+   "A protein carrier in the membrane",
+   "A DNA molecule in the nucleus",
+   "A starch molecule in the cytoplasm"
+  ],
+  "answer": "B",
+  "explanation": "Protein carriers are found in the cell membrane. They use energy from respiration to move ions or molecules across it."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-3.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A cell takes up an ion by active transport. As the concentration outside is increased to 20 units, uptake becomes faster. Above 20 units the rate stays the same, although the cell has plenty of energy. What is the best explanation?",
+  "options": [
+   "The membrane no longer lets any ions through",
+   "All the ions outside the cell have stopped moving",
+   "The ion has reached the same concentration on both sides",
+   "All the protein carriers for the ion are already in use"
+  ],
+  "answer": "D",
+  "explanation": "Each carrier can move only a certain number of ions in a given time. When all of the carriers are busy, adding more ions cannot make uptake faster."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-3.3.3",
+  "difficulty": "Standard",
+  "prompt": "In a rare inherited condition, the cells lining the small intestine lack a working carrier for glucose. The cells respire normally. Explain why these cells cannot absorb glucose by active transport.",
+  "marks": 3,
+  "model_answer": "In active transport, protein carriers in the cell membrane move molecules from one side to the other. Without working carriers, glucose cannot be moved through the membrane against its concentration gradient. The cells can still release energy by respiration, but there are no carriers to use it to move glucose.",
+  "mark_scheme": "protein carriers in the cell membrane move molecules across during active transport (1); without them glucose cannot be moved across against the concentration gradient (1); energy from respiration is available but cannot be used to move glucose without the carriers (1)"
+ }
+]

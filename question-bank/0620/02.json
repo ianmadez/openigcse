@@ -1,0 +1,1478 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.1.7",
+  "difficulty": "Standard",
+  "prompt": "Aqueous silver nitrate is added to aqueous potassium bromide and a cream precipitate forms. Which ionic equation is correct?",
+  "options": [
+   "$\\mathrm{Ag^{+}(aq)} + \\mathrm{Br^{-}(aq)} \\rightarrow \\mathrm{AgBr(s)}$",
+   "$\\mathrm{Ag^{+}(aq)} + \\mathrm{Br^{-}(aq)} \\rightarrow \\mathrm{AgBr(aq)}$",
+   "$\\mathrm{K^{+}(aq)} + \\mathrm{NO_{3}^{-}(aq)} \\rightarrow \\mathrm{KNO_{3}(s)}$",
+   "$\\mathrm{Ag^{+}(s)} + \\mathrm{Br^{-}(s)} \\rightarrow \\mathrm{AgBr(s)}$"
+  ],
+  "answer": "A",
+  "explanation": "The precipitate is solid silver bromide, made from silver ions and bromide ions that were in solution. Potassium ions and nitrate ions stay dissolved, so they are left out of the ionic equation."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.1.7",
+  "difficulty": "ExamLevel",
+  "prompt": "Magnesium ribbon reacts with aqueous silver nitrate to form silver. Which ionic equation is balanced for both atoms and charge?",
+  "options": [
+   "$\\mathrm{Mg(s)} + \\mathrm{Ag^{+}(aq)} \\rightarrow \\mathrm{Mg^{2+}(aq)} + \\mathrm{Ag(s)}$",
+   "$\\mathrm{Mg(s)} + \\mathrm{2Ag^{+}(aq)} \\rightarrow \\mathrm{Mg^{2+}(aq)} + \\mathrm{2Ag(s)}$",
+   "$\\mathrm{Mg(s)} + \\mathrm{Ag^{+}(aq)} \\rightarrow \\mathrm{Mg^{+}(aq)} + \\mathrm{Ag(s)}$",
+   "$\\mathrm{2Mg(s)} + \\mathrm{Ag^{+}(aq)} \\rightarrow \\mathrm{2Mg^{2+}(aq)} + \\mathrm{Ag(s)}$"
+  ],
+  "answer": "B",
+  "explanation": "Each magnesium atom loses two electrons, and each silver ion gains one, so two silver ions are needed. The total charge is then 2+ on each side. The version with one silver ion balances the atoms but not the charge."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-3.1.7",
+  "difficulty": "ExamLevel",
+  "prompt": "Aqueous barium chloride is mixed with aqueous sodium sulfate. A white precipitate of barium sulfate forms, and sodium chloride stays in solution.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write the symbol equation for the reaction, with state symbols.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Write the ionic equation, with state symbols.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Name the two ions that take no part in the reaction.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) $\\mathrm{BaCl_{2}(aq)} + \\mathrm{Na_{2}SO_{4}(aq)} \\rightarrow \\mathrm{BaSO_{4}(s)} + \\mathrm{2NaCl(aq)}$\n(b) $\\mathrm{Ba^{2+}(aq)} + \\mathrm{SO_{4}^{2-}(aq)} \\rightarrow \\mathrm{BaSO_{4}(s)}$\n(c) Sodium ions and chloride ions.",
+  "mark_scheme": "(a) correct formulae (1); balanced (1); correct state symbols (1). (b) correct ions and product (1); state symbols (1). (c) sodium and chloride (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.1.4",
+  "difficulty": "Intro",
+  "prompt": "Zinc carbonate powder is added to dilute nitric acid. Which word equation is correct?",
+  "options": [
+   "zinc carbonate + nitric acid → zinc nitrate + hydrogen",
+   "zinc carbonate + nitric acid → zinc nitrate + water",
+   "zinc carbonate + nitric acid → zinc nitrate + water + carbon dioxide",
+   "zinc carbonate + nitric acid → zinc oxide + water + carbon dioxide"
+  ],
+  "answer": "C",
+  "explanation": "An acid and a carbonate form a salt, water and carbon dioxide. Nitric acid makes nitrates. Hydrogen is formed when an acid reacts with a metal, not a carbonate."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.1.4",
+  "difficulty": "Standard",
+  "prompt": "Pentane burns completely in oxygen:\n$\\mathrm{C_{5}H_{12}} + \\mathrm{xO_{2}} \\rightarrow \\mathrm{5CO_{2}} + \\mathrm{6H_{2}O}$\nWhat is the value of x?",
+  "options": [
+   "6",
+   "8",
+   "11",
+   "16"
+  ],
+  "answer": "B",
+  "explanation": "The products contain (5 × 2) + 6 = 16 oxygen atoms. Oxygen molecules contain two atoms each, so x = 16 ÷ 2 = 8. Giving 16 counts atoms instead of molecules, and 11 just adds the numbers in front of the products."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-3.1.4",
+  "difficulty": "Standard",
+  "prompt": "A small piece of potassium is added to a large trough of cold water. It forms aqueous potassium hydroxide and hydrogen gas. Write the word equation and the balanced symbol equation, with state symbols, for this reaction.",
+  "marks": 4,
+  "model_answer": "potassium + water → potassium hydroxide + hydrogen\n$\\mathrm{2K(s)} + \\mathrm{2H_{2}O(l)} \\rightarrow \\mathrm{2KOH(aq)} + \\mathrm{H_{2}(g)}$",
+  "mark_scheme": "correct word equation (1); correct formulae of all reactants and products (1); balanced (1); correct state symbols (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.1.8",
+  "difficulty": "Standard",
+  "prompt": "When 0.2 mol of solid $\\mathrm{KClO_{3}}$ is heated, it decomposes completely to form 0.2 mol of solid $\\mathrm{KCl}$ and 0.3 mol of oxygen gas. Which equation fits this information?",
+  "options": [
+   "$\\mathrm{KClO_{3}(s)} \\rightarrow \\mathrm{KCl(s)} + \\mathrm{O_{2}(g)}$",
+   "$\\mathrm{2KClO_{3}(s)} \\rightarrow \\mathrm{2KCl(s)} + \\mathrm{3O_{2}(g)}$",
+   "$\\mathrm{2KClO_{3}(s)} \\rightarrow \\mathrm{2KCl(s)} + \\mathrm{3O(g)}$",
+   "$\\mathrm{3KClO_{3}(s)} \\rightarrow \\mathrm{3KCl(s)} + \\mathrm{2O_{2}(g)}$"
+  ],
+  "answer": "B",
+  "explanation": "The amounts 0.2 : 0.2 : 0.3 simplify to 2 : 2 : 3. The gas is made of $\\mathrm{O_{2}}$ molecules, and the equation has six oxygen atoms on each side."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.1.8",
+  "difficulty": "ExamLevel",
+  "prompt": "Heating solid lead(II) nitrate gives solid lead(II) oxide, brown nitrogen dioxide gas and oxygen gas. Which equation is correct?",
+  "options": [
+   "$\\mathrm{Pb(NO_{3})_{2}(s)} \\rightarrow \\mathrm{PbO(s)} + \\mathrm{2NO_{2}(g)} + \\mathrm{O_{2}(g)}$",
+   "$\\mathrm{2Pb(NO_{3})_{2}(s)} \\rightarrow \\mathrm{2PbO(s)} + \\mathrm{4NO_{2}(g)} + \\mathrm{O_{2}(g)}$",
+   "$\\mathrm{2Pb(NO_{3})_{2}(s)} \\rightarrow \\mathrm{2PbO(s)} + \\mathrm{2N_{2}O(g)} + \\mathrm{4O_{2}(g)}$",
+   "$\\mathrm{Pb(NO_{3})_{2}(s)} \\rightarrow \\mathrm{PbO_{2}(s)} + \\mathrm{2NO(g)} + \\mathrm{O_{2}(g)}$"
+  ],
+  "answer": "B",
+  "explanation": "Two units of lead(II) nitrate contain 12 oxygen atoms. The products contain 2 + 8 + 2 = 12, so the equation balances. The version starting with one unit has 6 oxygen atoms on the left but 7 on the right."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-3.1.8",
+  "difficulty": "ExamLevel",
+  "prompt": "Dry ammonia gas is passed over heated black copper(II) oxide. The solid turns into pink-brown copper. The gases that leave the tube are nitrogen and steam. Deduce the symbol equation for this reaction, with state symbols.",
+  "marks": 4,
+  "model_answer": "$\\mathrm{3CuO(s)} + \\mathrm{2NH_{3}(g)} \\rightarrow \\mathrm{3Cu(s)} + \\mathrm{N_{2}(g)} + \\mathrm{3H_{2}O(g)}$",
+  "mark_scheme": "correct formulae of reactants (1); correct formulae of products (1); balanced (1); correct state symbols, including (g) for steam (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.2.1",
+  "difficulty": "Intro",
+  "prompt": "The relative atomic mass of an element compares the average mass of its atoms with a standard. What is this standard?",
+  "options": [
+   "The mass of one atom of carbon-12",
+   "1/12th of the mass of one atom of carbon-12",
+   "The mass of one molecule of hydrogen",
+   "1/12th of the mass of one mole of carbon"
+  ],
+  "answer": "B",
+  "explanation": "One twelfth of the mass of a carbon-12 atom is defined as one unit. If the whole atom were the standard, carbon would have a relative mass of 1, not 12."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.2.1",
+  "difficulty": "Standard",
+  "prompt": "The relative atomic mass of chlorine is 35.5. Why is it not a whole number?",
+  "options": [
+   "Some chlorine atoms contain half a neutron",
+   "The electrons add 0.5 to the mass of each atom",
+   "It is an average for isotopes of different mass",
+   "It is half the mass of a chlorine molecule"
+  ],
+  "answer": "C",
+  "explanation": "Natural chlorine is a mixture of chlorine-35 and chlorine-37. The relative atomic mass is the average mass of its atoms, allowing for how common each isotope is. No single chlorine atom has a relative mass of 35.5."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-3.2.1",
+  "difficulty": "Standard",
+  "prompt": "On average, an atom of titanium has four times the mass of an atom of carbon-12. Describe what is meant by relative atomic mass, and deduce the relative atomic mass of titanium.",
+  "marks": 3,
+  "model_answer": "Relative atomic mass is the average mass of the isotopes of an element compared to 1/12th of the mass of an atom of $^{12}\\mathrm{C}$. A carbon-12 atom has a mass of exactly 12 on this scale, so the relative atomic mass of titanium is 4 × 12 = 48.",
+  "mark_scheme": "average mass of the isotopes of an element (1); compared to 1/12th of the mass of a carbon-12 atom (1); 48 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.2.2",
+  "difficulty": "Standard",
+  "prompt": "What is the relative formula mass of calcium nitrate, $\\mathrm{Ca(NO_{3})_{2}}$? ($A_r$: Ca = 40, N = 14, O = 16)",
+  "options": [
+   "102",
+   "150",
+   "164",
+   "204"
+  ],
+  "answer": "C",
+  "explanation": "The 2 multiplies everything inside the bracket: 40 + 2 × (14 + 48) = 164. Ignoring the 2 gives 102, multiplying only the oxygen by it gives 150, and doubling the calcium as well gives 204."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A metal oxide has the formula $\\mathrm{X_{2}O_{3}}$ and a relative formula mass of 160. What is the relative atomic mass of X? ($A_r$: O = 16)",
+  "options": [
+   "56",
+   "72",
+   "112",
+   "144"
+  ],
+  "answer": "A",
+  "explanation": "Three oxygen atoms account for 48, so two atoms of X have a relative mass of 160 − 48 = 112. Each atom is therefore 112 ÷ 2 = 56. Stopping at 112 forgets that the formula contains two atoms of X."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-3.2.2",
+  "difficulty": "Standard",
+  "prompt": "Aspirin is a covalent compound with the molecular formula $\\mathrm{C_{9}H_{8}O_{4}}$. Epsom salts contain the ionic compound $\\mathrm{MgSO_{4}}$. Calculate the relative masses of $\\mathrm{C_{9}H_{8}O_{4}}$ and $\\mathrm{MgSO_{4}}$, and explain why the term relative formula mass, not relative molecular mass, is used for $\\mathrm{MgSO_{4}}$. ($A_r$: H = 1, C = 12, O = 16, Mg = 24, S = 32)",
+  "marks": 3,
+  "model_answer": "For aspirin, $M_r$ = (9 × 12) + (8 × 1) + (4 × 16) = 180. For magnesium sulfate, $M_r$ = 24 + 32 + (4 × 16) = 120. Magnesium sulfate is ionic and has no molecules, so its formula shows only the ratio of ions and the term relative formula mass is used.",
+  "mark_scheme": "180 (1); 120 (1); magnesium sulfate is ionic / does not contain molecules (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.2.3",
+  "difficulty": "Intro",
+  "prompt": "When 24 g of magnesium burns completely, 40 g of magnesium oxide forms. What mass of magnesium oxide forms from 6 g of magnesium?",
+  "options": [
+   "3.6 g",
+   "10 g",
+   "22 g",
+   "40 g"
+  ],
+  "answer": "B",
+  "explanation": "6 g is one quarter of 24 g, so the mass of oxide is one quarter of 40 g, which is 10 g. Adding the same 16 g of oxygen gives 22 g, but the oxygen needed also falls to one quarter."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.2.3",
+  "difficulty": "Standard",
+  "prompt": "Heating 100 g of calcium carbonate produces 56 g of calcium oxide and 44 g of carbon dioxide. What mass of calcium carbonate is needed to make 14 tonnes of calcium oxide?",
+  "options": [
+   "7.8 tonnes",
+   "11 tonnes",
+   "25 tonnes",
+   "58 tonnes"
+  ],
+  "answer": "C",
+  "explanation": "14 is one quarter of 56, so one quarter of 100 is needed, which is 25 tonnes. The value 11 tonnes is the mass of carbon dioxide given off. The mass of the carbonate must be greater than the mass of the oxide it makes."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-3.2.3",
+  "difficulty": "Standard",
+  "prompt": "Iron and sulfur react when heated. 56 g of iron reacts exactly with 32 g of sulfur to form iron(II) sulfide.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the mass of iron(II) sulfide formed when 14 g of iron reacts with enough sulfur.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "A student heats 14 g of iron with 10 g of sulfur. Calculate the mass of sulfur that does not react.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) 56 g of iron makes 56 + 32 = 88 g of iron(II) sulfide. 14 g is one quarter of 56 g, so the mass formed is 88 ÷ 4 = 22 g.\n(b) 14 g of iron needs 32 ÷ 4 = 8 g of sulfur. The mass left over is 10 − 8 = 2 g.",
+  "mark_scheme": "(a) 56 g of iron makes 88 g / scale factor of one quarter (1); 22 g (1). (b) 8 g of sulfur needed (1); 2 g left over (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.3.2",
+  "difficulty": "Standard",
+  "prompt": "How many atoms are there in 1 mol of carbon dioxide, $\\mathrm{CO_{2}}$?",
+  "options": [
+   "$2.01 \\times 10^{23}$",
+   "$6.02 \\times 10^{23}$",
+   "$1.20 \\times 10^{24}$",
+   "$1.81 \\times 10^{24}$"
+  ],
+  "answer": "D",
+  "explanation": "One mole contains $6.02 \\times 10^{23}$ molecules, and each molecule has three atoms, so there are $3 \\times 6.02 \\times 10^{23} = 1.81 \\times 10^{24}$ atoms. The Avogadro constant on its own gives the number of molecules."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.3.2",
+  "difficulty": "Standard",
+  "prompt": "Which sample contains the same number of particles as 1 mol of helium atoms?",
+  "options": [
+   "One gram of methane molecules",
+   "One mole of sodium ions",
+   "Two moles of hydrogen atoms",
+   "One cubic decimetre of argon"
+  ],
+  "answer": "B",
+  "explanation": "One mole of any particle, whether atoms, ions or molecules, contains $6.02 \\times 10^{23}$ of them. Equal masses or volumes such as 1 g or 1 dm³ do not in general contain one mole."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "CH-0620-3.3.2",
+  "difficulty": "Standard",
+  "prompt": "State what is meant by one mole of a substance. Calculate the total number of ions in 1 mol of magnesium chloride, $\\mathrm{MgCl_{2}}$. (Avogadro constant = $6.02 \\times 10^{23}$)",
+  "marks": 3,
+  "model_answer": "One mole is the amount of substance that contains $6.02 \\times 10^{23}$ particles. Each $\\mathrm{MgCl_{2}}$ unit contains one $\\mathrm{Mg^{2+}}$ ion and two $\\mathrm{Cl^{-}}$ ions, which is three ions. Total number of ions = $3 \\times 6.02 \\times 10^{23} = 1.81 \\times 10^{24}$.",
+  "mark_scheme": "amount of substance containing $6.02 \\times 10^{23}$ particles (1); three ions in each unit of $\\mathrm{MgCl_{2}}$ (1); $1.81 \\times 10^{24}$ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.3.3",
+  "difficulty": "Intro",
+  "prompt": "What is the mass of 0.25 mol of sodium hydroxide, NaOH? ($A_r$: H = 1, O = 16, Na = 23)",
+  "options": [
+   "4.0 g",
+   "10 g",
+   "40 g",
+   "160 g"
+  ],
+  "answer": "B",
+  "explanation": "The molar mass is 23 + 16 + 1 = 40 g/mol, so the mass is 0.25 × 40 = 10 g. Dividing 40 by 0.25 gives 160 g, which cannot be right because less than one mole must have a mass below 40 g."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "How many molecules are there in 8.5 g of ammonia, $\\mathrm{NH_{3}}$? ($A_r$: H = 1, N = 14; Avogadro constant = $6.02 \\times 10^{23}$)",
+  "options": [
+   "$3.01 \\times 10^{23}$",
+   "$6.02 \\times 10^{23}$",
+   "$1.20 \\times 10^{24}$",
+   "$5.12 \\times 10^{24}$"
+  ],
+  "answer": "A",
+  "explanation": "The amount is 8.5 ÷ 17 = 0.50 mol, so the number of molecules is $0.50 \\times 6.02 \\times 10^{23} = 3.01 \\times 10^{23}$. There are four atoms in each molecule, so $1.20 \\times 10^{24}$ is the number of atoms. Multiplying the mass by the constant gives $5.12 \\times 10^{24}$."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-3.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A sample of a metal carbonate, $\\mathrm{M_{2}CO_{3}}$, contains 0.0600 mol and has a mass of 8.28 g. ($A_r$: C = 12, O = 16; Avogadro constant = $6.02 \\times 10^{23}$)",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the molar mass of $\\mathrm{M_{2}CO_{3}}$.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the relative atomic mass of M and use the Periodic Table to identify it.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Calculate the number of carbonate ions in the sample.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Molar mass = 8.28 ÷ 0.0600 = 138 g/mol.\n(b) The carbonate part has a relative mass of 12 + (3 × 16) = 60. Two atoms of M have a relative mass of 138 − 60 = 78, so $A_r$ = 78 ÷ 2 = 39. M is potassium.\n(c) Each unit has one carbonate ion, so the number of ions = $0.0600 \\times 6.02 \\times 10^{23} = 3.61 \\times 10^{22}$.",
+  "mark_scheme": "(a) 138 g/mol (1). (b) 138 − 60 = 78 (1); 39 (1); potassium (1). (c) $3.61 \\times 10^{22}$ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.3.4",
+  "difficulty": "Intro",
+  "prompt": "What volume does 0.20 mol of neon gas occupy at r.t.p.? (Molar gas volume at r.t.p. = 24 dm³)",
+  "options": [
+   "0.0083 dm³",
+   "4.8 dm³",
+   "24.2 dm³",
+   "120 dm³"
+  ],
+  "answer": "B",
+  "explanation": "Volume = amount × molar gas volume = 0.20 × 24 = 4.8 dm³. Dividing 24 by 0.20 gives 120 dm³, but 0.20 mol must occupy less than the 24 dm³ taken up by 1 mol."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.3.4",
+  "difficulty": "Standard",
+  "prompt": "A gas syringe contains 360 cm³ of hydrogen at r.t.p. What amount of hydrogen is this? (Molar gas volume at r.t.p. = 24 dm³)",
+  "options": [
+   "0.015 mol",
+   "0.067 mol",
+   "8.6 mol",
+   "15 mol"
+  ],
+  "answer": "A",
+  "explanation": "First convert the volume: 360 cm³ = 0.360 dm³. Then 0.360 ÷ 24 = 0.015 mol. Using 360 without converting gives 15 mol, and dividing 24 by 360 gives 0.067."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "CH-0620-3.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A cylinder has lost its label. A 1.50 dm³ sample of the gas inside, measured at r.t.p., has a mass of 2.00 g. The gas is known to be nitrogen, oxygen or propane, $\\mathrm{C_{3}H_{8}}$. Use a calculation to identify it. ($A_r$: H = 1, C = 12, N = 14, O = 16; molar gas volume at r.t.p. = 24 dm³)",
+  "marks": 3,
+  "model_answer": "Amount of gas = 1.50 ÷ 24 = 0.0625 mol. Molar mass = 2.00 ÷ 0.0625 = 32 g/mol. The molar masses are 28 for $\\mathrm{N_{2}}$, 32 for $\\mathrm{O_{2}}$ and 44 for $\\mathrm{C_{3}H_{8}}$, so the gas is oxygen.",
+  "mark_scheme": "0.0625 mol (1); molar mass 32 g/mol (1); oxygen, by comparing with its $M_r$ of 32 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "0.30 mol of magnesium is added to a solution containing 0.40 mol of hydrochloric acid.\n$\\mathrm{Mg(s)} + \\mathrm{2HCl(aq)} \\rightarrow \\mathrm{MgCl_{2}(aq)} + \\mathrm{H_{2}(g)}$\nWhat is the maximum volume of hydrogen formed at r.t.p.? (Molar gas volume at r.t.p. = 24 dm³)",
+  "options": [
+   "2.4 dm³",
+   "4.8 dm³",
+   "7.2 dm³",
+   "9.6 dm³"
+  ],
+  "answer": "B",
+  "explanation": "0.30 mol of magnesium would need 0.60 mol of acid, so the acid is the limiting reactant. 0.40 mol of acid gives 0.20 mol of hydrogen, which is 0.20 × 24 = 4.8 dm³. Using the magnesium instead gives 7.2 dm³."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.3.5",
+  "difficulty": "Standard",
+  "prompt": "14 g of potassium hydroxide, KOH, is dissolved in water to make 500 cm³ of solution. What is the concentration of the solution? ($M_r$: KOH = 56)",
+  "options": [
+   "0.125 mol/dm³",
+   "0.25 mol/dm³",
+   "0.50 mol/dm³",
+   "28 mol/dm³"
+  ],
+  "answer": "C",
+  "explanation": "The amount is 14 ÷ 56 = 0.25 mol and the volume is 0.500 dm³, so the concentration is 0.25 ÷ 0.500 = 0.50 mol/dm³. The number 28 is the concentration in g/dm³, not mol/dm³."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-3.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A 2.50 g piece of marble, pure $\\mathrm{CaCO_{3}}$, is added to 100 cm³ of 0.400 mol/dm³ hydrochloric acid.\n$\\mathrm{CaCO_{3}(s)} + \\mathrm{2HCl(aq)} \\rightarrow \\mathrm{CaCl_{2}(aq)} + \\mathrm{H_{2}O(l)} + \\mathrm{CO_{2}(g)}$\n($M_r$: $\\mathrm{CaCO_{3}}$ = 100; molar gas volume at r.t.p. = 24 dm³)",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the amount, in mol, of each reactant.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Show that hydrochloric acid is the limiting reactant.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Calculate the volume of carbon dioxide formed at r.t.p., in cm³.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) $\\mathrm{CaCO_{3}}$: 2.50 ÷ 100 = 0.0250 mol. HCl: 0.400 × 0.100 = 0.0400 mol.\n(b) 0.0250 mol of $\\mathrm{CaCO_{3}}$ needs 2 × 0.0250 = 0.0500 mol of HCl, but only 0.0400 mol is present, so the acid runs out first.\n(c) Amount of $\\mathrm{CO_{2}}$ = 0.0400 ÷ 2 = 0.0200 mol. Volume = 0.0200 × 24 = 0.480 dm³ = 480 cm³.",
+  "mark_scheme": "(a) 0.0250 mol $\\mathrm{CaCO_{3}}$ (1); 0.0400 mol HCl (1). (b) 0.0500 mol HCl needed but only 0.0400 mol present (1). (c) 0.0200 mol $\\mathrm{CO_{2}}$ (1); 480 cm³ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.3.1",
+  "difficulty": "Intro",
+  "prompt": "Which unit can be used for the concentration of a solution?",
+  "options": [
+   "dm³/mol",
+   "g/dm³",
+   "g/mol",
+   "mol/g"
+  ],
+  "answer": "B",
+  "explanation": "Concentration is the amount or mass of solute in each unit volume of solution, so it is measured in mol/dm³ or g/dm³. The unit g/mol is used for molar mass."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.3.1",
+  "difficulty": "Standard",
+  "prompt": "A bottle is labelled \"sodium chloride, 0.5 mol/dm³\". What does the label mean?",
+  "options": [
+   "0.5 dm³ of the solution contains 1 mol of sodium chloride",
+   "1 dm³ of the solution contains 0.5 mol of sodium chloride",
+   "1 dm³ of the solution contains 0.5 g of sodium chloride",
+   "1 mol of water contains 0.5 mol of sodium chloride"
+  ],
+  "answer": "B",
+  "explanation": "The unit mol/dm³ means moles of solute in each cubic decimetre of solution. For every 1 dm³ of this solution there is 0.5 mol of dissolved sodium chloride."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-3.3.1",
+  "difficulty": "Intro",
+  "prompt": "A laboratory finds two bottles of sodium hydroxide solution. One label says \"concentration 4\" and the other says \"concentration 0.1\". Both bottles hold the same solution. State the two units that explain the labels, matching each unit to its number. ($M_r$: NaOH = 40)",
+  "marks": 2,
+  "model_answer": "The bottle labelled 4 gives the concentration in g/dm³. The bottle labelled 0.1 gives it in mol/dm³. These agree, because 0.1 mol of NaOH has a mass of 4 g.",
+  "mark_scheme": "4 is in g/dm³ (1); 0.1 is in mol/dm³ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.3.6",
+  "difficulty": "Standard",
+  "prompt": "In a titration, 25.0 cm³ of aqueous sodium hydroxide is exactly neutralised by 20.0 cm³ of 0.100 mol/dm³ hydrochloric acid.\n$\\mathrm{NaOH} + \\mathrm{HCl} \\rightarrow \\mathrm{NaCl} + \\mathrm{H_{2}O}$\nWhat is the concentration of the sodium hydroxide?",
+  "options": [
+   "0.0500 mol/dm³",
+   "0.0800 mol/dm³",
+   "0.100 mol/dm³",
+   "0.125 mol/dm³"
+  ],
+  "answer": "B",
+  "explanation": "Amount of HCl = 0.100 × 0.0200 = 0.00200 mol, and the same amount of NaOH reacts. Its concentration is 0.00200 ÷ 0.0250 = 0.0800 mol/dm³. The larger volume of alkali must be less concentrated than the acid, so 0.125 cannot be right."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.3.6",
+  "difficulty": "ExamLevel",
+  "prompt": "30.0 cm³ of 0.200 mol/dm³ potassium hydroxide is titrated with 0.150 mol/dm³ sulfuric acid.\n$\\mathrm{2KOH} + \\mathrm{H_{2}SO_{4}} \\rightarrow \\mathrm{K_{2}SO_{4}} + \\mathrm{2H_{2}O}$\nWhat volume of acid is needed for exact neutralisation?",
+  "options": [
+   "10.0 cm³",
+   "20.0 cm³",
+   "40.0 cm³",
+   "80.0 cm³"
+  ],
+  "answer": "B",
+  "explanation": "Amount of KOH = 0.200 × 0.0300 = 0.00600 mol. This needs half as much acid, 0.00300 mol, so the volume is 0.00300 ÷ 0.150 = 0.0200 dm³ = 20.0 cm³. Ignoring the 2 : 1 ratio gives 40.0 cm³."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-3.3.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A student titrates 25.0 cm³ samples of aqueous sodium carbonate with 0.120 mol/dm³ hydrochloric acid. The volumes of acid used are 24.30 cm³ (a rough trial), 23.45 cm³ and 23.55 cm³.\n$\\mathrm{Na_{2}CO_{3}} + \\mathrm{2HCl} \\rightarrow \\mathrm{2NaCl} + \\mathrm{H_{2}O} + \\mathrm{CO_{2}}$\n($M_r$: $\\mathrm{Na_{2}CO_{3}}$ = 106)",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the mean volume of acid that the student should use, leaving out the rough trial.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the amount, in mol, of hydrochloric acid in this volume.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Calculate the concentration of the sodium carbonate in mol/dm³.",
+    "marks": 2
+   },
+   {
+    "label": "d",
+    "prompt": "Calculate the concentration of the sodium carbonate in g/dm³.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) (23.45 + 23.55) ÷ 2 = 23.50 cm³.\n(b) 0.120 × 0.02350 = 0.00282 mol.\n(c) Amount of $\\mathrm{Na_{2}CO_{3}}$ = 0.00282 ÷ 2 = 0.00141 mol. Concentration = 0.00141 ÷ 0.0250 = 0.0564 mol/dm³.\n(d) 0.0564 × 106 = 5.98 g/dm³.",
+  "mark_scheme": "(a) 23.50 cm³ (1). (b) 0.00282 mol (1). (c) 0.00141 mol $\\mathrm{Na_{2}CO_{3}}$ (1); 0.0564 mol/dm³ (1). (d) 5.98 g/dm³ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.3.7",
+  "difficulty": "Standard",
+  "prompt": "An oxide of sulfur contains 3.2 g of sulfur combined with 4.8 g of oxygen. What is its empirical formula? ($A_r$: O = 16, S = 32)",
+  "options": [
+   "$\\mathrm{SO}$",
+   "$\\mathrm{SO_{2}}$",
+   "$\\mathrm{SO_{3}}$",
+   "$\\mathrm{S_{2}O_{3}}$"
+  ],
+  "answer": "C",
+  "explanation": "Convert masses to moles: 3.2 ÷ 32 = 0.10 mol of S and 4.8 ÷ 16 = 0.30 mol of O. The ratio is 1 : 3, so the formula is $\\mathrm{SO_{3}}$. Using the ratio of the masses, 2 : 3, gives $\\mathrm{S_{2}O_{3}}$ by mistake."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.3.7",
+  "difficulty": "Standard",
+  "prompt": "Lactic acid has the empirical formula $\\mathrm{CH_{2}O}$ and a relative molecular mass of 90. What is its molecular formula? ($A_r$: H = 1, C = 12, O = 16)",
+  "options": [
+   "$\\mathrm{CH_{2}O}$",
+   "$\\mathrm{C_{2}H_{4}O_{2}}$",
+   "$\\mathrm{C_{3}H_{6}O_{3}}$",
+   "$\\mathrm{C_{6}H_{12}O_{6}}$"
+  ],
+  "answer": "C",
+  "explanation": "The relative mass of $\\mathrm{CH_{2}O}$ is 12 + 2 + 16 = 30. Since 90 ÷ 30 = 3, every number in the empirical formula is multiplied by 3 to give $\\mathrm{C_{3}H_{6}O_{3}}$."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "CH-0620-3.3.7",
+  "difficulty": "ExamLevel",
+  "prompt": "A liquid used as a solvent contains 54.5% carbon, 9.1% hydrogen and 36.4% oxygen by mass. Its relative molecular mass is 88. Calculate its empirical formula and its molecular formula. ($A_r$: H = 1, C = 12, O = 16)",
+  "marks": 5,
+  "model_answer": "In 100 g: C is 54.5 ÷ 12 = 4.54 mol, H is 9.1 ÷ 1 = 9.1 mol and O is 36.4 ÷ 16 = 2.275 mol. Dividing by the smallest, 2.275, gives C : H : O = 2 : 4 : 1. The empirical formula is $\\mathrm{C_{2}H_{4}O}$, with a relative mass of 44. 88 ÷ 44 = 2, so the molecular formula is $\\mathrm{C_{4}H_{8}O_{2}}$.",
+  "mark_scheme": "divides each percentage by $A_r$: 4.54, 9.1, 2.275 (1); divides by the smallest (1); $\\mathrm{C_{2}H_{4}O}$ (1); 88 ÷ 44 = 2 (1); $\\mathrm{C_{4}H_{8}O_{2}}$ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.3.8",
+  "difficulty": "Standard",
+  "prompt": "What is the percentage by mass of nitrogen in ammonium nitrate, $\\mathrm{NH_{4}NO_{3}}$? ($A_r$: H = 1, N = 14, O = 16)",
+  "options": [
+   "17.5%",
+   "28.0%",
+   "35.0%",
+   "60.0%"
+  ],
+  "answer": "C",
+  "explanation": "The relative formula mass is 80, and the two nitrogen atoms contribute 28. So the percentage is 28 ÷ 80 × 100 = 35.0%. Counting only one nitrogen atom gives 17.5%."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.3.8",
+  "difficulty": "ExamLevel",
+  "prompt": "A student reduces 10.0 g of copper(II) oxide and obtains 6.0 g of copper.\n$\\mathrm{CuO} + \\mathrm{H_{2}} \\rightarrow \\mathrm{Cu} + \\mathrm{H_{2}O}$\nWhat is the percentage yield of copper? ($A_r$: O = 16, Cu = 64)",
+  "options": [
+   "48%",
+   "60%",
+   "75%",
+   "80%"
+  ],
+  "answer": "C",
+  "explanation": "10.0 g of CuO is 10.0 ÷ 80 = 0.125 mol, which could form 0.125 × 64 = 8.0 g of copper. The yield is 6.0 ÷ 8.0 × 100 = 75%. Dividing by the mass of the oxide instead of the possible mass of copper gives 60%."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "CH-0620-3.3.8",
+  "difficulty": "ExamLevel",
+  "prompt": "5.00 g of impure zinc reacts with excess dilute sulfuric acid and gives 1.68 dm³ of hydrogen, measured at r.t.p. The impurities do not react.\n$\\mathrm{Zn} + \\mathrm{H_{2}SO_{4}} \\rightarrow \\mathrm{ZnSO_{4}} + \\mathrm{H_{2}}$\nCalculate the percentage purity of the zinc. ($A_r$: Zn = 65; molar gas volume at r.t.p. = 24 dm³)",
+  "marks": 4,
+  "model_answer": "Amount of hydrogen = 1.68 ÷ 24 = 0.0700 mol. One mole of zinc gives one mole of hydrogen, so 0.0700 mol of zinc reacted. Mass of zinc = 0.0700 × 65 = 4.55 g. Percentage purity = 4.55 ÷ 5.00 × 100 = 91.0%.",
+  "mark_scheme": "0.0700 mol of hydrogen (1); 0.0700 mol of zinc (1); 4.55 g of zinc (1); 91.0% (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-4.1.8",
+  "difficulty": "Standard",
+  "prompt": "How is charge transferred through the wires of the external circuit during electrolysis?",
+  "options": [
+   "Electrons move from the anode towards the cathode",
+   "Electrons move from the cathode towards the anode",
+   "Positive ions move from the anode to the cathode",
+   "Negative ions move from the cathode to the anode"
+  ],
+  "answer": "A",
+  "explanation": "Electrons released at the anode travel through the wires and the power supply to the cathode. Ions carry charge too, but only through the electrolyte, never through the wires."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-4.1.8",
+  "difficulty": "Standard",
+  "prompt": "What happens to the iodide ions during the electrolysis of molten potassium iodide?",
+  "options": [
+   "They move to the anode and gain electrons",
+   "They move to the anode and lose electrons",
+   "They move to the cathode and gain electrons",
+   "They move to the cathode and lose electrons"
+  ],
+  "answer": "B",
+  "explanation": "Iodide ions are negative, so they are attracted to the positive anode. There each ion loses an electron, and iodine molecules form. Gaining electrons is what the potassium ions do at the cathode."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-4.1.8",
+  "difficulty": "ExamLevel",
+  "prompt": "Molten zinc chloride is electrolysed using graphite electrodes. Describe how charge is transferred in the electrolyte, at the surface of each electrode and in the external circuit.",
+  "marks": 5,
+  "model_answer": "In the molten electrolyte, $\\mathrm{Zn^{2+}}$ ions move to the cathode and $\\mathrm{Cl^{-}}$ ions move to the anode. At the cathode, zinc ions gain electrons to form zinc atoms. At the anode, chloride ions lose electrons to form chlorine molecules. In the external circuit, electrons flow through the wires from the anode to the cathode.",
+  "mark_scheme": "zinc ions / positive ions move to the cathode (1); chloride ions / negative ions move to the anode (1); zinc ions gain electrons at the cathode (1); chloride ions lose electrons at the anode (1); electrons flow from anode to cathode in the external circuit (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-4.1.1",
+  "difficulty": "Intro",
+  "prompt": "Which of these is an example of electrolysis?",
+  "options": [
+   "A current passes through a nichrome wire and makes it glow",
+   "A current passes through molten aluminium oxide and breaks it down",
+   "Heating copper(II) carbonate strongly breaks it down",
+   "Hydrogen and oxygen react together and produce a current"
+  ],
+  "answer": "B",
+  "explanation": "Electrolysis is the decomposition of a molten or aqueous ionic compound by an electric current. The wire is heated but not decomposed, and the carbonate is decomposed by heat, not by a current."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-4.1.1",
+  "difficulty": "Standard",
+  "prompt": "Molten tin and molten tin(II) chloride both conduct electricity. Why is passing a current through molten tin not electrolysis?",
+  "options": [
+   "Tin is an element, so it is not decomposed",
+   "Tin has no charged particles that can move",
+   "Tin conducts only when it is a solid",
+   "Tin forms a gas instead of a metal"
+  ],
+  "answer": "A",
+  "explanation": "Electrolysis breaks an ionic compound down into simpler substances. Tin contains only one element and conducts by the movement of electrons, so it is unchanged. Tin(II) chloride is decomposed into tin and chlorine."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-4.1.1",
+  "difficulty": "Standard",
+  "prompt": "A student connects a power supply to two graphite rods in solid nickel(II) bromide and nothing happens. When the solid is melted, a metal collects at one rod and a red-brown vapour appears at the other. Explain how these results show that electrolysis is taking place, and why the compound has to be molten.",
+  "marks": 3,
+  "model_answer": "Electrolysis is the decomposition of an ionic compound by an electric current. Here nickel(II) bromide has been broken down by the current into nickel and bromine. The compound has to be molten because the ions cannot move in the solid, so no current passes.",
+  "mark_scheme": "ionic compound is decomposed into nickel and bromine (1); by the passage of an electric current (1); in the solid the ions cannot move but when molten they can (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-4.1.2",
+  "difficulty": "Intro",
+  "prompt": "Two carbon rods dip into molten magnesium chloride. Rod X is connected to the negative terminal of the power supply. What are the correct names for rod X and the molten magnesium chloride?",
+  "options": [
+   "Rod X is the anode; the molten compound is the cathode",
+   "Rod X is the anode; the molten compound is the electrolyte",
+   "Rod X is the cathode; the molten compound is the electrolyte",
+   "Rod X is the electrolyte; the molten compound is the cathode"
+  ],
+  "answer": "C",
+  "explanation": "The electrode joined to the negative terminal is the cathode. The electrolyte is the molten or aqueous substance that is electrolysed."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-4.1.2",
+  "difficulty": "Intro",
+  "prompt": "Aqueous copper(II) chloride is electrolysed in a beaker using graphite rods and a battery. Which part is the electrolyte?",
+  "options": [
+   "The aqueous copper(II) chloride",
+   "The two graphite rods",
+   "The wires and the battery",
+   "The copper that is deposited"
+  ],
+  "answer": "A",
+  "explanation": "The electrolyte is the molten or aqueous substance that undergoes electrolysis. The rods are the electrodes, and copper is a product."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-4.1.2",
+  "difficulty": "Standard",
+  "prompt": "Two platinum wires, P and Q, are placed in aqueous potassium iodide and connected to a cell. P is joined to the positive terminal. A brown colour appears in the solution around P. Name the anode, the cathode and the electrolyte in this cell.",
+  "marks": 3,
+  "model_answer": "The anode is wire P, because it is the positive electrode. The cathode is wire Q, because it is the negative electrode. The electrolyte is the aqueous potassium iodide.",
+  "mark_scheme": "anode: P (1); cathode: Q (1); electrolyte: aqueous potassium iodide (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-4.1.9",
+  "difficulty": "Standard",
+  "prompt": "Aqueous copper(II) sulfate is electrolysed using copper electrodes. How do the masses of the electrodes change?",
+  "options": [
+   "The anode gains mass and the cathode loses mass",
+   "The anode loses mass and the cathode gains mass",
+   "Both the anode and the cathode gain mass",
+   "The anode does not change and the cathode gains mass"
+  ],
+  "answer": "B",
+  "explanation": "Copper atoms at the anode lose electrons and go into solution as ions, while copper ions gain electrons and are deposited on the cathode. The anode would stay the same only if it were inert, like platinum."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-4.1.9",
+  "difficulty": "ExamLevel",
+  "prompt": "The blue colour of aqueous copper(II) sulfate fades during electrolysis with graphite electrodes, but not with copper electrodes. Why does it stay blue with copper electrodes?",
+  "options": [
+   "No copper is deposited on the copper cathode",
+   "Sulfate ions are discharged at the copper anode",
+   "Copper ions from the anode replace those discharged",
+   "Oxygen from the anode turns the solution blue again"
+  ],
+  "answer": "C",
+  "explanation": "Copper is deposited at the cathode in both cells. With a copper anode, copper atoms form $\\mathrm{Cu^{2+}}$ ions at the same rate as these ions are removed, so the concentration does not change. Graphite supplies no copper ions, so the colour fades."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-4.1.9",
+  "difficulty": "ExamLevel",
+  "prompt": "A student electrolyses aqueous copper(II) sulfate for 30 minutes using graphite electrodes, then repeats the experiment with fresh solution and copper electrodes.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "For the graphite electrodes, name the product at each electrode and describe what is seen there.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "For the copper electrodes, describe what happens to the anode and state what is seen at the cathode.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) At the cathode copper forms, seen as a pink-brown solid coating the graphite. At the anode oxygen forms, seen as bubbles of colourless gas.\n(b) The copper anode dissolves and becomes thinner. A layer of pink-brown copper builds up on the cathode.",
+  "mark_scheme": "(a) cathode: copper (1); pink-brown / red-brown solid (1); anode: oxygen (1); bubbles of colourless gas (1). (b) anode dissolves / gets smaller (1); pink-brown solid deposited on the cathode (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-4.1.3",
+  "difficulty": "Standard",
+  "prompt": "Molten lead(II) bromide is electrolysed using graphite electrodes. What is seen at the anode?",
+  "options": [
+   "Drops of a silvery liquid",
+   "A red-brown vapour",
+   "A pale yellow-green gas",
+   "Bubbles of a colourless gas"
+  ],
+  "answer": "B",
+  "explanation": "Bromide ions are negative and move to the anode, where bromine forms as a red-brown vapour. The silvery liquid is molten lead, which forms at the cathode."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-4.1.3",
+  "difficulty": "Standard",
+  "prompt": "Dilute sulfuric acid is electrolysed using platinum electrodes. What is formed at each electrode?",
+  "options": [
+   "Hydrogen at the anode and oxygen at the cathode",
+   "Oxygen at the anode and hydrogen at the cathode",
+   "Sulfur dioxide at the anode and hydrogen at the cathode",
+   "Oxygen at the anode and sulfur at the cathode"
+  ],
+  "answer": "B",
+  "explanation": "Hydrogen ions are positive, so hydrogen forms at the negative cathode, and oxygen forms at the anode. The sulfate ions are not discharged, so no product contains sulfur."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-4.1.3",
+  "difficulty": "Standard",
+  "prompt": "Concentrated aqueous sodium chloride is electrolysed using graphite electrodes. Identify the product at each electrode, and describe one difference between the appearance of the two gases. Explain why no sodium metal is seen.",
+  "marks": 4,
+  "model_answer": "Chlorine forms at the anode and hydrogen forms at the cathode. Chlorine is a pale yellow-green gas, but hydrogen is colourless. Sodium is more reactive than hydrogen, so hydrogen is formed at the cathode and the sodium ions stay in solution.",
+  "mark_scheme": "anode: chlorine (1); cathode: hydrogen (1); chlorine is pale yellow-green and hydrogen is colourless (1); sodium is more reactive than hydrogen, so sodium ions stay in solution (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-4.1.4",
+  "difficulty": "Intro",
+  "prompt": "Several compounds are electrolysed. Which of these products would form at the cathode?",
+  "options": [
+   "Bromine",
+   "Oxygen",
+   "Zinc",
+   "Chlorine"
+  ],
+  "answer": "C",
+  "explanation": "Metals and hydrogen form at the cathode. Bromine, oxygen and chlorine are non-metals other than hydrogen, so they form at the anode."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-4.1.4",
+  "difficulty": "Standard",
+  "prompt": "Which statement about the products of electrolysis is correct?",
+  "options": [
+   "All non-metals form at the anode",
+   "Hydrogen forms at the cathode, like the metals",
+   "All gases form at the anode, and solids at the cathode",
+   "Metals form at the anode, like oxygen"
+  ],
+  "answer": "B",
+  "explanation": "Hydrogen is the exception among the non-metals: its ions are positive, so it forms at the cathode where metals form. The physical state of a product does not decide where it forms."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-4.1.4",
+  "difficulty": "Intro",
+  "prompt": "The products of some electrolysis experiments are nickel, iodine, hydrogen and oxygen. State which of these form at the anode and which form at the cathode, and give the general rule for each electrode.",
+  "marks": 4,
+  "model_answer": "Iodine and oxygen form at the anode. Nickel and hydrogen form at the cathode. The rule is that metals or hydrogen form at the cathode, and non-metals other than hydrogen form at the anode.",
+  "mark_scheme": "anode: iodine and oxygen (1); cathode: nickel and hydrogen (1); metals or hydrogen form at the cathode (1); non-metals other than hydrogen form at the anode (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-4.1.10",
+  "difficulty": "Standard",
+  "prompt": "Very dilute aqueous potassium chloride is electrolysed using inert electrodes. What are the main products?",
+  "options": [
+   "Potassium at the cathode and chlorine at the anode",
+   "Hydrogen at the cathode and chlorine at the anode",
+   "Hydrogen at the cathode and oxygen at the anode",
+   "Potassium at the cathode and oxygen at the anode"
+  ],
+  "answer": "C",
+  "explanation": "Potassium is more reactive than hydrogen, so hydrogen forms at the cathode. In a dilute halide solution, oxygen forms at the anode. Chlorine would be the main product only if the solution were concentrated."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-4.1.10",
+  "difficulty": "ExamLevel",
+  "prompt": "Which solution gives a metal at the cathode and a halogen at the anode when it is electrolysed using inert electrodes?",
+  "options": [
+   "Concentrated aqueous sodium bromide",
+   "Concentrated aqueous copper(II) chloride",
+   "Very dilute aqueous copper(II) chloride",
+   "Very dilute aqueous sodium bromide"
+  ],
+  "answer": "B",
+  "explanation": "Copper is less reactive than hydrogen, so copper is deposited from its solutions. A halogen forms at the anode when the halide solution is concentrated. Sodium compounds give hydrogen at the cathode, and very dilute solutions give oxygen at the anode."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-4.1.10",
+  "difficulty": "ExamLevel",
+  "prompt": "Two solutions of potassium bromide are electrolysed using graphite electrodes. One is concentrated and the other is very dilute. Predict the product at each electrode for each solution, and explain the product at the cathode.",
+  "marks": 4,
+  "model_answer": "In both solutions hydrogen forms at the cathode, because potassium is more reactive than hydrogen. In the concentrated solution bromine forms at the anode. In the very dilute solution oxygen forms at the anode.",
+  "mark_scheme": "hydrogen at the cathode in both (1); because potassium is more reactive than hydrogen (1); concentrated: bromine at the anode (1); very dilute: oxygen at the anode (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-4.1.5",
+  "difficulty": "Intro",
+  "prompt": "What are the products when molten lithium chloride is electrolysed using inert electrodes?",
+  "options": [
+   "Lithium at the cathode and chlorine at the anode",
+   "Chlorine at the cathode and lithium at the anode",
+   "Hydrogen at the cathode and chlorine at the anode",
+   "Lithium at the cathode and oxygen at the anode"
+  ],
+  "answer": "A",
+  "explanation": "A molten binary compound splits into its two elements, with the metal at the cathode and the non-metal at the anode. Hydrogen and oxygen can form only when water is present."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-4.1.5",
+  "difficulty": "Standard",
+  "prompt": "Electrolysis of a molten compound gives a silvery metal at the cathode and a red-brown vapour at the anode. Which compound could it be?",
+  "options": [
+   "Calcium oxide",
+   "Calcium iodide",
+   "Calcium bromide",
+   "Calcium chloride"
+  ],
+  "answer": "C",
+  "explanation": "The red-brown vapour is bromine, so the compound contains bromide ions. Chlorine is pale yellow-green, iodine vapour is purple and oxygen is colourless."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-4.1.5",
+  "difficulty": "Standard",
+  "prompt": "A student predicts that electrolysis of molten sodium iodide will give hydrogen at the cathode. Explain why this prediction is wrong and state the correct product at each electrode.",
+  "marks": 3,
+  "model_answer": "Molten sodium iodide contains only sodium ions and iodide ions. There is no water, so there are no hydrogen ions to form hydrogen. Sodium forms at the cathode and iodine forms at the anode.",
+  "mark_scheme": "no water / no hydrogen ions present in the molten compound (1); sodium at the cathode (1); iodine at the anode (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-4.1.11",
+  "difficulty": "Standard",
+  "prompt": "Which half-equation shows the reaction at the anode in the electrolysis of concentrated hydrochloric acid?",
+  "options": [
+   "$\\mathrm{2Cl^{-}} \\rightarrow \\mathrm{Cl_{2}} + \\mathrm{2e^{-}}$",
+   "$\\mathrm{2Cl^{-}} + \\mathrm{2e^{-}} \\rightarrow \\mathrm{Cl_{2}}$",
+   "$\\mathrm{2H^{+}} + \\mathrm{2e^{-}} \\rightarrow \\mathrm{H_{2}}$",
+   "$\\mathrm{Cl_{2}} + \\mathrm{2e^{-}} \\rightarrow \\mathrm{2Cl^{-}}$"
+  ],
+  "answer": "A",
+  "explanation": "Chloride ions lose electrons at the anode, so the electrons appear on the right. This is oxidation. The equation for hydrogen ions shows reduction, which happens at the cathode."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-4.1.11",
+  "difficulty": "ExamLevel",
+  "prompt": "Oxygen forms at the anode when dilute sodium hydroxide is electrolysed. Which half-equation is balanced?",
+  "options": [
+   "$\\mathrm{4OH^{-}} \\rightarrow \\mathrm{O_{2}} + \\mathrm{2H_{2}O} + \\mathrm{2e^{-}}$",
+   "$\\mathrm{4OH^{-}} \\rightarrow \\mathrm{O_{2}} + \\mathrm{2H_{2}O} + \\mathrm{4e^{-}}$",
+   "$\\mathrm{2OH^{-}} \\rightarrow \\mathrm{O_{2}} + \\mathrm{H_{2}O} + \\mathrm{2e^{-}}$",
+   "$\\mathrm{4OH^{-}} + \\mathrm{4e^{-}} \\rightarrow \\mathrm{O_{2}} + \\mathrm{2H_{2}O}$"
+  ],
+  "answer": "B",
+  "explanation": "There are four oxygen and four hydrogen atoms on each side, and a total charge of 4− on each side. With only two electrons the atoms balance but the charge does not. Electrons on the left would show reduction, which does not happen at the anode."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-4.1.11",
+  "difficulty": "ExamLevel",
+  "prompt": "Molten aluminium oxide contains $\\mathrm{Al^{3+}}$ and $\\mathrm{O^{2-}}$ ions. Write the ionic half-equation for the reaction at the cathode and for the reaction at the anode. State which reaction is oxidation and give a reason.",
+  "marks": 4,
+  "model_answer": "Cathode: $\\mathrm{Al^{3+}} + \\mathrm{3e^{-}} \\rightarrow \\mathrm{Al}$\nAnode: $\\mathrm{2O^{2-}} \\rightarrow \\mathrm{O_{2}} + \\mathrm{4e^{-}}$\nThe reaction at the anode is oxidation, because the oxide ions lose electrons.",
+  "mark_scheme": "$\\mathrm{Al^{3+}} + \\mathrm{3e^{-}} \\rightarrow \\mathrm{Al}$ (1); correct species in the anode equation, $\\mathrm{O^{2-}}$ to $\\mathrm{O_{2}}$ with electrons on the right (1); anode equation balanced, $\\mathrm{2O^{2-}} \\rightarrow \\mathrm{O_{2}} + \\mathrm{4e^{-}}$ (1); anode reaction is oxidation because electrons are lost (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-4.1.6",
+  "difficulty": "Intro",
+  "prompt": "Steel taps are often electroplated with chromium. What are the two main reasons?",
+  "options": [
+   "To improve appearance and to resist corrosion",
+   "To reduce the mass and to resist corrosion",
+   "To improve appearance and to lower the melting point",
+   "To make the steel stronger and to reduce its mass"
+  ],
+  "answer": "A",
+  "explanation": "A thin layer of chromium is shiny and protects the steel underneath from corroding. The layer is far too thin to have much effect on mass or strength."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-4.1.6",
+  "difficulty": "Standard",
+  "prompt": "Steel food cans are coated with a very thin layer of tin by electroplating. What is the main purpose of the tin?",
+  "options": [
+   "It makes the steel easier to cut open",
+   "It keeps the food at a steady temperature",
+   "It improves resistance of the can to corrosion",
+   "It makes the steel can much lighter"
+  ],
+  "answer": "C",
+  "explanation": "The tin covers the steel and keeps it from contact with air, water and the food, so the can does not corrode. Improving resistance to corrosion is one of the two purposes of electroplating."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-4.1.6",
+  "difficulty": "Intro",
+  "prompt": "A jeweller electroplates a brass bracelet with a thin layer of gold. State two ways in which this improves the bracelet.",
+  "marks": 2,
+  "model_answer": "The gold layer improves the appearance of the bracelet, because it looks like solid gold. It also improves its resistance to corrosion, so the brass underneath does not tarnish.",
+  "mark_scheme": "improves its appearance (1); improves its resistance to corrosion / prevents tarnishing (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-4.1.7",
+  "difficulty": "Standard",
+  "prompt": "A brass trophy is to be electroplated with silver. Which arrangement should be used?",
+  "options": [
+   "Trophy as anode, silver as cathode, aqueous silver nitrate",
+   "Trophy as cathode, silver as anode, aqueous silver nitrate",
+   "Trophy as cathode, silver as anode, aqueous copper(II) nitrate",
+   "Trophy as cathode, brass as anode, aqueous silver nitrate"
+  ],
+  "answer": "B",
+  "explanation": "Silver ions are positive and are attracted to the cathode, so the trophy must be the cathode. A silver anode and an electrolyte containing silver ions keep up the supply of silver."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-4.1.7",
+  "difficulty": "Standard",
+  "prompt": "A student tries to nickel-plate a steel key. The key is joined to the positive terminal, a nickel rod is joined to the negative terminal, and both dip into aqueous nickel(II) sulfate. No nickel forms on the key. What change is needed?",
+  "options": [
+   "Use a steel rod in place of the nickel rod",
+   "Swap the connections to the two terminals",
+   "Use distilled water in place of the solution",
+   "Move the key and the rod further apart"
+  ],
+  "answer": "B",
+  "explanation": "Nickel ions are positive, so they move to the negative electrode. The key must be the cathode, joined to the negative terminal, for nickel to be deposited on it."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-4.1.7",
+  "difficulty": "Standard",
+  "prompt": "Describe how a clean steel medal can be electroplated with copper. Include the anode, the cathode, the electrolyte and what happens at the medal.",
+  "marks": 4,
+  "model_answer": "Connect the steel medal to the negative terminal of a power supply so that it is the cathode. Connect a piece of pure copper to the positive terminal as the anode. Dip both into an electrolyte of aqueous copper(II) sulfate and switch on the current. Copper ions move to the medal, gain electrons and form a layer of copper on its surface.",
+  "mark_scheme": "medal is the cathode / joined to the negative terminal (1); copper is the anode (1); electrolyte is aqueous copper(II) sulfate / a solution containing copper ions (1); copper is deposited on the medal (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-4.2.1",
+  "difficulty": "Intro",
+  "prompt": "Astronauts have been able to drink the chemical product of the hydrogen–oxygen fuel cells on their spacecraft. Why is this possible?",
+  "options": [
+   "The only chemical product is water",
+   "The only chemical product is oxygen",
+   "The products are water and carbon dioxide",
+   "The products are water and hydrogen peroxide"
+  ],
+  "answer": "A",
+  "explanation": "Hydrogen and oxygen combine in the fuel cell to form water and nothing else. There is no carbon in the reactants, so carbon dioxide cannot form."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-4.2.1",
+  "difficulty": "Standard",
+  "prompt": "Which statement describes what happens in a hydrogen–oxygen fuel cell?",
+  "options": [
+   "Electricity is used to split water into two gases",
+   "Hydrogen and oxygen react and electricity is produced",
+   "Hydrogen is burned to boil water and turn a generator",
+   "Hydrogen and oxygen are stored and do not react"
+  ],
+  "answer": "B",
+  "explanation": "The fuel cell takes in hydrogen and oxygen and produces electricity directly, with water as the product. Using electricity to split water is electrolysis, which is the opposite change."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-4.2.1",
+  "difficulty": "Intro",
+  "prompt": "A fork-lift truck in a food warehouse is powered by a hydrogen–oxygen fuel cell. Name the two substances supplied to the cell, state what the cell produces to run the motor, and name the only chemical product.",
+  "marks": 3,
+  "model_answer": "The cell is supplied with hydrogen and oxygen. It produces electricity, which runs the motor. The only chemical product is water.",
+  "mark_scheme": "hydrogen and oxygen (1); electricity (1); water (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-4.2.2",
+  "difficulty": "Standard",
+  "prompt": "Which of these is a disadvantage of a hydrogen fuel cell car compared with a petrol car?",
+  "options": [
+   "It gives out more carbon dioxide when driven",
+   "It gives out more carbon monoxide when driven",
+   "Its fuel is harder to store, because it is a gas",
+   "Its fuel can come only from crude oil"
+  ],
+  "answer": "C",
+  "explanation": "Hydrogen is a gas at room temperature, so it has to be stored under high pressure or at very low temperature. Petrol is a liquid and is easier to store. A fuel cell gives out only water, so the exhaust gases are an advantage."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-4.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "An advertisement says: \"Our hydrogen fuel cell bus causes no carbon dioxide emissions at all.\" The hydrogen is made from methane. Which comment on this claim is correct?",
+  "options": [
+   "It is true, because the only product of the fuel cell is water",
+   "It is false, because the fuel cell itself gives out carbon dioxide",
+   "It is false, because making the hydrogen can release carbon dioxide",
+   "It is true, because methane does not contain any carbon"
+  ],
+  "answer": "C",
+  "explanation": "The bus itself gives out only water, but making hydrogen from methane, $\\mathrm{CH_{4}}$, releases carbon dioxide unless it is captured. The whole supply of the fuel has to be considered, not just the exhaust."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-4.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A city council is deciding whether to replace its petrol-engined delivery vans with vans powered by hydrogen–oxygen fuel cells. Describe two advantages and two disadvantages of making this change.",
+  "marks": 4,
+  "model_answer": "Fuel cell vans give out only water, so they do not add carbon dioxide or pollutants such as carbon monoxide to the city air. Fuel cells are also more efficient than petrol engines, so more of the energy in the fuel is used. However, hydrogen is a flammable gas that has to be stored at high pressure, which needs strong, heavy tanks. There are also few places to refuel with hydrogen, whereas petrol stations are common.",
+  "mark_scheme": "any two advantages: no carbon dioxide / only water produced in use (1), no carbon monoxide or oxides of nitrogen from the exhaust, more efficient than a petrol engine, quieter, hydrogen can be made from renewable sources (1); any two disadvantages: hydrogen is difficult to store as a gas or needs high pressure (1), few filling stations, fuel cells are expensive, making hydrogen may use fossil fuels (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-5.1.4",
+  "difficulty": "Intro",
+  "prompt": "The enthalpy change, $\\Delta H$, of a reaction is −57 kJ/mol. What does the negative sign show?",
+  "options": [
+   "Thermal energy is transferred to the surroundings",
+   "Thermal energy is taken in from the surroundings",
+   "The reaction is slow and needs to be heated",
+   "The products have more energy than the reactants"
+  ],
+  "answer": "A",
+  "explanation": "A negative enthalpy change means that the reaction is exothermic, so thermal energy passes to the surroundings. The products then have less energy than the reactants."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-5.1.4",
+  "difficulty": "Standard",
+  "prompt": "The enthalpy changes of four reactions are given. Which reaction takes in the most thermal energy from the surroundings for each mole?",
+  "options": [
+   "$\\Delta H$ = −286 kJ/mol",
+   "$\\Delta H$ = −12 kJ/mol",
+   "$\\Delta H$ = +31 kJ/mol",
+   "$\\Delta H$ = +178 kJ/mol"
+  ],
+  "answer": "D",
+  "explanation": "A reaction that takes in thermal energy is endothermic and has a positive enthalpy change, and +178 is the larger positive value. The value −286 is the largest number, but its sign means that energy is given out."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-5.1.4",
+  "difficulty": "Standard",
+  "prompt": "When nitrogen reacts with oxygen to form nitrogen monoxide, $\\Delta H$ = +180 kJ/mol. State what is meant by the enthalpy change of a reaction. State whether this reaction is exothermic or endothermic, and explain how you know.",
+  "marks": 3,
+  "model_answer": "The enthalpy change is the transfer of thermal energy during a reaction. This reaction is endothermic. The sign of $\\Delta H$ is positive, which shows that thermal energy is taken in from the surroundings.",
+  "mark_scheme": "thermal energy transferred during a reaction (1); endothermic (1); $\\Delta H$ is positive (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-5.1.1",
+  "difficulty": "Intro",
+  "prompt": "Two solutions at 19 °C are mixed in a beaker. They react and the temperature rises to 43 °C. What type of reaction is this, and why?",
+  "options": [
+   "Exothermic, because thermal energy goes to the surroundings",
+   "Exothermic, because thermal energy is taken in",
+   "Endothermic, because thermal energy goes to the surroundings",
+   "Endothermic, because thermal energy is taken in"
+  ],
+  "answer": "A",
+  "explanation": "The temperature of the surroundings, including the water in the solutions, goes up. This shows that the reaction transferred thermal energy to them, so it is exothermic."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-5.1.1",
+  "difficulty": "Standard",
+  "prompt": "A self-heating coffee can has an outer chamber where calcium oxide reacts with water. Which statement explains why the coffee gets hot?",
+  "options": [
+   "The reaction takes in thermal energy from the coffee",
+   "The reaction transfers thermal energy to the coffee",
+   "The coffee transfers thermal energy to the reaction",
+   "The coffee takes part in the reaction with calcium oxide"
+  ],
+  "answer": "B",
+  "explanation": "The reaction is exothermic. The coffee is part of the surroundings, so thermal energy from the reaction passes to it and its temperature rises."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-5.1.1",
+  "difficulty": "Standard",
+  "prompt": "A hand warmer contains iron powder that reacts slowly with oxygen when the packet is opened. The packet warms from 20 °C to 48 °C. State the type of energy change in this reaction and explain why the packet and the hands holding it get warmer.",
+  "marks": 3,
+  "model_answer": "The reaction is exothermic. It transfers thermal energy to the surroundings. The packet and the hands are part of the surroundings, so their temperature increases.",
+  "mark_scheme": "exothermic (1); reaction transfers thermal energy to the surroundings (1); packet and hands are the surroundings, so their temperature rises (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-5.1.2",
+  "difficulty": "Intro",
+  "prompt": "An instant cold pack is squeezed to start an endothermic change and is then held against an injured ankle. In which direction is thermal energy transferred?",
+  "options": [
+   "From the pack to the ankle",
+   "From the ankle to the pack",
+   "From the pack to the air only",
+   "In neither direction"
+  ],
+  "answer": "B",
+  "explanation": "An endothermic change takes in thermal energy from its surroundings. The ankle is part of the surroundings, so it loses energy and cools. Cold is not a substance that passes from the pack to the ankle."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-5.1.2",
+  "difficulty": "Standard",
+  "prompt": "Equal volumes of solution are used for four reactions. The temperature before and after each one is given. Which reaction is endothermic?",
+  "options": [
+   "18 °C before and 31 °C after",
+   "20 °C before and 20.5 °C after",
+   "22 °C before and 15 °C after",
+   "25 °C before and 62 °C after"
+  ],
+  "answer": "C",
+  "explanation": "An endothermic reaction takes in thermal energy from its surroundings, so the temperature falls. Here it falls from 22 °C to 15 °C. All the other temperatures rise, so those reactions are exothermic."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-5.1.2",
+  "difficulty": "Standard",
+  "prompt": "Citric acid solution and sodium hydrogencarbonate are both at 20 °C. When they are mixed in a cup, they fizz and the temperature falls to 13 °C. A student says: \"The reaction has given out cold.\" Explain what has really happened.",
+  "marks": 3,
+  "model_answer": "The reaction is endothermic. It takes in thermal energy from the surroundings, which include the solution and the cup. Because the surroundings lose thermal energy, their temperature falls. No \"cold\" is given out.",
+  "mark_scheme": "endothermic (1); thermal energy is taken in from the surroundings (1); so the temperature of the solution / surroundings decreases (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-5.1.5",
+  "difficulty": "Standard",
+  "prompt": "A mixture of natural gas and air does not react at room temperature until a spark is supplied. Which statement explains this?",
+  "options": [
+   "The particles in the cold mixture never collide",
+   "Hardly any colliding particles have the activation energy",
+   "The reaction between the two gases is endothermic",
+   "The spark increases the number of gas particles"
+  ],
+  "answer": "B",
+  "explanation": "Activation energy is the minimum energy that colliding particles must have to react. In the cold mixture the particles collide all the time but with too little energy. The spark supplies enough energy to start the reaction, which is exothermic."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-5.1.5",
+  "difficulty": "Intro",
+  "prompt": "What is the activation energy of a reaction?",
+  "options": [
+   "The total energy given out by the reaction",
+   "The minimum energy colliding particles need to react",
+   "The average energy of all the particles present",
+   "The energy difference between reactants and products"
+  ],
+  "answer": "B",
+  "explanation": "Particles react only if they collide with at least the activation energy. The energy difference between reactants and products is the enthalpy change, which is a different quantity."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-5.1.5",
+  "difficulty": "Standard",
+  "prompt": "Define activation energy. Magnesium does not react with air when it lies on a bench, but it continues to burn by itself once one end has been heated in a flame. Use the idea of activation energy to explain both observations.",
+  "marks": 4,
+  "model_answer": "Activation energy, $E_a$, is the minimum energy that colliding particles must have to react. On the bench, too few of the particles have this energy when they collide. The flame gives particles at one end enough energy to react. The reaction is exothermic, so it then supplies the activation energy to the neighbouring particles and the burning continues.",
+  "mark_scheme": "minimum energy that colliding particles must have to react (1); at room temperature too few particles have the activation energy (1); flame supplies the activation energy (1); energy given out by the reaction supplies the activation energy for more particles (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-5.1.3",
+  "difficulty": "Standard",
+  "prompt": "On a reaction pathway diagram, the line for the products is lower than the line for the reactants. What does this show?",
+  "options": [
+   "Energy is taken in and the surroundings cool down",
+   "Energy is taken in and the surroundings warm up",
+   "Energy is given out and the surroundings cool down",
+   "Energy is given out and the surroundings warm up"
+  ],
+  "answer": "D",
+  "explanation": "The products have less energy than the reactants, so the difference has been transferred to the surroundings. The reaction is exothermic. A lower line for the products does not mean a lower temperature."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-5.1.3",
+  "difficulty": "Standard",
+  "prompt": "Four reaction pathway diagrams have these energy levels, in kJ. Which one shows an endothermic reaction?",
+  "options": [
+   "Reactants at 150, products at 40",
+   "Reactants at 90, products at 65",
+   "Reactants at 60, products at 135",
+   "Reactants at 210, products at 180"
+  ],
+  "answer": "C",
+  "explanation": "In an endothermic reaction the products have more energy than the reactants, because energy is taken in. Only the change from 60 to 135 is an increase."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-5.1.3",
+  "difficulty": "Standard",
+  "prompt": "On a reaction pathway diagram, the vertical axis shows energy and the horizontal axis shows progress of reaction. The reactants line is at 210 kJ and the products line is at 90 kJ.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State whether the reaction is exothermic or endothermic and give a reason from the energy levels.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the difference in energy between the reactants and the products, and state where this energy goes.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Describe how the position of the products line would differ for the opposite type of reaction.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The reaction is exothermic, because the products have less energy than the reactants.\n(b) 210 − 90 = 120 kJ. This energy is transferred to the surroundings.\n(c) For an endothermic reaction the products line would be above the reactants line.",
+  "mark_scheme": "(a) exothermic (1); products at a lower energy than reactants (1). (b) 120 kJ (1); transferred to the surroundings (1). (c) products line above the reactants line (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-5.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "On a reaction pathway diagram the reactants are at 40 kJ/mol, the top of the curve is at 130 kJ/mol and the products are at 75 kJ/mol. What are the values of $E_a$ and $\\Delta H$?",
+  "options": [
+   "$E_a$ = 55 kJ/mol and $\\Delta H$ = +35 kJ/mol",
+   "$E_a$ = 90 kJ/mol and $\\Delta H$ = +35 kJ/mol",
+   "$E_a$ = 90 kJ/mol and $\\Delta H$ = −35 kJ/mol",
+   "$E_a$ = 130 kJ/mol and $\\Delta H$ = +75 kJ/mol"
+  ],
+  "answer": "B",
+  "explanation": "Activation energy is measured from the reactants to the top of the curve: 130 − 40 = 90. The enthalpy change is products minus reactants: 75 − 40 = +35. Measuring from the products to the top gives 55."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-5.1.6",
+  "difficulty": "Standard",
+  "prompt": "Where should the arrow for activation energy, $E_a$, be drawn on a reaction pathway diagram for an exothermic reaction?",
+  "options": [
+   "From the reactants up to the top of the curve",
+   "From the products up to the top of the curve",
+   "From the reactants down to the products",
+   "From the horizontal axis up to the top of the curve"
+  ],
+  "answer": "A",
+  "explanation": "Activation energy is the energy the reactants must gain to react, so the arrow starts at the reactants line and ends at the peak. The arrow from the reactants to the products shows the enthalpy change."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-5.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A reaction has an activation energy of 120 kJ/mol and an enthalpy change of −80 kJ/mol. On paper, draw a labelled reaction pathway diagram for this reaction. Show the reactants, the products, $\\Delta H$ and $E_a$, with the values. Then write a description of your diagram.",
+  "marks": 5,
+  "model_answer": "The vertical axis is energy and the horizontal axis is progress of reaction. The reactants are a horizontal line on the left. A curve rises from this line to a peak and falls to a horizontal line for the products on the right, which is lower than the reactants. An arrow pointing up from the level of the reactants to the peak is labelled $E_a$ = 120 kJ/mol. An arrow pointing down from the level of the reactants to the level of the products is labelled $\\Delta H$ = −80 kJ/mol.",
+  "mark_scheme": "reactants and products lines labelled (1); products below reactants (1); curve rises to a peak between them (1); $E_a$ arrow up from reactants to peak, 120 kJ/mol (1); $\\Delta H$ arrow down from reactants to products, −80 kJ/mol (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-5.1.7",
+  "difficulty": "Intro",
+  "prompt": "Which description of bond breaking and bond making is correct?",
+  "options": [
+   "Breaking is endothermic; making is endothermic",
+   "Breaking is exothermic; making is endothermic",
+   "Breaking is endothermic; making is exothermic",
+   "Breaking is exothermic; making is exothermic"
+  ],
+  "answer": "C",
+  "explanation": "Atoms in a bond attract each other, so energy must be taken in to pull them apart. Energy is released when a new bond forms. The common mistake is to think that breaking bonds releases energy."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-5.1.7",
+  "difficulty": "ExamLevel",
+  "prompt": "The combustion of ethanol is exothermic. Which statement about the bonds explains this?",
+  "options": [
+   "More bonds are broken than are made in the reaction",
+   "More energy is taken in to break bonds than is released in making them",
+   "More energy is released in making bonds than is taken in to break them",
+   "Energy is released when the bonds in ethanol and oxygen break"
+  ],
+  "answer": "C",
+  "explanation": "Bond breaking always takes in energy and bond making always releases it. The reaction is exothermic because the energy released is greater. Counting the bonds is not enough, because different bonds have different energies."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-5.1.7",
+  "difficulty": "ExamLevel",
+  "prompt": "The decomposition of hydrogen iodide into hydrogen and iodine is endothermic:\n$\\mathrm{2HI} \\rightarrow \\mathrm{H_{2}} + \\mathrm{I_{2}}$\nExplain why, in terms of bond breaking and bond making.",
+  "marks": 4,
+  "model_answer": "The H–I bonds in the hydrogen iodide molecules must be broken, and this takes in energy. New H–H and I–I bonds are made, and this releases energy. More energy is taken in to break the H–I bonds than is released when the new bonds form, so overall the reaction is endothermic.",
+  "mark_scheme": "H–I bonds are broken, which takes in energy (1); H–H and I–I bonds are made (1); bond making releases energy (1); more energy is taken in than is released (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-5.1.8",
+  "difficulty": "Standard",
+  "prompt": "Use the bond energies to calculate the enthalpy change for $\\mathrm{H_{2}} + \\mathrm{Br_{2}} \\rightarrow \\mathrm{2HBr}$.\nBond energies in kJ/mol: H–H 436, Br–Br 193, H–Br 366.",
+  "options": [
+   "−263 kJ/mol",
+   "−103 kJ/mol",
+   "+103 kJ/mol",
+   "+263 kJ/mol"
+  ],
+  "answer": "B",
+  "explanation": "Energy taken in = 436 + 193 = 629. Energy released = 2 × 366 = 732. $\\Delta H$ = 629 − 732 = −103 kJ/mol. Counting only one H–Br bond gives +263, and subtracting the wrong way round gives +103."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-5.1.8",
+  "difficulty": "ExamLevel",
+  "prompt": "For the reaction $\\mathrm{N_{2}} + \\mathrm{3H_{2}} \\rightarrow \\mathrm{2NH_{3}}$, $\\Delta H$ = −93 kJ/mol. The bond energies are N≡N 945 kJ/mol and H–H 436 kJ/mol. What is the bond energy of N–H?",
+  "options": [
+   "360 kJ/mol",
+   "391 kJ/mol",
+   "782 kJ/mol",
+   "1173 kJ/mol"
+  ],
+  "answer": "B",
+  "explanation": "Energy taken in = 945 + (3 × 436) = 2253. Since 2253 − (energy released) = −93, the energy released is 2346. This comes from making six N–H bonds, so each is 2346 ÷ 6 = 391 kJ/mol. A mistake with the sign gives 360."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "CH-0620-5.1.8",
+  "difficulty": "ExamLevel",
+  "prompt": "Ethene reacts with chlorine:\n$\\mathrm{C_{2}H_{4}} + \\mathrm{Cl_{2}} \\rightarrow \\mathrm{C_{2}H_{4}Cl_{2}}$\nIn the product, the two carbon atoms are joined by a single bond and each carbon atom is bonded to one chlorine atom. Calculate the enthalpy change of the reaction.\nBond energies in kJ/mol: C=C 614, C–C 347, C–H 413, Cl–Cl 242, C–Cl 339.",
+  "marks": 4,
+  "model_answer": "The four C–H bonds are unchanged, so they can be left out. Bonds broken: C=C and Cl–Cl, 614 + 242 = 856 kJ/mol. Bonds made: C–C and two C–Cl, 347 + (2 × 339) = 1025 kJ/mol. $\\Delta H$ = 856 − 1025 = −169 kJ/mol.",
+  "mark_scheme": "energy to break bonds = 856 (1); energy released in making bonds = 1025 (1); subtracts made from broken (1); −169 kJ/mol with the sign (1). Accept totals of 2508 and 2677 if the C–H bonds are included"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.1.1",
+  "difficulty": "Intro",
+  "prompt": "Which of these is a chemical change?",
+  "options": [
+   "Butter melting in a warm pan",
+   "Milk turning sour in a jug",
+   "Salt dissolving in hot soup",
+   "Dew forming on cool grass"
+  ],
+  "answer": "B",
+  "explanation": "When milk turns sour, new substances such as lactic acid are formed. Melting, dissolving and condensing are physical changes, because no new substance is made."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.1.1",
+  "difficulty": "Standard",
+  "prompt": "A white solid is heated and then cooled to room temperature. Which result is the best evidence that a chemical change took place?",
+  "options": [
+   "The solid turned into a liquid while it was hot",
+   "The solid broke into smaller pieces as it cooled",
+   "The solid left has a different melting point",
+   "The solid left has the same mass and colour"
+  ],
+  "answer": "C",
+  "explanation": "A different melting point shows that a new substance has been made, which is what defines a chemical change. Melting and breaking up change only the state or the size of the pieces."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-6.1.1",
+  "difficulty": "Standard",
+  "prompt": "A spoonful of sugar is stirred into water until it disappears. Another spoonful is heated strongly and turns into a black solid, giving off steam. Identify each change as physical or chemical and explain your answers. State how the sugar could be recovered from the water.",
+  "marks": 5,
+  "model_answer": "Dissolving sugar is a physical change, because no new substance is formed: the solution contains sugar and water. The sugar can be recovered by evaporating the water. Heating the sugar strongly is a chemical change, because new substances form: the black solid is carbon, and steam is given off.",
+  "mark_scheme": "dissolving: physical (1); no new substance formed (1); recover the sugar by evaporating the water / crystallisation (1); strong heating: chemical (1); new substances formed (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.2.5",
+  "difficulty": "Standard",
+  "prompt": "The concentration of a reacting solution is doubled at constant temperature. Why does the reaction become faster?",
+  "options": [
+   "The particles have more kinetic energy when they collide",
+   "The activation energy of the reaction becomes lower",
+   "There are more particles in each unit volume, so they collide more often",
+   "There are fewer particles in each unit volume, so they move more freely"
+  ],
+  "answer": "C",
+  "explanation": "Doubling the concentration puts more reacting particles into the same volume, so collisions are more frequent. The kinetic energy of the particles depends on temperature, which has not changed, and the activation energy is also the same."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.2.5",
+  "difficulty": "ExamLevel",
+  "prompt": "When a reaction mixture is warmed by 10 °C, the particles collide only slightly more often, but the rate roughly doubles. What is the main reason?",
+  "options": [
+   "A greater proportion of collisions have at least the activation energy",
+   "The activation energy falls to about half its original value",
+   "The number of particles per unit volume roughly doubles",
+   "The colliding particles become larger and so collide more easily"
+  ],
+  "answer": "A",
+  "explanation": "Warming gives the particles more kinetic energy, so many more of them have the activation energy when they collide. More frequent collisions account for only a small part of the change. The activation energy itself does not change with temperature."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-6.2.5",
+  "difficulty": "ExamLevel",
+  "prompt": "In a mixture of two gases, billions of collisions take place every second, but the reaction is very slow. Use collision theory to explain why most of the collisions do not lead to a reaction. Then explain how raising the pressure, at constant temperature, increases the rate.",
+  "marks": 4,
+  "model_answer": "Particles react only if they collide with at least the activation energy. Most of the particles in this mixture have less kinetic energy than this, so they bounce apart unchanged. Raising the pressure increases the number of particles per unit volume. The particles therefore collide more frequently, so there are more successful collisions each second.",
+  "mark_scheme": "particles must collide with at least the activation energy (1); most particles have too little kinetic energy (1); higher pressure gives more particles per unit volume (1); more frequent collisions, so more successful collisions per second (1)"
+ }
+]

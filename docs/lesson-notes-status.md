@@ -3,20 +3,20 @@
 Written by `pnpm notes:horizon` from the live timetable and progress; do not edit by hand. Whenever Ian asks about
 notes, or asks for more, run `OPENIGCSE_TARGET=production pnpm notes:horizon` first and answer from the fresh table.
 
-- **Checked:** Wed, 23 Dec 2026
-- **Every subject has notes until:** the lesson on Mon, 28 Dec 2026, the first one without notes
-- **Notes in the app:** 42, 1 still draft (approve at /parent/notes)
+- **Checked:** Thu, 24 Dec 2026
+- **Every subject has notes until:** the lesson on Wed, 3 Feb 2027, the first one without notes
+- **Notes in the app:** 85, 44 still draft (approve at /parent/notes)
 
 | Subject | Lessons done | Lessons ahead with notes | Notes run to | First lesson without notes |
 | --- | --- | --- | --- | --- |
-| 0455 Economics | 7 | 0 | none | EC-0455-1.4.1, Mon, 28 Dec 2026 |
-| 0460 Geography | 1 | 4 | GG-0460-1.1.5, Fri, 15 Jan 2027 | GG-0460-1.2.1, Fri, 22 Jan 2027 |
-| 0478 Computer Science | 1 | 4 | CS-0478-1.1.5, Mon, 18 Jan 2027 | CS-0478-1.1.6, Mon, 25 Jan 2027 |
-| 0500 English - First Language | 0 | 4 | EN-0500-1.1.4, Thu, 14 Jan 2027 | EN-0500-1.1.5, Thu, 21 Jan 2027 |
-| 0580 Mathematics | 1 | 6 | MA-0580-C1.6.1, Tue, 12 Jan 2027 | MA-0580-C1.7.1, Fri, 15 Jan 2027 |
-| 0610 Biology | 1 | 6 | BI-0610-1.2.6, Wed, 13 Jan 2027 | BI-0610-1.2.7, Tue, 19 Jan 2027 |
-| 0620 Chemistry | 2 | 6 | CH-0620-1.2.2, Tue, 12 Jan 2027 | CH-0620-2.1.1, Mon, 18 Jan 2027 |
-| 0625 Physics | 1 | 5 | PH-0625-1.1.6, Thu, 7 Jan 2027 | PH-0625-1.1.7, Wed, 13 Jan 2027 |
+| 0455 Economics | 7 | 7 | EC-0455-2.2.2, Mon, 8 Feb 2027 | EC-0455-2.2.3, Mon, 15 Feb 2027 |
+| 0460 Geography | 1 | 8 | GG-0460-1.3.3, Fri, 12 Feb 2027 | GG-0460-1.3.4, Fri, 19 Feb 2027 |
+| 0478 Computer Science | 1 | 8 | CS-0478-1.2.3, Mon, 15 Feb 2027 | CS-0478-1.3.1, Mon, 22 Feb 2027 |
+| 0500 English - First Language | 0 | 8 | EN-0500-2.1.2, Thu, 11 Feb 2027 | EN-0500-2.1.3, Thu, 18 Feb 2027 |
+| 0580 Mathematics | 1 | 12 | MA-0580-C1.9.1, Tue, 2 Feb 2027 | MA-0580-C1.9.2, Fri, 5 Feb 2027 |
+| 0610 Biology | 1 | 13 | BI-0610-1.3.3, Tue, 9 Feb 2027 | BI-0610-1.3.7, Wed, 10 Feb 2027 |
+| 0620 Chemistry | 2 | 12 | CH-0620-2.2.5, Tue, 2 Feb 2027 | CH-0620-2.2.6, Mon, 8 Feb 2027 |
+| 0625 Physics | 1 | 11 | PH-0625-1.2.4, Thu, 28 Jan 2027 | PH-0625-1.2.5, Wed, 3 Feb 2027 |
 
 Dates assume one new lesson in each timetabled period. Doing lessons early brings them forward, missing them pushes them
 back. Keep every subject at least two weeks ahead.

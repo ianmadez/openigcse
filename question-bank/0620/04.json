@@ -1,0 +1,1570 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.1.9",
+  "difficulty": "Standard",
+  "prompt": "Ammonia reacts with water.\nNH₃ + H₂O ⇌ NH₄⁺ + OH⁻\nWhat is the role of water in the forward reaction?",
+  "options": [
+   "An acid, because it accepts a proton",
+   "An acid, because it donates a proton",
+   "A base, because it donates a proton",
+   "A base, because it accepts a proton"
+  ],
+  "answer": "B",
+  "explanation": "H₂O becomes OH⁻, so it has given a proton, H⁺, to ammonia. A proton donor is an acid. Ammonia accepts the proton, so ammonia is the base."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.1.9",
+  "difficulty": "ExamLevel",
+  "prompt": "The hydrogencarbonate ion, HCO₃⁻, can behave as an acid or as a base. In which reaction does it behave as an acid?",
+  "options": [
+   "HCO₃⁻ + H⁺ → CO₂ + H₂O",
+   "HCO₃⁻ + OH⁻ → CO₃²⁻ + H₂O",
+   "HCO₃⁻ + CH₃COOH → CH₃COO⁻ + CO₂ + H₂O",
+   "HCO₃⁻ + HSO₄⁻ → SO₄²⁻ + CO₂ + H₂O"
+  ],
+  "answer": "B",
+  "explanation": "To behave as an acid it must donate a proton. HCO₃⁻ becomes CO₃²⁻ by giving H⁺ to the hydroxide ion. In the other reactions it accepts a proton and then breaks down to carbon dioxide and water."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-7.1.9",
+  "difficulty": "Standard",
+  "prompt": "White smoke forms when hydrogen chloride gas meets ammonia gas. No water is present.\nHCl(g) + NH₃(g) → NH₄Cl(s)\nThe solid contains NH₄⁺ and Cl⁻ ions. Explain, in terms of protons, why this is a reaction between an acid and a base.",
+  "marks": 4,
+  "model_answer": "Each hydrogen chloride molecule gives a proton, H⁺, to an ammonia molecule. HCl is a proton donor, so it is the acid. The ammonia molecule accepts the proton and becomes NH₄⁺. NH₃ is a proton acceptor, so it is the base.",
+  "mark_scheme": "HCl donates a proton or H⁺ (1); so HCl is the acid (1); NH₃ accepts a proton, forming NH₄⁺ (1); so NH₃ is the base (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.1.10",
+  "difficulty": "Standard",
+  "prompt": "A bottle is labelled '2.0 mol/dm³ methanoic acid, a weak acid'. What does the word weak tell you about this solution?",
+  "options": [
+   "The solution cannot completely neutralise an alkali.",
+   "Only a small amount of acid is dissolved in each dm³.",
+   "Only some of the acid molecules have dissociated into ions.",
+   "The solution contains no hydrogen ions until it reacts."
+  ],
+  "answer": "C",
+  "explanation": "Weak describes partial dissociation in aqueous solution. The amount of acid dissolved in each dm³ is its concentration, which is a different idea: a weak acid can be concentrated."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.1.10",
+  "difficulty": "Standard",
+  "prompt": "Two acids are dissolved in separate beakers of water. Out of every 1000 molecules of HX added, 1000 have formed ions. Out of every 1000 molecules of HY added, 13 have formed ions. Which description is correct?",
+  "options": [
+   "HX is a weak acid and HY is a strong acid.",
+   "HX is a concentrated acid and HY is a dilute acid.",
+   "HX is a strong acid and HY is a weak acid.",
+   "HX is a strong acid and HY is not an acid."
+  ],
+  "answer": "C",
+  "explanation": "HX is completely dissociated, so it is strong. HY is partially dissociated, so it is weak, but it still forms H⁺ ions and is an acid. The data say nothing about how much of each acid was dissolved."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-7.1.10",
+  "difficulty": "ExamLevel",
+  "prompt": "Hydrobromic acid is a strong acid and propanoic acid is a weak acid. Equal lengths of magnesium ribbon are added to equal volumes of the two acids. Both acids are 0.50 mol/dm³ and at 25 °C.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Define the terms strong acid and weak acid.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Predict which acid gives bubbles more quickly, and explain why.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) A strong acid is completely dissociated in aqueous solution. A weak acid is partially dissociated in aqueous solution.\n(b) Hydrobromic acid bubbles more quickly. It is completely dissociated, so it has a higher concentration of H⁺ ions than propanoic acid. The H⁺ ions collide with the magnesium more frequently.",
+  "mark_scheme": "(a) strong acid is completely dissociated in aqueous solution (1); weak acid is partially dissociated in aqueous solution (1)\n(b) hydrobromic acid (1); higher concentration of H⁺ ions (1); more frequent collisions between H⁺ ions and magnesium (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.1.11",
+  "difficulty": "Standard",
+  "prompt": "0.20 mol of hydrogen chloride is dissolved in water to make hydrochloric acid. What is the total amount of ions formed from the hydrogen chloride?",
+  "options": [
+   "0.10 mol",
+   "0.20 mol",
+   "0.40 mol",
+   "0.80 mol"
+  ],
+  "answer": "C",
+  "explanation": "Hydrochloric acid is a strong acid, so every HCl dissociates: HCl(aq) → H⁺(aq) + Cl⁻(aq). This gives 0.20 mol of H⁺ and 0.20 mol of Cl⁻, a total of 0.40 mol."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.1.11",
+  "difficulty": "Intro",
+  "prompt": "The dissociation of hydrochloric acid is written with the arrow → and not with ⇌. What does this show?",
+  "options": [
+   "The acid is very concentrated.",
+   "The acid reacts with the water slowly.",
+   "The acid is completely dissociated.",
+   "The acid is partially dissociated."
+  ],
+  "answer": "C",
+  "explanation": "The single arrow shows that dissociation goes to completion, which is what makes hydrochloric acid a strong acid. The symbol ⇌ is used for weak acids. The arrow does not give the concentration."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-7.1.11",
+  "difficulty": "Standard",
+  "prompt": "A learner sketches the particles in dilute hydrochloric acid. As well as water, the sketch has many HCl molecules, a few H⁺ ions and a few Cl⁻ ions. Explain the mistake in the sketch, and write an equation, with state symbols, to support your answer.",
+  "marks": 4,
+  "model_answer": "Hydrochloric acid is a strong acid, so it is completely dissociated in water. There should be no HCl molecules, only H⁺ ions and Cl⁻ ions. The equation is HCl(aq) → H⁺(aq) + Cl⁻(aq).",
+  "mark_scheme": "there should be no HCl molecules in the solution (1); hydrochloric acid is a strong acid or is completely dissociated (1); HCl → H⁺ + Cl⁻ with a single arrow (1); state symbols all (aq) (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.1.12",
+  "difficulty": "Standard",
+  "prompt": "Which particles, apart from water, are present in aqueous ethanoic acid?",
+  "options": [
+   "Only CH₃COOH molecules, with no H⁺ or CH₃COO⁻ ions",
+   "Mostly CH₃COOH molecules, with a few H⁺ and CH₃COO⁻ ions",
+   "Only H⁺ and CH₃COO⁻ ions, with no CH₃COOH molecules",
+   "Mostly H⁺ and CH₃COO⁻ ions, with a few CH₃COOH molecules"
+  ],
+  "answer": "B",
+  "explanation": "Ethanoic acid is a weak acid, so only a small proportion of its molecules dissociate. It still forms some H⁺ ions, which is why the solution is acidic."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.1.12",
+  "difficulty": "Standard",
+  "prompt": "Hydrochloric acid and ethanoic acid of the same concentration are tested with the same electrodes and power supply. The current is much smaller in the ethanoic acid. Why?",
+  "options": [
+   "Its solution contains free electrons instead of ions.",
+   "It has a higher concentration of ions.",
+   "Its molecules carry the charge more slowly.",
+   "It has a lower concentration of ions."
+  ],
+  "answer": "D",
+  "explanation": "Ethanoic acid is only partially dissociated, so there are fewer ions in each cm³ to carry the charge. Molecules are neutral and do not carry charge at all."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-7.1.12",
+  "difficulty": "Standard",
+  "prompt": "White vinegar is an aqueous solution of ethanoic acid, CH₃COOH.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write the symbol equation, with state symbols, for the dissociation of ethanoic acid in water.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain how the equation shows that ethanoic acid is a weak acid.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Identify the ion that turns blue litmus paper red.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) CH₃COOH(aq) ⇌ H⁺(aq) + CH₃COO⁻(aq)\n(b) The symbol ⇌ shows that the acid is only partially dissociated, so molecules and ions are present together.\n(c) H⁺",
+  "mark_scheme": "(a) correct formulas of the acid and both ions with (aq) (1); reversible symbol ⇌ (1)\n(b) the ⇌ symbol shows partial dissociation (1)\n(c) H⁺ or hydrogen ion (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.1.7",
+  "difficulty": "Standard",
+  "prompt": "Four drinks are tested with universal indicator paper. The colours are orange for juice, green for water, blue for a stomach remedy and yellow for black coffee. Which order runs from the highest hydrogen ion concentration to the lowest?",
+  "options": [
+   "Coffee, juice, water, stomach remedy",
+   "Stomach remedy, water, coffee, juice",
+   "Juice, coffee, stomach remedy, water",
+   "Juice, coffee, water, stomach remedy"
+  ],
+  "answer": "D",
+  "explanation": "Orange is the most acidic, followed by yellow, then green for neutral, then blue for alkaline. The more acidic a solution is, the higher its hydrogen ion concentration and the lower its pH."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.1.7",
+  "difficulty": "ExamLevel",
+  "prompt": "A sink is cleaned with a drain cleaner. The liquid in the sink turns universal indicator paper purple. After rinsing, the liquid turns the paper blue-green, pH 8. How has the liquid changed?",
+  "options": [
+   "It is now neutral and its hydrogen ion concentration is lower.",
+   "It is less alkaline and its hydrogen ion concentration is higher.",
+   "It is less alkaline and its hydrogen ion concentration is lower.",
+   "It is now acidic and its hydrogen ion concentration is higher."
+  ],
+  "answer": "B",
+  "explanation": "Purple shows a high pH, so the pH has fallen towards 7. A lower pH means a higher hydrogen ion concentration. At pH 8 the liquid is still slightly alkaline."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-7.1.7",
+  "difficulty": "Standard",
+  "prompt": "A laboratory receives three colourless hair products. Describe how to use universal indicator paper to find which product is the most acidic and whether any of them is neutral.",
+  "marks": 4,
+  "model_answer": "Use a clean glass rod to put a drop of each product on a separate piece of universal indicator paper. Compare the colour of each piece with the colour chart to find the pH. The product with the lowest pH is the most acidic, with the highest hydrogen ion concentration. A neutral product turns the paper green, pH 7.",
+  "mark_scheme": "put a sample of each product on a separate piece of universal indicator paper (1); compare the colour with a chart to find the pH (1); the lowest pH, or the colour nearest red, is the most acidic (1); neutral is green or pH 7 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.1.8",
+  "difficulty": "Intro",
+  "prompt": "Aqueous lithium hydroxide is neutralised by dilute nitric acid. Which ionic equation represents the neutralisation?",
+  "options": [
+   "H⁺ + OH⁻ → H₂O",
+   "Li⁺ + NO₃⁻ → LiNO₃",
+   "Li⁺ + OH⁻ → LiOH",
+   "2H⁺ + O²⁻ → H₂O"
+  ],
+  "answer": "A",
+  "explanation": "In every neutralisation of an alkali by an acid, H⁺ ions react with OH⁻ ions to form water. The lithium ions and nitrate ions stay dissolved and unchanged."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.1.8",
+  "difficulty": "Standard",
+  "prompt": "25 cm³ of 0.10 mol/dm³ hydrochloric acid is mixed with 20 cm³ of 0.10 mol/dm³ sodium hydroxide. What is the final solution like?",
+  "options": [
+   "Acidic, because some H⁺ ions are left over",
+   "Neutral, because the concentrations are equal",
+   "Neutral, because a salt and water are formed",
+   "Alkaline, because some OH⁻ ions are left over"
+  ],
+  "answer": "A",
+  "explanation": "H⁺ and OH⁻ react in a 1 to 1 ratio. There is 0.0025 mol of H⁺ and only 0.0020 mol of OH⁻, so H⁺ ions remain. Equal concentrations give equal amounts only when the volumes are also equal."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-7.1.8",
+  "difficulty": "ExamLevel",
+  "prompt": "Dilute hydrobromic acid is added slowly to aqueous potassium hydroxide. The pH falls from 13 to 7 and then to 2. Explain these changes in terms of the ions present and the reaction between them.",
+  "marks": 4,
+  "model_answer": "At the start the solution contains a high concentration of OH⁻ ions, so the pH is high. The H⁺ ions from the acid react with OH⁻ ions to form water: H⁺ + OH⁻ → H₂O. At pH 7 all the OH⁻ ions have been neutralised. When more acid is added there are no OH⁻ ions left to react, so H⁺ ions are in excess and the solution becomes acidic.",
+  "mark_scheme": "OH⁻ ions make the solution alkaline at the start (1); H⁺ reacts with OH⁻ to form water, or H⁺ + OH⁻ → H₂O (1); at pH 7 all the OH⁻ has just reacted (1); below pH 7 there is an excess of H⁺ ions (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.2.1",
+  "difficulty": "Standard",
+  "prompt": "Which oxide reacts with aqueous sodium hydroxide but does not react with dilute hydrochloric acid?",
+  "options": [
+   "CuO",
+   "SO₂",
+   "CaO",
+   "MgO"
+  ],
+  "answer": "B",
+  "explanation": "Sulfur is a non-metal and SO₂ is an acidic oxide, so it reacts with alkalis. The other three are oxides of metals. They are basic, so they react with the acid instead."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.2.1",
+  "difficulty": "Standard",
+  "prompt": "Element J is a shiny solid that conducts electricity. Its oxide neutralises dilute nitric acid. Element L is a yellow solid that does not conduct. Its oxide dissolves in water to give a solution of pH 3. Which conclusion is correct?",
+  "options": [
+   "J is a non-metal with an acidic oxide and L is a metal with a basic oxide.",
+   "J is a non-metal with a basic oxide and L is a metal with an acidic oxide.",
+   "J is a metal with an acidic oxide and L is a non-metal with a basic oxide.",
+   "J is a metal with a basic oxide and L is a non-metal with an acidic oxide."
+  ],
+  "answer": "D",
+  "explanation": "Conducting electricity points to a metal, and an oxide that neutralises an acid is basic. A pH of 3 shows an acidic solution, so L has an acidic oxide, which is typical of a non-metal."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-7.2.1",
+  "difficulty": "Standard",
+  "prompt": "Waste gases from a coal-burning power station contain sulfur dioxide. They are passed through powdered calcium oxide before they reach the chimney. Classify both oxides, and explain why this treatment removes the sulfur dioxide.",
+  "marks": 4,
+  "model_answer": "Calcium oxide is a basic oxide because calcium is a metal. Sulfur dioxide is an acidic oxide because sulfur is a non-metal. An acidic oxide and a basic oxide neutralise each other, so they react to form a solid salt, which stays behind.",
+  "mark_scheme": "calcium oxide is basic (1); sulfur dioxide is acidic (1); they react together or neutralise each other (1); forming a solid salt, calcium sulfite (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.2.2",
+  "difficulty": "Intro",
+  "prompt": "An oxide reacts with dilute nitric acid to give a salt and water. It also reacts with aqueous potassium hydroxide to give a salt and water. What type of oxide is it?",
+  "options": [
+   "Acidic",
+   "Amphoteric",
+   "Basic",
+   "Neutral"
+  ],
+  "answer": "B",
+  "explanation": "An amphoteric oxide reacts with both acids and bases to produce a salt and water. A basic oxide would react only with the acid, and an acidic oxide only with the potassium hydroxide."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.2.2",
+  "difficulty": "Standard",
+  "prompt": "Beryllium oxide is amphoteric. What is formed when it reacts with aqueous sodium hydroxide?",
+  "options": [
+   "A salt and oxygen",
+   "A salt and hydrogen",
+   "An acid and water",
+   "A salt and water"
+  ],
+  "answer": "D",
+  "explanation": "An amphoteric oxide behaves as an acid towards a base, so the products are a salt and water. Hydrogen would be formed if the metal beryllium, not its oxide, reacted with the alkali."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-7.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Tin(IV) oxide is a white solid that is insoluble in water. A learner adds it to hot acid, sees it react, and concludes that it is a basic oxide. Explain why this conclusion may be wrong. Describe the further test that is needed and how its result should be interpreted.",
+  "marks": 4,
+  "model_answer": "Amphoteric oxides react with acids as well, so the result does not show which type it is. The learner should add a fresh sample to hot, concentrated aqueous sodium hydroxide. If the oxide reacts and dissolves, it is amphoteric. If there is no reaction, it is a basic oxide.",
+  "mark_scheme": "amphoteric oxides also react with acids (1); add a fresh sample to a strong alkali such as aqueous sodium hydroxide (1); if it reacts or dissolves it is amphoteric (1); if it does not react it is basic (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A powder is a mixture of zinc oxide and magnesium oxide. Which liquid could be stirred with the powder so that only the zinc oxide reacts and the magnesium oxide can be filtered off?",
+  "options": [
+   "Dilute hydrochloric acid",
+   "Aqueous sodium hydroxide",
+   "Distilled water",
+   "Dilute nitric acid"
+  ],
+  "answer": "B",
+  "explanation": "Zinc oxide is amphoteric, so it reacts with the alkali and dissolves. Magnesium oxide is basic, so it does not. An acid would dissolve both oxides, and water would dissolve neither to any useful extent."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.2.3",
+  "difficulty": "Intro",
+  "prompt": "Which oxide reacts with both dilute hydrochloric acid and aqueous potassium hydroxide?",
+  "options": [
+   "CaO",
+   "Al₂O₃",
+   "CuO",
+   "CO₂"
+  ],
+  "answer": "B",
+  "explanation": "Aluminium oxide is amphoteric. Calcium oxide and copper(II) oxide are basic, so they react only with the acid, and carbon dioxide is acidic, so it reacts only with the alkali."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-7.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Aluminium pans are protected by a thin layer of aluminium oxide.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "The instructions say that the pans must not be cleaned with an oven cleaner that contains sodium hydroxide or with a strongly acidic limescale remover. Explain why both cleaners would damage the oxide layer.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Zinc oxide behaves in a similar way. Write a balanced symbol equation for the reaction between zinc oxide and hydrochloric acid.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Aluminium oxide is amphoteric, so it reacts with acids and with bases. Both cleaners would dissolve the layer.\n(b) ZnO + 2HCl → ZnCl₂ + H₂O",
+  "mark_scheme": "(a) aluminium oxide is amphoteric (1); so it reacts with both the acid and the alkali (1)\n(b) ZnCl₂ and H₂O as products (1); balanced equation (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.3.4",
+  "difficulty": "Standard",
+  "prompt": "Which two substances should be mixed to prepare lead(II) sulfate by precipitation?",
+  "options": [
+   "Aqueous lead(II) nitrate and aqueous sodium sulfate",
+   "Solid lead(II) chloride and solid potassium sulfate",
+   "Aqueous lead(II) nitrate and solid barium sulfate",
+   "Solid lead(II) carbonate and aqueous sodium sulfate"
+  ],
+  "answer": "A",
+  "explanation": "Precipitation needs two solutions, one containing Pb²⁺ ions and one containing SO₄²⁻ ions. Barium sulfate and lead(II) carbonate are insoluble, so they cannot supply the ions in solution."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.3.4",
+  "difficulty": "Standard",
+  "prompt": "Silver bromide is made by mixing aqueous silver nitrate with aqueous sodium bromide and filtering. Why is the solid in the filter paper washed with distilled water?",
+  "options": [
+   "To dissolve the silver bromide so that it can crystallise",
+   "To make the last of the silver bromide precipitate",
+   "To remove unreacted solid silver nitrate from the solid",
+   "To remove sodium nitrate solution from the solid"
+  ],
+  "answer": "D",
+  "explanation": "The damp solid is still coated with solution containing soluble sodium nitrate and any excess reactant. Water washes these away, and the insoluble silver bromide stays in the filter paper."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-7.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Lead(II) iodide is an insoluble yellow salt. Describe how to prepare a pure, dry sample of lead(II) iodide, starting from two solutions that you should name. Include an ionic equation for the precipitation.",
+  "marks": 6,
+  "model_answer": "Mix aqueous lead(II) nitrate with aqueous potassium iodide. Stir until no more yellow precipitate forms. Filter the mixture and keep the solid. Wash the solid in the filter paper with distilled water. Leave it to dry in a warm oven. The ionic equation is Pb²⁺(aq) + 2I⁻(aq) → PbI₂(s).",
+  "mark_scheme": "suitable solutions named, for example lead(II) nitrate and potassium iodide (1); mix them so that a precipitate forms (1); filter to collect the solid (1); wash with distilled water (1); dry in a warm oven or between filter papers (1); Pb²⁺ + 2I⁻ → PbI₂ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.3.1",
+  "difficulty": "Standard",
+  "prompt": "Sodium sulfate is prepared from aqueous sodium hydroxide and dilute sulfuric acid by titration. Why is adding an excess of the base, followed by filtering, not a suitable method?",
+  "options": [
+   "Excess sodium hydroxide is insoluble, so it blocks the filter paper.",
+   "Excess sodium hydroxide is soluble, so it cannot be filtered off.",
+   "Sodium hydroxide does not react completely with sulfuric acid.",
+   "Sodium sulfate is insoluble, so it would be lost in the filter paper."
+  ],
+  "answer": "B",
+  "explanation": "Filtering removes only insoluble solids. Any excess sodium hydroxide would stay in the solution and make the salt impure, so titration is used to find the exact volumes that react."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.3.1",
+  "difficulty": "Standard",
+  "prompt": "Magnesium sulfate crystals are made from dilute sulfuric acid and magnesium carbonate. Which order of steps is correct?",
+  "options": [
+   "Add excess carbonate, filter, evaporate some water, cool, filter off the crystals",
+   "Add excess carbonate, filter, cool, evaporate all the water, filter off the crystals",
+   "Add excess acid, filter, evaporate some water, cool, filter off the crystals",
+   "Add excess carbonate, evaporate some water, filter, cool, filter off the crystals"
+  ],
+  "answer": "A",
+  "explanation": "The carbonate is in excess so that all the acid is used up, and the leftover solid is filtered off straight away. Some water is then evaporated, and crystals form as the hot solution cools. Excess acid could not be removed by filtering."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-7.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Nickel(II) sulfate is a soluble green salt. Nickel(II) oxide is an insoluble base. Describe how to make pure, dry crystals of hydrated nickel(II) sulfate from nickel(II) oxide and a suitable dilute acid.",
+  "marks": 6,
+  "model_answer": "Warm some dilute sulfuric acid in a beaker. Add nickel(II) oxide a little at a time, stirring, until some solid is left over and no more reacts. Filter to remove the excess oxide. Heat the filtrate to evaporate some of the water until crystals start to form on a glass rod dipped in the solution. Leave the solution to cool so that crystals form. Filter off the crystals, rinse them with a little cold distilled water and dry them between filter papers.",
+  "mark_scheme": "use dilute sulfuric acid, warmed (1); add nickel(II) oxide until it is in excess (1); filter off the excess oxide (1); heat the filtrate to the point of crystallisation or until saturated (1); leave to cool so that crystals form (1); filter off the crystals and dry them, for example between filter papers (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.3.2",
+  "difficulty": "Standard",
+  "prompt": "Which salt or hydroxide dissolves well in water?",
+  "options": [
+   "Ammonium carbonate",
+   "Copper(II) hydroxide",
+   "Barium sulfate",
+   "Silver chloride"
+  ],
+  "answer": "A",
+  "explanation": "All ammonium salts are soluble, and ammonium carbonate is one of the exceptions to the rule that carbonates are insoluble. Most hydroxides are insoluble, and barium sulfate and silver chloride are the exceptions among sulfates and chlorides."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Four pairs of aqueous solutions are mixed. Which pair does not form a precipitate?",
+  "options": [
+   "Calcium nitrate and sodium carbonate",
+   "Barium nitrate and ammonium sulfate",
+   "Lead(II) nitrate and sodium chloride",
+   "Zinc sulfate and ammonium chloride"
+  ],
+  "answer": "D",
+  "explanation": "The possible new salts from the first pair are zinc chloride and ammonium sulfate, and both are soluble. The other pairs give lead(II) chloride, calcium carbonate and barium sulfate, which are all insoluble."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-7.3.2",
+  "difficulty": "Standard",
+  "prompt": "A paint factory keeps four white solids: lead(II) nitrate, lead(II) sulfate, potassium carbonate and zinc carbonate. Rain gets into the store. Predict which of the solids will dissolve and which will not. Give the solubility rule you used for each one.",
+  "marks": 4,
+  "model_answer": "Lead(II) nitrate dissolves because all nitrates are soluble. Lead(II) sulfate does not dissolve because it is an exception to the rule that sulfates are soluble. Potassium carbonate dissolves because all potassium salts are soluble. Zinc carbonate does not dissolve because carbonates are insoluble unless they are sodium, potassium or ammonium carbonate.",
+  "mark_scheme": "lead(II) nitrate dissolves, all nitrates are soluble (1); lead(II) sulfate does not dissolve, it is an exception among sulfates (1); potassium carbonate dissolves, potassium salts are soluble (1); zinc carbonate does not dissolve, most carbonates are insoluble (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.3.3",
+  "difficulty": "Intro",
+  "prompt": "Which formula represents a hydrated substance?",
+  "options": [
+   "MgSO₄·7H₂O",
+   "MgSO₄(s)",
+   "MgSO₄(aq)",
+   "Mg(OH)₂"
+  ],
+  "answer": "A",
+  "explanation": "A hydrated substance is chemically combined with water, shown by ·7H₂O. MgSO₄(aq) is only dissolved in water, and Mg(OH)₂ contains hydroxide ions, not water."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.3.3",
+  "difficulty": "Standard",
+  "prompt": "Colourless crystals of washing soda, Na₂CO₃·10H₂O, are heated until the mass stops falling. A white powder, Na₂CO₃, remains. How should the powder be described?",
+  "options": [
+   "Hydrated, because it once contained water",
+   "Anhydrous, because it contains no water",
+   "Anhydrous, because it has been dissolved in water",
+   "Hydrated, because it contains no water"
+  ],
+  "answer": "B",
+  "explanation": "Anhydrous means containing no water. Heating has driven off all the water that was chemically combined in the crystals, and the constant mass shows that none is left."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-7.3.3",
+  "difficulty": "Standard",
+  "prompt": "A learner scoops some damp sodium chloride from a dish and says, 'This salt is wet, so it is hydrated sodium chloride.' Explain why the learner is wrong. Use the meanings of hydrated and anhydrous in your answer.",
+  "marks": 3,
+  "model_answer": "A hydrated substance is chemically combined with water. In damp salt the water is only mixed with the crystals or on their surface, so the salt is not hydrated. The sodium chloride itself is anhydrous because its crystals contain no water.",
+  "mark_scheme": "a hydrated substance is chemically combined with water (1); the water in damp salt is only mixed with it or on the surface (1); anhydrous means containing no water, which describes the sodium chloride crystals (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "What percentage of the mass of CuSO₄·5H₂O is water of crystallisation? (Mᵣ: CuSO₄ = 160, H₂O = 18)",
+  "options": [
+   "10%",
+   "36%",
+   "56%",
+   "64%"
+  ],
+  "answer": "B",
+  "explanation": "The water has a mass of 5 × 18 = 90 and the whole formula has a mass of 160 + 90 = 250. So the percentage is 90 ÷ 250 × 100 = 36%. The value 56% comes from dividing by 160, and 64% is the percentage of copper(II) sulfate."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.3.5",
+  "difficulty": "Standard",
+  "prompt": "What does the formula CoCl₂·6H₂O show about cobalt(II) chloride crystals?",
+  "options": [
+   "They contain six water molecules for every CoCl₂ unit.",
+   "They contain six water molecules for every cobalt(II) chloride crystal.",
+   "They have been dissolved in six times their mass of water.",
+   "They react with six moles of water when they are heated."
+  ],
+  "answer": "A",
+  "explanation": "The six water molecules are the water of crystallisation. They are part of the crystal in a fixed ratio to the CoCl₂. The number is a ratio of particles, not of masses."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-7.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Hydrated barium chloride has the formula BaCl₂·xH₂O. A 2.44 g sample is heated until its mass is constant. The anhydrous barium chloride that is left has a mass of 2.08 g. (Mᵣ: BaCl₂ = 208, H₂O = 18)",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Define the term water of crystallisation.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the value of x.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) The water molecules present in hydrated crystals.\n(b) Mass of water = 2.44 − 2.08 = 0.36 g. Moles of water = 0.36 ÷ 18 = 0.020. Moles of BaCl₂ = 2.08 ÷ 208 = 0.010. Ratio = 0.020 ÷ 0.010 = 2, so x = 2.",
+  "mark_scheme": "(a) water molecules present in hydrated crystals (1)\n(b) mass of water 0.36 g (1); moles of water 0.020 (1); moles of BaCl₂ 0.010 (1); x = 2 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-8.1.1",
+  "difficulty": "Standard",
+  "prompt": "Argon has a relative atomic mass of 40 and potassium has a relative atomic mass of 39. Why does argon come before potassium in the Periodic Table?",
+  "options": [
+   "Argon has a lower melting point than potassium.",
+   "Argon has fewer neutrons than potassium.",
+   "Argon has a higher density than potassium.",
+   "Argon has fewer protons than potassium."
+  ],
+  "answer": "D",
+  "explanation": "Elements are arranged in order of increasing proton number, not relative atomic mass. Argon has 18 protons and potassium has 19."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-8.1.1",
+  "difficulty": "Standard",
+  "prompt": "An atom has the electronic configuration 2,8,5. Where is the element in the Periodic Table?",
+  "options": [
+   "Period 3, Group III",
+   "Period 5, Group III",
+   "Period 3, Group V",
+   "Period 2, Group V"
+  ],
+  "answer": "C",
+  "explanation": "Three occupied shells mean Period 3, and five outer shell electrons mean Group V. Its proton number is 15."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-8.1.1",
+  "difficulty": "Standard",
+  "prompt": "The elements with proton numbers 32 to 36 are next to each other in Period 4. The element with proton number 36 is a noble gas in Group VIII.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State the rule that decides the order of these five elements.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Deduce the group number of the element with proton number 33.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "The element with proton number 37 is not in Period 4. State its group and its period, and explain why a new period starts there.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) They are arranged in order of increasing proton number.\n(b) It is three places before Group VIII, so it is in Group V.\n(c) It is in Group I and Period 5. The element before it is a noble gas with a full outer shell, so the next electron goes into a new shell.",
+  "mark_scheme": "(a) increasing proton number or atomic number (1)\n(b) Group V (1)\n(c) Group I (1); Period 5 (1); its outer electron starts a new shell (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-8.1.2",
+  "difficulty": "Intro",
+  "prompt": "Which of these Period 2 elements has the most metallic character?",
+  "options": [
+   "Lithium",
+   "Boron",
+   "Nitrogen",
+   "Fluorine"
+  ],
+  "answer": "A",
+  "explanation": "Metallic character decreases from left to right across a period. Lithium, in Group I, is furthest to the left, and fluorine is the most non-metallic of the four."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-8.1.2",
+  "difficulty": "Standard",
+  "prompt": "Three elements are in the same period. As solids, element Q is a very poor conductor of electricity, element R is a good conductor and element T conducts slightly. What is their order from left to right across the period?",
+  "options": [
+   "R, T, Q",
+   "T, R, Q",
+   "R, Q, T",
+   "Q, T, R"
+  ],
+  "answer": "A",
+  "explanation": "Elements change from metallic to non-metallic across a period. The good conductor is the metal on the left, the slight conductor is in between, and the poor conductor is the non-metal on the right."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-8.1.2",
+  "difficulty": "Standard",
+  "prompt": "Rubidium and iodine are both in Period 5. Rubidium is in Group I and iodine is in Group VII. Describe how the character of the elements changes across the period, and use this to compare two properties of rubidium and iodine.",
+  "marks": 3,
+  "model_answer": "The elements change from metals on the left to non-metals on the right. Rubidium is a metal, so it is a good conductor of electricity, but iodine is a non-metal and a poor conductor. Rubidium can be bent and shaped, while solid iodine is brittle.",
+  "mark_scheme": "elements change from metallic to non-metallic from left to right (1); rubidium conducts electricity and iodine does not, or a similar comparison (1); a second comparison, for example rubidium is malleable and iodine is brittle, or rubidium has a basic oxide and iodine an acidic oxide (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-8.1.3",
+  "difficulty": "Intro",
+  "prompt": "Sulfur is in Group VI. What is the formula of the ion that sulfur atoms form when they react with metals?",
+  "options": [
+   "S⁶⁺",
+   "S⁶⁻",
+   "S²⁺",
+   "S²⁻"
+  ],
+  "answer": "D",
+  "explanation": "A Group VI atom has six outer electrons and gains two more to fill its outer shell, so the ion has a charge of 2−. The group number itself is not the charge for non-metals."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-8.1.3",
+  "difficulty": "Standard",
+  "prompt": "Metal M forms the fluoride MF₂. Metal L forms the oxide L₂O₃. Both metals are in Groups I to III. Which groups are they in?",
+  "options": [
+   "M is in Group II and L is in Group III",
+   "M is in Group II and L is in Group II",
+   "M is in Group I and L is in Group II",
+   "M is in Group I and L is in Group III"
+  ],
+  "answer": "A",
+  "explanation": "Fluoride is F⁻, so M is M²⁺ and is in Group II. Three O²⁻ ions have a total charge of 6−, shared by two L³⁺ ions, so L is in Group III. The charge on these metal ions equals the group number."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-8.1.3",
+  "difficulty": "Standard",
+  "prompt": "Strontium is in Group II and nitrogen is in Group V. Explain how the group number of each element can be used to work out the charge on its ion. Give the formula of each ion.",
+  "marks": 4,
+  "model_answer": "A strontium atom has two outer electrons and loses both of them, so its ion has a charge equal to its group number: Sr²⁺. A nitrogen atom has five outer electrons and gains three to complete its outer shell of eight, so the charge is 5 − 8 = −3: N³⁻.",
+  "mark_scheme": "strontium loses its two outer electrons, so the charge equals the group number (1); Sr²⁺ (1); nitrogen gains three electrons to complete its outer shell, 8 − 5 (1); N³⁻ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-8.1.4",
+  "difficulty": "Intro",
+  "prompt": "Which two electronic configurations belong to elements with similar chemical properties?",
+  "options": [
+   "2,6 and 2,8,6",
+   "2,6 and 2,7",
+   "2,8,2 and 2,8,3",
+   "2,2 and 2,6"
+  ],
+  "answer": "A",
+  "explanation": "Elements with the same number of outer shell electrons are in the same group and react in similar ways. Having the same number of shells only puts elements in the same period."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-8.1.4",
+  "difficulty": "Standard",
+  "prompt": "Lithium and potassium both react with water to form an alkaline solution and hydrogen. Why do they react in a similar way?",
+  "options": [
+   "Their atoms each have one outer shell electron.",
+   "Their atoms each have a full outer shell of electrons.",
+   "Their atoms each have the same number of protons.",
+   "Their atoms each have the same number of shells."
+  ],
+  "answer": "A",
+  "explanation": "Chemical properties depend on the outer shell electrons. Both atoms lose one outer electron to form a 1+ ion. Potassium has two more shells than lithium, and that affects how fast it reacts, not the type of reaction."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-8.1.4",
+  "difficulty": "Standard",
+  "prompt": "Magnesium and calcium both react with dilute hydrochloric acid to form chlorides with similar formulas, MgCl₂ and CaCl₂. Use the electronic configurations of the two atoms to explain this similarity.",
+  "marks": 4,
+  "model_answer": "Magnesium is 2,8,2 and calcium is 2,8,8,2. Both atoms have two electrons in the outer shell. Both lose these two electrons when they react and form ions with a 2+ charge, so each ion combines with two chloride ions.",
+  "mark_scheme": "magnesium is 2,8,2 and calcium is 2,8,8,2 (1); both have two outer shell electrons (1); both lose two electrons (1); both form 2+ ions, which combine with two Cl⁻ ions (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-8.1.6",
+  "difficulty": "Standard",
+  "prompt": "The carbonates of Group II metals decompose when heated. The approximate temperatures needed are 540 °C for magnesium, 900 °C for calcium and 1290 °C for strontium. Which conclusion fits the data?",
+  "options": [
+   "The carbonates all decompose at about the same temperature.",
+   "The carbonates become harder to decompose down the group.",
+   "The carbonates become easier to decompose down the group.",
+   "The carbonate of barium will decompose below 540 °C."
+  ],
+  "answer": "B",
+  "explanation": "The order down the group is magnesium, calcium, strontium, and the temperature needed rises each time. A higher decomposition temperature means a more stable carbonate, so barium carbonate should need an even higher temperature."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-8.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "The atomic radii of the first three Group VI elements are 0.066 nm for oxygen, 0.104 nm for sulfur and 0.117 nm for selenium. Which value is most likely for tellurium, the next element in the group?",
+  "options": [
+   "0.085 nm",
+   "0.110 nm",
+   "0.137 nm",
+   "0.300 nm"
+  ],
+  "answer": "C",
+  "explanation": "The radius increases down the group, so the value must be greater than 0.117 nm. The increases so far are 0.038 nm and 0.013 nm, so a jump to 0.300 nm would not fit the pattern."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-8.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "The approximate melting points of the Group IV elements, going down the group, are:\nCarbon (diamond): 3550 °C\nSilicon: 1410 °C\nGermanium: 940 °C\nTin: 230 °C\nLead: 330 °C\nDiamond does not conduct electricity, silicon and germanium are semiconductors, and tin and lead are good conductors.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the general trend in melting point and identify the element that does not fit it.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "State what the information about conductivity shows about the change in character down Group IV. Explain your answer.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The melting point generally decreases down the group. Lead does not fit, because its melting point is higher than that of tin.\n(b) The elements become more metallic down the group, because electrical conductivity increases from diamond, a non-conductor, to tin and lead, which are good conductors like other metals.",
+  "mark_scheme": "(a) melting point generally decreases down the group (1); lead does not fit because it melts at a higher temperature than tin (1)\n(b) elements become more metallic, or change from non-metal to metal (1); because electrical conductivity increases down the group (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-8.1.5",
+  "difficulty": "Standard",
+  "prompt": "Barium is below calcium in Group II. Calcium reacts steadily with cold water. What is the best prediction for barium?",
+  "options": [
+   "It reacts faster than calcium and forms Ba²⁺ ions.",
+   "It does not react with water and forms no ions.",
+   "It reacts slower than calcium and forms Ba²⁺ ions.",
+   "It reacts faster than calcium and forms Ba⁺ ions."
+  ],
+  "answer": "A",
+  "explanation": "Elements in the same group form ions with the same charge, so barium forms Ba²⁺. Metals become more reactive down a group, so barium reacts faster than calcium."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-8.1.5",
+  "difficulty": "Standard",
+  "prompt": "Gallium is in Group III and Period 4. Which formula is predicted for its chloride?",
+  "options": [
+   "GaCl",
+   "GaCl₃",
+   "GaCl₂",
+   "GaCl₄"
+  ],
+  "answer": "B",
+  "explanation": "A Group III atom loses three outer electrons to form a 3+ ion, which needs three Cl⁻ ions. The value 4 is the period number, which gives the number of shells and not the charge."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-8.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Selenium, Se, is in Group VI and Period 4 of the Periodic Table. Use this position to predict the number of occupied electron shells and outer shell electrons in a selenium atom, the charge on its ion and the formula of its compound with sodium.",
+  "marks": 4,
+  "model_answer": "Selenium is in Period 4, so its atoms have four occupied shells. It is in Group VI, so there are six electrons in the outer shell. Each atom gains two electrons, giving an ion with a 2− charge. Two Na⁺ ions balance one Se²⁻ ion, so the formula is Na₂Se.",
+  "mark_scheme": "four occupied shells because it is in Period 4 (1); six outer shell electrons because it is in Group VI (1); ion has a charge of 2− (1); Na₂Se (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-8.2.1",
+  "difficulty": "Intro",
+  "prompt": "How do melting point and reactivity change down Group I from lithium to potassium?",
+  "options": [
+   "Melting point decreases and reactivity increases",
+   "Melting point increases and reactivity increases",
+   "Melting point decreases and reactivity decreases",
+   "Melting point increases and reactivity decreases"
+  ],
+  "answer": "A",
+  "explanation": "Lithium melts at 181 °C and potassium at 64 °C, so melting point falls. Potassium reacts with water much more violently than lithium, so reactivity rises."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-8.2.1",
+  "difficulty": "Standard",
+  "prompt": "The densities of three alkali metals, in g/cm³, are 0.53 for lithium, 0.97 for sodium and 0.86 for potassium. How do these values compare with the general trend in density down Group I?",
+  "options": [
+   "The general trend is a decrease, but sodium does not fit it.",
+   "The general trend is an increase, but potassium does not fit it.",
+   "The general trend is an increase, but lithium does not fit it.",
+   "The general trend is a decrease, and all three metals fit it."
+  ],
+  "answer": "B",
+  "explanation": "Density generally increases down Group I. Sodium is denser than lithium, as expected, but potassium is slightly less dense than sodium, so it is the exception."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-8.2.1",
+  "difficulty": "Standard",
+  "prompt": "Equal-sized pieces of lithium, sodium and potassium are dropped into separate troughs of water. The metals are labelled P, Q and R.\nP: melts into a ball and moves quickly across the surface, with no flame\nQ: fizzes steadily and does not melt\nR: melts at once and burns with a lilac flame",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Identify metals P, Q and R.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "State the trend in reactivity down the group and give evidence for it from the observations.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Before the experiment, the metals are cut with a knife. State the physical property that makes this possible.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) P is sodium, Q is lithium and R is potassium.\n(b) Reactivity increases down the group. Lithium only fizzes steadily, sodium is fast enough to melt, and potassium reacts so quickly that the hydrogen catches fire.\n(c) They are soft.",
+  "mark_scheme": "(a) one metal identified correctly (1); all three correct, P sodium, Q lithium, R potassium (1)\n(b) reactivity increases down the group (1); evidence comparing the observations of at least two of the metals in group order (1)\n(c) the metals are soft (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-8.2.2",
+  "difficulty": "Standard",
+  "prompt": "The melting points of some Group I metals are 98 °C for sodium, 64 °C for potassium and 28 °C for caesium. Rubidium lies between potassium and caesium. Which value is the best prediction for its melting point?",
+  "options": [
+   "15 °C",
+   "39 °C",
+   "64 °C",
+   "81 °C"
+  ],
+  "answer": "B",
+  "explanation": "Melting point decreases down the group, so rubidium must melt between 28 °C and 64 °C. Only 39 °C lies between these values."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-8.2.2",
+  "difficulty": "Standard",
+  "prompt": "Caesium is below potassium in Group I. What should happen when a small piece of caesium is put into water?",
+  "options": [
+   "It fizzes gently, forming caesium hydroxide and hydrogen.",
+   "It explodes, forming caesium hydroxide and hydrogen.",
+   "It sinks without reacting, because it is a dense metal.",
+   "It explodes, forming caesium oxide and oxygen."
+  ],
+  "answer": "B",
+  "explanation": "Reactivity increases down the group, so caesium reacts even more violently than potassium. The products are of the same type as for the other alkali metals: a metal hydroxide and hydrogen."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-8.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Rubidium, Rb, is directly below potassium in Group I. Potassium has a melting point of 64 °C and reacts violently with water.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Predict how the hardness and the melting point of rubidium compare with those of potassium.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Write a balanced symbol equation for the reaction of rubidium with water.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Suggest why rubidium is stored in a sealed glass tube with no air inside.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Rubidium should be softer than potassium and have a lower melting point, below 64 °C.\n(b) 2Rb + 2H₂O → 2RbOH + H₂\n(c) It is very reactive and would react at once with oxygen or water vapour in the air.",
+  "mark_scheme": "(a) softer than potassium (1); melting point lower than 64 °C (1)\n(b) RbOH and H₂ as products (1); balanced (1)\n(c) it would react with oxygen or water vapour in the air (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-8.3.1",
+  "difficulty": "Intro",
+  "prompt": "How do density and reactivity change down Group VII from chlorine to iodine?",
+  "options": [
+   "Density increases and reactivity increases",
+   "Density decreases and reactivity increases",
+   "Density increases and reactivity decreases",
+   "Density decreases and reactivity decreases"
+  ],
+  "answer": "C",
+  "explanation": "The halogens change from a gas to a liquid to a solid, so density increases. Reactivity decreases down the group, which is the opposite of the trend in Group I."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-8.3.1",
+  "difficulty": "Standard",
+  "prompt": "Hot iron wool is placed in the vapour of three halogens. With X it glows dull red, with Y it hardly glows and with Z it glows very brightly. The halogens are chlorine, bromine and iodine. Which identification is correct?",
+  "options": [
+   "X is bromine, Y is iodine, Z is chlorine",
+   "X is chlorine, Y is iodine, Z is bromine",
+   "X is bromine, Y is chlorine, Z is iodine",
+   "X is iodine, Y is bromine, Z is chlorine"
+  ],
+  "answer": "A",
+  "explanation": "The brighter the glow, the more vigorous the reaction. Reactivity decreases down the group, so chlorine gives the brightest glow, then bromine, then iodine."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-8.3.1",
+  "difficulty": "Standard",
+  "prompt": "Hydrogen reacts with each of these halogens under different conditions.\nChlorine: explodes in sunlight at room temperature\nBromine: reacts when heated to about 300 °C\nIodine: reacts slowly and does not react completely, even when heated strongly",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State the trend in reactivity down Group VII and explain how the information supports it.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "The halogens are described as diatomic. State what this means and give the formula of a bromine molecule.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "State the trend in density down the group.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Reactivity decreases down the group. Chlorine reacts explosively without heating, bromine has to be heated, and iodine reacts slowly even when heated strongly.\n(b) Each molecule is made of two atoms. The formula is Br₂.\n(c) Density increases down the group.",
+  "mark_scheme": "(a) reactivity decreases down the group (1); evidence comparing the conditions or speed for at least two halogens (1)\n(b) molecules contain two atoms (1); Br₂ (1)\n(c) density increases (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-8.3.2",
+  "difficulty": "Intro",
+  "prompt": "A sealed glass tube is found in an old laboratory. It contains a red-brown liquid, with a vapour of the same colour above it. Which halogen is in the tube?",
+  "options": [
+   "Chlorine",
+   "Bromine",
+   "Iodine",
+   "Fluorine"
+  ],
+  "answer": "B",
+  "explanation": "Bromine is a red-brown liquid at room temperature and evaporates easily to give a red-brown vapour. Iodine is a solid with a purple vapour, and chlorine and fluorine are gases."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-8.3.2",
+  "difficulty": "Standard",
+  "prompt": "Which description of a halogen at r.t.p. is correct?",
+  "options": [
+   "Chlorine is a colourless gas.",
+   "Iodine is a grey-black solid.",
+   "Iodine is a purple gas.",
+   "Bromine is a red-brown gas."
+  ],
+  "answer": "B",
+  "explanation": "Iodine is a grey-black solid at r.t.p. The purple colour belongs to its vapour, which forms on warming. Bromine is a liquid, and chlorine is pale yellow-green."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-8.3.2",
+  "difficulty": "Intro",
+  "prompt": "A museum display about the halogens has these labels.\nChlorine: a colourless gas\nBromine: an orange gas\nIodine: a purple liquid\nRewrite the labels so that each one gives the correct appearance and state at r.t.p.",
+  "marks": 3,
+  "model_answer": "Chlorine: a pale yellow-green gas. Bromine: a red-brown liquid. Iodine: a grey-black solid.",
+  "mark_scheme": "chlorine is a pale yellow-green gas (1); bromine is a red-brown liquid (1); iodine is a grey-black solid (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-8.3.3",
+  "difficulty": "Standard",
+  "prompt": "Which mixture of aqueous solutions reacts?",
+  "options": [
+   "Iodine and potassium bromide",
+   "Bromine and potassium chloride",
+   "Iodine and sodium chloride",
+   "Bromine and potassium iodide"
+  ],
+  "answer": "D",
+  "explanation": "A more reactive halogen displaces a less reactive one from its halide. Bromine is above iodine in Group VII, so it displaces iodide ions. In the other mixtures the halogen is less reactive than the one in the salt."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-8.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Halogen L displaces halogen M from a solution of its halide ions. Halogen L does not displace halogen R from a solution of its halide ions. What is the order of reactivity, from most to least reactive?",
+  "options": [
+   "L, M, R",
+   "L, R, M",
+   "M, L, R",
+   "R, L, M"
+  ],
+  "answer": "D",
+  "explanation": "L displaces M, so L is more reactive than M. L cannot displace R, so R is more reactive than L. This gives R, then L, then M."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-8.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Bromine is obtained from sea water, which contains bromide ions. Chlorine gas is bubbled through the sea water.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the colour change that would be seen in a sample of concentrated sea water.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Write a balanced ionic equation for the reaction.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why chlorine can be used for this process but iodine cannot.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) It changes from colourless to orange.\n(b) Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂\n(c) Chlorine is more reactive than bromine, so it displaces bromine from the bromide ions. Iodine is less reactive than bromine, so it cannot.",
+  "mark_scheme": "(a) colourless to orange, or to yellow or brown (1)\n(b) Cl₂ and Br⁻ as reactants with Cl⁻ and Br₂ as products (1); balanced (1)\n(c) chlorine is more reactive than bromine (1); iodine is less reactive than bromine (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-8.3.4",
+  "difficulty": "Standard",
+  "prompt": "The melting points of bromine and iodine are −7 °C and 114 °C. Astatine is below iodine in Group VII. Which value is the best prediction for its melting point?",
+  "options": [
+   "7 °C",
+   "55 °C",
+   "100 °C",
+   "300 °C"
+  ],
+  "answer": "D",
+  "explanation": "Melting point increases down Group VII, so astatine must melt above 114 °C. Only 300 °C fits. The values 7 °C, 55 °C and 100 °C are all lower than the melting point of iodine."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-8.3.4",
+  "difficulty": "Standard",
+  "prompt": "Fluorine is at the top of Group VII. Which prediction about fluorine at r.t.p. fits the trends in the group?",
+  "options": [
+   "A pale gas that is less reactive than chlorine",
+   "A dark liquid that is more reactive than chlorine",
+   "A dark solid that is less reactive than chlorine",
+   "A pale gas that is more reactive than chlorine"
+  ],
+  "answer": "D",
+  "explanation": "Going up the group, the colour becomes paler, the melting and boiling points fall and the reactivity increases. Fluorine is above chlorine, so it is a paler gas and more reactive."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-8.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Only a few atoms of tennessine, Ts, have ever been made. It is below astatine in Group VII. Assuming that it follows the trends in the group, predict its physical state at r.t.p., the formula of its molecule and the charge on its ion. Predict also, with a reason, whether it would react with aqueous potassium iodide.",
+  "marks": 5,
+  "model_answer": "Tennessine should be a solid at r.t.p. Its molecule should be diatomic, Ts₂. Its ion should have a charge of 1−. It would not react with aqueous potassium iodide, because reactivity decreases down the group and tennessine would be less reactive than iodine.",
+  "mark_scheme": "solid (1); Ts₂ (1); charge of 1− (1); no reaction with potassium iodide (1); because it is less reactive than iodine (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-8.4.2",
+  "difficulty": "Standard",
+  "prompt": "Which list gives the oxidation numbers of iron in FeCl₂, Fe₂O₃ and FeSO₄, in that order?",
+  "options": [
+   "+3, +2, +2",
+   "+2, +3, +2",
+   "+2, +2, +2",
+   "+2, +3, +3"
+  ],
+  "answer": "B",
+  "explanation": "Two Cl⁻ ions balance Fe²⁺. Three O²⁻ ions have a total charge of 6−, which balances two Fe³⁺ ions. One SO₄²⁻ ion balances Fe²⁺. Iron, like other transition elements, has ions with variable oxidation numbers."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-8.4.2",
+  "difficulty": "Standard",
+  "prompt": "The formulas of the chlorides of four metals are given. Which metal is most likely to be a transition element?",
+  "options": [
+   "E, which forms only ECl",
+   "G, which forms only GCl₂",
+   "J, which forms only JCl₃",
+   "D, which forms DCl₂ and DCl₃"
+  ],
+  "answer": "D",
+  "explanation": "Transition elements have ions with variable oxidation numbers, so one element can form more than one chloride. Metals in Groups I, II and III usually form only one, with the charge matching the group number."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-8.4.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Iron tablets contain pale green iron(II) sulfate. If the tablets are left in damp air, brown patches containing iron(III) compounds form.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Give the formulas of iron(II) hydroxide and iron(III) hydroxide.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Describe the change in the iron ions when the brown patches form, in terms of oxidation number and electrons.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Sodium does not have two series of compounds like iron. State the property of transition elements that explains this difference.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Iron(II) hydroxide is Fe(OH)₂ and iron(III) hydroxide is Fe(OH)₃.\n(b) The oxidation number of iron increases from +2 to +3. Each iron(II) ion loses one electron.\n(c) Transition elements have ions with variable oxidation numbers, but sodium only forms Na⁺.",
+  "mark_scheme": "(a) Fe(OH)₂ (1); Fe(OH)₃ (1)\n(b) oxidation number changes from +2 to +3 (1); each ion loses one electron (1)\n(c) transition elements have ions with variable oxidation numbers (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-8.4.1",
+  "difficulty": "Standard",
+  "prompt": "Some information about four metals is given.\nMetal P: density 0.86 g/cm³, melting point 64 °C, white chloride\nMetal Q: density 8.9 g/cm³, melting point 1495 °C, pink chloride\nMetal R: density 2.7 g/cm³, melting point 660 °C, white chloride\nMetal T: density 1.7 g/cm³, melting point 650 °C, white chloride\nWhich metal is a transition element?",
+  "options": [
+   "Metal R",
+   "Metal P",
+   "Metal T",
+   "Metal Q"
+  ],
+  "answer": "D",
+  "explanation": "Transition elements have high densities, high melting points and coloured compounds. Only metal Q shows all three."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-8.4.1",
+  "difficulty": "Intro",
+  "prompt": "Powdered nickel is mixed with vegetable oil and hydrogen when margarine is made. The nickel is recovered and used again. Which typical property of transition elements is being used?",
+  "options": [
+   "They act as catalysts.",
+   "They have high densities.",
+   "They form coloured compounds.",
+   "They have high melting points."
+  ],
+  "answer": "A",
+  "explanation": "The nickel speeds up the reaction between the oil and hydrogen and is not used up, so it is a catalyst. Nickel does have the other three properties, but they are not the reason for adding it."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-8.4.1",
+  "difficulty": "Standard",
+  "prompt": "Potassium and vanadium are both metals in Period 4. Vanadium is a transition element. Compare the two metals by giving four ways in which you would expect vanadium or its compounds to be different from potassium or its compounds.",
+  "marks": 4,
+  "model_answer": "Vanadium has a higher density than potassium. It has a higher melting point. Its compounds are coloured, while potassium compounds are usually white. Vanadium and its compounds often act as catalysts, but potassium does not.",
+  "mark_scheme": "any four from: higher density; higher melting point; harder or stronger; coloured compounds, where potassium compounds are usually white; acts as a catalyst, as the metal or in compounds; ions with variable oxidation numbers, where potassium forms only K⁺ (1) each"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-8.5.1",
+  "difficulty": "Standard",
+  "prompt": "Hot metal is surrounded by argon while it is being welded, so that it does not react with air. Why does argon not react with the hot metal?",
+  "options": [
+   "Its atoms are joined by strong covalent bonds.",
+   "Its atoms have empty outer shells of electrons.",
+   "Its atoms have eight protons in the nucleus.",
+   "Its atoms have full outer shells of electrons."
+  ],
+  "answer": "D",
+  "explanation": "An argon atom, 2,8,8, has a full outer shell, so it has no tendency to lose, gain or share electrons. Argon is monatomic, so there are no bonds between its atoms."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-8.5.1",
+  "difficulty": "Standard",
+  "prompt": "The electronic configurations of four elements are given. Which element exists as single atoms at r.t.p.?",
+  "options": [
+   "2,8",
+   "2,5",
+   "2,6",
+   "2,8,7"
+  ],
+  "answer": "A",
+  "explanation": "A configuration of 2,8 is neon, which has a full outer shell and does not form bonds, so it is monatomic. The others are nitrogen, oxygen and chlorine, whose atoms share electrons to form diatomic molecules."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-8.5.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Early airships were filled with hydrogen, which can catch fire. Modern airships are filled with helium. A learner says, 'Helium has only two outer electrons, so it should be reactive like magnesium.' Explain why the learner is wrong, and why helium is monatomic.",
+  "marks": 4,
+  "model_answer": "Helium has only one occupied shell, and the first shell can hold no more than two electrons, so its outer shell is full. Helium atoms therefore have no tendency to lose, gain or share electrons, which makes helium unreactive. Magnesium has two electrons in an outer shell that is not full, and it loses them. As helium atoms do not share electrons with each other, they do not form molecules and stay as single atoms.",
+  "mark_scheme": "the first shell holds a maximum of two electrons, so helium's outer shell is full (1); helium does not lose, gain or share electrons (1); magnesium's outer shell is not full, so it loses two electrons (1); helium atoms do not bond with each other, so they stay as single atoms (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.1.1",
+  "difficulty": "Intro",
+  "prompt": "Gold can be beaten into sheets so thin that light passes through them. Which property of metals does this show?",
+  "options": [
+   "Malleability",
+   "Thermal conductivity",
+   "High melting point",
+   "Ductility"
+  ],
+  "answer": "A",
+  "explanation": "A malleable substance can be hammered or pressed into shape without breaking. Ductility is the ability to be drawn out into wires."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.1.1",
+  "difficulty": "Standard",
+  "prompt": "Four solids are tested. Which result is the best evidence that a solid is a metal?",
+  "options": [
+   "It conducts electricity well and bends when hammered.",
+   "It conducts electricity well but shatters when hammered.",
+   "It melts at 3550 °C but does not conduct electricity.",
+   "It melts at 115 °C and shatters when hammered."
+  ],
+  "answer": "A",
+  "explanation": "Metals are good electrical conductors and are malleable. Graphite, a non-metal, conducts electricity but is brittle, and diamond has a very high melting point but does not conduct."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-9.1.1",
+  "difficulty": "Standard",
+  "prompt": "A factory worker finds a block of copper and a block of sulfur. Compare the two elements in terms of thermal conductivity, electrical conductivity, malleability and melting point.",
+  "marks": 4,
+  "model_answer": "Copper is a good thermal conductor and sulfur is a poor one. Copper is a good electrical conductor, but sulfur does not conduct electricity. Copper is malleable, so it can be hammered into shape, while sulfur is brittle and breaks. Copper has a much higher melting point than sulfur.",
+  "mark_scheme": "copper is a good thermal conductor and sulfur is poor (1); copper conducts electricity and sulfur does not (1); copper is malleable and sulfur is brittle (1); copper has a higher melting point (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.1.2",
+  "difficulty": "Standard",
+  "prompt": "Steam is passed over hot zinc. What are the products?",
+  "options": [
+   "Zinc hydroxide and oxygen",
+   "Zinc oxide and oxygen",
+   "Zinc hydroxide and hydrogen",
+   "Zinc oxide and hydrogen"
+  ],
+  "answer": "D",
+  "explanation": "A metal that reacts with steam forms the metal oxide and hydrogen. Metal hydroxides form when very reactive metals such as calcium react with cold water."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.1.2",
+  "difficulty": "Standard",
+  "prompt": "A metal does not react with dilute hydrochloric acid or with steam. When it is heated in air, a black layer slowly forms on its surface. Which metal is it?",
+  "options": [
+   "Magnesium",
+   "Zinc",
+   "Copper",
+   "Iron"
+  ],
+  "answer": "C",
+  "explanation": "Copper is too unreactive to react with dilute acids or steam, but it does react slowly with oxygen when heated, forming black copper(II) oxide. The other metals all react with dilute hydrochloric acid."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-9.1.2",
+  "difficulty": "Standard",
+  "prompt": "Pieces of calcium are used in three experiments.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calcium is added to cold water. Write a balanced symbol equation for the reaction.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Calcium is added to dilute hydrochloric acid. Name the salt formed, and describe a test for the gas given off.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Calcium is heated in oxygen. Name the product.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Ca + 2H₂O → Ca(OH)₂ + H₂\n(b) The salt is calcium chloride. A lighted splint held in the gas gives a squeaky pop, which shows that it is hydrogen.\n(c) Calcium oxide.",
+  "mark_scheme": "(a) Ca(OH)₂ and H₂ as products (1); balanced (1)\n(b) calcium chloride (1); lighted splint gives a squeaky pop (1)\n(c) calcium oxide (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.2.1",
+  "difficulty": "Standard",
+  "prompt": "Copper is a better electrical conductor than aluminium, but overhead power cables are made mainly from aluminium. Which property of aluminium is the main reason?",
+  "options": [
+   "Its shiny surface",
+   "Its high melting point",
+   "Its low density",
+   "Its high ductility"
+  ],
+  "answer": "C",
+  "explanation": "Aluminium cables are much lighter than copper cables that carry the same current, so the pylons need to support less weight. Aluminium is still a good enough conductor. Copper is also ductile, so that is not the reason for the choice."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.2.1",
+  "difficulty": "Intro",
+  "prompt": "Some fruit juices are acidic. Why is aluminium suitable for trays and cans that hold food and drink?",
+  "options": [
+   "It has a high melting point.",
+   "It is harder than steel.",
+   "It is resistant to corrosion.",
+   "It is a good electrical conductor."
+  ],
+  "answer": "C",
+  "explanation": "The oxide layer on the surface of aluminium protects it, so it resists corrosion and the food is not contaminated. Aluminium conducts electricity well, but that does not matter for a food container."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-9.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "An engineer compares an aluminium cable with a copper cable that has the same electrical resistance and the same length. The aluminium cable must be thicker, with 1.6 times the volume of the copper cable. The density of aluminium is 2.7 g/cm³ and the density of copper is 8.9 g/cm³.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the mass of 1000 cm³ of copper cable and the mass of the matching aluminium cable.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Use your answers to explain why aluminium is chosen for overhead cables.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why copper is used for the wiring inside a house.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Copper: 1000 × 8.9 = 8900 g. Aluminium: 1600 × 2.7 = 4320 g.\n(b) The aluminium cable has about half the mass of the copper cable, so it needs less support.\n(c) Copper is a very good electrical conductor and it is ductile, so it can be drawn into thin wires.",
+  "mark_scheme": "(a) copper 8900 g (1); aluminium 1600 × 2.7 = 4320 g (1)\n(b) aluminium cable is much lighter, about half the mass, so pylons need to support less weight (1)\n(c) very good electrical conductor (1); ductile, so easily drawn into wires (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.3.1",
+  "difficulty": "Intro",
+  "prompt": "A metal door handle is analysed. It contains 70% copper and 30% zinc by mass. What is it made of?",
+  "options": [
+   "Pure copper",
+   "Brass",
+   "Zinc oxide",
+   "Stainless steel"
+  ],
+  "answer": "B",
+  "explanation": "Brass is a mixture of copper and zinc. Stainless steel is mainly iron, mixed with elements such as chromium, nickel and carbon."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.3.1",
+  "difficulty": "Standard",
+  "prompt": "One type of stainless steel contains 18% chromium and 8% nickel. Another contains 13% chromium and no nickel. What does this show about stainless steel?",
+  "options": [
+   "It is a mixture, because its composition can vary.",
+   "It is a compound, because its composition can vary.",
+   "It is an element, because it is made mostly of iron.",
+   "It is a compound, because it contains several elements."
+  ],
+  "answer": "A",
+  "explanation": "A compound has a fixed composition. The proportions of the elements in stainless steel can be changed, so it is a mixture of iron with other elements, which is what an alloy is."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-9.3.1",
+  "difficulty": "Standard",
+  "prompt": "A learner writes: 'Brass is a pure metal. Stainless steel is a compound of iron and oxygen.' Rewrite this correctly. Include the meaning of the word alloy and name the elements in each material.",
+  "marks": 4,
+  "model_answer": "Brass and stainless steel are alloys. An alloy is a mixture of a metal with other elements. Brass is a mixture of copper and zinc. Stainless steel is a mixture of iron with other elements such as chromium, nickel and carbon.",
+  "mark_scheme": "an alloy is a mixture of a metal with other elements (1); brass contains copper and zinc (1); stainless steel contains iron (1); mixed with other elements such as chromium, nickel or carbon (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.3.5",
+  "difficulty": "Standard",
+  "prompt": "A small amount of copper is melted with silver to make sterling silver. Copper atoms are smaller than silver atoms. Why is sterling silver harder than pure silver?",
+  "options": [
+   "The layers of atoms can slide over each other more easily.",
+   "The copper and silver atoms join to form hard molecules.",
+   "The layers of atoms can no longer slide over each other easily.",
+   "The copper atoms are harder than the silver atoms."
+  ],
+  "answer": "C",
+  "explanation": "Atoms of a different size disturb the regular layers, so it takes a larger force to make the layers slide. Hardness is a property of the whole structure, not of single atoms."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.3.5",
+  "difficulty": "Standard",
+  "prompt": "Pure iron is fairly soft. Which feature of its structure explains this?",
+  "options": [
+   "Identical atoms in regular layers that cannot slide",
+   "Atoms far apart, held by weak forces between molecules",
+   "Identical atoms in regular layers that can slide",
+   "Atoms of different sizes in layers that can slide"
+  ],
+  "answer": "C",
+  "explanation": "In a pure metal all the atoms are the same size and form regular layers. When a force is applied, the layers slide over each other and the metal changes shape."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-9.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Pure copper was used for some early tools, but it bent easily. Mixing about 10% tin into the copper gave bronze, which was much harder. Tin atoms are larger than copper atoms. Explain the difference in hardness in terms of structure.",
+  "marks": 4,
+  "model_answer": "In pure copper the atoms are all the same size and are arranged in regular layers. The layers slide over each other easily when a force is applied, so copper bends. In bronze the larger tin atoms disrupt the regular layers. The layers can no longer slide over each other easily, so bronze is harder.",
+  "mark_scheme": "pure copper has atoms of the same size in regular layers (1); the layers can slide over each other (1); tin atoms of a different size disrupt the layers (1); the layers can no longer slide easily (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.3.2",
+  "difficulty": "Standard",
+  "prompt": "Bars of the same size are bent until they give way. Pure aluminium gives way at 90 N, and aluminium mixed with 4% copper gives way at 400 N. Which conclusion does this support?",
+  "options": [
+   "The alloy is weaker than the pure metal.",
+   "The alloy resists corrosion better than the pure metal.",
+   "The alloy has a lower density than the pure metal.",
+   "The alloy is stronger than the pure metal."
+  ],
+  "answer": "D",
+  "explanation": "The alloy withstands a much larger force before it gives way, so it is stronger. The test gives no information about density or corrosion."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.3.2",
+  "difficulty": "Intro",
+  "prompt": "Why are most coins made from alloys and not from pure metals?",
+  "options": [
+   "Alloys are pure, so the coins have an exact value.",
+   "Alloys are compounds, so the coins cannot react.",
+   "Alloys are softer, so the coins are easier to bend.",
+   "Alloys are harder, so the coins wear away less."
+  ],
+  "answer": "D",
+  "explanation": "Coins rub against each other for years, so a hard material is needed. Alloys can be harder and stronger than the pure metals they contain. They are mixtures, not pure substances or compounds."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-9.3.2",
+  "difficulty": "Standard",
+  "prompt": "Wires of pure iron and of a steel, which is an alloy of iron, have the same thickness. The pure iron wire breaks when it carries a load of 250 N. The steel wire breaks at 1000 N.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate how many times stronger the steel wire is.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "A crane needs a cable to lift heavy loads. State which material should be used, and give one other property, apart from strength, that often makes alloys more useful than pure metals.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) 1000 ÷ 250 = 4 times stronger.\n(b) Steel should be used because it is stronger. Alloys can also be harder than pure metals.",
+  "mark_scheme": "(a) 4 (1)\n(b) steel (1); alloys can be harder, or can resist corrosion better (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.3.3",
+  "difficulty": "Intro",
+  "prompt": "Which two properties make stainless steel a good choice for knives and forks?",
+  "options": [
+   "Low density and good conductivity",
+   "Softness and resistance to rusting",
+   "Hardness and low melting point",
+   "Hardness and resistance to rusting"
+  ],
+  "answer": "D",
+  "explanation": "Cutlery must keep its shape and edge, so it has to be hard. It is washed often, so it must not rust. A low melting point or low density would not help."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A designer needs a material for the frame of a racing bicycle. It must be light, strong and able to resist corrosion. Which material is the best choice?",
+  "options": [
+   "Pure metal with density 2.7 g/cm³, low strength, does not corrode",
+   "Alloy with density 8.5 g/cm³, high strength, does not corrode",
+   "Alloy with density 7.8 g/cm³, high strength, corrodes easily",
+   "Alloy with density 2.7 g/cm³, high strength, does not corrode"
+  ],
+  "answer": "D",
+  "explanation": "All three requirements must be met: low density for a light frame, high strength and resistance to corrosion. Each of the other materials fails on at least one of them."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-9.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A company can make kitchen scissors from one of three materials.\nPure iron: soft, rusts\nHigh-carbon steel: very hard, rusts\nStainless steel: hard, does not rust\nThe scissors must stay sharp and be safe to wash in a dishwasher. Evaluate the three materials and recommend one.",
+  "marks": 4,
+  "model_answer": "Pure iron is unsuitable because it is soft, so the blades would soon become blunt, and it would also rust. High-carbon steel would stay sharp because it is very hard, but it would rust in the dishwasher. Stainless steel is hard enough to stay sharp and does not rust. Stainless steel is the best choice because it meets both requirements.",
+  "mark_scheme": "pure iron is too soft to stay sharp, or rusts (1); high-carbon steel is hard so stays sharp, but rusts when washed (1); stainless steel is hard and does not rust (1); stainless steel recommended because it meets both requirements (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.3.4",
+  "difficulty": "Standard",
+  "prompt": "Four drawings of the particles in solids are described. Which one represents an alloy?",
+  "options": [
+   "Circles marked + and −, in a regular alternating pattern",
+   "Closely packed circles, all of the same size",
+   "Pairs of joined circles, with each pair separate from the others",
+   "Closely packed circles of two sizes, mixed at random"
+  ],
+  "answer": "D",
+  "explanation": "An alloy is a mixture, so atoms of different elements are packed together with no fixed pattern. Identical circles show a pure metal, alternating + and − show an ionic compound, and joined pairs show molecules."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.3.4",
+  "difficulty": "Standard",
+  "prompt": "A drawing of an alloy has 24 circles. One quarter of the atoms in the alloy are zinc and the rest are copper. How many circles should represent zinc atoms?",
+  "options": [
+   "4",
+   "6",
+   "8",
+   "18"
+  ],
+  "answer": "B",
+  "explanation": "One quarter of 24 is 6. The value 8 comes from using a ratio of 1 to 3 as one third, and 18 is the number of copper atoms."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-9.3.4",
+  "difficulty": "Standard",
+  "prompt": "A learner is asked to draw the structure of an alloy of two metals whose atoms have different sizes. The drawing has circles that are all the same size. They are joined by lines into separate pairs, with wide gaps between the pairs. Identify three mistakes in the drawing and explain how to correct each one.",
+  "marks": 3,
+  "model_answer": "The circles should be of two different sizes, because the atoms of the two metals are different sizes. The atoms should not be joined in pairs, because an alloy is a mixture and not made of molecules. The atoms should be drawn closely packed and touching, because the alloy is a solid metal.",
+  "mark_scheme": "circles should be two different sizes for the two metals (1); atoms should not be joined in pairs because an alloy is a mixture, not molecules (1); atoms should be closely packed with no wide gaps (1)"
+ }
+]

@@ -1,0 +1,1478 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.1.8",
+  "difficulty": "Standard",
+  "prompt": "Which compound is a structural isomer of CH₃CH₂CH₂CH₃?",
+  "options": [
+   "CH₃CH₂CH₂CH₂CH₃",
+   "CH₃CH(CH₃)CH₃",
+   "CH₃CH=CHCH₃",
+   "CH₃CH₂CH₃"
+  ],
+  "answer": "B",
+  "explanation": "Both compounds have the molecular formula C₄H₁₀, but one has a straight chain and the other is branched. CH₃CH=CHCH₃ also has four carbon atoms, but its formula is C₄H₈."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.1.8",
+  "difficulty": "ExamLevel",
+  "prompt": "Which pair are structural isomers?",
+  "options": [
+   "CH₃CH₂CH₂OH and CH₃CH(OH)CH₃",
+   "CH₂=CHCH₂CH₃ and CH₃CH₂CH=CH₂",
+   "CH₃COOH and CH₃CH₂OH",
+   "CH₃CH₂OH and CH₃CH₂CH₂OH"
+  ],
+  "answer": "A",
+  "explanation": "Both alcohols have the molecular formula C₃H₈O, but the –OH group is on a different carbon atom. The first pair of alkenes is the same molecule, but-1-ene, written from opposite ends."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.1.8",
+  "difficulty": "ExamLevel",
+  "prompt": "A learner writes three structural formulae for C₄H₈:\n1. CH₃CH₂CH=CH₂\n2. CH₃CH=CHCH₃\n3. CH₂=CHCH₂CH₃\nThe learner says that these are three different structural isomers. Define structural isomers and explain whether the learner is correct.",
+  "marks": 4,
+  "model_answer": "Structural isomers are compounds with the same molecular formula but different structural formulae. The learner is not correct. Formulae 1 and 3 show the same compound, but-1-ene, written in opposite directions. Formula 2 is but-2-ene, which has its double bond in the middle of the chain, so only two different isomers are shown.",
+  "mark_scheme": "same molecular formula (1); different structural formulae (1); 1 and 3 are the same compound (1); 2 is a different isomer because the double bond is in a different position (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.1.9",
+  "difficulty": "Standard",
+  "prompt": "The boiling points of three members of a homologous series with 1, 2 and 3 carbon atoms are 65 °C, 78 °C and 97 °C. What is the best prediction for the member with 4 carbon atoms?",
+  "options": [
+   "70 °C",
+   "88 °C",
+   "97 °C",
+   "118 °C"
+  ],
+  "answer": "D",
+  "explanation": "The members of a homologous series show a trend in physical properties. Here the boiling point rises as each CH₂ unit is added, so the next value must be above 97 °C."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.1.9",
+  "difficulty": "Standard",
+  "prompt": "The relative molecular mass of one member of a homologous series is 88. What is the relative molecular mass of the next, larger member?",
+  "options": [
+   "89",
+   "90",
+   "102",
+   "103"
+  ],
+  "answer": "C",
+  "explanation": "Neighbouring members differ by one CH₂ unit, which has a relative mass of 12 + (2 × 1) = 14. So the next member is 88 + 14 = 102."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-11.1.9",
+  "difficulty": "ExamLevel",
+  "prompt": "Three compounds in the same homologous series have the formulae HCOOH, CH₃COOH and CH₃CH₂COOH.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Show how these formulae support the statement that neighbouring members differ by the same unit.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "State three other characteristics that these compounds share as members of a homologous series.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Predict which of the three has the highest boiling point. Give a reason.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) From HCOOH to CH₃COOH the molecule gains one carbon and two hydrogen atoms. From CH₃COOH to CH₃CH₂COOH it gains the same again, so the difference is CH₂ each time.\n(b) They have the same functional group, –COOH. They have the same general formula. They have similar chemical properties.\n(c) CH₃CH₂COOH, because boiling point increases as the molecules in a homologous series get larger.",
+  "mark_scheme": "(a) one carbon and two hydrogen atoms added at one step (1); the same CH₂ difference at the other step (1)\n(b) any three from: same functional group; same general formula; similar chemical properties; trend in physical properties (1) each\n(c) CH₃CH₂COOH (1); boiling point increases with the size of the molecule or number of carbon atoms (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.1.4",
+  "difficulty": "Intro",
+  "prompt": "Why do the members of a homologous series have similar chemical properties?",
+  "options": [
+   "They have the same number of carbon atoms.",
+   "They have the same boiling point.",
+   "They have the same functional group.",
+   "They have the same molecular formula."
+  ],
+  "answer": "C",
+  "explanation": "The functional group controls how a molecule reacts. The members have different numbers of carbon atoms, so their molecular formulae and boiling points differ."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.1.4",
+  "difficulty": "Standard",
+  "prompt": "Which two compounds are members of the same homologous series?",
+  "options": [
+   "CH₄ and CH₃OH",
+   "C₃H₇OH and C₂H₅COOH",
+   "C₂H₄ and C₂H₆",
+   "C₂H₅OH and C₅H₁₁OH"
+  ],
+  "answer": "D",
+  "explanation": "Both compounds have the –OH group and fit the general formula of the alcohols. Having the same number of carbon atoms, as C₂H₄ and C₂H₆ do, does not put compounds in the same series."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.1.4",
+  "difficulty": "Standard",
+  "prompt": "Hexene and decene both decolourise aqueous bromine, but hexane does not. Use the idea of a homologous series to explain these results.",
+  "marks": 3,
+  "model_answer": "Hexene and decene belong to the same homologous series, the alkenes. They have the same functional group, C=C, so they have similar chemical properties and both react with bromine. Hexane belongs to a different homologous series and has no C=C group.",
+  "mark_scheme": "hexene and decene are in the same homologous series (1); they have the same functional group, C=C, so similar chemical properties (1); hexane is in a different series or lacks this functional group (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.1.5",
+  "difficulty": "Intro",
+  "prompt": "What makes a compound saturated?",
+  "options": [
+   "It cannot dissolve any more solute.",
+   "It has at least one double bond between carbon atoms.",
+   "All its atoms are carbon or hydrogen.",
+   "All its carbon–carbon bonds are single bonds."
+  ],
+  "answer": "D",
+  "explanation": "A saturated compound has only single carbon–carbon bonds. The phrase about a solute describes a saturated solution, which is a different use of the word."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.1.5",
+  "difficulty": "Standard",
+  "prompt": "Which compound is saturated?",
+  "options": [
+   "CH₃CH₂CH₂OH",
+   "CH₃CH=CHCH₃",
+   "CH₂=CHCH₂OH",
+   "CH₂=CHCOOH"
+  ],
+  "answer": "A",
+  "explanation": "CH₃CH₂CH₂OH has only single carbon–carbon bonds. A compound can be saturated even if it contains oxygen. The other three each have a C=C bond."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Butanoic acid has the structure CH₃CH₂CH₂COOH. A learner says, 'It has a C=O double bond, so it is unsaturated.' Explain why the learner is wrong.",
+  "marks": 2,
+  "model_answer": "Whether a compound is saturated depends on its carbon–carbon bonds. The double bond in butanoic acid is between carbon and oxygen. All the carbon–carbon bonds are single, so the compound is saturated.",
+  "mark_scheme": "saturated or unsaturated refers to carbon–carbon bonds only (1); all carbon–carbon bonds in butanoic acid are single (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.1.6",
+  "difficulty": "Standard",
+  "prompt": "Limonene, from lemon peel, has molecules with two C=C bonds and several C–C bonds. Which description of limonene is correct?",
+  "options": [
+   "Unsaturated, because it contains both carbon and hydrogen",
+   "Unsaturated, because some carbon–carbon bonds are not single",
+   "Saturated, because it has an even number of double bonds",
+   "Saturated, because most of its carbon–carbon bonds are single"
+  ],
+  "answer": "B",
+  "explanation": "One carbon–carbon bond that is not single is enough to make a compound unsaturated. The number of single bonds in the rest of the molecule does not matter."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.1.6",
+  "difficulty": "Standard",
+  "prompt": "Which molecule is unsaturated?",
+  "options": [
+   "C₃H₈",
+   "C₂H₆",
+   "C₄H₈, which has an unbranched chain",
+   "C₅H₁₂, which has an unbranched chain"
+  ],
+  "answer": "C",
+  "explanation": "An unbranched chain of four carbon atoms with only single bonds would need 10 hydrogen atoms. C₄H₈ has only 8, so it has a C=C bond. The others fit the formula of the alkanes, CₙH₂ₙ₊₂."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.1.6",
+  "difficulty": "Standard",
+  "prompt": "Ethyne, the gas used in welding torches, has the structure H–C≡C–H. The bond between its carbon atoms is a triple bond. State whether ethyne is saturated or unsaturated, and explain your answer.",
+  "marks": 2,
+  "model_answer": "Ethyne is unsaturated, because its carbon–carbon bond is not a single bond.",
+  "mark_scheme": "unsaturated (1); carbon–carbon bond is not a single bond (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.2.3",
+  "difficulty": "Standard",
+  "prompt": "What is the name of CH₃CH₂CH(OH)CH₃?",
+  "options": [
+   "Butan-2-ol",
+   "Propan-2-ol",
+   "Butan-1-ol",
+   "Butan-3-ol"
+  ],
+  "answer": "A",
+  "explanation": "The chain has four carbon atoms and the –OH group is on the second carbon when counted from the nearer end. Counting from the wrong end gives butan-3-ol, which is not a correct name."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.2.3",
+  "difficulty": "Standard",
+  "prompt": "What is the structural formula of but-2-ene?",
+  "options": [
+   "CH₃CH₂CH₂CH₃",
+   "CH₃CH=CHCH₃",
+   "CH₃CH=CH₂",
+   "CH₂=CHCH₂CH₃"
+  ],
+  "answer": "B",
+  "explanation": "The number 2 shows that the double bond starts at the second carbon atom of a chain of four. CH₂=CHCH₂CH₃ is but-1-ene."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-11.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A bottle label has faded so that only 'an unbranched organic compound with four carbon atoms' can be read.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "The compound could be a carboxylic acid. Name this acid and write its structural formula.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "It could be one of two alcohols. Name both and write their structural formulae.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) The acid is butanoic acid, CH₃CH₂CH₂COOH.\n(b) Butan-1-ol is CH₃CH₂CH₂CH₂OH and butan-2-ol is CH₃CH(OH)CH₂CH₃.",
+  "mark_scheme": "(a) butanoic acid (1); CH₃CH₂CH₂COOH (1)\n(b) butan-1-ol (1); CH₃CH₂CH₂CH₂OH (1); butan-2-ol (1); CH₃CH(OH)CH₂CH₃ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.2.1",
+  "difficulty": "Standard",
+  "prompt": "A displayed formula shows two carbon atoms joined by a double bond, and each carbon atom is also joined to two hydrogen atoms. What is the name of this compound?",
+  "options": [
+   "Ethanol",
+   "Methane",
+   "Ethane",
+   "Ethene"
+  ],
+  "answer": "D",
+  "explanation": "The molecule is C₂H₄, which is ethene, the alkene with two carbon atoms. Ethane has a single bond and three hydrogen atoms on each carbon atom."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.2.1",
+  "difficulty": "Standard",
+  "prompt": "Which bonds are present in the displayed formula of ethanoic acid but not in that of ethanol?",
+  "options": [
+   "A C–O bond",
+   "A C=C bond",
+   "A C=O bond",
+   "An O–H bond"
+  ],
+  "answer": "C",
+  "explanation": "Ethanoic acid has the –COOH group, in which one oxygen is joined to carbon by a double bond. Ethanol and ethanoic acid each have C–O and O–H bonds, and neither has a C=C bond."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.2.1",
+  "difficulty": "Standard",
+  "prompt": "Draw the displayed formula of ethanol, showing all the atoms and all the bonds. State how many covalent bonds your drawing should contain.",
+  "marks": 3,
+  "model_answer": "Two carbon atoms are joined by a single bond. The first carbon has three H atoms, each joined by a single bond. The second carbon has two H atoms and one O atom, each joined by a single bond, and the O atom is joined to an H atom by a single bond. The drawing contains 8 bonds.",
+  "mark_scheme": "C–C with 3 H on one carbon and 2 H on the other (1); C–O–H drawn with the O–H bond shown (1); 8 bonds (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.2.4",
+  "difficulty": "Standard",
+  "prompt": "What is the name of the ester CH₃CH₂COOCH₃?",
+  "options": [
+   "Ethyl propanoate",
+   "Methyl propanoate",
+   "Ethyl ethanoate",
+   "Propyl methanoate"
+  ],
+  "answer": "B",
+  "explanation": "The part with the C=O group has three carbon atoms and comes from propanoic acid. The CH₃ joined to the single-bonded oxygen comes from methanol, so the ester is methyl propanoate."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Which alcohol and carboxylic acid react to make propyl butanoate?",
+  "options": [
+   "Propan-1-ol and butanoic acid",
+   "Propan-1-ol and propanoic acid",
+   "Propan-2-ol and butanoic acid",
+   "Butan-1-ol and propanoic acid"
+  ],
+  "answer": "A",
+  "explanation": "The first word of the ester's name comes from the alcohol and the second comes from the acid. Propan-2-ol would give a branched ester, because the –OH group is on the middle carbon."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A perfume maker needs butyl ethanoate, which smells of apples. Name the unbranched alcohol and the carboxylic acid that are needed, write the structural formula of the ester, and describe the arrangement of bonds in its ester linkage as it should be drawn in a displayed formula.",
+  "marks": 4,
+  "model_answer": "The alcohol is butan-1-ol and the acid is ethanoic acid. The ester is CH₃COOCH₂CH₂CH₂CH₃. In the linkage one carbon atom is joined by a double bond to one oxygen atom and by a single bond to a second oxygen atom, which is joined by a single bond to the next carbon atom.",
+  "mark_scheme": "butan-1-ol (1); ethanoic acid (1); CH₃COOCH₂CH₂CH₂CH₃ (1); C=O and C–O–C bonds described correctly (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.2.2",
+  "difficulty": "Standard",
+  "prompt": "Which list gives the types of the compounds hexane, octan-1-ol and pentanoic acid in that order?",
+  "options": [
+   "Alkane, carboxylic acid, alcohol",
+   "Alkene, alcohol, carboxylic acid",
+   "Alkane, alcohol, carboxylic acid",
+   "Alkene, carboxylic acid, alcohol"
+  ],
+  "answer": "C",
+  "explanation": "The ending of the name gives the type of compound: -ane for an alkane, -ol for an alcohol and -oic acid for a carboxylic acid. An alkene ends in -ene."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.2.2",
+  "difficulty": "Standard",
+  "prompt": "A displayed formula contains three carbon atoms, only single bonds, and one oxygen atom bonded to a hydrogen atom. What type of compound is it?",
+  "options": [
+   "Alkene",
+   "Alkane",
+   "Carboxylic acid",
+   "Alcohol"
+  ],
+  "answer": "D",
+  "explanation": "A single-bonded –OH group on a carbon atom is found in alcohols. A carboxylic acid would also have a C=O bond, and hydrocarbons have no oxygen."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.2.2",
+  "difficulty": "Standard",
+  "prompt": "A supplier's list contains these compounds: nonane, C₆H₁₂ (which has an unbranched chain), methanol and hexanoic acid. State the type of each compound.",
+  "marks": 4,
+  "model_answer": "Nonane is an alkane, C₆H₁₂ is an alkene, methanol is an alcohol and hexanoic acid is a carboxylic acid.",
+  "mark_scheme": "nonane: alkane (1); C₆H₁₂: alkene (1); methanol: alcohol (1); hexanoic acid: carboxylic acid (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.3.1",
+  "difficulty": "Intro",
+  "prompt": "Which list contains only fossil fuels?",
+  "options": [
+   "Coal, natural gas, wood",
+   "Ethanol, natural gas, petroleum",
+   "Coal, hydrogen, petroleum",
+   "Coal, natural gas, petroleum"
+  ],
+  "answer": "D",
+  "explanation": "The three fossil fuels are coal, natural gas and petroleum. Wood and ethanol made from plants are fuels but not fossil fuels, and hydrogen has to be manufactured."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.3.1",
+  "difficulty": "Standard",
+  "prompt": "A town is supplied with four fuels. Which one is a fossil fuel?",
+  "options": [
+   "Charcoal made from coconut shells",
+   "Ethanol made from sugar cane",
+   "Natural gas from under the seabed",
+   "Methane from rotting food waste"
+  ],
+  "answer": "C",
+  "explanation": "Natural gas formed underground over millions of years, so it is a fossil fuel. The methane from food waste is the same compound, but it was made recently from living material."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.3.1",
+  "difficulty": "Intro",
+  "prompt": "Three fossil fuels are described: a black solid dug from mines, a thick liquid pumped from wells, and a mixture of gases piped from underground. Name each fossil fuel.",
+  "marks": 3,
+  "model_answer": "The black solid is coal, the thick liquid is petroleum and the mixture of gases is natural gas.",
+  "mark_scheme": "coal (1); petroleum (1); natural gas (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.3.2",
+  "difficulty": "Intro",
+  "prompt": "What is the formula of the main constituent of natural gas?",
+  "options": [
+   "H₂",
+   "CH₄",
+   "CO₂",
+   "C₂H₆"
+  ],
+  "answer": "B",
+  "explanation": "Natural gas is mostly methane, CH₄. It may contain small amounts of other gases such as ethane and carbon dioxide."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.3.2",
+  "difficulty": "Standard",
+  "prompt": "A sample from a gas field contains four compounds in these percentages: compound W 91%, compound X 5%, compound Y 3% and compound Z 1%. The sample is typical natural gas. What is compound W?",
+  "options": [
+   "Methane",
+   "Ethane",
+   "Butane",
+   "Propane"
+  ],
+  "answer": "A",
+  "explanation": "The compound that makes up most of the natural gas is methane. Ethane, propane and butane are present in much smaller amounts."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.3.2",
+  "difficulty": "Standard",
+  "prompt": "A kitchen cooker burns natural gas. Name the main constituent of this fuel, and write the word equation for its complete combustion.",
+  "marks": 3,
+  "model_answer": "The main constituent is methane. Methane + oxygen → carbon dioxide + water.",
+  "mark_scheme": "methane (1); oxygen as the other reactant (1); carbon dioxide and water as the only products (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.3.3",
+  "difficulty": "Intro",
+  "prompt": "Which formula represents a hydrocarbon?",
+  "options": [
+   "C₆H₁₂O₆",
+   "CH₃Cl",
+   "C₂H₅OH",
+   "C₆H₁₄"
+  ],
+  "answer": "D",
+  "explanation": "A hydrocarbon contains only carbon and hydrogen. Ethanol and glucose also contain oxygen, and CH₃Cl contains chlorine."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Complete combustion of compound X forms only carbon dioxide and water. A student concludes that X must be a hydrocarbon. Why is this conclusion not safe?",
+  "options": [
+   "X might contain oxygen as well as carbon and hydrogen.",
+   "A hydrocarbon would also form hydrogen gas.",
+   "X might contain hydrogen but no carbon.",
+   "X might contain sulfur as well as carbon and hydrogen."
+  ],
+  "answer": "A",
+  "explanation": "Ethanol, for example, also burns to give only carbon dioxide and water, but it contains oxygen. Sulfur would show itself by forming sulfur dioxide, and carbon must be present for carbon dioxide to form."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "CH-0620-11.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A 2.80 g sample of a compound is found to contain 2.40 g of carbon and 0.40 g of hydrogen. Show by calculation that the compound is a hydrocarbon, and explain your answer.",
+  "marks": 2,
+  "model_answer": "2.40 g + 0.40 g = 2.80 g. This equals the mass of the whole sample, so no other element is present. The compound contains carbon and hydrogen only, so it is a hydrocarbon.",
+  "mark_scheme": "2.40 + 0.40 = 2.80 g, equal to the mass of the sample (1); contains only carbon and hydrogen, so it is a hydrocarbon (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.3.4",
+  "difficulty": "Standard",
+  "prompt": "Petroleum from one oil field is runny and pale, but petroleum from another is thick and black. Which statement explains the difference?",
+  "options": [
+   "Petroleum is one compound with different formulae.",
+   "Petroleum is an element that exists in different forms.",
+   "Petroleum is a mixture whose proportions can vary.",
+   "Petroleum is a solution of coal in salt water."
+  ],
+  "answer": "C",
+  "explanation": "Petroleum is a mixture of hydrocarbons. The amounts of the different hydrocarbons vary from place to place, so its properties vary. A single compound has a fixed composition."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.3.4",
+  "difficulty": "Standard",
+  "prompt": "Which observation shows that petroleum is a mixture and not a single compound?",
+  "options": [
+   "It burns with a smoky flame.",
+   "It boils over a wide range of temperatures.",
+   "It contains the elements carbon and hydrogen.",
+   "It does not dissolve in water."
+  ],
+  "answer": "B",
+  "explanation": "A pure compound boils at one fixed temperature. The many hydrocarbons in petroleum have different boiling points, so it boils over a range. A single hydrocarbon could show each of the other observations."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.3.4",
+  "difficulty": "Standard",
+  "prompt": "A learner writes, 'Petroleum is a hydrocarbon, so it can be separated into its elements by distillation.' Correct the two mistakes in this statement.",
+  "marks": 2,
+  "model_answer": "Petroleum is not one hydrocarbon but a mixture of many hydrocarbons. Distillation separates it into groups of hydrocarbons, called fractions, and not into carbon and hydrogen.",
+  "mark_scheme": "petroleum is a mixture of hydrocarbons (1); distillation separates it into hydrocarbons or fractions, not elements (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.3.5",
+  "difficulty": "Standard",
+  "prompt": "Which property of the hydrocarbons in petroleum allows them to be separated in a fractionating column?",
+  "options": [
+   "Their different solubilities in water",
+   "Their different densities",
+   "Their different colours",
+   "Their different boiling points"
+  ],
+  "answer": "D",
+  "explanation": "Fractional distillation separates liquids by their boiling points. Each fraction condenses at the height where the temperature of the column falls below its boiling point."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "The temperature in a fractionating column is 350 °C at the bottom and 40 °C at the top. A fraction has a boiling range of 170 °C to 250 °C. What happens to it?",
+  "options": [
+   "It rises as a gas and condenses part of the way up.",
+   "It leaves the top of the column as a gas.",
+   "It breaks down into smaller molecules near the bottom.",
+   "It remains a liquid and is collected at the bottom."
+  ],
+  "answer": "A",
+  "explanation": "At 350 °C the fraction is a gas, so it rises. It condenses where the column has cooled to between 170 °C and 250 °C. Breaking large molecules into smaller ones is cracking, a different process."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.3.5",
+  "difficulty": "Standard",
+  "prompt": "A refinery in Rotterdam separates petroleum into fractions. Describe how this is done, starting with the heating of the petroleum.",
+  "marks": 5,
+  "model_answer": "The petroleum is heated until most of it vaporises. The vapour enters a fractionating column that is hot at the bottom and cooler at the top. The vapour rises and cools. Each fraction condenses at the level where the temperature is below its boiling point, and it is collected there. Fractions with low boiling points condense near the top and those with high boiling points are collected near the bottom.",
+  "mark_scheme": "petroleum is heated to vaporise it (1); column is hotter at the bottom than at the top (1); vapours rise and cool (1); fractions condense at different heights because they have different boiling points (1); lower boiling points are collected higher up (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.3.6",
+  "difficulty": "Standard",
+  "prompt": "Fraction X is collected higher up a fractionating column than fraction Y. How does X compare with Y?",
+  "options": [
+   "X has longer chains and is more viscous.",
+   "X has shorter chains and is less viscous.",
+   "X has shorter chains and is more viscous.",
+   "X has longer chains and is less viscous."
+  ],
+  "answer": "B",
+  "explanation": "Going up the column, chain length and viscosity both decrease. Shorter molecules also have lower boiling points and evaporate more easily."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.3.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Four petroleum fractions are poured through identical funnels. The times taken are 8 s, 15 s, 70 s and 400 s. Which fraction was collected nearest the top of the column, and why?",
+  "options": [
+   "The 400 s fraction, because it has the highest viscosity",
+   "The 400 s fraction, because it has the lowest viscosity",
+   "The 8 s fraction, because it has the lowest viscosity",
+   "The 8 s fraction, because it has the highest viscosity"
+  ],
+  "answer": "C",
+  "explanation": "A liquid that flows quickly has a low viscosity. Viscosity decreases from the bottom to the top of the column, so the fastest-flowing fraction came from nearest the top."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.3.6",
+  "difficulty": "Standard",
+  "prompt": "Two petroleum fractions are studied. Fraction G has molecules with 5 to 10 carbon atoms. Fraction H has molecules with 20 to 30 carbon atoms. Compare the two fractions in terms of the position where they are collected in the fractionating column, their boiling points, their volatility and their viscosity.",
+  "marks": 4,
+  "model_answer": "G is collected higher in the column than H. G has lower boiling points than H. G is more volatile than H. G is less viscous than H, so it flows more easily.",
+  "mark_scheme": "G collected nearer the top (1); G has lower boiling points (1); G is more volatile (1); G is less viscous (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.3.7",
+  "difficulty": "Standard",
+  "prompt": "An airport and a road-building firm each order one petroleum fraction. Which two fractions do they need?",
+  "options": [
+   "Airport: kerosene. Road-building firm: naphtha.",
+   "Airport: diesel oil. Road-building firm: bitumen.",
+   "Airport: kerosene. Road-building firm: bitumen.",
+   "Airport: gasoline. Road-building firm: fuel oil."
+  ],
+  "answer": "C",
+  "explanation": "Kerosene is used as jet fuel and bitumen is used to make roads. Gasoline is the fuel for cars, and naphtha is a chemical feedstock."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.3.7",
+  "difficulty": "Standard",
+  "prompt": "A company makes solvents and plastics from a petroleum fraction. Which fraction does it use as its chemical feedstock?",
+  "options": [
+   "Naphtha",
+   "Bitumen",
+   "Fuel oil",
+   "Lubricating oil"
+  ],
+  "answer": "A",
+  "explanation": "The naphtha fraction is a feedstock, which means a starting material for making other chemicals. Fuel oil is burned in ships and home heating systems."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.3.7",
+  "difficulty": "Standard",
+  "prompt": "A ferry port uses four products from petroleum: the fuel for the ship's boilers, the fuel for the diesel lorries, the bottled gas in the café kitchen and the wax polish for the ticket hall floor. Name the fraction that each product comes from.",
+  "marks": 4,
+  "model_answer": "The ship's fuel comes from fuel oil, the lorry fuel from diesel oil, the bottled gas from refinery gas and the wax polish from the lubricating oil fraction.",
+  "mark_scheme": "ship: fuel oil (1); lorries: diesel oil or gas oil (1); café: refinery gas (1); polish: lubricating oil (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.4.1",
+  "difficulty": "Intro",
+  "prompt": "Which description fits all alkanes?",
+  "options": [
+   "Unsaturated hydrocarbons with double covalent bonds",
+   "Saturated hydrocarbons with single covalent bonds",
+   "Saturated hydrocarbons with ionic bonds",
+   "Unsaturated hydrocarbons with single covalent bonds"
+  ],
+  "answer": "B",
+  "explanation": "Every bond in an alkane is a single covalent bond, so the molecules are saturated. They contain only carbon and hydrogen, so they are hydrocarbons."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.4.1",
+  "difficulty": "ExamLevel",
+  "prompt": "What is the total number of single covalent bonds in one molecule of butane, C₄H₁₀?",
+  "options": [
+   "10",
+   "12",
+   "13",
+   "14"
+  ],
+  "answer": "C",
+  "explanation": "There are 10 C–H bonds and 3 C–C bonds, which makes 13. All the bonds in an alkane are single covalent bonds."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.4.1",
+  "difficulty": "Standard",
+  "prompt": "Octane, C₈H₁₈, is present in petrol. Explain why octane is described as a saturated hydrocarbon, and state the type of bonding in its molecules.",
+  "marks": 3,
+  "model_answer": "Octane contains carbon and hydrogen only, so it is a hydrocarbon. All its carbon–carbon bonds are single bonds, so it is saturated. The bonding is single covalent.",
+  "mark_scheme": "contains carbon and hydrogen only (1); all carbon–carbon bonds are single (1); covalent bonding (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.4.2",
+  "difficulty": "Standard",
+  "prompt": "Propane is mixed with four different substances. With which one does it react when the mixture is lit with a spark?",
+  "options": [
+   "Dilute sulfuric acid",
+   "Aqueous sodium hydroxide",
+   "Water",
+   "Oxygen"
+  ],
+  "answer": "D",
+  "explanation": "Alkanes are generally unreactive, so they do not react with acids, alkalis or water. They do burn in oxygen, and a spark starts this combustion."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.4.2",
+  "difficulty": "Standard",
+  "prompt": "Liquid paraffin, a mixture of alkanes, is used to cover and store sodium metal. Which property of alkanes makes this safe?",
+  "options": [
+   "They are easily evaporated.",
+   "They are denser than sodium.",
+   "They are good conductors of electricity.",
+   "They are generally unreactive."
+  ],
+  "answer": "D",
+  "explanation": "Alkanes do not react with sodium, and they keep air and water away from it. Their reactions are mostly limited to combustion and substitution by chlorine."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.4.2",
+  "difficulty": "Standard",
+  "prompt": "Samples of hexane are treated in three ways: shaken with aqueous sodium hydroxide, burned in plenty of air, and mixed with chlorine in bright sunlight. State whether a reaction takes place in each case, and name the type of reaction where there is one.",
+  "marks": 5,
+  "model_answer": "There is no reaction with sodium hydroxide. The hexane reacts in air, and this is combustion. It reacts with chlorine in sunlight, and this is substitution.",
+  "mark_scheme": "no reaction with sodium hydroxide (1); reacts in air (1); combustion (1); reacts with chlorine (1); substitution (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.4.3",
+  "difficulty": "Standard",
+  "prompt": "Which equation shows a substitution reaction?",
+  "options": [
+   "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O",
+   "C₃H₈ + Cl₂ → C₃H₇Cl + HCl",
+   "C₂H₄ + Cl₂ → C₂H₄Cl₂",
+   "C₂H₄ + H₂ → C₂H₆"
+  ],
+  "answer": "B",
+  "explanation": "One hydrogen atom of C₃H₈ is replaced by a chlorine atom, and the hydrogen leaves as HCl. In the first two reactions a molecule adds to C₂H₄ and nothing is replaced. The last is combustion."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.4.3",
+  "difficulty": "Standard",
+  "prompt": "CH₃CH₂Br reacts with aqueous sodium hydroxide to form CH₃CH₂OH and sodium bromide. Why is this a substitution reaction?",
+  "options": [
+   "The carbon chain is broken into smaller molecules.",
+   "Two molecules join and form only one product.",
+   "A bromine atom is replaced by an –OH group.",
+   "A small molecule is lost and a double bond forms."
+  ],
+  "answer": "C",
+  "explanation": "In a substitution reaction one atom or group of atoms is replaced by another. Here –OH takes the place of –Br, and the carbon chain is unchanged."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.4.3",
+  "difficulty": "Standard",
+  "prompt": "State what is meant by a substitution reaction. Use the reaction CH₄ + Br₂ → CH₃Br + HBr to illustrate your answer.",
+  "marks": 2,
+  "model_answer": "In a substitution reaction one atom or group of atoms is replaced by another atom or group of atoms. In this reaction a hydrogen atom in methane is replaced by a bromine atom.",
+  "mark_scheme": "one atom or group is replaced by another atom or group (1); H in CH₄ is replaced by Br (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.4.4",
+  "difficulty": "Standard",
+  "prompt": "Ethane and chlorine are mixed in the dark and nothing happens. A reaction starts when ultraviolet light is shone on the mixture. What is the role of the light?",
+  "options": [
+   "It provides the activation energy for the reaction.",
+   "It removes hydrogen chloride as it forms.",
+   "It dissolves the chlorine in the ethane.",
+   "It acts as a catalyst and lowers the activation energy."
+  ],
+  "answer": "A",
+  "explanation": "This is a photochemical reaction: ultraviolet light supplies the energy needed to start it. Light is a form of energy and not a catalyst."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.4.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Propane reacts with chlorine in ultraviolet light and only one hydrogen atom in each molecule is replaced. How many different organic products with the formula C₃H₇Cl can form?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "8"
+  ],
+  "answer": "B",
+  "explanation": "The chlorine atom can be on an end carbon, CH₃CH₂CH₂Cl, or on the middle carbon, CH₃CHClCH₃. The two end positions give the same compound, so there are not three products."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-11.4.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A sealed glass tube contains ethane and chlorine. It is placed under an ultraviolet lamp.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain why this is called a photochemical reaction.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Write the symbol equation for the reaction in which one hydrogen atom is replaced.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Describe the displayed formula of the organic product.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The reaction needs light. Ultraviolet light provides the activation energy.\n(b) C₂H₆ + Cl₂ → C₂H₅Cl + HCl\n(c) Two carbon atoms are joined by a single bond. One carbon has three hydrogen atoms bonded to it and the other has two hydrogen atoms and one chlorine atom, all with single bonds.",
+  "mark_scheme": "(a) reaction is started by or needs light (1); ultraviolet light provides the activation energy (1)\n(b) C₂H₅Cl as a product (1); HCl as the other product with a balanced equation (1)\n(c) C–C single bond with three H atoms on one carbon (1); two H atoms and one Cl atom on the other carbon, all single bonds (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.5.1",
+  "difficulty": "Intro",
+  "prompt": "Which statement about alkenes is correct?",
+  "options": [
+   "They are unsaturated and contain only C–C bonds.",
+   "They are saturated and contain only C–C bonds.",
+   "They are unsaturated and contain a C=C bond.",
+   "They are saturated and contain a C=C bond."
+  ],
+  "answer": "C",
+  "explanation": "Alkenes have a double carbon–carbon covalent bond, and this makes them unsaturated. Alkanes are the saturated hydrocarbons, with single bonds only."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.5.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Which compound is an alkene?",
+  "options": [
+   "CH₃CH₂CH=CH₂",
+   "CH₂=CHCl",
+   "CH₃CH₂CH₃",
+   "CH₂=CHCOOH"
+  ],
+  "answer": "A",
+  "explanation": "An alkene is an unsaturated hydrocarbon, so it needs a C=C bond and must contain only carbon and hydrogen. The compounds with chlorine or oxygen have a C=C bond but are not hydrocarbons."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.5.1",
+  "difficulty": "Standard",
+  "prompt": "Ripening bananas give off ethene, C₂H₄. Describe the bonding between the atoms in a molecule of ethene, and explain why ethene is called an unsaturated hydrocarbon.",
+  "marks": 4,
+  "model_answer": "The two carbon atoms are joined by a double covalent bond. Each carbon is joined to two hydrogen atoms by single covalent bonds. Ethene is a hydrocarbon because it contains only carbon and hydrogen, and it is unsaturated because its carbon–carbon bond is not a single bond.",
+  "mark_scheme": "C=C double covalent bond (1); C–H single covalent bonds (1); contains carbon and hydrogen only (1); unsaturated because the carbon–carbon bond is not single (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.5.2",
+  "difficulty": "Standard",
+  "prompt": "One molecule of decane, C₁₀H₂₂, is cracked to give one molecule of octane, C₈H₁₈, and one molecule of another hydrocarbon. What is the other hydrocarbon?",
+  "options": [
+   "Propene, C₃H₆",
+   "Ethene, C₂H₄",
+   "Ethane, C₂H₆",
+   "Methane, CH₄"
+  ],
+  "answer": "B",
+  "explanation": "The equation must balance: C₁₀H₂₂ → C₈H₁₈ + C₂H₄. Two carbon atoms and four hydrogen atoms are left, which is ethene."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.5.2",
+  "difficulty": "Standard",
+  "prompt": "Which conditions are used to crack large alkane molecules?",
+  "options": [
+   "Low temperature and a catalyst",
+   "Low temperature and ultraviolet light",
+   "High temperature and yeast",
+   "High temperature and a catalyst"
+  ],
+  "answer": "D",
+  "explanation": "Breaking the strong covalent bonds in the long chains needs a high temperature, and a catalyst speeds up the reaction. Yeast is used in fermentation."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.5.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Dodecane, C₁₂H₂₆, can be cracked in different ways.\nReaction 1 forms one molecule of an alkane and two molecules of ethene, C₂H₄.\nReaction 2 forms one molecule of hydrogen and one molecule of an alkene only.\nState the conditions for cracking and write a symbol equation for each reaction.",
+  "marks": 4,
+  "model_answer": "Cracking uses a high temperature and a catalyst.\nReaction 1: C₁₂H₂₆ → C₈H₁₈ + 2C₂H₄\nReaction 2: C₁₂H₂₆ → C₁₂H₂₄ + H₂",
+  "mark_scheme": "high temperature (1); catalyst (1); C₁₂H₂₆ → C₈H₁₈ + 2C₂H₄ (1); C₁₂H₂₆ → C₁₂H₂₄ + H₂ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.5.3",
+  "difficulty": "Standard",
+  "prompt": "Fractional distillation of a batch of petroleum gives 16% gasoline and 45% fuel oil. Customers want 27% gasoline and 30% fuel oil. How does cracking help the refinery?",
+  "options": [
+   "It changes fuel oil into gasoline.",
+   "It separates more gasoline from the petroleum.",
+   "It changes gasoline into fuel oil.",
+   "It removes impurities from the fuel oil."
+  ],
+  "answer": "A",
+  "explanation": "There is too much of the large-molecule fraction and too little of the small-molecule fraction. Cracking breaks large molecules into smaller, more useful ones. Distillation only separates what is already present."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.5.3",
+  "difficulty": "Standard",
+  "prompt": "Apart from making more fuel with small molecules, why is cracking carried out?",
+  "options": [
+   "To make carbon dioxide for growing plants",
+   "To make long alkanes for lubricating oil",
+   "To make bitumen for surfacing roads",
+   "To make alkenes for producing polymers"
+  ],
+  "answer": "D",
+  "explanation": "Cracking also produces alkenes, such as ethene, which are the starting materials for polymers and other chemicals, and it can produce hydrogen. Bitumen and lubricating oils contain large molecules, which cracking breaks down."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.5.3",
+  "difficulty": "Standard",
+  "prompt": "A refinery manager says, 'The long-chain fractions sell slowly, but we cannot make enough petrol, and the factory next door wants ethene and hydrogen.' Explain three ways in which cracking helps to solve these problems.",
+  "marks": 3,
+  "model_answer": "Cracking breaks the long-chain molecules that are in surplus into smaller ones. Some of the smaller alkanes can be used as petrol, for which demand is high. Cracking also makes alkenes such as ethene, and hydrogen, which the factory can use.",
+  "mark_scheme": "any three from: uses up surplus long-chain fractions; makes shorter alkanes for petrol, which is in high demand; makes ethene or other alkenes for the factory; makes hydrogen for the factory (1) each"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.5.5",
+  "difficulty": "Standard",
+  "prompt": "Two molecules react in an addition reaction. Which statement about the reaction must be true?",
+  "options": [
+   "The product is a mixture of two compounds.",
+   "Only one product is formed.",
+   "A small molecule such as water is released.",
+   "A hydrogen atom is replaced by another atom."
+  ],
+  "answer": "B",
+  "explanation": "All the atoms of both reactants end up in a single product. Replacing one atom with another is substitution, which gives more than one product."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.5.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Hydrogen bromide reacts with propene in an addition reaction. What is the molecular formula of the product?",
+  "options": [
+   "C₃H₆Br₂",
+   "C₃H₆Br",
+   "C₃H₇Br",
+   "C₃H₅Br"
+  ],
+  "answer": "C",
+  "explanation": "In an addition reaction there is only one product, so it contains every atom of the reactants: C₃H₆ + HBr → C₃H₇Br. C₃H₅Br would mean that a hydrogen atom had been replaced."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.5.5",
+  "difficulty": "Standard",
+  "prompt": "Two reactions both use chlorine.\nReaction 1: C₂H₄ + Cl₂ → C₂H₄Cl₂\nReaction 2: C₂H₆ + Cl₂ → C₂H₅Cl + HCl\nState which one is an addition reaction and explain how the equations show this.",
+  "marks": 2,
+  "model_answer": "Reaction 1 is the addition reaction, because it forms only one product. Reaction 2 forms two products, so it is not addition.",
+  "mark_scheme": "reaction 1 (1); only one product is formed, but reaction 2 forms two (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.5.4",
+  "difficulty": "Standard",
+  "prompt": "Two test-tubes contain colourless liquids, one an alkane and the other an alkene. Aqueous bromine is added to each and the tubes are shaken. What is seen?",
+  "options": [
+   "Alkane: orange to colourless. Alkene: stays orange.",
+   "Alkane: orange to colourless. Alkene: orange to colourless.",
+   "Alkane: stays orange. Alkene: orange to colourless.",
+   "Alkane: stays orange. Alkene: orange to green."
+  ],
+  "answer": "C",
+  "explanation": "The alkene is unsaturated, so it reacts with the bromine and the orange colour disappears. The alkane is saturated and does not react in this test."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.5.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A gas decolourises aqueous bromine. It is passed through more aqueous bromine until no further change is seen. Some gas is left over, and this burns to form only carbon dioxide and water. The original gas contained only hydrocarbons. What was it?",
+  "options": [
+   "A mixture of an alkane and an alkene",
+   "A single alkene",
+   "A mixture of two alkenes",
+   "A single alkane"
+  ],
+  "answer": "A",
+  "explanation": "The unsaturated part, an alkene, reacts with the bromine and is removed. The gas left over is a hydrocarbon that does not react with aqueous bromine, so it is saturated: an alkane. A gas made only of alkenes would all have reacted."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.5.4",
+  "difficulty": "Standard",
+  "prompt": "A technician finds an unlabelled bottle that contains either cyclohexane, a saturated hydrocarbon, or cyclohexene, an unsaturated one. Describe a test that would show which liquid is in the bottle. Give the result for each liquid.",
+  "marks": 3,
+  "model_answer": "Add aqueous bromine to a sample of the liquid and shake it. If the liquid is cyclohexene, the mixture changes from orange to colourless. If it is cyclohexane, the mixture stays orange.",
+  "mark_scheme": "add aqueous bromine (1); cyclohexene: orange to colourless (1); cyclohexane: stays orange or no change (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.5.6",
+  "difficulty": "Standard",
+  "prompt": "What is the structural formula of the product when propene reacts with bromine?",
+  "options": [
+   "CH₂BrCH₂CH₂Br",
+   "CH₃CHBrCH₂Br",
+   "CH₃CH₂CHBr₂",
+   "CH₂BrCH=CH₂"
+  ],
+  "answer": "B",
+  "explanation": "The C=C bond opens and one bromine atom adds to each of its two carbon atoms. The two bromine atoms are therefore on neighbouring carbon atoms."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.5.6",
+  "difficulty": "Standard",
+  "prompt": "But-2-ene is changed into butane. Which reagent and catalyst are used?",
+  "options": [
+   "Steam with an acid catalyst",
+   "Steam with a nickel catalyst",
+   "Hydrogen with an acid catalyst",
+   "Hydrogen with a nickel catalyst"
+  ],
+  "answer": "D",
+  "explanation": "Butane has two more hydrogen atoms than but-2-ene, so hydrogen is added in the presence of a nickel catalyst. Steam with an acid catalyst would give an alcohol."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-11.5.6",
+  "difficulty": "ExamLevel",
+  "prompt": "But-2-ene, CH₃CH=CHCH₃, is used to make several other compounds by addition reactions.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Give the structural formula of the product formed with aqueous bromine or bromine, and state the colour change.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "State the catalyst needed for the reaction with steam, and give the structural formula and the name of the product.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why only one alcohol forms from but-2-ene, but two different alcohols can form from but-1-ene.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) CH₃CHBrCHBrCH₃. The colour changes from orange to colourless.\n(b) An acid catalyst is needed. The product is CH₃CH(OH)CH₂CH₃, which is butan-2-ol.\n(c) But-2-ene is symmetrical, so adding –OH to either carbon of the C=C bond gives butan-2-ol. In but-1-ene the –OH can add to the first or the second carbon, giving butan-1-ol or butan-2-ol.",
+  "mark_scheme": "(a) CH₃CHBrCHBrCH₃ (1); orange to colourless (1)\n(b) acid catalyst (1); CH₃CH(OH)CH₂CH₃ (1); butan-2-ol (1)\n(c) –OH on either carbon of but-2-ene gives the same compound (1); –OH can join to carbon 1 or carbon 2 of but-1-ene, giving different compounds (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.6.4",
+  "difficulty": "Standard",
+  "prompt": "Which is an advantage of making ethanol by fermentation and not from ethene?",
+  "options": [
+   "The process is continuous.",
+   "The ethanol made is purer.",
+   "The rate of reaction is higher.",
+   "The raw material is renewable."
+  ],
+  "answer": "D",
+  "explanation": "The glucose comes from plants such as sugar cane, which can be grown again. The reaction of ethene with steam is faster, continuous and gives purer ethanol."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.6.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A country has no petroleum, plenty of farmland and cheap labour. Which process should it use to make ethanol, and what is a drawback of this choice?",
+  "options": [
+   "Fermentation, but it needs a high temperature and pressure",
+   "Addition of steam to ethene, but the reaction is slow",
+   "Fermentation, but the ethanol must be separated from a dilute solution",
+   "Addition of steam to ethene, but it uses land needed for food"
+  ],
+  "answer": "C",
+  "explanation": "Fermentation uses plant sugars and suits a country with farmland but no petroleum. It gives a dilute aqueous solution, so the ethanol has to be distilled. High temperature and pressure belong to the ethene process."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.6.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A chemical company must choose between making ethanol by fermentation of sugar beet and by adding steam to ethene. Compare the two processes in terms of raw materials, rate, purity of the product and energy used.",
+  "marks": 4,
+  "model_answer": "Fermentation uses sugar from plants, which is renewable, but ethene comes from petroleum, which is not. Fermentation is slow, and the reaction of ethene with steam is fast. Fermentation gives a dilute, impure solution that has to be distilled, but the ethene process gives purer ethanol. Fermentation takes place at a low temperature, while the ethene process needs a high temperature and pressure and so uses more energy.",
+  "mark_scheme": "raw materials: sugar renewable, ethene from finite petroleum (1); rate: fermentation slow, ethene process fast (1); purity: fermentation dilute or impure, ethene process purer (1); energy: ethene process needs high temperature and pressure, fermentation only 25–35 °C (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.6.1",
+  "difficulty": "Standard",
+  "prompt": "Yeast is added to four samples of aqueous glucose. Which conditions give the most ethanol?",
+  "options": [
+   "5 °C, oxygen absent",
+   "30 °C, oxygen absent",
+   "30 °C, oxygen present",
+   "80 °C, oxygen absent"
+  ],
+  "answer": "B",
+  "explanation": "Fermentation needs yeast, a temperature of 25–35 °C and no oxygen. At 5 °C it is very slow, and at 80 °C the enzymes in the yeast are denatured."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.6.1",
+  "difficulty": "Standard",
+  "prompt": "Ethanol is made in industry from ethene and steam. Which conditions are used?",
+  "options": [
+   "30 °C, 1 atm and yeast",
+   "300 °C, 1 atm and a nickel catalyst",
+   "300 °C, 60 atm and an acid catalyst",
+   "450 °C, 200 atm and an iron catalyst"
+  ],
+  "answer": "C",
+  "explanation": "The addition of steam to ethene uses 300 °C, 60 atm (6000 kPa) and an acid catalyst. The first set is for fermentation and the last is for making ammonia in the Haber process."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-11.6.1",
+  "difficulty": "Standard",
+  "prompt": "A small brewery and a petrochemical works both make ethanol.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "The brewery puts aqueous glucose and yeast in a tank fitted with a valve that lets gas out but no air in. State the temperature range, and explain why air must be kept out.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Write the symbol equation for the fermentation of glucose, C₆H₁₂O₆, which forms ethanol and carbon dioxide.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Describe how the petrochemical works makes ethanol from ethene.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) The temperature is 25–35 °C. Air contains oxygen, and fermentation must take place in the absence of oxygen for ethanol to form.\n(b) C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂\n(c) Ethene reacts with steam at 300 °C and 60 atm in the presence of an acid catalyst.",
+  "mark_scheme": "(a) 25–35 °C (1); oxygen must be absent for fermentation to make ethanol, or oxygen in the air would oxidise the ethanol to ethanoic acid (1)\n(b) correct formulae (1); balanced (1)\n(c) steam (1); 300 °C (1); 60 atm or 6000 kPa (1); acid catalyst (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.6.2",
+  "difficulty": "Standard",
+  "prompt": "What are the products of the complete combustion of ethanol?",
+  "options": [
+   "Carbon dioxide and hydrogen",
+   "Carbon dioxide and water",
+   "Carbon and water",
+   "Carbon monoxide and hydrogen"
+  ],
+  "answer": "B",
+  "explanation": "Ethanol contains carbon and hydrogen, which are oxidised to carbon dioxide and water: C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O. Carbon or carbon monoxide would form if there were too little oxygen."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.6.2",
+  "difficulty": "ExamLevel",
+  "prompt": "How many moles of oxygen are needed for the complete combustion of 0.20 mol of ethanol, C₂H₅OH?",
+  "options": [
+   "0.20 mol",
+   "0.40 mol",
+   "0.60 mol",
+   "0.70 mol"
+  ],
+  "answer": "C",
+  "explanation": "The equation is C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O, so 0.20 mol of ethanol needs 0.20 × 3 = 0.60 mol. The value 0.70 mol comes from forgetting that ethanol already contains an oxygen atom."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.6.2",
+  "difficulty": "Standard",
+  "prompt": "A camping stove burns ethanol. Describe the combustion of ethanol when there is plenty of air. Include the appearance of the flame, the energy change and a symbol equation.",
+  "marks": 4,
+  "model_answer": "Ethanol burns with a blue flame. The reaction is exothermic, so it releases thermal energy. It forms carbon dioxide and water: C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O.",
+  "mark_scheme": "blue or clean flame (1); exothermic or gives out heat (1); correct formulae of reactants and products (1); equation balanced (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.6.3",
+  "difficulty": "Standard",
+  "prompt": "A chemist uses ethanol to extract the scent from vanilla pods, because the scent does not dissolve in water. Which property of ethanol is being used?",
+  "options": [
+   "It is a good solvent.",
+   "It can be made by fermentation.",
+   "It burns with a clean flame.",
+   "It is a renewable fuel."
+  ],
+  "answer": "A",
+  "explanation": "The scent dissolves in the ethanol, so ethanol is acting as a solvent. Its other main use, as a fuel, depends on its combustion."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.6.3",
+  "difficulty": "Intro",
+  "prompt": "In Brazil many cars run on ethanol made from sugar cane. Which use of ethanol is this?",
+  "options": [
+   "Monomer",
+   "Fuel",
+   "Solvent",
+   "Catalyst"
+  ],
+  "answer": "B",
+  "explanation": "The ethanol is burned in the engine to release energy, so it is used as a fuel. Ethanol is also widely used as a solvent, but not in this case."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.6.3",
+  "difficulty": "Intro",
+  "prompt": "The label on a bottle of ethanol reads 'Keep away from flames. Removes ink stains.' State the two main uses of ethanol and explain how each part of the label is linked to one of them.",
+  "marks": 4,
+  "model_answer": "Ethanol is used as a fuel, and it must be kept away from flames because it burns easily. It is also used as a solvent, and it removes ink stains because it dissolves the ink.",
+  "mark_scheme": "fuel (1); burns easily (1); solvent (1); dissolves the ink (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.7.2",
+  "difficulty": "Standard",
+  "prompt": "An open bottle of wine turns sour after a few weeks. What has happened to the ethanol in the wine?",
+  "options": [
+   "It has been fermented to glucose.",
+   "It has been dehydrated to ethene.",
+   "It has been reduced to ethane.",
+   "It has been oxidised to ethanoic acid."
+  ],
+  "answer": "D",
+  "explanation": "Bacteria from the air use oxygen to oxidise the ethanol to ethanoic acid. The same change is used to make vinegar."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.7.2",
+  "difficulty": "Standard",
+  "prompt": "Ethanol is warmed with acidified aqueous potassium manganate(VII). What is seen as ethanoic acid forms?",
+  "options": [
+   "Colourless to purple",
+   "Orange to colourless",
+   "Purple to colourless",
+   "Orange to green"
+  ],
+  "answer": "C",
+  "explanation": "Potassium manganate(VII) is purple. As it oxidises the ethanol it is reduced to manganese(II) ions, which look colourless in dilute solution. Orange to colourless is the change for aqueous bromine with an alkene."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.7.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A vinegar maker leaves cider, which contains ethanol, in open barrels. A laboratory makes ethanoic acid from ethanol by using a chemical reagent. Describe how the ethanoic acid forms in each case, name the type of reaction that the ethanol undergoes, and suggest why sealed barrels would not work.",
+  "marks": 5,
+  "model_answer": "In the barrels, bacteria oxidise the ethanol by using oxygen from the air. In the laboratory, ethanol is heated with acidified aqueous potassium manganate(VII). In both cases the ethanol is oxidised. In a sealed barrel there would not be enough oxygen for the bacteria to oxidise the ethanol.",
+  "mark_scheme": "bacteria act on the ethanol in the barrels (1); using oxygen from the air (1); acidified aqueous potassium manganate(VII) in the laboratory (1); oxidation (1); sealed barrels do not let in enough oxygen (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.7.1",
+  "difficulty": "Standard",
+  "prompt": "What are the products when dilute ethanoic acid reacts with calcium carbonate?",
+  "options": [
+   "Calcium ethanoate, carbon dioxide and water",
+   "Calcium hydroxide, carbon dioxide and ethanol",
+   "Calcium ethanoate and hydrogen",
+   "Calcium ethanoate and water only"
+  ],
+  "answer": "A",
+  "explanation": "An acid and a carbonate give a salt, carbon dioxide and water, and the salts of ethanoic acid are ethanoates. Hydrogen forms with a metal, and a salt and water only form with a base."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.7.1",
+  "difficulty": "ExamLevel",
+  "prompt": "What is the formula of magnesium ethanoate?",
+  "options": [
+   "(CH₃COO)₂Mg₂",
+   "CH₃COOMg₂",
+   "CH₃COOMg",
+   "(CH₃COO)₂Mg"
+  ],
+  "answer": "D",
+  "explanation": "The magnesium ion is Mg²⁺ and the ethanoate ion is CH₃COO⁻, so two ethanoate ions are needed for each magnesium ion."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-11.7.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Dilute ethanoic acid is used in three experiments.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Zinc is added to the acid. Name the salt and the gas formed.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Aqueous sodium hydroxide is added to the acid. Write the symbol equation for the reaction.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Sodium carbonate is added to the acid. Describe what is seen, and deduce the number of moles of acid that react with one mole of Na₂CO₃.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The salt is zinc ethanoate and the gas is hydrogen.\n(b) CH₃COOH + NaOH → CH₃COONa + H₂O\n(c) The mixture fizzes. Two moles of acid react: 2CH₃COOH + Na₂CO₃ → 2CH₃COONa + CO₂ + H₂O.",
+  "mark_scheme": "(a) zinc ethanoate (1); hydrogen (1)\n(b) CH₃COONa (1); H₂O with a correct equation (1)\n(c) fizzing or bubbles (1); 2 moles (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.7.3",
+  "difficulty": "Standard",
+  "prompt": "Which mixture gives ethyl ethanoate when it is warmed?",
+  "options": [
+   "Ethanoic acid, ethene and a nickel catalyst",
+   "Ethanol, ethene and an acid catalyst",
+   "Ethanoic acid, ethanol and an acid catalyst",
+   "Ethanol, oxygen and a nickel catalyst"
+  ],
+  "answer": "C",
+  "explanation": "A carboxylic acid reacts with an alcohol in the presence of an acid catalyst to form an ester and water."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.7.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Which equation shows the formation of an ester from propanoic acid and methanol?",
+  "options": [
+   "CH₃CH₂COOH + CH₃OH → CH₃CH₂COOCH₃ + H₂O",
+   "CH₃CH₂COOH + CH₃OH → CH₃CH₂COOCH₃ + H₂",
+   "CH₃COOH + CH₃CH₂OH → CH₃COOCH₂CH₃ + H₂O",
+   "CH₃CH₂COOH + CH₃OH → CH₃COOCH₂CH₃ + H₂O"
+  ],
+  "answer": "A",
+  "explanation": "Propanoic acid keeps its three carbon atoms, and the CH₃ group from methanol is joined to the oxygen. Water is the other product, not hydrogen. The last equation balances but shows ethyl ethanoate, a different ester."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.7.3",
+  "difficulty": "Standard",
+  "prompt": "A student wants to make ethyl butanoate, which smells of pineapple. Name the two organic reactants, state the type of catalyst, and write the symbol equation for the reaction using structural formulae.",
+  "marks": 5,
+  "model_answer": "The reactants are butanoic acid and ethanol, and an acid catalyst is needed.\nCH₃CH₂CH₂COOH + CH₃CH₂OH → CH₃CH₂CH₂COOCH₂CH₃ + H₂O",
+  "mark_scheme": "butanoic acid (1); ethanol (1); acid catalyst, such as concentrated sulfuric acid (1); CH₃CH₂CH₂COOCH₂CH₃ (1); water as the other product (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.8.6",
+  "difficulty": "Standard",
+  "prompt": "Part of a polymer chain is –CH₂–CHCl–CH₂–CHCl–CH₂–CHCl–. What is its repeat unit?",
+  "options": [
+   "–CHCl–",
+   "–CH₂–CHCl–",
+   "–CH₂–CHCl–CH₂–CHCl–",
+   "–CH₂–"
+  ],
+  "answer": "B",
+  "explanation": "The repeat unit is the smallest section that builds the whole chain when it is repeated. The section with four carbon atoms contains two repeat units."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.8.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A polymer chain contains the group –CO–NH– at regular intervals. Which description is correct?",
+  "options": [
+   "A condensation polymer with amide linkages",
+   "An addition polymer with ester linkages",
+   "An addition polymer with amide linkages",
+   "A condensation polymer with ester linkages"
+  ],
+  "answer": "A",
+  "explanation": "The –CO–NH– group is the amide linkage, which is found in condensation polymers such as nylon. The ester linkage is –CO–O–. Addition polymers made from alkenes have only carbon atoms along the chain."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.8.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Two polymer chains are represented as:\nX: –CH₂–CH(C₆H₅)–CH₂–CH(C₆H₅)–CH₂–CH(C₆H₅)–\nY: –O–CH₂–CH₂–O–CO–C₆H₄–CO–O–CH₂–CH₂–O–CO–C₆H₄–CO–\nIdentify each as an addition or a condensation polymer, write the repeat unit of X, and name the linkage in Y.",
+  "marks": 4,
+  "model_answer": "X is an addition polymer, and its repeat unit is –CH₂–CH(C₆H₅)–. Y is a condensation polymer, and it contains ester linkages.",
+  "mark_scheme": "X is an addition polymer (1); –CH₂–CH(C₆H₅)– (1); Y is a condensation polymer (1); ester linkage (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.8.1",
+  "difficulty": "Intro",
+  "prompt": "What is a monomer?",
+  "options": [
+   "The bond that joins two repeat units together",
+   "A small molecule that can join to others to form a polymer",
+   "A large molecule made from many repeat units",
+   "A substance that speeds up polymerisation"
+  ],
+  "answer": "B",
+  "explanation": "Many monomers join together to make one polymer molecule. The large molecule that forms is the polymer."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.8.1",
+  "difficulty": "Standard",
+  "prompt": "Which change makes a polymer?",
+  "options": [
+   "One large alkane molecule splits to form 6 small ones.",
+   "One molecule of propene reacts with one of bromine.",
+   "600 molecules of propene join to form one chain.",
+   "600 molecules of propene are mixed with ethene gas."
+  ],
+  "answer": "C",
+  "explanation": "A polymer is a large molecule built up from many smaller molecules. Mixing does not join the molecules, and splitting a large molecule is the opposite change."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.8.1",
+  "difficulty": "Standard",
+  "prompt": "Starch is a very large molecule that plants make by joining thousands of glucose molecules. Use the words monomer and polymer to describe the relationship between glucose and starch, and explain why a molecule formed from only two glucose units is not called a polymer.",
+  "marks": 3,
+  "model_answer": "Glucose is the monomer and starch is the polymer. A polymer is built up from many monomers, so a molecule with only two units is not large enough to be a polymer.",
+  "mark_scheme": "glucose is the monomer (1); starch is the polymer (1); a polymer is a large molecule made from many monomers, not just two (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.8.7",
+  "difficulty": "Standard",
+  "prompt": "What is the repeat unit of the polymer made from but-2-ene, CH₃CH=CHCH₃?",
+  "options": [
+   "–CH₂–CH(CH₃)–",
+   "–CH₂–CH(C₂H₅)–",
+   "–CH₂–CH₂–CH₂–CH₂–",
+   "–CH(CH₃)–CH(CH₃)–"
+  ],
+  "answer": "D",
+  "explanation": "The two carbon atoms of the C=C bond form the main chain, and each keeps the CH₃ group and the H atom it had. The four carbon atoms do not all become part of the main chain."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.8.7",
+  "difficulty": "ExamLevel",
+  "prompt": "Non-stick pans are coated with a polymer that has the repeat unit –CF₂–CF₂–. What is the monomer?",
+  "options": [
+   "CF₂=CF₂",
+   "CF₂=CF–CF₃",
+   "CF₃–CF₃",
+   "CHF=CHF"
+  ],
+  "answer": "A",
+  "explanation": "To find the monomer, put a double bond between the two carbon atoms of the repeat unit and remove the bonds at the ends. CF₃–CF₃ has no double bond, so it cannot undergo addition polymerisation."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-11.8.7",
+  "difficulty": "ExamLevel",
+  "prompt": "Poly(propenenitrile) is used to make carbon fibre. Its monomer is CH₂=CHCN. The –CN group does not change when the polymer forms.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write the repeat unit of the polymer.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "A different addition polymer has the chain –CH₂–C(CH₃)₂–CH₂–C(CH₃)₂–. Write the structural formula of its monomer.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why propane, C₃H₈, cannot be used to make an addition polymer.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) –CH₂–CH(CN)–\n(b) CH₂=C(CH₃)₂\n(c) Propane is saturated. It has no C=C bond that can open to join the molecules together.",
+  "mark_scheme": "(a) single bond between the two carbon atoms with a bond at each end (1); –CN and H on one carbon and two H atoms on the other (1)\n(b) CH₂=C(CH₃)₂ (1)\n(c) propane has no C=C bond, or is saturated (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.8.2",
+  "difficulty": "Standard",
+  "prompt": "What happens to the bonds when ethene forms poly(ethene)?",
+  "options": [
+   "C–H bonds break and hydrogen gas is released.",
+   "The C=C bonds open and the molecules join in a long chain.",
+   "The C=C bonds stay the same and the molecules attract.",
+   "The C–C bonds break and the chains become shorter."
+  ],
+  "answer": "B",
+  "explanation": "Each ethene molecule uses one part of its double bond to join to its neighbours, which leaves C–C single bonds in the chain. Nothing else is formed."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.8.2",
+  "difficulty": "Standard",
+  "prompt": "Ethene has the molecular formula C₂H₄. A poly(ethene) molecule is made from 5000 ethene molecules. If the ends of the chain are ignored, how many hydrogen atoms does it contain?",
+  "options": [
+   "5000",
+   "10 000",
+   "15 000",
+   "20 000"
+  ],
+  "answer": "D",
+  "explanation": "Addition polymerisation keeps every atom of the monomers. Each ethene molecule has 4 hydrogen atoms, so 5000 × 4 = 20 000."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.8.2",
+  "difficulty": "Standard",
+  "prompt": "Washing-up bowls are often made of poly(ethene). Describe how poly(ethene) is formed from ethene, name the type of polymerisation, and state why poly(ethene) is saturated even though ethene is unsaturated.",
+  "marks": 4,
+  "model_answer": "Many ethene monomers join together to form long chains. This is addition polymerisation. The C=C double bond in each ethene molecule opens so that it can join to the next molecule. The polymer chain contains only single carbon–carbon bonds, so it is saturated.",
+  "mark_scheme": "many ethene monomers join to form a long chain (1); addition polymerisation (1); C=C bonds open or break (1); only single C–C bonds in the polymer (1)"
+ }
+]

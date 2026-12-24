@@ -1,0 +1,1462 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.2.2",
+  "difficulty": "Intro",
+  "prompt": "A plumber pushes at right angles on the end of a wrench with a force of 45 N. The force acts 20 cm from the centre of the pipe.\n\nWhat is the moment of the force about the centre of the pipe?",
+  "options": [
+   "2.25 N m",
+   "9.0 N m",
+   "225 N m",
+   "900 N m"
+  ],
+  "answer": "B",
+  "explanation": "Moment = force × perpendicular distance from the pivot = 45 × 0.20 = 9.0 N m. Leaving the distance in centimetres gives 900, which is in N cm. Dividing force by distance does not give a moment."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A bicycle pedal is 0.17 m from the axle it turns. When the pedal is at its lowest point, directly below the axle, the rider pushes vertically downwards on it with 300 N.\n\nWhat is the moment of this force about the axle?",
+  "options": [
+   "0 N m",
+   "26 N m",
+   "51 N m",
+   "1800 N m"
+  ],
+  "answer": "A",
+  "explanation": "The line of the force passes straight through the axle, so the perpendicular distance from the pivot to the force is zero and there is no moment. The product 300 × 0.17 = 51 N m applies only when the crank is horizontal."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-1.5.2.2",
+  "difficulty": "Standard",
+  "prompt": "A wheel nut needs a moment of 48 N m to loosen it. A driver can push with a force of at most 160 N, at right angles to the handle of a wheel wrench.\n\nDefine the moment of a force. Calculate the shortest wrench that would do the job, and the force needed if a wrench 0.50 m long is used instead.",
+  "marks": 4,
+  "model_answer": "The moment of a force is the force multiplied by the perpendicular distance from the pivot. Distance = moment ÷ force = 48 ÷ 160 = 0.30 m, so the wrench must be at least 0.30 m long. With a 0.50 m wrench the force needed is 48 ÷ 0.50 = 96 N.",
+  "mark_scheme": "force × perpendicular distance from the pivot (1); distance = 48 ÷ 160 (1); 0.30 m (1); 96 N (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.2.5",
+  "difficulty": "Standard",
+  "prompt": "A light rod is pivoted at its centre. On the left, a 4.0 N load hangs 30 cm from the pivot and a 2.0 N load hangs 10 cm from the pivot. A single 5.0 N load hangs on the right.\n\nHow far from the pivot must the 5.0 N load be for the rod to balance?",
+  "options": [
+   "20 cm",
+   "24 cm",
+   "28 cm",
+   "48 cm"
+  ],
+  "answer": "C",
+  "explanation": "The anticlockwise moments add: 4.0 × 30 + 2.0 × 10 = 140 N cm. The distance is 140 ÷ 5.0 = 28 cm. Leaving out the 2.0 N load gives 24 cm, and subtracting its moment gives 20 cm."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.2.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A uniform metre rule of weight 1.5 N is pivoted at the 40 cm mark. It balances horizontally when a small load hangs from the 10 cm mark.\n\nWhat is the weight of the load?",
+  "options": [
+   "0.38 N",
+   "0.50 N",
+   "1.5 N",
+   "4.5 N"
+  ],
+  "answer": "B",
+  "explanation": "The weight of the uniform rule acts at the 50 cm mark, 10 cm from the pivot. The load is 30 cm from the pivot, so load × 30 = 1.5 × 10 and the load is 0.50 N. Turning the distances round gives 4.5 N."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-1.5.2.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A tower crane has a horizontal arm that is balanced on top of a tower. The long side of the arm weighs 20 kN, and this weight acts 12 m from the tower. A load of 12 kN hangs from the long side, 30 m from the tower. A 60 kN counterweight can slide along the short side. The weight of the short side can be ignored.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the distance of the counterweight from the tower when the arm is balanced.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "The 12 kN load is moved inwards until it is 20 m from the tower. Calculate how far the counterweight must be moved, and state the direction.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) Moments of the forces on the long side = 20 × 12 + 12 × 30 = 240 + 360 = 600 kN m. For balance, 60 × d = 600, so d = 10 m.\n(b) The moments on the long side are now 240 + 12 × 20 = 480 kN m. The new distance is 480 ÷ 60 = 8.0 m. The counterweight must move 10 − 8.0 = 2.0 m towards the tower.",
+  "mark_scheme": "(a) adds the two moments on the long side to get 600 kN m (1); equates this to 60 × d (1); 10 m (1). (b) new total moment 480 kN m (1); new distance 8.0 m, so it moves 2.0 m (1); towards the tower (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.2.3",
+  "difficulty": "Standard",
+  "prompt": "A hanging mobile has a light rod supported by a string. A wooden fish of weight 0.60 N hangs 12 cm from the string on one side. A wooden star of weight 0.90 N hangs on the other side.\n\nHow far from the string must the star hang for the rod to balance?",
+  "options": [
+   "6.0 cm",
+   "8.0 cm",
+   "12 cm",
+   "18 cm"
+  ],
+  "answer": "B",
+  "explanation": "The moments must be equal: 0.60 × 12 = 0.90 × d, so d = 7.2 ÷ 0.90 = 8.0 cm. The heavier star must hang closer to the string, which rules out 18 cm."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A light plank is balanced on a log. Ade, of weight 300 N, stands 1.5 m to the left of the log. Bea, of weight 250 N, stands 1.8 m to the right of it. Each of them now moves 0.50 m further from the log.\n\nWhat happens to the plank?",
+  "options": [
+   "It stays balanced, because both moved the same distance",
+   "It tips down on the left, because Ade's moment is now greater",
+   "It tips down on the right, because Bea is further from the log",
+   "It tips down on the right, because Bea's moment is now greater"
+  ],
+  "answer": "B",
+  "explanation": "At first both moments are 450 N m. Afterwards Ade's moment is 300 × 2.0 = 600 N m and Bea's is 250 × 2.3 = 575 N m. The same extra distance adds more moment for the larger force."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-1.5.2.3",
+  "difficulty": "Standard",
+  "prompt": "A gardener uses a steel bar as a lever to lift one edge of a paving slab. The slab pushes down on the bar with a force of 900 N, 0.10 m from the pivot. The gardener pushes down on the other side, 1.2 m from the pivot. The weight of the bar can be ignored.\n\nState the principle of moments and calculate the force the gardener needs to balance the slab.",
+  "marks": 3,
+  "model_answer": "For an object in equilibrium, the total clockwise moment about a pivot equals the total anticlockwise moment about the same pivot. So F × 1.2 = 900 × 0.10 = 90 N m, and F = 90 ÷ 1.2 = 75 N.",
+  "mark_scheme": "when balanced, clockwise moment equals anticlockwise moment about the pivot (1); F × 1.2 = 900 × 0.10 (1); 75 N (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.2.6",
+  "difficulty": "Standard",
+  "prompt": "In an experiment, weights are hung on both sides of a pivoted metre rule and moved until the rule is balanced. The learner wants to show that there is no resultant moment on the rule.\n\nWhich measurements are needed?",
+  "options": [
+   "The mass of the rule and its total length",
+   "Each weight and its distance from the pivot",
+   "Each weight and its distance from the end of the rule",
+   "The total weight and the height of the pivot"
+  ],
+  "answer": "B",
+  "explanation": "A moment is force × perpendicular distance from the pivot, so each weight and its own distance from the pivot are needed. Distances from the end of the rule do not give moments about the pivot."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.2.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A learner balances a pivoted rule with several weights and calculates a total clockwise moment of 0.48 N m and a total anticlockwise moment of 0.47 N m. The distances could be read only to the nearest few millimetres.\n\nWhat is the best conclusion?",
+  "options": [
+   "The rule was not really in equilibrium",
+   "The principle of moments is wrong by a small amount",
+   "The moments are equal within the limits of the measurements",
+   "The clockwise moment must always be slightly larger"
+  ],
+  "answer": "C",
+  "explanation": "The rule was seen to be balanced, and small uncertainties in the distances easily explain a difference of 0.01 N m. The result supports the idea that there is no resultant moment."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.5.2.6",
+  "difficulty": "Standard",
+  "prompt": "Describe an experiment, using a metre rule, a pivot and a set of known weights, to demonstrate that there is no resultant moment on an object in equilibrium. Include how you would use your results.",
+  "marks": 6,
+  "model_answer": "Place the rule on the pivot at its midpoint and adjust it until it balances with no weights on it. Hang known weights on both sides of the pivot. Move the weights until the rule is horizontal and at rest. Measure the distance of each weight from the pivot. Multiply each weight by its distance to find its moment, then add up the clockwise moments and the anticlockwise moments. The two totals are equal, so there is no resultant moment. Repeat with different weights and distances to check.",
+  "mark_scheme": "rule balanced at its midpoint before weights are added (1); known weights hung on both sides and moved until the rule is balanced (1); distance of each weight from the pivot measured (1); moment calculated as weight × distance (1); total clockwise moment compared with total anticlockwise moment and found equal (1); repeated with different weights or distances (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.2.4",
+  "difficulty": "Intro",
+  "prompt": "Which object is in equilibrium?",
+  "options": [
+   "A ball at the highest point of a vertical throw",
+   "A shop sign hanging at rest from a bracket",
+   "A lift that is just starting to move upwards",
+   "A fan blade that is turning faster and faster"
+  ],
+  "answer": "B",
+  "explanation": "The sign has no resultant force and no resultant moment on it. The ball is at rest only for an instant, and its weight is still an unbalanced force on it."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A driver turns a steering wheel by pushing up on its left side and pulling down on its right side with equal forces.\n\nWhich statement about these two forces is correct?",
+  "options": [
+   "They give no resultant force and no resultant moment",
+   "They give a resultant force but no resultant moment",
+   "They give a resultant moment but no resultant force",
+   "They give a resultant force and a resultant moment"
+  ],
+  "answer": "C",
+  "explanation": "The forces are equal and opposite, so the resultant force is zero. Both turn the wheel the same way, so their moments add and the wheel is not in equilibrium."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-1.5.2.4",
+  "difficulty": "Standard",
+  "prompt": "A decorator of weight 700 N stands on a horizontal plank of weight 200 N. The plank rests on two trestles, and everything is at rest. The left trestle pushes up on the plank with a force of 520 N.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State the two conditions that must be met for the plank to be in equilibrium.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the upward force from the right trestle.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) There must be no resultant force on the plank and no resultant moment on it.\n(b) The total downward force is 700 + 200 = 900 N. The upward forces must add to 900 N, so the right trestle pushes up with 900 − 520 = 380 N.",
+  "mark_scheme": "(a) no resultant force (1); no resultant moment (1). (b) total upward force equals 900 N (1); 380 N (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.3.1",
+  "difficulty": "Intro",
+  "prompt": "What is meant by the centre of gravity of an object?",
+  "options": [
+   "The point where all of its weight can be taken to act",
+   "The point where most of its material is found",
+   "The point at the middle of its longest side",
+   "The point where it touches the ground"
+  ],
+  "answer": "A",
+  "explanation": "Gravity acts on every part of an object, but the effect is the same as if all of the weight acted at one point. This point is not always in the middle, and there may be no material there at all."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.3.1",
+  "difficulty": "Standard",
+  "prompt": "Where is the centre of gravity of a plain, uniform circular bangle?",
+  "options": [
+   "At any point on the metal ring",
+   "At the lowest point of the ring",
+   "In the empty space at its centre",
+   "It has none, because its centre is empty"
+  ],
+  "answer": "C",
+  "explanation": "The weight is spread evenly round the ring, so by symmetry it can be taken to act at the centre of the circle. A centre of gravity does not have to be inside the material."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.5.3.1",
+  "difficulty": "Standard",
+  "prompt": "A cricket bat balances on one finger when the finger is much closer to the thick end than to the handle end.\n\nState what is meant by centre of gravity, state where the centre of gravity of the bat is, and explain why it is not halfway along the bat.",
+  "marks": 3,
+  "model_answer": "The centre of gravity is the point where all the weight of an object can be considered to act. For the bat, it is directly above the finger when it balances. It is not halfway along because the weight is not spread evenly: the thick end is heavier than the same length of handle, so the centre of gravity is closer to that end.",
+  "mark_scheme": "the point where the whole weight of the object can be considered to act (1); directly above the finger or balance point (1); more of the weight is in the thick end, so the centre of gravity is nearer to it (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.3.2",
+  "difficulty": "Standard",
+  "prompt": "An irregular flat piece of card hangs freely from a pin and comes to rest. Where is its centre of gravity?",
+  "options": [
+   "Exactly at the pin",
+   "Vertically below the pin",
+   "At the lowest corner of the card",
+   "At the same height as the pin, to one side"
+  ],
+  "answer": "B",
+  "explanation": "If the centre of gravity were to one side, the weight would have a moment about the pin and the card would swing. It comes to rest when the centre of gravity is vertically below the pin."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.3.2",
+  "difficulty": "Standard",
+  "prompt": "To find the centre of gravity of an irregular lamina, a learner hangs it from one hole and draws the line of a plumb line on it. The learner then hangs it from a second hole and draws another line.\n\nWhy is the second line needed?",
+  "options": [
+   "To check that the lamina has the same weight",
+   "To find the point where the two lines cross",
+   "To show that the plumb line is vertical",
+   "To balance the moments about the first hole"
+  ],
+  "answer": "B",
+  "explanation": "The first line shows only that the centre of gravity is somewhere along it. The centre of gravity is also on the second line, so it must be at the point where they cross."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.5.3.2",
+  "difficulty": "Standard",
+  "prompt": "A learner cuts the outline of an island from stiff card.\n\nDescribe an experiment to find the position of the centre of gravity of the card. Include one way to check the result.",
+  "marks": 6,
+  "model_answer": "Make small holes near the edge of the card at three well-separated places. Hang the card from a pin through one hole so that it swings freely, and let it come to rest. Hang a plumb line from the same pin and mark its line on the card. Repeat with the card hanging from the other holes. The centre of gravity is the point where the lines cross. To check, place this point on the tip of a finger or a pencil: the card should balance.",
+  "mark_scheme": "card hung from a pin or hole near its edge so that it can swing freely, and allowed to come to rest (1); plumb line hung from the same pin (1); line of the plumb line marked on the card (1); repeated from at least one other hole (1); centre of gravity is where the lines cross (1); check by balancing the card at this point, or by using a third line (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.3.3",
+  "difficulty": "Intro",
+  "prompt": "Heavy suitcases have to be carried on a coach. Where should they be placed to make the coach as stable as possible?",
+  "options": [
+   "On a rack on the roof",
+   "On the seats of the top deck",
+   "In a compartment below the floor",
+   "On shelves above the passengers"
+  ],
+  "answer": "C",
+  "explanation": "Placing the heavy load low down lowers the centre of gravity of the coach, so it can tilt further before it topples. The higher positions all raise the centre of gravity."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.3.3",
+  "difficulty": "Standard",
+  "prompt": "A tall filing cabinet is tilted slowly to one side and then released. Which condition means that it will topple over?",
+  "options": [
+   "The centre of gravity is higher than it was at the start",
+   "The vertical line through the centre of gravity falls outside the base",
+   "The vertical line through the centre of gravity falls inside the base",
+   "The centre of gravity has moved to a new place in the cabinet"
+  ],
+  "answer": "B",
+  "explanation": "When the line of the weight passes outside the base, the moment of the weight turns the cabinet further over. Tilting raises the centre of gravity at first, but the cabinet still falls back if the line stays inside the base."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.5.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Two flower vases have the same mass and height. Vase R has a wide, thick base and thin sides. Vase S has a narrow base and a thick, heavy rim.\n\nCompare the stability of the vases when each is knocked slightly, and explain the difference. Suggest how vase S could be made more stable without changing its shape.",
+  "marks": 5,
+  "model_answer": "Vase R is more stable. Its thick base puts the centre of gravity low down, and its base is wide. It can be tilted a long way before the vertical line through its centre of gravity passes outside the base, so it usually falls back upright. Vase S has a high centre of gravity and a narrow base, so a small tilt can make it topple. Putting sand or stones in the bottom of vase S would lower its centre of gravity.",
+  "mark_scheme": "R is more stable (1); R has a lower centre of gravity than S (1); R has a wider base than S (1); S topples after a smaller tilt because the line of its weight soon passes outside the base (1); add a heavy material to the bottom of S to lower its centre of gravity (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.6.1",
+  "difficulty": "Standard",
+  "prompt": "A lorry of mass 20 000 kg moves at 2.1 m/s. A car of mass 1400 kg has the same momentum as the lorry.\n\nWhat is the speed of the car?",
+  "options": [
+   "0.15 m/s",
+   "2.1 m/s",
+   "14 m/s",
+   "30 m/s"
+  ],
+  "answer": "D",
+  "explanation": "The momentum of the lorry is 20 000 × 2.1 = 42 000 kg m/s, so the speed of the car is 42 000 ÷ 1400 = 30 m/s. Much less mass needs a much greater speed for the same momentum."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.6.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Trolley P has a mass of 2.0 kg and moves to the right at 3.0 m/s. Trolley Q has a mass of 1.5 kg and moves to the left at 4.0 m/s.\n\nWhat is the size of the total momentum of the two trolleys?",
+  "options": [
+   "0 kg m/s",
+   "1.0 kg m/s",
+   "6.0 kg m/s",
+   "12 kg m/s"
+  ],
+  "answer": "A",
+  "explanation": "Momentum is a vector. P has 6.0 kg m/s to the right and Q has 6.0 kg m/s to the left, so the total is zero. Adding the sizes without directions gives 12 kg m/s."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-1.6.1",
+  "difficulty": "Standard",
+  "prompt": "An arrow of mass 0.025 kg flies at 70 m/s. A basketball of mass 0.60 kg is passed at 4.5 m/s.\n\nDefine momentum. Calculate the momentum of each object, and state which has the greater momentum.",
+  "marks": 4,
+  "model_answer": "Momentum is mass × velocity. For the arrow, p = 0.025 × 70 = 1.75 kg m/s. For the basketball, p = 0.60 × 4.5 = 2.7 kg m/s. The basketball has the greater momentum, even though it is much slower.",
+  "mark_scheme": "mass × velocity (1); arrow 1.75 kg m/s, accept 1.8 kg m/s (1); basketball 2.7 kg m/s (1); basketball has the greater momentum (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.6.2",
+  "difficulty": "Standard",
+  "prompt": "A golf ball of mass 0.046 kg is at rest on a tee. A club is in contact with it for 0.00050 s, and the ball leaves at 60 m/s.\n\nWhat is the average force on the ball?",
+  "options": [
+   "0.0014 N",
+   "2.8 N",
+   "5500 N",
+   "120 000 N"
+  ],
+  "answer": "C",
+  "explanation": "The change in momentum is 0.046 × 60 = 2.76 kg m/s, and F = 2.76 ÷ 0.00050 = 5520 N. The value 2.8 is the impulse in N s, not the force."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.6.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A ball of mass 0.20 kg hits a wall at right angles at 9.0 m/s and bounces straight back at 6.0 m/s.\n\nWhat is the size of the impulse on the ball?",
+  "options": [
+   "0.60 N s",
+   "1.2 N s",
+   "1.8 N s",
+   "3.0 N s"
+  ],
+  "answer": "D",
+  "explanation": "The velocity reverses, so its change is 9.0 + 6.0 = 15 m/s, and the impulse is 0.20 × 15 = 3.0 N s. Subtracting the speeds ignores the change of direction and gives 0.60 N s."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-1.6.2",
+  "difficulty": "ExamLevel",
+  "prompt": "In a crash test, a dummy of mass 70 kg moving at 14 m/s is brought to rest. With an air bag this takes 0.25 s. Without the air bag it takes 0.020 s.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Define impulse.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the impulse needed to stop the dummy.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Calculate the average force on the dummy with the air bag and without it.",
+    "marks": 2
+   },
+   {
+    "label": "d",
+    "prompt": "Use your answers to explain how an air bag reduces injuries.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Impulse is force × the time for which the force acts.\n(b) Impulse = change in momentum = 70 × 14 = 980 N s.\n(c) With the air bag, F = 980 ÷ 0.25 = 3920 N. Without it, F = 980 ÷ 0.020 = 49 000 N.\n(d) The change in momentum is the same in both cases. The air bag makes the dummy take longer to stop, so the average force is much smaller and causes less injury.",
+  "mark_scheme": "(a) force × time for which the force acts (1). (b) 980 N s (1). (c) 3920 N, accept 3900 N (1); 49 000 N (1). (d) the change in momentum or impulse is the same (1); it takes place over a longer time, so the force is smaller (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.6.3",
+  "difficulty": "Standard",
+  "prompt": "A railway wagon of mass 12 000 kg moves at 3.0 m/s and hits a stationary wagon of mass 6000 kg. The wagons join together.\n\nWhat is their speed just after the collision?",
+  "options": [
+   "1.5 m/s",
+   "2.0 m/s",
+   "3.0 m/s",
+   "6.0 m/s"
+  ],
+  "answer": "B",
+  "explanation": "The momentum before is 12 000 × 3.0 = 36 000 kg m/s. The total mass afterwards is 18 000 kg, so the speed is 36 000 ÷ 18 000 = 2.0 m/s. Halving the speed would be right only for equal masses."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.6.3",
+  "difficulty": "Standard",
+  "prompt": "A person of mass 60 kg stands in a small boat of mass 90 kg. Both are at rest. The person jumps forwards off the boat at 1.5 m/s. Resistance from the water can be ignored.\n\nWhat happens to the boat?",
+  "options": [
+   "It moves backwards at 1.0 m/s",
+   "It moves backwards at 1.5 m/s",
+   "It moves backwards at 2.3 m/s",
+   "It moves forwards at 1.0 m/s"
+  ],
+  "answer": "A",
+  "explanation": "The total momentum is zero before the jump, so it is zero afterwards. The person has 90 kg m/s forwards, so the boat has 90 kg m/s backwards and its speed is 90 ÷ 90 = 1.0 m/s."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-1.6.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Two pucks slide towards each other on an air table. Puck A has a mass of 0.50 kg and moves to the right at 4.0 m/s. Puck B has a mass of 0.30 kg and moves to the left at 2.0 m/s. After they collide, puck B moves to the right at 3.0 m/s.\n\nCalculate the velocity of puck A after the collision.",
+  "marks": 4,
+  "model_answer": "Take right as positive. Momentum before = 0.50 × 4.0 − 0.30 × 2.0 = 2.0 − 0.60 = 1.4 kg m/s. After the collision B has 0.30 × 3.0 = 0.90 kg m/s. Momentum is conserved, so A has 1.4 − 0.90 = 0.50 kg m/s. Its velocity is 0.50 ÷ 0.50 = 1.0 m/s to the right.",
+  "mark_scheme": "total momentum before is 1.4 kg m/s, with opposite signs for the two directions (1); states or uses total momentum before equals total momentum after (1); 1.0 m/s (1); to the right (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.6.4",
+  "difficulty": "Standard",
+  "prompt": "A fire hose sends out 15 kg of water every second. The water hits a wall at 20 m/s at right angles and stops without bouncing back.\n\nWhat is the size of the force on the wall?",
+  "options": [
+   "0.75 N",
+   "1.3 N",
+   "35 N",
+   "300 N"
+  ],
+  "answer": "D",
+  "explanation": "Each second, the momentum of the water changes by 15 × 20 = 300 kg m/s. Force is the change in momentum per unit time, so it is 300 N."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.6.4",
+  "difficulty": "Standard",
+  "prompt": "The momentum of a rowing boat rises steadily from 200 kg m/s to 800 kg m/s in 4.0 s.\n\nWhat is the resultant force on the boat?",
+  "options": [
+   "150 N",
+   "200 N",
+   "250 N",
+   "2400 N"
+  ],
+  "answer": "A",
+  "explanation": "Force = change in momentum ÷ time = (800 − 200) ÷ 4.0 = 150 N. Using only the final momentum gives 200 N, and multiplying by the time gives 2400 N."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-1.6.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A ship of mass 9.0 × 10⁶ kg slows from 8.0 m/s to 2.0 m/s in 5.0 minutes as it approaches a port.\n\nDefine resultant force in terms of momentum, and calculate the average resultant force on the ship. State its direction.",
+  "marks": 4,
+  "model_answer": "Resultant force is the change in momentum per unit time. The change in momentum has size $9.0 \\times 10^6 \\times (8.0 - 2.0) = 5.4 \\times 10^7$ kg m/s. The time is 5.0 × 60 = 300 s. $F = \\frac{5.4 \\times 10^7}{300} = 1.8 \\times 10^5$ N, opposite to the direction of motion.",
+  "mark_scheme": "change in momentum per unit time (1); change in momentum of 5.4 × 10⁷ kg m/s (1); divides by 300 s to get 1.8 × 10⁵ N (1); opposite to the motion (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.1.1",
+  "difficulty": "Intro",
+  "prompt": "An archer holds a bow fully drawn, ready to release an arrow. In which energy store does the bent bow hold its extra energy?",
+  "options": [
+   "Kinetic",
+   "Elastic (strain)",
+   "Electrostatic",
+   "Chemical"
+  ],
+  "answer": "B",
+  "explanation": "Bending the bow changes its shape, and energy is stored as elastic (strain) energy. It becomes kinetic energy only when the string is released and the arrow moves."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.1.1",
+  "difficulty": "Standard",
+  "prompt": "During a storm, one part of a cloud gains a large positive charge and another part gains a large negative charge.\n\nWhich energy store increases because the charges are separated?",
+  "options": [
+   "Nuclear",
+   "Electrostatic",
+   "Gravitational potential",
+   "Internal (thermal)"
+  ],
+  "answer": "B",
+  "explanation": "Energy is stored when electric charges are held apart from each other, and this is the electrostatic store. Nuclear energy is stored in the nuclei of atoms and is not changed by separating charges."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.7.1.1",
+  "difficulty": "Standard",
+  "prompt": "Name the main energy store in each of these cases:\n\n(i) water held behind a high dam\n(ii) uranium in a fuel rod\n(iii) a fully charged phone battery\n(iv) hot rock deep underground\n(v) a spinning flywheel",
+  "marks": 5,
+  "model_answer": "(i) Gravitational potential energy, because the water is high up. (ii) Nuclear energy. (iii) Chemical energy. (iv) Internal (thermal) energy. (v) Kinetic energy, because the flywheel is moving.",
+  "mark_scheme": "(i) gravitational potential (1); (ii) nuclear (1); (iii) chemical (1); (iv) internal or thermal (1); (v) kinetic (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.1.2",
+  "difficulty": "Standard",
+  "prompt": "A battery-powered torch is switched on. How is energy first transferred from the chemical store of the battery to the lamp?",
+  "options": [
+   "By heating through the case",
+   "By an electrical current in the wires",
+   "By sound waves in the air",
+   "By light travelling along the wires"
+  ],
+  "answer": "B",
+  "explanation": "The current does electrical work and carries energy from the battery to the lamp. Light transfers energy away from the lamp afterwards. It does not travel along the wires."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.1.2",
+  "difficulty": "Standard",
+  "prompt": "On a cold, sunny day, the dark seats of a parked car become warm even though the air outside is cold.\n\nWhich describes the main energy transfer to the seats?",
+  "options": [
+   "By sound waves, to the internal store",
+   "By electromagnetic waves, to the internal store",
+   "By electromagnetic waves, to the chemical store",
+   "By mechanical work, to the kinetic store"
+  ],
+  "answer": "B",
+  "explanation": "Light and infrared radiation from the Sun are electromagnetic waves. The seats absorb them, and their internal (thermal) energy increases, so they get warmer."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.7.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A battery-powered crane lifts a crate from the ground at a steady speed. The motor of the crane becomes warm and makes a humming noise.\n\nDescribe the energy transfers that take place. Name the stores involved and the ways in which energy is transferred.",
+  "marks": 5,
+  "model_answer": "Energy leaves the chemical store of the battery. It is transferred to the motor by an electrical current, which does electrical work. The motor lifts the crate using a force, so mechanical work is done and the gravitational potential energy of the crate increases. Some energy increases the internal energy of the motor, which then warms the surroundings by heating. A little energy is carried to the surroundings by sound waves.",
+  "mark_scheme": "chemical store of the battery decreases (1); energy transferred to the motor by electrical current or electrical work (1); mechanical work done by a force on the crate (1); gravitational potential store of the crate increases (1); some energy transferred to internal energy of the motor or surroundings by heating, or away by sound waves (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.1.4",
+  "difficulty": "Standard",
+  "prompt": "A rugby player of mass 90 kg runs at 6.0 m/s. What is the player's kinetic energy?",
+  "options": [
+   "270 J",
+   "540 J",
+   "1620 J",
+   "3240 J"
+  ],
+  "answer": "C",
+  "explanation": "$E_k = \\frac{1}{2}mv^2 = \\frac{1}{2} \\times 90 \\times 6.0^2 = 1620$ J. Forgetting to square the speed gives 270 J, and leaving out the half gives 3240 J."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A tractor speeds up from 20 km/h to 60 km/h. By what factor does its kinetic energy increase?",
+  "options": [
+   "3",
+   "6",
+   "9",
+   "40"
+  ],
+  "answer": "C",
+  "explanation": "Kinetic energy depends on the square of the speed. The speed is three times as large, so the kinetic energy is 3² = 9 times as large. The mass and the unit of speed do not matter, because this is a ratio."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-1.7.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A delivery drone of mass 1.8 kg has 90 J of kinetic energy.\n\nCalculate its speed. Then calculate its speed when its kinetic energy has fallen to 45 J, and comment on whether halving the kinetic energy halves the speed.",
+  "marks": 4,
+  "model_answer": "$v^2 = \\frac{2E_k}{m} = \\frac{2 \\times 90}{1.8} = 100$, so $v = 10$ m/s. With 45 J, $v^2 = \\frac{2 \\times 45}{1.8} = 50$, so $v = 7.1$ m/s. Halving the kinetic energy does not halve the speed, because kinetic energy depends on the square of the speed.",
+  "mark_scheme": "rearranges to v² = 2E ÷ m (1); 10 m/s (1); 7.1 m/s (1); the speed is not halved because kinetic energy depends on v² (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.1.5",
+  "difficulty": "Standard",
+  "prompt": "A hiker of mass 65 kg climbs from a height of 1250 m to a height of 1430 m.\n\nWhat is the increase in the hiker's gravitational potential energy?",
+  "options": [
+   "12 kJ",
+   "115 kJ",
+   "796 kJ",
+   "911 kJ"
+  ],
+  "answer": "B",
+  "explanation": "$\\Delta E_p = mg\\Delta h = 65 \\times 9.8 \\times 180 = 115\\,000$ J, or 115 kJ. The change in height is needed, 180 m. Using the final height of 1430 m gives 911 kJ, and leaving out g gives 12 kJ."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.1.5",
+  "difficulty": "Standard",
+  "prompt": "A pump gives 500 kg of water an extra 73.5 kJ of gravitational potential energy.\n\nThrough what height is the water raised?",
+  "options": [
+   "0.015 m",
+   "1.5 m",
+   "15 m",
+   "147 m"
+  ],
+  "answer": "C",
+  "explanation": "The height is 73 500 ÷ (500 × 9.8) = 15 m. Leaving out g gives 147 m, and using 73.5 without changing kilojoules to joules gives 0.015 m."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-1.7.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A ski jumper of mass 72 kg starts from rest and slides down a ramp. The end of the ramp is 45 m lower than the start.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the decrease in the gravitational potential energy of the ski jumper.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the speed of the ski jumper at the end of the ramp if all of this energy became kinetic energy.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Suggest why the real speed is lower than this.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) $\\Delta E_p = mg\\Delta h = 72 \\times 9.8 \\times 45 = 31\\,800$ J.\n(b) $\\frac{1}{2}mv^2 = 31\\,752$, so $v^2 = \\frac{2 \\times 31\\,752}{72} = 882$ and $v = 30$ m/s.\n(c) Friction and air resistance do work against the motion, so some of the energy is transferred to the internal energy of the skis, the snow and the air.",
+  "mark_scheme": "(a) uses mgΔh with 72, 9.8 and 45 (1); 31 800 J, accept 32 000 J (1). (b) equates ½mv² to the answer in (a) (1); 30 m/s, accept 29.7 m/s (1). (c) energy is transferred to internal energy because of friction or air resistance (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.1.3",
+  "difficulty": "Standard",
+  "prompt": "A flow diagram for an electric fan has one input arrow labelled 800 J. One output arrow is labelled \"kinetic energy of the air 620 J\". The other output arrow is labelled \"internal energy of the motor and surroundings\".\n\nWhat value belongs on the second output arrow?",
+  "options": [
+   "180 J",
+   "620 J",
+   "800 J",
+   "1420 J"
+  ],
+  "answer": "A",
+  "explanation": "Energy is conserved, so the outputs must add up to the input: 800 − 620 = 180 J. Adding the two known values would mean that the fan creates energy."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.1.3",
+  "difficulty": "Standard",
+  "prompt": "A rubber ball is dropped, and each bounce is lower than the one before. What has happened to the energy that the ball seems to have lost?",
+  "options": [
+   "It has been destroyed in the collisions",
+   "It has been transferred to the surroundings and to internal energy",
+   "It has been changed into gravitational force",
+   "It is stored as elastic energy until the ball is dropped again"
+  ],
+  "answer": "B",
+  "explanation": "Energy cannot be destroyed. At each bounce some is transferred to the internal energy of the ball and floor, and some is carried away by sound, so less is left to raise the ball."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.7.1.3",
+  "difficulty": "Standard",
+  "prompt": "In one hour a wireless charging pad takes in 24 kJ of electrical energy. The chemical store of the phone battery gains 15 kJ, and the pad warms up as its internal energy rises by 6 kJ. The remaining energy warms the phone.\n\nState the principle of conservation of energy. Calculate the energy that warms the phone, and explain why it is wrong to say that 9 kJ has been \"used up\".",
+  "marks": 4,
+  "model_answer": "Energy cannot be created or destroyed, only transferred from one store to another. The energy that warms the phone is 24 − 15 − 6 = 3 kJ. The 9 kJ that does not reach the battery has not disappeared. It is now internal energy of the pad and the phone, and it spreads out into the surroundings.",
+  "mark_scheme": "energy cannot be created or destroyed, only transferred (1); 24 − 15 − 6 (1); 3 kJ (1); the 9 kJ still exists as internal energy of the pad, phone or surroundings (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.1.6",
+  "difficulty": "Standard",
+  "prompt": "On a Sankey diagram for a sewing machine, the input arrow is 12 mm wide and represents 600 J. The arrow for useful kinetic energy is 4.5 mm wide.\n\nHow much energy is wasted?",
+  "options": [
+   "225 J",
+   "375 J",
+   "450 J",
+   "555 J"
+  ],
+  "answer": "B",
+  "explanation": "The width represents energy, and 1 mm stands for 600 ÷ 12 = 50 J. The useful energy is 4.5 × 50 = 225 J, so the wasted energy is 600 − 225 = 375 J."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A power station burns fuel that supplies 2000 MJ. In the station, 60% of this energy is transferred to the surroundings. In the cables, 8.0% of the electrical energy sent out is transferred to the surroundings.\n\nHow much energy reaches the consumers?",
+  "options": [
+   "640 MJ",
+   "736 MJ",
+   "800 MJ",
+   "1104 MJ"
+  ],
+  "answer": "B",
+  "explanation": "The station sends out 40% of 2000 MJ, which is 800 MJ. The cables lose 8.0% of this 800 MJ, which is 64 MJ, so 736 MJ arrives. Taking 8.0% of the original 2000 MJ gives 640 MJ."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-1.7.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "At a pumped-storage station, 900 MJ of electrical energy is used at night to pump water to a high lake. The pumps and pipes transfer 160 MJ to the surroundings. Next day the water flows back down. Between the lake and the electrical output, another 110 MJ is transferred to the surroundings.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the gravitational potential energy gained by the water.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the electrical energy output next day.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "A Sankey diagram is drawn for the whole process, with 1 cm of width for each 100 MJ. State the width of the input arrow, the arrow for the output and the two arrows for wasted energy.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) 900 − 160 = 740 MJ.\n(b) 740 − 110 = 630 MJ.\n(c) The input arrow is 9.0 cm wide. The electrical output arrow is 6.3 cm wide. The two wasted energy arrows are 1.6 cm and 1.1 cm wide. The output widths add up to 9.0 cm, as they must because energy is conserved.",
+  "mark_scheme": "(a) 740 MJ (1). (b) 630 MJ (1). (c) input 9.0 cm (1); output 6.3 cm (1); wasted energy 1.6 cm and 1.1 cm (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.2.1",
+  "difficulty": "Standard",
+  "prompt": "A weightlifter raises a bar and then holds it perfectly still above their head for 3 seconds.\n\nHow much mechanical work is done on the bar during these 3 seconds?",
+  "options": [
+   "None, because the bar does not move",
+   "None, because no force acts on the bar",
+   "The weight of the bar multiplied by 3 seconds",
+   "The weight of the bar multiplied by its height"
+  ],
+  "answer": "A",
+  "explanation": "Mechanical work transfers energy only when a force moves something. The bar is still, so its energy does not change. Weight multiplied by height is the work that was done earlier, while the bar was being raised."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.2.1",
+  "difficulty": "Intro",
+  "prompt": "The electrical supply does 900 J of electrical work on a food mixer. How much energy is transferred to the mixer from the supply?",
+  "options": [
+   "Less than 900 J, because some is wasted as heat",
+   "Exactly 900 J, because work done equals energy transferred",
+   "More than 900 J, because the motor adds energy",
+   "It cannot be found unless the time is known"
+  ],
+  "answer": "B",
+  "explanation": "Electrical work done is equal to the energy transferred. Some of the 900 J is later wasted by the mixer, but all of it was first transferred from the supply."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.7.2.1",
+  "difficulty": "Standard",
+  "prompt": "A moving goods trolley has 4200 J of kinetic energy. A buffer at the end of the track exerts a force on it and brings it to rest.\n\nState the work done by the trolley against the buffer, explain your answer, and state one store that has gained energy.",
+  "marks": 3,
+  "model_answer": "The work done is 4200 J. Mechanical work done is equal to the energy transferred, and all of the trolley's kinetic energy has been transferred by the time it stops. The energy goes to the elastic (strain) store of the buffer, or to internal energy of the buffer and trolley.",
+  "mark_scheme": "4200 J (1); work done equals the energy transferred, and the trolley loses all its kinetic energy (1); elastic store of the buffer or internal energy of the buffer, trolley or surroundings (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.2.2",
+  "difficulty": "Standard",
+  "prompt": "A horse pulls a barge 1.8 km along a canal with a steady force of 250 N in the direction of motion.\n\nHow much work does the horse do on the barge?",
+  "options": [
+   "0.45 kJ",
+   "7.2 kJ",
+   "139 kJ",
+   "450 kJ"
+  ],
+  "answer": "D",
+  "explanation": "W = Fd = 250 × 1800 = 450 000 J = 450 kJ. The distance must be in metres. Using 1.8 instead of 1800 gives 450 J, or 0.45 kJ."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.2.2",
+  "difficulty": "Standard",
+  "prompt": "A conveyor belt transfers 6.0 kJ of energy to a box by pushing it 24 m along a level floor.\n\nWhat is the force on the box?",
+  "options": [
+   "0.25 N",
+   "4.0 N",
+   "144 N",
+   "250 N"
+  ],
+  "answer": "D",
+  "explanation": "F = W ÷ d = 6000 ÷ 24 = 250 N. Leaving the energy in kilojoules gives 0.25 N, and multiplying 6.0 by 24 gives 144 N."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-1.7.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A piano weighs 2000 N and has to be raised 0.90 m onto a stage. Movers push it up a ramp 4.5 m long with a steady force of 520 N parallel to the ramp.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the work that would be needed to lift the piano straight up onto the stage.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the work done by the movers when they use the ramp.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why the answer to (b) is larger than the answer to (a), and why the movers still choose to use the ramp.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) W = Fd = 2000 × 0.90 = 1800 J.\n(b) W = 520 × 4.5 = 2340 J.\n(c) The movers also do work against friction between the piano and the ramp, which transfers energy to internal energy. They still use the ramp because the force needed, 520 N, is much smaller than the 2000 N needed to lift the piano.",
+  "mark_scheme": "(a) uses force × distance with 2000 and 0.90 (1); 1800 J (1). (b) 2340 J, accept 2300 J (1). (c) extra work is done against friction (1); the ramp needs a smaller force than lifting (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.3.4",
+  "difficulty": "Intro",
+  "prompt": "Which energy resource does not depend on radiation from the Sun?",
+  "options": [
+   "Wind",
+   "Tidal",
+   "Biofuel",
+   "Waves"
+  ],
+  "answer": "B",
+  "explanation": "Tides are caused mainly by the gravitational pull of the Moon. Wind and waves are driven by the Sun heating the Earth, and biofuel comes from plants that needed sunlight."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.3.4",
+  "difficulty": "Standard",
+  "prompt": "How is the energy obtained from ocean waves linked to the Sun?",
+  "options": [
+   "The Sun's light pushes the water into waves",
+   "The Sun heats the air, making winds that produce waves",
+   "The Sun heats the sea bed, which makes the water rise",
+   "The Sun and Moon pull the water upwards twice a day"
+  ],
+  "answer": "B",
+  "explanation": "Uneven heating of the air by the Sun causes winds, and winds blowing over the sea make waves. The pull of the Moon and Sun causes tides, which are a different resource."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.7.3.4",
+  "difficulty": "Standard",
+  "prompt": "An island gets its electricity from three sources: a diesel generator, a hydroelectric station and a geothermal station.\n\nFor each source, explain whether the energy originally came from the Sun.",
+  "marks": 4,
+  "model_answer": "Diesel is a fossil fuel. It formed from living things that got their energy from sunlight, so its energy came from the Sun. In the hydroelectric station, the Sun evaporates water, which later falls as rain on high ground, so this energy also came from the Sun. The geothermal station uses heat from hot rocks inside the Earth, so its energy did not come from the Sun.",
+  "mark_scheme": "diesel: from the Sun, through living things that stored energy from sunlight long ago (1); hydroelectric: from the Sun (1); because the Sun evaporates water that falls as rain on high ground (1); geothermal: not from the Sun, because the energy comes from hot rocks inside the Earth (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.3.1",
+  "difficulty": "Standard",
+  "prompt": "Which parts does a nuclear power station have in common with a coal-fired power station?",
+  "options": [
+   "A furnace, a boiler and a turbine",
+   "A reactor, a turbine and a generator",
+   "A boiler, a turbine and a generator",
+   "A furnace, a reactor and a generator"
+  ],
+  "answer": "C",
+  "explanation": "Both heat water to make steam, which turns a turbine that drives a generator. The nuclear station uses a reactor as its source of heat where the coal station has a furnace."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.3.1",
+  "difficulty": "Standard",
+  "prompt": "A house has solar cells and solar panels on its roof. What does each one do?",
+  "options": [
+   "Cells generate electrical power, panels heat water",
+   "Cells heat water, panels generate electrical power",
+   "Cells store sunlight, panels generate electrical power",
+   "Cells heat water, panels store sunlight for the night"
+  ],
+  "answer": "A",
+  "explanation": "Solar cells transfer energy from light directly into electrical energy. In solar panels, infrared and other radiation from the Sun heats water. The two names are easily confused."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.7.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A geothermal station and a hydroelectric station both generate electrical power.\n\nDescribe how each one does this. State one part of the geothermal station that the hydroelectric station does not need, and explain why.",
+  "marks": 6,
+  "model_answer": "In a geothermal station, water is pumped down to hot rocks underground, where it is heated and becomes steam. The steam turns a turbine, and the turbine drives a generator. In a hydroelectric station, water stored high up behind a dam flows down through pipes and loses gravitational potential energy. The moving water turns the turbine, which drives a generator. The hydroelectric station needs no steam supply, because the moving water pushes the turbine directly.",
+  "mark_scheme": "geothermal: hot rocks underground heat water (1); steam is produced and turns a turbine (1); hydroelectric: water falls from a height, transferring gravitational potential energy to kinetic energy (1); moving water turns a turbine (1); in both, the turbine drives a generator (1); hydroelectric needs no steam or heat source because moving water turns the turbine directly (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.3.5",
+  "difficulty": "Intro",
+  "prompt": "Which process releases energy in the Sun?",
+  "options": [
+   "Burning of hydrogen gas",
+   "Nuclear fission",
+   "Nuclear fusion",
+   "Radioactive decay of uranium"
+  ],
+  "answer": "C",
+  "explanation": "In the Sun, small nuclei join together in nuclear fusion and energy is released. It is not burning, which is a chemical reaction that needs oxygen. Fission is the splitting of large nuclei."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.3.5",
+  "difficulty": "Standard",
+  "prompt": "What happens to the nuclei when energy is released in the centre of the Sun?",
+  "options": [
+   "Large nuclei split into smaller nuclei",
+   "Small nuclei join to make larger nuclei",
+   "Nuclei lose electrons to become ions",
+   "Nuclei combine with oxygen to make new gases"
+  ],
+  "answer": "B",
+  "explanation": "Fusion means joining. Hydrogen nuclei combine to form helium nuclei, and energy is released. Splitting large nuclei is fission, which is used in present-day nuclear power stations."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.7.3.5",
+  "difficulty": "Standard",
+  "prompt": "A learner writes: \"The Sun is a huge ball of burning gas, so one day it will run out of oxygen.\"\n\nCorrect the physics in this statement.",
+  "marks": 3,
+  "model_answer": "The Sun is not burning, because burning is a chemical reaction with oxygen. Its energy is released by nuclear fusion, in which small nuclei such as hydrogen join to form larger nuclei. Fusion does not need oxygen, so running out of oxygen is not what will end it.",
+  "mark_scheme": "the Sun is not burning, or no chemical reaction with oxygen is involved (1); energy is released by nuclear fusion (1); nuclei of hydrogen join to form larger nuclei (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.3.2",
+  "difficulty": "Standard",
+  "prompt": "A planner wants a renewable source whose output can be predicted accurately many years ahead.\n\nWhich source fits best?",
+  "options": [
+   "Wind turbines",
+   "Solar cells",
+   "Tidal barrage",
+   "Natural gas"
+  ],
+  "answer": "C",
+  "explanation": "The times and heights of tides can be calculated years in advance. Wind and sunshine depend on the weather, and natural gas is not renewable."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.3.2",
+  "difficulty": "Standard",
+  "prompt": "Which statement about a nuclear power station is correct?",
+  "options": [
+   "It is renewable, and it produces no waste",
+   "It is renewable, but its output depends on the weather",
+   "It is non-renewable, and it gives off much carbon dioxide while running",
+   "It is non-renewable, but it gives a large, steady output"
+  ],
+  "answer": "D",
+  "explanation": "Nuclear fuel will eventually run out, so it is non-renewable. The station gives large, reliable power with almost no carbon dioxide while it runs, but its radioactive waste must be stored safely."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.7.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A small, windy island burns imported coal to generate all of its electricity. The council proposes to replace the coal station with wind turbines.\n\nEvaluate this proposal. Refer to renewability, reliability and environmental impact, and give a conclusion.",
+  "marks": 6,
+  "model_answer": "Wind is renewable and will not run out, while coal is a fossil fuel that is being used up and has to be brought to the island. Wind turbines release no carbon dioxide or sulfur dioxide while running, whereas burning coal causes air pollution and adds to global warming. However, wind is not reliable: on calm days the turbines generate little or nothing, but coal can be burned whenever it is needed. Turbines can also be noisy, spoil the view and harm birds, and many are needed to match one coal station. Overall the proposal is a good one because the island is windy, as long as there is a back-up such as batteries or a small generator for calm days.",
+  "mark_scheme": "wind is renewable and coal is non-renewable (1); wind releases no polluting gases when running (1); burning coal releases carbon dioxide or other harmful gases (1); wind is unreliable because output falls when there is little wind, while coal can be used at any time (1); a disadvantage of turbines such as noise, effect on the view, harm to birds or the number needed (1); a conclusion that follows from the points made, for example wind with a back-up supply (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.3.6",
+  "difficulty": "Standard",
+  "prompt": "Why are there no fusion power stations supplying homes with electricity today?",
+  "options": [
+   "Fusion absorbs energy, so none can be released",
+   "The fuel for fusion is found only in the Sun",
+   "It is very hard to keep the fuel hot enough for long enough",
+   "Fusion produces more carbon dioxide than burning coal"
+  ],
+  "answer": "C",
+  "explanation": "Fusion needs extremely high temperatures, and controlling fuel that is so hot is very difficult. Research is trying to solve this. Forms of hydrogen used as fuel can be obtained on Earth."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.3.6",
+  "difficulty": "Intro",
+  "prompt": "What is the main aim of large research projects that study nuclear fusion?",
+  "options": [
+   "To make the Sun release more energy",
+   "To generate electrical energy on a large scale",
+   "To find new places to store coal and oil",
+   "To split uranium nuclei more cheaply"
+  ],
+  "answer": "B",
+  "explanation": "Researchers want to use the energy released by fusion to generate electrical energy for many people. Splitting uranium is fission, which is already in use."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.7.3.6",
+  "difficulty": "Standard",
+  "prompt": "Governments spend large sums on research into nuclear fusion, although no fusion power station is supplying electricity to the public.\n\nSuggest two reasons why the research is thought to be worthwhile, and describe one difficulty it has to overcome.",
+  "marks": 3,
+  "model_answer": "A fusion power station could supply electrical energy on a large scale from a small amount of fuel. It would not release carbon dioxide from burning fuel, so it could replace fossil fuel stations. One difficulty is that the fuel must be heated to an extremely high temperature and held in place without touching the walls of its container.",
+  "mark_scheme": "one benefit, for example large amounts of electrical energy or plentiful fuel (1); a second benefit, for example no carbon dioxide while running (1); a difficulty, for example reaching or keeping an extremely high temperature, holding the hot fuel, or getting out more energy than is put in (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.3.7",
+  "difficulty": "Standard",
+  "prompt": "A garden pump has a power input of 2.5 kW and an efficiency of 60%. What is its useful power output?",
+  "options": [
+   "0.24 kW",
+   "1.0 kW",
+   "1.5 kW",
+   "4.2 kW"
+  ],
+  "answer": "C",
+  "explanation": "Useful output = 60% of the input = 0.60 × 2.5 = 1.5 kW. The other 1.0 kW is wasted. An output of 4.2 kW would be greater than the input, which is impossible."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.3.7",
+  "difficulty": "Standard",
+  "prompt": "An LED lamp gives out 4.5 W of useful light and has an efficiency of 30%. What is its total power input?",
+  "options": [
+   "1.35 W",
+   "6.4 W",
+   "15 W",
+   "135 W"
+  ],
+  "answer": "C",
+  "explanation": "Total input = useful output ÷ efficiency = 4.5 ÷ 0.30 = 15 W. Multiplying by 0.30 gives 1.35 W, which cannot be right because the input must be larger than the output."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-1.7.3.7",
+  "difficulty": "ExamLevel",
+  "prompt": "An electric hoist raises bricks of total mass 80 kg through a height of 6.0 m. The electrical energy input to the hoist is 6400 J.\n\nDefine efficiency in terms of energy, and calculate the efficiency of the hoist.",
+  "marks": 4,
+  "model_answer": "Efficiency is the useful energy output divided by the total energy input, multiplied by 100%. The useful output is the gain in gravitational potential energy: $80 \\times 9.8 \\times 6.0 = 4704$ J. Efficiency = $\\frac{4704}{6400} \\times 100\\% = 73.5\\%$, or about 74%.",
+  "mark_scheme": "(useful energy output ÷ total energy input) × 100% (1); useful output from mgΔh with 80, 9.8 and 6.0 (1); 4700 J (1); 74%, accept 73% to 74% (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.3.3",
+  "difficulty": "Intro",
+  "prompt": "Two hairdryers are supplied with the same amount of energy. Hairdryer X is more efficient than hairdryer Y.\n\nWhat does this mean?",
+  "options": [
+   "X transfers a greater proportion of its energy usefully",
+   "X takes less time to use up the energy supplied",
+   "X wastes the same energy as Y but is cheaper",
+   "X creates more energy than it is supplied with"
+  ],
+  "answer": "A",
+  "explanation": "A more efficient device transfers a larger share of its input to useful stores and wastes less. No device can create energy, and efficiency does not measure how quickly energy is transferred."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.3.3",
+  "difficulty": "Standard",
+  "prompt": "Which change makes a car engine more efficient?",
+  "options": [
+   "Filling the fuel tank completely",
+   "Reducing friction between its moving parts",
+   "Using more fuel in every minute",
+   "Fitting a louder exhaust"
+  ],
+  "answer": "B",
+  "explanation": "Less friction means that less energy is transferred to internal energy in the engine, so a greater share is useful. Using more fuel raises both the input and the waste. Extra sound is wasted energy."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.7.3.3",
+  "difficulty": "Standard",
+  "prompt": "The same amount of water is heated from 20 °C to boiling in two ways: in an open pan on a gas flame, and in an electric kettle with a lid and plastic walls. The kettle needs much less energy.\n\nExplain which method is more efficient and why energy is wasted in the other method.",
+  "marks": 3,
+  "model_answer": "The kettle is more efficient. The useful energy gained by the water is the same in both cases, but the kettle needs a smaller energy input, so a greater proportion is useful. With the pan, a lot of the energy from the flame heats the surrounding air and the pan instead of the water, and energy also escapes from the open top.",
+  "mark_scheme": "the kettle is more efficient (1); the same useful energy is transferred to the water from a smaller input (1); with the pan, energy is transferred to the air, the pan or the surroundings (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.4.1",
+  "difficulty": "Intro",
+  "prompt": "A sprinter does 12 000 J of work in 1 minute 20 seconds on an exercise machine. What is the sprinter's average power?",
+  "options": [
+   "100 W",
+   "150 W",
+   "200 W",
+   "10 000 W"
+  ],
+  "answer": "B",
+  "explanation": "The time is 80 s, so P = W ÷ t = 12 000 ÷ 80 = 150 W. Reading 1 minute 20 seconds as 1.20 leads to 10 000, because the time has not been changed to seconds."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.7.4.1",
+  "difficulty": "Standard",
+  "prompt": "Two electric winches raise identical boats through the same height. Winch P takes 30 s and winch Q takes 60 s.\n\nHow do the useful work done and the useful power of the winches compare?",
+  "options": [
+   "Same work, and P has twice the power of Q",
+   "Same work, and P has half the power of Q",
+   "P does twice the work, with the same power as Q",
+   "P does half the work, with the same power as Q"
+  ],
+  "answer": "A",
+  "explanation": "The boats gain the same energy, so the useful work is the same. Power is work done per unit time, so doing the work in half the time needs twice the power."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-1.7.4.1",
+  "difficulty": "Standard",
+  "prompt": "A microwave oven has a useful power output of 800 W. A bowl of soup needs 120 kJ of energy to reach serving temperature.\n\nDefine power, and calculate the time the oven takes to heat the soup. Give your answer in minutes and seconds.",
+  "marks": 4,
+  "model_answer": "Power is the energy transferred per unit time. The energy needed is 120 000 J, so t = ΔE ÷ P = 120 000 ÷ 800 = 150 s. This is 2 minutes 30 seconds.",
+  "mark_scheme": "energy transferred per unit time, or work done per unit time (1); time = energy ÷ power (1); 150 s (1); 2 minutes 30 seconds (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.8.1",
+  "difficulty": "Standard",
+  "prompt": "A statue has a weight of 540 N and stands on a base of area 0.018 m². What pressure does it exert on the ground?",
+  "options": [
+   "9.7 Pa",
+   "3000 Pa",
+   "30 000 Pa",
+   "300 000 Pa"
+  ],
+  "answer": "C",
+  "explanation": "p = F ÷ A = 540 ÷ 0.018 = 30 000 Pa. Multiplying the force by the area gives 9.7, which is not a pressure."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.8.1",
+  "difficulty": "ExamLevel",
+  "prompt": "The heel of a shoe has an area of 4.0 cm² and pushes on the floor with a force of 360 N. What is the pressure on the floor in N/m²?",
+  "options": [
+   "90 N/m²",
+   "9000 N/m²",
+   "90 000 N/m²",
+   "900 000 N/m²"
+  ],
+  "answer": "D",
+  "explanation": "1 m² = 10 000 cm², so the area is 0.00040 m² and p = 360 ÷ 0.00040 = 900 000 N/m². The value 90 is in N/cm². Changing cm² to m² by dividing by 100 instead of 10 000 gives 9000."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-1.8.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A fish tank has a rectangular base 0.80 m long and 0.50 m wide. The total mass of the tank and its contents is 200 kg. The shelf under the whole base can safely withstand a pressure of 6000 Pa.\n\nCalculate the pressure on the shelf, and the greatest extra mass that could be added to the tank safely.",
+  "marks": 5,
+  "model_answer": "The weight is 200 × 9.8 = 1960 N and the area is 0.80 × 0.50 = 0.40 m². The pressure is 1960 ÷ 0.40 = 4900 Pa. The greatest safe force is 6000 × 0.40 = 2400 N, so the extra weight can be 2400 − 1960 = 440 N. The extra mass is 440 ÷ 9.8 = 45 kg.",
+  "mark_scheme": "weight 1960 N (1); area 0.40 m² (1); pressure 4900 Pa (1); greatest safe force 2400 N or greatest total mass 245 kg (1); extra mass 45 kg, accept 44.9 kg (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.8.2",
+  "difficulty": "Intro",
+  "prompt": "Why does a sharp knife cut a tomato more easily than a blunt one, using the same force?",
+  "options": [
+   "The smaller area of the edge gives a larger pressure",
+   "The larger area of the edge gives a larger pressure",
+   "The smaller area of the edge gives a larger force",
+   "The larger area of the edge gives a smaller friction"
+  ],
+  "answer": "A",
+  "explanation": "Pressure is force per unit area. The force is the same, but the sharp edge touches a smaller area, so the pressure on the skin is greater."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.8.2",
+  "difficulty": "Standard",
+  "prompt": "A dancer stands on two flat feet, then rises onto the toes of one foot and stays still.\n\nWhat happens to the force and the pressure on the floor?",
+  "options": [
+   "Force increases, pressure increases",
+   "Force stays the same, pressure increases",
+   "Force stays the same, pressure decreases",
+   "Force increases, pressure stays the same"
+  ],
+  "answer": "B",
+  "explanation": "The dancer's weight has not changed, so the force on the floor is the same. It now acts on a much smaller area, so the pressure is greater. Force and pressure are often confused here."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.8.2",
+  "difficulty": "Standard",
+  "prompt": "A farmer has to drive a heavy tractor across soft, wet soil.\n\nExplain why wide tyres are better than narrow ones for this job. Explain also why the tractor sinks further when it carries a full load of seed.",
+  "marks": 4,
+  "model_answer": "The weight of the tractor is spread over a larger area by wide tyres. Pressure is force per unit area, so the pressure on the soil is smaller and the tyres sink less. When the tractor carries a full load, the downward force is greater. With almost the same area of tyre on the ground, the pressure increases, so the tyres sink further.",
+  "mark_scheme": "wide tyres have a larger area in contact with the soil (1); same force over a larger area gives a smaller pressure, so they sink less (1); a full load increases the downward force (1); greater force on about the same area gives a greater pressure (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.8.3",
+  "difficulty": "Intro",
+  "prompt": "A submarine dives from a depth of 50 m to a depth of 120 m in the sea. What happens to the pressure of the water on its hull?",
+  "options": [
+   "It decreases, because the sea is darker and colder",
+   "It stays the same, because the density has not changed",
+   "It increases, because the submarine is deeper",
+   "It increases, because the submarine's weight is greater"
+  ],
+  "answer": "C",
+  "explanation": "Pressure beneath the surface of a liquid increases with depth. The weight of the submarine does not become greater when it dives."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.8.3",
+  "difficulty": "Standard",
+  "prompt": "Four points are below the surface of still liquids in open containers. At which point is the pressure due to the liquid greatest?",
+  "options": [
+   "20 cm deep in oil of density 0.9 g/cm³",
+   "20 cm deep in brine of density 1.2 g/cm³",
+   "30 cm deep in oil of density 0.9 g/cm³",
+   "30 cm deep in brine of density 1.2 g/cm³"
+  ],
+  "answer": "D",
+  "explanation": "Pressure in a liquid is greater at a greater depth and in a denser liquid, so the deeper point in the denser liquid has the greatest pressure."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.8.3",
+  "difficulty": "Standard",
+  "prompt": "A tall plastic drum is full of water. It has two small, identical holes in its side, one near the top and one near the bottom. Both are closed with plugs.\n\nPredict how the jets of water compare when the plugs are removed at the same moment, and explain your prediction. State how the pressure at the lower hole would change if the drum were filled to the same level with a denser liquid.",
+  "marks": 3,
+  "model_answer": "The water comes out faster from the lower hole. That hole is at a greater depth, and the pressure in a liquid increases with depth, so the water there is pushed out harder. With a denser liquid at the same depth, the pressure at the lower hole would be greater.",
+  "mark_scheme": "jet from the lower hole comes out faster (1); pressure is greater at a greater depth (1); a denser liquid would give a greater pressure at the same depth (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.8.4",
+  "difficulty": "Standard",
+  "prompt": "A diver goes down 12 m in seawater of density 1030 kg/m³. What is the increase in pressure on the diver?",
+  "options": [
+   "1.2 kPa",
+   "12 kPa",
+   "121 kPa",
+   "841 kPa"
+  ],
+  "answer": "C",
+  "explanation": "$\\Delta p = \\rho g \\Delta h = 1030 \\times 9.8 \\times 12 = 121\\,000$ Pa, or 121 kPa. Leaving out g gives 12 kPa."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.8.4",
+  "difficulty": "Standard",
+  "prompt": "A pressure gauge in a tank of cooking oil of density 920 kg/m³ is lowered until its reading has risen by 18 kPa.\n\nHow far has the gauge been lowered?",
+  "options": [
+   "0.0020 m",
+   "0.50 m",
+   "2.0 m",
+   "20 m"
+  ],
+  "answer": "C",
+  "explanation": "The change in depth is 18 000 ÷ (920 × 9.8) = 2.0 m. Leaving out g gives about 20 m, and using 18 without changing kilopascals to pascals gives 0.0020 m."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-1.8.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A storage tank contains a 1.5 m layer of petrol floating on a 0.40 m layer of water. The density of petrol is 740 kg/m³ and the density of water is 1000 kg/m³.\n\nCalculate the difference in pressure between the surface of the petrol and the bottom of the tank.",
+  "marks": 4,
+  "model_answer": "For the petrol, $\\Delta p = \\rho g \\Delta h = 740 \\times 9.8 \\times 1.5 = 10\\,878$ Pa. For the water, $\\Delta p = 1000 \\times 9.8 \\times 0.40 = 3920$ Pa. The total difference is 10 878 + 3920 = 14 800 Pa, or about 15 kPa.",
+  "mark_scheme": "uses ρgΔh for at least one layer (1); petrol 10 900 Pa (1); water 3920 Pa (1); adds to give 14 800 Pa, accept 15 000 Pa (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.1.1.1",
+  "difficulty": "Intro",
+  "prompt": "A substance takes the shape of the bottom of its container but keeps the same volume when it is moved to a larger container.\n\nWhat is the state of the substance?",
+  "options": [
+   "Solid",
+   "Liquid",
+   "Gas",
+   "Solid or gas"
+  ],
+  "answer": "B",
+  "explanation": "A liquid flows to take the shape of its container but has a fixed volume. A gas would spread out to fill the larger container, and a solid would keep its own shape."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.1.1.1",
+  "difficulty": "Standard",
+  "prompt": "A learner fills three identical syringes, one with air, one with water and one with a close-fitting solid plug. The end of each is sealed and the plunger is pushed hard.\n\nIn which syringes does the plunger move in easily?",
+  "options": [
+   "Air only",
+   "Water only",
+   "Air and water only",
+   "Air, water and solid plug"
+  ],
+  "answer": "A",
+  "explanation": "A gas is easily compressed into a smaller volume. Liquids and solids are very hard to compress. Water flows easily, but that does not mean it can be squashed."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-2.1.1.1",
+  "difficulty": "Standard",
+  "prompt": "Fine dry sand can be poured from a bucket and takes the shape of a jar. A learner concludes that sand is a liquid.\n\nExplain what evidence misleads the learner, and why each grain of sand is a solid. Suggest one way in which a heap of sand on a flat tray behaves differently from a liquid.",
+  "marks": 3,
+  "model_answer": "The learner is misled because the sand as a whole flows and takes the shape of its container, which is what a liquid does. Each single grain, however, keeps its own fixed shape and volume, so it is a solid. Sand poured on a flat tray stays in a heap, but a liquid would spread out and have a level surface.",
+  "mark_scheme": "the sand flows or takes the shape of the container like a liquid (1); each grain has a fixed shape and a fixed volume (1); sand can stay in a heap, but a liquid spreads out to a level surface (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.1.1.2",
+  "difficulty": "Intro",
+  "prompt": "On a cold morning, drops of water form on the inside of a window from water vapour in the room.\n\nWhat is this change of state called?",
+  "options": [
+   "Melting",
+   "Freezing",
+   "Condensation",
+   "Evaporation"
+  ],
+  "answer": "C",
+  "explanation": "Water vapour, a gas, changes to liquid water, which is condensation. Evaporation is the change in the opposite direction."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.1.1.2",
+  "difficulty": "Standard",
+  "prompt": "Solid wax is heated until it is liquid, poured into a mould and left until it is hard again.\n\nWhich two changes of state take place, in order?",
+  "options": [
+   "Melting, then solidification",
+   "Melting, then condensation",
+   "Boiling, then solidification",
+   "Condensation, then melting"
+  ],
+  "answer": "A",
+  "explanation": "Solid to liquid is melting, and liquid to solid is solidification, which is also called freezing. Condensation is a gas changing to a liquid, and no gas is involved here."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-2.1.1.2",
+  "difficulty": "Standard",
+  "prompt": "A simple device makes drinking water from seawater. The Sun warms a tray of seawater under a sloping glass cover. Water vapour rises, forms drops on the cooler glass, and the drops run down into a bottle. At night the water in the bottle turns to ice.\n\nName the three changes of state in the order in which they happen, giving the starting state and final state for each.",
+  "marks": 3,
+  "model_answer": "First the seawater evaporates, changing from liquid to gas. Then the water vapour condenses on the glass, changing from gas to liquid. Finally the water in the bottle freezes, or solidifies, changing from liquid to solid.",
+  "mark_scheme": "evaporation, liquid to gas (1); condensation, gas to liquid (1); freezing or solidification, liquid to solid (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.1.2.6",
+  "difficulty": "Standard",
+  "prompt": "Why is a gas much easier to compress than a liquid?",
+  "options": [
+   "The particles of a gas are softer",
+   "The particles of a gas are much further apart",
+   "The particles of a gas attract each other more strongly",
+   "The particles of a gas move more slowly"
+  ],
+  "answer": "B",
+  "explanation": "There are large spaces between gas particles, so they can be pushed closer together. In a liquid the particles are already almost touching. The particles themselves are not squashed."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.1.2.6",
+  "difficulty": "ExamLevel",
+  "prompt": "At room temperature, substance X keeps a fixed shape, while substance Y flows but keeps a fixed volume.\n\nWhat does this suggest about the forces between their particles?",
+  "options": [
+   "Strong enough in X to hold particles in fixed positions, but not in Y",
+   "Strong enough in Y to hold particles in fixed positions, but not in X",
+   "Zero in X, but strong in Y",
+   "Strong in X, but zero in Y"
+  ],
+  "answer": "A",
+  "explanation": "X is a solid, so its particles are held in fixed positions. Y is a liquid: its particles can move past each other, but the forces are still strong enough to keep them close together, so they are not zero."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-2.1.2.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A leak of cooking gas in one corner of a kitchen can soon be smelt all over the room. Water spilt in the same corner stays in a puddle, and an ice cube stays where it is and keeps its shape.\n\nExplain these differences by comparing the forces between the particles, and the motion of the particles, in a gas, a liquid and a solid.",
+  "marks": 6,
+  "model_answer": "In the gas the particles are far apart and the forces between them are very small. They move quickly in all directions, so they spread through the whole room. In the water the particles are close together and the forces between them are strong enough to keep them together, so the volume is fixed. The particles can move past each other, so the water flows into a puddle. In the ice the forces hold the particles in fixed positions. They can only vibrate, so the ice keeps its shape.",
+  "mark_scheme": "gas: negligible forces between particles (1); gas: particles move freely and fast in all directions, so they spread out (1); liquid: forces keep the particles close together, so volume is fixed (1); liquid: particles can move past each other, so it flows (1); solid: strong forces hold particles in fixed positions (1); solid: particles only vibrate, so the shape is fixed (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.1.2.1",
+  "difficulty": "Standard",
+  "prompt": "A learner draws a particle diagram of a liquid. Which description would be correct?",
+  "options": [
+   "Circles in neat rows, with each one touching its neighbours",
+   "Circles in no pattern, with most of them touching",
+   "Circles in no pattern, with wide gaps between them",
+   "Circles in neat rows, with wide gaps between them"
+  ],
+  "answer": "B",
+  "explanation": "Liquid particles are arranged randomly but are still close together, so most of the circles should touch. Drawing wide gaps between them is a common mistake and would represent a gas."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.1.2.1",
+  "difficulty": "Intro",
+  "prompt": "How do the particles in a block of copper move at room temperature?",
+  "options": [
+   "They do not move at all",
+   "They vibrate about fixed positions",
+   "They slide past one another",
+   "They move freely in all directions"
+  ],
+  "answer": "B",
+  "explanation": "The particles of a solid stay in fixed positions but are always vibrating. Sliding past one another describes a liquid, and moving freely describes a gas."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-2.1.2.1",
+  "difficulty": "Standard",
+  "prompt": "A sealed flask contains a small amount of a liquid. It is warmed until all of the liquid has become a gas, which fills the flask.\n\nCompare the arrangement, separation and motion of the particles before and after the change.",
+  "marks": 4,
+  "model_answer": "In the liquid the particles are arranged randomly and are close together, with most of them touching. They move around by sliding past one another. In the gas the arrangement is still random, but the particles are far apart. They move quickly and freely in all directions.",
+  "mark_scheme": "random arrangement in both the liquid and the gas (1); separation: close together in the liquid and far apart in the gas (1); motion in the liquid: particles move past each other (1); motion in the gas: particles move quickly and freely in all directions (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.1.2.2",
+  "difficulty": "Intro",
+  "prompt": "What is true of the particles of a substance at absolute zero?",
+  "options": [
+   "They have the least kinetic energy",
+   "They have the greatest kinetic energy",
+   "They have all changed into a gas",
+   "They have a temperature of 0 °C"
+  ],
+  "answer": "A",
+  "explanation": "Absolute zero, −273 °C, is the lowest possible temperature, at which particles have the least kinetic energy. It is not the same as 0 °C, the melting point of ice."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.1.2.2",
+  "difficulty": "Standard",
+  "prompt": "A laboratory claims to have cooled a sample of gas to −300 °C. Why must this claim be wrong?",
+  "options": [
+   "A gas cannot be cooled below 0 °C",
+   "No thermometer can measure a negative temperature",
+   "No temperature below −273 °C is possible",
+   "The particles would be moving too fast"
+  ],
+  "answer": "C",
+  "explanation": "Cooling reduces the kinetic energy of the particles, and at −273 °C they have the least they can have. There is no lower temperature. Temperatures below 0 °C are quite possible."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-2.1.2.2",
+  "difficulty": "Standard",
+  "prompt": "A metal container of nitrogen gas is moved from a warm room at 20 °C to a freezer at −20 °C.\n\nDescribe how the motion of the nitrogen particles changes. State what would eventually happen to the energy of the particles if the temperature could be lowered as far as possible, and give that temperature.",
+  "marks": 4,
+  "model_answer": "As the temperature falls, the particles move more slowly on average, so their average kinetic energy decreases. If cooling continued, the temperature would approach the lowest possible value, called absolute zero, which is −273 °C. At this temperature the particles would have the least kinetic energy.",
+  "mark_scheme": "particles move more slowly (1); their average kinetic energy decreases (1); at the lowest possible temperature, absolute zero, the particles have least kinetic energy (1); −273 °C (1)"
+ }
+]

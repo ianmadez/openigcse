@@ -1,0 +1,1462 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A list of electromagnetic radiations is written in order: microwaves, infrared, visible light, ultraviolet. Which statement about this list is correct?",
+  "options": [
+   "It is not in order of frequency or wavelength",
+   "It is in order of increasing speed in a vacuum",
+   "It is in order of increasing wavelength",
+   "It is in order of increasing frequency"
+  ],
+  "answer": "D",
+  "explanation": "Going from microwaves to ultraviolet, the frequency rises and the wavelength falls. The tempting mistake is to think that frequency and wavelength rise together. All four travel at the same speed in a vacuum."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.3.1",
+  "difficulty": "Standard",
+  "prompt": "An astronomer has three detectors. Detector P responds only to wavelengths shorter than those of ultraviolet. Which pair of radiations can detector P respond to?",
+  "options": [
+   "Radio waves and X-rays",
+   "Gamma rays and visible light",
+   "Infrared and microwaves",
+   "X-rays and gamma rays"
+  ],
+  "answer": "D",
+  "explanation": "X-rays and gamma rays are the two regions with wavelengths shorter than ultraviolet. Visible light, infrared, microwaves and radio waves all have longer wavelengths than ultraviolet."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-3.3.1",
+  "difficulty": "Standard",
+  "prompt": "Four sources each emit one main type of electromagnetic radiation: a remote control (infrared), a dental machine (X-rays), a phone mast (microwaves) and a desk lamp (visible light).",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "List the four radiations in order of wavelength, starting with the longest.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Name the region of the electromagnetic spectrum that lies between two of the radiations in your list but is not given off by any of these sources.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "State which of the four radiations has the highest frequency, and give a reason based on its wavelength.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Microwaves, infrared, visible light, X-rays.\n(b) Ultraviolet, which lies between visible light and X-rays.\n(c) X-rays have the highest frequency, because they have the shortest wavelength of the four.",
+  "mark_scheme": "(a) microwaves first and X-rays last (1); infrared before visible light in the middle (1). (b) ultraviolet (1). (c) X-rays (1); shortest wavelength (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.3.6",
+  "difficulty": "Standard",
+  "prompt": "A laser pulse is sent from the Earth to a reflector on the Moon, 3.84 × 10⁸ m away. How long does the pulse take to reach the Moon?",
+  "options": [
+   "0.78 s",
+   "1.28 s",
+   "2.56 s",
+   "11.5 s"
+  ],
+  "answer": "B",
+  "explanation": "time = distance ÷ speed = (3.84 × 10⁸) ÷ (3.0 × 10⁸) = 1.28 s. Doubling the distance gives the time for the return journey, which was not asked for."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.3.6",
+  "difficulty": "ExamLevel",
+  "prompt": "An aircraft radar sends a radio pulse through the air. The echo from a storm cloud returns 40 μs (40 × 10⁻⁶ s) after the pulse is sent. How far away is the cloud?",
+  "options": [
+   "600 m",
+   "6000 m",
+   "12 000 m",
+   "24 000 m"
+  ],
+  "answer": "B",
+  "explanation": "The pulse travels at about 3.0 × 10⁸ m/s in air, so it covers 3.0 × 10⁸ × 40 × 10⁻⁶ = 12 000 m there and back. The cloud is half this distance away, 6000 m. Forgetting to halve is the usual mistake."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-3.3.6",
+  "difficulty": "Standard",
+  "prompt": "Light from the Sun travels 1.5 × 10¹¹ m through a vacuum to reach the Earth.\n\nCalculate the time taken in minutes, and state whether radio waves from the Sun take a longer, shorter or equal time.",
+  "marks": 4,
+  "model_answer": "The speed of electromagnetic waves in a vacuum is 3.0 × 10⁸ m/s. Time = distance ÷ speed = (1.5 × 10¹¹) ÷ (3.0 × 10⁸) = 500 s. In minutes this is 500 ÷ 60 = 8.3 minutes. Radio waves take an equal time, because they travel at the same speed in a vacuum.",
+  "mark_scheme": "uses speed 3.0 × 10⁸ m/s (1); time = distance ÷ speed = 500 s (1); 8.3 minutes (1); equal time for radio waves (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.3.2",
+  "difficulty": "Intro",
+  "prompt": "A distant star explodes and sends out gamma rays, visible light and radio waves at the same moment. They travel through empty space to the Earth. In what order do they arrive?",
+  "options": [
+   "Visible light, then gamma rays and radio waves together",
+   "They all arrive at the same time",
+   "Gamma rays, then visible light, then radio waves",
+   "Radio waves, then visible light, then gamma rays"
+  ],
+  "answer": "B",
+  "explanation": "All electromagnetic waves travel at the same speed in a vacuum. It is tempting to think that gamma rays win because of their high frequency, but frequency makes no difference to the speed in a vacuum."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "In a vacuum, wave X has twice the frequency of wave Y. Both are electromagnetic waves. How do the speed and wavelength of X compare with those of Y?",
+  "options": [
+   "Half the speed, half the wavelength",
+   "Twice the speed, same wavelength",
+   "Same speed, half the wavelength",
+   "Same speed, twice the wavelength"
+  ],
+  "answer": "C",
+  "explanation": "Both waves have the same speed in a vacuum. Speed = frequency × wavelength, so doubling the frequency must halve the wavelength."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-3.3.2",
+  "difficulty": "Standard",
+  "prompt": "A learner writes: 'X-rays carry more energy than microwaves, so an X-ray signal from a spacecraft would reach the Earth sooner than a microwave signal sent at the same time.'\n\nExplain whether the learner's conclusion is correct.",
+  "marks": 2,
+  "model_answer": "The conclusion is wrong. X-rays and microwaves are both electromagnetic waves, so they travel at the same high speed through the vacuum of space. They cover the same distance in the same time and arrive together.",
+  "mark_scheme": "both are electromagnetic waves, which all have the same speed in a vacuum (1); so the signals take the same time and the conclusion is wrong (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.3.3",
+  "difficulty": "Intro",
+  "prompt": "A shop attaches a small tag to each jacket. A gate at the door sends out a signal, and the tag replies with its identity number. This is radio frequency identification (RFID). Which region of the spectrum does it use?",
+  "options": [
+   "Radio waves",
+   "X-rays",
+   "Infrared",
+   "Ultraviolet"
+  ],
+  "answer": "A",
+  "explanation": "RFID stands for radio frequency identification, and it uses radio waves. X-rays are used by security scanners to look inside bags, which is a different job."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.3.3",
+  "difficulty": "Standard",
+  "prompt": "Which row of uses matches the radiations infrared, ultraviolet and gamma rays, in that order?",
+  "options": [
+   "Satellite television; sterilising water; scanning luggage",
+   "Thermal imaging; treating cancer; detecting fake bank notes",
+   "Detecting fake bank notes; intruder alarms; satellite television",
+   "Intruder alarms; detecting fake bank notes; sterilising medical equipment"
+  ],
+  "answer": "D",
+  "explanation": "Intruder alarms detect the infrared given off by a warm body, ultraviolet makes security marks on bank notes glow, and gamma rays kill bacteria on medical equipment. Satellite television uses microwaves."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-3.3.3",
+  "difficulty": "Standard",
+  "prompt": "A hospital uses several kinds of electromagnetic radiation.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Name the radiation used to make an image of a broken wrist.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "A sealed packet of plastic syringes must be sterilised without opening it or heating it. Name a suitable radiation and explain why it can do this.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Describe how infrared radiation could be used to find an inflamed joint without touching the patient.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) X-rays.\n(b) Gamma rays. They pass through the sealed packet and kill the bacteria on the syringes, without the heating that would melt the plastic.\n(c) A thermal imaging camera detects the infrared radiation given out by the skin. The inflamed joint is warmer, so it gives out more infrared and shows up on the image.",
+  "mark_scheme": "(a) X-rays (1). (b) gamma rays (1); penetrate the packaging (1); kill bacteria or other microorganisms (1). (c) thermal imaging camera detects infrared given out by the body (1); warmer area emits more infrared and stands out (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.3.4",
+  "difficulty": "Standard",
+  "prompt": "A technician stands for too long near a powerful microwave transmitter while it is switched on. What is the main danger to the technician?",
+  "options": [
+   "Mutation of cells leading to cancer",
+   "Sunburn and damage to the eyes",
+   "Burns to the skin only, with no effect deeper inside",
+   "Internal heating of body cells"
+  ],
+  "answer": "D",
+  "explanation": "Microwaves are absorbed by water in body tissue and heat cells inside the body. Mutation is linked with X-rays and gamma rays, skin burns with infrared, and sunburn with ultraviolet."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.3.4",
+  "difficulty": "Standard",
+  "prompt": "Welders wear a dark face shield and cover their arms because the welding arc gives out a lot of ultraviolet. Which long-term harm does this protect them from?",
+  "options": [
+   "Skin cancer and eye conditions",
+   "Heating of organs deep in the body",
+   "Poisoning of the blood",
+   "Loss of hearing"
+  ],
+  "answer": "A",
+  "explanation": "Ultraviolet damages surface cells and the eyes, which can lead to skin cancer and eye conditions such as cataracts. It does not reach organs deep in the body."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-3.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A radiographer takes about 40 X-ray images each day and stands behind a lead screen for every one. A patient who has one X-ray image does not use a screen.\n\nDescribe the harm that X-rays can do to the body and explain why the radiographer needs the screen although the patient does not.",
+  "marks": 4,
+  "model_answer": "X-rays can damage cells in the body or cause mutations, and these can lead to cancer. The risk rises with the amount of exposure. The patient has only one short exposure, so the risk is small and is outweighed by the benefit of the image. The radiographer would be exposed about 40 times every day, so the total exposure would become dangerous without the lead screen to absorb the X-rays.",
+  "mark_scheme": "X-rays damage or kill cells (1); they can cause mutation or cancer (1); the patient has a single short exposure so the risk is low (1); the radiographer's repeated exposures would add up to a large total, so the lead must absorb the X-rays (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.3.7",
+  "difficulty": "Standard",
+  "prompt": "A phone maker uses microwaves, not long-wavelength radio waves, to link its phones to the network. Which is a reason for this choice?",
+  "options": [
+   "Microwaves need only a short aerial, which fits inside the phone",
+   "Microwaves travel faster through air than radio waves",
+   "Microwaves travel along glass fibres built into the phone",
+   "Microwaves cannot pass through any walls, so calls stay private"
+  ],
+  "answer": "A",
+  "explanation": "Microwaves have a short wavelength, so a short aerial can send and receive them, and they can also penetrate some walls. They do not travel faster: all electromagnetic waves have about the same speed in air."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.3.7",
+  "difficulty": "Standard",
+  "prompt": "A Bluetooth speaker plays clearly when the phone is in the same room. When the phone is taken into the next room, the sound breaks up. What is the best explanation?",
+  "options": [
+   "The radio waves slow down in the wall and arrive too late",
+   "The radio waves pass through the wall but are weakened by it",
+   "The radio waves cannot pass through walls at all",
+   "The infrared waves are blocked by the wall"
+  ],
+  "answer": "B",
+  "explanation": "Bluetooth uses radio waves. These pass through walls, but the signal is weakened on doing so. If the wall blocked them completely there would be no sound at all, not broken sound."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-3.3.7",
+  "difficulty": "ExamLevel",
+  "prompt": "A town replaces its copper cables with optical fibres to supply cable television and high-speed broadband. Each home still uses wireless internet indoors.\n\nExplain why infrared is a good choice for the fibres and why microwaves are a good choice for the wireless link inside the home.",
+  "marks": 4,
+  "model_answer": "Glass is transparent to some infrared, so the signal can travel a long way along the fibre. Short wavelength infrared can also carry data at a high rate, which television and broadband need. Inside the home, microwaves can penetrate some walls, so the signal reaches other rooms. They need only a short aerial, which fits inside a laptop or phone.",
+  "mark_scheme": "glass is transparent to some infrared (1); infrared carries a high rate of data (1); microwaves can penetrate some walls (1); microwaves need only a short aerial (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.3.5",
+  "difficulty": "Standard",
+  "prompt": "A dish fixed to the wall of a house receives direct broadcast satellite television and never needs to turn. Which waves and which type of satellite are used?",
+  "options": [
+   "Microwaves and a geostationary satellite",
+   "Infrared and a geostationary satellite",
+   "Microwaves and a low orbit satellite",
+   "Ultraviolet and a low orbit satellite"
+  ],
+  "answer": "A",
+  "explanation": "Satellite television uses microwaves. A geostationary satellite stays above the same point on the Equator, so a fixed dish always points at it. A low orbit satellite moves quickly across the sky."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Two satellite phones are used in the Sahara. Phone X uses a satellite 800 km above the ground. Phone Y uses a satellite 36 000 km above the ground. Which statement is correct?",
+  "options": [
+   "X uses a geostationary satellite and has a shorter signal delay",
+   "X uses a low orbit satellite and has a shorter signal delay",
+   "Y uses a geostationary satellite and has a shorter signal delay",
+   "Y uses a low orbit satellite and has a longer signal delay"
+  ],
+  "answer": "B",
+  "explanation": "A height of 800 km is a low orbit and 36 000 km is the geostationary height. Both signals are microwaves with the same speed, so the shorter path of phone X gives the shorter delay."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-3.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A ship in the Atlantic Ocean uses a satellite phone that works through a geostationary satellite. The satellite is 3.6 × 10⁷ m from both the ship and the ground station. The waves travel at 3.0 × 10⁸ m/s.\n\nName the type of electromagnetic wave used, and calculate the time for the signal to go from the ship to the ground station by way of the satellite.",
+  "marks": 4,
+  "model_answer": "The phone uses microwaves. The signal goes up to the satellite and down again, a distance of 2 × 3.6 × 10⁷ = 7.2 × 10⁷ m. Time = distance ÷ speed = (7.2 × 10⁷) ÷ (3.0 × 10⁸) = 0.24 s.",
+  "mark_scheme": "microwaves (1); total distance = 7.2 × 10⁷ m (1); time = distance ÷ speed (1); 0.24 s (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.3.8",
+  "difficulty": "Standard",
+  "prompt": "A sensor sends its reading along a wire as a voltage. Which list of voltages, taken one after another, is most likely to come from a digital signal?",
+  "options": [
+   "0 V, 0.7 V, 1.3 V, 2.0 V, 2.7 V, 3.3 V",
+   "5 V, 0 V, 0 V, 5 V, 0 V, 5 V",
+   "1.2 V, 1.9 V, 2.7 V, 3.1 V, 2.6 V, 1.8 V",
+   "5 V, 4.6 V, 4.1 V, 3.7 V, 3.2 V, 2.8 V"
+  ],
+  "answer": "B",
+  "explanation": "A digital signal has only two values, here 0 V and 5 V. The other lists pass through many values, which is what an analogue signal does."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.3.8",
+  "difficulty": "Intro",
+  "prompt": "What is the difference between an analogue signal and a digital signal?",
+  "options": [
+   "Analogue travels as sound; digital travels as light",
+   "Analogue varies continuously; digital has only two values",
+   "Analogue has only two values; digital varies continuously",
+   "Analogue has a low frequency; digital has a high frequency"
+  ],
+  "answer": "B",
+  "explanation": "An analogue signal can take any value in a range, while a digital signal is only high or low (1 or 0). Either kind can be carried by light or by an electrical voltage."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-3.3.8",
+  "difficulty": "Standard",
+  "prompt": "A mercury thermometer and an electronic weather station both record the temperature on a roof. The station sends each reading to a computer as a code such as 10110010.\n\nExplain which of the two instruments gives an analogue output and which sends a digital signal.",
+  "marks": 2,
+  "model_answer": "The mercury thermometer is analogue, because the length of the thread changes smoothly and can take any value within its range. The weather station sends a digital signal, because the code is made of only two values, 1 and 0.",
+  "mark_scheme": "thermometer is analogue because the output varies continuously and can take any value (1); station is digital because the signal has only two states, 1 and 0 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.3.9",
+  "difficulty": "Standard",
+  "prompt": "A singer's voice is picked up by a microphone, which produces a voltage that rises and falls exactly as the sound wave does. The voltage goes straight to an amplifier. What kind of signal is sent along the cable?",
+  "options": [
+   "Digital, because the voltage changes with time",
+   "Analogue, because the voltage varies continuously",
+   "Digital, because the voltage is electrical",
+   "Analogue, because sound can never be sent digitally"
+  ],
+  "answer": "B",
+  "explanation": "The voltage copies the smooth changes of the sound wave, so it is analogue. Being electrical does not make a signal digital, and sound can also be sent digitally once it has been converted."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.3.9",
+  "difficulty": "Standard",
+  "prompt": "Music is streamed from a website to a phone as a stream of 1s and 0s. The listener hears it through earphones. What must happen inside the phone or earphones?",
+  "options": [
+   "The digital signal is converted to an analogue signal",
+   "The digital signal is played directly as ultrasound",
+   "The analogue signal is slowed down to the speed of sound",
+   "The analogue signal is converted to a digital signal"
+  ],
+  "answer": "A",
+  "explanation": "The music arrives as a digital signal, but the earphones must move smoothly back and forth, so it is changed into an analogue voltage first. The reverse change happens when the music is recorded."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-3.3.9",
+  "difficulty": "ExamLevel",
+  "prompt": "An old telephone line carried a caller's voice as a voltage with the same pattern as the sound. A modern internet call sends the same voice as a set of pulses.\n\nState the type of signal used in each case, and describe how the voice is changed so that it can be sent as pulses.",
+  "marks": 4,
+  "model_answer": "The old line used an analogue signal and the internet call uses a digital signal. For the internet call, the microphone first turns the sound into an analogue voltage. The size of this voltage is measured many times each second, and each value is turned into a code of 1s and 0s, which is sent as pulses.",
+  "mark_scheme": "old line is analogue (1); internet call is digital (1); microphone's voltage is measured or sampled at regular short intervals (1); each value is converted to a code of 1s and 0s, or on and off pulses (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.3.10",
+  "difficulty": "Standard",
+  "prompt": "A digital signal travels along 200 km of optical fibre and becomes weak and noisy. A regenerator restores it perfectly. Why is this possible?",
+  "options": [
+   "The noise travels more slowly than the signal",
+   "The regenerator amplifies the signal and the noise equally",
+   "Each pulse only has to be recognised as high or low",
+   "Digital signals do not pick up any noise in the fibre"
+  ],
+  "answer": "C",
+  "explanation": "A digital signal has two values only, so as long as each can be recognised a clean copy can be made. Digital signals do pick up noise; the benefit is that the noise can be removed. Amplifying both equally is what happens with analogue signals."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.3.10",
+  "difficulty": "ExamLevel",
+  "prompt": "A company changes from analogue to digital signals on the same undersea cable. Which pair of benefits should it expect?",
+  "options": [
+   "Higher rate of data transmission and longer range",
+   "Higher rate of data transmission and shorter range",
+   "Higher wave speed in the cable and longer range",
+   "Higher wave speed in the cable and no loss of energy"
+  ],
+  "answer": "A",
+  "explanation": "Digital signalling increases the rate at which data can be sent and, because the signal can be accurately regenerated, the range. The speed of the waves in the cable does not change and energy is still lost along the way."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-3.3.10",
+  "difficulty": "ExamLevel",
+  "prompt": "A radio play is sent from Lisbon to a relay station 900 km away. It is sent once as an analogue signal and once as a digital signal. Both signals become weaker and pick up noise on the way, and both are boosted at stations along the route.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain why the play sounds worse after several boosts when it is sent as an analogue signal.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why the digital version sounds as good as the original.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "State one other benefit of sending the play digitally.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) An amplifier boosts the noise together with the analogue signal. The noise adds up at each station, so the final sound is distorted or crackly.\n(b) A digital pulse is either high or low. Even when noise is present, each pulse can still be recognised and replaced by a clean new one, so the original signal is regenerated accurately and the noise is removed.\n(c) Data can be transmitted at a higher rate.",
+  "mark_scheme": "(a) noise is amplified along with the signal (1); noise builds up at each boost, changing the signal (1). (b) signal has only two values, which can still be recognised (1); clean pulses are regenerated and the noise is removed (1). (c) higher rate of transmission of data, or more programmes on the same link, or increased range (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.4.1",
+  "difficulty": "Intro",
+  "prompt": "A drummer strikes a drum and then rests a hand flat on the skin. The sound stops at once. Why?",
+  "options": [
+   "The hand removes the air next to the skin",
+   "The hand makes the skin vibrate too fast to hear",
+   "The hand absorbs the sound already in the air",
+   "The hand stops the skin vibrating"
+  ],
+  "answer": "D",
+  "explanation": "The vibrating skin is the source of the sound. When the hand stops the vibration, no more sound is produced."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.4.1",
+  "difficulty": "Intro",
+  "prompt": "A flute is played in a quiet room. Which part vibrates to produce the note?",
+  "options": [
+   "The metal keys",
+   "The air inside the flute",
+   "The player's vocal cords",
+   "The air in the whole room, before the flute is blown"
+  ],
+  "answer": "B",
+  "explanation": "Blowing across the hole sets the column of air inside the flute vibrating, and this is the source of the note. Vocal cords make the sound in singing, not in flute playing."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-3.4.1",
+  "difficulty": "Standard",
+  "prompt": "A loudspeaker is laid flat, facing upwards, and a few grains of dry rice are placed on its cone. When a low note is played, the rice jumps up and down.\n\nState what the rice shows about the cone, and describe how the cone produces a sound that reaches a listener.",
+  "marks": 3,
+  "model_answer": "The jumping rice shows that the cone is vibrating. As the cone moves up and down it pushes and pulls on the air next to it, so the air particles vibrate too. The vibration is passed from particle to particle through the air until it reaches the listener's ear.",
+  "mark_scheme": "cone is vibrating (1); cone makes the air next to it vibrate (1); vibrations are passed on through the air to the ear (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.4.10",
+  "difficulty": "Standard",
+  "prompt": "A sound wave passes a tiny pressure sensor. At one instant the sensor reads slightly above normal air pressure. What is passing the sensor?",
+  "options": [
+   "A compression, where the particles are further apart",
+   "A compression, where the particles are closer together",
+   "A rarefaction, where the particles are further apart",
+   "A rarefaction, where the particles are closer together"
+  ],
+  "answer": "B",
+  "explanation": "Higher pressure means the air particles are closer together than normal, which is a compression. A rarefaction is a region of lower pressure with particles further apart."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.4.10",
+  "difficulty": "ExamLevel",
+  "prompt": "A note of frequency 170 Hz travels through air at 340 m/s. What is the distance from the centre of a compression to the centre of the nearest rarefaction?",
+  "options": [
+   "0.50 m",
+   "1.0 m",
+   "2.0 m",
+   "4.0 m"
+  ],
+  "answer": "B",
+  "explanation": "Wavelength = speed ÷ frequency = 340 ÷ 170 = 2.0 m. This is the distance between neighbouring compressions. A rarefaction lies midway between them, so the distance is 1.0 m."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-3.4.10",
+  "difficulty": "Standard",
+  "prompt": "A long slinky spring lies on a bench. A learner pushes one end in and pulls it out again and again to model a sound wave in air.\n\nDescribe what represents a compression and a rarefaction in the spring, and state how the pressure in air differs between the two regions of a real sound wave.",
+  "marks": 3,
+  "model_answer": "A compression is a region where the coils are bunched closer together than normal, just as air particles are closer together. A rarefaction is a region where the coils are spread further apart, just as air particles are further apart. In air, the pressure is higher in a compression than in a rarefaction.",
+  "mark_scheme": "compression: coils or particles closer together (1); rarefaction: coils or particles further apart (1); pressure is higher in a compression than in a rarefaction (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.4.2",
+  "difficulty": "Standard",
+  "prompt": "A siren on a pole sends sound due east through still air. How do the air particles in the path of the sound move?",
+  "options": [
+   "They vibrate north and south while moving slowly east",
+   "They vibrate east and west about a fixed position",
+   "They vibrate up and down about a fixed position",
+   "They travel east with the sound at the speed of the wave"
+  ],
+  "answer": "B",
+  "explanation": "Sound is longitudinal, so the particles vibrate parallel to the direction of travel. The energy travels east, but the particles are not carried along with the wave."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.4.2",
+  "difficulty": "Standard",
+  "prompt": "Which of these waves is the same type of wave as sound, with vibrations parallel to the direction of travel?",
+  "options": [
+   "A ripple on a pond",
+   "A light wave",
+   "A seismic S-wave",
+   "A seismic P-wave"
+  ],
+  "answer": "D",
+  "explanation": "Sound and seismic P-waves are longitudinal. Ripples on water, light and seismic S-waves are all modelled as transverse, with vibrations at right angles to the direction of travel."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-3.4.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A candle flame is placed just in front of a large loudspeaker that plays a very low note. The flame leans towards and away from the loudspeaker over and over again, but does not move from side to side.\n\nExplain what this shows about sound waves, and why the flame is not simply blown away from the loudspeaker.",
+  "marks": 3,
+  "model_answer": "The flame moves in the same way as the air around it. It moves back and forth along the direction in which the sound travels, so sound is a longitudinal wave. The flame is not blown away because the air particles vibrate about fixed positions; the wave transfers energy, not air, to the far side of the room.",
+  "mark_scheme": "air vibrates parallel to the direction of travel of the sound (1); so sound is longitudinal (1); air particles only vibrate about fixed positions and do not travel with the wave (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.4.3",
+  "difficulty": "Standard",
+  "prompt": "Four tuning devices give out sound at 12 Hz, 250 Hz, 18 000 Hz and 26 000 Hz. How many of these can a young person with normal hearing expect to hear?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": "B",
+  "explanation": "The audible range is about 20 Hz to 20 000 Hz. Only 250 Hz and 18 000 Hz lie inside it. The 12 Hz sound is too low and the 26 000 Hz sound is too high."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.4.3",
+  "difficulty": "Standard",
+  "prompt": "An elephant makes a rumble of frequency 15 Hz. Another elephant 2 km away responds, but a guide standing beside the first elephant hears nothing. Why?",
+  "options": [
+   "The frequency is below the range of human hearing",
+   "The sound has zero amplitude close to the elephant",
+   "The sound can travel only through the ground",
+   "The frequency is above the range of human hearing"
+  ],
+  "answer": "A",
+  "explanation": "Humans hear from about 20 Hz to 20 000 Hz, so 15 Hz is just too low. A loud 15 Hz sound is still inaudible to people."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-3.4.3",
+  "difficulty": "Intro",
+  "prompt": "A company sells a hearing test that plays tones from 5 Hz up to 30 kHz.\n\nState the approximate range of frequencies that a person can hear, and hence state which tones in the test should be inaudible to everyone.",
+  "marks": 3,
+  "model_answer": "The audible range is approximately 20 Hz to 20 000 Hz (20 kHz). Tones from 5 Hz up to about 20 Hz, and tones from about 20 kHz up to 30 kHz, should be inaudible.",
+  "mark_scheme": "lower limit 20 Hz (1); upper limit 20 000 Hz or 20 kHz (1); tones below 20 Hz and tones above 20 kHz are inaudible (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.4.4",
+  "difficulty": "Standard",
+  "prompt": "Two astronauts are outside a space station. Their radios fail. They find that they can hear each other if they press their helmets together. Why does this work?",
+  "options": [
+   "Light passing between the helmets is changed into sound",
+   "Sound travels through the vacuum when the gap is small enough",
+   "The helmets trap a layer of air in the space between them",
+   "Sound travels through the solid helmets and the air inside them"
+  ],
+  "answer": "D",
+  "explanation": "Sound needs a medium. The touching helmets provide a solid path between the air in one helmet and the air in the other. A vacuum cannot carry sound, however small the gap."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.4.4",
+  "difficulty": "Intro",
+  "prompt": "A loud explosion occurs on the surface of the Sun. Light from it reaches the Earth but sound does not. Why does no sound arrive?",
+  "options": [
+   "There is no medium between the Sun and the Earth",
+   "The frequency is too high for people to hear",
+   "The Earth's atmosphere reflects all of the sound",
+   "The sound takes many years to arrive"
+  ],
+  "answer": "A",
+  "explanation": "Sound is passed on by vibrating particles, and space is almost a perfect vacuum. Light is an electromagnetic wave and needs no medium."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-3.4.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A ringing alarm clock stands on a soft foam pad inside a glass jar. A pump slowly removes the air from the jar. The bell can still be seen hitting the clock, but the sound fades until it is almost silent.\n\nExplain these observations, and suggest why the foam pad is used.",
+  "marks": 4,
+  "model_answer": "The bell keeps vibrating, but sound needs a medium to travel through. As the air is removed there are fewer particles to pass on the vibrations, so less sound reaches the glass and the listener. The bell can still be seen because light travels through a vacuum. The foam pad reduces the vibrations passed from the clock through the solid base, which would otherwise be heard.",
+  "mark_scheme": "sound needs a medium or particles to carry it (1); removing air leaves fewer particles to pass on the vibrations (1); light can travel through a vacuum so the bell is still seen (1); foam reduces sound transmitted through the solid base (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.4.11",
+  "difficulty": "Standard",
+  "prompt": "The speed of sound was measured in three materials: 5100 m/s in P, 1480 m/s in Q and 320 m/s in R. One is a gas, one is a liquid and one is a solid. Which are they, in the order P, Q, R?",
+  "options": [
+   "Gas, liquid, solid",
+   "Solid, liquid, gas",
+   "Liquid, solid, gas",
+   "Solid, gas, liquid"
+  ],
+  "answer": "B",
+  "explanation": "In general sound travels fastest in solids, slower in liquids and slowest in gases. The tempting mistake is to think that sound moves most easily through a gas because there is less in the way."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.4.11",
+  "difficulty": "ExamLevel",
+  "prompt": "A pulse of sound takes 0.30 s to travel 450 m through a large sample of a single material. What is the material most likely to be?",
+  "options": [
+   "A gas, because 135 m/s is lower than in most liquids and solids",
+   "A gas, because 1500 m/s is close to the speed of sound in air",
+   "A liquid, because 1500 m/s is between typical values for gases and solids",
+   "A solid, because 1500 m/s is higher than in most liquids and gases"
+  ],
+  "answer": "C",
+  "explanation": "The speed is 450 ÷ 0.30 = 1500 m/s. This is much faster than in air (about 340 m/s) and much slower than in most solids (several thousand metres per second), so a liquid such as water is most likely. Multiplying distance by time gives 135, which is not a speed."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-3.4.11",
+  "difficulty": "ExamLevel",
+  "prompt": "A worker hits a steel rail once. A second worker, 850 m away along the straight rail, has one ear against the rail and hears two sounds. The speed of sound is 340 m/s in air and 5000 m/s in steel.\n\nCalculate the time between the two sounds and explain why two are heard.",
+  "marks": 4,
+  "model_answer": "Sound travels to the worker through the steel and through the air. Time in air = 850 ÷ 340 = 2.50 s. Time in steel = 850 ÷ 5000 = 0.17 s. The time between the sounds is 2.50 − 0.17 = 2.33 s. Two sounds are heard because sound travels faster in a solid than in a gas, so the sound in the rail arrives first.",
+  "mark_scheme": "time in air = 2.5 s (1); time in steel = 0.17 s (1); difference = 2.33 s, accept 2.3 s (1); sound travels faster in the solid steel than in air, so the two arrive at different times (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.4.5",
+  "difficulty": "Intro",
+  "prompt": "Four groups measure the speed of sound in air on a school field. Their results are listed. Which result is closest to the accepted range?",
+  "options": [
+   "34 m/s",
+   "338 m/s",
+   "1500 m/s",
+   "3.0 × 10⁸ m/s"
+  ],
+  "answer": "B",
+  "explanation": "Sound travels at about 330 m/s to 350 m/s in air. The value 1500 m/s is typical of water, and 3.0 × 10⁸ m/s is the speed of light."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.4.5",
+  "difficulty": "Standard",
+  "prompt": "A hiker sees lightning and hears the thunder 6.0 s later. About how far away was the lightning?",
+  "options": [
+   "60 m",
+   "200 m",
+   "2000 m",
+   "20 000 m"
+  ],
+  "answer": "C",
+  "explanation": "Sound travels at about 340 m/s in air, so distance = 340 × 6.0 = 2040 m, or about 2000 m. The light arrives almost at once."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-3.4.5",
+  "difficulty": "Standard",
+  "prompt": "At an athletics track, a timekeeper stands 102 m from the starter and starts a stopwatch on hearing the starting pistol instead of on seeing the smoke.\n\nState a suitable value for the speed of sound in air, and use it to estimate the error this causes in the recorded race time. State whether the recorded time is too long or too short.",
+  "marks": 4,
+  "model_answer": "The speed of sound in air is about 340 m/s. Time for the sound to reach the timekeeper = 102 ÷ 340 = 0.30 s. The stopwatch starts 0.30 s late, so the recorded time is too short.",
+  "mark_scheme": "speed in the range 330 m/s to 350 m/s (1); time = distance ÷ speed (1); about 0.3 s (1); recorded time is too short (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.4.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A learner stands 85 m from a tall wall and claps in time with the echoes, so that each clap is made exactly when the echo of the last one returns. The time for 20 clap intervals is 10.0 s. What value does this give for the speed of sound?",
+  "options": [
+   "170 m/s",
+   "340 m/s",
+   "680 m/s",
+   "1700 m/s"
+  ],
+  "answer": "B",
+  "explanation": "One interval is 10.0 ÷ 20 = 0.50 s. In this time the sound goes to the wall and back, 170 m, so the speed is 170 ÷ 0.50 = 340 m/s. Using 85 m instead of 170 m gives half the true value."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.4.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Two learners measure the speed of sound. One bangs two blocks of wood together and the other, some distance away, times from seeing the blocks meet to hearing the bang. Which change would improve the accuracy most?",
+  "options": [
+   "Using larger blocks of wood at the same distance",
+   "Standing closer so that the bang is easier to hear",
+   "Increasing the distance from 50 m to 500 m",
+   "Banging the blocks together more loudly"
+  ],
+  "answer": "C",
+  "explanation": "At 50 m the sound takes only about 0.15 s, which is less than a person's reaction time. A distance of 500 m gives about 1.5 s, so the same reaction time error matters much less."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-3.4.6",
+  "difficulty": "Standard",
+  "prompt": "Describe how two microphones, an electronic timer and a tape measure can be used to determine the speed of sound in air in a school hall. Include the measurements taken and how the result is calculated.",
+  "marks": 5,
+  "model_answer": "Place the two microphones a measured distance apart, for example 2.0 m, using the tape measure. Connect them to the timer so that the first microphone starts it and the second stops it. Make a sharp sound, such as a hammer hitting a metal plate, in line with the microphones and beyond the first one. Record the time. Repeat and find the average time. Calculate speed = distance between the microphones ÷ average time.",
+  "mark_scheme": "measure the distance between the microphones with the tape (1); sharp sound made in line with both microphones, nearer the first (1); first microphone starts the timer and the second stops it (1); repeat and average the time (1); speed = distance ÷ time (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.4.7",
+  "difficulty": "Intro",
+  "prompt": "A violinist plays a note, then plays it again so that the string vibrates with a larger amplitude at the same frequency. How does the second note sound?",
+  "options": [
+   "Quieter, with the same pitch",
+   "Higher in pitch, with the same loudness",
+   "Louder and higher in pitch",
+   "Louder, with the same pitch"
+  ],
+  "answer": "D",
+  "explanation": "Amplitude controls loudness and frequency controls pitch. Only the amplitude has changed, so only the loudness changes."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.4.7",
+  "difficulty": "ExamLevel",
+  "prompt": "The trace of a sound on a screen shows 3 complete waves across its width. A second sound, displayed with the same settings, shows 6 complete waves that are half as tall. How does the second sound compare with the first?",
+  "options": [
+   "Lower pitch and quieter",
+   "Lower pitch and louder",
+   "Higher pitch and louder",
+   "Higher pitch and quieter"
+  ],
+  "answer": "D",
+  "explanation": "Twice as many waves in the same time means a higher frequency, which gives a higher pitch. Shorter waves have a smaller amplitude, so the sound is quieter."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-3.4.7",
+  "difficulty": "Standard",
+  "prompt": "A model wind turbine makes a hum. A sensor records these data.\nSlow wind: frequency 80 Hz, amplitude 2 units.\nStrong wind: frequency 160 Hz, amplitude 5 units.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe two ways in which the hum heard in the strong wind differs from the hum heard in the slow wind.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "For each difference, state the property of the sound wave that causes it.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) In the strong wind the hum is louder and has a higher pitch.\n(b) It is louder because the amplitude is larger. The pitch is higher because the frequency is higher.",
+  "mark_scheme": "(a) louder (1); higher pitch (1). (b) larger amplitude makes it louder (1); higher frequency gives the higher pitch (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.4.8",
+  "difficulty": "Intro",
+  "prompt": "A tourist shouts across a valley and hears the shout again two seconds later. What has happened to the sound?",
+  "options": [
+   "It was absorbed by the far side of the valley",
+   "It was reflected by the far side of the valley",
+   "It was refracted by the air in the valley",
+   "It was diffracted around the tourist"
+  ],
+  "answer": "B",
+  "explanation": "An echo is the reflection of sound from a surface. If the far side had absorbed the sound, there would be no echo."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.4.8",
+  "difficulty": "Standard",
+  "prompt": "An empty hall gives strong echoes. The owner wants to reduce them. Which change to the walls would work best, and why?",
+  "options": [
+   "Hanging thick curtains, because they reflect sound",
+   "Fixing smooth tiles, because they reflect sound",
+   "Fixing smooth tiles, because they absorb sound",
+   "Hanging thick curtains, because they absorb sound"
+  ],
+  "answer": "D",
+  "explanation": "An echo is reflected sound, so the walls must reflect less. Soft, thick curtains absorb much of the sound, whereas hard, smooth tiles reflect it well."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-3.4.8",
+  "difficulty": "Standard",
+  "prompt": "A fishing boat drifts in fog near a cliff. The captain sounds the horn and hears the echo 1.2 s later. The speed of sound in the cold air is 330 m/s.\n\nState what is meant by an echo and calculate the distance from the boat to the cliff.",
+  "marks": 4,
+  "model_answer": "An echo is a reflection of sound waves, here from the cliff. The total distance travelled is 330 × 1.2 = 396 m. The sound goes to the cliff and back, so the distance to the cliff is 396 ÷ 2 = 198 m.",
+  "mark_scheme": "echo is a reflection of sound (1); distance = speed × time (1); halves the time or the distance (1); 198 m (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.4.9",
+  "difficulty": "Intro",
+  "prompt": "Four animals give out sounds with the frequencies listed. Which one is producing ultrasound?",
+  "options": [
+   "18 Hz",
+   "2 kHz",
+   "19 kHz",
+   "48 kHz"
+  ],
+  "answer": "D",
+  "explanation": "Ultrasound has a frequency higher than 20 kHz, so only 48 kHz qualifies. A frequency of 18 Hz is too low for people to hear, but ultrasound means above the audible range, not below it."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.4.9",
+  "difficulty": "Standard",
+  "prompt": "A dog whistle produces sound at 23 000 Hz. A dog hears it, but its owner does not. Which statement is correct?",
+  "options": [
+   "The sound is not ultrasound because the dog can hear it",
+   "The sound is ultrasound because its frequency is above 20 kHz",
+   "The sound is not ultrasound because its frequency is below 20 MHz",
+   "The sound is ultrasound because it travels faster than normal sound"
+  ],
+  "answer": "B",
+  "explanation": "Ultrasound is defined by frequency: anything higher than 20 kHz. It travels at the same speed as other sound in air, and the definition does not depend on what animals can hear."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-3.4.9",
+  "difficulty": "ExamLevel",
+  "prompt": "A parking sensor on a car sends out sound waves. Each complete vibration of the sensor takes 40 μs (40 × 10⁻⁶ s).\n\nDefine ultrasound, and show by calculation whether the sensor produces it.",
+  "marks": 3,
+  "model_answer": "Ultrasound is sound with a frequency higher than 20 kHz. The frequency of the sensor is 1 ÷ (40 × 10⁻⁶) = 25 000 Hz, which is 25 kHz. This is higher than 20 kHz, so the sensor does produce ultrasound.",
+  "mark_scheme": "ultrasound is sound with a frequency higher than 20 kHz (1); frequency = 1 ÷ period = 25 000 Hz (1); 25 kHz is greater than 20 kHz, so it is ultrasound (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.4.12",
+  "difficulty": "Standard",
+  "prompt": "A survey boat sends an ultrasound pulse down to a shipwreck. The echo returns after 0.16 s. The speed of sound in sea water is 1500 m/s. How deep is the wreck?",
+  "options": [
+   "60 m",
+   "120 m",
+   "240 m",
+   "480 m"
+  ],
+  "answer": "B",
+  "explanation": "The pulse travels 1500 × 0.16 = 240 m down and back, so the depth is 120 m. Forgetting that the pulse makes a return journey gives 240 m."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.4.12",
+  "difficulty": "ExamLevel",
+  "prompt": "Ultrasound is sent into one face of a steel block 9.0 cm thick. Two echoes return: a small one after 10 μs and a large one after 30 μs. The speed of ultrasound in steel is 6000 m/s. What does the small echo show?",
+  "options": [
+   "A crack 3.0 cm below the surface",
+   "The far face of the block",
+   "A crack 6.0 cm below the surface",
+   "The near face of the block"
+  ],
+  "answer": "A",
+  "explanation": "The pulse travels 6000 × 10 × 10⁻⁶ = 0.060 m in 10 μs, there and back, so the reflecting surface is 0.030 m deep. The echo at 30 μs comes from 0.090 m, which is the far face."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-3.4.12",
+  "difficulty": "ExamLevel",
+  "prompt": "A doctor uses ultrasound to measure how deep an organ lies below the skin. The speed of ultrasound in soft tissue is 1500 m/s. An echo from the front surface of the organ returns 60 μs (60 × 10⁻⁶ s) after the pulse is sent.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the depth of the front surface of the organ, in centimetres.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why more than one echo is received from the organ.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Suggest why ultrasound is used, and not X-rays, for a scan of an unborn baby.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Distance travelled = speed × time = 1500 × 60 × 10⁻⁶ = 0.090 m. The depth is half of this, 0.045 m, which is 4.5 cm.\n(b) Ultrasound is partly reflected at each boundary between different tissues. Some is reflected at the front surface and the rest passes on to be reflected at the back surface, so there is a second echo later.\n(c) X-rays can damage cells or cause mutations, while ultrasound does not.",
+  "mark_scheme": "(a) distance = speed × time (1); halves for the return journey (1); 4.5 cm (1). (b) partial reflection at a boundary between tissues (1); the rest is transmitted and reflected at the back surface or a later boundary (1). (c) X-rays can damage cells or cause mutations but ultrasound does not, or ultrasound shows soft tissue better (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.1.10",
+  "difficulty": "Standard",
+  "prompt": "A steel needle becomes magnetised. When it is brought near a compass, the compass needle turns. What causes the force on the compass needle?",
+  "options": [
+   "The attraction of opposite electric charges",
+   "The interaction of the two magnetic fields",
+   "The steel needle's field acting on the air",
+   "The gravitational pull of the steel needle"
+  ],
+  "answer": "B",
+  "explanation": "Each magnet has its own magnetic field, and the force arises because the two fields interact. The poles of a magnet are not electric charges."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.1.10",
+  "difficulty": "ExamLevel",
+  "prompt": "Magnet P hangs from a force meter above magnet Q on a bench, with an air gap between them. The reading is smaller than the weight of P. Which explanation is correct?",
+  "options": [
+   "The fields of P and Q interact so that Q pushes P upwards",
+   "The field of Q reduces the mass of P",
+   "The field of Q cancels part of the gravitational field on P",
+   "The fields of P and Q interact so that Q pulls P downwards"
+  ],
+  "answer": "A",
+  "explanation": "A smaller reading means there is an extra upward force on P, so the magnets repel. This force comes from the interaction of their two fields; the mass of P and its weight have not changed."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.1.10",
+  "difficulty": "ExamLevel",
+  "prompt": "Two ring magnets are threaded on a vertical wooden rod with like poles facing. The upper ring floats above the lower one without touching it.\n\nExplain, in terms of magnetic fields, why the upper ring floats and why it settles lower down when a small brass weight is placed on it.",
+  "marks": 5,
+  "model_answer": "Each ring is surrounded by its own magnetic field. The two fields interact, and because like poles face each other the force on the upper ring is a repulsion, upwards. The ring floats where this force balances its weight. With the brass weight added, a larger upward force is needed. The fields are stronger closer to the magnets, so the ring settles lower, where the fields interact more strongly.",
+  "mark_scheme": "each magnet has a magnetic field and the fields interact (1); this gives an upward force of repulsion on the upper ring (1); it floats where this force equals the weight (1); a larger upward force is needed to balance the greater weight (1); the force is larger when the magnets are closer (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "The ends of three metal bars are tested with the N pole of a magnet. End X is repelled, end Y is attracted and end Z is not affected. What can be concluded for certain?",
+  "options": [
+   "End Y is the S pole of a magnet",
+   "End X is unmagnetised iron",
+   "End Z is the S pole of a magnet",
+   "End X is the N pole of a magnet"
+  ],
+  "answer": "D",
+  "explanation": "Only like poles repel, so X must be an N pole. Attraction is not a test for a magnet: Y could be an S pole or simply an unmagnetised piece of iron."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.1.1",
+  "difficulty": "Standard",
+  "prompt": "A magnet falls and breaks into two pieces between its N pole and its S pole. The two broken faces are brought together again. What happens?",
+  "options": [
+   "They repel, because they are like poles",
+   "They have no effect, because they are not poles",
+   "They attract, because they are opposite poles",
+   "They attract, because each piece now has one pole only"
+  ],
+  "answer": "C",
+  "explanation": "Each piece becomes a complete magnet with an N pole and an S pole, so the broken faces are an N pole and an S pole and they attract. A magnet with one pole only is never found."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Three identical-looking steel rods are painted grey. Two are magnetised and one is unmagnetised. No other equipment is available.\n\nDescribe how to find which rod is unmagnetised, and explain your reasoning.",
+  "marks": 4,
+  "model_answer": "Bring the ends of the rods together two rods at a time, testing each end of one rod against both ends of the other. Find the pair for which some ends repel. Repulsion happens only between like poles, so both rods in this pair are magnetised. The third rod is the unmagnetised one. As a check, it is attracted by either end of the other rods and is never repelled.",
+  "mark_scheme": "tests rods in pairs, turning them to try both ends (1); finds the pair that repels (1); repulsion occurs only between like poles, so both of these are magnets (1); the remaining rod is unmagnetised, and is only ever attracted (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.1.2",
+  "difficulty": "Standard",
+  "prompt": "The N pole of a strong magnet is held just above an unmagnetised iron screw. What happens in the screw before it jumps up to the magnet?",
+  "options": [
+   "Its top becomes an N pole and its bottom an S pole",
+   "Its top becomes an S pole and its bottom an N pole",
+   "Both of its ends become S poles",
+   "It becomes positively charged at the top"
+  ],
+  "answer": "B",
+  "explanation": "Magnetism is induced in the screw. The end nearest the magnet becomes the opposite pole, which is why induced magnetism always leads to attraction."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Two iron pins hang side by side from the S pole of a bar magnet. The lower ends of the pins swing apart. Why?",
+  "options": [
+   "One lower end is an N pole and the other an S pole",
+   "The lower ends are both induced N poles and repel",
+   "The lower ends are both induced S poles and repel",
+   "The lower ends are too far from the magnet to be magnetised"
+  ],
+  "answer": "C",
+  "explanation": "The upper ends, next to the S pole, become N poles, so both lower ends become S poles. Like poles repel, so the pins spread."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.1.2",
+  "difficulty": "Standard",
+  "prompt": "An iron washer is not a magnet. When it is held to the end of a bar magnet, a second washer sticks to the first one. When the bar magnet is taken away, the second washer drops off.\n\nExplain these observations.",
+  "marks": 3,
+  "model_answer": "While it touches the magnet, the first washer becomes a magnet itself by induced magnetism. It therefore induces magnetism in the second washer and attracts it. When the bar magnet is removed, the iron washers lose their magnetism, so there is no longer a force to hold the second washer.",
+  "mark_scheme": "first washer is magnetised by induction (1); it attracts, or induces an opposite pole in, the second washer (1); iron loses its induced magnetism when the magnet is removed (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.1.3",
+  "difficulty": "Standard",
+  "prompt": "A rod is placed in a coil and a current is switched on. The rod quickly becomes strongly magnetised. When the current is switched off, it loses almost all of its magnetism. What is the rod made of, and what is it?",
+  "options": [
+   "Soft iron; a permanent magnet",
+   "Soft iron; a temporary magnet",
+   "Steel; a permanent magnet",
+   "Steel; a temporary magnet"
+  ],
+  "answer": "B",
+  "explanation": "Soft iron is easy to magnetise and easily loses its magnetism, so it makes temporary magnets. Steel is harder to magnetise but keeps its magnetism."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.1.3",
+  "difficulty": "Intro",
+  "prompt": "Why is steel used for the needle of a hiking compass instead of soft iron?",
+  "options": [
+   "Steel cannot be attracted by other magnets",
+   "Steel is easier to magnetise",
+   "Steel is attracted more strongly to the Earth",
+   "Steel keeps its magnetism for a long time"
+  ],
+  "answer": "D",
+  "explanation": "The needle must stay magnetised, so it is made from steel, which forms a permanent magnet. Soft iron is easier to magnetise but would soon lose its magnetism."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.1.3",
+  "difficulty": "Standard",
+  "prompt": "An engineer has a bar of soft iron and a bar of steel. One is to be the core of a crane magnet that must release its load on demand. The other is to be a magnet that holds a cupboard door shut with no electricity supply.\n\nChoose the material for each job and justify each choice.",
+  "marks": 4,
+  "model_answer": "Soft iron should be used for the crane, because it loses its magnetism easily when the current is switched off, so the load is released. Steel should be used for the cupboard magnet, because it keeps its magnetism and acts as a permanent magnet without any current.",
+  "mark_scheme": "soft iron for the crane (1); it loses its magnetism easily when the current stops (1); steel for the door (1); it keeps its magnetism (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.1.4",
+  "difficulty": "Intro",
+  "prompt": "A recycling plant uses a large magnet to pick out metal cans from a mixture. Which cans does it pick out?",
+  "options": [
+   "Aluminium cans only",
+   "Copper and aluminium cans",
+   "Steel and aluminium cans",
+   "Steel cans only"
+  ],
+  "answer": "D",
+  "explanation": "Steel is a magnetic material, so it is attracted to a magnet. Aluminium and copper are metals but are non-magnetic. Not all metals are magnetic."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.1.4",
+  "difficulty": "Standard",
+  "prompt": "A coin is attracted to both the N pole and the S pole of a magnet. It does not attract iron filings by itself. How should the coin be described?",
+  "options": [
+   "A permanent magnet",
+   "Made of a magnetic material but unmagnetised",
+   "Made of a non-magnetic material",
+   "Made of a magnetic material and magnetised"
+  ],
+  "answer": "B",
+  "explanation": "Being attracted by both poles shows that the coin is magnetic material. A magnet would be repelled by one of the poles and would attract the filings."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.1.4",
+  "difficulty": "Standard",
+  "prompt": "A learner writes: 'A magnetic material is one that is a magnet, and a non-magnetic material is one that is not a metal.'\n\nCorrect both parts of this statement, giving one example of each. Your non-magnetic example should be a metal.",
+  "marks": 4,
+  "model_answer": "A magnetic material is one that is attracted by a magnet and can be magnetised, such as iron; it does not have to be a magnet already. A non-magnetic material is not attracted by a magnet and cannot be magnetised. It may be a metal, for example copper.",
+  "mark_scheme": "magnetic material is attracted by a magnet or can be magnetised (1); correct example such as iron, steel, nickel or cobalt (1); non-magnetic material is not attracted by a magnet or cannot be magnetised (1); correct example that is a metal, such as copper, aluminium or brass (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.1.5",
+  "difficulty": "Intro",
+  "prompt": "Which observation shows that point X lies in a magnetic field?",
+  "options": [
+   "A charged plastic rod attracts paper at X",
+   "The N pole of a magnet experiences a force at X",
+   "A dropped ball accelerates downwards at X",
+   "A copper coin at rest stays at rest at X"
+  ],
+  "answer": "B",
+  "explanation": "A magnetic field is a region in which a magnetic pole experiences a force. A falling ball shows a gravitational field, and a charged rod shows an electric field."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A small compass is carried slowly away from a bar magnet along a bench. Beyond 40 cm the needle no longer changes direction and always points north. Which conclusion is best?",
+  "options": [
+   "The magnet's field ends at a sharp boundary 40 cm away",
+   "Beyond 40 cm there is no magnetic field of any kind",
+   "Beyond 40 cm the needle is no longer magnetised",
+   "Beyond 40 cm the magnet's field is too weak to turn the needle noticeably"
+  ],
+  "answer": "D",
+  "explanation": "The needle still points north, so it is still in a magnetic field: that of the Earth. The magnet's field grows weaker with distance and simply becomes too weak to notice; it has no sharp edge."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.1.5",
+  "difficulty": "Standard",
+  "prompt": "State what is meant by a magnetic field, and describe how a magnetised needle floating on a piece of cork in a bowl of water could be used to show that there is a magnetic field around a hidden magnet.",
+  "marks": 3,
+  "model_answer": "A magnetic field is a region in which a magnetic pole experiences a force. Move the bowl to different places near the hidden magnet. If the needle turns away from its usual north to south direction, there is a force on its poles, so it is in the field of the hidden magnet.",
+  "mark_scheme": "region in which a magnetic pole experiences a force (1); place the floating needle near the hidden magnet (1); needle turns, showing a force on its poles (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.1.11",
+  "difficulty": "Standard",
+  "prompt": "On a scale drawing of a magnetic field, the lines are 2 mm apart at P, 5 mm apart at Q and 9 mm apart at R. Which statement is correct?",
+  "options": [
+   "The field is strongest at Q",
+   "The field has the same strength at all three points",
+   "The field is strongest at R",
+   "The field is strongest at P"
+  ],
+  "answer": "D",
+  "explanation": "Lines that are closer together show a stronger field. P has the closest lines. The common mistake is to link a larger spacing with a larger field."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.1.11",
+  "difficulty": "Standard",
+  "prompt": "Between two flat, facing poles the field lines are drawn straight, parallel and equally spaced. What does this show about the field in this region?",
+  "options": [
+   "It is strongest halfway between the poles",
+   "It is strongest at the N pole",
+   "It has the same strength everywhere",
+   "It is zero halfway between the poles"
+  ],
+  "answer": "C",
+  "explanation": "The spacing of the lines represents the strength of the field. Equal spacing means the strength does not change across the region."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.1.11",
+  "difficulty": "ExamLevel",
+  "prompt": "A learner draws the field of a bar magnet with lines that are the same distance apart at every point, both near the poles and far from the magnet.\n\nExplain what is wrong with the drawing and how it should be changed.",
+  "marks": 3,
+  "model_answer": "The spacing of field lines represents the strength of the field. Equal spacing would mean that the field is equally strong everywhere, but the field of a bar magnet is strongest near the poles and weaker further away. The lines should be drawn close together at the poles and further apart with increasing distance.",
+  "mark_scheme": "spacing of the lines represents the strength of the field (1); a bar magnet's field is strongest at the poles and weaker further away (1); lines should be closer near the poles and spread out further away (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.1.6",
+  "difficulty": "Standard",
+  "prompt": "A bar magnet lies on a page with its N pole on the left and its S pole on the right. Which way does the field line just above the middle of the magnet point?",
+  "options": [
+   "Down the page",
+   "To the right",
+   "Up the page",
+   "To the left"
+  ],
+  "answer": "B",
+  "explanation": "Outside a magnet, field lines go from the N pole to the S pole. Above the middle of this magnet the line runs from the left end to the right end."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.1.6",
+  "difficulty": "Standard",
+  "prompt": "Four learners describe their drawings of the field around a single bar magnet. Which drawing is correct?",
+  "options": [
+   "Curved lines leaving the N pole, entering the S pole and never crossing",
+   "Curved lines leaving the S pole, entering the N pole and never crossing",
+   "Straight lines leaving both poles and never meeting",
+   "Circles centred on the middle of the magnet with no arrows"
+  ],
+  "answer": "A",
+  "explanation": "Field lines run from N to S outside the magnet and never cross, since the field has only one direction at any point. Circles are the pattern around a straight wire that carries a current."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.1.6",
+  "difficulty": "Standard",
+  "prompt": "Describe in words the drawing you would make to show the pattern and direction of the magnetic field around a bar magnet, so that another person could draw it correctly.",
+  "marks": 4,
+  "model_answer": "Draw a rectangle labelled N at one end and S at the other. Draw several lines that leave the N pole and curve round to enter the S pole, on both sides of the magnet. Put arrows on the lines pointing from N to S. The lines must not cross or touch, and they should be closest together at the poles.",
+  "mark_scheme": "any four from: curved lines joining one pole to the other ; lines on both sides of the magnet, symmetrical; arrows from N to S outside the magnet; lines do not cross; lines are closest together at the poles (1) each"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.1.7",
+  "difficulty": "ExamLevel",
+  "prompt": "At a point near a magnet, the S pole of a long thin magnet experiences a force towards the west. What is the direction of the magnetic field at this point?",
+  "options": [
+   "East",
+   "North",
+   "South",
+   "West"
+  ],
+  "answer": "A",
+  "explanation": "The direction of the field is the direction of the force on an N pole. The force on an S pole is opposite to this, so the field points east."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.1.7",
+  "difficulty": "Intro",
+  "prompt": "How is the direction of a magnetic field at a point defined?",
+  "options": [
+   "The direction of the force on a positive charge at that point",
+   "The direction of the force on an S pole at that point",
+   "The direction from an S pole to an N pole outside a magnet",
+   "The direction of the force on an N pole at that point"
+  ],
+  "answer": "D",
+  "explanation": "By definition the field direction is that of the force on an N pole. The force on a positive charge gives the direction of an electric field instead."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.1.7",
+  "difficulty": "Standard",
+  "prompt": "Point X lies midway between the S pole of magnet 1, on its left, and the N pole of magnet 2, on its right.\n\nState the direction of the magnetic field at X and explain how you decided.",
+  "marks": 3,
+  "model_answer": "The field at X is to the left. The direction of the field is the direction of the force on an N pole. An N pole placed at X would be attracted to the S pole on the left and repelled by the N pole on the right, so both forces on it are to the left.",
+  "mark_scheme": "to the left (1); field direction is the direction of the force on an N pole (1); an N pole at X is attracted by the S pole on the left and repelled by the N pole on the right (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.1.8",
+  "difficulty": "Standard",
+  "prompt": "A learner plots a field line with a small compass. After marking a dot at each end of the needle, what should the learner do next?",
+  "options": [
+   "Move the compass back to the pole and start another line",
+   "Move the compass 5 cm straight away from the magnet",
+   "Turn the compass until the needle points north again",
+   "Move the compass so its tail is at the dot marking the tip"
+  ],
+  "answer": "D",
+  "explanation": "Placing the tail of the needle on the last dot carries the line on in the direction of the field. The dots are then joined with a smooth curve and given an arrow."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.1.8",
+  "difficulty": "ExamLevel",
+  "prompt": "Iron filings are sprinkled on card over a magnet, and the card is tapped. Which piece of information about the field cannot be found from the filings alone?",
+  "options": [
+   "Where the poles of the magnet are",
+   "Where it is strongest",
+   "Its direction along the lines",
+   "The shape of its pattern"
+  ],
+  "answer": "C",
+  "explanation": "Filings line up along the field and crowd together at the poles, but the pattern looks the same if N and S are swapped. A compass is needed to find the direction."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.1.8",
+  "difficulty": "Standard",
+  "prompt": "Describe how to use iron filings and then a compass to find the pattern and the direction of the magnetic field of a horseshoe magnet.",
+  "marks": 5,
+  "model_answer": "Lay the magnet flat and place a sheet of stiff card over it. Sprinkle iron filings thinly and evenly over the card, then tap the card gently so that the filings line up along the field. This shows the pattern. Then place a small compass at several points on the card. The N pole of the compass needle points in the direction of the field, so mark this direction with an arrow on the lines.",
+  "mark_scheme": "card placed over the magnet (1); iron filings sprinkled on the card (1); card tapped so the filings show the pattern (1); compass placed at points in the field (1); N pole of the needle gives the direction (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.1.9",
+  "difficulty": "Standard",
+  "prompt": "A hospital needs a magnet to pull steel splinters gently out of a patient's skin. The strength of its field must be adjusted during use. Which magnet is best, and why?",
+  "options": [
+   "A permanent magnet, because it can be switched off",
+   "An electromagnet, because it needs no power supply",
+   "A permanent magnet, because its field never changes",
+   "An electromagnet, because its current can be varied"
+  ],
+  "answer": "D",
+  "explanation": "The field of an electromagnet can be increased, reduced or switched off by changing the current. A permanent magnet has a fixed strength and cannot be switched off."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.1.9",
+  "difficulty": "Intro",
+  "prompt": "For which device is a permanent magnet a better choice than an electromagnet?",
+  "options": [
+   "A magnetic strip that seals a fridge door",
+   "A bell that rings when a button is pressed",
+   "A lock that opens when a guard presses a switch",
+   "A crane that sorts steel from other scrap"
+  ],
+  "answer": "A",
+  "explanation": "The fridge seal must attract at all times and should not use any power. The other three depend on switching a magnetic field on and off, which needs an electromagnet."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-4.1.9",
+  "difficulty": "ExamLevel",
+  "prompt": "Fire doors in a hotel are held open by magnets on the wall. When the fire alarm sounds, all the doors must close by themselves, even if the mains supply fails.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State whether permanent magnets or electromagnets should be used, and explain how they allow the doors to close when the alarm sounds.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why the doors also close if the mains supply fails.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "State one use of a permanent magnet elsewhere in the hotel.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Electromagnets should be used. While there is a current they attract a steel plate on each door. The alarm switches off the current, so the magnets lose their magnetism and release the doors.\n(b) If the supply fails there is no current, so the electromagnets are no longer magnetised.\n(c) A permanent magnet is used in a compass, a loudspeaker or the catch on a cupboard door, for example a wardrobe in a bedroom.",
+  "mark_scheme": "(a) electromagnets (1); a current is needed to hold the doors (1); the alarm switches off the current, so the magnetism is lost and the doors are released (1). (b) no current means no magnetism (1). (c) any valid use, such as a cupboard catch, a fridge door seal, a loudspeaker or a small motor (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.1.7",
+  "difficulty": "Intro",
+  "prompt": "A label on a capacitor says that it can store a charge of 0.020 of a certain unit. Which unit is missing?",
+  "options": [
+   "volt (V)",
+   "ampere (A)",
+   "joule (J)",
+   "coulomb (C)"
+  ],
+  "answer": "D",
+  "explanation": "Charge is measured in coulombs. The ampere is the unit of current, the volt of potential difference and the joule of energy."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.1.7",
+  "difficulty": "Standard",
+  "prompt": "A thundercloud model carries a charge of 24 μC. Each spark removes 8.0 nC. How many sparks would remove all of the charge? (1 μC = 10⁻⁶ C; 1 nC = 10⁻⁹ C)",
+  "options": [
+   "3",
+   "192",
+   "3000",
+   "3 000 000"
+  ],
+  "answer": "C",
+  "explanation": "24 μC is 24 × 10⁻⁶ C and 8.0 nC is 8.0 × 10⁻⁹ C. Dividing gives 3000 sparks. Dividing 24 by 8 without converting the prefixes gives 3."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.2.1.7",
+  "difficulty": "Intro",
+  "prompt": "A learner's notes contain three quantities with no labels: 3.0 A, 0.45 C and 9.0 V.\n\nState which one is an electric charge, and give the full name of its unit.",
+  "marks": 2,
+  "model_answer": "The charge is 0.45 C. Its unit is the coulomb.",
+  "mark_scheme": "0.45 C (1); coulomb (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.1.1",
+  "difficulty": "Intro",
+  "prompt": "How many types of electric charge are there, and what are they called?",
+  "options": [
+   "Three: positive, negative and neutral",
+   "One: negative, carried by electrons",
+   "Two: north and south",
+   "Two: positive and negative"
+  ],
+  "answer": "D",
+  "explanation": "There are positive and negative charges. Neutral is not a third kind of charge: a neutral object has equal amounts of positive and negative charge. North and south are magnetic poles."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.1.1",
+  "difficulty": "Standard",
+  "prompt": "A metal sphere has equal amounts of positive and negative charge. It then gains 5 units of negative charge and later loses 2 units of negative charge. What is its overall charge?",
+  "options": [
+   "7 units negative",
+   "3 units positive",
+   "3 units negative",
+   "Zero, because it is a metal"
+  ],
+  "answer": "C",
+  "explanation": "The sphere starts neutral. Gaining 5 units and losing 2 units of negative charge leaves 3 extra units of negative charge."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.2.1.1",
+  "difficulty": "Standard",
+  "prompt": "A learner says: 'A neutral balloon has no charges in it.'\n\nState the two types of charge and explain why the learner's statement is wrong.",
+  "marks": 2,
+  "model_answer": "The two types are positive charge and negative charge. A neutral balloon contains very many of both, but the amounts are equal, so the overall charge is zero.",
+  "mark_scheme": "positive and negative (1); a neutral object contains equal amounts of both, so the overall charge is zero (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.1.8",
+  "difficulty": "Standard",
+  "prompt": "What must be placed at a point to find out whether there is an electric field there?",
+  "options": [
+   "A compass, to see if its needle turns",
+   "A charged particle, to see if a force acts on it",
+   "A neutral mass, to see if it falls",
+   "An iron nail, to see if it becomes magnetised"
+  ],
+  "answer": "B",
+  "explanation": "An electric field is a region in which an electric charge experiences a force. A compass detects a magnetic field, and a falling mass shows a gravitational field."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.1.8",
+  "difficulty": "ExamLevel",
+  "prompt": "A small positively charged bead hangs at rest from a vertical thread. A charged plate is then placed to one side and the thread tilts. The charge is removed from the bead, and the thread hangs vertically again although the plate is still charged. What does this show?",
+  "options": [
+   "The plate has an electric field only while the bead is charged",
+   "The electric field of the plate exerts a force only on a charge",
+   "The electric field of the plate acts only on positive charges",
+   "The plate loses its electric field when the bead is touched"
+  ],
+  "answer": "B",
+  "explanation": "The plate stays charged, so its field is still there. With no charge, the bead simply does not experience a force. A negative charge would also feel a force, in the opposite direction."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.2.1.8",
+  "difficulty": "Standard",
+  "prompt": "Paint droplets from a spray gun are given a charge. The car door being painted is given the opposite charge. The droplets curve towards the door, even those that were sprayed past its edge.\n\nState what is meant by an electric field and use the idea to explain the movement of the droplets.",
+  "marks": 3,
+  "model_answer": "An electric field is a region in which an electric charge experiences a force. There is an electric field around the charged door. The droplets are charged, so they experience a force in this field, and because their charge is opposite to that of the door the force pulls them towards it.",
+  "mark_scheme": "region in which an electric charge experiences a force (1); there is an electric field around the charged door (1); charged droplets in the field experience a force towards the door (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.1.2",
+  "difficulty": "Standard",
+  "prompt": "Four light charged balls hang on threads. Ball 1 is negative. Ball 1 repels ball 2, ball 2 attracts ball 3, and ball 3 repels ball 4. What are the charges on balls 2, 3 and 4, in that order?",
+  "options": [
+   "Negative, positive, positive",
+   "Positive, negative, negative",
+   "Negative, negative, positive",
+   "Negative, positive, negative"
+  ],
+  "answer": "A",
+  "explanation": "Like charges repel, so ball 2 is negative. Opposite charges attract, so ball 3 is positive. Ball 4 is repelled by ball 3, so it is also positive."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.1.2",
+  "difficulty": "Standard",
+  "prompt": "A strip of plastic is rubbed with a cloth and then folded so that its two halves hang side by side. The halves move apart. Why?",
+  "options": [
+   "Both halves carry the same type of charge",
+   "The halves carry opposite types of charge",
+   "The cloth has magnetised both halves",
+   "One half is charged and the other is neutral"
+  ],
+  "answer": "A",
+  "explanation": "Both halves were rubbed with the same cloth, so they have the same type of charge, and like charges repel. Opposite charges would pull the halves together."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.2.1.2",
+  "difficulty": "Standard",
+  "prompt": "When a person's dry hair is brushed with a plastic brush, the hair moves towards the brush, and the strands of hair also spread away from each other. The brush becomes negatively charged and the hair becomes positively charged.\n\nExplain both movements.",
+  "marks": 2,
+  "model_answer": "The hair and the brush have opposite charges, and opposite charges attract, so the hair moves towards the brush. All the strands of hair are positively charged, and like charges repel, so the strands move away from each other.",
+  "mark_scheme": "hair and brush have opposite charges, which attract (1); strands are all positive, and like charges repel (1)"
+ }
+]

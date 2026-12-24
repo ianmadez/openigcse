@@ -1,0 +1,1528 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-1.1.1",
+  "difficulty": "Intro",
+  "prompt": "Oyes esta conversación en una frutería.\nVendedor: Los tomates están a dos euros el kilo, pero si lleva dos kilos, se los dejo en tres euros cincuenta.\nClienta: Muy bien, dos kilos entonces. Y este melón pequeño, ¿cuánto cuesta?\nVendedor: Un euro.\nClienta: Me lo llevo también.\n¿Cuánto paga la clienta en total?",
+  "options": [
+   "3,50 €",
+   "4,50 €",
+   "5,00 €",
+   "5,50 €"
+  ],
+  "answer": "B",
+  "explanation": "She takes the offer of two kilos for 3,50 € and adds the 1 € melon: 4,50 €. Paying 5,00 € would mean ignoring the offer and charging 2 € for each kilo."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-1.1.1",
+  "difficulty": "Standard",
+  "prompt": "Oyes a un turista que pregunta por la oficina de Correos.\nTurista: Perdone, ¿Correos, por favor?\nSeñora: Siga todo recto hasta el semáforo... No, perdone, así se va al banco. Para Correos, tome la primera calle a la izquierda. Está al lado de la panadería, enfrente de una farmacia.\n¿Dónde está Correos?",
+  "options": [
+   "Junto a la farmacia",
+   "Detrás del banco",
+   "Cerca del semáforo",
+   "Junto a la panadería"
+  ],
+  "answer": "D",
+  "explanation": "'Al lado de' and 'junto a' both mean next to, so it is beside the bakery. The chemist's is opposite ('enfrente de'), and the traffic lights and bank belong to the directions she corrected."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-1.1.1",
+  "difficulty": "Standard",
+  "prompt": "Oyes esta conversación en una zapatería.\nClienta: ¿Tiene estas botas en negro, en el número 39?\nDependiente: Lo siento, en el 39 solo me quedan marrones. En negro tengo el 40. El jueves recibimos más.\nClienta: El 40 me queda grande y el marrón no me gusta nada. No tengo prisa, así que vuelvo a finales de semana.\n¿Qué va a hacer la clienta?",
+  "options": [
+   "Comprar unas botas negras del 40",
+   "Llevarse las botas marrones del 39",
+   "Buscar las botas en otra tienda",
+   "Esperar unas botas negras del 39"
+  ],
+  "answer": "D",
+  "explanation": "She rejects the 40 (too big) and the brown pair (she does not like them), and says she will come back at the end of the week, after Thursday's delivery. She never mentions trying another shop."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-1.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Oyes a una farmacéutica que habla con un cliente.\nFarmacéutica: Tome una pastilla después de desayunar y otra después de cenar, nunca con el estómago vacío. Hágalo durante cinco días, aunque se encuentre mejor antes. El jarabe es solo para la noche, y únicamente si tiene tos.\nEl cliente ya no tiene tos y al tercer día se siente bien. ¿Qué debe hacer?",
+  "options": [
+   "Seguir solo con el jarabe",
+   "Dejar las pastillas y el jarabe",
+   "Seguir solo con las pastillas",
+   "Seguir con las pastillas y el jarabe"
+  ],
+  "answer": "C",
+  "explanation": "The tablets must be taken for five days 'aunque se encuentre mejor antes' (even if he feels better sooner), but the syrup is only for a cough. The tempting mistake is to stop everything because he feels well."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-1.1.1",
+  "difficulty": "Intro",
+  "prompt": "Oyes esta conversación en la taquilla de una estación.\nViajera: Un billete para Toledo, por favor. ¿Hay sitio en el tren de las tres y veinte?\nEmpleado: No, ese está completo. El siguiente sale a las cinco menos diez, del andén cuatro.\nViajera: De acuerdo. Solo ida, por favor.\nContesta en español.\n1. ¿Por qué no puede tomar la viajera el tren de las tres y veinte?\n2. ¿A qué hora sale su tren?\n3. ¿Qué tipo de billete compra?",
+  "marks": 3,
+  "model_answer": "1. Porque está completo (no hay sitio).\n2. A las cinco menos diez.\n3. Un billete de ida.",
+  "mark_scheme": "Está completo / no hay sitio (1); a las cinco menos diez / 16:50 / 4:50 (1); de ida / solo ida (1). Accept minor spelling errors if the meaning is clear. Do not accept 5:10."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-1.1.1",
+  "difficulty": "Standard",
+  "prompt": "Oyes a la dueña de una lavandería que explica a un cliente cómo usar la máquina.\nDueña: No ponga todavía las monedas. Lo primero es meter la ropa y cerrar bien la puerta. Después elija la temperatura con este botón. Ahora sí, las monedas: cuatro euros. ¿El jabón? No hace falta, la máquina lo pone sola.\nEscribe en español, en el orden correcto, los cuatro pasos que tiene que seguir el cliente. Luego di qué no necesita traer.",
+  "marks": 5,
+  "model_answer": "1. Meter la ropa.\n2. Cerrar la puerta.\n3. Elegir la temperatura.\n4. Poner las monedas (cuatro euros).\nNo necesita traer jabón.",
+  "mark_scheme": "Meter la ropa (1); cerrar la puerta (1); elegir la temperatura (1); poner las monedas / pagar, given last (1); jabón (1). A step placed out of order does not score."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-1.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Oyes a un cliente que llama a una pastelería.\nCliente: Quería encargar una tarta de chocolate para el sábado. No, espere, mi hija prefiere la de limón. Somos doce, pero dos son bebés, así que una para diez personas. Y paso a recogerla a la una y media, no a mediodía como la última vez.\nEl empleado escribe esta nota: «Tarta de chocolate. Sábado. Para 12 personas. Recoger a las 12:00.»\nLa nota tiene tres errores. Escribe en español la información correcta y explica brevemente cómo lo sabes en cada caso.",
+  "marks": 6,
+  "model_answer": "La tarta es de limón, porque el cliente cambia de idea: su hija prefiere ese sabor.\nEs para diez personas, porque dos de los doce son bebés.\nLa recoge a la una y media, porque el mediodía fue la hora de la última vez.",
+  "mark_scheme": "Tarta de limón (1); la hija la prefiere / el cliente cambia de idea (1); para diez personas (1); dos son bebés (1); a la una y media / 13:30 (1); a mediodía fue la última vez (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-1.1.1",
+  "difficulty": "Standard",
+  "prompt": "Oyes un mensaje de tu amigo Nacho, que está en un albergue.\nNacho: Para llegar al albergue, baja del autobús en la plaza del mercado. Cruza el puente y gira a la derecha. El albergue es la casa verde, la segunda, después de una tienda de bicicletas. La puerta principal está cerrada por las obras, así que entra por el jardín.\nTu hermana va al albergue contigo. Escríbele en español cuatro instrucciones claras.",
+  "marks": 4,
+  "model_answer": "Baja del autobús en la plaza del mercado.\nCruza el puente y gira a la derecha.\nBusca la casa verde, después de la tienda de bicicletas.\nEntra por el jardín, no por la puerta principal.",
+  "mark_scheme": "Bajar en la plaza del mercado (1); cruzar el puente y girar a la derecha, both needed (1); la casa verde / la segunda casa / después de la tienda de bicicletas (1); entrar por el jardín (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-1.1.2",
+  "difficulty": "Intro",
+  "prompt": "Oyes este anuncio en un aeropuerto.\n«Señores pasajeros del vuelo 612 con destino a Bogotá: a causa de la niebla, su avión no saldrá a las diez y cuarto, sino a las doce menos veinte. La puerta de embarque sigue siendo la B7.»\n¿Qué ha cambiado?",
+  "options": [
+   "La hora de salida",
+   "La puerta de embarque",
+   "El número del vuelo",
+   "El destino del avión"
+  ],
+  "answer": "A",
+  "explanation": "The structure 'no... sino...' gives the change: not 10:15 but 11:40. The gate 'sigue siendo la B7' (is still B7), so it has stayed the same."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-1.1.2",
+  "difficulty": "Standard",
+  "prompt": "Oyes este mensaje en el contestador.\n«Hola, Marcos. Llamo de la clínica dental. Tenía usted cita el martes a las cinco, pero ese día el doctor Rey está en un congreso. Le podemos ver el miércoles a la misma hora o el viernes por la mañana. Llámenos antes del lunes para decirnos qué prefiere, por favor.»\n¿Qué tiene que hacer Marcos?",
+  "options": [
+   "Ir a la clínica el martes",
+   "Llamar al doctor el miércoles",
+   "Elegir otro día y llamar",
+   "Confirmar la cita del lunes"
+  ],
+  "answer": "C",
+  "explanation": "The clinic offers Wednesday or Friday and asks him to ring before Monday with his choice. Tuesday is the appointment that has been cancelled."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-1.1.2",
+  "difficulty": "Standard",
+  "prompt": "Oyes esta noticia en la radio local.\n«La biblioteca de Cuenca vuelve a abrir mañana después de ocho meses de obras. Los libros y las salas de estudio son los de siempre, pero los vecinos van a encontrar una terraza en el tejado donde se puede leer al aire libre. El horario tampoco cambia: de nueve a ocho.»\n¿Qué hay de nuevo en la biblioteca?",
+  "options": [
+   "Una sala más grande para estudiar",
+   "Una colección de libros nuevos",
+   "Un espacio exterior para leer",
+   "Un horario más largo por la tarde"
+  ],
+  "answer": "C",
+  "explanation": "The roof terrace 'donde se puede leer al aire libre' is an outdoor reading space. The books and study rooms are 'los de siempre' (the same as ever) and the hours do not change."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-1.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Oyes una entrevista con Aurora, que tiene abejas.\nPeriodista: ¿Con cuántas colmenas empezó?\nAurora: Con doce. Pero el primer invierno fue durísimo y perdí un tercio.\nPeriodista: ¡Qué pena! ¿Y qué hizo?\nAurora: En primavera compré diez más. Desde entonces no he perdido ninguna.\n¿Cuántas colmenas tiene Aurora ahora?",
+  "options": [
+   "8",
+   "14",
+   "18",
+   "22"
+  ],
+  "answer": "C",
+  "explanation": "A third of twelve is four, so eight hives survived; ten more makes eighteen. The answer 22 forgets the hives she lost, and 14 comes from subtracting two thirds instead of one."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-1.1.2",
+  "difficulty": "Intro",
+  "prompt": "Oyes este mensaje de tu tía Carmen.\n«¡Hola! Al final no voy en coche, porque está en el taller. Llego en autobús el domingo, a las siete de la tarde. ¿Podéis venir a buscarme a la estación? Llevo dos maletas muy pesadas. ¡Ah! Y no compréis postre, que yo llevo un flan.»\nCompleta las notas en español.\nTransporte: ...\nDía y hora de llegada: ...\nEquipaje: ...\nComida que trae: ...",
+  "marks": 4,
+  "model_answer": "Transporte: autobús\nDía y hora de llegada: domingo, a las siete de la tarde\nEquipaje: dos maletas (pesadas)\nComida que trae: un flan",
+  "mark_scheme": "Autobús (1); domingo a las siete de la tarde / 19:00, both day and time (1); dos maletas (1); un flan / un postre (1). Do not accept coche."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-1.1.2",
+  "difficulty": "Standard",
+  "prompt": "Oyes las noticias.\n«Una fuerte nevada ha dejado sin electricidad a tres pueblos de la montaña leonesa. Las carreteras principales están abiertas, pero la policía recomienda no viajar esta noche. Mañana no habrá clase en las escuelas de primaria; los institutos, en cambio, abrirán con normalidad.»\n¿Verdadero o falso? Si la frase es falsa, corrígela en español.\n1. Tres pueblos no tienen luz.\n2. Está prohibido usar las carreteras principales.\n3. Mañana los alumnos de instituto se quedan en casa.",
+  "marks": 5,
+  "model_answer": "1. Verdadero.\n2. Falso. Las carreteras principales están abiertas (la policía solo recomienda no viajar).\n3. Falso. Los institutos abren con normalidad (solo cierran las escuelas de primaria).",
+  "mark_scheme": "1 verdadero (1); 2 falso (1); están abiertas / solo se recomienda no viajar (1); 3 falso (1); los institutos abren / solo cierran las escuelas de primaria (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "SP-0530-1.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Oyes una entrevista con Julián, capitán de un barco.\nPeriodista: Julián, ¿cuánto dura el viaje a la isla?\nJulián: Normalmente cuarenta minutos. Con mal tiempo, más de una hora.\nPeriodista: ¿Quién viaja con usted?\nJulián: La gente piensa que llevo sobre todo turistas, y en agosto es verdad. El resto del año mis pasajeros son estudiantes y enfermos que van al hospital de la ciudad. También llevo el correo y el pan.\nPeriodista: ¿Y si el barco no puede salir?\nJulián: Pasa unas diez veces al año. Entonces la isla se queda sin pan fresco, pero las clases siguen por internet.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "¿Por qué el viaje dura a veces más de una hora?",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "¿Qué idea equivocada tiene la gente sobre los pasajeros? ¿Cuál es la realidad durante la mayor parte del año?",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "¿Qué dos consecuencias tiene para la isla un día sin barco?",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Por el mal tiempo.\n(b) La gente cree que son sobre todo turistas, pero eso solo es verdad en agosto. El resto del año viajan estudiantes y enfermos que van al hospital.\n(c) No hay pan fresco y las clases se hacen por internet.",
+  "mark_scheme": "(a) Por el mal tiempo (1). (b) Cree que son sobre todo turistas (1); en realidad son estudiantes (1); y enfermos / personas que van al hospital (1). (c) No hay pan fresco (1); las clases son por internet (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-1.1.2",
+  "difficulty": "Standard",
+  "prompt": "Oyes este anuncio en un camping.\n«Atención, campistas. Mañana, de nueve a una, no habrá agua caliente en las duchas. Pueden usar las de la piscina, que abrirá una hora antes, a las ocho. Para compensar las molestias, el desayuno en la cafetería será gratis para todos.»\nContesta en español.\n1. ¿Qué problema habrá mañana por la mañana?\n2. ¿Qué solución ofrece el camping?\n3. ¿A qué hora abre normalmente la piscina?\n4. ¿Qué regalo reciben los campistas?",
+  "marks": 4,
+  "model_answer": "1. No habrá agua caliente en las duchas.\n2. Se pueden usar las duchas de la piscina.\n3. A las nueve.\n4. El desayuno gratis.",
+  "mark_scheme": "No hay agua caliente (1); usar las duchas de la piscina (1); a las nueve, worked out from 'una hora antes, a las ocho' (1); el desayuno (gratis) (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-1.1.3",
+  "difficulty": "Intro",
+  "prompt": "Oyes a Lucía en la radio.\n«Mi plato estaba en la mesa del jurado y yo no podía ni hablar. Me temblaban las manos. Cuando dijeron mi nombre, empecé a reír y a llorar a la vez. ¡El primer premio, con solo quince años!»\n¿Cómo estaba Lucía antes de oír el resultado?",
+  "options": [
+   "Nerviosa",
+   "Orgullosa",
+   "Aburrida",
+   "Enfadada"
+  ],
+  "answer": "A",
+  "explanation": "Trembling hands and being unable to speak show nerves. Pride and joy come only after her name is read out, so the time order matters."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-1.1.3",
+  "difficulty": "Standard",
+  "prompt": "Oyes a dos amigos que salen del cine.\nInés: ¡Qué película! La historia no es muy original, ya lo sé, pero la música me ha encantado.\nHugo: ¿La música? Casi me duermo. Lo único bueno han sido los paisajes.\n¿Qué opina Hugo de la película?",
+  "options": [
+   "Le gusta mucho la música",
+   "Le gustan solo los paisajes",
+   "Le gusta la historia original",
+   "Le gustan todos los aspectos"
+  ],
+  "answer": "B",
+  "explanation": "'Lo único bueno' means the only good thing, and for Hugo that is the landscapes. The music is what Inés loved; he nearly fell asleep."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-1.1.3",
+  "difficulty": "Standard",
+  "prompt": "Oyes a Iker, de dieciséis años.\n«De pequeño quería ser piloto, como mi padre. Luego vi un reportaje sobre animales abandonados y cambié de idea. Voy a estudiar veterinaria y, algún día, espero abrir un refugio en mi pueblo. Mi madre dice que con eso no se gana dinero, pero a mí me da igual.»\n¿Qué ambición tiene Iker ahora?",
+  "options": [
+   "Trabajar con su padre",
+   "Hacer reportajes de animales",
+   "Ganar mucho dinero",
+   "Cuidar animales sin hogar"
+  ],
+  "answer": "D",
+  "explanation": "He wants to train as a vet and open a shelter for abandoned animals. Being a pilot was a childhood wish, the report only inspired him, and money 'me da igual' (does not matter to me)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-1.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Oyes a Valeria, que habla de su nueva casa.\n«Tenemos jardín y mi habitación es el doble de grande, así que no puedo quejarme. Pero cuando vuelvo del instituto y no hay nadie en la calle, pienso en mis vecinos de antes. Mis padres están encantados. Yo... bueno, supongo que necesito tiempo.»\n¿Cómo se siente Valeria?",
+  "options": [
+   "Encantada, igual que sus padres",
+   "Contenta con la casa, pero un poco sola",
+   "Enfadada con sus padres por el cambio",
+   "Triste porque la casa es pequeña"
+  ],
+  "answer": "B",
+  "explanation": "She has two feelings at once: no complaints about the house, but she misses her neighbours in the empty street. Only her parents are 'encantados', and she never blames them."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-1.1.3",
+  "difficulty": "Standard",
+  "prompt": "Oyes a tres jóvenes el primer día de curso.\nBruno: ¡Por fin! Este verano no he visto a mis amigos y tenía muchas ganas de estar con ellos.\nNoa: No conozco a nadie aquí. Miro la puerta de la clase y no me atrevo a entrar.\nRafa: Otra vez el uniforme, otra vez levantarme a las siete. ¡Qué rollo!\nPara cada persona, di en español qué siente y por qué.",
+  "marks": 6,
+  "model_answer": "Bruno está contento porque va a ver a sus amigos.\nNoa tiene miedo porque no conoce a nadie.\nRafa está de mal humor porque tiene que llevar uniforme y levantarse temprano.",
+  "mark_scheme": "Bruno: contento / feliz / ilusionado (1); va a estar con sus amigos (1). Noa: miedo / nerviosa / tímida (1); no conoce a nadie (1). Rafa: aburrido / de mal humor / harto (1); el uniforme o levantarse a las siete (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-1.1.3",
+  "difficulty": "Intro",
+  "prompt": "Oyes a Omar, que participa en una carrera solidaria de diez kilómetros.\n«No soy muy rápido y no espero ganar. Mi objetivo es terminar en menos de una hora. Corro por mi abuela, que estuvo enferma el año pasado, porque el dinero es para el hospital que la ayudó.»\nContesta en español.\n1. ¿Qué espera conseguir Omar en la carrera?\n2. ¿Por qué es importante para él este hospital?",
+  "marks": 2,
+  "model_answer": "1. Terminar en menos de una hora.\n2. Porque ayudó a su abuela cuando estuvo enferma.",
+  "mark_scheme": "Terminar en menos de una hora (1); ayudó / cuidó a su abuela (1). Do not accept ganar for question 1."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-1.1.3",
+  "difficulty": "Standard",
+  "prompt": "Oyes a Miriam, que habla de un concierto.\n«La cantante empezó con mi canción favorita y todos bailábamos. De repente se fue la luz. Al principio la gente protestó, pero entonces ella salió con una guitarra y cantó sin micrófono. Nadie hablaba. Fue el momento más bonito de la noche. Volví a casa sin voz, pero feliz.»\n1. ¿Qué problema hubo?\n2. ¿Cómo reaccionó primero el público?\n3. ¿Qué hizo la cantante para continuar?\n4. ¿Cómo sabemos que al público le gustó su solución?\nContesta en español.",
+  "marks": 4,
+  "model_answer": "1. Se fue la luz.\n2. La gente protestó.\n3. Cantó con una guitarra y sin micrófono.\n4. Porque nadie hablaba: todos escuchaban en silencio.",
+  "mark_scheme": "Se fue la luz / no había electricidad (1); protestó / se enfadó (1); tocó la guitarra o cantó sin micrófono (1); nadie hablaba / escuchaban en silencio (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "SP-0530-1.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Oyes una entrevista con Gabriel sobre su intercambio en Irlanda.\nPresentadora: Gabriel, ¡tres semanas en Irlanda! ¿Qué esperabas antes de ir?\nGabriel: Pensaba que iba a comer mal y a pasar frío. Lo del frío fue verdad.\nPresentadora: ¿Y la familia?\nGabriel: Muy amable. El primer día no entendía nada y quería volver a casa, pero el padre me enseñó a jugar a los dardos y así empecé a hablar. Al final me daba pena irme.\nPresentadora: ¿Y ahora?\nGabriel: Me gustaría trabajar allí un verano, quizá en un café, para no perder el inglés.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "¿En qué se equivocó Gabriel antes del viaje?",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "¿Cómo cambiaron los sentimientos de Gabriel entre el primer día y el último? ¿Qué le ayudó?",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "¿Qué quiere hacer en el futuro y para qué?",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Pensaba que iba a comer mal, pero no fue así.\n(b) El primer día quería volver a casa porque no entendía nada. El último día le daba pena irse. Le ayudó jugar a los dardos con el padre, porque así empezó a hablar.\n(c) Quiere trabajar un verano en Irlanda para no olvidar el inglés.",
+  "mark_scheme": "(a) La comida / pensaba que iba a comer mal (1). (b) Al principio quería volver a casa / estaba triste (1); al final le daba pena irse / estaba contento allí (1); los dardos con el padre / empezar a hablar (1). (c) Trabajar un verano en Irlanda (1); para no perder el inglés / practicar el inglés (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-1.1.4",
+  "difficulty": "Intro",
+  "prompt": "Oyes a Tomás, que habla de su familia.\n«En casa somos cuatro hermanos. Alba y Sonia van a la universidad. Yo tengo catorce años y Leo acaba de cumplir seis. Mis padres se llaman Pedro y Ana.»\n¿Quién es Leo?",
+  "options": [
+   "El hermano menor de Tomás",
+   "El hermano mayor de Tomás",
+   "El padre de Tomás",
+   "El hijo de Tomás"
+  ],
+  "answer": "A",
+  "explanation": "Tomás is fourteen and Leo has just turned six, and Leo is one of the four 'hermanos', so he is the younger brother. 'Mayor' would mean older."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-1.1.4",
+  "difficulty": "Standard",
+  "prompt": "Oyes a Jimena, que describe su barrio.\n«Tengo de todo cerca: el supermercado está en mi calle y hay dos parques. El metro llega desde hace un año. Antes íbamos al cine de la plaza, pero ahora es un gimnasio, y para ver una película tengo que ir al centro.»\n¿Qué falta en el barrio de Jimena?",
+  "options": [
+   "Un gimnasio",
+   "Un parque",
+   "Una estación de metro",
+   "Un cine"
+  ],
+  "answer": "D",
+  "explanation": "The old cinema is now a gym, so she has to go into the centre to see a film. The gym exists, and the metro arrived a year ago."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-1.1.4",
+  "difficulty": "Standard",
+  "prompt": "Oyes a Darío, que habla de su trabajo.\n«Estudio por las mañanas de lunes a viernes. Los sábados reparto pizzas desde las siete hasta las once de la noche, y los domingos ayudo en la cocina a mediodía. Los viernes por la noche también trabajaba, pero lo dejé en enero.»\n¿Cuándo trabaja Darío ahora?",
+  "options": [
+   "Los viernes por la noche",
+   "Todas las mañanas",
+   "Solamente los sábados",
+   "Los fines de semana"
+  ],
+  "answer": "D",
+  "explanation": "He works on Saturday evenings and at midday on Sundays, that is, at weekends. 'Lo dejé en enero' shows that Friday nights are over, and mornings are for studying."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-1.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Oyes a una profesora que habla del nuevo horario.\n«El jueves empezamos con Química, como siempre. No, un momento: el laboratorio está ocupado a primera hora, así que cambiamos Química y Dibujo. Dibujo era después del recreo. Historia se queda en su sitio, a segunda hora.»\n¿Qué clase hay el jueves después del recreo?",
+  "options": [
+   "Dibujo",
+   "Química",
+   "Historia",
+   "Ninguna"
+  ],
+  "answer": "B",
+  "explanation": "Chemistry and Art swap places. Art was after break, so Chemistry now takes that slot and Art goes first. Choosing Art means stopping at the old timetable."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-1.1.4",
+  "difficulty": "Intro",
+  "prompt": "Oyes a Fátima, presidenta de un club de ajedrez.\n«Nos reunimos los miércoles de cinco a seis y media en el aula doce. No hace falta saber jugar: enseñamos a los principiantes. Es gratis, pero hay que traer una foto para el carné.»\nEscribe en español:\n1. el día de la reunión\n2. cuánto tiempo dura\n3. qué hay que traer",
+  "marks": 3,
+  "model_answer": "1. El miércoles.\n2. Una hora y media.\n3. Una foto.",
+  "mark_scheme": "Miércoles (1); una hora y media / noventa minutos / de cinco a seis y media (1); una foto (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-1.1.4",
+  "difficulty": "Standard",
+  "prompt": "Oyes a Pilar, que habla de los regalos que ha comprado.\n«A mi madre quería comprarle un pañuelo, pero al final le he cogido unos pendientes. Para mi primo tengo un libro de cómics. Y a mi abuelo, que ya tiene de todo, voy a hacerle yo misma unas galletas.»\nContesta en español.\n1. ¿Qué regalo recibe cada persona: la madre, el primo y el abuelo?\n2. ¿En qué es diferente el regalo del abuelo? ¿Por qué ha elegido Pilar algo así?",
+  "marks": 5,
+  "model_answer": "1. La madre recibe unos pendientes, el primo un libro de cómics y el abuelo unas galletas.\n2. Pilar no lo compra: lo hace ella misma. Lo ha elegido porque su abuelo ya tiene de todo.",
+  "mark_scheme": "Madre: pendientes (1); primo: (libro de) cómics (1); abuelo: galletas (1); lo hace ella misma / no lo compra (1); él ya tiene de todo (1). Do not accept pañuelo."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "SP-0530-1.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Oyes una entrevista de trabajo en una heladería.\nJefa: ¿Tienes experiencia, Samuel?\nSamuel: En una heladería, no. Pero el verano pasado fui camarero en el hotel de mi tío.\nJefa: ¿Hablas idiomas?\nSamuel: Inglés bastante bien y un poco de alemán. Ahora estudio francés.\nJefa: Perfecto, tenemos muchos clientes extranjeros. Necesito a alguien desde el quince de junio.\nSamuel: Mis exámenes terminan el dieciocho.\nJefa: Bueno, son tres días. Te espero el diecinueve. Trae una camiseta blanca; el delantal te lo damos nosotros.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "¿Qué experiencia de trabajo tiene Samuel?",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "¿Por qué le interesan a la jefa los idiomas de Samuel?",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "¿Por qué no puede empezar Samuel el quince? ¿Cuándo empieza?",
+    "marks": 2
+   },
+   {
+    "label": "d",
+    "prompt": "¿Qué ropa tiene que traer Samuel y qué le da la heladería?",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Fue camarero en el hotel de su tío.\n(b) Porque la heladería tiene muchos clientes extranjeros.\n(c) Porque todavía tiene exámenes. Empieza el diecinueve de junio.\n(d) Samuel trae una camiseta blanca y la heladería le da el delantal.",
+  "mark_scheme": "(a) Camarero / en un hotel (1). (b) Hay muchos clientes extranjeros (1). (c) Tiene exámenes (hasta el dieciocho) (1); el diecinueve (de junio) (1). (d) Samuel: una camiseta blanca (1); la heladería: el delantal (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-1.1.4",
+  "difficulty": "Standard",
+  "prompt": "Oyes a Ernesto, que habla de su ciudad.\n«Mucha gente se va de aquí porque hay poco trabajo desde que cerró la fábrica de coches. Es una lástima, porque la ciudad es tranquila, el aire es limpio y los pisos son baratos. Yo he tenido suerte: soy conductor de autobús.»\nContesta en español.\n1. ¿Cuál es el problema principal de la ciudad?\n2. ¿Qué lo causó?\n3. Menciona dos ventajas de vivir allí.",
+  "marks": 4,
+  "model_answer": "1. Hay poco trabajo.\n2. El cierre de la fábrica de coches.\n3. La ciudad es tranquila y los pisos son baratos.",
+  "mark_scheme": "Hay poco trabajo / la gente se va (1); cerró la fábrica (de coches) (1); any two of: tranquila, aire limpio, pisos baratos (1) (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-1.1.5",
+  "difficulty": "Standard",
+  "prompt": "Oyes a un director de instituto en la radio.\n«Cada día tirábamos veinte kilos de comida del comedor. Ahora los alumnos eligen entre una ración grande y una pequeña, y con los restos hacemos abono para el jardín. El mes pasado tiramos solo cinco kilos al día.»\n¿Cuál es el tema principal?",
+  "options": [
+   "Cómo comer de forma más sana",
+   "Cómo reducir el desperdicio de comida",
+   "Cómo cuidar las plantas del jardín",
+   "Cómo ahorrar en el precio del menú"
+  ],
+  "answer": "B",
+  "explanation": "Every detail (kilos thrown away, choice of portion size, composting the leftovers) is about wasting less. The garden is only one detail, and neither health nor price is mentioned."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-1.1.5",
+  "difficulty": "Intro",
+  "prompt": "Oyes a don Emilio, de ochenta y dos años.\n«Mis amigos dicen que los móviles son solo para jóvenes. ¡Qué tontería! Con el mío hablo cada noche con mi nieta, que vive en Chile, y le veo la cara. ¿Qué más quiero?»\n¿Qué piensa don Emilio de los móviles?",
+  "options": [
+   "Le parecen demasiado caros",
+   "Le parecen cosa de jóvenes",
+   "Le parecen muy útiles",
+   "Le parecen difíciles de usar"
+  ],
+  "answer": "C",
+  "explanation": "He sees his granddaughter's face every night and calls his friends' view 'una tontería' (nonsense). The idea that phones are for the young belongs to his friends."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-1.1.5",
+  "difficulty": "Standard",
+  "prompt": "Oyes esta noticia.\n«Durante años, los vecinos de la calle Olmo se quejaron del ruido de las motos. Desde el lunes solo pueden pasar por allí peatones y bicicletas. Los niños juegan otra vez en la calle y las tiendas dicen que venden más.»\n¿Cuál es el mejor título para la noticia?",
+  "options": [
+   "Los vecinos protestan contra las bicicletas",
+   "Las tiendas del barrio pierden clientes",
+   "Una calle recupera la vida sin motores",
+   "Aumentan los accidentes de moto en la ciudad"
+  ],
+  "answer": "C",
+  "explanation": "The main point is the improvement since motor traffic was banned. Bicycles are still allowed, shops say they sell more, and no accidents are mentioned."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-1.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Oyes a dos hermanos que hablan de sus próximas vacaciones.\nClara: Yo quiero ir a la montaña. En la playa hace demasiado calor y siempre está llena.\nÁlex: Llena, sí, eso es horrible. Pero yo necesito el mar. Y en la montaña me aburro.\nClara: ¡Porque nunca quieres andar!\n¿En qué están de acuerdo Clara y Álex?",
+  "options": [
+   "En que en la playa hace mucho calor",
+   "En que en la playa hay demasiada gente",
+   "En que en la montaña no hay nada que hacer",
+   "En que lo mejor es pasar el día andando"
+  ],
+  "answer": "B",
+  "explanation": "Álex repeats 'llena, sí, eso es horrible', so both dislike crowded beaches. Only Clara complains of the heat, only Álex is bored in the mountains, and only Clara likes walking."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-1.1.5",
+  "difficulty": "Standard",
+  "prompt": "Oyes un debate sobre los deberes.\nProfesora: Los deberes enseñan a trabajar sin ayuda, y eso hace falta en la universidad.\nAlumno: Pero tres horas cada tarde son una locura. No tengo tiempo ni para dormir bien.\nProfesora: Tres horas es demasiado, de acuerdo. Con una es suficiente.\nContesta en español.\n1. ¿Por qué cree la profesora que los deberes son útiles?\n2. ¿Qué problema tiene el alumno?\n3. ¿Cuál es la actitud de la profesora ante la queja del alumno? Justifica tu respuesta.",
+  "marks": 4,
+  "model_answer": "1. Porque los alumnos aprenden a trabajar solos.\n2. Tiene demasiados deberes y no duerme bien.\n3. Es comprensiva: dice que tres horas es demasiado y que con una basta.",
+  "mark_scheme": "Enseñan a trabajar sin ayuda / preparan para la universidad (1); tiene demasiados deberes / no tiene tiempo para dormir (1); comprensiva / está de acuerdo en parte (1); dice que tres horas es demasiado o que una es suficiente (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-1.1.5",
+  "difficulty": "Standard",
+  "prompt": "Oyes a tres habitantes de un pueblo de la costa que hablan del turismo.\nNuria: Tengo un restaurante. Sin turistas, cierro.\nFermín: Yo ya no puedo aparcar ni dormir en verano. ¡Que se vayan a otro sitio!\nLola: Traen dinero y también basura. No sé qué decirte.\nDi en español si la actitud de cada persona es positiva, negativa o mixta y da una razón.",
+  "marks": 6,
+  "model_answer": "La actitud de Nuria es positiva, porque su restaurante necesita a los turistas.\nLa de Fermín es negativa, porque en verano no puede aparcar ni dormir.\nLa de Lola es mixta, porque los turistas traen dinero, pero también basura.",
+  "mark_scheme": "Nuria positiva (1); su restaurante depende de ellos (1); Fermín negativa (1); no puede aparcar o no puede dormir (1); Lola mixta (1); dinero y basura, both needed (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-1.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Oyes a Celia, voluntaria en una residencia de ancianos.\n«Al principio fui porque mi instituto me obligaba. Pensaba: dos horas aburridas cada semana. Pero doña Remedios me contó cómo cruzó el Atlántico en barco con doce años, sola. Ahora las horas ya no son obligatorias y sigo yendo. Creo que yo aprendo más de ellos que ellos de mí.»\nExplica en español cómo ha cambiado la actitud de Celia, qué causó el cambio y cuál es la idea principal de su mensaje.",
+  "marks": 5,
+  "model_answer": "Al principio Celia no tenía ganas de ir: era obligatorio y pensaba que iba a ser aburrido. Cambió de actitud cuando doña Remedios le contó su viaje en barco. Ahora va porque quiere. Su idea principal es que los jóvenes pueden aprender mucho de las personas mayores.",
+  "mark_scheme": "Al principio era obligatorio / iba sin ganas (1); pensaba que era aburrido (1); la historia o el viaje de doña Remedios causó el cambio (1); ahora va porque quiere / no es obligatorio (1); idea principal: se aprende mucho de los mayores (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "SP-0530-1.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Oyes una entrevista con el escritor Andrés Luna.\nLocutora: Su nueva novela trata de un faro. ¿Por qué?\nAndrés: Bueno, en realidad trata de la soledad. El faro es solo el lugar.\nLocutora: ¿Es una historia triste?\nAndrés: No me gusta esa palabra. El protagonista vive solo, pero lee, pesca y escribe cartas. Estar solo no es lo mismo que sentirse solo.\nLocutora: Un crítico ha escrito que en su libro no pasa nada.\nAndrés: (Se ríe.) Tiene razón. Yo tampoco leería mi libro en un aeropuerto. Es para leer despacio.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Según el autor, ¿cuál es el verdadero tema de la novela?",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "¿Qué quiere decir Andrés con «Estar solo no es lo mismo que sentirse solo»? Da un ejemplo de la vida del protagonista.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "¿Cómo reacciona Andrés ante la crítica? Justifica tu respuesta.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) La soledad.\n(b) Que una persona puede vivir sola sin estar triste. Por ejemplo, el protagonista lee, pesca y escribe cartas.\n(c) Reacciona con humor: se ríe y dice que el crítico tiene razón.",
+  "mark_scheme": "(a) La soledad (1). (b) Se puede vivir solo sin estar triste / sin sufrir (1); lee, pesca o escribe cartas (1). (c) Con humor / con calma / no se enfada (1); se ríe, le da la razón o dice que es un libro para leer despacio (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-1.1.6",
+  "difficulty": "Intro",
+  "prompt": "Oyes a Blanca, que habla de una excursión.\n«Empezó a llover en medio del bosque. Mi hermano se mojó entero, pero yo llevaba un chubasquero y llegué a casa seca.»\n¿Qué es un «chubasquero»?",
+  "options": [
+   "Un calzado para la montaña",
+   "Una prenda para la lluvia",
+   "Una bolsa para la comida",
+   "Una tienda para acampar"
+  ],
+  "answer": "B",
+  "explanation": "It rained, her brother got soaked and she stayed dry because she was wearing it ('llevaba'), so it must be a raincoat. Boots or a bag would not keep her dry."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-1.1.6",
+  "difficulty": "Standard",
+  "prompt": "Oyes a Simón, que es panadero.\n«Mi trabajo me gusta, pero hay que madrugar. A las cuatro, cuando todos duermen, yo ya estoy haciendo pan. Eso sí, a mediodía ya he terminado.»\n¿Qué significa «madrugar»?",
+  "options": [
+   "Levantarse muy temprano",
+   "Trabajar toda la noche",
+   "Acostarse muy tarde",
+   "Descansar al mediodía"
+  ],
+  "answer": "A",
+  "explanation": "He is already baking at four, while others sleep, so he gets up very early. He starts at dawn and stops at midday, which is different from working all night."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-1.1.6",
+  "difficulty": "Standard",
+  "prompt": "Oyes a Rebeca al teléfono.\n«Lo siento mucho, no podemos ir al partido. Esta mañana las entradas se agotaron en veinte minutos. He llamado al estadio y me han dicho que no queda ni una.»\n¿Qué significa «se agotaron»?",
+  "options": [
+   "Se perdieron todas",
+   "Se vendieron todas",
+   "Subieron de precio",
+   "Salieron a la venta"
+  ],
+  "answer": "B",
+  "explanation": "'No queda ni una' (there is not a single one left) shows that they sold out. They did go on sale, but that alone would not stop her from going."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-1.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Oyes a Teo, que habla de su hermana.\n«Mamá le pidió a Irene que me ayudara a pintar la valla. Irene suspiró, miró el reloj, dejó el móvil en la mesa y vino a regañadientes. No dijo ni una palabra en toda la tarde.»\n¿Qué significa «a regañadientes»?",
+  "options": [
+   "Sin ganas",
+   "Sin permiso",
+   "Con prisa",
+   "Con cuidado"
+  ],
+  "answer": "A",
+  "explanation": "Sighing, looking at her watch and staying silent all show that she came unwillingly. She had permission, since her mother asked her, and she stayed all afternoon, so she was not in a hurry."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-1.1.6",
+  "difficulty": "Standard",
+  "prompt": "Oyes a un entrenador de fútbol.\n«Mateo se ha hecho daño en el tobillo. No es nada grave, pero todavía cojea: apoya bien el pie izquierdo y casi no pone el derecho en el suelo.»\n1. ¿Qué significa «cojea»? Explícalo en español o tradúcelo al inglés.\n2. ¿Qué dos partes del texto te ayudan a entenderlo?",
+  "marks": 3,
+  "model_answer": "1. Camina mal, sin apoyar bien un pie (he is limping).\n2. Mateo se ha hecho daño en el tobillo y casi no pone el pie derecho en el suelo.",
+  "mark_scheme": "Camina mal / con dificultad por un pie / he is limping (1); se ha hecho daño en el tobillo (1); casi no pone el pie derecho en el suelo (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-1.1.6",
+  "difficulty": "Standard",
+  "prompt": "Oyes a Berta, que se queja de su primo.\n«¡Qué tacaño es Víctor! Gana un buen sueldo y nunca invita a nadie. El día de mi cumpleaños me regaló un bolígrafo de su banco.»\nExplica en español qué significa «tacaño» y cómo lo demuestran dos cosas que hace Víctor. Después escribe un adjetivo que signifique lo contrario.",
+  "marks": 4,
+  "model_answer": "Una persona tacaña no quiere gastar dinero. Víctor gana bastante, pero nunca invita a nadie, y a su prima le regaló un bolígrafo gratis del banco. Lo contrario es «generoso».",
+  "mark_scheme": "No le gusta gastar dinero (1); nunca invita a nadie (1); regaló un bolígrafo del banco (1); generoso (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "SP-0530-1.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Oyes a Paloma, que cuenta su mañana.\n«Hoy estrenaba zapatos: los compré ayer y ya me duelen los pies. Salí con tiempo, pero en la autopista había un atasco enorme. Los coches no se movían y la gente apagaba el motor. Llegué una hora tarde a la entrevista. Por suerte, la directora no le dio importancia: ella también había estado allí parada.»",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "¿Qué significa «estrenaba zapatos»? ¿Qué palabras lo indican?",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "¿Qué es un «atasco»? ¿Qué detalle te ayuda a saberlo?",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "¿Qué quiere decir que la directora «no le dio importancia»?",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Que llevaba los zapatos por primera vez. Lo indica «los compré ayer».\n(b) Es una situación con tanto tráfico que no se puede avanzar. Los coches no se movían.\n(c) Que no se enfadó por el retraso.",
+  "mark_scheme": "(a) Los usaba por primera vez (1); «los compré ayer» (1). (b) Mucho tráfico parado / traffic jam (1); los coches no se movían o la gente apagaba el motor (1). (c) No se enfadó / no le pareció un problema (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-1.1.6",
+  "difficulty": "Intro",
+  "prompt": "Oyes a Gonzalo, que habla con un compañero.\n«¿Me echas una mano con estas cajas? Pesan muchísimo y yo solo no puedo.»\n1. ¿Qué pide Gonzalo con la expresión «echar una mano»?\n2. ¿Por qué lo pide? Contesta en español.",
+  "marks": 2,
+  "model_answer": "1. Pide ayuda.\n2. Porque las cajas pesan mucho y no puede llevarlas solo.",
+  "mark_scheme": "Ayuda / que le ayude (1); las cajas pesan mucho o no puede solo (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-2.1.1",
+  "difficulty": "Intro",
+  "prompt": "Lees este cartel en un parque: «Prohibido pisar el césped».\n¿Qué no puedes hacer?",
+  "options": [
+   "Pasear con un perro",
+   "Caminar sobre la hierba",
+   "Recoger las flores",
+   "Montar en bicicleta"
+  ],
+  "answer": "B",
+  "explanation": "'Pisar' is to step on something and 'el césped' is the lawn, so you must keep off the grass. The other rules are common in parks, but this notice does not mention them."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-2.1.1",
+  "difficulty": "Standard",
+  "prompt": "Lees este cartel en la puerta de una librería:\n«Cerrado por reforma hasta el 2 de marzo. Durante este tiempo, le atendemos en el número 14 de esta misma calle.»\nHoy es 20 de febrero y necesitas un libro. ¿Qué haces?",
+  "options": [
+   "Vuelves a la librería en marzo",
+   "Llamas a la puerta de la tienda",
+   "Buscas una librería en otro barrio",
+   "Vas a otro local de la calle"
+  ],
+  "answer": "D",
+  "explanation": "The shop is being refurbished, but customers are served at number 14 of the same street. Waiting until March means missing the second sentence."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-2.1.1",
+  "difficulty": "Standard",
+  "prompt": "Lees este aviso en un restaurante:\n«De lunes a jueves, los menores de 7 años comen gratis si los acompaña un adulto que pida el menú del día.»\n¿Quién come gratis?",
+  "options": [
+   "Eva, 5 años, el martes; su padre pide el menú",
+   "Leo, 6 años, el sábado; su tía pide el menú",
+   "Sara, 9 años, el lunes; su abuelo pide el menú",
+   "Hugo, 4 años, el jueves; su madre pide un café"
+  ],
+  "answer": "A",
+  "explanation": "All the conditions must be met: Monday to Thursday, under seven, and an adult who orders the set menu. Leo comes on the wrong day, Sara is too old and Hugo's mother orders only a coffee."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-2.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Lees este aviso en una estación de autobuses:\n«Compre su billete en la máquina antes de subir. Los conductores solo venden billetes a partir de las 22:00 y no aceptan tarjeta.»\nSon las 22:30 y no tienes billete. ¿Qué puedes hacer?",
+  "options": [
+   "Pagar con tarjeta al conductor",
+   "Viajar gratis hasta tu parada",
+   "Esperar a que abra la taquilla",
+   "Pagar en efectivo al conductor"
+  ],
+  "answer": "D",
+  "explanation": "After 22:00 the driver does sell tickets, but 'no aceptan tarjeta', so you need cash. Nothing says that night travel is free or that there is a ticket office."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-2.1.1",
+  "difficulty": "Standard",
+  "prompt": "Lees estos cuatro letreros en un centro comercial:\n1. «Objetos perdidos: planta baja»\n2. «Probadores: máximo tres prendas»\n3. «Ascensor averiado. Use la escalera»\n4. «Caja rápida: hasta diez artículos»\n¿Qué letrero le interesa a cada persona? Escribe el número y una razón en español.\nLidia quiere ver si le queda bien una falda.\nÓscar no encuentra su paraguas.\nMei compra solo pan y leche.",
+  "marks": 6,
+  "model_answer": "Lidia: el letrero 2, porque quiere probarse una falda.\nÓscar: el letrero 1, porque ha perdido su paraguas.\nMei: el letrero 4, porque compra menos de diez cosas.",
+  "mark_scheme": "Lidia 2 (1); quiere probarse ropa (1); Óscar 1 (1); ha perdido algo (1); Mei 4 (1); lleva pocos artículos / menos de diez (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-2.1.1",
+  "difficulty": "Intro",
+  "prompt": "Lees este cartel en el control de seguridad de un aeropuerto:\n«Saque el ordenador de la bolsa. Quítese el cinturón y el abrigo. No es necesario quitarse los zapatos.»\nContesta en español.\n1. ¿Qué tienes que sacar de la bolsa?\n2. ¿Qué dos prendas tienes que quitarte?",
+  "marks": 3,
+  "model_answer": "1. El ordenador.\n2. El cinturón y el abrigo.",
+  "mark_scheme": "El ordenador (1); el cinturón (1); el abrigo (1). Do not accept los zapatos."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-2.1.1",
+  "difficulty": "Standard",
+  "prompt": "Lees este cartel en un aparcamiento:\n«Primera hora: gratis. Cada hora más: 2 €. Domingos y festivos: 5 € todo el día. Conserve su tique: sin él, pagará 20 €.»\n1. Ramón aparca un martes de las 10:00 a las 13:00. ¿Cuánto paga?\n2. Es domingo e Isabel aparca seis horas. ¿Cuánto paga?\n3. ¿Por qué es importante no perder el tique?",
+  "marks": 3,
+  "model_answer": "1. Paga 4 €: la primera hora es gratis y las otras dos cuestan 2 € cada una.\n2. Paga 5 €.\n3. Porque sin el tique hay que pagar 20 €.",
+  "mark_scheme": "4 € (1); 5 € (1); sin tique se pagan 20 € (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "SP-0530-2.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Lees estas normas a la entrada de una piscina municipal:\n«Es obligatorio ducharse antes de entrar en el agua.\nSe alquilan gorros en recepción.\nLos niños que no saben nadar deben estar siempre con un adulto.\nNo se permite comer en el césped; use la zona de mesas.\nLa piscina grande cierra media hora antes que el recinto (21:00).»",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Has olvidado el gorro. ¿Qué solución hay?",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "¿Qué tienes que hacer antes de bañarte?",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Son las 20:45. ¿Puedes nadar en la piscina grande? Explica por qué.",
+    "marks": 2
+   },
+   {
+    "label": "d",
+    "prompt": "Tu primo de cinco años no sabe nadar y quiere comerse un bocadillo. ¿Qué dos normas tienes que recordar?",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Alquilar uno en recepción.\n(b) Ducharme.\n(c) No, porque la piscina grande cierra a las 20:30.\n(d) Mi primo tiene que estar siempre con un adulto y debe comer en la zona de mesas, no en el césped.",
+  "mark_scheme": "(a) Alquilar un gorro (en recepción) (1). (b) Ducharse (1). (c) No (1); cierra a las 20:30 / media hora antes de las 21:00 (1). (d) Estar siempre con un adulto (1); comer en la zona de mesas / no comer en el césped (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-2.1.2",
+  "difficulty": "Intro",
+  "prompt": "Lees este correo electrónico:\n«Hola, Yolanda: El sábado es el cumpleaños de Raúl y preparamos una fiesta en casa de Bea. ¡Pero él no sabe nada! Si te pregunta, dile que vamos a estudiar. ¿Puedes traer vasos? Un beso, Andrea»\n¿Qué tiene que hacer Yolanda?",
+  "options": [
+   "Hablar con Raúl de la fiesta",
+   "Estudiar en casa de Bea",
+   "Guardar el secreto",
+   "Comprar el regalo de Raúl"
+  ],
+  "answer": "C",
+  "explanation": "Raúl 'no sabe nada', so it is a surprise. Studying is only the excuse, and Andrea asks for glasses, not a present."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-2.1.2",
+  "difficulty": "Standard",
+  "prompt": "Lees este texto en el blog de Marisa:\n«Hace un año vendí el coche. Los primeros meses fueron difíciles: llegaba tarde a todas partes. Ahora voy en bici al trabajo, conozco mejor mi ciudad y duermo de maravilla. ¿Lo único malo? Hacer la compra grande. Para eso le pido ayuda a mi vecino, que tiene una furgoneta.»\n¿Para qué echa de menos Marisa el coche?",
+  "options": [
+   "Para llevar muchas compras",
+   "Para llegar pronto al trabajo",
+   "Para conocer nuevos lugares",
+   "Para visitar a su vecino"
+  ],
+  "answer": "A",
+  "explanation": "'Lo único malo' is the big shop, for which she needs her neighbour's van. Being late was a problem only in the first months."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-2.1.2",
+  "difficulty": "Standard",
+  "prompt": "Lees este artículo:\n«En el colegio San Telmo, las clases de ciencias se dan a veces entre lechugas. El huerto nació hace tres años, cuando una madre regaló unas semillas. Hoy lo cuidan los alumnos de once años, y lo que recogen se vende los viernes para pagar las excursiones.»\n¿Qué hacen con las verduras del huerto?",
+  "options": [
+   "Las comen en las excursiones",
+   "Las regalan a las familias",
+   "Las venden para ganar dinero",
+   "Las cocinan en clase de ciencias"
+  ],
+  "answer": "C",
+  "explanation": "'Lo que recogen se vende los viernes' says it directly, and the money pays for trips. A parent gave the seeds; the vegetables are not given away."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-2.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Lees esta carta:\n«Estimada vecina: Sé que está aprendiendo a tocar la batería y la felicito por ello. Sin embargo, trabajo de enfermero por la noche y duermo por la mañana. ¿Sería posible practicar después de las cuatro? A mí también me gusta la música, y me encantaría oírla tocar un día. Atentamente, Joaquín Mora (2.º B)»\n¿Para qué escribe Joaquín?",
+  "options": [
+   "Para prohibir la música en casa",
+   "Para ofrecer clases de batería",
+   "Para invitarla a un concierto",
+   "Para pedir un cambio de horario"
+  ],
+  "answer": "D",
+  "explanation": "He politely asks her to practise after four, because he sleeps in the mornings. He does not want her to stop: he congratulates her and would like to hear her play."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "SP-0530-2.1.2",
+  "difficulty": "Standard",
+  "prompt": "Lees este correo de tu amiga argentina:\n«¡Hola! Ya estoy en casa después del viaje a Perú. Lo mejor no fue Machu Picchu, aunque es impresionante, sino los días con una familia en el lago Titicaca. No tenían televisión y cenábamos a las seis, pero nos contaban historias cada noche. Lo peor: perdí la cámara en el tren, así que solo tengo las fotos de mi hermano. En julio voy a tu país. ¿Me recomiendas ropa de abrigo? Florencia»",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "¿Qué parte del viaje le gustó más a Florencia?",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "¿Por qué eran especiales las noches allí?",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "¿Qué le pasó en el tren y qué consecuencia tuvo?",
+    "marks": 2
+   },
+   {
+    "label": "d",
+    "prompt": "¿Qué quiere saber Florencia antes de su próximo viaje?",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Los días con una familia en el lago Titicaca.\n(b) Porque la familia les contaba historias.\n(c) Perdió la cámara y por eso solo tiene las fotos de su hermano.\n(d) Si necesita llevar ropa de abrigo.",
+  "mark_scheme": "(a) Los días con una familia / en el lago Titicaca (1). (b) Les contaban historias (1). (c) Perdió la cámara (1); solo tiene las fotos de su hermano (1). (d) Si necesita ropa de abrigo / qué ropa llevar (1). Do not accept Machu Picchu in (a)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-2.1.2",
+  "difficulty": "Standard",
+  "prompt": "Lees este artículo:\n«La panadería Roldán, de Zamora, ya no tira el pan del día anterior. Desde octubre lo vende a mitad de precio en una bolsa sorpresa. La idea fue de la hija del dueño, que la vio en Copenhague. Al principio los clientes desconfiaban, pero hoy las bolsas desaparecen antes de las diez.»\nCorrige en español el error de cada frase.\n1. Las bolsas contienen pan recién hecho.\n2. El dueño tuvo la idea en Copenhague.\n3. A los clientes les gustó la idea desde el primer día.\n4. Las bolsas se venden por la tarde.",
+  "marks": 4,
+  "model_answer": "1. Contienen pan del día anterior.\n2. Fue su hija quien tuvo la idea.\n3. Al principio los clientes desconfiaban.\n4. Se venden por la mañana, antes de las diez.",
+  "mark_scheme": "Pan del día anterior (1); la hija (del dueño) (1); al principio desconfiaban / no les gustó enseguida (1); por la mañana / antes de las diez (1). Simply adding 'no' to the sentence does not score."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-2.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Lees este texto en el blog de Kenji, un estudiante japonés en Granada:\n«Llegué en septiembre con el libro de gramática casi de memoria. El primer día, en el mercado, no entendí ni una palabra: aquí la gente habla rapidísimo. Pasé semanas callado. Un domingo mi compañero de piso me llevó a cantar en un coro, y allí nadie podía hablar deprisa, porque había que seguir la música. Aprendí las letras de las canciones y, sin darme cuenta, la pronunciación. Todavía cometo errores, pero ya no me quedo en silencio.»\nContesta en español.\n1. ¿Qué sabía Kenji antes de llegar y por qué no fue suficiente?\n2. ¿Por qué era más fácil para él entender en el coro?\n3. ¿Qué dos cosas aprendió allí?\n4. ¿Cómo es ahora su español?",
+  "marks": 6,
+  "model_answer": "1. Sabía mucha gramática, pero no fue suficiente porque la gente hablaba muy rápido.\n2. Porque, al seguir la música, nadie podía hablar deprisa.\n3. Aprendió las letras de las canciones y la pronunciación.\n4. No es perfecto, porque todavía comete errores, pero ya habla.",
+  "mark_scheme": "Sabía gramática (1); la gente habla muy rápido (1); en el coro hay que seguir la música / no se puede ir deprisa (1); las letras de las canciones (1); la pronunciación (1); comete errores pero ya habla / no se queda en silencio, both ideas (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-2.1.2",
+  "difficulty": "Intro",
+  "prompt": "Lees esta nota de tu madre:\n«He ido a casa de la abuela porque está resfriada. Vuelvo a las ocho. Hay lentejas en la nevera; caliéntalas cinco minutos. Por favor, saca al perro antes de cenar. Mamá»\nContesta en español.\n1. ¿Por qué ha ido tu madre a casa de la abuela?\n2. ¿Qué vas a cenar?\n3. ¿Qué tienes que hacer antes?",
+  "marks": 3,
+  "model_answer": "1. Porque la abuela está resfriada.\n2. Lentejas.\n3. Sacar al perro.",
+  "mark_scheme": "Está resfriada / enferma (1); lentejas (1); sacar / pasear al perro (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-2.1.3",
+  "difficulty": "Intro",
+  "prompt": "Lees este mensaje de Patricia:\n«¡Ha vuelto Bigotes! Llevaba cuatro días fuera y ya no sabía dónde buscar. Esta mañana estaba dormido en la puerta, sucio pero sano. ¡No puedo dejar de abrazarlo!»\n¿Cómo se siente Patricia ahora?",
+  "options": [
+   "Preocupada",
+   "Aliviada",
+   "Sorprendida y triste",
+   "Enfadada con el gato"
+  ],
+  "answer": "B",
+  "explanation": "The cat is back and healthy and she cannot stop hugging it, so she is relieved. Worry describes the four days before."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-2.1.3",
+  "difficulty": "Standard",
+  "prompt": "Lees esta entrevista con la cocinera Amparo Gil:\n«¿Mi peor día en la cocina? El día de la inauguración. Se rompió el horno a las ocho, con cuarenta clientes en la sala. Hicimos ensaladas, pescado crudo con limón, fruta... Una clienta me dijo que era el menú más original de la ciudad. Desde entonces lo repetimos cada verano.»\n¿Qué pasó el día de la inauguración?",
+  "options": [
+   "Los clientes se fueron sin cenar",
+   "La cocinera rompió el horno a propósito",
+   "El restaurante tuvo que cerrar pronto",
+   "Un problema terminó en un éxito"
+  ],
+  "answer": "D",
+  "explanation": "The oven broke, but the improvised cold menu was so popular that it is repeated each summer. The guests did eat, and nothing says the restaurant closed."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-2.1.3",
+  "difficulty": "Standard",
+  "prompt": "Lees este mensaje:\n«Nico, ayer te dije que tu dibujo era feo delante de todos. No estuvo bien. La verdad es que me daba envidia, porque el mío no salía. ¿Comemos juntos mañana? Marta»\n¿Por qué criticó Marta el dibujo de Nico?",
+  "options": [
+   "Porque el dibujo de Nico era realmente feo",
+   "Porque Nico había criticado antes el suyo",
+   "Porque ella quería dibujar tan bien como él",
+   "Porque Nico no quería comer con ella"
+  ],
+  "answer": "C",
+  "explanation": "'Me daba envidia' means she was jealous: her own drawing was not working out. She now admits that what she said was unfair."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-2.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Lees este artículo sobre la atleta Carolina Paz:\n«A los diecinueve años, una lesión de rodilla la dejó sin Juegos Olímpicos. \"Lloré una semana\", recuerda. Durante la recuperación empezó a entrenar a niñas de su barrio. Hoy, ya curada, podría volver a competir, pero ha dicho que no: \"Mi sueño ahora es ver a una de ellas en el podio\".»\n¿Qué quiere Carolina?",
+  "options": [
+   "Participar en los próximos Juegos",
+   "Que gane una de sus alumnas",
+   "Curarse para volver a correr",
+   "Que las niñas la vean competir"
+  ],
+  "answer": "B",
+  "explanation": "'Una de ellas' refers to the girls she trains, and 'en el podio' means winning a medal. She is already cured and has turned down a return to competition."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-2.1.3",
+  "difficulty": "Standard",
+  "prompt": "Lees este mensaje de Ismael en un foro:\n«Mañana me operan de los ojos. Los médicos dicen que es fácil y que en dos días estaré en casa, pero esta noche no puedo dormir. Llevo gafas desde los cuatro años. Si todo va bien, lo primero que haré será bucear y ver los peces sin tener que imaginarlos.»\nContesta en español.\n1. ¿Cómo se siente Ismael esta noche? ¿Cómo lo sabes?\n2. ¿Qué espera hacer después de la operación?\n3. ¿Por qué no ha podido disfrutar de eso antes?",
+  "marks": 4,
+  "model_answer": "1. Está nervioso, porque no puede dormir.\n2. Quiere bucear y ver los peces.\n3. Porque necesita gafas y sin ellas no ve bien los peces.",
+  "mark_scheme": "Nervioso / preocupado (1); no puede dormir (1); bucear / ver los peces bajo el agua (1); lleva gafas / no ve bien sin ellas (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-2.1.3",
+  "difficulty": "Intro",
+  "prompt": "Lees lo que escriben dos jóvenes sobre su futuro:\nAinhoa: «Me encantan los números y quiero ser profesora de Matemáticas, como la mía, que es fantástica.»\nMario: «Voy a vivir un año en Canadá. Tengo ganas de ver nieve de verdad.»\nContesta en español.\n1. ¿Qué trabajo quiere tener Ainhoa y quién le ha dado la idea?\n2. ¿Qué plan tiene Mario y por qué?",
+  "marks": 4,
+  "model_answer": "1. Quiere ser profesora de Matemáticas, como su propia profesora.\n2. Va a vivir un año en Canadá porque quiere ver nieve.",
+  "mark_scheme": "Profesora (de Matemáticas) (1); su profesora (1); vivir (un año) en Canadá (1); quiere ver nieve (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-2.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Lees este texto de Adela, de diecisiete años:\n«Mi padre y yo discutimos el día que le dije que no quería trabajar en el taller de la familia. Estuvo callado durante toda la cena. Yo pensaba que estaba furioso. Una semana después encontré en mi mesa un folleto de la escuela de teatro, con la fecha del examen marcada en rojo. Era su letra. No dijimos nada, pero lo abracé.»\nExplica en español qué quiere hacer Adela, qué sentimiento creía ella que tenía su padre, qué sentía él en realidad y cómo se demuestra.",
+  "marks": 5,
+  "model_answer": "Adela quiere estudiar teatro y no trabajar en el taller. Creía que su padre estaba muy enfadado porque no hablaba. En realidad, él aceptaba su decisión y quería apoyarla. Lo demuestra el folleto de la escuela que dejó en su mesa, con la fecha del examen marcada.",
+  "mark_scheme": "Quiere estudiar / hacer teatro (1); no quiere trabajar en el taller familiar (1); creía que el padre estaba furioso / enfadado (1); en realidad la apoya / acepta su decisión (1); le deja el folleto o marca la fecha del examen (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "SP-0530-2.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Lees una entrevista con Rubén, que cruzó los Pirineos a pie:\n«Salí el 1 de junio y pensaba tardar cuarenta días. Fueron cincuenta y dos. La primera semana quise abandonar: tenía heridas en los pies y llovía sin parar. Una pastora me dejó dormir en su cabaña y me dio unos calcetines de lana. Sin ella habría vuelto a casa. ¿Lo que más me gustó? No las montañas, sino el silencio. Mi próximo proyecto es escribir un libro, aunque reconozco que escribir me cuesta más que andar.»",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "¿Cuántos días más de lo previsto duró el viaje?",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "¿Por qué quería abandonar Rubén? Da dos razones.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "¿Qué importancia tuvo la pastora en esta aventura?",
+    "marks": 2
+   },
+   {
+    "label": "d",
+    "prompt": "¿Qué quiere hacer ahora y qué piensa de esa tarea?",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Doce días más.\n(b) Porque tenía heridas en los pies y llovía sin parar.\n(c) Le ayudó con un lugar para dormir y unos calcetines, y gracias a ella no abandonó.\n(d) Quiere escribir un libro, pero le parece más difícil que andar.",
+  "mark_scheme": "(a) Doce (1). (b) Heridas en los pies (1); llovía sin parar (1). (c) Le dio alojamiento o calcetines (1); gracias a ella continuó (1). (d) Escribir un libro (1); le resulta difícil / más difícil que andar (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-2.1.4",
+  "difficulty": "Intro",
+  "prompt": "Lees parte del menú de un bar:\nEnsalada de tomate y queso: 5 €\nTortilla de patatas: 4 €\nPasta con atún: 7 €\nPollo con arroz: 8 €\nAmaia no come ni carne ni pescado y es alérgica al huevo. ¿Qué puede pedir?",
+  "options": [
+   "La tortilla",
+   "La pasta",
+   "La ensalada",
+   "El pollo"
+  ],
+  "answer": "C",
+  "explanation": "The salad has only tomato and cheese. A tortilla is made with eggs, 'atún' is tuna and 'pollo' is chicken."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-2.1.4",
+  "difficulty": "Standard",
+  "prompt": "Lees este horario de autobuses al aeropuerto. El viaje dura 40 minutos.\nDe lunes a viernes: 6:30, 8:00, 9:30\nSábados: 7:00, 9:00\nDomingos: 8:30\nTienes que estar en el aeropuerto el sábado antes de las 9:00. ¿Qué autobús tomas?",
+  "options": [
+   "El de las 7:00",
+   "El de las 8:00",
+   "El de las 8:30",
+   "El de las 9:00"
+  ],
+  "answer": "A",
+  "explanation": "On Saturdays there are only two buses. The 7:00 arrives at 7:40; the 9:00 is too late. The 8:00 would arrive in time, but it runs only on weekdays."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-2.1.4",
+  "difficulty": "Standard",
+  "prompt": "Lees este anuncio:\n«Se alquila piso para estudiantes. Dos habitaciones, cocina con lavadora y terraza. Tercera planta sin ascensor. 600 € al mes, agua incluida; luz e internet aparte. No se admiten animales.»\n¿Qué paga el estudiante además de los 600 €?",
+  "options": [
+   "El agua y la electricidad",
+   "La lavadora y la terraza",
+   "La electricidad y la conexión",
+   "El ascensor y la conexión"
+  ],
+  "answer": "C",
+  "explanation": "'Luz e internet aparte' means electricity and internet are extra. Water is included in the rent, and there is no lift."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-2.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Lees este folleto de excursiones:\nCueva del Oso: 3 horas, 12 €, mínimo 10 años.\nRuta en kayak: 2 horas, 20 €, hay que saber nadar.\nGranja de quesos: 4 horas, 15 €, comida incluida.\nPaseo a caballo: 1 hora, 18 €, mínimo 8 años.\nUna familia con una niña de siete años que no sabe nadar quiere pasar el día fuera. ¿Qué actividad es posible para todos?",
+  "options": [
+   "La cueva del Oso",
+   "La granja de quesos",
+   "La ruta en kayak",
+   "El paseo a caballo"
+  ],
+  "answer": "B",
+  "explanation": "The girl is too young for the cave (10) and for riding (8), and the kayak trip needs swimmers. Only the cheese farm has no condition that rules her out."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-2.1.4",
+  "difficulty": "Standard",
+  "prompt": "Lees esta receta de batido de mango:\n«Para dos personas. Pele un mango maduro y córtelo en trozos. Póngalo en la batidora con dos yogures y un vaso de leche fría. Bata durante un minuto. Si lo quiere más dulce, añada miel. Sírvalo enseguida.»\nContesta en español.\n1. ¿Qué hay que hacer con el mango antes de usar la batidora? (2)\n2. ¿Qué ingrediente no es obligatorio?\n3. Vas a preparar el batido para seis personas. ¿Cuántos yogures necesitas?",
+  "marks": 4,
+  "model_answer": "1. Hay que pelarlo y cortarlo en trozos.\n2. La miel.\n3. Seis yogures.",
+  "mark_scheme": "Pelarlo (1); cortarlo (en trozos) (1); la miel (1); seis, because two yogurts serve two people (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-2.1.4",
+  "difficulty": "Standard",
+  "prompt": "Lees estos anuncios de cursos de verano:\nA. Fotografía con el móvil. Tardes. Sin experiencia.\nB. Teatro en inglés. Mañanas. Nivel intermedio de inglés.\nC. Guitarra. Mañanas. Traiga su instrumento.\nD. Cocina vegetariana. Tardes. Mayores de 16 años.\n¿Qué curso es mejor para cada persona? Escribe la letra y una razón en español.\nLorenzo tiene 14 años, trabaja por las mañanas y no ha hecho nunca un curso.\nVera estudia inglés desde hace seis años y quiere hablar más.\nAmir tiene 18 años, está libre después de comer y no come carne.",
+  "marks": 6,
+  "model_answer": "Lorenzo: A, porque es por la tarde y no hace falta experiencia.\nVera: B, porque puede practicar el inglés.\nAmir: D, porque es un curso de cocina vegetariana y es mayor de 16 años.",
+  "mark_scheme": "Lorenzo A (1); por la tarde / sin experiencia (1); Vera B (1); practica o habla inglés / tiene el nivel (1); Amir D (1); vegetariana / por la tarde / mayor de 16 (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-2.1.4",
+  "difficulty": "Intro",
+  "prompt": "Lees este folleto:\n«Museo del Juguete. Abierto de martes a domingo, de 10:00 a 18:00. Entrada: 6 €; estudiantes: 3 €. Visita guiada a las 12:00. Se permiten fotos sin flash.»\nContesta en español.\n1. ¿Qué día está cerrado el museo?\n2. ¿Cuánto pagan en total un adulto y dos estudiantes?\n3. ¿Qué no puedes usar cuando haces fotos?",
+  "marks": 3,
+  "model_answer": "1. El lunes.\n2. 12 €.\n3. El flash.",
+  "mark_scheme": "El lunes (1); 12 € (1); el flash (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "SP-0530-2.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Lees estas instrucciones de una tienda en línea:\n«Tiene 30 días para devolver un producto. Primero, rellene el formulario en nuestra página. Después, meta el artículo en su caja original y pegue la etiqueta que recibirá por correo electrónico. Llévelo a cualquier oficina de Correos. La devolución es gratuita si el producto está roto; en los demás casos cuesta 4 €. Recibirá su dinero en una semana. No se devuelven auriculares usados, por razones de higiene.»",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "¿Qué hay que hacer primero para devolver un producto?",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "¿Cómo recibe el cliente la etiqueta y dónde la pone?",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Diego devuelve una lámpara porque no le gusta el color. ¿Cuánto paga? ¿Por qué?",
+    "marks": 2
+   },
+   {
+    "label": "d",
+    "prompt": "¿Qué artículo no se puede devolver? ¿Por qué?",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Rellenar el formulario en la página.\n(b) La recibe por correo electrónico y la pega en la caja.\n(c) Paga 4 €, porque la lámpara no está rota.\n(d) Los auriculares usados, por razones de higiene.",
+  "mark_scheme": "(a) Rellenar el formulario (1). (b) Por correo electrónico (1); en la caja (1). (c) 4 € (1); el producto no está roto (1). (d) Los auriculares usados (1); por higiene (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-2.1.5",
+  "difficulty": "Intro",
+  "prompt": "Lees el argumento de una película:\n«Nadia, una joven mecánica, encuentra un robot en la basura y lo repara en secreto. Cuando una empresa quiere recuperarlo, los dos escapan. Durante el viaje, Nadia descubre que su mejor amigo no es una persona.»\n¿Cuál es el tema principal?",
+  "options": [
+   "La contaminación",
+   "La riqueza",
+   "El deporte",
+   "La amistad"
+  ],
+  "answer": "D",
+  "explanation": "The plot leads to the discovery that her best friend is the robot. The rubbish and the company are only details of the story."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-2.1.5",
+  "difficulty": "Standard",
+  "prompt": "Lees este artículo:\n«¿Dormir la siesta es de vagos? Los expertos no están de acuerdo. Veinte minutos después de comer mejoran la memoria y el humor. Eso sí, una siesta de dos horas puede quitarnos el sueño por la noche.»\n¿Cuál es la idea principal?",
+  "options": [
+   "Las siestas son para vagos",
+   "Una siesta corta es beneficiosa",
+   "Hay que dormir dos horas de siesta",
+   "La siesta es mala para la memoria"
+  ],
+  "answer": "B",
+  "explanation": "Twenty minutes improves memory and mood, while two hours can harm your night's sleep. The first sentence is a common belief that the experts reject."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-2.1.5",
+  "difficulty": "Standard",
+  "prompt": "Lees esta opinión de una lectora:\n«Compré \"La casa del río\" porque todos hablaban de ella. Las primeras cien páginas son lentas, lo admito, y casi lo dejé. ¡Menos mal que seguí! Terminé el libro a las tres de la mañana y ya se lo he prestado a mi hermana.»\n¿Qué piensa la lectora del libro?",
+  "options": [
+   "Empieza bien, pero acaba mal",
+   "Es aburrido de principio a fin",
+   "Empieza mal, pero vale la pena",
+   "Es demasiado corto para su gusto"
+  ],
+  "answer": "C",
+  "explanation": "The start is slow, but '¡Menos mal que seguí!' (a good thing I kept going) and reading until three in the morning show that she ended up loving it."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-2.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Lees este texto de un columnista:\n«Mi hijo celebra su cumpleaños en un parque de aventuras, con fotógrafo y tarta de tres pisos. Yo, a su edad, tenía una pelota y seis amigos en un patio. ¿Era más pobre? Seguramente. ¿Me divertía menos? Que me lo demuestren.»\n¿Cuál es la actitud del autor?",
+  "options": [
+   "Lamenta no haber tenido fiestas caras",
+   "Está orgulloso de la fiesta de su hijo",
+   "Cree que los niños de hoy tienen pocos amigos",
+   "Duda de que gastar más dé más diversión"
+  ],
+  "answer": "D",
+  "explanation": "'Que me lo demuestren' (let them prove it to me) challenges the idea that he had less fun with a ball and six friends. He accepts that he was poorer, but does not regret it."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-2.1.5",
+  "difficulty": "Standard",
+  "prompt": "Lees el argumento de una novela:\n«Elvira, relojera, recibe un reloj que anda hacia atrás. Cada noche, cuando lo repara, sueña con un día de su infancia. Al principio está encantada, porque vuelve a ver a su madre. Pero poco a poco olvida el presente: no abre la tienda y no contesta a sus amigos. Al final tiene que elegir entre arreglar el reloj y romperlo.»\nContesta en español.\n1. ¿Por qué le gustan a Elvira los sueños?\n2. ¿Qué problema le causan? Da un ejemplo.\n3. ¿Cuál es, en tu opinión, el tema de la novela?",
+  "marks": 4,
+  "model_answer": "1. Porque vuelve a ver a su madre.\n2. Olvida el presente: por ejemplo, no abre la tienda.\n3. El peligro de vivir en el pasado.",
+  "mark_scheme": "Ve a su madre / vuelve a su infancia (1); olvida el presente o su vida actual (1); no abre la tienda o no contesta a sus amigos (1); el pasado, la memoria o la nostalgia (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-2.1.5",
+  "difficulty": "Standard",
+  "prompt": "Lees este artículo:\n«Hace cinco años, nadie quería vivir en Valdeoro: quedaban nueve habitantes. Entonces el alcalde ofreció casas gratis a familias con niños. Llegaron once familias. Hoy la escuela, cerrada desde 1998, tiene dieciséis alumnos y hay una panadería nueva. \"Vuelve a oírse ruido por la mañana, y nadie se queja\", dice Jacinta, de noventa años.»\n1. Escribe en español un título adecuado para el artículo.\n2. ¿Qué hizo el alcalde para cambiar la situación?\n3. Menciona dos resultados positivos.\n4. ¿Qué piensa Jacinta del ruido?",
+  "marks": 5,
+  "model_answer": "1. Un pueblo vuelve a la vida.\n2. Ofreció casas gratis a familias con niños.\n3. La escuela ha abierto otra vez y hay una panadería nueva.\n4. Le gusta, porque significa que hay vida en el pueblo.",
+  "mark_scheme": "Título que exprese la recuperación del pueblo (1); casas gratis a familias (con niños) (1); any two of: once familias nuevas, la escuela abierta, la panadería (1) (1); le gusta / no le molesta (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-2.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Lees dos opiniones sobre los uniformes escolares:\nTeresa: «Por la mañana no pierdo tiempo eligiendo ropa, y nadie mira si llevas una marca cara. Me siento parte de un equipo.»\nJoel: «Con el uniforme todos parecemos iguales, pero no lo somos. Además, el mío cuesta más que toda mi ropa de verano. Lo de no pensar por la mañana, eso sí, es cómodo.»\nCompara en español las opiniones de Teresa y Joel. Di en qué están de acuerdo, en qué no y cuál es la actitud general de cada uno.",
+  "marks": 5,
+  "model_answer": "Los dos creen que el uniforme es cómodo por la mañana, porque no hay que elegir ropa. Teresa está a favor: piensa que evita comparaciones y que une a los alumnos como un equipo. En cambio, Joel está en contra, porque los alumnos parecen iguales pero no lo son y el uniforme es caro.",
+  "mark_scheme": "De acuerdo: cómodo / ahorra tiempo por la mañana (1); Teresa a favor (1); no se comparan las marcas o se siente parte de un equipo (1); Joel en contra en general (1); todos parecen iguales o es caro (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "SP-0530-2.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Lees este artículo sobre Ofelia Marín, inventora:\n«De niña desmontaba los juguetes de sus hermanos. \"Mi abuelo era el único que no me regañaba\", cuenta. A los veinte años inventó una silla de ruedas que sube escaleras. Tres empresas le dijeron que no tenía futuro. Hoy se vende en quince países. ¿Rencor? \"Ninguno. Gracias a ellos la mejoré tres veces\". Cuando visita escuelas, siempre lleva la primera versión, la que no funcionaba. \"Los niños tienen que ver los errores, no los premios\".»",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "¿Cómo era la actitud del abuelo de Ofelia, en comparación con la del resto de la familia?",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "¿Qué demuestra que las tres empresas estaban equivocadas?",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "¿Qué siente Ofelia hacia esas empresas? ¿Por qué?",
+    "marks": 2
+   },
+   {
+    "label": "d",
+    "prompt": "¿Qué quiere enseñar a los niños con la primera silla?",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) El abuelo era comprensivo y no la regañaba, pero los demás se enfadaban con ella.\n(b) Que la silla se vende hoy en quince países.\n(c) No siente rencor, sino agradecimiento, porque gracias a sus críticas mejoró el invento.\n(d) Que los errores son necesarios para aprender.",
+  "mark_scheme": "(a) El abuelo la comprendía / no la regañaba (1); los demás sí la regañaban (1). (b) La silla se vende en quince países (1). (c) No tiene rencor / está agradecida (1); mejoró la silla gracias a ellas (1). (d) Los errores son parte del éxito / se aprende de los errores (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-2.1.6",
+  "difficulty": "Intro",
+  "prompt": "Lees esta frase:\n«Nuestra perra ha tenido cinco cachorros. Son tan pequeños que todavía no abren los ojos.»\n¿Qué son los «cachorros»?",
+  "options": [
+   "Juguetes para perros",
+   "Perros muy viejos",
+   "Casas para perros",
+   "Perros recién nacidos"
+  ],
+  "answer": "D",
+  "explanation": "The dog 'ha tenido' five of them and they have not opened their eyes yet, so they are newborn puppies."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-2.1.6",
+  "difficulty": "Standard",
+  "prompt": "Lees este mensaje al dueño de un piso:\n«Cada vez que llueve hay goteras en el salón. Anoche puse tres cubos en el suelo y por la mañana estaban llenos. ¿Puede mandar a alguien para reparar el tejado?»\n¿Qué son las «goteras»?",
+  "options": [
+   "Ventanas que no cierran",
+   "Ruidos que hace la lluvia",
+   "Agua que cae del techo",
+   "Manchas que hay en la alfombra"
+  ],
+  "answer": "C",
+  "explanation": "The buckets on the floor are full by morning and the roof needs repairing, so water is dripping through the ceiling. A noise would not fill a bucket."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-2.1.6",
+  "difficulty": "Standard",
+  "prompt": "Lees esta frase en una novela:\n«Subí al desván por una escalera estrecha. Justo debajo del tejado, entre maletas viejas y polvo, estaba el baúl de mi bisabuela.»\n¿Qué es un «desván»?",
+  "options": [
+   "Un cuarto debajo de la casa",
+   "Un armario al lado de la cocina",
+   "Un cuarto en lo alto de la casa",
+   "Un garaje detrás del jardín"
+  ],
+  "answer": "C",
+  "explanation": "The narrator goes up ('subí') and is just below the roof, among old things in storage, so it is an attic. A room below the house would be 'el sótano'."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-2.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Lees este mensaje:\n«Es la quinta vez este mes que Jorge llega tarde y pide perdón. Al principio me reía. Ayer ya no: estoy harta, y se lo he dicho.»\n¿Qué significa «estoy harta»?",
+  "options": [
+   "Ya no lo soporto más",
+   "Me parece muy gracioso",
+   "Me siento culpable",
+   "Lo echo mucho de menos"
+  ],
+  "answer": "A",
+  "explanation": "She has put up with it five times and 'ayer ya no' marks the change: she is fed up. Finding it funny was her reaction at the start."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-2.1.6",
+  "difficulty": "Standard",
+  "prompt": "Lees este mensaje:\n«¡Qué desastre! Lavé el jersey de lana de mi padre con agua muy caliente y ha encogido. Ahora solo le vale a mi hermano de seis años.»\n1. ¿Qué significa «ha encogido»?\n2. ¿Qué detalle te ayuda a entenderlo?\n3. ¿Qué causó el problema?\nContesta en español.",
+  "marks": 3,
+  "model_answer": "1. Que ahora es más pequeño.\n2. Solo le vale a su hermano de seis años.\n3. Lo lavó con agua muy caliente.",
+  "mark_scheme": "Es más pequeño (1); ahora solo le vale a un niño (de seis años) (1); el agua (muy) caliente (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-2.1.6",
+  "difficulty": "Intro",
+  "prompt": "Lees este texto:\n«La mudanza fue agotadora. Un camión llevó los muebles de la casa vieja a la nueva y nosotros subimos veinte cajas.»\n1. ¿Qué es una «mudanza»?\n2. Escribe dos detalles del texto que lo demuestran.\nContesta en español.",
+  "marks": 3,
+  "model_answer": "1. Es cuando una persona cambia de casa y lleva sus cosas a la nueva.\n2. Un camión llevó los muebles y la familia subió veinte cajas.",
+  "mark_scheme": "Cambiar de casa (1); any two of: un camión llevó los muebles, casa vieja y casa nueva, subieron cajas (1) (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-2.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Lees este texto de una viajera:\n«En aquel mercado nadie paga el primer precio. El vendedor pidió cien por la manta. Yo ofrecí cuarenta y él se llevó las manos a la cabeza. Regateamos diez minutos, entre risas, y me la llevé por sesenta. Mi amiga pagó cien por otra idéntica y se puso colorada cuando se lo conté.»\nExplica en español el significado de «regateamos» y de «se puso colorada». Para cada expresión, di qué partes del texto te ayudan a entenderla.",
+  "marks": 4,
+  "model_answer": "«Regatear» es discutir el precio con el vendedor para pagar menos. Lo sabemos porque él pide cien, ella ofrece cuarenta y al final paga sesenta.\n«Se puso colorada» significa que la cara se le puso roja de vergüenza. Se entiende porque su amiga había pagado mucho más por la misma manta.",
+  "mark_scheme": "Regatear: discutir / negociar el precio (1); cien, cuarenta y al final sesenta (1); ponerse colorada: ponerse roja / sentir vergüenza (1); pagó cien por una manta idéntica (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "SP-0530-2.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Lees este artículo:\n«Bilbao se despertó ayer sin panaderos. La huelga, la primera en veinte años, duró solo un día, pero dejó vacías las estanterías. Los trabajadores piden mejores sueldos y dos domingos libres al mes. \"No nos gusta fastidiar a los clientes\", explicó un portavoz en nombre de todos, \"pero nadie nos escuchaba\". Los dueños se reunirán con ellos el lunes.»",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "¿Qué es una «huelga»? ¿Qué parte del texto lo indica?",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "¿Qué significa «fastidiar» aquí: ayudar, molestar o engañar? Justifica tu respuesta.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "¿Qué es un «portavoz»?",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Es cuando los trabajadores dejan de trabajar para pedir algo. Lo indica que piden mejores sueldos.\n(b) Molestar. El portavoz se disculpa porque los clientes se quedaron sin pan.\n(c) Es la persona que habla en nombre de un grupo.",
+  "mark_scheme": "(a) Los trabajadores no trabajan como protesta (1); piden mejores sueldos o días libres / la ciudad se quedó sin panaderos (1). (b) Molestar (1); los clientes no tenían pan / dice que no les gusta hacerlo (1). (c) Persona que habla por un grupo (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-3.1.1",
+  "difficulty": "Intro",
+  "prompt": "A friend asks: «¿Quieres venir a patinar el sábado?» You cannot go, but you want to be polite. What do you say?",
+  "options": [
+   "Lo siento, no puedo. ¿Y el domingo?",
+   "¡Qué bien! ¿A qué hora quedamos?",
+   "No quiero ir contigo. Hasta luego.",
+   "Perdón, patiné el sábado pasado."
+  ],
+  "answer": "A",
+  "explanation": "A polite refusal apologises, says no and suggests another day. '¡Qué bien!' is friendly but accepts the invitation, and 'No quiero ir contigo' refuses rudely."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-3.1.1",
+  "difficulty": "Standard",
+  "prompt": "You stop an elderly man in the street in Seville to ask the way to the cathedral. Which question is most suitable?",
+  "options": [
+   "Oye, ¿me puedes decir dónde está la catedral?",
+   "Perdona, ¿sabes dónde está la catedral?",
+   "Perdone, ¿me puede decir dónde está la catedral?",
+   "Perdone, ¿me puedes decir dónde está la catedral?"
+  ],
+  "answer": "C",
+  "explanation": "With an older stranger, 'usted' forms are expected throughout: 'perdone' and 'puede'. 'Oye', 'perdona', 'puedes' and 'sabes' are 'tú' forms, and starting with 'perdone' but going on with 'puedes' mixes the two."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-3.1.1",
+  "difficulty": "Standard",
+  "prompt": "You are at a café counter. The waiter says: «¿Qué le pongo?» Which reply fits?",
+  "options": [
+   "Un zumo de naranja, por favor.",
+   "Me pongo el abrigo, gracias.",
+   "Está puesto en la mesa.",
+   "Son tres euros con veinte."
+  ],
+  "answer": "A",
+  "explanation": "'¿Qué le pongo?' is how a waiter asks what you would like. Taking 'poner' literally leads to the coat or the table, and the price is something the waiter would say."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-3.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "In a ticket office you hear: «Lo siento, el último autobús a Ronda acaba de salir.» Which reply best meets your need to get there?",
+  "options": [
+   "¿Cuánto tarda en llegar ese autobús?",
+   "¿Me da un billete para el último, por favor?",
+   "¿De qué andén sale el último hoy?",
+   "¿A qué hora sale el primero mañana?"
+  ],
+  "answer": "D",
+  "explanation": "'Acaba de salir' means that it has just left, so today's last bus is gone. The useful question is about tomorrow's first bus; the others treat the last bus as still available."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "SP-0530-3.1.1",
+  "difficulty": "Standard",
+  "prompt": "Role play. You are in a phone shop in Madrid because your charger is broken. The assistant speaks to you. Reply in Spanish to each line, giving all the information asked for.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Dependiente: Buenos días. ¿Qué desea?",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Dependiente: ¿Cuándo compró el cargador y cuánto le costó?",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Dependiente: Aquí tiene uno nuevo. ¿Necesita algo más? (Ask one suitable question.)",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Buenos días. Quiero cambiar este cargador porque no funciona.\n(b) Lo compré la semana pasada y me costó quince euros.\n(c) Sí, ¿tiene fundas para este móvil?",
+  "mark_scheme": "(a) States that the charger is broken or asks for another (1); clear, accurate Spanish (1). (b) When, in a past tense (1); a price (1). (c) A question that suits the shop (1); correctly formed (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-3.1.1",
+  "difficulty": "Standard",
+  "prompt": "Your neighbour Matilde invites you to lunch on Sunday: «¿Te apetece comer con nosotros el domingo?» Write what you say in Spanish to accept, thank her, ask what time and offer to bring something.",
+  "marks": 4,
+  "model_answer": "¡Sí, me encantaría! Muchas gracias por la invitación. ¿A qué hora voy? ¿Quieres que lleve el postre?",
+  "mark_scheme": "Accepts (1); thanks her (1); asks the time (1); offers to bring something (1). Accept simpler forms such as «Puedo llevar fruta»."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-3.1.1",
+  "difficulty": "Intro",
+  "prompt": "You are at the market. Write in Spanish what you say to\n1. ask for half a kilo of cherries\n2. ask how much it costs\n3. say goodbye politely",
+  "marks": 3,
+  "model_answer": "1. Medio kilo de cerezas, por favor.\n2. ¿Cuánto es?\n3. Gracias. Adiós, buenos días.",
+  "mark_scheme": "Medio kilo de cerezas (1); ¿cuánto es? / ¿cuánto cuesta? (1); a suitable farewell such as adiós or hasta luego (1). Do not accept 'un medio kilo'."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-3.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "You arrive forty minutes late to meet your friend Saúl outside a stadium. He says: «¡Por fin! ¡El partido ya ha empezado!» Write in Spanish what you say to apologise, explain what happened with two details in the past, and suggest how to make it up to him.",
+  "marks": 5,
+  "model_answer": "Lo siento muchísimo, Saúl. Perdí el autobús y tuve que venir andando, y además no te pude llamar porque no tenía batería. ¡Vamos dentro! En el descanso te invito a un bocadillo.",
+  "mark_scheme": "Apology (1); first past detail (1); second past detail (1); a suitable offer or suggestion (1); past verbs mostly correct and tone suitable for a friend (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-3.1.2",
+  "difficulty": "Intro",
+  "prompt": "A classmate asks: «¿Cómo es tu habitación?» Which reply answers the question?",
+  "options": [
+   "Está en la segunda planta.",
+   "Duermo unas ocho horas.",
+   "Es pequeña, pero tiene mucha luz.",
+   "La limpio los domingos."
+  ],
+  "answer": "C",
+  "explanation": "'¿Cómo es...?' asks for a description. Saying which floor it is on answers '¿Dónde está?'."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-3.1.2",
+  "difficulty": "Standard",
+  "prompt": "A Spanish student asks: «¿Desde cuándo tocas el violín?» You started five years ago and you still play. What do you say?",
+  "options": [
+   "Lo toqué durante cinco años.",
+   "Lo toco cinco veces al año.",
+   "Lo voy a tocar cinco años.",
+   "Lo toco desde hace cinco años."
+  ],
+  "answer": "D",
+  "explanation": "For something that began in the past and continues now, Spanish uses the present with 'desde hace'. 'Lo toqué durante cinco años' says that you have stopped."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-3.1.2",
+  "difficulty": "Standard",
+  "prompt": "In a conversation you are asked: «¿Qué haces para ayudar en casa?» Which reply best keeps the conversation going?",
+  "options": [
+   "Pongo la mesa y a veces cocino, aunque se me quema todo.",
+   "Sí, ayudo en casa todos los días y también los fines de semana.",
+   "Mi casa está en las afueras y tiene tres dormitorios grandes.",
+   "Ayudar en casa es bueno para todos."
+  ],
+  "answer": "A",
+  "explanation": "It answers the question with two chores and adds a personal detail that invites a reaction. Saying 'yes, I help' does not say what you do, and describing the house answers something else."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-3.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "You are talking about holidays and are asked: «¿Adónde irías si tuvieras mucho dinero?» Which reply fits the question?",
+  "options": [
+   "Fui a Japón, porque tenía mucho dinero.",
+   "Voy a Japón todos los años con mi familia.",
+   "Iría a Japón, porque me fascina su comida.",
+   "He ido a Japón, y es un país muy caro."
+  ],
+  "answer": "C",
+  "explanation": "'Irías' is conditional and asks about an imagined trip, so the reply needs 'iría'. The other replies talk about real trips in the past or present."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "SP-0530-3.1.2",
+  "difficulty": "Standard",
+  "prompt": "Conversation. A visiting student from Costa Rica chats with you at break. Reply in Spanish with at least two pieces of information each time.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "¿Qué te gusta hacer cuando llueve?",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "¿Con quién te llevas mejor en tu familia y por qué?",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "¿Qué hiciste el fin de semana pasado?",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Cuando llueve me gusta hacer puzles y escuchar pódcast en mi cuarto.\n(b) Me llevo mejor con mi hermana mayor porque siempre me hace reír.\n(c) El sábado fui a la piscina con mis primos y después comimos pizza.",
+  "mark_scheme": "(a) One relevant activity (1); a second detail (1). (b) Names a person (1); gives a reason (1). (c) One past activity in a past tense (1); a second detail (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-3.1.2",
+  "difficulty": "Standard",
+  "prompt": "Your partner in a speaking lesson says: «Yo vivo en el campo y me encanta. ¿Y tú?» Write a reply in Spanish that says where you live, gives one advantage and one disadvantage, and ends with a question for your partner.",
+  "marks": 4,
+  "model_answer": "Yo vivo en un piso en el centro de la ciudad. Lo bueno es que puedo ir andando a todas partes, pero hay mucho ruido por la noche. ¿No te aburres en el campo?",
+  "mark_scheme": "Says where they live (1); one advantage (1); one disadvantage (1); a relevant question (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-3.1.2",
+  "difficulty": "Intro",
+  "prompt": "Someone you have just met asks you these questions. Reply in Spanish with a full sentence each time.\n1. ¿Cuándo es tu cumpleaños?\n2. ¿Qué asignatura te gusta más?\n3. ¿Cómo vas al colegio?",
+  "marks": 3,
+  "model_answer": "1. Mi cumpleaños es el doce de agosto.\n2. Me gusta más la Geografía.\n3. Voy al colegio en autobús.",
+  "mark_scheme": "A date with 'el... de...' (1); a school subject with 'me gusta' (1); a means of transport with a suitable verb (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-3.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "An examiner asks: «Hoy en día, ¿es mejor aprender en clase o por internet? ¿Por qué?» Write what you would say in Spanish, without preparation, in four or five sentences. Give your opinion with two reasons, mention an experience of your own and recognise one point on the other side.",
+  "marks": 6,
+  "model_answer": "Bueno, en mi opinión es mejor aprender en clase, porque puedes hacer preguntas al profesor y trabajar con tus amigos. El año pasado hice un curso de dibujo por internet y lo dejé después de dos semanas. No tenía a nadie con quien hablar. Es verdad que por internet puedes estudiar a cualquier hora. Sin embargo, yo aprendo más cuando estoy con otras personas.",
+  "mark_scheme": "Clear opinion (1); first reason (1); second reason (1); personal experience in a past tense (1); a point on the other side (1); ideas linked and language accurate enough to be understood at once (1)."
+ }
+]

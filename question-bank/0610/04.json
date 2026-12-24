@@ -1,0 +1,1414 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.2.1",
+  "difficulty": "Standard",
+  "prompt": "The outside of a cow's heart is examined. Narrow vessels branch from the base of the aorta and spread over the surface of the heart into its muscle.\n\nWhat are these vessels?",
+  "options": [
+   "pulmonary arteries",
+   "pulmonary veins",
+   "venae cavae",
+   "coronary arteries"
+  ],
+  "answer": "D",
+  "explanation": "The coronary arteries branch over the surface of the heart and supply the heart muscle. The pulmonary vessels and the vena cava are wide vessels that connect to the chambers."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.2.1",
+  "difficulty": "Standard",
+  "prompt": "A drawing of a human heart shows it as seen from the front of the body, in the usual way. One chamber is at the bottom, on the right-hand side of the page, and has the thickest wall.\n\nWhich chamber is it?",
+  "options": [
+   "right atrium",
+   "left ventricle",
+   "right ventricle",
+   "left atrium"
+  ],
+  "answer": "B",
+  "explanation": "The heart is drawn as it lies in a person facing you, so the person's left side is on the right of the page. The lower chambers are the ventricles, and the left one has the thickest wall."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-9.2.1",
+  "difficulty": "Standard",
+  "prompt": "A learner labels a section through a goat's heart with four letters.\n\nP: the thick wall of tissue that separates the left side from the right side.\nQ: the upper chamber on the right side of the heart.\nR: flaps that allow blood to pass only from an upper chamber to a lower chamber.\nS: the lower chamber on the left side of the heart.\n\nIdentify P, Q, R and S.",
+  "marks": 4,
+  "model_answer": "P is the septum. Q is the right atrium. R is a one-way valve. S is the left ventricle.",
+  "mark_scheme": "P: septum (1); Q: right atrium (1); R: one-way valve, or atrioventricular valve (1); S: left ventricle (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.2.8",
+  "difficulty": "ExamLevel",
+  "prompt": "In some people the blood vessels in the lungs become narrow, so a higher pressure is needed to push blood through them. After several years, the muscle of one heart chamber becomes unusually thick.\n\nWhich chamber is this?",
+  "options": [
+   "left atrium",
+   "left ventricle",
+   "right atrium",
+   "right ventricle"
+  ],
+  "answer": "D",
+  "explanation": "The right ventricle pumps blood to the lungs. If more pressure is needed, its muscle works harder and thickens. It normally has a thinner wall than the left ventricle because the lungs are close and need only low pressure."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.2.8",
+  "difficulty": "Standard",
+  "prompt": "Why are the walls of the atria thinner than the walls of the ventricles?",
+  "options": [
+   "Atria contract at a slower rate than the ventricles in each beat.",
+   "Atria contain a smaller number of valves than the ventricles.",
+   "Atria receive blood that carries less oxygen than the ventricles.",
+   "Atria push blood only a short distance into the ventricles."
+  ],
+  "answer": "D",
+  "explanation": "The atria need only a small force to move blood into the ventricles next to them. The ventricles must pump blood out to the lungs or the rest of the body. Oxygen content does not decide the thickness: the left atrium holds oxygenated blood but is also thin."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-9.2.8",
+  "difficulty": "ExamLevel",
+  "prompt": "The walls of the chambers of one human heart had these mean thicknesses: right atrium 2 mm, left atrium 2 mm, right ventricle 4 mm, left ventricle 12 mm.\n\nExplain the differences between these values.",
+  "marks": 4,
+  "model_answer": "The atria have thin walls because they only push blood into the ventricles next to them, which needs little pressure. The ventricles have thicker, more muscular walls because they pump blood out of the heart. The left ventricle wall is three times as thick as the right because it pumps blood all round the body, against a greater resistance, so a high pressure is needed. The right ventricle pumps blood only to the nearby lungs, at a lower pressure.",
+  "mark_scheme": "atria only pump blood to the ventricles, needing little pressure or force (1); ventricles pump blood out of the heart, so need more muscle (1); left ventricle pumps blood to the whole body, needing high pressure (1); right ventricle pumps blood only to the lungs, needing lower pressure (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.2.9",
+  "difficulty": "Standard",
+  "prompt": "A baby is born with a hole in the septum between the two ventricles.\n\nWhy may the baby become breathless when feeding?",
+  "options": [
+   "Its lungs receive no blood when the ventricles contract.",
+   "Its atria cannot fill with blood from the main veins.",
+   "Its body tissues receive blood carrying less oxygen.",
+   "Its blood passes through the heart only once per circuit."
+  ],
+  "answer": "C",
+  "explanation": "Oxygenated and deoxygenated blood can mix through the hole, so the blood sent to the body can carry less oxygen and the heart works less efficiently. Blood still flows to the lungs and through both circuits."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.2.9",
+  "difficulty": "ExamLevel",
+  "prompt": "The percentage of haemoglobin carrying oxygen is measured in a patient. It is 70% in the right atrium and 84% in the right ventricle. In a healthy person both values are about 70%.\n\nWhat is the most likely cause?",
+  "options": [
+   "Blood from the right atrium gains oxygen from the wall of the heart.",
+   "Blood from the pulmonary artery flows straight into the left atrium.",
+   "Blood from the left ventricle enters through a hole in the septum.",
+   "Blood from the vena cava enters through a hole in the septum."
+  ],
+  "answer": "C",
+  "explanation": "Only oxygenated blood from the left side could raise the value in the right ventricle. The left ventricle has the higher pressure, so it pushes blood through a hole in the septum. Blood from the vena cava is deoxygenated."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-9.2.9",
+  "difficulty": "Standard",
+  "prompt": "Frogs have only one ventricle, with no septum dividing it. Mammals have two ventricles separated by a septum.\n\nExplain why the septum is important to a mammal, which respires fast to keep its body warm.",
+  "marks": 3,
+  "model_answer": "The septum keeps oxygenated blood on the left side separate from deoxygenated blood on the right side. This means that the blood pumped to the body carries as much oxygen as possible. The cells then receive enough oxygen for the high rate of aerobic respiration that releases energy to keep the mammal warm.",
+  "mark_scheme": "separates oxygenated blood from deoxygenated blood or prevents them mixing (1); blood pumped to the body has a high oxygen content (1); enough oxygen reaches the cells for a high rate of respiration (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.2.10",
+  "difficulty": "Standard",
+  "prompt": "The muscles of both ventricles contract.\n\nWhat is the state of the valves while blood is leaving the heart?",
+  "options": [
+   "atrioventricular valves closed, semilunar valves open",
+   "atrioventricular valves open, semilunar valves closed",
+   "atrioventricular valves open, semilunar valves open",
+   "atrioventricular valves closed, semilunar valves closed"
+  ],
+  "answer": "A",
+  "explanation": "Contraction raises the pressure in the ventricles. This shuts the atrioventricular valves, so blood cannot return to the atria, and pushes the semilunar valves open so that blood enters the arteries."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.2.10",
+  "difficulty": "ExamLevel",
+  "prompt": "During one heartbeat, the pressure in the left ventricle falls below the pressure in the aorta as the ventricle relaxes.\n\nWhat happens next?",
+  "options": [
+   "The semilunar valve opens, so blood is pumped into the aorta.",
+   "The atrioventricular valve closes, so blood stays in the atrium.",
+   "The semilunar valve closes, preventing backflow from the aorta.",
+   "The septum opens, so that blood can pass to the right ventricle."
+  ],
+  "answer": "C",
+  "explanation": "Blood starts to move back towards the ventricle, where the pressure is now lower. This closes the semilunar valve. Soon after this the atrioventricular valve opens to let the ventricle refill."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-9.2.10",
+  "difficulty": "ExamLevel",
+  "prompt": "Describe what happens in the heart during one heartbeat, starting when the atria are full of blood. Refer to the contraction of muscles and to both types of valve.",
+  "marks": 5,
+  "model_answer": "The muscles of the atria contract and push blood through the open atrioventricular valves into the ventricles. The muscles of the ventricles then contract, and the pressure in them rises. This closes the atrioventricular valves, so blood does not flow back into the atria. The semilunar valves open and blood is forced into the aorta and the pulmonary artery. When the ventricles relax, the semilunar valves close, which stops blood returning to the ventricles.",
+  "mark_scheme": "atria contract, pushing blood into the ventricles (1); atrioventricular valves are open at this stage (1); ventricles contract, pushing blood into the arteries (1); atrioventricular valves close, preventing backflow into the atria (1); semilunar valves open to let blood out, then close to prevent backflow into the ventricles (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.2.2",
+  "difficulty": "Standard",
+  "prompt": "A vessel carries deoxygenated blood away from the heart to the lungs.\n\nWhat type of vessel is it, and why?",
+  "options": [
+   "a vein, because it carries blood at a low pressure",
+   "a vein, because it carries deoxygenated blood",
+   "an artery, because it carries blood to an organ with oxygen",
+   "an artery, because it carries blood away from the heart"
+  ],
+  "answer": "D",
+  "explanation": "The direction of flow decides the type: arteries carry blood away from the heart and veins return it. The pulmonary artery is unusual because its blood is deoxygenated, but it is still an artery."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.2.2",
+  "difficulty": "Intro",
+  "prompt": "Blood flows from the arm of a gymnast back to the heart.\n\nWhich type of vessel returns the blood to the heart?",
+  "options": [
+   "lacteal",
+   "vein",
+   "capillary",
+   "artery"
+  ],
+  "answer": "B",
+  "explanation": "Veins return blood to the heart. Arteries carry it away from the heart, and capillaries link the two within the tissues."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-9.2.2",
+  "difficulty": "Standard",
+  "prompt": "A learner says: \"Arteries carry oxygenated blood and veins carry deoxygenated blood.\"\n\nGive a better definition of arteries and veins, and name one vessel that shows the learner's statement is not always true.",
+  "marks": 3,
+  "model_answer": "Arteries carry blood away from the heart, and veins return blood to the heart. The pulmonary vein is an exception to the learner's statement because it carries oxygenated blood from the lungs.",
+  "mark_scheme": "arteries carry blood away from the heart (1); veins return blood to the heart (1); pulmonary artery carries deoxygenated blood, or pulmonary vein carries oxygenated blood (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.2.3",
+  "difficulty": "Standard",
+  "prompt": "A nurse counts 21 pulses at a patient's wrist in 15 seconds.\n\nWhat is the patient's pulse rate?",
+  "options": [
+   "21 beats per minute",
+   "36 beats per minute",
+   "84 beats per minute",
+   "315 beats per minute"
+  ],
+  "answer": "C",
+  "explanation": "There are four periods of 15 s in one minute, so the rate is 21 × 4 = 84 beats per minute. Multiplying 21 by 15 is a common slip."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.2.3",
+  "difficulty": "Standard",
+  "prompt": "A doctor hears a faint hissing between the usual \"lub\" and \"dub\" sounds of a patient's heart.\n\nWhich part of the heart should be checked first?",
+  "options": [
+   "the valves",
+   "the muscle of the atria",
+   "the coronary arteries",
+   "the septum"
+  ],
+  "answer": "A",
+  "explanation": "The usual heart sounds are made by valves closing. An extra sound in between suggests that a valve is not closing or opening properly, so that blood leaks or is forced through a narrow gap."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-9.2.3",
+  "difficulty": "Intro",
+  "prompt": "A sports club wants to check the hearts of its young footballers.\n\nState three different ways to monitor the activity of the heart.",
+  "marks": 3,
+  "model_answer": "The heart can be monitored by recording an ECG, by measuring the pulse rate, and by listening to the sounds of the valves closing with a stethoscope.",
+  "mark_scheme": "ECG (1); pulse rate (1); listening to the sounds of valves closing (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.2.11",
+  "difficulty": "Standard",
+  "prompt": "Why does the heart rate rise when a person runs up several flights of stairs?",
+  "options": [
+   "to supply more oxygen and glucose to respiring muscles",
+   "to supply more carbon dioxide to respiring muscles",
+   "to lower the pressure of blood that reaches the lungs",
+   "to slow the removal of heat from working muscles"
+  ],
+  "answer": "A",
+  "explanation": "Contracting muscles respire faster to release more energy, so they need more oxygen and glucose. Faster blood flow also removes carbon dioxide faster. Muscles make carbon dioxide and do not need it to be supplied."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.2.11",
+  "difficulty": "ExamLevel",
+  "prompt": "Two swimmers of the same mass swim at the same speed. Swimmer X has a stronger heart that pumps more blood with each beat than the heart of swimmer Y.\n\nHow do their heart rates compare during the swim?",
+  "options": [
+   "X has a lower rate, as the muscles of X do not respire.",
+   "X has a lower rate, as each beat delivers more oxygen.",
+   "X has a higher rate, as each beat delivers more oxygen.",
+   "Both have the same rate, as they swim at the same speed."
+  ],
+  "answer": "B",
+  "explanation": "Their muscles need similar amounts of oxygen each minute. X moves more blood per beat, so fewer beats are needed to deliver the same amount."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-9.2.11",
+  "difficulty": "ExamLevel",
+  "prompt": "A rower's heart rate rises from 58 to 175 beats per minute during a race.\n\nExplain why this change is needed.",
+  "marks": 5,
+  "model_answer": "During the race the rower's muscles contract more often and more strongly, so they need more energy. This energy is released by a faster rate of respiration. The faster heart rate pumps blood to the muscles more quickly, which supplies more oxygen and glucose for aerobic respiration. It also removes carbon dioxide from the muscles faster.",
+  "mark_scheme": "muscles contract more, so need more energy (1); rate of respiration in the muscles increases (1); more oxygen is delivered to the muscles (1); more glucose is delivered to the muscles (1); carbon dioxide is removed faster (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A learner's heart rate is 64 beats per minute at rest and 152 beats per minute straight after skipping for three minutes.\n\nWhat is the percentage increase in heart rate?",
+  "options": [
+   "58%",
+   "88%",
+   "138%",
+   "238%"
+  ],
+  "answer": "C",
+  "explanation": "The increase is 152 − 64 = 88 beats per minute, and 88 ÷ 64 × 100 = 138%. Dividing by the final rate gives 58%. The value 88 is the increase in beats per minute, not a percentage."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.2.4",
+  "difficulty": "Standard",
+  "prompt": "A class investigates whether walking, jogging and sprinting have different effects on heart rate.\n\nWhich step makes the comparison fairest?",
+  "options": [
+   "the heart rate is measured five minutes after each activity has ended",
+   "each person does all of the activities one after another without a rest",
+   "each person rests until the heart rate returns to normal between activities",
+   "a different group of people is used for each of the three activities"
+  ],
+  "answer": "C",
+  "explanation": "Resting first means that each activity starts from the same resting rate, so one does not affect the next. Waiting five minutes before measuring would miss much of the effect, because the rate falls quickly."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-9.2.4",
+  "difficulty": "Standard",
+  "prompt": "A learner measured heart rate before, during and after five minutes of cycling. The results in beats per minute were:\n\nat rest: 70\nafter 1 minute of cycling: 112\nafter 5 minutes of cycling: 146\n1 minute after stopping: 118\n5 minutes after stopping: 72",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the effect of the activity on the learner's heart rate.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Suggest two ways to make the results more reliable or more accurate.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The heart rate increased quickly from 70 to 112 beats per minute in the first minute and reached 146 after 5 minutes. After the learner stopped, it fell, quickly at first, and was almost back to the resting rate after 5 minutes.\n(b) Repeat the whole test on other days and calculate a mean for each time. Use an electronic heart rate monitor rather than counting the pulse by hand.",
+  "mark_scheme": "(a) heart rate increases during exercise (1); falls after exercise stops, returning almost to the resting rate (1); use of figures with a comparison, for example rises from 70 to 146 (1). (b) repeat the test and calculate a mean (1); use a heart rate monitor, or count the pulse for a longer period (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.2.5",
+  "difficulty": "Standard",
+  "prompt": "A fatty deposit almost completely blocks one coronary artery.\n\nWhat is the direct result?",
+  "options": [
+   "Less oxygen reaches part of the heart muscle.",
+   "Less blood enters the left atrium from the lungs.",
+   "Less oxygen reaches the blood in the lungs.",
+   "Less blood passes from the right atrium to the ventricle."
+  ],
+  "answer": "A",
+  "explanation": "The coronary arteries supply the heart muscle itself with oxygen and glucose. The heart muscle does not take what it needs from the blood passing through its chambers."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.2.5",
+  "difficulty": "Intro",
+  "prompt": "Which risk factors for coronary heart disease can a person not change?",
+  "options": [
+   "stress and lack of exercise",
+   "age and genetic predisposition",
+   "smoking and age",
+   "diet and genetic predisposition"
+  ],
+  "answer": "B",
+  "explanation": "Nobody can change their age or the genes they inherited. Smoking, diet, stress and exercise can all be changed, at least in part."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-9.2.5",
+  "difficulty": "Standard",
+  "prompt": "A 61-year-old lorry driver smokes, eats fried food most days and sits for ten hours a day at work. His father had a heart attack at the age of 50.\n\nDescribe what happens in coronary heart disease and identify four risk factors in this description.",
+  "marks": 6,
+  "model_answer": "In coronary heart disease, the coronary arteries become blocked, for example by fatty deposits, so less blood carrying oxygen reaches the heart muscle. The driver's risk factors are his age, smoking, a diet high in fat, and lack of exercise. His father's heart attack also suggests a genetic predisposition.",
+  "mark_scheme": "coronary arteries become blocked or narrowed (1); less blood or oxygen reaches the heart muscle (1); any four from: smoking; diet high in fat; lack of exercise; age; sex; genetic predisposition (1) each"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.2.6",
+  "difficulty": "Standard",
+  "prompt": "A person wants to lower the risk of coronary heart disease by changing one meal each day.\n\nWhich change is the most suitable?",
+  "options": [
+   "replacing boiled potatoes with potatoes fried in lard",
+   "replacing fried sausages with grilled fish and vegetables",
+   "replacing fresh fruit with cheese and salted biscuits",
+   "replacing grilled fish with pastries made with butter"
+  ],
+  "answer": "B",
+  "explanation": "A diet with less saturated fat and salt lowers the risk of fatty deposits in the coronary arteries. The other changes add saturated fat, salt or both."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.2.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A study followed 40 000 adults for ten years. Coronary heart disease developed in 6% of those who did little exercise and in 3% of those who exercised often. The second group also smoked less.\n\nWhich conclusion is best supported?",
+  "options": [
+   "Regular exercise has no effect on the risk, because smoking differs as well.",
+   "Regular exercise prevents the disease completely in people who do not smoke.",
+   "Regular exercise halves the risk in everyone, whatever their other habits are.",
+   "Regular exercise is linked with a lower risk, but smoking may explain part of it."
+  ],
+  "answer": "D",
+  "explanation": "The disease was less common in those who exercised, so there is a link. Because this group also smoked less, the study cannot show that exercise caused all of the difference. Some active people still developed the disease."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-9.2.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A health centre offers two free programmes to people at risk of coronary heart disease. One teaches healthy cooking and the other is a weekly walking group.\n\nDiscuss how each programme could reduce the risk of coronary heart disease, and whether either can remove the risk completely.",
+  "marks": 5,
+  "model_answer": "The cooking programme can help people to eat less saturated fat and salt and more fruit, vegetables and fibre. This makes fatty deposits in the coronary arteries less likely. The walking group gives regular exercise, which strengthens the heart muscle, helps to lower blood pressure and uses up energy, so people are less likely to become overweight. Doing both is likely to help more than doing one. Neither can remove the risk completely, because other factors such as age, sex, genetic predisposition and smoking also affect it.",
+  "mark_scheme": "diet lower in saturated fat or salt (1); reduces fatty deposits in the coronary arteries or lowers blood pressure (1); regular exercise strengthens the heart or lowers blood pressure (1); exercise helps to prevent excess body mass (1); risk cannot be removed completely because of other factors such as age or genetic predisposition (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.3.4",
+  "difficulty": "Standard",
+  "prompt": "Each time the heart beats, a pulse of blood at high pressure enters the arteries.\n\nWhich feature lets arteries stretch and then spring back without bursting?",
+  "options": [
+   "thin walls made of a single layer of cells",
+   "a wide lumen surrounded by a thin wall",
+   "thick walls containing elastic tissue",
+   "valves placed at intervals along the vessel"
+  ],
+  "answer": "C",
+  "explanation": "Thick walls resist the high pressure, and elastic tissue stretches and recoils with each beat. A wide lumen with a thin wall, and valves, are features of veins, where the pressure is low."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A surgeon uses a piece of leg vein to carry blood past a blocked artery. Over the following months, its wall becomes thicker.\n\nWhat is the best explanation of why a thicker wall is now an advantage?",
+  "options": [
+   "The vein now carries blood at a higher pressure than before.",
+   "The vein now has to exchange substances with nearby tissue.",
+   "The vein now has to stop blood flowing back towards the leg.",
+   "The vein now carries blood with less oxygen than it did before."
+  ],
+  "answer": "A",
+  "explanation": "Vein walls are thin because blood in veins is at low pressure. In its new position the vessel carries arterial blood at high pressure, so a thicker wall helps it to withstand the force."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-9.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "In a giraffe, blood leaves the heart at very high pressure and returns from the legs at low pressure.\n\nExplain how the structures of arteries and veins suit the pressure of the blood that they carry.",
+  "marks": 5,
+  "model_answer": "Arteries carry blood at high pressure, so they have thick, strong walls that do not burst. The walls contain elastic tissue that stretches as blood is pumped in and then recoils, which helps to keep the blood pressure up. Veins carry blood at low pressure, so thin walls are strong enough. Their wide lumen gives little resistance to the slow flow of blood, and their valves stop blood flowing backwards, which matters in the long legs of a giraffe.",
+  "mark_scheme": "arteries have thick walls to withstand high pressure (1); elastic tissue stretches and recoils to maintain pressure (1); veins have thin walls because pressure is low (1); wide lumen in veins gives little resistance to flow (1); valves in veins prevent backflow at low pressure (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.3.1",
+  "difficulty": "Standard",
+  "prompt": "Three blood vessels are measured.\n\nX: wall 1.0 mm thick, lumen 4 mm across.\nY: wall 0.5 mm thick, lumen 5 mm across.\nZ: wall 0.001 mm thick, lumen 0.008 mm across.\n\nWhat are X, Y and Z?",
+  "options": [
+   "X is a capillary, Y is a vein, Z is an artery",
+   "X is a vein, Y is an artery, Z is a capillary",
+   "X is an artery, Y is a vein, Z is a capillary",
+   "X is an artery, Y is a capillary, Z is a vein"
+  ],
+  "answer": "C",
+  "explanation": "The artery has a thick wall compared with its lumen. The vein has a thinner wall and a wider lumen. The capillary is tiny, with a very thin wall."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.3.1",
+  "difficulty": "Intro",
+  "prompt": "A vessel taken from a sheep's leg is cut open along its length. Small pocket-shaped flaps are seen on the inside wall at intervals.\n\nWhich type of vessel is it?",
+  "options": [
+   "artery",
+   "coronary artery",
+   "vein",
+   "capillary"
+  ],
+  "answer": "C",
+  "explanation": "The flaps are valves, which are found along veins. Arteries and capillaries do not have valves along their length."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-9.3.1",
+  "difficulty": "Standard",
+  "prompt": "Compare the structure of an artery with the structure of a vein of about the same overall diameter. Then state one way in which the wall of a capillary differs from both.",
+  "marks": 4,
+  "model_answer": "The artery has a thicker wall and a narrower lumen than the vein. The vein has valves along its length but the artery does not. The wall of a capillary is only one cell thick, so it is far thinner than the wall of an artery or a vein.",
+  "mark_scheme": "artery has a thicker wall than the vein (1); artery has a narrower lumen than the vein (1); vein has valves and the artery does not (1); capillary wall is one cell thick or much thinner (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.3.5",
+  "difficulty": "Standard",
+  "prompt": "How does having walls only one cell thick help capillaries to do their job?",
+  "options": [
+   "It gives a strong wall for high pressure.",
+   "It gives a short distance for diffusion.",
+   "It gives a smooth lining to speed up flow.",
+   "It gives a large volume to store blood."
+  ],
+  "answer": "B",
+  "explanation": "Capillaries exchange substances with the tissues, and a thin wall means that oxygen, glucose and wastes diffuse only a short distance. Withstanding high pressure is the job of arteries."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Red blood cells are about 0.007 mm wide, and many capillaries are about 0.008 mm wide.\n\nWhy is it useful that the two sizes are so similar?",
+  "options": [
+   "Red blood cells are squeezed until they burst, so their oxygen is set free.",
+   "Red blood cells pass slowly and close to the wall, so oxygen diffuses out quickly.",
+   "Red blood cells are too wide to enter, so only plasma reaches the tissues.",
+   "Red blood cells pass several at a time, so blood reaches the veins faster."
+  ],
+  "answer": "B",
+  "explanation": "In such a narrow vessel the cells go through in single file, close to the wall. This shortens the diffusion distance and gives more time for oxygen to pass to the tissues. Healthy cells do not burst."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-9.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Muscle tissue contains a dense network of capillaries, so no muscle cell is far from one.\n\nExplain how this arrangement and the structure of each capillary make exchange between the blood and the muscle cells efficient.",
+  "marks": 4,
+  "model_answer": "The large number of branching capillaries gives a large total surface area for exchange. Because every cell is close to a capillary, substances have only a short distance to diffuse. The capillary wall is one cell thick, which also keeps the diffusion distance short. Capillaries are very narrow, so blood flows slowly and there is more time for oxygen and glucose to leave and for carbon dioxide to enter.",
+  "mark_scheme": "many or branched capillaries give a large surface area (1); capillaries are close to every cell, so the diffusion distance is short (1); walls are one cell thick, so diffusion is fast (1); narrow lumen means blood flows slowly, or red blood cells are near the wall, giving more time for exchange or a shorter distance (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.3.2",
+  "difficulty": "Intro",
+  "prompt": "What is the main function of capillaries?",
+  "options": [
+   "to carry blood at high pressure to organs",
+   "to stop blood flowing in the wrong direction",
+   "to carry blood quickly back to the heart",
+   "to exchange substances between blood and tissues"
+  ],
+  "answer": "D",
+  "explanation": "Capillaries allow materials such as oxygen, glucose and carbon dioxide to move between the blood and the cells. Veins return blood to the heart, arteries carry it away, and valves prevent backflow."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.3.2",
+  "difficulty": "Standard",
+  "prompt": "Blood passes through a capillary in a working calf muscle.\n\nHow does the blood change?",
+  "options": [
+   "It loses oxygen and glucose and gains carbon dioxide.",
+   "It loses oxygen and carbon dioxide and gains glucose.",
+   "It loses carbon dioxide and gains oxygen and glucose.",
+   "It loses glucose and gains oxygen and carbon dioxide."
+  ],
+  "answer": "A",
+  "explanation": "Respiring muscle cells use oxygen and glucose, so these move out of the blood. Carbon dioxide made in respiration moves into it. The opposite change in the two gases takes place in the lungs."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-9.3.2",
+  "difficulty": "Standard",
+  "prompt": "State two functions of the capillaries in the skin of a growing child, naming at least one substance for each function.",
+  "marks": 4,
+  "model_answer": "The capillaries supply the skin cells with useful substances, such as oxygen and glucose, which move from the blood into the cells. They also remove waste substances, such as carbon dioxide, which move from the cells into the blood.",
+  "mark_scheme": "supply substances to cells from the blood (1); named useful substance, such as oxygen, glucose or amino acids (1); remove waste substances from cells into the blood (1); named waste, such as carbon dioxide or urea (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.3.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Blood is sampled from three vessels joined to the liver one hour after a meal rich in rice.\n\nVessel 1: high oxygen, normal glucose.\nVessel 2: low oxygen, very high glucose.\nVessel 3: low oxygen, slightly raised glucose.\n\nWhich vessel is the hepatic portal vein, and why?",
+  "options": [
+   "vessel 1, because it brings oxygenated blood from the aorta",
+   "vessel 2, because it carries glucose made by the liver to the heart",
+   "vessel 2, because it carries absorbed glucose from the intestine",
+   "vessel 3, because it carries blood from the liver to the heart"
+  ],
+  "answer": "C",
+  "explanation": "The hepatic portal vein brings blood from the small intestine to the liver, so after a starchy meal it is rich in glucose, and it has already given up oxygen. Vessel 1 is the hepatic artery and vessel 3 is a hepatic vein."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.3.6",
+  "difficulty": "Standard",
+  "prompt": "Two vessels bring blood into the liver.\n\nWhich vessel supplies the liver with most oxygen per cm³ of blood?",
+  "options": [
+   "renal artery",
+   "hepatic vein",
+   "hepatic portal vein",
+   "hepatic artery"
+  ],
+  "answer": "D",
+  "explanation": "The hepatic artery branches from the aorta and carries oxygenated blood to the liver. The hepatic portal vein also enters the liver, but its blood has already passed through the intestine. The hepatic vein leaves the liver."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-9.3.6",
+  "difficulty": "Standard",
+  "prompt": "A drug is swallowed and absorbed in the small intestine. It reaches the liver before it reaches the heart.\n\nName the vessel that carries the drug from the small intestine to the liver, and the vessels that carry it from the liver towards the heart. Name the third vessel connected to the liver and describe the blood in it.",
+  "marks": 4,
+  "model_answer": "The hepatic portal vein carries the drug from the small intestine to the liver. The hepatic veins carry blood from the liver to the vena cava and so to the heart. The third vessel is the hepatic artery, which brings oxygenated blood to the liver.",
+  "mark_scheme": "hepatic portal vein (1); hepatic veins (1); hepatic artery (1); carries oxygenated blood to the liver (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A blood clot forms in a leg vein, breaks free and becomes stuck in a small vessel in a lung.\n\nWhich large vessels did the clot pass through to get there?",
+  "options": [
+   "vena cava, then pulmonary artery",
+   "pulmonary vein, then aorta",
+   "aorta, then pulmonary artery",
+   "vena cava, then pulmonary vein"
+  ],
+  "answer": "A",
+  "explanation": "Blood from the legs returns in the vena cava to the right side of the heart, which pumps it to the lungs in the pulmonary artery. The pulmonary vein and the aorta carry blood after it has left the lungs."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.3.3",
+  "difficulty": "Standard",
+  "prompt": "Blood is sampled from the two main vessels of one kidney. Sample 1 contains more urea than sample 2.\n\nWhich vessels did the samples come from?",
+  "options": [
+   "sample 1 from the renal artery, sample 2 from the renal vein",
+   "sample 1 from the aorta, sample 2 from the renal artery",
+   "sample 1 from the renal vein, sample 2 from the vena cava",
+   "sample 1 from the renal vein, sample 2 from the renal artery"
+  ],
+  "answer": "A",
+  "explanation": "The renal artery takes blood to the kidney, where urea is removed. The blood that leaves in the renal vein therefore contains less urea."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-9.3.3",
+  "difficulty": "Intro",
+  "prompt": "Name the blood vessel that carries blood:\n\n(i) from the lungs to the left atrium\n(ii) from the left ventricle to the body\n(iii) from the body to the right atrium\n(iv) from the kidney towards the heart",
+  "marks": 4,
+  "model_answer": "(i) pulmonary vein\n(ii) aorta\n(iii) vena cava\n(iv) renal vein",
+  "mark_scheme": "(i) pulmonary vein (1); (ii) aorta (1); (iii) vena cava (1); (iv) renal vein (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.4.1",
+  "difficulty": "Standard",
+  "prompt": "A tube of blood is spun at high speed. It separates into a clear yellow liquid at the top, a thin pale layer in the middle and a thick red layer at the bottom.\n\nWhat does the thin pale layer contain?",
+  "options": [
+   "plasma and white blood cells",
+   "plasma and red blood cells",
+   "red blood cells and platelets",
+   "white blood cells and platelets"
+  ],
+  "answer": "D",
+  "explanation": "Red blood cells sink to form the thick red layer, and the yellow liquid is plasma. The remaining two components, white blood cells and platelets, form the thin pale layer."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.4.1",
+  "difficulty": "Intro",
+  "prompt": "Which list gives the four components of blood?",
+  "options": [
+   "red blood cells, white blood cells, haemoglobin, plasma",
+   "red blood cells, white blood cells, platelets, urea",
+   "red blood cells, antibodies, platelets, plasma",
+   "red blood cells, white blood cells, platelets, plasma"
+  ],
+  "answer": "D",
+  "explanation": "Blood is made of red blood cells, white blood cells, platelets and plasma. Haemoglobin is a substance inside red blood cells, antibodies are proteins made by white blood cells, and urea is dissolved in plasma."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-9.4.1",
+  "difficulty": "Intro",
+  "prompt": "A blood bank separates donated blood into its components so that each patient receives only what is needed.\n\nList the four components of blood. State which one is a liquid.",
+  "marks": 4,
+  "model_answer": "The components are red blood cells, white blood cells, platelets and plasma. Plasma is the liquid.",
+  "mark_scheme": "red blood cells (1); white blood cells (1); platelets (1); plasma, identified as the liquid (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.4.5",
+  "difficulty": "Standard",
+  "prompt": "A stained cell in a blood smear has a nucleus made of several joined lobes. Its cytoplasm contains small grains.\n\nWhich cell is it?",
+  "options": [
+   "lymphocyte",
+   "red blood cell",
+   "phagocyte",
+   "platelet"
+  ],
+  "answer": "C",
+  "explanation": "A lobed nucleus is typical of a phagocyte. A lymphocyte has a large, round nucleus, and red blood cells and platelets have no nucleus."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.4.5",
+  "difficulty": "Standard",
+  "prompt": "Which description would lead you to identify a white blood cell as a lymphocyte?",
+  "options": [
+   "no nucleus and a paler area in the centre",
+   "a large round nucleus with a thin rim of cytoplasm",
+   "no nucleus and a very small irregular shape",
+   "a nucleus with several lobes and grainy cytoplasm"
+  ],
+  "answer": "B",
+  "explanation": "The round nucleus of a lymphocyte almost fills the cell. A lobed nucleus is typical of a phagocyte, and the two descriptions with no nucleus fit a red blood cell and a platelet."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-9.4.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A technician has a stained smear of human blood under a light microscope. She has to count the lymphocytes and the phagocytes separately.\n\nDescribe the differences in appearance that she should use, and explain how she can be sure that a cell is not a red blood cell.",
+  "marks": 4,
+  "model_answer": "A lymphocyte has a large, round nucleus that fills most of the cell, with only a thin layer of cytoplasm. A phagocyte has a nucleus with several lobes and more cytoplasm, which often looks grainy. Both types have a nucleus that takes up the stain, but a red blood cell has no nucleus.",
+  "mark_scheme": "lymphocyte has a large round nucleus (1); lymphocyte has little cytoplasm, or phagocyte has more or grainy cytoplasm (1); phagocyte has a lobed nucleus (1); red blood cells have no nucleus (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.4.2",
+  "difficulty": "Intro",
+  "prompt": "In a stained blood smear, most of the cells are small pink discs with a pale centre and no nucleus.\n\nWhat are they?",
+  "options": [
+   "red blood cells",
+   "platelets",
+   "white blood cells",
+   "lymphocytes"
+  ],
+  "answer": "A",
+  "explanation": "Red blood cells are discs that are thinner in the middle, so the centre looks pale, and they have no nucleus. White blood cells, including lymphocytes, have a nucleus and are far less common."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.4.2",
+  "difficulty": "Standard",
+  "prompt": "A learner views a stained blood smear and sees two cells that are larger than the rest, each with a dark purple nucleus.\n\nWhat should the learner conclude?",
+  "options": [
+   "They are white blood cells, as they have a nucleus.",
+   "They are red blood cells, as they are larger in size.",
+   "They are red blood cells, as they contain haemoglobin.",
+   "They are platelets, as they are fewer in number."
+  ],
+  "answer": "A",
+  "explanation": "Among human blood cells seen in a normal smear, only the white cells have a nucleus, which stains dark purple. They are also larger and much less common than red blood cells. Platelets are tiny fragments."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-9.4.2",
+  "difficulty": "Standard",
+  "prompt": "A photomicrograph of human blood contains two types of cell. There are about 600 cells of type R and only one cell of type W.\n\nIdentify R and W. Give two features, other than their numbers, that would help you to tell them apart.",
+  "marks": 3,
+  "model_answer": "R is a red blood cell and W is a white blood cell. The white blood cell has a nucleus, but the red blood cells do not. The white blood cell is also larger than the red blood cells, which are disc-shaped with a paler centre.",
+  "mark_scheme": "R is a red blood cell and W is a white blood cell (1); white blood cell has a nucleus and red blood cells do not (1); white blood cell is larger, or red blood cells are discs with a pale centre (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.4.6",
+  "difficulty": "Standard",
+  "prompt": "A person has a normal number of phagocytes but very few lymphocytes.\n\nWhich process will be reduced most directly?",
+  "options": [
+   "formation of blood clots",
+   "engulfing of bacteria",
+   "transport of oxygen",
+   "production of antibodies"
+  ],
+  "answer": "D",
+  "explanation": "Lymphocytes produce antibodies. Phagocytes carry out the engulfing of pathogens, red blood cells transport oxygen, and platelets take part in clotting."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.4.6",
+  "difficulty": "Standard",
+  "prompt": "Under a microscope, a white blood cell is seen to flow around a bacterium until the bacterium is inside the cell.\n\nWhat are the cell and the process?",
+  "options": [
+   "a lymphocyte carrying out phagocytosis",
+   "a phagocyte carrying out antibody production",
+   "a phagocyte carrying out phagocytosis",
+   "a lymphocyte carrying out antibody production"
+  ],
+  "answer": "C",
+  "explanation": "Surrounding and taking in a pathogen is phagocytosis, which is carried out by phagocytes. Lymphocytes act by releasing antibodies and do not engulf the pathogen."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-9.4.6",
+  "difficulty": "Standard",
+  "prompt": "A gardener gets a rose thorn in one finger and bacteria enter the wound.\n\nState how each of the two types of white blood cell, lymphocytes and phagocytes, acts against the bacteria.",
+  "marks": 3,
+  "model_answer": "Lymphocytes produce antibodies against the bacteria. Phagocytes engulf the bacteria by phagocytosis and then digest them.",
+  "mark_scheme": "lymphocytes produce antibodies (1); phagocytes engulf the bacteria (1); by phagocytosis, or bacteria are digested inside the cell (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.4.3",
+  "difficulty": "Standard",
+  "prompt": "Carbon monoxide binds to haemoglobin and stays attached to it.\n\nWhat is the effect on the blood of a person who breathes in this gas?",
+  "options": [
+   "Its white blood cells make fewer antibodies.",
+   "Its red blood cells carry less oxygen.",
+   "Its plasma carries less urea and glucose.",
+   "Its platelets can no longer form clots."
+  ],
+  "answer": "B",
+  "explanation": "Haemoglobin in red blood cells binds to oxygen and carries it. If carbon monoxide takes the place of oxygen, less oxygen is transported to the tissues."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.4.3",
+  "difficulty": "Standard",
+  "prompt": "Which group of substances is transported in solution in blood plasma?",
+  "options": [
+   "hormones, starch and glucose",
+   "urea, glucose and hormones",
+   "glycogen, urea and hormones",
+   "urea, glucose and haemoglobin"
+  ],
+  "answer": "B",
+  "explanation": "Plasma transports dissolved nutrients such as glucose, together with urea, hormones, ions and carbon dioxide. Haemoglobin is inside red blood cells, and starch and glycogen are not transported in blood."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-9.4.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A patient's blood test gives these results, with normal ranges in brackets.\n\nHaemoglobin: 82 g per dm³ (120 to 160).\nWhite blood cells: 7 million per cm³ (4 to 11).\nPlatelets: 30 million per cm³ (150 to 400).",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "The patient feels tired. Use the results to explain why.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Predict what will happen if the patient cuts a finger, and give a reason.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "State what the result for white blood cells suggests about the patient's defence against disease.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The haemoglobin value of 82 g per dm³ is well below the normal range. Haemoglobin in red blood cells carries oxygen, so less oxygen reaches the body cells. Less energy is released by aerobic respiration, so the patient feels tired.\n(b) The cut will bleed for longer than usual, because the platelet count is very low and platelets are needed for blood to clot.\n(c) The number is in the normal range, so phagocytosis and antibody production should be normal.",
+  "mark_scheme": "(a) haemoglobin is below the normal range (1); less oxygen is transported (1); less respiration, so less energy is released (1). (b) bleeds for longer (1); few platelets, which are needed for clotting (1). (c) normal number, so phagocytosis or antibody production is likely to be normal (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.4.7",
+  "difficulty": "Standard",
+  "prompt": "What happens to fibrinogen when a blood clot forms?",
+  "options": [
+   "It is converted from insoluble fibrin to a soluble protein.",
+   "It is converted from a soluble protein to insoluble fibrin.",
+   "It is converted from platelets into new red blood cells.",
+   "It is converted from antibodies into a mesh of fibrin."
+  ],
+  "answer": "B",
+  "explanation": "Fibrinogen is a soluble protein in plasma. It is converted to fibrin, which is insoluble and forms a mesh of threads. Fibrin is the product and not the starting material."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.4.7",
+  "difficulty": "Standard",
+  "prompt": "A clot is viewed with an electron microscope. Red blood cells are seen tangled in a net of fine threads.\n\nWhat are the threads made of?",
+  "options": [
+   "fibrin",
+   "haemoglobin",
+   "platelets",
+   "fibrinogen"
+  ],
+  "answer": "A",
+  "explanation": "The mesh that traps blood cells is made of fibrin. Fibrinogen is its soluble form, which is dissolved in the plasma before clotting starts and so cannot form threads."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-9.4.7",
+  "difficulty": "ExamLevel",
+  "prompt": "Some people inherit a condition in which their blood contains almost no fibrinogen. Their platelets are normal.\n\nDescribe how a clot normally forms at a cut and explain why these people bleed for a long time.",
+  "marks": 4,
+  "model_answer": "At a cut, platelets help to start the clotting process. Soluble fibrinogen in the plasma is converted into insoluble fibrin. The fibrin forms a mesh of threads that traps blood cells, and this makes a clot that seals the cut. Without fibrinogen, little or no fibrin can be made, so there is no mesh to trap the cells and blood continues to escape.",
+  "mark_scheme": "fibrinogen is converted to fibrin (1); fibrin is insoluble or forms a mesh (1); mesh traps blood cells to form a clot (1); without fibrinogen no fibrin mesh forms, so blood continues to escape (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.4.4",
+  "difficulty": "Intro",
+  "prompt": "Apart from preventing the loss of blood, why is it useful that a clot forms on a grazed knee?",
+  "options": [
+   "It stops oxygen from leaving the red blood cells.",
+   "It makes antibodies against bacteria in the soil.",
+   "It makes new skin cells to cover the wound.",
+   "It stops pathogens from entering the body."
+  ],
+  "answer": "D",
+  "explanation": "A clot seals the break in the skin, so pathogens cannot easily get in. Antibodies are made by white blood cells and new skin is made by cell division, not by the clot."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.4.4",
+  "difficulty": "Standard",
+  "prompt": "A snake's venom prevents blood from clotting. A farmer is bitten on the ankle.\n\nWhich pair of dangers comes from the lack of clotting?",
+  "options": [
+   "entry of pathogens and loss of the ability to breathe",
+   "lack of antibodies and loss of white blood cells",
+   "continued loss of blood and lack of haemoglobin",
+   "continued loss of blood and entry of pathogens"
+  ],
+  "answer": "D",
+  "explanation": "Clotting seals a wound, which prevents blood loss and keeps pathogens out. Without it, both dangers remain for as long as the wound is open. Venom may do other harm, but that is not caused by a lack of clotting."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-9.4.4",
+  "difficulty": "Standard",
+  "prompt": "After a tooth is removed, a dentist tells the patient not to rinse the mouth strongly for 24 hours, so that the clot in the gap is not washed away.\n\nExplain why keeping the clot in place is important. Refer to two roles of blood clotting.",
+  "marks": 3,
+  "model_answer": "The clot seals the damaged blood vessels, so it prevents further loss of blood. It also covers the wound, so bacteria and other pathogens in the mouth cannot enter the blood and cause an infection.",
+  "mark_scheme": "prevents further blood loss (1); prevents entry of pathogens (1); by sealing or covering the wound or vessels, or so avoiding infection (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.1",
+  "difficulty": "Standard",
+  "prompt": "Malaria is caused by a single-celled organism called Plasmodium. Mosquitoes carry it from person to person.\n\nWhich is the pathogen, and why?",
+  "options": [
+   "Plasmodium, because it is carried by an insect",
+   "the mosquito, because it carries the disease",
+   "the mosquito, because it feeds on human blood",
+   "Plasmodium, because it causes the disease"
+  ],
+  "answer": "D",
+  "explanation": "A pathogen is a disease-causing organism, which here is Plasmodium. The mosquito passes it on but is not itself the cause of malaria."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.1",
+  "difficulty": "Intro",
+  "prompt": "What is a pathogen?",
+  "options": [
+   "a cell that defends against disease",
+   "an organism that causes disease",
+   "an organism that is too small to see",
+   "a chemical that harms body cells"
+  ],
+  "answer": "B",
+  "explanation": "A pathogen is a disease-causing organism. Many tiny organisms are harmless or even useful, so small size alone does not make something a pathogen."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-10.1.1",
+  "difficulty": "Standard",
+  "prompt": "The bacterium Lactobacillus is used to make yoghurt and can live harmlessly in the human gut. The bacterium Salmonella causes vomiting and diarrhoea when it grows in the gut.\n\nExplain which of these bacteria is a pathogen.",
+  "marks": 2,
+  "model_answer": "Salmonella is a pathogen, because a pathogen is an organism that causes disease and Salmonella makes people ill. Lactobacillus is not a pathogen, because it lives in the body without causing disease.",
+  "mark_scheme": "a pathogen is a disease-causing organism (1); Salmonella is a pathogen because it causes illness, but Lactobacillus is not as it does no harm (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.2",
+  "difficulty": "Standard",
+  "prompt": "Which condition is a transmissible disease?",
+  "options": [
+   "influenza, caught from an infected classmate",
+   "coronary heart disease in a heavy smoker",
+   "anaemia, caused by a lack of iron in the diet",
+   "scurvy, caused by a lack of vitamin C"
+  ],
+  "answer": "A",
+  "explanation": "A transmissible disease is one whose pathogen can pass from one host to another. Influenza is caused by a virus that spreads between people. Scurvy, anaemia and coronary heart disease are not caused by pathogens."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A doctor records two diseases in a boarding school. Disease J appears in one dormitory, then in the two next to it, within a week. Disease K affects three pupils in different years who have never met, all of whom have parents with the same disease.\n\nWhich conclusion is most likely?",
+  "options": [
+   "J is transmissible and K is inherited.",
+   "J is inherited and K is transmissible.",
+   "J and K are both transmissible.",
+   "J and K are both inherited."
+  ],
+  "answer": "A",
+  "explanation": "J spreads between people who live close together, which suggests that a pathogen is passing from host to host. K follows family lines and shows no spread between pupils, so it is more likely to be inherited."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-10.1.2",
+  "difficulty": "Intro",
+  "prompt": "Ringworm is a skin disease of cattle. Farm workers who handle infected calves can develop it too.\n\nState what is meant by a transmissible disease, and explain how this information shows that ringworm is one.",
+  "marks": 2,
+  "model_answer": "A transmissible disease is one in which the pathogen can be passed from one host to another. Ringworm is transmissible because its pathogen passes from the calves to the farm workers.",
+  "mark_scheme": "pathogen can be passed from one host to another (1); ringworm passes from calves to the workers who handle them (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.3",
+  "difficulty": "Standard",
+  "prompt": "The hepatitis B virus is found in blood. A clinic gives every person who injects drugs a new needle for each injection.\n\nWhich route of transmission does this prevent?",
+  "options": [
+   "indirect contact through food",
+   "direct contact through blood",
+   "direct contact through skin only",
+   "indirect contact through air"
+  ],
+  "answer": "B",
+  "explanation": "A shared needle carries blood from one person into another, and the syllabus counts transfer through blood and other body fluids as direct contact. The virus does not spread in this way through air or food."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.3",
+  "difficulty": "Intro",
+  "prompt": "Which is an example of indirect transmission of a pathogen?",
+  "options": [
+   "receiving blood from an infected donor",
+   "shaking hands with an infected person",
+   "kissing a person who has an infection",
+   "opening a door after an infected person"
+  ],
+  "answer": "D",
+  "explanation": "The pathogen reaches the new host on the door handle, a contaminated surface, so transmission is indirect. In the other examples the pathogen passes directly by touch or in body fluids."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-10.1.3",
+  "difficulty": "Standard",
+  "prompt": "Four people become infected with different pathogens:\n\nPerson 1 breathes in droplets from a sneeze on a bus.\nPerson 2 receives unscreened blood in hospital.\nPerson 3 eats undercooked chicken.\nPerson 4 is bitten by an infected mosquito.\n\nState whether each pathogen was transmitted by direct contact or indirectly. For those transmitted indirectly, state how.",
+  "marks": 4,
+  "model_answer": "Person 1: indirectly, through the air. Person 2: by direct contact, through blood. Person 3: indirectly, through contaminated food. Person 4: indirectly, by an animal.",
+  "mark_scheme": "person 1: indirect, by air (1); person 2: direct contact, through blood (1); person 3: indirect, by contaminated food (1); person 4: indirect, by an animal (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.6",
+  "difficulty": "Standard",
+  "prompt": "After recovering from chickenpox, a child's lymphocytes can quickly make antibodies against the virus if it enters again.\n\nWhy is this called active immunity?",
+  "options": [
+   "The virus stays active in the child's blood for years.",
+   "The child's body received antibodies from another person.",
+   "The antibodies move about actively in the child's blood.",
+   "The child's own body produces the antibodies."
+  ],
+  "answer": "D",
+  "explanation": "Active immunity is defence against a pathogen by antibody production in the body. If ready-made antibodies had come from another individual, the immunity would be passive."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "The concentration of antibodies against one virus was measured in a person's blood. It was zero on day 0, when the virus first entered. It rose from day 5, peaked on day 14 and then fell slowly.\n\nWhat does the delay before day 5 show?",
+  "options": [
+   "Time is needed for lymphocytes to respond and make antibodies.",
+   "The antibodies were being stored inside red blood cells until day 5.",
+   "Time is needed for the virus to make antibodies of its own.",
+   "The person was given antibodies made by someone else on day 0."
+  ],
+  "answer": "A",
+  "explanation": "In active immunity the body makes its own antibodies, and at the first infection this takes several days. If antibodies had been given on day 0, they would have been found in the blood at once."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-10.1.6",
+  "difficulty": "Standard",
+  "prompt": "A person's blood contains antibodies against the mumps virus.\n\nState what further information you would need to decide whether this person has active immunity to mumps, and explain your answer.",
+  "marks": 3,
+  "model_answer": "I would need to know whether the person's own body made the antibodies or whether they came from another individual. If the person's own lymphocytes produced them, the immunity is active, because active immunity is defence against a pathogen by antibody production in the body.",
+  "mark_scheme": "need to know where the antibodies came from (1); active immunity if they were produced in the person's own body or by the person's lymphocytes (1); active immunity is defence against a pathogen by antibody production in the body (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.4",
+  "difficulty": "Standard",
+  "prompt": "A miner breathes dusty air that carries bacteria. Many of the larger particles are stopped before they leave the nose.\n\nWhich two defences are responsible?",
+  "options": [
+   "mucus and antibodies",
+   "skin and white blood cells",
+   "hairs and mucus",
+   "hairs and stomach acid"
+  ],
+  "answer": "C",
+  "explanation": "Hairs in the nose filter larger particles and sticky mucus traps dust and pathogens. White blood cells and antibodies act later, against pathogens that have already entered the tissues."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.4",
+  "difficulty": "Standard",
+  "prompt": "A person with severe burns over a third of the body is nursed in a sterile room.\n\nWhy is this person at high risk of infection?",
+  "options": [
+   "The skin can no longer produce white blood cells.",
+   "The burns stop the stomach from making acid.",
+   "The skin barrier that keeps pathogens out is damaged.",
+   "The burns remove the mucus from the airways."
+  ],
+  "answer": "C",
+  "explanation": "Unbroken skin is a barrier to pathogens. Where it is burned away, pathogens can enter the tissues directly. White blood cells are not made by the skin."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-10.1.4",
+  "difficulty": "Standard",
+  "prompt": "Some bacteria on an unwashed grape are swallowed. Others, from the same grape, are rubbed into a scratch on the hand.\n\nDescribe how the body's defences may stop each group of bacteria from causing disease.",
+  "marks": 4,
+  "model_answer": "The swallowed bacteria reach the stomach, where hydrochloric acid kills most of them. Unbroken skin would have kept the other bacteria out, but it is broken at the scratch. White blood cells there can engulf the bacteria that enter, and can also produce antibodies against them.",
+  "mark_scheme": "stomach acid kills swallowed bacteria (1); skin is normally a barrier but is broken by the scratch (1); white blood cells attack bacteria that enter (1); by phagocytosis or by producing antibodies (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.7",
+  "difficulty": "Standard",
+  "prompt": "A person is immune to the measles virus but still catches rubella, which is caused by a different virus.\n\nWhich statement explains this?",
+  "options": [
+   "The measles virus destroys antibodies to rubella.",
+   "The two viruses have antigens with different shapes.",
+   "The two viruses have antigens with the same shape.",
+   "The rubella virus does not have any antigens."
+  ],
+  "answer": "B",
+  "explanation": "Each pathogen has its own antigens with specific shapes. Antibodies made against measles antigens do not fit rubella antigens, so they give no protection against rubella."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.7",
+  "difficulty": "Standard",
+  "prompt": "Laboratory tests can tell two very similar bacteria apart by their antigens.\n\nWhat makes this possible?",
+  "options": [
+   "Each pathogen has the same number of antigens.",
+   "Each pathogen changes its antigens into antibodies.",
+   "Each pathogen has antigens with its own specific shapes.",
+   "Each pathogen makes its own antibodies against antigens."
+  ],
+  "answer": "C",
+  "explanation": "The antigens of a pathogen have specific shapes that differ from those of other pathogens, so they identify it. Antibodies are made by the lymphocytes of the host and not by the pathogen."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-10.1.7",
+  "difficulty": "ExamLevel",
+  "prompt": "The influenza virus changes often. A person who had influenza last winter catches it again this winter from a new form of the virus.\n\nUse the idea of antigens to suggest why the person was not protected.",
+  "marks": 3,
+  "model_answer": "Each pathogen has its own antigens, and these have specific shapes. The new form of the virus has antigens with a different shape. The antibodies and memory cells produced last winter are specific to the old antigens, so they do not recognise the new ones.",
+  "mark_scheme": "each pathogen has its own antigens with specific shapes (1); the new form has antigens with a different shape (1); last year's antibodies or memory cells do not fit or recognise the new antigens (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.5",
+  "difficulty": "Standard",
+  "prompt": "A village starts to treat its sewage before it is released into the river. In the following year, fewer people downstream have diarrhoea.\n\nWhy?",
+  "options": [
+   "Fewer people downstream need to drink river water.",
+   "Fewer mineral ions from faeces reach the river water.",
+   "Fewer pathogens from faeces reach the river water.",
+   "Fewer pathogens are carried through the air to people."
+  ],
+  "answer": "C",
+  "explanation": "Faeces of infected people contain pathogens. Treating sewage removes or kills them, so the water used downstream is less likely to pass on disease."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.5",
+  "difficulty": "Standard",
+  "prompt": "In a restaurant kitchen, a cook cuts raw chicken and then chops lettuce for a salad.\n\nWhich action best prevents a bacterial disease from spreading to customers?",
+  "options": [
+   "wiping the board with the same dry cloth",
+   "keeping the lettuce at room temperature",
+   "using a clean board and knife for the lettuce",
+   "rinsing the raw chicken over the lettuce"
+  ],
+  "answer": "C",
+  "explanation": "Bacteria from raw meat can pass on the board and knife to food that will not be cooked. Clean equipment prevents this. Rinsing chicken nearby splashes bacteria onto the lettuce, and a used cloth spreads them."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-10.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "After an earthquake, 5000 people move to a temporary camp. In the first week there are no toilets, waste food is left in heaps between the tents, and drinking water is taken from a pond. Cases of diarrhoea rise from 4 to 210.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain two ways in which the conditions in the camp helped the disease to spread.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "The camp managers can afford to do one thing at once: supply clean water or collect the waste. Recommend which they should do first, and justify your choice.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "State one personal hygiene measure that people in the camp could take, and explain how it helps.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Without toilets, faeces containing pathogens could be washed into the pond, so people swallowed pathogens in their drinking water. The heaps of waste food attracted flies and rats, which carried pathogens to people's food.\n(b) They should supply clean water first. Everyone has to drink every day, so contaminated water can infect a large number of people quickly. Collecting waste is also important, but flies and rats pass the pathogens to fewer people at a time.\n(c) They could wash their hands with soap after using the toilet. This removes pathogens, so they are not passed to food or to other people.",
+  "mark_scheme": "(a) faeces contaminate the drinking water with pathogens (1); people drink the pathogens in the water (1); waste attracts flies or rats (1); which carry pathogens to food or people (1). (b) clean water chosen, with the reason that everyone drinks it, so many people are exposed (1); comparison with the effect of waste collection (1). (c) wash hands with soap after using the toilet or before eating (1); removes pathogens, so they are not passed on (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.8",
+  "difficulty": "Standard",
+  "prompt": "Antibodies attach to bacteria and hold them together in a clump.\n\nHow does this help the body to destroy them?",
+  "options": [
+   "It marks the bacteria so that phagocytes can engulf them.",
+   "It turns the bacteria into antigens that the body can use.",
+   "It lets the bacteria enter red blood cells to be digested.",
+   "It feeds the bacteria so that they grow and then burst."
+  ],
+  "answer": "A",
+  "explanation": "Antibodies bind to antigens on pathogens. This can destroy the pathogens directly or mark them, and phagocytes then engulf and digest them."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.8",
+  "difficulty": "Intro",
+  "prompt": "What type of substance are antibodies, and what do they bind to?",
+  "options": [
+   "proteins that bind to haemoglobin",
+   "fats that bind to phagocytes",
+   "proteins that bind to antigens",
+   "carbohydrates that bind to antigens"
+  ],
+  "answer": "C",
+  "explanation": "Antibodies are proteins, made by lymphocytes, and they bind to the antigens on pathogens. Antigens belong to the pathogen, and antibodies belong to the host."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-10.1.8",
+  "difficulty": "ExamLevel",
+  "prompt": "A patient cannot make antibodies but has a normal number of phagocytes. The patient suffers from repeated bacterial infections.\n\nDescribe what antibodies do and explain why phagocytes alone do not protect this patient well.",
+  "marks": 4,
+  "model_answer": "Antibodies are proteins that bind to antigens on the surface of pathogens. This can destroy the pathogens directly, or mark them for destruction by phagocytes. In this patient no bacteria are destroyed directly by antibodies, and unmarked bacteria are harder for the phagocytes to find and engulf, so the bacteria multiply and cause disease.",
+  "mark_scheme": "antibodies are proteins that bind to antigens (1); binding can destroy pathogens directly (1); binding can mark pathogens for phagocytes (1); without marking, phagocytes engulf fewer bacteria, so the bacteria can multiply (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.9",
+  "difficulty": "Standard",
+  "prompt": "A bacterium has antigens that end in a V-shaped notch.\n\nWhich antibody will bind to this bacterium?",
+  "options": [
+   "one with a binding site shaped like a V-shaped point",
+   "one with a binding site shaped like a square notch",
+   "one with a binding site shaped like a V-shaped notch",
+   "one with a binding site shaped like a rounded point"
+  ],
+  "answer": "A",
+  "explanation": "The binding site must have a complementary shape, so a V-shaped point fits into a V-shaped notch. Complementary means fitting together, not being the same shape."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.9",
+  "difficulty": "ExamLevel",
+  "prompt": "Horse antibodies are used to treat the bite of one species of cobra. They bind to the toxin of that cobra but have no effect on a scorpion's toxin.\n\nWhy do they have no effect on the scorpion's toxin?",
+  "options": [
+   "The antibodies are not complementary in shape to it.",
+   "The antibodies are complementary in shape to it.",
+   "The antibodies are the same shape as the toxin.",
+   "The antibodies are digested by the scorpion's toxin."
+  ],
+  "answer": "A",
+  "explanation": "Antibodies are specific. Their shape fits only the antigen that they were made against, so antibodies to the cobra toxin cannot bind to a toxin with a different shape."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-10.1.9",
+  "difficulty": "Standard",
+  "prompt": "A quick test for a virus uses a paper strip coated with one type of antibody. The strip changes colour only if the antigens of that virus are present, and not with any other virus.\n\nExplain why the test is specific to one virus.",
+  "marks": 3,
+  "model_answer": "The antibodies on the strip have a specific shape that is complementary to the antigens of this virus, so the two fit together and bind. Other viruses have antigens with different shapes. These do not fit the antibodies, so nothing binds and the colour does not change.",
+  "mark_scheme": "antibody has a specific shape (1); complementary to, or fits, the antigen of this virus (1); other viruses have antigens of a different shape that do not fit (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.10",
+  "difficulty": "Standard",
+  "prompt": "Which person is gaining active immunity?",
+  "options": [
+   "a traveller given a vaccine against typhoid",
+   "a fetus receiving antibodies from its mother",
+   "a baby receiving antibodies in breast milk",
+   "a patient injected with antibodies to rabies"
+  ],
+  "answer": "A",
+  "explanation": "A vaccine makes the traveller's own lymphocytes produce antibodies, which is active immunity. The other three receive antibodies made by another individual, which is passive immunity."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.10",
+  "difficulty": "ExamLevel",
+  "prompt": "Two sisters are both immune to whooping cough. One caught the disease as a child. The other was vaccinated and has never been ill.\n\nWhat is the same in both sisters?",
+  "options": [
+   "Live, harmful bacteria entered the body and caused symptoms.",
+   "Antigens entered the body and lymphocytes made antibodies.",
+   "Ready-made antibodies entered the body and gave protection.",
+   "Antibodies entered the body and lymphocytes made antigens."
+  ],
+  "answer": "B",
+  "explanation": "Active immunity can be gained by infection or by vaccination. In both, antigens of the pathogen cause the body's own lymphocytes to make antibodies. Only the infection involved live, harmful bacteria and symptoms."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-10.1.10",
+  "difficulty": "Standard",
+  "prompt": "State the two ways in which a person can gain active immunity to polio. Explain why both ways give active immunity, and suggest why one of them is safer.",
+  "marks": 4,
+  "model_answer": "A person can gain active immunity by being infected with the polio virus or by being vaccinated against it. In both cases, antigens of the virus cause the person's own body to produce antibodies. Vaccination is safer because it uses weakened viruses or their antigens, which are very unlikely to cause the disease.",
+  "mark_scheme": "infection by the pathogen (1); vaccination (1); in both, the person's own body or lymphocytes produce antibodies (1); vaccination is safer because the pathogen is weakened or only antigens are used, so the disease is not caught (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.11",
+  "difficulty": "Standard",
+  "prompt": "What does a vaccine contain that starts an immune response?",
+  "options": [
+   "antibiotics that weaken the pathogen",
+   "antibodies from a person who has recovered",
+   "weakened pathogens or their antigens",
+   "memory cells from a vaccinated person"
+  ],
+  "answer": "C",
+  "explanation": "A vaccine contains weakened pathogens or their antigens. These stimulate the person's own lymphocytes to make antibodies and memory cells. A vaccine does not supply antibodies or memory cells from someone else."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.11",
+  "difficulty": "ExamLevel",
+  "prompt": "A person was vaccinated against tetanus six years ago. The concentration of tetanus antibodies in the blood is now very low, but if the bacterium enters a wound, antibodies will be made very quickly.\n\nWhat makes this fast response possible?",
+  "options": [
+   "Antigens from the vaccine are still multiplying in the blood.",
+   "Antibodies from the vaccine are stored inside the bacterium.",
+   "Memory cells produced after the vaccination are still present.",
+   "Phagocytes from six years ago remember the first bacterium."
+  ],
+  "answer": "C",
+  "explanation": "Vaccination causes memory cells to be produced, and these remain for years. When the same antigens appear again, they respond quickly by producing many antibodies."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-10.1.11",
+  "difficulty": "Standard",
+  "prompt": "A health worker gives a child a vaccine against measles.\n\nOutline what happens in the child's body, from the injection to the development of long-term immunity.",
+  "marks": 5,
+  "model_answer": "The vaccine puts weakened measles viruses or their antigens into the body. The antigens stimulate an immune response by the lymphocytes, which produce antibodies that are complementary to these antigens. Memory cells are also produced. They stay in the body and give long-term immunity.",
+  "mark_scheme": "weakened pathogens or their antigens are put into the body (1); antigens stimulate an immune response by lymphocytes (1); lymphocytes produce antibodies (1); memory cells are produced (1); giving long-term immunity (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.12",
+  "difficulty": "ExamLevel",
+  "prompt": "A district has 12 000 children. A vaccine is given to 90% of them, and it makes 95% of those who receive it immune.\n\nHow many children in the district are immune because of the vaccine?",
+  "options": [
+   "1740",
+   "10 260",
+   "10 800",
+   "11 400"
+  ],
+  "answer": "B",
+  "explanation": "The number vaccinated is 0.90 × 12 000 = 10 800. Of these, 0.95 × 10 800 = 10 260 become immune. The value 10 800 forgets that the vaccine does not work in everyone, and 1740 is the number who are not immune."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.12",
+  "difficulty": "Standard",
+  "prompt": "A few babies in a town are too young to be vaccinated against whooping cough. Almost everyone else in the town is vaccinated.\n\nWhy are these babies less likely to catch the disease?",
+  "options": [
+   "There are few infected people to pass the pathogen to them.",
+   "The vaccine spreads through the air from other people.",
+   "The pathogen can no longer survive in unvaccinated people.",
+   "They receive memory cells from vaccinated people nearby."
+  ],
+  "answer": "A",
+  "explanation": "When most people are immune, the pathogen has few hosts and is rarely passed on. The babies are protected because they seldom meet an infected person, not because they are immune themselves."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-10.1.12",
+  "difficulty": "ExamLevel",
+  "prompt": "In one country the percentage of children vaccinated against measles fell from 94% to 78% over five years. The number of measles cases rose from 60 to 1900 a year. Some of the cases were in children who could not be vaccinated for medical reasons.\n\nExplain these changes.",
+  "marks": 5,
+  "model_answer": "Vaccinated children are immune because they have memory cells, so they do not develop measles or pass the virus on. When 94% were vaccinated, the virus could find few hosts, so it could not spread easily. When the figure fell to 78%, there were many more people without immunity, so the virus passed from person to person and cases rose. The children who could not be vaccinated had been protected by the immunity of the people around them. As this protection fell, they were more likely to meet an infected person.",
+  "mark_scheme": "vaccinated people are immune, so are unlikely to be infected or pass on the pathogen (1); with high vaccination there are few hosts, so the disease does not spread easily (1); fall in vaccination leaves more people who can be infected and pass on the virus (1); unvaccinated people had been protected because most others were immune (1); this protection is lost as vaccination falls (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.13",
+  "difficulty": "Standard",
+  "prompt": "A walker is bitten by a dog that may have rabies. A doctor injects antibodies against the rabies virus.\n\nWhy are antibodies given, and what is the drawback?",
+  "options": [
+   "They act at once, but the protection lasts a short time.",
+   "They act after weeks, and memory cells are then made.",
+   "They act at once, and the protection lasts for life.",
+   "They act after weeks, but the protection lasts for life."
+  ],
+  "answer": "A",
+  "explanation": "Ready-made antibodies can bind to the virus immediately. However, they are gradually broken down and the body has not made its own supply, so this passive immunity is short-term."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.13",
+  "difficulty": "ExamLevel",
+  "prompt": "A newborn baby's blood contains antibodies against measles, although the baby has never met the virus or been vaccinated. By the age of one year, these antibodies have disappeared.\n\nWhat explains both facts?",
+  "options": [
+   "They crossed the placenta and the baby did not make more of them.",
+   "They crossed the placenta together with the mother's memory cells.",
+   "They were made from antigens that the baby received in breast milk.",
+   "They were made by the baby's lymphocytes before it was born."
+  ],
+  "answer": "A",
+  "explanation": "Antibodies from the mother cross the placenta, giving the baby passive immunity. They break down over some months and are not replaced, because the baby's own lymphocytes have not been stimulated to make them."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-10.1.13",
+  "difficulty": "Standard",
+  "prompt": "Explain what is meant by passive immunity and why it gives only short-term protection. Include the two natural ways in which a mother passes it to her child.",
+  "marks": 4,
+  "model_answer": "Passive immunity is defence against a pathogen by antibodies acquired from another individual. A mother's antibodies pass to her child across the placenta before birth and in breast milk after birth. The protection is short-term because the antibodies are broken down over time, and the child's body does not make its own antibodies or memory cells in response.",
+  "mark_scheme": "antibodies are acquired from another individual (1); across the placenta (1); in breast milk (1); antibodies are broken down and not replaced by the child's body, or no memory cells are made (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.14",
+  "difficulty": "Standard",
+  "prompt": "Why is breast milk especially helpful in protecting a young baby from disease during its first weeks?",
+  "options": [
+   "It supplies memory cells that protect the baby for the rest of its life.",
+   "It supplies antibodies while the baby's immune system is developing.",
+   "It supplies weakened pathogens that act as a vaccine for the baby.",
+   "It supplies antibiotics that kill all the bacteria inside the baby's gut."
+  ],
+  "answer": "B",
+  "explanation": "A young baby makes few antibodies of its own. Antibodies in its mother's milk give passive immunity during this time. Memory cells are not supplied, so the protection does not last for life."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.14",
+  "difficulty": "ExamLevel",
+  "prompt": "A mother has recently had a stomach infection common in her town. Her breast-fed baby stays well, but bottle-fed babies nearby become ill.\n\nWhat is the best explanation?",
+  "options": [
+   "Her milk contains antigens that destroy the local pathogen.",
+   "Her milk contains antibodies against the local pathogen.",
+   "Her baby made antibodies faster because it drank more water.",
+   "Her baby gained active immunity from her white blood cells."
+  ],
+  "answer": "B",
+  "explanation": "The mother's body made antibodies against the pathogen, and these pass to the baby in her milk. The baby has passive immunity to the diseases its mother has met. Formula milk does not contain her antibodies."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-10.1.14",
+  "difficulty": "ExamLevel",
+  "prompt": "Formula milk can supply all the nutrients that a baby needs. Health organisations still advise mothers to breast-feed where possible, especially in places where infections are common.\n\nExplain this advice in terms of immunity. Include one limit of this protection.",
+  "marks": 5,
+  "model_answer": "A newborn baby's own immune system is not fully developed, so it makes few antibodies. Breast milk contains antibodies made by the mother against pathogens that she has met, which are often the ones present in the baby's surroundings. These give the baby passive immunity and help to protect it from infection straight away. Formula milk does not contain these antibodies. The protection is only short-term, because the baby does not make memory cells.",
+  "mark_scheme": "breast milk contains antibodies from the mother (1); these give passive immunity or protect against infection (1); baby's own immune system is not fully developed or makes few antibodies (1); formula milk lacks the mother's antibodies (1); protection is short-term or no memory cells are made (1)"
+ }
+]

@@ -1,0 +1,1437 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.1.4",
+  "difficulty": "Standard",
+  "prompt": "Which achievement of the Weimar Republic gave the most direct help to a factory worker who lost his job in 1927?",
+  "options": [
+   "A constitution that guaranteed free speech",
+   "A national system of unemployment insurance",
+   "A treaty accepting the border with France",
+   "A new currency backed by land and industry"
+  ],
+  "answer": "B",
+  "explanation": "The law of 1927 paid benefits from a fund to which workers and employers contributed. It was one of the most advanced schemes in Europe, although mass unemployment after 1929 was more than it could bear."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Which Weimar achievement was most likely to stop when American banks asked for their loans back after 1929?",
+  "options": [
+   "The equal treaty rights won at Locarno",
+   "The membership of the League of Nations",
+   "The building of public housing in cities",
+   "The right of women to vote in elections"
+  ],
+  "answer": "C",
+  "explanation": "Many cities had borrowed abroad to pay for new flats, schools and hospitals, so construction fell sharply when the money was withdrawn. Legal and diplomatic gains did not depend on loans in the same way."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DB.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "'The greatest achievements of the Weimar period were in the arts.' How far do you agree? Explain your answer.",
+  "marks": 8,
+  "model_answer": "The arts were certainly outstanding. Berlin became a world centre for film, theatre and cabaret. The Bauhaus changed the design of buildings and furniture, and painters such as George Grosz and writers such as Erich Maria Remarque became internationally known. With less censorship, artists could criticise society openly.\n\nHowever, there were other achievements. All men and women over 20 could vote, which made Germany one of the most democratic states in the world. Workers gained unemployment insurance, and more than two million new homes were built. Stresemann also brought Germany back into international affairs through Locarno and the League.\n\nI do not fully agree. The influence of the arts lasted longest, but many conservative Germans disliked modern culture, whereas voting rights, welfare and housing improved the lives of far more people at the time.",
+  "mark_scheme": "Agree: a strong example from film, theatre or painting (1); the influence of the Bauhaus or of writers (1); new freedom of expression (1). Disagree: democratic rights, such as votes for women (1); social improvements such as insurance or housing (1); success in foreign policy or economic recovery (1). Judgement: a clear decision (1); supported by a reason, such as how lasting the achievements were or how many people gained (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.2.1",
+  "difficulty": "Standard",
+  "prompt": "The Nazi programme of 1920 called for all Germans to be united in one state, and also for workers to share in the profits of large firms. Why did it combine such different demands?",
+  "options": [
+   "To attract workers as well as nationalists",
+   "To persuade the Allies to cancel the treaty",
+   "To win large donations from factory owners",
+   "To gain support from the Communist Party"
+  ],
+  "answer": "A",
+  "explanation": "The party's name joined 'National' with 'Socialist' and 'Workers' because it wanted to win workers away from the left. Promises about profits were unlikely to please rich industrialists, and Hitler later ignored them."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.2.1",
+  "difficulty": "Intro",
+  "prompt": "According to the Nazi programme of 1920, who could be a citizen of Germany?",
+  "options": [
+   "Anyone who had fought in the war",
+   "Only members of the Nazi Party",
+   "Anyone who had been born in Germany",
+   "Only people of German blood"
+  ],
+  "answer": "D",
+  "explanation": "The programme defined citizenship by race and stated that no Jew could be a member of the nation. Many German Jews had been born in Germany and had fought in the war."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DB.2.1",
+  "difficulty": "Standard",
+  "prompt": "Describe the main beliefs of the Nazi Party in the 1920s.",
+  "marks": 5,
+  "model_answer": "The Nazis were extreme nationalists who wanted to destroy the Treaty of Versailles and unite all Germans in one country. They also wanted to conquer Lebensraum, or living space, in the east. They believed that Germans belonged to a superior Aryan race and blamed the Jews for Germany's problems. They hated communism, which they saw as a threat to the nation. They rejected democracy as weak and wanted Germany to be ruled by one strong leader.",
+  "mark_scheme": "Cancelling the Treaty of Versailles or uniting all Germans (1); gaining Lebensraum (1); racial beliefs or anti-Semitism (1); hatred of communism (1); rejection of democracy in favour of a single leader (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.2.2",
+  "difficulty": "Standard",
+  "prompt": "The Nazis won 32 seats in May 1924 but only 14 in December 1924 and 12 in 1928. What best explains the fall?",
+  "options": [
+   "The number of seats in the Reichstag was cut by half",
+   "Hitler was in prison during the whole of this period",
+   "The law did not allow Nazis to take part in elections",
+   "Economic recovery made extreme parties less attractive"
+  ],
+  "answer": "D",
+  "explanation": "After the new currency and the Dawes Plan, many Germans had more to lose from upheaval. Hitler left prison in December 1924, and the party was free to stand in the elections."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "In 1928 the Nazis won 2.6 per cent of the national vote, but in some farming districts of northern Germany they won more than 10 per cent. What should a historian conclude?",
+  "options": [
+   "Rural voters had always supported them more than city voters had",
+   "Rural hardship was already helping them before the Depression",
+   "City workers had been stopped from voting in the election of 1928",
+   "The Nazis had already become a mass party in every part of Germany"
+  ],
+  "answer": "B",
+  "explanation": "Farm prices were falling while the cities prospered. Nazi leaders noticed this and turned more of their propaganda towards the countryside."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DB.2.2",
+  "difficulty": "Standard",
+  "prompt": "Between 1925 and 1928 the Nazi Party was reorganised and grew to about 100,000 members, but it still won few votes. Explain why.",
+  "marks": 5,
+  "model_answer": "Most Germans were better off than they had been in 1923, so they had little reason to support a party that wanted to overthrow the system. The success of Stresemann's foreign policy made Nazi demands seem less urgent. Industrial workers, whom the Nazis had hoped to win, mostly stayed loyal to the Social Democrats or the Communists. The failed Munich Putsch and the violence of the SA made many respectable people distrust the party. Finally, the Nazis were still short of money and newspapers of their own, and Hitler was banned from speaking in public in several states until 1927 or 1928.",
+  "mark_scheme": "Economic recovery reduced support for extremists (1); success in foreign policy weakened nationalist complaints (1); workers supported the Social Democrats or Communists (1); violence or the failed Putsch put people off (1); lack of money, publicity or the ban on Hitler's speeches (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.2.3",
+  "difficulty": "Standard",
+  "prompt": "In January 1933 von Papen persuaded President Hindenburg to make Hitler Chancellor. What did von Papen expect?",
+  "options": [
+   "That Hitler would share power with the Social Democrats",
+   "That Hitler would refuse and so lose the support of his party",
+   "That Hitler could be controlled by the conservatives around him",
+   "That Hitler would bring the Kaiser back from exile"
+  ],
+  "answer": "C",
+  "explanation": "Only three of the twelve members of the cabinet were Nazis, and von Papen was Vice-Chancellor. He badly underestimated Hitler, who soon used the powers of the state to remove his rivals."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "The Nazis won 230 seats in July 1932 and 196 in November 1932, but remained the largest party. What does this suggest about Hitler's appointment two months later?",
+  "options": [
+   "It did not come from a steady rise in his votes",
+   "It was the result of Communist votes for Hitler",
+   "It was forced on Hindenburg by a Nazi majority",
+   "It was made because the Nazis had lost interest in elections"
+  ],
+  "answer": "A",
+  "explanation": "The party had lost about two million votes and was short of money. Hitler came to power through a deal between politicians, although his large number of seats made him hard to ignore."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DB.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "'Hitler became Chancellor because of the Depression.' How far do you agree with this statement? Explain your answer.",
+  "marks": 10,
+  "model_answer": "The Depression was vital. In 1928 the Nazis had only 12 seats, but unemployment reached about 6 million by 1932 and by then they had 230. People who had lost jobs, savings or businesses turned to a party that promised work and strong leadership. Governments could not agree on what to do, so Chancellors such as Brüning relied on the President's emergency decrees, and democracy already seemed to have failed. Fear of the growing Communist vote brought the Nazis support from businessmen and the middle classes.\n\nHowever, other parties did not gain in the same way. The Nazis had been reorganised since 1925, Goebbels ran modern campaigns, and Hitler was a powerful speaker who promised something to every group. The left was divided, since Communists and Social Democrats would not work together. Even so, the Nazis lost votes in November 1932. Hitler was appointed because von Papen and Hindenburg wanted to use his support and believed that they could control him.\n\nI agree to a large extent. The Depression gave the Nazis their mass support, but this alone did not make Hitler Chancellor, which required a political deal.",
+  "mark_scheme": "Agree: Nazi seats rose from 12 to 230 as unemployment grew (1); hardship made people seek extreme solutions (1); governments failed or depended on decrees (1); fear of communism increased (1). Disagree: effective organisation or propaganda (1); Hitler's skills as a speaker or his broad promises (1); divisions among opponents (1); the deal made by von Papen and Hindenburg (1). Judgement: a clear decision (1); supported by a reason that links or weighs the factors (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.2.4",
+  "difficulty": "Standard",
+  "prompt": "The Enabling Act of March 1933 needed the support of two thirds of the Reichstag members voting. The Nazis did not have this many seats. How did they succeed?",
+  "options": [
+   "Communists were kept out and the Centre Party was won over",
+   "Communists were persuaded to vote for it by Soviet leaders",
+   "The Nazis had won two thirds of the votes a few weeks earlier",
+   "The Social Democrats voted for it to avoid being banned"
+  ],
+  "answer": "A",
+  "explanation": "Most Communist members had been arrested or were in hiding, and Hitler made promises to the Catholic Centre Party. The Social Democrats alone voted against the Act."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.2.4",
+  "difficulty": "Intro",
+  "prompt": "President Hindenburg died on 2 August 1934. What did Hitler do?",
+  "options": [
+   "He appointed von Papen as the new President",
+   "He held an election in which any party could stand",
+   "He joined the posts of President and Chancellor",
+   "He gave the powers of the President to the army"
+  ],
+  "answer": "C",
+  "explanation": "He took the title of Führer and Reich Chancellor, and soldiers swore an oath of loyalty to him personally. No rival office was left."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DB.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Which was more important in helping Hitler to consolidate his power: the Enabling Act or the Night of the Long Knives? Explain your answer.",
+  "marks": 8,
+  "model_answer": "The Enabling Act of March 1933 gave Hitler's government the right to make laws for four years without the Reichstag. This meant that he could destroy opposition while appearing to act legally. Trade unions were abolished in May, and by July the Nazis were the only party allowed.\n\nThe Night of the Long Knives, on 30 June 1934, dealt with dangers that laws could not remove. Röhm and other SA leaders were killed, so there was no longer a rival inside the party. The army, which had feared the SA, was grateful and swore loyalty to Hitler after Hindenburg's death. The murders also frightened conservatives who might have opposed him.\n\nI think that the Enabling Act was more important. It gave Hitler the powers from which the one-party state was built, while the Night of the Long Knives made secure a dictatorship that already existed.",
+  "mark_scheme": "Enabling Act: allowed laws to be made without the Reichstag (1); opposition was removed, for example the unions or other parties (1); it gave dictatorship an appearance of legality (1). Night of the Long Knives: removed Röhm or the threat from the SA (1); won the support of the army (1); frightened other possible opponents (1). Judgement: a clear choice (1); supported by a reason that compares the two (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.3.1",
+  "difficulty": "Intro",
+  "prompt": "In January 1919 the Spartacists tried to seize power in Berlin. What kind of Germany did they want?",
+  "options": [
+   "A parliamentary republic led by Ebert",
+   "A communist state run by workers' councils",
+   "A monarchy under the Kaiser's son",
+   "A military state led by the generals"
+  ],
+  "answer": "B",
+  "explanation": "Led by Rosa Luxemburg and Karl Liebknecht, they wanted a revolution like the one in Russia. They opposed Ebert because he wanted elections and a parliament."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.3.1",
+  "difficulty": "Standard",
+  "prompt": "Why did the newly elected National Assembly meet in the town of Weimar in February 1919 instead of in the capital?",
+  "options": [
+   "French troops had occupied Berlin",
+   "The Allies had chosen Weimar for the talks",
+   "Berlin was still loyal to the Kaiser",
+   "Street fighting had made Berlin unsafe"
+  ],
+  "answer": "D",
+  "explanation": "There had been serious violence in Berlin during and after the Spartacist rising. The town gave its name to the Republic, although the government later returned to Berlin."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DB.3.1",
+  "difficulty": "Standard",
+  "prompt": "Explain why the Spartacist rising of January 1919 failed.",
+  "marks": 4,
+  "model_answer": "The rising was badly planned. Its leaders were not agreed that the time was right, and they had no clear plan for taking over the government. Most workers did not join in, because they supported Ebert's Social Democrats and wanted elections. Ebert was also able to use the army and the Freikorps, units of ex-soldiers who hated communism. They were far better armed than the rebels and crushed the rising in a few days, and Luxemburg and Liebknecht were murdered.",
+  "mark_scheme": "Poor planning or divided leadership (1); most workers supported the Social Democrats or did not join (1); Ebert used the army or Freikorps (1); who were better armed or experienced and killed the leaders (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.3.2",
+  "difficulty": "Standard",
+  "prompt": "On 21 June 1919 German crews sank their own warships, which were being held by the British at Scapa Flow. What does this action suggest about German feelings?",
+  "options": [
+   "They hoped that the ships could be used in a communist revolution",
+   "They wanted to prevent the Kaiser from escaping by sea",
+   "They supported the terms that were being offered at Versailles",
+   "They would not hand over the fleet to their former enemies"
+  ],
+  "answer": "D",
+  "explanation": "The officers believed that the armistice was about to end and that the Allies would take the ships. Many Germans saw the act as saving some honour from defeat."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.3.2",
+  "difficulty": "Standard",
+  "prompt": "Germans often called the Treaty of Versailles a 'Diktat'. Which fact about the making of the Treaty explains this word?",
+  "options": [
+   "Germany was not allowed to take part in the discussions",
+   "Germany was given the text only in the French language",
+   "Germany was the only country to be punished after the war",
+   "Germany was represented by a military dictator"
+  ],
+  "answer": "A",
+  "explanation": "The word means a dictated peace. The German delegates were shown the terms in May 1919, could reply only in writing, and faced invasion if they refused to sign."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DB.3.2",
+  "difficulty": "Standard",
+  "prompt": "Explain why the military and territorial terms of the Treaty of Versailles made so many Germans angry.",
+  "marks": 6,
+  "model_answer": "The army had been a source of national pride, but it was cut to 100,000 men and was not allowed tanks or aircraft. Germans felt unable to defend themselves, especially as their neighbours did not disarm. The Rhineland, although it was German land, could not contain any German troops.\n\nGermany also lost about 13 per cent of its European territory, including valuable coal and iron areas, which made recovery harder. The Polish Corridor cut off East Prussia from the rest of the country, and several million Germans now lived under foreign rule. This seemed unfair because the Allies had promised self-determination to other peoples.",
+  "mark_scheme": "The army was cut to 100,000 or was forbidden modern weapons (1); so Germany felt humiliated or defenceless (1); the Rhineland was demilitarised although it was German (1); land and resources were lost (1); East Prussia was separated by the Polish Corridor, or Germans came under foreign rule (1); this seemed to go against self-determination (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.3.3",
+  "difficulty": "Standard",
+  "prompt": "Under the Weimar voting system a party received one seat in the Reichstag for every 60,000 votes. A small party won 1,500,000 votes. How many seats did it receive?",
+  "options": [
+   "15",
+   "25",
+   "40",
+   "60"
+  ],
+  "answer": "B",
+  "explanation": "$1\\,500\\,000 \\div 60\\,000 = 25$. The system was very fair, but it allowed many small parties into the Reichstag, so no party ever won a majority and coalitions were always needed."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.3.3",
+  "difficulty": "Standard",
+  "prompt": "Which part of the Weimar Constitution allowed the President to issue laws without the approval of the Reichstag in an emergency?",
+  "options": [
+   "Article 231",
+   "Article 10",
+   "Article 48",
+   "Article 16"
+  ],
+  "answer": "C",
+  "explanation": "Ebert used it to deal with crises in the early 1920s, and from 1930 it became the normal way of governing. Article 231 was the War Guilt clause of the Treaty of Versailles."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "HI-0470-DB.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "In January 1919 the army helped the government to crush the Spartacists. In March 1920, when Freikorps units marched on Berlin in the Kapp Putsch, leading generals, including von Seeckt, refused to act against them.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain what these events show about the attitude of the army to the Republic.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why the wide range of political parties made the Weimar Republic difficult to govern.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) The army was not loyal to the Republic itself. It was willing to fight communists, whom its officers hated, but it would not fire on men of the right, many of whom were former comrades. This shows that most officers held conservative or nationalist views and that the government could not depend on them.\n(b) Proportional representation gave seats to many parties, so none had a majority and every government was a coalition. The partners often disagreed about matters such as taxes and welfare, and governments fell quickly: there were about twenty between 1919 and 1933. In addition, the Communists on the left and the Nationalists and later the Nazis on the right did not accept the Republic at all, and they used the Reichstag to attack it.",
+  "mark_scheme": "(a) The army was ready to act against the left (1); but not against the right (1); so it was not truly loyal to the Republic or had conservative sympathies (1). (b) No party had a majority, so coalitions were needed (1); coalition partners disagreed over policy (1); governments were short-lived (1); extreme parties opposed the Republic itself (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.3.4",
+  "difficulty": "Standard",
+  "prompt": "The government fled from Berlin during the Kapp Putsch of 1920, but Kapp gave up after only four days. What defeated him?",
+  "options": [
+   "A landing by British and French troops",
+   "A general strike by the workers of Berlin",
+   "A vote against him in the Reichstag",
+   "An attack by the regular German army"
+  ],
+  "answer": "B",
+  "explanation": "Transport, power and public services stopped, so Kapp could not govern. The army had refused to fight the rebels."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Between 1919 and 1922 there were more than 350 political murders by the right in Germany and about 20 by the left. Ten people from the left were executed for them, but none from the right. What does this suggest?",
+  "options": [
+   "Judges had been elected by the Communist Party",
+   "The police had no information about the murders",
+   "The right was a smaller danger than the left",
+   "Judges treated the enemies of the left more gently"
+  ],
+  "answer": "D",
+  "explanation": "Many judges had been appointed under the Kaiser and shared the views of the nationalists. Their decisions helped to undermine the Republic, and Hitler too received a light sentence in 1924."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "HI-0470-DB.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "In 1923 the Weimar Republic faced the French and Belgian occupation of the Ruhr, hyperinflation and attempts to overthrow it.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how hyperinflation affected the everyday lives of Germans.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Explain how the Republic survived the crisis of 1923.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) Prices rose so quickly that workers were paid twice a day and rushed to spend their wages before they lost value. Savings became worthless, which hit the middle classes especially hard. People with fixed incomes, such as pensioners, could not afford food or heating. Many families had to sell possessions or exchange goods directly, because shops and farmers did not want to accept paper money.\n(b) Stresemann became Chancellor in August and called off passive resistance, so production could begin again. In November the government replaced the old money with the Rentenmark, of which only a limited amount was issued, and confidence returned. President Ebert used his emergency powers, and the army put down communists in Saxony, while the police defeated a communist rising in Hamburg. Hitler's putsch in Munich was stopped by the Bavarian police. The extremists were also divided, and most Germans did not join them.",
+  "mark_scheme": "(a) Prices rose daily or wages had to be spent at once (1); savings were wiped out (1); people on fixed incomes such as pensioners could not buy what they needed (1); barter or selling possessions became common (1). (b) Stresemann ended passive resistance (1); a new currency restored confidence (1); emergency powers, the army or the police were used against the left (1); the Munich Putsch was defeated or lacked wide support (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.3.5",
+  "difficulty": "Intro",
+  "prompt": "In November 1923 Stresemann's government replaced the worthless mark. What was the new temporary currency called?",
+  "options": [
+   "The Rentenmark",
+   "The Reichsthaler",
+   "The Ostmark",
+   "The Goldmark"
+  ],
+  "answer": "A",
+  "explanation": "It was backed by the value of land and industry and issued in limited amounts. The Reichsmark took over from it in 1924."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "In the Locarno Treaties of 1925 Germany accepted its western borders with France and Belgium. Which part of Germany's position did Stresemann deliberately leave open?",
+  "options": [
+   "Its promise not to attack Belgium",
+   "Its agreement to keep troops out of the Rhineland",
+   "Its borders with Poland and Czechoslovakia",
+   "Its loss of Alsace-Lorraine to France"
+  ],
+  "answer": "C",
+  "explanation": "Germany agreed only that the eastern borders should not be changed by force. Stresemann hoped to change them later by negotiation, which shows that he was a nationalist as well as a peacemaker."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DB.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "'Stresemann's successes in foreign policy were greater than his successes in dealing with the economy.' How far do you agree? Explain your answer.",
+  "marks": 8,
+  "model_answer": "In foreign policy Stresemann turned a defeated outcast into an accepted power. The Locarno Treaties of 1925 improved relations with France, and in 1926 Germany joined the League with a permanent seat on the Council. He shared the Nobel Peace Prize, and in 1929 he won agreement that Allied troops would leave the Rhineland five years early.\n\nHis economic achievements were also great. Ending passive resistance and introducing the Rentenmark stopped hyperinflation. The Dawes Plan brought loans, and by 1928 industrial production was above the level of 1913. The Young Plan reduced the total reparations. However, much of this growth depended on American money.\n\nI mostly agree. Economic recovery made people's lives better more quickly, but it rested on loans and collapsed after 1929, whereas Germany kept its improved international position for longer.",
+  "mark_scheme": "Foreign policy: Locarno improved relations or security (1); League membership with a permanent Council seat (1); further success such as early withdrawal from the Rhineland or the Kellogg-Briand Pact (1). Economy: hyperinflation ended (1); loans or the Dawes Plan helped industry to grow (1); a limit to recovery, such as dependence on American loans (1). Judgement: a clear decision (1); supported by a reason that compares the two (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.3.6",
+  "difficulty": "Standard",
+  "prompt": "A museum has a tubular steel chair with no decoration, made at a German design school in the 1920s. Which movement does it most likely represent?",
+  "options": [
+   "Socialist realism",
+   "The Bauhaus",
+   "Expressionism",
+   "Romanticism"
+  ],
+  "answer": "B",
+  "explanation": "The Bauhaus, founded by Walter Gropius in 1919, believed that useful objects should be simple and suited to modern materials and factory production. Expressionism aimed to show strong emotion, mainly in painting and film."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.3.6",
+  "difficulty": "Standard",
+  "prompt": "Berlin's cabarets, jazz clubs and daring plays attracted visitors from many countries. Why did they increase opposition to the Republic among some Germans?",
+  "options": [
+   "They were paid for by a new tax on farms",
+   "They were run by the Allied occupation forces",
+   "They were closed to people from other towns",
+   "They were seen as a sign of moral decline"
+  ],
+  "answer": "D",
+  "explanation": "Conservatives, especially outside the cities, and many church leaders thought that Weimar culture was immoral and un-German. The Nazis used this anger and attacked modern art when they came to power."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DB.3.6",
+  "difficulty": "Standard",
+  "prompt": "Explain why German culture was so lively and inventive in the 1920s.",
+  "marks": 4,
+  "model_answer": "The Republic ended most of the strict censorship of the Kaiser's time, so artists, writers and film-makers could deal with politics, war and sex more freely. The shock of the war led many of them, such as Otto Dix, to look for new ways to show the world around them. From 1924 the economy improved, and city governments spent money on theatres, orchestras and new buildings. Growing cities and new technology such as radio and sound film also created large audiences.",
+  "mark_scheme": "Less censorship under the Republic (1); so artists could explore new or critical subjects (1); the effect of the war or a wish to break with the past (1); economic recovery, public funding, city audiences or new technology supported the arts (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.3.7",
+  "difficulty": "Standard",
+  "prompt": "The Munich Putsch of November 1923 was a failure, but Hitler's trial helped him. In what way?",
+  "options": [
+   "It gave him publicity across the whole of Germany",
+   "It forced the government in Berlin to resign",
+   "It led to an alliance with the Communist Party",
+   "It proved that he had not taken part in the Putsch"
+  ],
+  "answer": "A",
+  "explanation": "Newspapers reported his long speeches to the court, where sympathetic judges let him attack the Republic. He was found guilty but served less than nine months of a five-year sentence."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.3.7",
+  "difficulty": "Standard",
+  "prompt": "What change of method did Hitler decide on after the failure of the Munich Putsch?",
+  "options": [
+   "To work for the return of the German royal family",
+   "To build a secret army in Austria for a new attack",
+   "To win power through elections as well as propaganda",
+   "To hand the leadership of the party to Ludendorff"
+  ],
+  "answer": "C",
+  "explanation": "He concluded that a rising would fail without the support of the army and police. The party was therefore organised to win votes, although the SA continued to use violence on the streets."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "HI-0470-DB.3.7",
+  "difficulty": "Standard",
+  "prompt": "The Nazi Party grew from a small group in Munich in 1919 into a national party by the end of the 1920s.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the parts played by Röhm and Goebbels in the growth of the party.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why the Munich Putsch of 1923 failed.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) Röhm was an army officer with useful contacts. He helped to build up the SA, the brown-shirted force that protected Nazi meetings and attacked opponents. Goebbels became the party leader in Berlin in 1926. He was a skilful writer and speaker who ran a newspaper there, and he later took charge of propaganda for the whole party.\n(b) Hitler relied on the support of von Kahr and the army commander in Bavaria, but once they were released they turned against him. The army and police stayed loyal to the government. The Nazis were badly organised and did not take control of key buildings such as the army barracks. When about 2,000 of them marched through Munich, armed police opened fire, 16 Nazis were killed, and the rest fled.",
+  "mark_scheme": "(a) Röhm organised or led the SA (1); which protected meetings or attacked opponents (1); Goebbels led the party in Berlin (1); and organised newspapers or propaganda (1). (b) Kahr or other Bavarian leaders withdrew support (1); the army or police stayed loyal to the government (1); poor planning meant that key buildings were not taken (1); the police fired on the march and it broke up (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.3.8",
+  "difficulty": "Standard",
+  "prompt": "In 1931 Chancellor Brüning cut unemployment benefit and government pay while unemployment was rising. What was the political effect?",
+  "options": [
+   "Voters rewarded the government with a large majority",
+   "Voters turned to parties that promised radical change",
+   "The Reichstag gained more control over new laws",
+   "Workers left the Communist Party in large numbers"
+  ],
+  "answer": "B",
+  "explanation": "His policies made hardship worse and gave him the nickname 'the Hunger Chancellor'. He had no majority, so he relied on presidential decrees, and both Nazis and Communists gained votes."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.3.8",
+  "difficulty": "ExamLevel",
+  "prompt": "Hitler was already Chancellor when the Reichstag held elections on 5 March 1933, and leading Communists had been arrested. The Nazis won 43.9 per cent of the vote. What is the best conclusion?",
+  "options": [
+   "Even with these advantages, most voters did not choose them",
+   "The arrests had no connection with the election campaign",
+   "The Nazis could now change the constitution on their own",
+   "Most Germans now wanted all the other parties to be banned"
+  ],
+  "answer": "A",
+  "explanation": "The Nazis controlled the police and radio, but still needed their Nationalist partners for a majority. A change to the constitution required two thirds of the votes in the Reichstag."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "HI-0470-DB.3.8",
+  "difficulty": "ExamLevel",
+  "prompt": "On 27 February 1933 the Reichstag building was set on fire, and a Dutch communist was arrested there.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how Hitler used the fire to strengthen his position.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why many farmers and members of the middle classes had voted for the Nazis between 1930 and 1933.",
+    "marks": 5
+   }
+  ],
+  "model_answer": "(a) Hitler claimed that the fire was the start of a communist rising. The next day he persuaded Hindenburg to sign an emergency decree that ended freedoms such as free speech and allowed people to be held without trial. About 4,000 Communists were arrested, and their newspapers were banned. This weakened the Nazis' main opponents just before the election of 5 March.\n(b) Farmers had suffered from falling prices and debts, and the Nazis promised to protect their land and raise prices. Many middle-class people remembered losing their savings in 1923 and were afraid of being ruined again. Shopkeepers disliked competition from large department stores, which the Nazis promised to limit. Both groups feared communism, because the Communists wanted to take over private property. The older middle-class parties seemed unable to solve the crisis, while Hitler offered strong leadership.",
+  "mark_scheme": "(a) He blamed the communists or claimed that there was a plot (1); an emergency decree was signed by Hindenburg (1); civil rights were suspended or people held without trial (1); Communists were arrested or banned from campaigning before the election (1). (b) Farmers faced falling prices or debt (1); the Nazis made promises to help them (1); the middle classes feared losing savings, businesses or status (1); fear of communism (1); lack of faith in the other parties or attraction of strong leadership (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.3.9",
+  "difficulty": "Standard",
+  "prompt": "Why did the leaders of the German army welcome the Night of the Long Knives in June 1934?",
+  "options": [
+   "They had been promised that the SS would be broken up as well",
+   "They wanted to stop Röhm from bringing back the Kaiser",
+   "They hoped that Hitler would now return to being an ordinary soldier",
+   "They feared that Röhm wanted the SA to take over the army"
+  ],
+  "answer": "D",
+  "explanation": "The SA had grown to about three million men, many times the size of the army. By destroying its leadership Hitler won the generals' trust, and the SS became more powerful as a result."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.3.9",
+  "difficulty": "Intro",
+  "prompt": "The Nazis sold a cheap radio called the 'People's Receiver', which could not easily pick up foreign stations. What was the main purpose?",
+  "options": [
+   "To give the Gestapo a way of listening to conversations",
+   "To allow ordinary people to broadcast their own opinions",
+   "To bring Nazi propaganda into as many homes as possible",
+   "To help German companies to sell radios to other countries"
+  ],
+  "answer": "C",
+  "explanation": "By 1939 about 70 per cent of German homes had a radio. Goebbels controlled the programmes, so Hitler's speeches and Nazi ideas reached a huge audience."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DB.3.9",
+  "difficulty": "ExamLevel",
+  "prompt": "Which was more effective in keeping the Nazis in control of Germany after 1933: terror or propaganda? Explain your answer.",
+  "marks": 8,
+  "model_answer": "Terror was very effective against opponents. The SS and Gestapo could arrest people without trial and send them to concentration camps such as Dachau. The Gestapo relied on information from the public, so people were afraid to criticise the regime even in front of neighbours. Judges had to support the Nazis, which meant that there was no protection in the courts.\n\nPropaganda worked on a much larger number of people. Goebbels controlled newspapers, radio and film, and books by Jews and opponents were burned in 1933. Huge rallies at Nuremberg and the Berlin Olympics of 1936 made people feel proud and presented Hitler as a great leader.\n\nI think that the two worked best together, but terror was the more important in the end. Propaganda did not persuade everyone, and it was fear that prevented those who were not convinced from organising opposition.",
+  "mark_scheme": "Terror: arrests, camps or the Gestapo and SS (1); informers created a climate of fear (1); control of the courts removed legal protection (1). Propaganda: control of newspapers, radio or film (1); censorship of opposing ideas (1); rallies or the Olympics created support for Hitler (1). Judgement: a clear decision (1); supported by a reason that compares or links the two (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.3.10",
+  "difficulty": "ExamLevel",
+  "prompt": "Official figures showed that unemployment in Germany fell from about 6 million in 1933 to under 1 million by 1938. Why do historians treat these figures with care?",
+  "options": [
+   "Jews and many women who lost their jobs were not counted",
+   "The figures were collected by the enemies of the Nazis",
+   "Workers on the motorways were counted as unemployed",
+   "Soldiers were counted twice, as workers and as unemployed"
+  ],
+  "answer": "A",
+  "explanation": "Groups who were pushed out of work disappeared from the statistics, and conscription from 1935 took many young men off the list. There was a real fall in unemployment, but it was smaller than the Nazis claimed."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.3.10",
+  "difficulty": "Standard",
+  "prompt": "The Four-Year Plan of 1936 gave money to factories that made artificial rubber and oil from coal. What was the purpose?",
+  "options": [
+   "To make Germany the leading exporter of raw materials",
+   "To help Germany to pay its reparations more quickly",
+   "To give coal miners shorter hours and higher wages",
+   "To make Germany less dependent on imports in a war"
+  ],
+  "answer": "D",
+  "explanation": "Hitler remembered the effects of the Allied blockade in the First World War. The policy of self-sufficiency was called autarky, but Germany still imported about a third of its raw materials in 1939."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DB.3.10",
+  "difficulty": "ExamLevel",
+  "prompt": "'Nazi economic policy benefited the German people in the years 1933 to 1939.' How far do you agree? Explain your answer.",
+  "marks": 8,
+  "model_answer": "Many people did gain. Public works such as the autobahns, and later rearmament and conscription, brought an end to mass unemployment. Large companies such as Krupp made great profits from weapons. Some workers enjoyed cheap holidays and concerts through the Strength through Joy organisation, and farmers were protected from losing their land.\n\nHowever, there were costs. Trade unions were banned, and workers could not bargain for higher wages while hours of work increased. Some goods were in short supply because money went to weapons and not to consumer goods. Many small shopkeepers were still losing to larger firms. Jews were excluded from professions and had their businesses taken from them.\n\nI agree only in part. Having a job was a great improvement for millions of people after the Depression, but the policy was designed to prepare for war and not to raise living standards, and some groups were ruined by it.",
+  "mark_scheme": "Agree: unemployment fell through public works, conscription or rearmament (1); big business profited (1); benefits such as Strength through Joy or protection for farmers (1). Disagree: loss of trade union rights, longer hours or controlled wages (1); shortages of consumer goods or priority for rearmament (1); Jews or other groups were excluded or lost property (1). Judgement: a clear decision (1); supported by a reason, such as the aims of the policy or which groups gained (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.3.11",
+  "difficulty": "Standard",
+  "prompt": "In 1933 the Nazis offered loans to newly married couples if the wife gave up her job. By 1939 they were encouraging women to work in factories. What had changed?",
+  "options": [
+   "Women had gained the right to stand for the Reichstag",
+   "Rearmament had caused a shortage of workers",
+   "Hitler had stopped believing in traditional families",
+   "The birth rate had become higher than needed"
+  ],
+  "answer": "B",
+  "explanation": "Nazi beliefs about the home came into conflict with the needs of the war economy. Propaganda still praised motherhood, so the policy was never consistent."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.3.11",
+  "difficulty": "Intro",
+  "prompt": "The Nuremberg Laws of September 1935 changed the legal position of Jews in Germany. What did the laws do?",
+  "options": [
+   "Forced all Jews to leave Germany within the next three months",
+   "Ordered every Jewish shop to close and all synagogues to be burned",
+   "Took away their citizenship and banned marriage to 'Aryans'",
+   "Required all Jews to live in ghettos in occupied Poland"
+  ],
+  "answer": "C",
+  "explanation": "Jews became subjects without political rights. Synagogues and shops were attacked in November 1938 on Kristallnacht, and ghettos in Poland were created after the war began."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DB.3.11",
+  "difficulty": "ExamLevel",
+  "prompt": "Explain why there was opposition to Nazi rule from some young people and some churchmen, and why it failed to bring down the regime.",
+  "marks": 6,
+  "model_answer": "Some young people disliked the strict discipline and military drill of the Hitler Youth. Groups such as the Edelweiss Pirates and Swing Youth wanted freedom to enjoy their own music and activities. Some churchmen opposed the Nazis because they interfered with religion. Pastor Niemöller helped to form the Confessional Church, and Bishop Galen spoke out in 1941 against the killing of disabled people.\n\nOpposition failed because it was small and divided, as each group had its own aims. The Gestapo and its informers made it dangerous to organise: Niemöller was sent to a concentration camp and members of the White Rose were executed in 1943. Many Germans also supported Hitler because of falling unemployment and success abroad, so critics could not gain mass support.",
+  "mark_scheme": "Young people resented the control or drill of the Hitler Youth (1); with an example such as the Edelweiss Pirates, Swing Youth or White Rose (1); churchmen opposed interference in religion or Nazi crimes, with an example such as Niemöller or Galen (1); opposition was small or divided (1); terror or arrest prevented organisation (1); many Germans supported or accepted the regime (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.3.12",
+  "difficulty": "Standard",
+  "prompt": "German production of weapons rose sharply between 1942 and 1944, although Allied bombing was increasing. Which change under Albert Speer helped to make this possible?",
+  "options": [
+   "Factories were closed at night to save electricity",
+   "Factories concentrated on fewer types of weapon",
+   "Civilian goods were given first call on raw materials",
+   "Foreign workers were sent back to their own countries"
+  ],
+  "answer": "B",
+  "explanation": "Speer organised industry centrally and encouraged mass production. The system also depended on millions of forced foreign workers and concentration camp prisoners, many of whom died."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.3.12",
+  "difficulty": "ExamLevel",
+  "prompt": "The Wannsee Conference was held in January 1942. By that time special units had already shot hundreds of thousands of Jews in the USSR. What was the main purpose of the meeting?",
+  "options": [
+   "To organise the murder of all the Jews of Europe",
+   "To decide whether Jews should be allowed to leave",
+   "To set up the first concentration camps in Germany",
+   "To agree on the first laws against German Jews"
+  ],
+  "answer": "A",
+  "explanation": "Heydrich met senior officials so that ministries would work together on what the Nazis called the 'Final Solution'. Mass murder had begun in 1941, and the first camps had opened in 1933."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DB.3.12",
+  "difficulty": "Standard",
+  "prompt": "Explain how the Second World War changed life for German civilians between 1939 and 1945.",
+  "marks": 5,
+  "model_answer": "Food and clothing were rationed from the beginning of the war, although supplies from conquered countries kept most people fairly well fed for the first few years. After the defeat at Stalingrad in early 1943, Goebbels called for total war. Luxury shops and restaurants were closed, followed by theatres in 1944, and more women were asked to work in industry. Allied bombing destroyed large parts of cities such as Hamburg, Cologne and Dresden, killing hundreds of thousands of people, and many children were sent to the countryside. By 1945 food was very short, and millions of Germans had fled from the Red Army in the east.",
+  "mark_scheme": "Rationing (1); total war brought closures or the use of more women in industry (1); bombing destroyed homes or killed civilians (1); evacuation, or longer hours of work (1); severe shortages or flight from the Red Army by the end of the war (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.1.1",
+  "difficulty": "Standard",
+  "prompt": "In the 1890s Sergei Witte used foreign loans to build factories and the Trans-Siberian Railway. Which result of his policy made Russia harder for the Tsar to rule?",
+  "options": [
+   "Peasants were given the vote for the first time",
+   "The nobles were forced to move to Siberia",
+   "The army lost its supply of modern weapons",
+   "Crowded cities filled with discontented workers"
+  ],
+  "answer": "D",
+  "explanation": "Industry grew quickly, but workers lived and worked in terrible conditions and could be reached easily by revolutionaries. Strikes became a serious threat by the early 1900s."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.1.1",
+  "difficulty": "Intro",
+  "prompt": "What was the job of the Okhrana in Tsarist Russia?",
+  "options": [
+   "To collect grain from peasant communes",
+   "To run the schools of the Orthodox Church",
+   "To spy on and arrest opponents of the Tsar",
+   "To advise the Tsar on new laws for industry"
+  ],
+  "answer": "C",
+  "explanation": "The Okhrana was the secret police. It used informers, censorship and exile to Siberia to weaken revolutionary groups."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DC.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "How successfully did Nicholas II deal with the problems of ruling Russia between 1906 and 1914? Explain your answer.",
+  "marks": 8,
+  "model_answer": "There were some successes. Stolypin, who was Prime Minister from 1906 to 1911, used harsh courts to restore order, and thousands of people were executed or exiled. He also allowed peasants to buy land and leave the commune, and some became richer. Industry grew strongly, harvests were good in several years, and the government began to provide more schools and some insurance for workers.\n\nHowever, the main problems remained. The Tsar would not share power: he changed the voting system in 1907 so that the Duma would be more obedient, which disappointed the middle classes. Most peasants were still poor and short of land. Workers' conditions improved little, and after troops killed strikers at the Lena goldfields in 1912 the number of strikes rose quickly until 1914.\n\nHe was successful only in the short term. Force and some economic growth prevented another revolution, but the causes of discontent had not been removed.",
+  "mark_scheme": "Success: order was restored by Stolypin's repression (1); land reform helped some peasants (1); industry grew or there were improvements in education or insurance (1). Failure: the Duma was weakened or the Tsar refused to share power (1); most peasants remained poor or short of land (1); poor conditions led to more strikes, for example after Lena in 1912 (1). Judgement: a clear decision (1); supported by a reason, such as short-term order against long-term problems (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.1.2",
+  "difficulty": "Standard",
+  "prompt": "In October 1905 Nicholas II issued a Manifesto that promised a parliament and civil rights. How did this help him to survive?",
+  "options": [
+   "It ended the war that Russia was fighting with Japan",
+   "It gave the peasants the land that they had demanded",
+   "It persuaded the Bolsheviks to join his government",
+   "It separated the liberals from the revolutionaries"
+  ],
+  "answer": "D",
+  "explanation": "Many middle-class liberals were satisfied and stopped supporting the strikes. The Tsar was then able to use force against the workers who fought on. Peace with Japan had already been signed some weeks earlier."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "In 1905 there was a mutiny on the battleship Potemkin and there were disturbances in some army units. Why did these not bring down the Tsar?",
+  "options": [
+   "The rebels surrendered as soon as the Duma met",
+   "Most of the army stayed loyal and obeyed orders",
+   "The generals had already taken power from him",
+   "Most of the sailors were not Russian citizens"
+  ],
+  "answer": "B",
+  "explanation": "Troops returning from the war with Japan were given their pay and promised better conditions. They then crushed the Moscow rising in December 1905 and punished rebellious villages."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DC.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "'The Tsar survived the 1905 Revolution because he used force.' How far do you agree? Explain your answer.",
+  "marks": 7,
+  "model_answer": "Force was certainly important. In December 1905 the leaders of the St Petersburg Soviet were arrested, and troops used artillery to crush the rising in Moscow, where about 1,000 people died. In the countryside soldiers carried out executions and burned villages. This was possible because most of the army stayed loyal.\n\nHowever, force alone had not worked, as Bloody Sunday had made the unrest worse. The October Manifesto won over many liberals, and the promise in November to cancel the payments that peasants owed for their land calmed some villages. The opposition was also divided, since liberals, workers and peasants wanted different things.\n\nI agree only partly. Concessions divided the Tsar's opponents, and it was this that allowed force to succeed at the end of the year.",
+  "mark_scheme": "Agree: the Moscow rising was crushed (1); Soviet leaders were arrested or villages punished (1); the army stayed loyal (1). Disagree: the October Manifesto won over liberals (1); concessions to peasants, such as ending redemption payments (1); opponents had different aims or no united leadership (1). Judgement: a supported decision on how far (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.1.3",
+  "difficulty": "Standard",
+  "prompt": "In September 1915 Nicholas II took personal command of the Russian army. Why did ministers think that this was a dangerous decision?",
+  "options": [
+   "He would be blamed for every defeat that followed",
+   "He would have to give up his title as Tsar while he served",
+   "He would be forced to make peace with Germany at once",
+   "He would be too far away to speak with his generals"
+  ],
+  "answer": "A",
+  "explanation": "Until then generals could be blamed for failures. The Tsar was now at army headquarters and far from Petrograd, where the unpopular Tsarina and Rasputin had more influence."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.1.3",
+  "difficulty": "Standard",
+  "prompt": "How did Rasputin's influence during the war weaken support for the Tsar among nobles who had always been loyal?",
+  "options": [
+   "Noble land was given to his peasant followers",
+   "The army was placed under his direct command",
+   "Capable ministers were replaced by his favourites",
+   "The Orthodox Church was closed on his advice"
+  ],
+  "answer": "C",
+  "explanation": "There were frequent changes of minister while the Tsar was away, and rumours about Rasputin and the Tsarina damaged the royal family. A group of nobles murdered him in December 1916."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DC.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "'The First World War destroyed the Tsar's authority.' How far do you agree with this statement? Explain your answer.",
+  "marks": 8,
+  "model_answer": "The war did great damage. Russia lost millions of men killed, wounded or captured, and after Nicholas took command in 1915 he was blamed for the defeats. The absence of so many farm workers, together with the breakdown of the railways, led to shortages and rising prices in the cities. The influence of the Tsarina and Rasputin made even nobles lose confidence in him.\n\nHowever, his authority was weak before the war. Bloody Sunday had damaged his reputation as the father of his people, and he had broken promises by limiting the power of the Duma. Peasants wanted land and workers were striking in large numbers in 1914. For a short time the war even made him more popular.\n\nI agree to a large extent. Older problems had weakened the Tsar, but it was the war that turned the army and the ruling class against him, and without their support he could not survive.",
+  "mark_scheme": "Agree: military defeats were blamed on the Tsar after 1915 (1); food shortages or inflation caused anger (1); Rasputin and the Tsarina damaged confidence in the government (1). Disagree: earlier events such as Bloody Sunday had weakened him (1); he had failed to share power with the Duma (1); land hunger or strikes existed before 1914 (1). Judgement: a clear decision (1); supported by a reason that links or weighs the causes (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.1.4",
+  "difficulty": "Standard",
+  "prompt": "On 12 March 1917 the protests in Petrograd turned into a revolution that the Tsar could not control. What made the difference?",
+  "options": [
+   "Lenin returned to lead the workers",
+   "The German army reached the city",
+   "Soldiers of the garrison joined the crowds",
+   "The Duma voted to end the war"
+  ],
+  "answer": "C",
+  "explanation": "Troops who had been ordered to fire on the people mutinied and handed out weapons. Lenin was still in Switzerland and did not reach Petrograd until April."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.1.4",
+  "difficulty": "Standard",
+  "prompt": "When Nicholas II asked his senior generals for advice in March 1917, nearly all told him to abdicate. What were they most concerned about?",
+  "options": [
+   "Making Russia into a communist state",
+   "Keeping the army able to fight the war",
+   "Giving land to the peasants in uniform",
+   "Returning the capital city to Moscow"
+  ],
+  "answer": "B",
+  "explanation": "The generals feared that disorder at home would spread to the front. Most were not revolutionaries, but they no longer thought that the Tsar was worth saving."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DC.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Explain why the Tsar lost his throne in March 1917 although he had survived the Revolution of 1905.",
+  "marks": 6,
+  "model_answer": "The most important difference was the army. In 1905 most troops were loyal and crushed the risings, but in 1917 the Petrograd garrison joined the protesters and the generals told the Tsar to go. The war also mattered. The war with Japan in 1904-05 was fairly short and far away, whereas by 1917 Russia had suffered huge losses for more than two years, and the cities were short of bread and fuel.\n\nIn 1905 Nicholas won back the liberals by promising a Duma. By 1917 they had seen that he did not keep such promises, so members of the Duma were ready to form a government in his place.",
+  "mark_scheme": "In 1905 the army was mostly loyal (1); in 1917 soldiers mutinied or generals withdrew support (1); the war with Japan was shorter and more distant (1); the First World War caused far greater losses or shortages (1); in 1905 concessions won over liberals (1); by 1917 the Tsar was no longer trusted, or the Duma was ready to replace him (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.2.1",
+  "difficulty": "Standard",
+  "prompt": "In its first weeks the Provisional Government introduced freedom of speech and freed political prisoners. What unintended effect did this have?",
+  "options": [
+   "Its opponents could campaign openly against it",
+   "Its allies stopped sending supplies to Russia",
+   "Its ministers were arrested by the secret police",
+   "Its soldiers were no longer paid for their service"
+  ],
+  "answer": "A",
+  "explanation": "Exiled revolutionaries such as Lenin returned, and newspapers such as Pravda could criticise the government. The reforms were popular, but they did not solve the problems of war, land and food."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.2.1",
+  "difficulty": "Standard",
+  "prompt": "The Provisional Government told peasants to wait for an elected Constituent Assembly to settle the question of land. How did many peasants respond?",
+  "options": [
+   "They asked for the return of the Tsar",
+   "They moved to the cities to join trade unions",
+   "They volunteered to fight in the army",
+   "They began to seize land from the nobles"
+  ],
+  "answer": "D",
+  "explanation": "Peasants were not willing to wait while the elections were delayed. News of the seizures also led many peasant soldiers to desert so that they would not miss their share."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DC.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "'The Provisional Government made a good start but then failed Russia.' How far do you agree? Explain your answer.",
+  "marks": 8,
+  "model_answer": "The first part of the statement is fair. The government quickly introduced freedom of speech and religion, abolished the Okhrana and the death penalty, and promised elections. These were great changes after centuries of Tsarist rule, and at first it had wide support.\n\nIt then failed to deal with the most urgent problems. It continued the war, and the June Offensive ended in defeat and mass desertion. It delayed land reform, so peasants took land for themselves. Food shortages in the cities grew worse and prices kept rising. The elections were put off until November, which made people suspicious.\n\nHowever, its position was very difficult. It had not been elected, it had to share power with the Petrograd Soviet, and the Allies pressed it to keep fighting. I agree on the whole, but some of the failure was the result of problems that no new government could easily have solved in eight months.",
+  "mark_scheme": "Good start: civil liberties or release of prisoners (1); end of the Okhrana or promise of elections (1). Failed: continued the war or the June Offensive was a disaster (1); delayed land reform or elections (1); food shortages and inflation continued (1). In its defence: limited power because of the Soviet, pressure from the Allies or problems it had inherited (1). Judgement: a clear decision (1); supported by a reason that weighs failures against difficulties (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.2.2",
+  "difficulty": "Standard",
+  "prompt": "In September 1917 General Kornilov sent troops towards Petrograd, and Kerensky asked the Soviet for help. How did this strengthen the Bolsheviks?",
+  "options": [
+   "Their party was paid by Kornilov to change sides",
+   "Their soldiers defeated the German army at Riga",
+   "Their leaders were given posts in Kerensky's cabinet",
+   "Their Red Guards were given weapons to defend the city"
+  ],
+  "answer": "D",
+  "explanation": "The Bolsheviks could present themselves as defenders of the revolution, and they kept the weapons afterwards. They won majorities in the Petrograd and Moscow Soviets that month."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Many workers and soldiers who supported the Bolsheviks in the autumn of 1917 had never read any Marxist books. What is the best explanation of their support?",
+  "options": [
+   "The party promised to bring back the Tsar",
+   "The party promised peace, bread and land",
+   "The party had led the revolution in March",
+   "The party had won the national elections"
+  ],
+  "answer": "B",
+  "explanation": "The Bolsheviks were the only large party that had always opposed the war and the Provisional Government. Their slogans offered what ordinary people wanted most, without long explanations."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DC.2.2",
+  "difficulty": "Standard",
+  "prompt": "Explain why the Provisional Government was unable to stop the Bolsheviks from seizing power in November 1917.",
+  "marks": 5,
+  "model_answer": "By November the government had very few troops that it could trust. Generals were bitter about its treatment of Kornilov, and most ordinary soldiers did not want to fight for Kerensky. The government had lost public support because it had continued the war and had not solved the shortage of food. The Bolsheviks, on the other hand, had thousands of armed Red Guards and the support of much of the Petrograd garrison. Trotsky planned the takeover carefully through the Military Revolutionary Committee. Kerensky also acted too late, as he had not taken the Bolshevik threat seriously enough after the July Days.",
+  "mark_scheme": "Lack of loyal troops, or loss of army support after the Kornilov affair (1); loss of public support over war or food (1); the Bolsheviks had Red Guards or the support of the garrison (1); careful planning by Trotsky and the Military Revolutionary Committee (1); Kerensky underestimated the threat or acted too late (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.2.3",
+  "difficulty": "Standard",
+  "prompt": "During the Civil War the Bolsheviks controlled Moscow, Petrograd and the land between them. Why was this such an advantage?",
+  "options": [
+   "Mountains there protected them from foreign armies",
+   "Ports there received weapons from Britain and France",
+   "Railways there let them move troops quickly to any front",
+   "Oilfields there supplied fuel for all their aircraft"
+  ],
+  "answer": "C",
+  "explanation": "Moscow was the centre of the railway network, and the area held most of the country's people and arms factories. The Whites were spread around the edges and could not easily help each other."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "The White armies included supporters of the Tsar, liberals and socialists. How did this help the Reds to win?",
+  "options": [
+   "The Whites could not agree on aims or act together",
+   "The Whites were unable to receive any foreign aid",
+   "The Whites had more soldiers than they could feed",
+   "The Whites were forced to fight only in the winter"
+  ],
+  "answer": "A",
+  "explanation": "Generals such as Kolchak, Denikin and Yudenich fought separate campaigns and were defeated one after another. They did receive foreign money and weapons, which allowed the Reds to call them tools of foreign powers."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DC.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "'Trotsky was the main reason for the Bolshevik victory in the Civil War.' How far do you agree? Explain your answer.",
+  "marks": 10,
+  "model_answer": "Trotsky's part was very important. As Commissar for War he built the Red Army from almost nothing into a force of several million. He brought back conscription and used about 50,000 former Tsarist officers, whose families could be punished if they were disloyal. Discipline was harsh, and deserters could be shot. He also travelled to the fronts in a special armoured train, bringing supplies and raising morale.\n\nHowever, the Bolsheviks had other advantages. They held the central area, with its railways, factories and large population. War Communism took grain by force, so the army and the cities could be supplied, and the Cheka destroyed opposition behind the lines. The Whites were divided in their aims and were often cruel to local people, and peasants feared that a White victory would mean the return of the landlords. Foreign help for the Whites was half-hearted and mostly ended by 1920.\n\nI agree to some extent. Trotsky made good use of the advantages that the Reds had, but even a great organiser would have found it hard to win against united enemies who held the centre of Russia.",
+  "mark_scheme": "Agree: Trotsky built up the Red Army or used conscription (1); he used experienced Tsarist officers (1); he imposed strict discipline (1); he raised morale or visited the front by train (1). Disagree: control of the central area, railways or industry (1); War Communism or the Cheka (1); White divisions or lack of coordination (1); lack of peasant support for the Whites or limited foreign help (1). Judgement: a clear decision (1); supported by a reason that links or weighs the factors (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "According to one set of figures, Russia harvested about 80 million tonnes of grain in 1913, 38 million in 1921 and 73 million in 1925. Which conclusion do these figures support?",
+  "options": [
+   "Farming had almost recovered by 1925 but was not yet at its pre-war level",
+   "Farming had grown faster than industry in every year from 1913 to 1925",
+   "Farming had recovered fully within a year of the New Economic Policy",
+   "Farming had been damaged more by the New Economic Policy than by war"
+  ],
+  "answer": "A",
+  "explanation": "Output almost doubled between 1921 and 1925, but it was still about 7 million tonnes below that of 1913. The figures say nothing about industry or about each separate year."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.2.4",
+  "difficulty": "Standard",
+  "prompt": "Why did many loyal Bolsheviks dislike the New Economic Policy even though the economy was improving?",
+  "options": [
+   "Peasants were forced to join collective farms",
+   "Workers were made to serve in the Red Army",
+   "Foreign companies were given control of the banks",
+   "Private traders were allowed to make a profit"
+  ],
+  "answer": "D",
+  "explanation": "The traders, known as Nepmen, seemed to be a return to capitalism. The state kept control of heavy industry, banking and foreign trade, and collectivisation did not begin until the late 1920s."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DC.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "How successful was the New Economic Policy in the years 1921 to 1928? Explain your answer.",
+  "marks": 8,
+  "model_answer": "The NEP had important successes. Peasants had a reason to grow more, because they could sell what was left after paying a tax, and grain production had nearly returned to pre-war levels by 1925. Markets and small businesses opened again, so more goods were available. The policy also ended most of the unrest that had threatened the Bolsheviks in 1921, so they stayed in power.\n\nHowever, there were problems. In 1923 the prices of factory goods were so high compared with food prices that peasants had little reason to sell their grain. Heavy industry recovered more slowly than farming, and there was unemployment in the cities. Many communists were angry that Nepmen and richer peasants, the kulaks, were making money, and by 1927-28 the state was again unable to buy enough grain.\n\nI think that it was successful as an emergency measure, because it saved the economy and the regime. It was less successful as a way of building a modern socialist country.",
+  "mark_scheme": "Success: food production rose (1); trade and small industry revived (1); unrest declined, which kept the Bolsheviks in power (1). Limits: gap between industrial and farm prices, or grain shortages by 1927-28 (1); slow growth of heavy industry or unemployment (1); inequality or anger among communists about Nepmen and kulaks (1). Judgement: a clear decision (1); supported by a reason, such as short-term recovery against long-term aims (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.3.1",
+  "difficulty": "Standard",
+  "prompt": "Stalin became General Secretary of the Communist Party in 1922. Why did this post, which seemed dull to his rivals, help him to win power?",
+  "options": [
+   "He could decide what was printed in foreign newspapers",
+   "He could appoint his supporters to party positions",
+   "He could remove Lenin from the government",
+   "He could give orders directly to the Red Army"
+  ],
+  "answer": "B",
+  "explanation": "Officials who owed their jobs to Stalin voted for him at party meetings. It was Trotsky who led the Red Army until 1925."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Before he died Lenin wrote that Stalin should be removed from his post. In 1924 the Central Committee decided not to publish this advice. Why did leaders such as Zinoviev and Kamenev agree to keep it quiet?",
+  "options": [
+   "They feared that Stalin controlled the army",
+   "They had not been mentioned in it by Lenin at all",
+   "They saw Trotsky as a greater threat than Stalin",
+   "They wanted Trotsky to become the next leader"
+  ],
+  "answer": "C",
+  "explanation": "They were working with Stalin to keep Trotsky from power, and the document criticised them as well. It was a serious mistake, because Stalin later turned on both of them."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DC.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "'Trotsky lost the struggle for power because of his own mistakes.' How far do you agree? Explain your answer.",
+  "marks": 8,
+  "model_answer": "Trotsky did make mistakes. Many Bolsheviks found him arrogant, and he did little to build a group of supporters. He missed Lenin's funeral in January 1924, while Stalin appeared as the chief mourner. He also failed to use Lenin's criticism of Stalin when he had the chance. His idea of permanent revolution worried people who were tired of war.\n\nHowever, Stalin was skilful. As General Secretary he filled the party with people loyal to him. He allied first with Zinoviev and Kamenev against Trotsky, and later with Bukharin against them. His policy of Socialism in One Country was popular because it promised stability. Trotsky's past also counted against him, since he had joined the Bolsheviks only in 1917.\n\nI partly agree. Trotsky's errors made it easier to defeat him, but Stalin's control of the party would have been hard for anyone to overcome.",
+  "mark_scheme": "Agree: Trotsky was seen as arrogant or did not build support (1); he missed Lenin's funeral or failed to use the Testament (1); permanent revolution was unpopular (1). Disagree: Stalin used his post to appoint supporters (1); Stalin made and changed alliances skilfully (1); Socialism in One Country was attractive (1). Judgement: a clear decision (1); supported by a reason that weighs the factors (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.3.2",
+  "difficulty": "Intro",
+  "prompt": "The murder of a popular party leader in December 1934 gave Stalin a reason to begin mass arrests. Who was he?",
+  "options": [
+   "Sergei Kirov",
+   "Grigori Zinoviev",
+   "Leon Trotsky",
+   "Nikolai Bukharin"
+  ],
+  "answer": "A",
+  "explanation": "Kirov was the party leader in Leningrad. Zinoviev was accused of being involved in the murder and was executed in 1936, and Bukharin was executed in 1938."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "In 1937 and 1938 Stalin had thousands of army officers arrested, including Marshal Tukhachevsky. Which motive best explains this part of the Purges?",
+  "options": [
+   "He had promised Hitler that he would reduce his forces",
+   "He needed to save money by having a smaller army",
+   "He wanted to replace the army with collective farm workers",
+   "He feared that the army could remove him from power"
+  ],
+  "answer": "D",
+  "explanation": "The army was the one organisation strong enough to overthrow him. The arrests removed many experienced commanders and left the Red Army weaker when Germany attacked in 1941."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DC.3.2",
+  "difficulty": "Standard",
+  "prompt": "Explain why Stalin launched the Purges in the 1930s.",
+  "marks": 6,
+  "model_answer": "Stalin wanted to remove anyone who might replace him. Old Bolsheviks such as Kamenev and Zinoviev had known Lenin and could remember that Stalin had not been the obvious leader. Some party members had criticised the harshness of collectivisation, and Kirov's popularity suggested that there could be a rival.\n\nThe Purges also gave him someone to blame. Failures in industry under the Five-Year Plans could be explained as the work of 'wreckers' and spies. Fear made people obey, because nobody knew who would be arrested next, and prisoners in the labour camps could be used to work on projects in remote areas. Finally, Stalin was deeply suspicious and saw plots everywhere, especially as the danger of war with Germany grew.",
+  "mark_scheme": "To remove rivals such as the Old Bolsheviks (1); because they might challenge his leadership or had criticised his policies (1); to blame others for economic failures (1); to create fear and obedience (1); to supply forced labour (1); his suspicious personality or fear of enemies as war approached (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.3.3",
+  "difficulty": "Standard",
+  "prompt": "In 1935 the miner Alexei Stakhanov was reported to have cut 102 tonnes of coal in one shift, about 14 times his target. How did the government use this story?",
+  "options": [
+   "To show that machines had replaced all workers",
+   "To prove that the targets of the Plan were too high",
+   "To persuade other workers to raise their output",
+   "To explain why miners should work fewer hours"
+  ],
+  "answer": "C",
+  "explanation": "'Stakhanovites' were given medals and better homes, and targets for everyone were raised. The record was carefully arranged, since other men had helped him with the work."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.3.3",
+  "difficulty": "Standard",
+  "prompt": "Soviet photographs from 1917 to 1924 were often altered in the 1930s so that Trotsky disappeared. What was the purpose?",
+  "options": [
+   "To save space in newspapers when paper was short",
+   "To make Stalin's part in the revolution seem greater",
+   "To protect Trotsky from being arrested by the police",
+   "To hide the fact that Lenin had ever led the party"
+  ],
+  "answer": "B",
+  "explanation": "History was rewritten to present Stalin as Lenin's closest helper and natural successor. This was part of the cult of personality, which also included statues, paintings and towns named after him."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DC.3.3",
+  "difficulty": "Standard",
+  "prompt": "Explain how Stalin used both fear and persuasion to control the Soviet people.",
+  "marks": 6,
+  "model_answer": "Fear was spread by the secret police, the NKVD. People could be arrested at night because a neighbour had informed on them, and millions were sent to labour camps called the Gulag. Show trials, in which well-known communists confessed to crimes that they had not committed, warned everyone that nobody was safe.\n\nPersuasion was used as well. Posters, films and newspapers praised Stalin as a wise father of the nation, and artists had to show happy workers and peasants. Schools and youth groups such as the Pioneers taught children to be loyal. Hard-working people could also be rewarded with better housing, education and promotion.",
+  "mark_scheme": "Fear: secret police or informers (1); labour camps (1); show trials or executions (1). Persuasion: propaganda or the cult of Stalin (1); control of the arts, education or youth groups (1); rewards or opportunities for loyal workers (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "The government had closed most churches by the late 1930s. In the census of 1937 more than half of the adults who answered said that they were religious believers, and the results were not published. What does this suggest?",
+  "options": [
+   "Stalin had failed to close any churches in the countryside",
+   "Stalin had changed his mind and now supported the churches",
+   "Stalin's control of what people believed was incomplete",
+   "Stalin's officials had not been allowed to ask about religion"
+  ],
+  "answer": "C",
+  "explanation": "People could be prevented from worshipping, but private beliefs were much harder to change. Hiding the results shows that the figures were an embarrassment to the government."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.3.4",
+  "difficulty": "Standard",
+  "prompt": "By the late 1930s almost all peasants worked on collective farms. What concession showed that Stalin had not been able to control farming completely?",
+  "options": [
+   "Families could choose to leave the farms",
+   "Villages could refuse to deliver any grain",
+   "Villages could elect their own government",
+   "Families could keep small private plots"
+  ],
+  "answer": "D",
+  "explanation": "After resistance in which peasants killed huge numbers of their animals, each household was allowed a plot and a few animals. These small areas produced a large share of the country's vegetables, milk and meat."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DC.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "How complete was Stalin's control over the Soviet Union by 1941? Explain your answer.",
+  "marks": 8,
+  "model_answer": "Stalin's control was very strong. The Purges had removed all possible rivals from the party and the army, and nobody dared to challenge him openly. The state owned industry and controlled agriculture through collective farms. Newspapers, radio, schools and the arts all had to follow the party line, and the NKVD watched the population.\n\nHowever, there were limits. The country was enormous, and local officials often reported false figures or ignored orders. Many people kept their religious faith in secret. Workers changed jobs often in spite of strict laws, and peasants put more effort into their private plots than into the collective farms. Some national groups, such as Ukrainians, still resented rule from Moscow.\n\nHis political control was almost complete, because there was no organised opposition left. His control over daily life and private opinions was much less certain.",
+  "mark_scheme": "Strong: rivals were removed by the Purges (1); the economy was controlled through state industry or collectivisation (1); media, education or police controlled the population (1). Limited: local officials did not always carry out orders or gave false reports (1); religious belief survived (1); peasants, workers or national groups resisted quietly (1). Judgement: a clear decision (1); supported by a reason, such as a distinction between political power and private life (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.4.1",
+  "difficulty": "Standard",
+  "prompt": "The Fundamental Laws of April 1906 were issued just before the first Duma met. How did they affect the promises made in the October Manifesto?",
+  "options": [
+   "The Tsar gave the Duma full control over the army and foreign policy",
+   "The Tsar kept the power to dismiss the Duma and to make emergency laws",
+   "The Tsar allowed the Duma to choose and to dismiss his ministers",
+   "The Tsar cancelled the election and ended the plan to have a Duma"
+  ],
+  "answer": "B",
+  "explanation": "The laws stated that supreme power still belonged to the Tsar. He dismissed the first two Dumas within months when they demanded reforms."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.4.1",
+  "difficulty": "Standard",
+  "prompt": "Stolypin helped peasants to leave the village commune and own their own farms. What political result was he hoping for?",
+  "options": [
+   "A class of richer peasants who would support the Tsar",
+   "An end to the need for police in the countryside",
+   "An end to the power of the nobles in the State Council",
+   "A class of poorer peasants who would join the army"
+  ],
+  "answer": "A",
+  "explanation": "Peasants with property would have something to lose from revolution. By 1914 only a minority had left the communes, and Stolypin had been assassinated in 1911."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "HI-0470-DC.4.1",
+  "difficulty": "Standard",
+  "prompt": "In 1900 more than four fifths of Russians were peasants, and all of them were ruled by a Tsar who had no elected parliament.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the events of Bloody Sunday, January 1905.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why many peasants were discontented in the years before 1905.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) Father Gapon, a priest, led a peaceful march of workers and their families to the Winter Palace in St Petersburg. They carried a petition asking the Tsar for better working conditions, higher wages and an elected assembly. The Tsar was not there. Soldiers fired on the crowd, and hundreds of people were killed or wounded.\n(b) Peasants did not have enough land, and the population was growing quickly, so each family's share became smaller. They also had to make redemption payments for the land that they had received when serfdom ended in 1861, and they paid heavy taxes. Farming methods were old-fashioned, so a bad harvest, such as that of 1901, could lead to hunger. Meanwhile they saw nobles living in comfort on large estates nearby.",
+  "mark_scheme": "(a) Gapon led a march to the Winter Palace (1); the marchers were peaceful workers and families (1); they carried a petition asking for reforms, with an example (1); troops fired and killed or wounded many (1). (b) Shortage of land, made worse by population growth (1); redemption payments or heavy taxes (1); backward methods or poor harvests led to hunger (1); resentment of nobles who held large estates, or lack of political rights (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.4.2",
+  "difficulty": "Standard",
+  "prompt": "In the winter of 1916-17 there was enough grain in parts of Russia, but people in Petrograd queued for hours for bread. What is the best explanation?",
+  "options": [
+   "The government had sold the grain to Britain and France",
+   "The peasants had all been moved to work in the factories",
+   "The Germans had captured all the farmland in Russia",
+   "The railways could not bring enough food to the cities"
+  ],
+  "answer": "D",
+  "explanation": "The army had first call on trains, and many engines were out of repair. Peasants were also unwilling to sell grain for paper money that was losing its value."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.4.2",
+  "difficulty": "ExamLevel",
+  "prompt": "One estimate is that between 1914 and early 1917 wages in Russian factories doubled, while food prices rose to four times their earlier level. What happened to a typical worker's standard of living?",
+  "options": [
+   "It stayed the same, because both wages and prices went up",
+   "It doubled, because a worker had twice as much money",
+   "It halved, because a wage bought only half as much food",
+   "It fell to a quarter, because prices were four times higher"
+  ],
+  "answer": "C",
+  "explanation": "If wages are multiplied by 2 and prices by 4, a wage buys $2 \\div 4 = \\frac{1}{2}$ of what it bought before. Falling real wages help to explain the wave of strikes."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DC.4.2",
+  "difficulty": "Standard",
+  "prompt": "Explain how the First World War affected different groups of people in Russia by the beginning of 1917.",
+  "marks": 6,
+  "model_answer": "Soldiers suffered most directly. By 1917 millions had been killed, wounded or captured, and many had been sent to fight without enough rifles, boots or medical care. Peasant families lost their young men and many of their horses to the army, so the work on farms fell to women, children and old people.\n\nIn the cities workers were needed for the war industries, but they lived in overcrowded housing. Prices rose much faster than wages, and there were serious shortages of bread and fuel. The middle and upper classes were affected too. They were angry about defeat and the influence of Rasputin, and their offers to help to organise the war effort were often ignored by the Tsar.",
+  "mark_scheme": "Soldiers: very heavy casualties (1); shortages of equipment or falling morale (1). Peasants: loss of men and horses, so the work fell on others (1). Workers: rising prices or low real wages (1); shortages of food or fuel or overcrowding (1). Middle or upper classes: frustration at poor government, Rasputin or being ignored (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.4.3",
+  "difficulty": "Intro",
+  "prompt": "On 8 March 1917 a women's march in Petrograd joined up with striking workers and grew into huge protests. What was the marchers' most urgent demand?",
+  "options": [
+   "Bread",
+   "Schools",
+   "Land",
+   "Votes"
+  ],
+  "answer": "A",
+  "explanation": "It was International Women's Day, and women were tired of queuing for food. Within a few days the protesters were also calling for an end to the war and to the rule of the Tsar."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.4.3",
+  "difficulty": "Standard",
+  "prompt": "On 12 March 1917 two bodies that would compete for power were formed in the same building in Petrograd. Which were they?",
+  "options": [
+   "A cabinet chosen by the Tsar and the Bolshevik Politburo",
+   "A committee of Duma members and the Petrograd Soviet",
+   "A council of generals and the Constituent Assembly",
+   "A council of nobles and the Military Revolutionary Committee"
+  ],
+  "answer": "B",
+  "explanation": "The Duma committee became the Provisional Government, while workers and soldiers elected the Soviet. The Constituent Assembly was not elected until November."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DC.4.3",
+  "difficulty": "Standard",
+  "prompt": "Describe the events in Petrograd and at the front that led from the first protests on 8 March 1917 to the end of Tsarist rule on 15 March.",
+  "marks": 5,
+  "model_answer": "On 7 March workers at the Putilov factory had been locked out, and on the next day women demonstrating for bread joined them. By 10 March a general strike had brought the city to a halt. The Tsar, who was at army headquarters, ordered the garrison to end the disorder, and on 11 March troops shot some of the demonstrators. On 12 March, however, regiments mutinied and joined the crowds, and the Duma set up its own committee. The Tsar's train was stopped as he tried to return, and he abdicated on 15 March on the advice of his generals. His brother Michael refused the throne.",
+  "mark_scheme": "Strikes and bread protests grew into a general strike (1); the Tsar ordered troops to restore order or they fired on crowds (1); soldiers mutinied and joined the protesters (1); a Duma committee or the Petrograd Soviet was set up (1); the Tsar abdicated on the advice of generals, or his brother refused the throne (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.4.4",
+  "difficulty": "Standard",
+  "prompt": "In March 1917 the Petrograd Soviet issued Order Number One. It told soldiers to obey the government only if its orders did not conflict with those of the Soviet. What did this show?",
+  "options": [
+   "The Soviet wanted to restore the power of the officers",
+   "The Soviet had decided to end the war immediately",
+   "The government had been elected by the soldiers' councils",
+   "The government did not have full control of the army"
+  ],
+  "answer": "D",
+  "explanation": "This situation was known as dual power: the government had responsibility, but the Soviet had influence over soldiers, railways and factories. At first the Soviet supported a defensive war."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.4.4",
+  "difficulty": "Standard",
+  "prompt": "In July 1917 armed crowds of soldiers, sailors and workers filled the streets of Petrograd. How did the government use these 'July Days' against the Bolsheviks?",
+  "options": [
+   "It offered Lenin a place in the cabinet and disarmed his supporters",
+   "It let Lenin take control of the city and then surrounded it with troops",
+   "It accused Lenin of being a German agent and arrested other leaders",
+   "It sent Lenin to the front and closed the Petrograd Soviet for good"
+  ],
+  "answer": "C",
+  "explanation": "Lenin escaped to Finland, and Trotsky was among those who were jailed. The party seemed to be finished, but the Kornilov affair allowed it to recover within two months."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DC.4.4",
+  "difficulty": "Standard",
+  "prompt": "Explain why support for the Bolsheviks grew between April and October 1917.",
+  "marks": 5,
+  "model_answer": "When Lenin returned in April he set out clear policies: an end to the war, land for the peasants and power for the soviets. The other socialist parties lost support because they joined the Provisional Government and so were blamed for continuing the war. The failure of the June Offensive and the shortage of food made more people want radical change. The Bolsheviks also spread their message through newspapers and speakers in factories and barracks. Finally, their part in stopping Kornilov in September made them look like the defenders of the revolution, and they won control of the Petrograd Soviet.",
+  "mark_scheme": "Lenin's clear policies or slogans on peace, land and bread (1); rival socialist parties were linked to the Provisional Government (1); war failure or food shortages increased discontent (1); effective propaganda or organisation in factories and army units (1); the Kornilov affair raised their reputation or gave them arms (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.4.5",
+  "difficulty": "Standard",
+  "prompt": "Kerensky ordered a major attack on the Austrians and Germans in the summer of 1917. What was he hoping to achieve at home?",
+  "options": [
+   "Victory would persuade the Bolsheviks to give up",
+   "Victory would restore support for the government",
+   "Victory would make elections unnecessary",
+   "Victory would allow the Tsar to return to power"
+  ],
+  "answer": "B",
+  "explanation": "He believed that success would restore discipline and patriotic feeling. The attack collapsed within weeks, and mass desertion and the July Days followed."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.4.5",
+  "difficulty": "Standard",
+  "prompt": "The Provisional Government did not make a separate peace with Germany, although the war was so unpopular. Which reason carried most weight with its ministers?",
+  "options": [
+   "Russia depended on loans from its Allies",
+   "Russia had been offered land by Austria",
+   "Russia was close to capturing Berlin",
+   "Russia had no way to contact Germany"
+  ],
+  "answer": "A",
+  "explanation": "The Allies might have stopped financial help, and ministers also felt bound by their agreements and feared a German victory. This choice cost them the support of soldiers and workers."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DC.4.5",
+  "difficulty": "ExamLevel",
+  "prompt": "'The decision to continue the war was the main reason for the failure of the Provisional Government.' How far do you agree? Explain your answer.",
+  "marks": 10,
+  "model_answer": "Continuing the war was a disastrous decision. The June Offensive was a costly defeat, and hundreds of thousands of soldiers deserted. The war kept the railways busy with military supplies, so food shortages in the cities went on. It made it difficult to carry out land reform, because soldiers would have left the front to claim land. It also gave the Bolsheviks, who promised peace, a great advantage.\n\nHowever, there were other reasons. The government had not been elected, and it had to share power with the Petrograd Soviet, so it could not always enforce its orders. Its delay in settling the land question and in holding elections lost it the trust of peasants. Kerensky's handling of the Kornilov affair lost him the support of the army and allowed the Red Guards to be armed. Lenin and Trotsky also provided determined leadership against a government that was already weak.\n\nI agree to a large extent, because the war made nearly every other problem worse. But the government might still have survived if it had acted more quickly on land and elections.",
+  "mark_scheme": "Agree: the June Offensive failed and desertion increased (1); the war worsened shortages of food or fuel (1); it held back land reform (1); it gave the Bolsheviks a popular cause (1). Disagree: dual power with the Soviet, or lack of an election, limited its authority (1); delay over land or elections lost support (1); the Kornilov affair weakened Kerensky and armed the Red Guards (1); Bolshevik leadership or organisation (1). Judgement: a clear decision (1); supported by a reason that links or weighs the factors (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.4.6",
+  "difficulty": "Standard",
+  "prompt": "In his April Theses of 1917 Lenin surprised even many Bolsheviks. What was new about his position?",
+  "options": [
+   "The party should support the war until Germany was defeated",
+   "The party should wait until Russia had become fully industrial",
+   "The party should not support the Provisional Government at all",
+   "The party should join with the liberals to form a government"
+  ],
+  "answer": "C",
+  "explanation": "Many Bolsheviks thought that a socialist revolution was still far away and that they should work with the new government. Lenin demanded that power should pass to the soviets."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.4.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Lenin insisted that power must be taken just before the All-Russian Congress of Soviets met on 7 November 1917. Why was this timing useful?",
+  "options": [
+   "The Congress could be presented with a victory already won",
+   "The Congress was expected to vote for the return of the Tsar",
+   "The Congress had promised to make Kerensky leader of the Bolsheviks",
+   "The Congress would bring the soldiers needed to attack the palace"
+  ],
+  "answer": "A",
+  "explanation": "The takeover could then be presented as an act in the name of the soviets and not of one party. When other socialists walked out in protest, the Bolsheviks were left in control."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DC.4.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Who played the more important part in the Bolshevik seizure of power in November 1917: Lenin or Trotsky? Explain your answer.",
+  "marks": 8,
+  "model_answer": "Lenin provided the direction. His April Theses gave the party a clear aim, and his slogans won support among workers, soldiers and peasants. In October he returned secretly to Petrograd and persuaded the Central Committee to agree to a rising, although leading members such as Zinoviev and Kamenev were against it.\n\nTrotsky made the plan work. He was chairman of the Petrograd Soviet and led its Military Revolutionary Committee, which won control of the city's garrison. On the night of 6 to 7 November his forces took the bridges, railway stations and telephone exchange with little fighting. He was also one of the party's finest speakers.\n\nI think that Lenin was more important. Trotsky's organisation was excellent, but without Lenin's pressure the party would probably not have tried to seize power at that time.",
+  "mark_scheme": "Lenin: April Theses gave clear aims (1); his policies or slogans won support (1); he persuaded the Central Committee to act (1). Trotsky: led the Petrograd Soviet or Military Revolutionary Committee (1); planned the capture of key points (1); won over the garrison or was an outstanding speaker (1). Judgement: a clear choice (1); supported by a reason that compares the two (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.4.7",
+  "difficulty": "Standard",
+  "prompt": "In the elections of November 1917 the Bolsheviks won about a quarter of the seats in the Constituent Assembly. What did Lenin do when it met in January 1918?",
+  "options": [
+   "He accepted defeat and left office",
+   "He invited the largest party to govern",
+   "He held a second election at once",
+   "He closed it by force after one day"
+  ],
+  "answer": "D",
+  "explanation": "The Socialist Revolutionaries had won the most seats, so the Assembly would not have accepted Bolshevik rule. Lenin claimed that the soviets were a higher form of democracy."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.4.7",
+  "difficulty": "Standard",
+  "prompt": "Under War Communism soldiers and officials took grain from the peasants without proper payment. How did many peasants react?",
+  "options": [
+   "They welcomed it, because it ended the famine of 1921",
+   "They grew less, because extra grain would be taken",
+   "They sold their land and moved into the empty cities",
+   "They grew more, because the state promised higher prices"
+  ],
+  "answer": "B",
+  "explanation": "There was no reason to produce a surplus, so harvests fell. Together with drought this led to the famine of 1921, in which about five million people died."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "HI-0470-DC.4.7",
+  "difficulty": "ExamLevel",
+  "prompt": "In the years 1918 to 1921 the Bolsheviks fought to hold on to power.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the main features of War Communism.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Explain how the Bolsheviks dealt with political opponents in these years.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) The state took over all large factories and later most smaller ones, and it told them what to produce. Strict discipline was introduced for workers, and strikers could be shot. Grain was taken from the peasants by force to feed the army and the cities. Private trade was banned, and food was rationed, with workers and soldiers receiving more than the middle classes.\n(b) In December 1917 Lenin set up the Cheka, a secret police force. It could arrest and execute people without a proper trial. After an attempt to kill Lenin in August 1918 it carried out the Red Terror, in which thousands were shot. Opposition newspapers were closed, and other political parties were gradually banned. In July 1918 the former Tsar and his family were murdered at Ekaterinburg, so that they could not become a focus for the Whites.",
+  "mark_scheme": "(a) State control of industry (1); strict labour discipline (1); grain requisitioned from peasants (1); private trade banned or food rationed (1). (b) The Cheka was created (1); it arrested or executed people without proper trial, or carried out the Red Terror (1); newspapers or other parties were banned (1); the Tsar and his family were killed (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.4.8",
+  "difficulty": "Standard",
+  "prompt": "The Kronstadt sailors had been among the strongest supporters of the Bolsheviks in 1917. Why was their rising in March 1921 so worrying for Lenin?",
+  "options": [
+   "It showed that former supporters felt betrayed",
+   "It showed that the navy wanted the Tsar to return",
+   "It showed that the Whites had won the Civil War",
+   "It showed that Trotsky had joined the opposition"
+  ],
+  "answer": "A",
+  "explanation": "The sailors demanded free elections to the soviets and freedom for socialist parties. Trotsky sent the Red Army across the ice to crush them, but Lenin realised that economic policy had to change."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.4.8",
+  "difficulty": "Intro",
+  "prompt": "How did the New Economic Policy of 1921 change the way that grain was taken from peasants?",
+  "options": [
+   "They exchanged grain for shares in factories",
+   "They worked for wages on large state farms",
+   "They gave up all their grain to the Red Army",
+   "They paid a tax and could sell what was left"
+  ],
+  "answer": "D",
+  "explanation": "At first the tax was paid in grain and later in money. Because peasants could sell the surplus, they had a reason to grow more, which had not been true under War Communism."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DC.4.8",
+  "difficulty": "Standard",
+  "prompt": "Explain why Lenin replaced War Communism with the New Economic Policy in 1921.",
+  "marks": 5,
+  "model_answer": "War Communism had caused an economic disaster. Industrial production had fallen to a small part of its pre-war level, and grain requisitioning led peasants to grow less, so millions faced famine. There were peasant revolts in areas such as Tambov, and strikes in Petrograd. The Kronstadt Rising in March 1921 showed that even loyal groups were turning against the Bolsheviks. As the Civil War had been won, such harsh measures were harder to justify. Lenin therefore accepted a limited amount of private trade so that the economy could recover and the party could stay in power.",
+  "mark_scheme": "Industrial collapse (1); falling grain production or famine (1); peasant revolts or strikes (1); the shock of the Kronstadt Rising (1); the end of the Civil War meant that emergency measures could be relaxed, or Lenin put keeping power first (1)."
+ }
+]

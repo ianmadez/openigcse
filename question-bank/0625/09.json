@@ -1,0 +1,917 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.1.2.2",
+  "difficulty": "Standard",
+  "prompt": "According to the accretion model, why are the four planets nearest the Sun small and rocky?",
+  "options": [
+   "There were no light elements in the cloud",
+   "The rotating disc threw all the rock inwards",
+   "The Sun's gravity pulled all the rock inwards",
+   "It was too hot there for light gases to collect"
+  ],
+  "answer": "D",
+  "explanation": "Close to the young Sun, only materials with high melting points, such as rock and metal, stayed solid. These were a small part of the cloud, so the planets that formed were small. Light elements were plentiful in the cloud, but they collected further out where it was cold."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.1.2.2",
+  "difficulty": "Intro",
+  "prompt": "The Solar System formed from a cloud of gas and dust. What pulled the material of the cloud together?",
+  "options": [
+   "Electrostatic attraction",
+   "Magnetic attraction",
+   "Gravitational attraction",
+   "Air pressure"
+  ],
+  "answer": "C",
+  "explanation": "The accretion model depends on gravity: every piece of matter in the cloud attracted every other piece, so the material gathered into the Sun and the planets. There is no air in space to push the material together."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-6.1.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Mercury is a small rocky planet close to the Sun. Neptune is a large gaseous planet far from the Sun.\n\nUse the accretion model to explain how both planets could have formed from the same interstellar cloud.",
+  "marks": 5,
+  "model_answer": "The interstellar cloud contained gas and dust made of many elements. Gravity pulled the material together. The cloud was rotating, so as it collapsed it formed a flat accretion disc round the young Sun. Near the Sun it was hot, so only rock and metal were solid, and small pieces joined to make a small rocky planet such as Mercury. Far from the Sun it was cold, so light gases could be pulled in and held, and a large gaseous planet such as Neptune grew.",
+  "mark_scheme": "cloud of gas and dust contained many elements (1); gravity pulled material together (1); rotation of the cloud produced an accretion disc (1); near the Sun it was hot, so only rock and metal collected, giving a small planet (1); far from the Sun it was cooler, so light gases collected, giving a large planet (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.1.2.3",
+  "difficulty": "Standard",
+  "prompt": "A probe is launched from the surface of Mars and travels far out into space. How does the strength of Mars's gravitational field at the probe change?",
+  "options": [
+   "It increases all the way out",
+   "It drops to zero where the atmosphere ends",
+   "It stays constant until the atmosphere ends",
+   "It decreases all the way out"
+  ],
+  "answer": "D",
+  "explanation": "The strength of the gravitational field around a planet decreases as the distance from the planet increases. The atmosphere has nothing to do with it, so there is no sudden change where the atmosphere ends."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.1.2.3",
+  "difficulty": "Standard",
+  "prompt": "Planets P and Q have the same radius, but P has a larger mass. How do the gravitational field strengths at their surfaces compare?",
+  "options": [
+   "It is zero on both",
+   "It is the same on both",
+   "It is greater on P",
+   "It is greater on Q"
+  ],
+  "answer": "C",
+  "explanation": "The strength of the field at the surface of a planet depends on its mass. The distance from the surface to the centre is the same for both planets, so the one with the larger mass has the stronger field."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-6.1.2.3",
+  "difficulty": "Standard",
+  "prompt": "The strength of the Earth's gravitational field is 9.8 N/kg at the surface, 5.0 N/kg at a height of 2600 km, 2.5 N/kg at 6400 km and 1.1 N/kg at 12 800 km.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the pattern shown by these data.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "A satellite engineer says that there is no gravity above the Earth's atmosphere, which is only a few hundred kilometres thick. Use the data to explain why this is wrong.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Another planet has the same radius as the Earth but a smaller mass. State how the field strength at its surface compares with 9.8 N/kg, and give a reason.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The gravitational field strength decreases as the height above the surface increases.\n(b) A height of 2600 km is far above the atmosphere, but the field strength there is still 5.0 N/kg. This is about half the value at the surface, so there is still gravity there.\n(c) It is less than 9.8 N/kg, because the field strength at the surface depends on the mass of the planet and this planet has a smaller mass.",
+  "mark_scheme": "(a) field strength decreases with height (1).\n(b) refers to a height above the atmosphere, such as 2600 km (1); field there is still 5.0 N/kg, so it is not zero (1).\n(c) less than 9.8 N/kg (1); field strength depends on the mass of the planet, which is smaller (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.1.2.4",
+  "difficulty": "Standard",
+  "prompt": "Jupiter is 7.8 × 10¹¹ m from the Sun. The speed of light is 3.0 × 10⁸ m/s. How long does sunlight take to reach Jupiter?",
+  "options": [
+   "26 minutes",
+   "43 minutes",
+   "260 minutes",
+   "2600 minutes"
+  ],
+  "answer": "B",
+  "explanation": "Time = distance ÷ speed = (7.8 × 10¹¹) ÷ (3.0 × 10⁸) = 2600 s, and 2600 ÷ 60 = 43 minutes. The value 2600 is in seconds, so giving it in minutes is a unit mistake."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.1.2.4",
+  "difficulty": "Standard",
+  "prompt": "A radio signal travels at the speed of light, 3.0 × 10⁸ m/s. A signal from a rover on Mars takes 12 minutes to reach the Earth. How far away is Mars at that time?",
+  "options": [
+   "3.6 × 10⁹ m",
+   "2.2 × 10¹¹ m",
+   "4.3 × 10¹¹ m",
+   "1.3 × 10¹³ m"
+  ],
+  "answer": "B",
+  "explanation": "12 minutes is 720 s, so the distance is 3.0 × 10⁸ × 720 = 2.2 × 10¹¹ m. Using 12 s in place of 720 s gives 3.6 × 10⁹ m. The time given is for one way only, so nothing needs to be doubled."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-6.1.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A bright flare on the Sun sends out light in all directions. At that time the Earth and Neptune are in line on the same side of the Sun. The Earth is 1.5 × 10¹¹ m from the Sun and Neptune is 4.5 × 10¹² m from the Sun. The speed of light is 3.0 × 10⁸ m/s.\n\nCalculate how long after passing the Earth the light reaches Neptune. Give your answer in hours.",
+  "marks": 4,
+  "model_answer": "Distance from the Earth to Neptune = 4.5 × 10¹² − 0.15 × 10¹² = 4.35 × 10¹² m. Time = distance ÷ speed = (4.35 × 10¹²) ÷ (3.0 × 10⁸) = 14 500 s. In hours this is 14 500 ÷ 3600 = 4.0 hours.",
+  "mark_scheme": "distance 4.35 × 10¹² m (1); time = distance ÷ speed (1); 14 500 s (1); 4.0 hours (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.1.2.5",
+  "difficulty": "Standard",
+  "prompt": "The mass of the Sun is 2.0 × 10³⁰ kg. All the other objects in the Solar System together have a mass of about 2.7 × 10²⁷ kg. What percentage of the mass of the Solar System is in the Sun?",
+  "options": [
+   "27.0%",
+   "73.0%",
+   "86.5%",
+   "99.9%"
+  ],
+  "answer": "D",
+  "explanation": "The total mass is 2.0027 × 10³⁰ kg, so the Sun has 2.0 ÷ 2.0027 = 99.9% of it. The mistake to avoid is comparing 2.0 with 2.7 without noticing that the powers of ten differ by a factor of 1000."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.1.2.5",
+  "difficulty": "Standard",
+  "prompt": "Why do the planets orbit the Sun and not the largest planet, Jupiter?",
+  "options": [
+   "The Sun has a far higher temperature",
+   "The Sun gives out light to the planets",
+   "The Sun has a stronger magnetic field",
+   "The Sun has a far greater mass"
+  ],
+  "answer": "D",
+  "explanation": "The Sun contains most of the mass of the Solar System, so its gravitational attraction on the planets is much larger than that of any planet. Temperature and light have no effect on gravitational attraction."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-6.1.2.5",
+  "difficulty": "Standard",
+  "prompt": "The mass of the Sun is 2.0 × 10³⁰ kg and the mass of Jupiter is 1.9 × 10²⁷ kg.\n\nCalculate how many times greater the mass of the Sun is, and use your answer to explain why Saturn orbits the Sun even though it sometimes passes much closer to Jupiter.",
+  "marks": 4,
+  "model_answer": "(2.0 × 10³⁰) ÷ (1.9 × 10²⁷) = 1050, so the Sun has about 1050 times the mass of Jupiter. The Sun contains most of the mass of the Solar System. Its gravitational attraction on Saturn is therefore much greater than Jupiter's, even when Jupiter is closer, so Saturn stays in orbit round the Sun.",
+  "mark_scheme": "divides the masses (1); about 1050 times (1); the Sun has most of the mass of the Solar System (1); so its gravitational attraction on Saturn is much greater than Jupiter's (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.1.2.6",
+  "difficulty": "Intro",
+  "prompt": "Which force keeps the asteroid Vesta in its orbit around the Sun?",
+  "options": [
+   "The pressure of light from the Sun",
+   "The gravitational attraction of Mars",
+   "The magnetic attraction of the Sun",
+   "The gravitational attraction of the Sun"
+  ],
+  "answer": "D",
+  "explanation": "Every object that orbits the Sun is kept in its orbit by the Sun's gravitational attraction. Mars also attracts Vesta, but far too weakly to hold it in orbit."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.1.2.6",
+  "difficulty": "Standard",
+  "prompt": "Imagine that the Sun's gravitational attraction on the Earth suddenly stopped. How would the Earth move immediately afterwards?",
+  "options": [
+   "In the same orbit, but more and more slowly",
+   "In a straight line directly away from the Sun",
+   "In a straight line directly towards the Sun",
+   "In a straight line along its direction of motion"
+  ],
+  "answer": "D",
+  "explanation": "The Sun's attraction continually changes the Earth's direction of motion. Without it there would be no resultant force from the Sun, so the Earth would carry on in the direction it was already moving. Nothing pushes it outwards."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-6.1.2.6",
+  "difficulty": "Standard",
+  "prompt": "A learner says: \"The Earth needs a force along its direction of motion to keep it going round the Sun, and this cannot be gravity because there is no air in space.\"\n\nExplain what is wrong with the learner's ideas. Name the force that keeps the Earth in orbit and state its direction.",
+  "marks": 3,
+  "model_answer": "The force that keeps the Earth in orbit is the gravitational attraction of the Sun. It acts towards the Sun and not along the direction of motion. Gravitational attraction acts through empty space and does not need air.",
+  "mark_scheme": "force is the gravitational attraction of the Sun (1); it acts towards the Sun, not along the direction of motion (1); gravity acts through a vacuum, so air is not needed (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.1.2.9",
+  "difficulty": "Standard",
+  "prompt": "The average orbital speeds of three planets are: Earth 30 km/s, Jupiter 13 km/s and Uranus 6.8 km/s. Which value is the average orbital speed of Saturn?",
+  "options": [
+   "5.4 km/s",
+   "9.7 km/s",
+   "18 km/s",
+   "35 km/s"
+  ],
+  "answer": "B",
+  "explanation": "Orbital speed decreases with distance from the Sun. Saturn is between Jupiter and Uranus, so its speed must be between 13 km/s and 6.8 km/s. A planet with a speed of 35 km/s would be closer to the Sun than the Earth."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.1.2.9",
+  "difficulty": "Standard",
+  "prompt": "How do the Sun's gravitational field and the orbital speed at Neptune compare with those at Mercury?",
+  "options": [
+   "Stronger field and lower speed",
+   "Stronger field and higher speed",
+   "Weaker field and higher speed",
+   "Weaker field and lower speed"
+  ],
+  "answer": "D",
+  "explanation": "Neptune is much further from the Sun, so the Sun's field is weaker there and the orbital speed is lower. Neptune's orbit is much longer, but this does not mean that it moves faster."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-6.1.2.9",
+  "difficulty": "ExamLevel",
+  "prompt": "The dwarf planet Ceres moves round the Sun in an orbit of average radius 4.14 × 10¹¹ m, with a period of 1.45 × 10⁸ s. The average orbital speed of Mars is 2.4 × 10⁴ m/s, and Mars is closer to the Sun than Ceres.\n\nCalculate the average orbital speed of Ceres, and explain whether your answer agrees with the pattern in the Solar System.",
+  "marks": 4,
+  "model_answer": "$v = \\frac{2\\pi r}{T} = \\frac{2\\pi \\times 4.14 \\times 10^{11}}{1.45 \\times 10^{8}} = 1.8 \\times 10^{4}$ m/s\n\nThis is less than the speed of Mars. It agrees with the pattern, because orbital speed decreases as the distance from the Sun increases. The Sun's gravitational field is weaker at the greater distance of Ceres.",
+  "mark_scheme": "uses $v = \\frac{2\\pi r}{T}$ with correct values (1); 1.8 × 10⁴ m/s (1); slower than Mars, so it agrees that speed decreases with distance (1); the Sun's gravitational field is weaker at a greater distance (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.1.2.10",
+  "difficulty": "Standard",
+  "prompt": "A comet moves from the point in its orbit furthest from the Sun to the point nearest to the Sun. What happens to its energy stores?",
+  "options": [
+   "Gravitational potential decreases, kinetic decreases",
+   "Gravitational potential decreases, kinetic increases",
+   "Gravitational potential increases, kinetic decreases",
+   "Gravitational potential increases, kinetic increases"
+  ],
+  "answer": "B",
+  "explanation": "As the comet falls towards the Sun, energy is transferred from its gravitational potential store to its kinetic store, so it speeds up. The total energy is conserved, so the two stores cannot both increase or both decrease."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.1.2.10",
+  "difficulty": "ExamLevel",
+  "prompt": "At point P in its elliptical orbit, each kilogram of a comet has 40 MJ of kinetic energy. As the comet moves inwards from P to Q, each kilogram loses 310 MJ of gravitational potential energy. What is the kinetic energy of each kilogram at Q?",
+  "options": [
+   "40 MJ",
+   "270 MJ",
+   "310 MJ",
+   "350 MJ"
+  ],
+  "answer": "D",
+  "explanation": "Energy is conserved, so the 310 MJ lost from the gravitational potential store is gained by the kinetic store: 40 + 310 = 350 MJ. An answer of 310 MJ leaves out the kinetic energy the comet already had."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-6.1.2.10",
+  "difficulty": "ExamLevel",
+  "prompt": "The asteroid Icarus follows an elliptical orbit. Its distance from the Sun varies between 28 million km and 295 million km.\n\nState the distance from the Sun at which Icarus travels fastest. Use the conservation of energy to explain why its speed then falls as it moves outwards.",
+  "marks": 4,
+  "model_answer": "Icarus travels fastest when it is nearest to the Sun, at 28 million km. As it moves outwards, its gravitational potential energy increases. The total energy is conserved, so its kinetic energy must decrease by the same amount. With less kinetic energy, it moves more slowly.",
+  "mark_scheme": "fastest at 28 million km (1); gravitational potential energy increases as it moves away from the Sun (1); total energy is conserved, or stays constant (1); so kinetic energy decreases and the speed falls (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.1.1",
+  "difficulty": "Intro",
+  "prompt": "Which two elements make up most of the Sun?",
+  "options": [
+   "Hydrogen and helium",
+   "Iron and hydrogen",
+   "Helium and carbon",
+   "Hydrogen and oxygen"
+  ],
+  "answer": "A",
+  "explanation": "The Sun is mostly hydrogen with a large amount of helium. Heavier elements such as oxygen, carbon and iron are present only in small proportions."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.1.1",
+  "difficulty": "Standard",
+  "prompt": "A satellite measures the energy radiated by the Sun in every region of the electromagnetic spectrum. In which regions is most of the energy found?",
+  "options": [
+   "Infrared, visible light and ultraviolet",
+   "Radio waves, microwaves and infrared",
+   "Ultraviolet, X-rays and gamma rays",
+   "Visible light, X-rays and gamma rays"
+  ],
+  "answer": "A",
+  "explanation": "Most of the Sun's energy is radiated as infrared, visible light and ultraviolet. It does emit some radiation in other regions, such as radio waves and X-rays, but these carry only a small part of the energy."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-6.2.1.1",
+  "difficulty": "Standard",
+  "prompt": "A poster in a planetarium says: \"The Sun is one of the largest stars. It is a ball of burning oxygen, and it radiates its energy as visible light only.\"\n\nRewrite the poster so that the science is correct.",
+  "marks": 4,
+  "model_answer": "The Sun is a star of medium size. It consists mostly of hydrogen and helium. It radiates most of its energy as infrared, visible light and ultraviolet.",
+  "mark_scheme": "medium-sized star (1); consists mostly of hydrogen (1); and helium (1); also radiates in the infrared and the ultraviolet (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.1.2",
+  "difficulty": "Standard",
+  "prompt": "What is the source of the energy radiated by a stable star?",
+  "options": [
+   "Hydrogen nuclei joining to form helium",
+   "Hydrogen burning in oxygen to form water",
+   "Helium nuclei splitting to form hydrogen",
+   "Uranium nuclei splitting into smaller nuclei"
+  ],
+  "answer": "A",
+  "explanation": "A stable star is powered by the nuclear fusion of hydrogen into helium. This is not burning, which is a chemical reaction with oxygen. The splitting of uranium is fission, which is used in nuclear power stations."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "In the core of the Sun, about 620 million tonnes of hydrogen react every second to form about 616 million tonnes of helium. What accounts for the difference of 4 million tonnes?",
+  "options": [
+   "It is released as energy",
+   "It remains as hydrogen",
+   "It becomes heavier elements",
+   "It is used up as fuel for burning"
+  ],
+  "answer": "A",
+  "explanation": "When hydrogen nuclei fuse into helium, the mass of the products is slightly less than the mass at the start. The missing mass is released as energy, which is what makes the Sun shine. No burning takes place."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-6.2.1.2",
+  "difficulty": "Standard",
+  "prompt": "In the nineteenth century some people suggested that the Sun shines because it is made of burning coal. Calculations showed that it would burn out in a few thousand years.\n\nDescribe the process that is now known to power a stable star such as the Sun, and state how it differs from burning.",
+  "marks": 4,
+  "model_answer": "Stable stars are powered by nuclear fusion. Hydrogen nuclei join together to form helium, and this releases a very large amount of energy. Burning is a chemical reaction, in which the nuclei do not change, but fusion is a nuclear reaction, in which new nuclei are made.",
+  "mark_scheme": "nuclear fusion (1); hydrogen nuclei join to form helium (1); energy is released (1); fusion is a nuclear reaction, but burning is a chemical reaction (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.2.1",
+  "difficulty": "Intro",
+  "prompt": "What is a light-year?",
+  "options": [
+   "The time light takes to travel from the Sun to the Earth",
+   "The time light takes to cross our galaxy",
+   "The speed at which light travels through space",
+   "The distance light travels through space in one year"
+  ],
+  "answer": "D",
+  "explanation": "A light-year is a distance, even though its name contains the word year. It is the distance travelled by light in one year in the vacuum of space."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.2.1",
+  "difficulty": "Standard",
+  "prompt": "In which list are the objects in order of their distance from the Earth, nearest first?",
+  "options": [
+   "The Sun, a star in the Milky Way, a star in another galaxy",
+   "A star in the Milky Way, the Sun, a star in another galaxy",
+   "The Sun, a star in another galaxy, a star in the Milky Way",
+   "A star in another galaxy, the Sun, a star in the Milky Way"
+  ],
+  "answer": "A",
+  "explanation": "The Sun is much nearer to the Earth than any other star. The other stars of the Milky Way are much further away, and stars in other galaxies are further away still."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-6.2.2.1",
+  "difficulty": "Standard",
+  "prompt": "Betelgeuse is a star about 600 light-years from the Earth. It is in the same galaxy as the Sun. Betelgeuse gives out far more light than the Sun, but it looks like a small point in the night sky.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State the name of this galaxy and approximately how many stars a galaxy contains.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "State what is meant by a distance of 600 light-years.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why Betelgeuse looks so much fainter than the Sun.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The galaxy is the Milky Way. A galaxy contains many billions of stars.\n(b) It is the distance that light travels through space in 600 years.\n(c) Betelgeuse is very much further away from the Earth than the Sun is.",
+  "mark_scheme": "(a) Milky Way (1); many billions of stars (1).\n(b) distance travelled by light in 600 years (1).\n(c) much further from the Earth than the Sun is (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.2.2",
+  "difficulty": "Standard",
+  "prompt": "The star Vega is 25 light-years from the Earth. What is this distance in metres?",
+  "options": [
+   "3.8 × 10¹⁴ m",
+   "2.4 × 10¹⁶ m",
+   "2.4 × 10¹⁷ m",
+   "2.4 × 10¹⁸ m"
+  ],
+  "answer": "C",
+  "explanation": "One light-year is 9.5 × 10¹⁵ m, so the distance is 25 × 9.5 × 10¹⁵ = 2.4 × 10¹⁷ m. Dividing by 25 gives 3.8 × 10¹⁴ m, which is less than a single light-year."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.2.2",
+  "difficulty": "Standard",
+  "prompt": "A cluster of stars is 1.9 × 10¹⁸ m from the Earth. What is this distance in light-years?",
+  "options": [
+   "0.0050",
+   "20",
+   "200",
+   "2000"
+  ],
+  "answer": "C",
+  "explanation": "One light-year is 9.5 × 10¹⁵ m, so the distance is (1.9 × 10¹⁸) ÷ (9.5 × 10¹⁵) = 200 light-years. Dividing the wrong way round gives 0.0050."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-6.2.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "The nearest star beyond the Sun is 4.2 light-years away. The space probe Voyager 1 travels at 1.7 × 10⁴ m/s.\n\nUse one light-year = 9.5 × 10¹⁵ m and one year = 3.15 × 10⁷ s to calculate how many years a probe with this steady speed would take to cover this distance.",
+  "marks": 4,
+  "model_answer": "Distance = 4.2 × 9.5 × 10¹⁵ = 4.0 × 10¹⁶ m. Time = distance ÷ speed = (4.0 × 10¹⁶) ÷ (1.7 × 10⁴) = 2.35 × 10¹² s. In years this is (2.35 × 10¹²) ÷ (3.15 × 10⁷) = 75 000 years.",
+  "mark_scheme": "distance = 4.0 × 10¹⁶ m (1); time = distance ÷ speed (1); 2.3 × 10¹² s to 2.4 × 10¹² s (1); about 75 000 years, accept 74 000 to 76 000 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.2.3",
+  "difficulty": "Standard",
+  "prompt": "A star has about the same mass as the Sun. Which stages does it pass through after most of the hydrogen in its centre has been used?",
+  "options": [
+   "Red giant, planetary nebula, white dwarf",
+   "Red supergiant, supernova, neutron star",
+   "Red giant, supernova, white dwarf",
+   "Red supergiant, planetary nebula, black hole"
+  ],
+  "answer": "A",
+  "explanation": "A less massive star expands into a red giant and then forms a planetary nebula with a white dwarf at its centre. Only the most massive stars become red supergiants and explode as supernovas."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "What must be true at the moment when a protostar becomes a stable star?",
+  "options": [
+   "The outward force due to its high temperature is less than the inward force of gravity",
+   "The hydrogen in its centre has all been converted to helium",
+   "The outward force due to its high temperature equals the inward force of gravity",
+   "The gravitational attraction between its particles has fallen to zero"
+  ],
+  "answer": "C",
+  "explanation": "A protostar collapses and heats up because of its own gravitational attraction. It becomes stable when the outward force due to the high temperature balances the inward force of gravity. If the outward force were smaller, the collapse would continue."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-6.2.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "The star Rigel has about 20 times the mass of the Sun.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain what will bring the stable stage of Rigel's life to an end, and name the type of star it will become next.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Describe what will happen after that stage. Include what will be left at the centre.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Some planets contain a lot of iron. Explain how the remains of stars like Rigel can lead to planets of this kind.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Most of the hydrogen in the centre will have been converted to helium, so the star will run short of fuel. It will expand to become a red supergiant.\n(b) The red supergiant will explode as a supernova. This will form a nebula containing hydrogen and new heavier elements. A neutron star or a black hole will be left at the centre.\n(c) The nebula from the supernova contains heavier elements such as iron. New stars with orbiting planets may form from this nebula, so the planets can contain iron.",
+  "mark_scheme": "(a) most of the hydrogen in the centre has been converted to helium (1); red supergiant (1).\n(b) explodes as a supernova (1); forms a nebula containing hydrogen and heavier elements (1); leaves a neutron star or a black hole (1).\n(c) nebula from the supernova contains heavier elements such as iron (1); new stars with orbiting planets may form from the nebula (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.3.1",
+  "difficulty": "Intro",
+  "prompt": "Which list is in order of size, smallest first?",
+  "options": [
+   "Milky Way, Solar System, Universe",
+   "Universe, Milky Way, Solar System",
+   "Solar System, Milky Way, Universe",
+   "Solar System, Universe, Milky Way"
+  ],
+  "answer": "C",
+  "explanation": "The Solar System is a tiny part of the Milky Way, and the Milky Way is just one of many billions of galaxies in the Universe."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.3.1",
+  "difficulty": "Standard",
+  "prompt": "Light from a star at one edge of the Milky Way travels right across the galaxy to the opposite edge. About how long does this take?",
+  "options": [
+   "100 years",
+   "1000 years",
+   "100 000 years",
+   "1 000 000 years"
+  ],
+  "answer": "C",
+  "explanation": "The diameter of the Milky Way is approximately 100 000 light-years. Light travels one light-year each year, so it takes about 100 000 years to cross."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-6.2.3.1",
+  "difficulty": "Standard",
+  "prompt": "In a scale model, the Milky Way is a plate of diameter 12 cm. The Andromeda galaxy is 2.5 million light-years from the Milky Way.\n\nCalculate how far from the plate a model of Andromeda should be placed, in metres, and state roughly how many more galaxies would be needed for a model of the whole Universe.",
+  "marks": 4,
+  "model_answer": "The diameter of the Milky Way is about 100 000 light-years. Number of diameters = 2 500 000 ÷ 100 000 = 25. Distance in the model = 25 × 12 cm = 300 cm = 3.0 m. A model of the whole Universe would need many billions more galaxies.",
+  "mark_scheme": "uses 100 000 light-years for the diameter of the Milky Way (1); 25 diameters (1); 3.0 m (1); many billions of galaxies (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.3.2",
+  "difficulty": "Standard",
+  "prompt": "Hydrogen emits red light of wavelength 656 nm in a laboratory. The same light is observed in the spectra of four stars, with the wavelengths below. Which wavelength comes from a star that is moving away from the Earth?",
+  "options": [
+   "649 nm",
+   "653 nm",
+   "656 nm",
+   "661 nm"
+  ],
+  "answer": "D",
+  "explanation": "The observed wavelength is increased when the source is receding, so it must be greater than 656 nm. A shorter observed wavelength means that the star is moving towards the Earth."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.3.2",
+  "difficulty": "Intro",
+  "prompt": "A galaxy is moving away from the Earth, and its light is redshifted. What does redshifted mean?",
+  "options": [
+   "The observed frequency is increased",
+   "The observed wavelength is decreased",
+   "The observed wavelength is increased",
+   "The observed speed is increased"
+  ],
+  "answer": "C",
+  "explanation": "Redshift is an increase in the observed wavelength of radiation from a receding source. A longer wavelength means a lower frequency, and the speed of light in a vacuum does not change."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-6.2.3.2",
+  "difficulty": "Standard",
+  "prompt": "Hydrogen in a certain galaxy emits radio waves of wavelength 21.1 cm. A radio telescope on the Earth receives them with a wavelength of 22.4 cm. A learner says: \"This cannot be called redshift, because radio waves have no colour.\"\n\nExplain whether the learner is right, and state what the measurements show about the motion of the galaxy.",
+  "marks": 3,
+  "model_answer": "The learner is wrong. Redshift is an increase in the observed wavelength of any electromagnetic radiation from a receding source, and not only of visible light. The wavelength has increased from 21.1 cm to 22.4 cm, so the galaxy is moving away from the Earth.",
+  "mark_scheme": "redshift applies to all electromagnetic radiation, so the learner is wrong (1); observed wavelength is greater than the emitted wavelength (1); galaxy is moving away from the Earth (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.3.3",
+  "difficulty": "Standard",
+  "prompt": "Sodium in a lamp on the Earth emits yellow light of wavelength 589 nm. Light from sodium in a very distant galaxy is examined. What is its observed wavelength?",
+  "options": [
+   "Less than 589 nm",
+   "Exactly 589 nm",
+   "Either side of 589 nm at random",
+   "Greater than 589 nm"
+  ],
+  "answer": "D",
+  "explanation": "Light from distant galaxies appears redshifted in comparison with light emitted on the Earth, so the observed wavelength is longer. It would be exactly 589 nm only if there were no redshift."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Hydrogen on the Earth emits visible light at 434 nm, 486 nm and 656 nm. In the spectrum of a distant galaxy, the 486 nm line is observed at 535 nm. What is observed for the other two lines?",
+  "options": [
+   "Both have longer wavelengths than on the Earth",
+   "Both have the same wavelengths as on the Earth",
+   "Only the 656 nm line has a longer wavelength",
+   "Only the 434 nm line has a longer wavelength"
+  ],
+  "answer": "A",
+  "explanation": "The whole galaxy is receding, so all the light from it is redshifted and every line moves to a longer wavelength. Redshift does not affect only red light or only blue light."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-6.2.3.3",
+  "difficulty": "Standard",
+  "prompt": "Calcium on the Earth produces two lines in a spectrum, at 393 nm and 397 nm. In the spectrum of light from a distant galaxy the same pair of lines appears at 413 nm and 417 nm.\n\nCompare the light from the galaxy with the light emitted on the Earth. Include a calculation, and name the effect.",
+  "marks": 3,
+  "model_answer": "The wavelengths from the galaxy are longer than those on the Earth. Each line has increased by 20 nm, since 413 − 393 = 20 and 417 − 397 = 20. This effect is called redshift.",
+  "mark_scheme": "wavelengths from the galaxy are longer (1); both increased by 20 nm (1); redshift (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.3.4",
+  "difficulty": "Standard",
+  "prompt": "Astronomers observe distant galaxies in every direction and find that their light is redshifted. What is this evidence for?",
+  "options": [
+   "The Universe is contracting",
+   "The Universe is expanding",
+   "The galaxies orbit the Milky Way",
+   "The galaxies are cooling down"
+  ],
+  "answer": "B",
+  "explanation": "Redshifted light shows that the distant galaxies are moving away from us in all directions, so the Universe is expanding. Redshift is caused by this motion and not by a change in temperature."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Suppose the light from almost all distant galaxies were observed to have shorter wavelengths than light from the same elements on the Earth. What would this suggest about the Universe?",
+  "options": [
+   "It is neither expanding nor contracting",
+   "It is expanding",
+   "It is contracting",
+   "It began with a Big Bang"
+  ],
+  "answer": "C",
+  "explanation": "Shorter observed wavelengths would mean that the galaxies were moving towards us, so the Universe would be contracting. Real observations show longer wavelengths, or redshift, and this is the evidence for expansion and for the Big Bang Theory."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-6.2.3.4",
+  "difficulty": "Standard",
+  "prompt": "Explain how observations of the light from distant galaxies support the Big Bang Theory.",
+  "marks": 4,
+  "model_answer": "The light from distant galaxies is redshifted. This shows that the galaxies are moving away from us. The Universe is therefore expanding. If it has always been expanding, everything must have been much closer together in the past, which fits the idea that the Universe began at a single point in a Big Bang.",
+  "mark_scheme": "light from distant galaxies is redshifted (1); so the galaxies are moving away (1); so the Universe is expanding (1); so matter was once much closer together, or at a single point (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.3.5",
+  "difficulty": "Standard",
+  "prompt": "A sensitive receiver in the Atacama Desert picks up faint microwaves that come equally from all parts of the sky, by day and by night. What is it detecting?",
+  "options": [
+   "Microwaves from the centre of the Milky Way",
+   "Microwaves from the surface of the Sun",
+   "Cosmic microwave background radiation",
+   "Cosmic rays entering the atmosphere"
+  ],
+  "answer": "C",
+  "explanation": "Cosmic microwave background radiation is observed in every direction and at all times. Microwaves from the Sun or from the centre of the galaxy would come from one part of the sky. Cosmic rays are not microwaves."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.3.5",
+  "difficulty": "Standard",
+  "prompt": "A telescope in Canada measures the frequency of the cosmic microwave background radiation (CMBR). A telescope in Australia points in the opposite direction into space. What does it detect?",
+  "options": [
+   "CMBR of a much lower frequency",
+   "CMBR of a much higher frequency",
+   "No CMBR, only starlight",
+   "CMBR of the same frequency"
+  ],
+  "answer": "D",
+  "explanation": "CMBR has a specific frequency and is observed at all points in space around us, so the direction of the telescope makes no difference."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-6.2.3.5",
+  "difficulty": "Standard",
+  "prompt": "A space agency plans to send a probe far away from the Earth. A trainee says: \"The probe will not detect the cosmic microwave background radiation, because that comes from equipment on the Earth.\"\n\nExplain why the trainee is wrong, and describe the radiation the probe will detect.",
+  "marks": 3,
+  "model_answer": "Cosmic microwave background radiation is observed at all points in space around us, so it does not come from the Earth and the probe will detect it wherever it goes. It is electromagnetic radiation in the microwave region, and it has a specific frequency.",
+  "mark_scheme": "it is observed at all points in space, so the probe will detect it (1); it is microwave radiation (1); of a specific frequency (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.3.6",
+  "difficulty": "Standard",
+  "prompt": "The cosmic microwave background radiation had a much shorter wavelength when it was produced. Why is it now in the microwave region?",
+  "options": [
+   "The radiation was absorbed and emitted again by stars",
+   "The expansion of the Universe stretched its wavelength",
+   "The radiation slowed down as it crossed the Universe",
+   "The expansion of the Universe increased its frequency"
+  ],
+  "answer": "B",
+  "explanation": "As the Universe expanded, the wavelength of the radiation was expanded with it, into the microwave region. A longer wavelength means a lower frequency, not a higher one, and the speed of the radiation in a vacuum has not changed."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.3.6",
+  "difficulty": "ExamLevel",
+  "prompt": "The Universe is expected to go on expanding. How will the cosmic microwave background radiation in the distant future compare with the radiation today?",
+  "options": [
+   "Longer wavelength and higher frequency",
+   "Longer wavelength and lower frequency",
+   "Shorter wavelength and lower frequency",
+   "Shorter wavelength and higher frequency"
+  ],
+  "answer": "B",
+  "explanation": "Further expansion will stretch the wavelength more. The speed of the radiation is constant, so a longer wavelength goes with a lower frequency."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-6.2.3.6",
+  "difficulty": "ExamLevel",
+  "prompt": "When the cosmic microwave background radiation was produced, a typical wavelength was about 1.0 × 10⁻⁶ m. Today a typical wavelength is about 1.1 × 10⁻³ m.\n\nState when this radiation was produced, calculate the factor by which its wavelength has changed, and explain the change.",
+  "marks": 4,
+  "model_answer": "The radiation was produced shortly after the Universe was formed. The wavelength has increased by a factor of (1.1 × 10⁻³) ÷ (1.0 × 10⁻⁶) = 1100. Since then the Universe has expanded, and the wavelength of the radiation has been expanded with it, so that it is now in the microwave region.",
+  "mark_scheme": "produced shortly after the Universe was formed (1); factor of 1100 (1); the Universe has expanded (1); this expanded the wavelength into the microwave region (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.3.7",
+  "difficulty": "Standard",
+  "prompt": "What must be measured in the light from a galaxy to find the speed at which the galaxy is moving away from the Earth?",
+  "options": [
+   "The change in its brightness",
+   "The change in its speed",
+   "The time it took to arrive",
+   "The change in its wavelength"
+  ],
+  "answer": "D",
+  "explanation": "A receding galaxy has redshifted light, and the size of the change in wavelength gives its speed. Brightness is used for finding distance, and the speed of light in a vacuum does not change."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.3.7",
+  "difficulty": "Standard",
+  "prompt": "A line in the spectrum of an element has a wavelength of 500 nm on the Earth. It is observed at 507 nm in galaxy P, 521 nm in galaxy Q, 514 nm in galaxy R and 503 nm in galaxy S. What does this show about the speeds at which the galaxies are moving away?",
+  "options": [
+   "Q is the fastest and S is the slowest",
+   "R is the fastest and P is the slowest",
+   "S is the fastest and Q is the slowest",
+   "All four have the same speed"
+  ],
+  "answer": "A",
+  "explanation": "The larger the change in wavelength, the faster the galaxy is receding. The changes are 7, 21, 14 and 3 nm for P, Q, R and S, so Q is the fastest and S is the slowest."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-6.2.3.7",
+  "difficulty": "ExamLevel",
+  "prompt": "On the Earth, a line in the spectrum of hydrogen has a wavelength of 410 nm. In the light from galaxy A it is at 414 nm, and in the light from galaxy B it is at 422 nm.\n\nExplain how astronomers use measurements like these to find the speeds of galaxies, and compare the motion of A and B.",
+  "marks": 4,
+  "model_answer": "Astronomers measure the wavelength of a known line in the light from the galaxy and find how much it has changed from its value on the Earth. The change due to redshift is used to find the speed. The change is 4 nm for A and 12 nm for B. Both galaxies are moving away from the Earth, and B is moving faster because its change in wavelength is greater.",
+  "mark_scheme": "finds the change in wavelength from the value on the Earth (1); changes are 4 nm and 12 nm (1); both galaxies are moving away (1); B is faster because its change in wavelength is greater (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.3.8",
+  "difficulty": "Standard",
+  "prompt": "Two supernovas of the same type give out the same amount of light. The one in galaxy X looks much fainter from the Earth than the one in galaxy Y. What does this show?",
+  "options": [
+   "Galaxy X contains fewer stars than galaxy Y",
+   "Galaxy X is further away than galaxy Y",
+   "Galaxy X is older than galaxy Y",
+   "Galaxy X is closer than galaxy Y"
+  ],
+  "answer": "B",
+  "explanation": "Light spreads out as it travels, so when two supernovas give out the same light, the fainter one must be further away. The number of stars and the age of the galaxy cannot be found from this comparison."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.3.8",
+  "difficulty": "Intro",
+  "prompt": "Astronomers measure the brightness of a supernova in a far galaxy. Which property of the galaxy can they determine from this?",
+  "options": [
+   "Its total number of stars",
+   "Its speed away from the Earth",
+   "Its distance from the Earth",
+   "Its diameter"
+  ],
+  "answer": "C",
+  "explanation": "The brightness of the supernova seen from the Earth depends on how far away it is, so it gives the distance. The speed is found from the redshift of the light."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-6.2.3.8",
+  "difficulty": "ExamLevel",
+  "prompt": "A supernova appears in a far galaxy. Supernovas of this type are all known to give out about the same amount of light. An astronomer wants to know both the distance to the galaxy and the speed at which it is moving away.\n\nExplain how the supernova can be used to find the distance, and state what other measurement is needed to find the speed.",
+  "marks": 4,
+  "model_answer": "The astronomer measures how bright the supernova appears from the Earth. The amount of light it gives out is already known, so the two can be compared. The fainter it appears, the further away the galaxy must be, so the distance can be calculated. To find the speed, the astronomer must measure the change in wavelength of the galaxy's light due to redshift.",
+  "mark_scheme": "measure the brightness as seen from the Earth (1); compare with the known amount of light given out (1); fainter means further away, so distance can be found (1); speed needs the change in wavelength, or redshift, of the light (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.3.9",
+  "difficulty": "Standard",
+  "prompt": "A galaxy is 2.0 × 10²⁴ m from the Earth. The Hubble constant is 2.2 × 10⁻¹⁸ per second. At what speed is the galaxy moving away?",
+  "options": [
+   "1.1 × 10⁻⁴² m/s",
+   "4.4 × 10⁵ m/s",
+   "4.4 × 10⁶ m/s",
+   "9.1 × 10⁴¹ m/s"
+  ],
+  "answer": "C",
+  "explanation": "$H_0 = \\frac{v}{d}$, so $v = H_0 d$ = 2.2 × 10⁻¹⁸ × 2.0 × 10²⁴ = 4.4 × 10⁶ m/s. Dividing the two quantities gives impossible values. A galaxy cannot have a speed far greater than the speed of light."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.3.9",
+  "difficulty": "ExamLevel",
+  "prompt": "Galaxy P is moving away from the Earth at 1500 km/s. Galaxy Q is three times as far away as P. At what speed is Q expected to be moving away?",
+  "options": [
+   "500 km/s",
+   "1500 km/s",
+   "4500 km/s",
+   "13 500 km/s"
+  ],
+  "answer": "C",
+  "explanation": "The Hubble constant is the ratio of speed to distance, so speed is proportional to distance. Three times the distance means three times the speed, 4500 km/s. Multiplying by 9 would treat the speed as proportional to the square of the distance."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-6.2.3.9",
+  "difficulty": "ExamLevel",
+  "prompt": "A galaxy at a distance of 3.0 × 10²⁴ m is moving away from the Earth at 6.9 × 10⁶ m/s.\n\nDefine the Hubble constant and use these data to calculate its value. Use your value to find the distance of another galaxy, which is moving away at 1.2 × 10⁷ m/s.",
+  "marks": 5,
+  "model_answer": "The Hubble constant is the ratio of the speed at which a galaxy is moving away from the Earth to its distance from the Earth.\n\n$H_0 = \\frac{v}{d} = \\frac{6.9 \\times 10^{6}}{3.0 \\times 10^{24}} = 2.3 \\times 10^{-18}$ per second\n\n$d = \\frac{v}{H_0} = \\frac{1.2 \\times 10^{7}}{2.3 \\times 10^{-18}} = 5.2 \\times 10^{24}$ m",
+  "mark_scheme": "ratio of the speed at which a galaxy is moving away to its distance from the Earth (1); substitutes in $H_0 = \\frac{v}{d}$ (1); 2.3 × 10⁻¹⁸ per second (1); rearranges to $d = \\frac{v}{H_0}$ (1); 5.2 × 10²⁴ m (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.3.10",
+  "difficulty": "Intro",
+  "prompt": "What is the current estimate of the Hubble constant, in units of \"per second\"?",
+  "options": [
+   "2.2 × 10⁻¹⁸",
+   "2.2 × 10⁻⁸",
+   "2.2 × 10⁸",
+   "2.2 × 10¹⁸"
+  ],
+  "answer": "A",
+  "explanation": "The current estimate is 2.2 × 10⁻¹⁸ per second. It is extremely small because the distances of galaxies in metres are so much larger than their speeds in m/s."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.3.10",
+  "difficulty": "ExamLevel",
+  "prompt": "Four students each work with data for a different galaxy that is moving away from the Earth. Only one of them has copied the data correctly.\n\nW: speed 6.6 × 10⁶ m/s, distance 3.0 × 10²⁴ m\nX: speed 6.6 × 10⁶ m/s, distance 3.0 × 10²² m\nY: speed 3.3 × 10⁶ m/s, distance 3.0 × 10²⁴ m\nZ: speed 8.8 × 10⁶ m/s, distance 2.0 × 10²⁴ m\n\nWhose data agree with the current estimate of the Hubble constant?",
+  "options": [
+   "Y",
+   "Z",
+   "W",
+   "X"
+  ],
+  "answer": "C",
+  "explanation": "Speed ÷ distance for W is 2.2 × 10⁻¹⁸ per second, which is the current estimate. X gives 2.2 × 10⁻¹⁶, which has the right digits but the wrong power of ten. Y gives half the accepted value and Z gives twice the accepted value."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-6.2.3.10",
+  "difficulty": "Standard",
+  "prompt": "The redshift of a galaxy shows that it is moving away from the Earth at 1.54 × 10⁷ m/s.\n\nState the current estimate of the Hubble constant, with its unit, and use it to calculate the distance to the galaxy.",
+  "marks": 4,
+  "model_answer": "The current estimate is $H_0$ = 2.2 × 10⁻¹⁸ per second.\n\n$d = \\frac{v}{H_0} = \\frac{1.54 \\times 10^{7}}{2.2 \\times 10^{-18}} = 7.0 \\times 10^{24}$ m",
+  "mark_scheme": "2.2 × 10⁻¹⁸ (1); per second (1); $d = \\frac{v}{H_0}$ used (1); 7.0 × 10²⁴ m (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.3.11",
+  "difficulty": "Standard",
+  "prompt": "For a distant galaxy, the distance $d$ divided by the speed of recession $v$ is 4.5 × 10¹⁷ s. What does this time represent?",
+  "options": [
+   "The time light takes to reach us from the galaxy",
+   "An estimate of the age of the Universe",
+   "An estimate of the age of the Earth",
+   "The time until the galaxy reaches the Earth"
+  ],
+  "answer": "B",
+  "explanation": "$\\frac{d}{v} = \\frac{1}{H_0}$ is the time the galaxy would have taken to reach its present distance at its present speed, starting from a single point. This is an estimate of the age of the Universe. The travel time of the light would be $d$ divided by the speed of light."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.2.3.11",
+  "difficulty": "ExamLevel",
+  "prompt": "A research team measures the Hubble constant as 2.5 × 10⁻¹⁸ per second. One year is 3.15 × 10⁷ s. What age of the Universe, in years, does this value give?",
+  "options": [
+   "1.3 × 10¹⁰",
+   "1.1 × 10¹⁴",
+   "6.7 × 10¹⁵",
+   "4.0 × 10¹⁷"
+  ],
+  "answer": "A",
+  "explanation": "The age is about $\\frac{1}{H_0}$ = 1 ÷ (2.5 × 10⁻¹⁸) = 4.0 × 10¹⁷ s. Dividing by 3.15 × 10⁷ s gives 1.3 × 10¹⁰ years, which is 13 billion years. The value 4.0 × 10¹⁷ is the age in seconds."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-6.2.3.11",
+  "difficulty": "ExamLevel",
+  "prompt": "A galaxy is 3.6 × 10²⁴ m from the Earth and is moving away at 8.0 × 10⁶ m/s. One year is 3.15 × 10⁷ s.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Use these data to estimate the age of the Universe in years.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "The calculation gives nearly the same answer for other distant galaxies. Explain why this is evidence that all the matter in the Universe was once at a single point.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "State one assumption about the speed of the galaxy that is made in this estimate.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Age = $\\frac{d}{v}$ = (3.6 × 10²⁴) ÷ (8.0 × 10⁶) = 4.5 × 10¹⁷ s. In years this is (4.5 × 10¹⁷) ÷ (3.15 × 10⁷) = 1.4 × 10¹⁰ years.\n(b) The time $\\frac{d}{v}$ is how long ago each galaxy would have been at zero distance from us. It is the same for all of them, so all the matter would have been together at one point at the same time.\n(c) The speed of the galaxy has stayed constant.",
+  "mark_scheme": "(a) uses age = $\\frac{d}{v}$ (1); 4.5 × 10¹⁷ s (1); 1.4 × 10¹⁰ years (1).\n(b) $\\frac{d}{v}$ is the time since each galaxy was at zero distance (1); the same time for all galaxies, so all the matter was together at one point then (1).\n(c) speed has been constant (1)."
+ }
+]

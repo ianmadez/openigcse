@@ -1,0 +1,1479 @@
+[
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-C1.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "There are 40 walkers in a group. $M$ is the set of walkers carrying a map and $C$ is the set of walkers carrying a compass.\n$n(M) = 23$, $n(C) = 18$ and 6 walkers carry neither item.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Work out $n(M \\cap C)$.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Describe in words the walkers in the set $M \\cap C'$, and find how many there are.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "One more walker joins the group, carrying a compass but no map. State which of $n(M)$, $n(C)$, $n(M \\cap C)$ and $n(M \\cup C)$ increase.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) $n(M \\cup C) = 40 - 6 = 34$, so $n(M \\cap C) = 23 + 18 - 34 = 7$.\n(b) They are the walkers who carry a map but do not carry a compass. There are $23 - 7 = 16$ of them.\n(c) $n(C)$ and $n(M \\cup C)$ increase.",
+  "mark_scheme": "(a) $n(M \\cup C) = 34$ or $23 + 18 - 34$ seen (1); 7 (1). (b) Map but no compass (1); 16, or 23 minus their answer to (a) (1). (c) $n(C)$ and $n(M \\cup C)$ only (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "MA-0580-C1.2.1",
+  "difficulty": "Standard",
+  "prompt": "The universal set is $\\mathscr{E} = \\{x : x \\text{ is an integer and } 1 \\leqslant x \\leqslant 15\\}$.\n$A = \\{x : 4 \\leqslant x \\leqslant 11\\}$\n$B = \\{x : x \\text{ is a multiple of } 3\\}$\nList the elements of $A' \\cap B$, and find $n(A \\cup B)$.",
+  "marks": 3,
+  "model_answer": "$A' = \\{1, 2, 3, 12, 13, 14, 15\\}$ and $B = \\{3, 6, 9, 12, 15\\}$, so $A' \\cap B = \\{3, 12, 15\\}$.\n$A$ has 8 elements and $B$ adds 3, 12 and 15, so $n(A \\cup B) = 8 + 3 = 11$.",
+  "mark_scheme": "$A'$ or $B$ listed correctly (1); $\\{3, 12, 15\\}$ (1); $n(A \\cup B) = 11$ (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "MA-0580-C1.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Without using a calculator, find the integer that is closest to $\\sqrt{150}$. Show how you decide.",
+  "marks": 3,
+  "model_answer": "$12^2 = 144$ and $13^2 = 169$, so $\\sqrt{150}$ is between 12 and 13. $12.5^2 = 156.25$, which is more than 150, so $\\sqrt{150}$ is less than 12.5. The closest integer is 12.",
+  "mark_scheme": "Uses $12^2 = 144$ and $13^2 = 169$ (1); valid comparison, such as $12.5^2 = 156.25 > 150$ (1); 12 (1)."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C1.3.1",
+  "difficulty": "Standard",
+  "prompt": "Work out $\\sqrt[4]{81} + \\sqrt[3]{125} \\times 2^5$.",
+  "marks": 3,
+  "model_answer": "$\\sqrt[4]{81} = 3$, $\\sqrt[3]{125} = 5$ and $2^5 = 32$.\n$3 + 5 \\times 32 = 3 + 160 = 163$.",
+  "mark_scheme": "Both roots correct, 3 and 5 (1); $2^5 = 32$ (1); 163 (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "MA-0580-C1.4.1",
+  "difficulty": "Intro",
+  "prompt": "A bakery cuts every flan into 8 equal slices. One morning it sells 29 slices, opening a new flan only when the last one is finished.\nWrite the number of flans sold as an improper fraction and as a mixed number. Then write, as a proper fraction, how much of the last opened flan is left.",
+  "marks": 3,
+  "model_answer": "Flans sold $= \\frac{29}{8} = 3\\frac{5}{8}$. The last opened flan has $1 - \\frac{5}{8} = \\frac{3}{8}$ left.",
+  "mark_scheme": "$\\frac{29}{8}$ (1); $3\\frac{5}{8}$ (1); $\\frac{3}{8}$ (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-C1.4.1",
+  "difficulty": "Standard",
+  "prompt": "A fraction is written as $\\frac{n}{9}$, where $n$ is a positive integer.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "How many values of $n$ make $\\frac{n}{9}$ a proper fraction?",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Find the two values of $n$ for which $\\frac{n}{9}$ lies between $1\\frac{2}{9}$ and $1\\frac{5}{9}$.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Write $\\frac{24}{9}$ as a mixed number in its simplest form.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The numerator must be less than 9, so $n$ can be 1 to 8. There are 8 values.\n(b) $1\\frac{2}{9} = \\frac{11}{9}$ and $1\\frac{5}{9} = \\frac{14}{9}$, so $n = 12$ or $n = 13$.\n(c) $\\frac{24}{9} = 2\\frac{6}{9} = 2\\frac{2}{3}$.",
+  "mark_scheme": "(a) 8 (1). (b) Changes to $\\frac{11}{9}$ and $\\frac{14}{9}$ (1); 12 and 13 (1). (c) $2\\frac{6}{9}$ or $\\frac{8}{3}$ (1); $2\\frac{2}{3}$ (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "MA-0580-C1.4.2",
+  "difficulty": "Standard",
+  "prompt": "Three learners write $1\\frac{7}{20}$ in another form. Anesu writes 1.7, Bongani writes 135% and Chipo writes $\\frac{27}{20}$.\nDecide whether each learner is correct. Show your reasoning.",
+  "marks": 3,
+  "model_answer": "$\\frac{7}{20} = \\frac{35}{100} = 0.35$, so $1\\frac{7}{20} = 1.35$. Anesu is wrong because 1.7 is $1\\frac{7}{10}$.\n$1.35 \\times 100 = 135$, so Bongani is correct.\n$1 \\times 20 + 7 = 27$, so $1\\frac{7}{20} = \\frac{27}{20}$ and Chipo is correct.",
+  "mark_scheme": "Anesu wrong, with 1.35 seen (1); Bongani correct, with $1.35 = 135\\%$ or equivalent (1); Chipo correct, with $20 + 7 = 27$ or equivalent (1)."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C1.4.2",
+  "difficulty": "Standard",
+  "prompt": "By mass, 0.42 of a soil sample is sand, $\\frac{9}{50}$ is silt and the rest is clay.\nWork out the part that is clay. Give your answer as a percentage and also as a fraction in its simplest form.",
+  "marks": 3,
+  "model_answer": "$\\frac{9}{50} = 0.18$.\nClay: $1 - 0.42 - 0.18 = 0.4 = 40\\%$.\n$40\\% = \\frac{40}{100} = \\frac{2}{5}$.",
+  "mark_scheme": "$\\frac{9}{50} = 0.18$ or 18% (1); 40% (1); $\\frac{2}{5}$ (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "MA-0580-C1.5.1",
+  "difficulty": "Standard",
+  "prompt": "The diameters of four drill bits are 6.2 mm, $\\frac{5}{8}$ cm, 0.0061 m and 0.605 cm.\nWrite the diameters in order, smallest first.",
+  "marks": 3,
+  "model_answer": "In millimetres: $\\frac{5}{8}$ cm = 6.25 mm, 0.0061 m = 6.1 mm and 0.605 cm = 6.05 mm.\nOrder: 0.605 cm, 0.0061 m, 6.2 mm, $\\frac{5}{8}$ cm.",
+  "mark_scheme": "At least two correct conversions to the same unit (1); all diameters in the same unit (1); correct order (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-C1.5.1",
+  "difficulty": "Standard",
+  "prompt": "Compare the numbers and quantities in each part.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write the correct symbol, $<$, $>$ or $=$, between $-3.4$ and $-3.04$, in that order.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Write the correct symbol, $<$, $>$ or $=$, between $\\frac{2}{7}$ and 28%, in that order.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "A number $x$ satisfies both $x \\leqslant 7$ and $x \\neq 7$. Write this as one inequality.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) $-3.4 < -3.04$\n(b) $\\frac{2}{7} = 0.2857...$ and 28% = 0.28, so $\\frac{2}{7} > 28\\%$.\n(c) $x < 7$",
+  "mark_scheme": "(a) $<$ (1). (b) $>$ (1). (c) $x < 7$ (1)."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C1.6.1",
+  "difficulty": "Standard",
+  "prompt": "At dawn the temperature on a mountain is $-3.5$ °C. It rises by 2.4 °C each hour for 5 hours, then falls by 9.1 °C.\nWork out the final temperature.",
+  "marks": 3,
+  "model_answer": "Rise: $5 \\times 2.4 = 12$ °C.\n$-3.5 + 12 = 8.5$ °C.\n$8.5 - 9.1 = -0.6$ °C.",
+  "mark_scheme": "$5 \\times 2.4 = 12$ (1); $-3.5 + 12 - 9.1$ or 8.5 seen (1); $-0.6$ °C (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-C1.6.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Do this question without a calculator.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Copy $12 - 4 \\times 3 + 1$ and insert one pair of brackets so that the value is $-4$.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Copy $12 - 4 \\times 3 + 1$ again and insert one pair of brackets so that the value is 25.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Work out $2\\frac{1}{4} \\div 1\\frac{1}{2} - \\frac{5}{6}$. Give your answer as a fraction in its simplest form.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) $12 - 4 \\times (3 + 1) = 12 - 16 = -4$\n(b) $(12 - 4) \\times 3 + 1 = 24 + 1 = 25$\n(c) $\\frac{9}{4} \\div \\frac{3}{2} = \\frac{9}{4} \\times \\frac{2}{3} = \\frac{3}{2}$.\n$\\frac{3}{2} - \\frac{5}{6} = \\frac{9}{6} - \\frac{5}{6} = \\frac{4}{6} = \\frac{2}{3}$.",
+  "mark_scheme": "(a) $12 - 4 \\times (3 + 1)$ (1). (b) $(12 - 4) \\times 3 + 1$ (1). (c) $\\frac{9}{4} \\times \\frac{2}{3}$ (1); $\\frac{3}{2}$ or equivalent (1); $\\frac{2}{3}$ (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "MA-0580-C1.7.1",
+  "difficulty": "Standard",
+  "prompt": "Write these numbers in order, smallest first. Show the value of each one.\n$5^0$\n$2^{-3}$\n$3^{-2}$\n$(-2)^3$",
+  "marks": 3,
+  "model_answer": "$5^0 = 1$, $2^{-3} = \\frac{1}{8}$, $3^{-2} = \\frac{1}{9}$ and $(-2)^3 = -8$.\nOrder: $(-2)^3$, $3^{-2}$, $2^{-3}$, $5^0$.",
+  "mark_scheme": "At least two values correct (1); all four values correct (1); correct order (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "MA-0580-C1.7.1",
+  "difficulty": "Standard",
+  "prompt": "Kudzai writes $4^{-2} = -16$.\nExplain Kudzai's mistake and write the correct value as a fraction. Then find the integer $n$ for which $2^n = \\frac{1}{32}$.",
+  "marks": 3,
+  "model_answer": "Kudzai has treated the negative index as if it made the answer negative. A negative index means the reciprocal, so $4^{-2} = \\frac{1}{4^2} = \\frac{1}{16}$.\n$32 = 2^5$, so $\\frac{1}{32} = 2^{-5}$ and $n = -5$.",
+  "mark_scheme": "Negative index means a reciprocal, not a negative number (1); $\\frac{1}{16}$ (1); $n = -5$ (1)."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C1.7.2",
+  "difficulty": "Standard",
+  "prompt": "Find the value of $n$ when $5^7 \\times 5^n \\div 5^3 = 5^{-2}$.",
+  "marks": 2,
+  "model_answer": "Adding and subtracting the indices gives $7 + n - 3 = -2$.\n$n + 4 = -2$, so $n = -6$.",
+  "mark_scheme": "$7 + n - 3 = -2$ (1); $n = -6$ (1)."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C1.7.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Write $\\frac{9^4 \\times 3^2}{3^{13}}$ as a single power of 3. Then write its value as a fraction.",
+  "marks": 4,
+  "model_answer": "$9^4 = (3^2)^4 = 3^8$.\nNumerator: $3^8 \\times 3^2 = 3^{10}$.\n$3^{10} \\div 3^{13} = 3^{-3} = \\frac{1}{27}$.",
+  "mark_scheme": "$9^4 = 3^8$ (1); numerator $3^{10}$ (1); $3^{-3}$ (1); $\\frac{1}{27}$ (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "MA-0580-C1.8.1",
+  "difficulty": "Standard",
+  "prompt": "One of these numbers is written in standard form and two are not.\n$0.72 \\times 10^5$\n$4.06 \\times 10^{-3}$\n$35 \\times 10^{-8}$\nState which one is in standard form, and write the other two correctly in standard form.",
+  "marks": 3,
+  "model_answer": "$4.06 \\times 10^{-3}$ is in standard form because 4.06 is at least 1 and less than 10.\n$0.72 \\times 10^5 = 7.2 \\times 10^4$.\n$35 \\times 10^{-8} = 3.5 \\times 10^{-7}$.",
+  "mark_scheme": "Identifies $4.06 \\times 10^{-3}$ (1); $7.2 \\times 10^4$ (1); $3.5 \\times 10^{-7}$ (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "MA-0580-C1.8.1",
+  "difficulty": "Standard",
+  "prompt": "The thicknesses of four plastic films, in metres, are\n$3.1 \\times 10^{-4}$\n$9.8 \\times 10^{-5}$\n$2.7 \\times 10^{-3}$\n$3.02 \\times 10^{-4}$\nWrite the thicknesses in order, thinnest first. Explain why the film with the largest number in front of the power of 10 is not the thickest.",
+  "marks": 3,
+  "model_answer": "$9.8 \\times 10^{-5}$, $3.02 \\times 10^{-4}$, $3.1 \\times 10^{-4}$, $2.7 \\times 10^{-3}$.\nThe power of 10 must be compared first. $10^{-5}$ is smaller than $10^{-4}$ and $10^{-3}$, so $9.8 \\times 10^{-5}$ is the smallest even though 9.8 is the largest first number.",
+  "mark_scheme": "$9.8 \\times 10^{-5}$ first and $2.7 \\times 10^{-3}$ last (1); fully correct order (1); explains that the power of 10 decides the size, and $10^{-5}$ is the smallest power here (1)."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C1.8.2",
+  "difficulty": "Standard",
+  "prompt": "A wire on a computer chip is 0.0000074 cm wide.\nWrite this width in standard form, first in centimetres and then in metres.",
+  "marks": 3,
+  "model_answer": "$0.0000074 = 7.4 \\times 10^{-6}$, so the width is $7.4 \\times 10^{-6}$ cm.\nThere are 100 cm in 1 m, so in metres it is $7.4 \\times 10^{-6} \\div 10^2 = 7.4 \\times 10^{-8}$ m.",
+  "mark_scheme": "$7.4 \\times 10^{-6}$ (1); divides by 100 or $10^2$ (1); $7.4 \\times 10^{-8}$ (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "MA-0580-C1.8.2",
+  "difficulty": "Intro",
+  "prompt": "Write $5.08 \\times 10^6$ as an ordinary number and in words. Explain why the ordinary number does not end in six zeros.",
+  "marks": 3,
+  "model_answer": "5 080 000, which is five million and eighty thousand.\nMultiplying by $10^6$ moves every digit six places to the left. Two of those places are filled by the decimal digits 0 and 8, so only four zeros follow the 8.",
+  "mark_scheme": "5 080 000 (1); five million and eighty thousand (1); explains that two of the six places are taken by the digits after the decimal point (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-C1.8.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A data centre stores $7.2 \\times 10^{15}$ bytes, shared equally between $4.8 \\times 10^3$ identical drives.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the number of bytes on each drive. Give your answer in standard form.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "One video file is $2.5 \\times 10^9$ bytes. Calculate how many of these files take up the same space as the data on one drive.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) $(7.2 \\times 10^{15}) \\div (4.8 \\times 10^3) = 1.5 \\times 10^{12}$ bytes.\n(b) $(1.5 \\times 10^{12}) \\div (2.5 \\times 10^9) = 0.6 \\times 10^3 = 600$ files.",
+  "mark_scheme": "(a) Divides the total by the number of drives (1); $1.5 \\times 10^{12}$ (1). (b) Divides their answer to (a) by $2.5 \\times 10^9$ (1); 600 (1)."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C1.8.3",
+  "difficulty": "Standard",
+  "prompt": "A country has a population of $1.64 \\times 10^7$ and an area of $3.35 \\times 10^5$ km². The population grows by $3.5 \\times 10^5$.\nCalculate the new population, in standard form, and the new mean number of people per square kilometre.",
+  "marks": 4,
+  "model_answer": "New population $= 1.64 \\times 10^7 + 0.035 \\times 10^7 = 1.675 \\times 10^7$.\nPeople per km² $= (1.675 \\times 10^7) \\div (3.35 \\times 10^5) = 50$.",
+  "mark_scheme": "Adds with matching powers of 10, or 16 750 000 seen (1); $1.675 \\times 10^7$ (1); divides their population by $3.35 \\times 10^5$ (1); 50 (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-C1.9.1",
+  "difficulty": "Intro",
+  "prompt": "A calculator shows the number 40.0963.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write the number correct to 2 decimal places.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Write the number correct to 3 significant figures.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Write the number correct to 1 significant figure.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) 40.10\n(b) 40.1\n(c) 40",
+  "mark_scheme": "(a) 40.10, with the final zero shown (1). (b) 40.1 (1). (c) 40 (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "MA-0580-C1.9.1",
+  "difficulty": "Standard",
+  "prompt": "Ama rounds 3.7481 to 1 decimal place. Ama first rounds it to 3.75, then rounds 3.75 to 3.8.\nExplain what is wrong with this method and give the correct answer.",
+  "marks": 2,
+  "model_answer": "Ama rounded twice, and the first rounding changed the digit that decides the second. The rounding should be done once from the original number. The second decimal place of 3.7481 is 4, so it rounds down to 3.7.",
+  "mark_scheme": "Should round once from the original number, looking at the 4 in the second decimal place (1); 3.7 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.9.2",
+  "difficulty": "Standard",
+  "prompt": "By writing each number correct to 1 significant figure, estimate the value of $\\frac{61.3 \\times 4.87}{0.194}$.",
+  "options": [
+   "15",
+   "60",
+   "150",
+   "1500"
+  ],
+  "answer": "D",
+  "explanation": "The rounded calculation is $\\frac{60 \\times 5}{0.2} = \\frac{300}{0.2} = 1500$. Dividing by 0.2 is the same as multiplying by 5, so the answer must be bigger than 300. Multiplying by 0.2 instead gives 60."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.9.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Without working out the exact answer, decide which calculation is certain to give an estimate that is too large for $387 \\div 5.2$.",
+  "options": [
+   "$350 \\div 5$",
+   "$380 \\div 5.5$",
+   "$400 \\div 5$",
+   "$400 \\div 6$"
+  ],
+  "answer": "C",
+  "explanation": "Making the first number larger and the number you divide by smaller both increase the answer, so $400 \\div 5$ must be too large. Rounding 5.2 up to 6 makes the answer smaller, which works against rounding 387 up."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C1.9.2",
+  "difficulty": "Standard",
+  "prompt": "A rectangular maize field measures 197 m by 304 m. The farmer expects 0.58 kg of maize from each square metre.\nBy writing each number correct to 1 significant figure, estimate the total mass of maize in tonnes. (1 tonne = 1000 kg)",
+  "marks": 3,
+  "model_answer": "Area $\\approx 200 \\times 300 = 60\\,000$ m².\nMass $\\approx 60\\,000 \\times 0.6 = 36\\,000$ kg.\n$36\\,000 \\div 1000 = 36$ tonnes.",
+  "mark_scheme": "200, 300 and 0.6 all seen (1); 36 000 kg (1); 36 tonnes (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.9.3",
+  "difficulty": "Intro",
+  "prompt": "Ribbon is sold on rolls of 500 cm. A florist cuts each roll into pieces 35 cm long, and $500 \\div 35 = 14.2857...$\nHow many full pieces does the florist get from one roll?",
+  "options": [
+   "14",
+   "14.29",
+   "14.3",
+   "15"
+  ],
+  "answer": "A",
+  "explanation": "There is enough ribbon for 14 full pieces, which use 490 cm. A fifteenth piece would need 525 cm, so the answer is rounded down even though people often round up in problems about whole objects."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.9.3",
+  "difficulty": "Standard",
+  "prompt": "Three runners time a sprint by hand, each to the nearest 0.1 s. Their times are 12.4 s, 12.7 s and 12.3 s, and a calculator gives the mean as 12.46666667 s.\nWhich value for the mean has the same degree of accuracy as the times?",
+  "options": [
+   "12 s",
+   "12.4667 s",
+   "12.467 s",
+   "12.5 s"
+  ],
+  "answer": "D",
+  "explanation": "The times are given to 1 decimal place, so the mean is given to 1 decimal place: 12.5 s. Extra decimal places suggest a precision that hand timing did not have."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C1.9.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A tin of varnish covers 36 m² and costs \\$18.75. Only full tins are sold.\nCalculate the cost of buying enough varnish for a floor of area 226 m². Explain how you rounded the number of tins.",
+  "marks": 3,
+  "model_answer": "$226 \\div 36 = 6.27...$ tins. Six tins cover only $6 \\times 36 = 216$ m², which is not enough, so round up to 7 tins.\nCost $= 7 \\times 18.75 = 131.25$, so \\$131.25.",
+  "mark_scheme": "$226 \\div 36 = 6.27...$ (1); 7 tins, because 6 would not cover the floor (1); \\$131.25 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.10.1",
+  "difficulty": "Standard",
+  "prompt": "The mass of a parcel is 4.70 kg, correct to the nearest 0.01 kg. What is the lower bound of the mass?",
+  "options": [
+   "4.65 kg",
+   "4.69 kg",
+   "4.695 kg",
+   "4.699 kg"
+  ],
+  "answer": "C",
+  "explanation": "Half of 0.01 kg is 0.005 kg, and $4.70 - 0.005 = 4.695$. Using half of 0.1 kg gives 4.65 kg, but the final zero in 4.70 shows that the mass is given to the nearest hundredth."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.10.1",
+  "difficulty": "ExamLevel",
+  "prompt": "The number of spectators at a match is reported as 8400, correct to the nearest hundred. What is the greatest number of spectators there could have been?",
+  "options": [
+   "8404",
+   "8449",
+   "8450",
+   "8499"
+  ],
+  "answer": "B",
+  "explanation": "Numbers from 8350 up to 8449 round to 8400. The upper bound is 8450, but 8450 itself rounds to 8500 and people are counted in whole numbers, so the greatest possible number is 8449."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-C1.10.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Two long jumps are measured. Jump $P$ is 6.3 m, correct to 1 decimal place. Jump $Q$ is 6.30 m, correct to 2 decimal places.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Complete the statement for the length, $p$ metres, of jump $P$: $\\ldots \\leqslant p < \\ldots$",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Write down the lower bound and the upper bound of jump $Q$.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why it is not possible to say which jump was longer.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) $6.25 \\leqslant p < 6.35$\n(b) The lower bound is 6.295 m and the upper bound is 6.305 m.\n(c) Jump $P$ could be any length from 6.25 m up to 6.35 m. That includes values below 6.295 m and values above 6.305 m, so $P$ could be shorter or longer than $Q$.",
+  "mark_scheme": "(a) 6.25 (1); 6.35 (1). (b) 6.295 (1); 6.305 (1). (c) States that $P$ could be less than or greater than $Q$, using the bounds (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.11.1",
+  "difficulty": "Intro",
+  "prompt": "What is the ratio 0.6 kg : 450 g in its simplest form?",
+  "options": [
+   "$1 : 750$",
+   "$2 : 15$",
+   "$3 : 4$",
+   "$4 : 3$"
+  ],
+  "answer": "D",
+  "explanation": "Both quantities must be in the same unit: 0.6 kg = 600 g. Then $600 : 450 = 4 : 3$ after dividing by 150. Leaving the units different gives $0.6 : 450 = 1 : 750$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.11.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Farai and Lindiwe share some money in the ratio $5 : 3$. Farai receives \\$84 more than Lindiwe. How much money do they share altogether?",
+  "options": [
+   "\\$126",
+   "\\$210",
+   "\\$224",
+   "\\$336"
+  ],
+  "answer": "D",
+  "explanation": "The difference is $5 - 3 = 2$ parts, so one part is $84 \\div 2 = 42$ dollars. The total is 8 parts, and $8 \\times 42 = 336$. The value 210 is Farai's share alone."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C1.11.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Concrete is mixed from cement, sand and stone in the ratio $1 : 2 : 3$ by mass. A builder has 75 kg of cement, 160 kg of sand and as much stone as needed.\nWork out the greatest mass of concrete the builder can mix.",
+  "marks": 3,
+  "model_answer": "75 kg of cement needs $2 \\times 75 = 150$ kg of sand, and 160 kg is available, so the cement runs out first.\nTotal $= 6 \\times 75 = 450$ kg.",
+  "mark_scheme": "Compares the sand needed, 150 kg, with 160 kg, or finds 80 kg of cement is needed for all the sand (1); uses 6 parts of 75 kg, or $75 + 150 + 225$ (1); 450 kg (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.12.1",
+  "difficulty": "Standard",
+  "prompt": "An electrician earns \\$9.60 per hour for the first 38 hours in a week. Every extra hour is paid at one and a half times this rate. How much does the electrician earn for a 43-hour week?",
+  "options": [
+   "\\$372.30",
+   "\\$412.80",
+   "\\$436.80",
+   "\\$619.20"
+  ],
+  "answer": "C",
+  "explanation": "The first 38 hours earn $38 \\times 9.60 = 364.80$. The 5 extra hours are paid at $1.5 \\times 9.60 = 14.40$ each, which adds 72.00, giving 436.80. Paying all 43 hours at the ordinary rate gives 412.80."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.12.1",
+  "difficulty": "Standard",
+  "prompt": "An irrigation pipe delivers 250 ml of water every 4 seconds. What is its flow rate in litres per minute?",
+  "options": [
+   "1 litre per minute",
+   "3.75 litres per minute",
+   "15 litres per minute",
+   "62.5 litres per minute"
+  ],
+  "answer": "B",
+  "explanation": "There are $60 \\div 4 = 15$ lots of 4 seconds in a minute, so the pipe delivers $15 \\times 250 = 3750$ ml, which is 3.75 litres. The value 62.5 is the rate in millilitres per second."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C1.12.1",
+  "difficulty": "Standard",
+  "prompt": "A delivery van uses 8.5 litres of fuel for every 100 km. Fuel costs \\$1.60 per litre.\nCalculate the cost of the fuel for a journey of 340 km.",
+  "marks": 3,
+  "model_answer": "Fuel used $= 340 \\div 100 \\times 8.5 = 28.9$ litres.\nCost $= 28.9 \\times 1.60 = 46.24$, so \\$46.24.",
+  "mark_scheme": "$340 \\div 100 \\times 8.5$ (1); 28.9 litres (1); \\$46.24 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.12.2",
+  "difficulty": "Intro",
+  "prompt": "Pressure = force ÷ area. A crate pushes down on the floor with a force of 540 N over an area of 0.3 m². What is the pressure?",
+  "options": [
+   "18 N/m²",
+   "162 N/m²",
+   "180 N/m²",
+   "1800 N/m²"
+  ],
+  "answer": "D",
+  "explanation": "$540 \\div 0.3 = 1800$. Dividing by a number less than 1 makes the answer larger than 540. Multiplying by 0.3 gives 162."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.12.2",
+  "difficulty": "ExamLevel",
+  "prompt": "District X has 36 000 people living in 450 km². District Y has the same population density as District X and has 52 000 people. What is the area of District Y?",
+  "options": [
+   "80 km²",
+   "312 km²",
+   "650 km²",
+   "16 450 km²"
+  ],
+  "answer": "C",
+  "explanation": "The density of District X is $36\\,000 \\div 450 = 80$ people per km². The area of District Y is $52\\,000 \\div 80 = 650$ km². It has more people at the same density, so its area must be larger than 450 km²."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-C1.12.2",
+  "difficulty": "Standard",
+  "prompt": "Density = mass ÷ volume.\nA solid metal block is a cuboid measuring 5 cm by 4 cm by 2 cm. Its mass is 316 g.\nThe densities of three metals are: aluminium 2.7 g/cm³, steel 7.9 g/cm³, brass 8.5 g/cm³.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the density of the block and state which metal it is made from.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the mass of an aluminium block of the same size.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Volume $= 5 \\times 4 \\times 2 = 40$ cm³.\nDensity $= 316 \\div 40 = 7.9$ g/cm³, so the block is steel.\n(b) $2.7 \\times 40 = 108$ g.",
+  "mark_scheme": "(a) Volume 40 cm³ (1); 7.9 g/cm³ (1); steel (1). (b) 108 g (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.12.3",
+  "difficulty": "Intro",
+  "prompt": "A cyclist rides at a steady 18 km/h for 40 minutes. How far does the cyclist travel?",
+  "options": [
+   "7.2 km",
+   "12 km",
+   "27 km",
+   "720 km"
+  ],
+  "answer": "B",
+  "explanation": "40 minutes is $\\frac{40}{60} = \\frac{2}{3}$ of an hour, and $18 \\times \\frac{2}{3} = 12$ km. Entering 40 minutes as 0.4 hours gives 7.2 km, and multiplying 18 by 40 mixes hours with minutes."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.12.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A boat travels 24 km up a river at 12 km/h and returns along the same route at 8 km/h. What is its average speed for the whole trip?",
+  "options": [
+   "9.6 km/h",
+   "10 km/h",
+   "12 km/h",
+   "20 km/h"
+  ],
+  "answer": "A",
+  "explanation": "The times are $24 \\div 12 = 2$ h and $24 \\div 8 = 3$ h, so the average speed is $48 \\div 5 = 9.6$ km/h. Taking the mean of 12 and 8 gives 10 km/h, which is wrong because the boat spends longer at the slower speed."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-C1.12.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A bus leaves a town at 0855 and arrives at the coast, 168 km away, at 1115. The journey includes one stop of 20 minutes.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the average speed for the whole journey, in km/h.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the average speed while the bus was moving.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Time $= 2$ h 20 min $= 2\\frac{1}{3}$ h.\nAverage speed $= 168 \\div 2\\frac{1}{3} = 72$ km/h.\n(b) Moving time $= 2$ h, so the average speed is $168 \\div 2 = 84$ km/h.",
+  "mark_scheme": "(a) 2 h 20 min (1); $168 \\div \\frac{7}{3}$ or $168 \\div 140 \\times 60$ (1); 72 km/h (1). (b) 84 km/h (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.13.1",
+  "difficulty": "Intro",
+  "prompt": "A motorbike costs \\$1260. The buyer pays a deposit of 35% of the price. How much is the deposit?",
+  "options": [
+   "\\$36",
+   "\\$441",
+   "\\$819",
+   "\\$1225"
+  ],
+  "answer": "B",
+  "explanation": "$0.35 \\times 1260 = 441$. The value 819 is the amount still to pay, and 1225 comes from subtracting 35 dollars instead of finding 35%."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.13.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A factory tests 2400 light bulbs and finds that 2.5% are faulty. It can repair 40% of the faulty bulbs. How many bulbs are faulty and cannot be repaired?",
+  "options": [
+   "24",
+   "36",
+   "60",
+   "1020"
+  ],
+  "answer": "B",
+  "explanation": "Faulty bulbs: 2.5% of 2400 is 60. If 40% can be repaired then 60% cannot, and 60% of 60 is 36. The value 24 is the number that can be repaired. The two percentages cannot be added because they are percentages of different amounts."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C1.13.1",
+  "difficulty": "Standard",
+  "prompt": "Last year a library lent 3600 digital books. This year the number lent is 145% of last year's number, and 15% of this year's digital books are audiobooks.\nCalculate the number of audiobooks lent this year.",
+  "marks": 3,
+  "model_answer": "This year: $1.45 \\times 3600 = 5220$ digital books.\nAudiobooks: $0.15 \\times 5220 = 783$.",
+  "mark_scheme": "$1.45 \\times 3600$ or equivalent (1); 5220 (1); 783 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.13.2",
+  "difficulty": "Standard",
+  "prompt": "A bamboo shoot is 1.2 m tall. In one day it grows 18 cm. What is this growth as a percentage of 1.2 m?",
+  "options": [
+   "0.15%",
+   "1.5%",
+   "6.7%",
+   "15%"
+  ],
+  "answer": "D",
+  "explanation": "In the same unit, the height is 120 cm, so the percentage is $\\frac{18}{120} \\times 100 = 15\\%$. The decimal 0.15 still has to be multiplied by 100, and $120 \\div 18$ is the fraction upside down."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.13.2",
+  "difficulty": "Standard",
+  "prompt": "Dalia takes four tests. Which of these scores is the highest percentage?",
+  "options": [
+   "34 out of 40",
+   "43 out of 50",
+   "52 out of 60",
+   "66 out of 80"
+  ],
+  "answer": "C",
+  "explanation": "As percentages the scores are 85%, 86%, 86.7% and 82.5%. The score of 52 out of 60 is the highest, although it loses more marks than 34 out of 40 or 43 out of 50."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C1.13.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A fruit punch is made from 360 ml of mango juice, 540 ml of water and 300 ml of lemonade.\nCalculate the percentage of the punch that is mango juice. Then 240 ml more mango juice is stirred in. Calculate the new percentage, correct to 1 decimal place.",
+  "marks": 4,
+  "model_answer": "Total $= 360 + 540 + 300 = 1200$ ml, so the percentage is $\\frac{360}{1200} \\times 100 = 30\\%$.\nNew mango juice $= 600$ ml and new total $= 1440$ ml, so the percentage is $\\frac{600}{1440} \\times 100 = 41.66... = 41.7\\%$.",
+  "mark_scheme": "$\\frac{360}{1200}$ (1); 30% (1); $\\frac{600}{1440}$ (1); 41.7% (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.13.3",
+  "difficulty": "Standard",
+  "prompt": "The price of a tablet computer falls from \\$80 to \\$64. What is the percentage decrease?",
+  "options": [
+   "16%",
+   "20%",
+   "25%",
+   "80%"
+  ],
+  "answer": "B",
+  "explanation": "The decrease is 16 dollars, and $\\frac{16}{80} \\times 100 = 20\\%$. Dividing by the new price of 64 gives 25%, but a percentage change is always compared with the original amount."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.13.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A gym raises its monthly fee by 20%. A year later it reduces the new fee by 20%. What is the overall change from the original fee?",
+  "options": [
+   "a 4% decrease",
+   "no change at all",
+   "a 4% increase",
+   "a 20% decrease"
+  ],
+  "answer": "A",
+  "explanation": "The overall multiplier is $1.2 \\times 0.8 = 0.96$, which is 96% of the original fee, so the fee has fallen by 4%. The changes do not cancel, because the 20% decrease is taken from a larger amount."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C1.13.3",
+  "difficulty": "Standard",
+  "prompt": "A trader buys 45 pineapples for a total of \\$54. The trader sells 40 of them for \\$1.65 each and the last 5 for \\$0.90 each.\nCalculate the trader's percentage profit, correct to 1 decimal place.",
+  "marks": 4,
+  "model_answer": "Income $= 40 \\times 1.65 + 5 \\times 0.90 = 66 + 4.50 = 70.50$ dollars.\nProfit $= 70.50 - 54 = 16.50$ dollars.\nPercentage profit $= \\frac{16.50}{54} \\times 100 = 30.55... = 30.6\\%$.",
+  "mark_scheme": "Income \\$70.50 (1); profit \\$16.50 (1); divides the profit by 54 (1); 30.6% (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.13.4",
+  "difficulty": "Standard",
+  "prompt": "Nyasha invests \\$850 at a rate of 4% per year simple interest. How much interest is earned in 3 years?",
+  "options": [
+   "\\$34.00",
+   "\\$102.00",
+   "\\$106.13",
+   "\\$952.00"
+  ],
+  "answer": "B",
+  "explanation": "Each year earns $0.04 \\times 850 = 34$ dollars, so 3 years earn $3 \\times 34 = 102$. The value 106.13 is compound interest, and 952 is the total value of the investment rather than the interest."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.13.4",
+  "difficulty": "Intro",
+  "prompt": "An amount of \\$2000 is invested at 3% per year compound interest. Which calculation gives its value in dollars after 5 years?",
+  "options": [
+   "$2000 \\times 1.03^5$",
+   "$2000 \\times 1.03 \\times 5$",
+   "$2000 \\times 1.3^5$",
+   "$2000 \\times 0.03^5$"
+  ],
+  "answer": "A",
+  "explanation": "Adding 3% is the same as multiplying by 1.03, and this happens once for each of the 5 years. Multiplying by 1.3 would add 30% each year."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C1.13.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Tomas has \\$6000 to invest for 4 years.\nPlan P pays 5% per year simple interest.\nPlan Q pays 4.6% per year compound interest.\nCalculate which plan earns more interest, and how much more. Give amounts correct to the nearest cent.",
+  "marks": 5,
+  "model_answer": "Plan P: $0.05 \\times 6000 \\times 4 = 1200$, so the interest is \\$1200.00.\nPlan Q: $6000 \\times 1.046^4 = 7182.54$, so the interest is $7182.54 - 6000 = 1182.54$, or \\$1182.54.\nPlan P earns more, by $1200 - 1182.54 = 17.46$, or \\$17.46.",
+  "mark_scheme": "Plan P interest \\$1200 (1); $6000 \\times 1.046^4$ (1); value \\$7182.54 (1); interest \\$1182.54 (1); Plan P by \\$17.46 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.14.1",
+  "difficulty": "Standard",
+  "prompt": "A square patio has sides of length $\\frac{58}{7}$ m. What is its area, correct to 1 decimal place?",
+  "options": [
+   "64.0 m²",
+   "68.6 m²",
+   "68.7 m²",
+   "68.9 m²"
+  ],
+  "answer": "C",
+  "explanation": "Keeping the exact value in the calculator gives $\\left(\\frac{58}{7}\\right)^2 = 68.653...$, which rounds to 68.7. Rounding the side to 8.3 m before squaring gives 68.9, so only the final answer should be rounded."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.14.1",
+  "difficulty": "ExamLevel",
+  "prompt": "What is the value of $\\frac{8.4^2 - \\sqrt{30.25}}{0.6 \\times 2.5}$, correct to 3 significant figures?",
+  "options": [
+   "43.4",
+   "47.6",
+   "66.9",
+   "271"
+  ],
+  "answer": "A",
+  "explanation": "The numerator is $70.56 - 5.5 = 65.06$ and the denominator is 1.5, so the value is $43.37...$, which is 43.4. On a calculator the whole numerator and the whole denominator need brackets. Without brackets round the denominator, the 65.06 is divided by 0.6 and then multiplied by 2.5, giving 271."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C1.14.1",
+  "difficulty": "Standard",
+  "prompt": "Sipho is working out $\\frac{4.7^3}{\\sqrt{2.9}}$. Sipho rounds $4.7^3$ to 104 and $\\sqrt{2.9}$ to 1.7, and then gets $104 \\div 1.7 = 61.2$, correct to 3 significant figures.\nExplain why Sipho's answer is not accurate, and calculate the correct value to 3 significant figures.",
+  "marks": 3,
+  "model_answer": "Sipho rounded both values in the middle of the calculation, so the rounding errors were carried into the final answer. The full values should be kept until the end.\n$103.823 \\div 1.70293... = 60.967... = 61.0$.",
+  "mark_scheme": "Rounded before the final step (1); $103.823 \\div 1.7029...$ or 60.96... or 60.97 seen (1); 61.0 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.14.2",
+  "difficulty": "Intro",
+  "prompt": "A runner finishes a marathon in 2 hours 24 minutes. Which decimal number of hours should be entered on a calculator to work out the runner's average speed in km/h?",
+  "options": [
+   "2.04",
+   "2.24",
+   "2.4",
+   "2.6"
+  ],
+  "answer": "C",
+  "explanation": "24 minutes is $24 \\div 60 = 0.4$ of an hour, so the time is 2.4 hours. Entering 2.24 treats an hour as if it had 100 minutes."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.14.2",
+  "difficulty": "Standard",
+  "prompt": "Amina wants the value of $x^2$ when $x = -5$, but the calculator shows $-25$. What should Amina enter to get the correct value?",
+  "options": [
+   "$-5^2$",
+   "$(-5)^2$",
+   "$-(5^2)$",
+   "$0 - 5^2$"
+  ],
+  "answer": "B",
+  "explanation": "The brackets make the calculator square the whole number $-5$, giving 25. Without them the calculator squares 5 first and then makes the result negative."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C1.14.2",
+  "difficulty": "Standard",
+  "prompt": "Lebo works for 6 hours 45 minutes at \\$12.40 per hour. The manager enters $6.45 \\times 12.40$ on a calculator and pays Lebo \\$79.98.\nExplain the manager's mistake and calculate how much more Lebo should have been paid.",
+  "marks": 4,
+  "model_answer": "The manager entered 45 minutes as 0.45 of an hour, but there are 60 minutes in an hour, so 45 minutes is $45 \\div 60 = 0.75$ of an hour.\nCorrect pay $= 6.75 \\times 12.40 = 83.70$ dollars.\nLebo should have been paid $83.70 - 79.98 = 3.72$, or \\$3.72 more.",
+  "mark_scheme": "45 minutes is not 0.45 of an hour (1); 6.75 hours (1); \\$83.70 (1); \\$3.72 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.14.3",
+  "difficulty": "Standard",
+  "prompt": "A calculator gives the mass of a feather in kilograms as 3.8E-05. What is this mass as an ordinary number?",
+  "options": [
+   "0.0000038 kg",
+   "0.000038 kg",
+   "0.00038 kg",
+   "380 000 kg"
+  ],
+  "answer": "B",
+  "explanation": "The display means $3.8 \\times 10^{-5}$, so every digit moves 5 places to the right, giving 0.000038. There are four zeros after the decimal point, not five, because the 3 is in the fifth decimal place."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.14.3",
+  "difficulty": "Standard",
+  "prompt": "A learner divides a distance by a speed and the calculator shows 4.35. The answer is a time in hours. What is this time in hours and minutes?",
+  "options": [
+   "4 hours 3 minutes",
+   "4 hours 21 minutes",
+   "4 hours 35 minutes",
+   "4 hours 58 minutes"
+  ],
+  "answer": "B",
+  "explanation": "The decimal part is 0.35 of an hour, and $0.35 \\times 60 = 21$ minutes. The digits after the point are hundredths of an hour, so they cannot be read as 35 minutes."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-C1.14.3",
+  "difficulty": "Standard",
+  "prompt": "A choir of 93 singers is hiring minibuses. Each minibus has seats for 14 singers.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "The calculator shows $93 \\div 14 = 6.642857143$. How many minibuses are needed? Give a reason.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "The total cost of \\$604.50 is shared equally between the singers, and the calculator shows 6.5. Write down the amount each singer pays.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "The calculator shows the journey time as 1.7 hours. Write this in hours and minutes.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) 7 minibuses are needed. Six would carry only 84 singers, so a seventh is needed for the other 9.\n(b) \\$6.50\n(c) $0.7 \\times 60 = 42$, so the time is 1 hour 42 minutes.",
+  "mark_scheme": "(a) 7 (1); 6 minibuses are not enough, or a part of a minibus cannot be hired (1). (b) \\$6.50, with two decimal places (1). (c) 1 hour 42 minutes (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.15.1",
+  "difficulty": "Intro",
+  "prompt": "A long-distance train journey lasts 3 days and 5 hours. How many minutes is this?",
+  "options": [
+   "4320 minutes",
+   "4620 minutes",
+   "5040 minutes",
+   "277 200 minutes"
+  ],
+  "answer": "B",
+  "explanation": "3 days and 5 hours is $3 \\times 24 + 5 = 77$ hours, and $77 \\times 60 = 4620$ minutes. The value 4320 leaves out the 5 hours, and 5040 treats the time as 3.5 days."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.15.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A leaking tap drips once every 5 seconds. To the nearest week, how long does it take to drip one million times?",
+  "options": [
+   "2 weeks",
+   "8 weeks",
+   "58 weeks",
+   "1389 weeks"
+  ],
+  "answer": "B",
+  "explanation": "The time is $5 \\times 1\\,000\\,000 = 5\\,000\\,000$ seconds. One week is $7 \\times 24 \\times 60 \\times 60 = 604\\,800$ seconds, and $5\\,000\\,000 \\div 604\\,800 = 8.27$. The value 58 is the time in days and 1389 is the time in hours."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C1.15.1",
+  "difficulty": "Standard",
+  "prompt": "A water pump must be serviced after 400 hours of running. It is switched on at 0600 on a Monday and runs without stopping.\nWork out the day of the week and the time when the service is due.",
+  "marks": 3,
+  "model_answer": "$400 \\div 24 = 16$ remainder 16, so 400 hours is 16 days and 16 hours.\n16 days is 2 weeks and 2 days, so 16 days after Monday at 0600 is Wednesday at 0600.\n16 hours later is 2200 on Wednesday.",
+  "mark_scheme": "16 days 16 hours (1); Wednesday (1); 2200 or 10 p.m. (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.15.2",
+  "difficulty": "Intro",
+  "prompt": "A baby is born at 12.25 a.m. How is this time written using the 24-hour clock?",
+  "options": [
+   "0025",
+   "0225",
+   "1225",
+   "2425"
+  ],
+  "answer": "A",
+  "explanation": "12.25 a.m. is 25 minutes after midnight, and midnight is 0000, so the time is 0025. The time 1225 is 25 minutes after midday."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.15.2",
+  "difficulty": "Standard",
+  "prompt": "A film starts at 10.35 p.m. and lasts 145 minutes. At what time does it finish, on the 24-hour clock?",
+  "options": [
+   "0020",
+   "0100",
+   "0200",
+   "1300"
+  ],
+  "answer": "B",
+  "explanation": "145 minutes is 2 hours 25 minutes. From 2235, two hours later is 0035 and 25 minutes after that is 0100. Reading 145 minutes as 1 hour 45 minutes gives 0020."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C1.15.2",
+  "difficulty": "Standard",
+  "prompt": "A flight leaves Harare at 2145 local time and takes 10 hours 35 minutes to reach London. The local time in London is 2 hours behind the local time in Harare.\nWork out the local time in London when the flight lands. Then find the time in Harare, on the 12-hour clock, when it is 1.10 p.m. in London on the same day.",
+  "marks": 4,
+  "model_answer": "2145 plus 10 h 35 min is 0820 the next day, Harare time.\nLondon is 2 hours behind, so the flight lands at 0620 local time.\nWhen it is 1.10 p.m. in London, it is 2 hours later in Harare, which is 3.10 p.m.",
+  "mark_scheme": "0820 seen (1); subtracts 2 hours (1); 0620 or 6.20 a.m. (1); 3.10 p.m. (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.15.3",
+  "difficulty": "Intro",
+  "prompt": "Three buses run from Kopje to Station. Their times are:\nBus 1: Kopje 0714, Market 0731, Station 0752\nBus 2: Kopje 0749, Market 0806, Station 0827\nBus 3: Kopje 0826, Market 0843, Station 0904\nTakunda gets to the Kopje stop at 7.20 a.m. What is the earliest time Takunda can arrive at Station by bus?",
+  "options": [
+   "0749",
+   "0752",
+   "0827",
+   "0904"
+  ],
+  "answer": "C",
+  "explanation": "The 0714 bus has already left, so Takunda catches the 0749 from Kopje, which reaches Station at 0827. The time 0749 is when that bus leaves Kopje, not when it arrives."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.15.3",
+  "difficulty": "Standard",
+  "prompt": "On a clock face the minute hand points at the 8 and the hour hand is between the 4 and the 5. It is afternoon. What is the time on the 24-hour clock?",
+  "options": [
+   "0440",
+   "1608",
+   "1640",
+   "1740"
+  ],
+  "answer": "C",
+  "explanation": "The minute hand at 8 means $8 \\times 5 = 40$ minutes. The hour hand has passed 4 but not reached 5, so it is 4.40 p.m., which is 1640. The hour is 4 even though the hour hand is closer to the 5."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-C1.15.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A ferry runs between a dock and an island. Every crossing takes the same time.\nDock to island: leaves 0915, 1040, 1225, 1350; the 0915 ferry arrives at 0958.\nIsland to dock: leaves 1145, 1330, 1515, 1640.\nImani wants to spend at least 2 hours on the island and must be back at the dock by 1530.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Work out how long a crossing takes.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Find the latest ferry Imani can take from the dock. Show your reasoning.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Imani takes this ferry out and the latest possible ferry back. How long does Imani have on the island?",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) 0915 to 0958 is 43 minutes.\n(b) The 1515 from the island arrives at 1558, which is too late. The 1330 arrives at 1413, so 1330 is the latest ferry back.\nImani must reach the island by 1130. The 1040 from the dock arrives at 1123, but the 1225 is too late. The latest ferry is the 1040.\n(c) From 1123 to 1330 is 2 hours 7 minutes.",
+  "mark_scheme": "(a) 43 minutes (1). (b) The latest return ferry is the 1330 (1); Imani must reach the island by 1130, or the 1040 arrives at 1123 (1); 1040 (1). (c) 2 hours 7 minutes (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.16.1",
+  "difficulty": "Intro",
+  "prompt": "Kofi buys 3 pens at \\$2.35 each and 2 notebooks at \\$4.15 each, and pays with a \\$20 note. How much change should Kofi receive?",
+  "options": [
+   "\\$4.65",
+   "\\$5.65",
+   "\\$13.50",
+   "\\$15.35"
+  ],
+  "answer": "A",
+  "explanation": "The pens cost 7.05 dollars and the notebooks cost 8.30 dollars, which is 15.35 altogether. The change is $20 - 15.35 = 4.65$. The value 13.50 is the change from buying only one of each."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.16.1",
+  "difficulty": "Standard",
+  "prompt": "An electricity bill is made up of a fixed charge of \\$6.50 plus \\$0.14 for each unit used. Mrs Phiri's bill is \\$27.50. How many units did Mrs Phiri use?",
+  "options": [
+   "15",
+   "150",
+   "196",
+   "243"
+  ],
+  "answer": "B",
+  "explanation": "Take off the fixed charge first: $27.50 - 6.50 = 21$. Then $21 \\div 0.14 = 150$ units. Dividing the whole bill by 0.14 gives about 196, which charges for units that were never used."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C1.16.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A shop sells the same toothpaste in three sizes.\nSmall: 75 ml for \\$1.95\nMedium: 120 ml for \\$3.00\nLarge: 200 ml for \\$5.20, with 10% off this price today\nShow which size is the best value today.",
+  "marks": 4,
+  "model_answer": "Small: $1.95 \\div 75 = 0.026$ dollars per ml.\nMedium: $3.00 \\div 120 = 0.025$ dollars per ml.\nLarge: the price today is $0.9 \\times 5.20 = 4.68$ dollars, and $4.68 \\div 200 = 0.0234$ dollars per ml.\nThe large size costs the least per millilitre, so it is the best value.",
+  "mark_scheme": "Large size costs \\$4.68 today (1); a correct method for cost per ml, or ml per dollar, for one size (1); three correct comparable values (1); large, from correct values (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.16.2",
+  "difficulty": "Intro",
+  "prompt": "The exchange rate is \\$1 = 18.40 rand. How many dollars are equal to 460 rand?",
+  "options": [
+   "\\$2.50",
+   "\\$25.00",
+   "\\$441.60",
+   "\\$8464.00"
+  ],
+  "answer": "B",
+  "explanation": "Each dollar is worth 18.40 rand, so divide: $460 \\div 18.40 = 25$. Multiplying gives 8464, which cannot be right because one rand is worth much less than one dollar."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C1.16.2",
+  "difficulty": "ExamLevel",
+  "prompt": "The same camera costs €210 in Spain and £180 in the UK. The exchange rates are €1 = \\$1.10 and £1 = \\$1.25. In which country is the camera cheaper, and by how much in dollars?",
+  "options": [
+   "The UK, by \\$6.00",
+   "Spain, by \\$6.00",
+   "The UK, by \\$30.00",
+   "The UK, by \\$46.91"
+  ],
+  "answer": "A",
+  "explanation": "In dollars the camera costs $210 \\times 1.10 = 231$ in Spain and $180 \\times 1.25 = 225$ in the UK, so the UK is cheaper by 6 dollars. Subtracting 180 from 210 compares pounds with euros, which are different units."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C1.16.2",
+  "difficulty": "Standard",
+  "prompt": "Nadia changes \\$900 into yen at a rate of \\$1 = 150 yen. On a trip to Japan, Nadia spends 87 000 yen, and then changes the rest back into dollars at a rate of \\$1 = 160 yen.\nCalculate how many dollars Nadia receives.",
+  "marks": 3,
+  "model_answer": "$900 \\times 150 = 135\\,000$ yen.\nLeft over: $135\\,000 - 87\\,000 = 48\\,000$ yen.\n$48\\,000 \\div 160 = 300$, so Nadia receives \\$300.",
+  "mark_scheme": "135 000 yen (1); 48 000 yen (1); \\$300 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.1.1",
+  "difficulty": "Standard",
+  "prompt": "The letter $n$ stands for any integer. Which expression always gives an odd number?",
+  "options": [
+   "$n + 1$",
+   "$3n$",
+   "$2n + 1$",
+   "$n^2$"
+  ],
+  "answer": "C",
+  "explanation": "$2n$ is even for every integer $n$, so $2n + 1$ is always odd. Each of the others is even for some values: for example, $n = 3$ makes $n + 1 = 4$, and $n = 2$ makes $3n = 6$ and $n^2 = 4$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.1.1",
+  "difficulty": "Intro",
+  "prompt": "One pen costs $p$ cents and one ruler costs $r$ cents. What does $4p + r$ represent?",
+  "options": [
+   "The number of pens and rulers bought",
+   "The cost of 4 pens and 1 ruler",
+   "The cost of 4 pens and 4 rulers",
+   "The cost of 5 items at the same price"
+  ],
+  "answer": "B",
+  "explanation": "$4p$ is the cost of 4 pens at $p$ cents each, and $r$ is the cost of one ruler. The letters stand for prices, not for the objects themselves. Four of each would cost $4p + 4r$."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "MA-0580-C2.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "The integers $n$, $n + 1$ and $n + 2$ are consecutive.\nShow that the sum of any three consecutive integers is always 3 times the middle integer.",
+  "marks": 3,
+  "model_answer": "The sum is $n + (n + 1) + (n + 2) = 3n + 3$.\nThe middle integer is $n + 1$, and $3(n + 1) = 3n + 3$.\nThe two expressions are the same, so the result is true for every integer $n$.",
+  "mark_scheme": "Adds the three expressions (1); $3n + 3$ (1); shows that this equals $3(n + 1)$, which is 3 times the middle integer (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.1.2",
+  "difficulty": "Standard",
+  "prompt": "What is the value of $3a^2 - b$ when $a = -2$ and $b = -5$?",
+  "options": [
+   "$-17$",
+   "$-7$",
+   "$7$",
+   "$17$"
+  ],
+  "answer": "D",
+  "explanation": "$a^2 = (-2)^2 = 4$, so $3a^2 = 12$, and $12 - (-5) = 17$. Subtracting 5 instead of $-5$ gives 7, and writing $(-2)^2$ as $-4$ gives $-7$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.1.2",
+  "difficulty": "Standard",
+  "prompt": "The formula $T = 40m + 25$ gives the time, $T$ minutes, to roast a joint of meat of mass $m$ kg. How long does a 2.5 kg joint take?",
+  "options": [
+   "1 hour 25 minutes",
+   "1 hour 40 minutes",
+   "2 hours 5 minutes",
+   "2 hours 8 minutes"
+  ],
+  "answer": "C",
+  "explanation": "$T = 40 \\times 2.5 + 25 = 125$ minutes, and $125 = 120 + 5$, so the time is 2 hours 5 minutes. Reading 125 as 1 hour 25 minutes forgets that an hour has 60 minutes."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C2.1.2",
+  "difficulty": "Standard",
+  "prompt": "Use the formula $s = ut + \\frac{1}{2}at^2$ to find the value of $s$ when $u = 4$, $t = 6$ and $a = -1.5$.",
+  "marks": 3,
+  "model_answer": "$s = 4 \\times 6 + \\frac{1}{2} \\times (-1.5) \\times 6^2$\n$s = 24 - 0.75 \\times 36$\n$s = 24 - 27 = -3$",
+  "mark_scheme": "Correct substitution (1); 24 and $-27$ (1); $-3$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.2.1",
+  "difficulty": "Intro",
+  "prompt": "Simplify $5x - 3y - 2x - 4y$.",
+  "options": [
+   "$3x - 7y$",
+   "$3x - y$",
+   "$3x + y$",
+   "$7x - 7y$"
+  ],
+  "answer": "A",
+  "explanation": "Collect the $x$ terms, $5x - 2x = 3x$, and the $y$ terms, $-3y - 4y = -7y$. The sign in front of a term belongs to that term, so the two $y$ terms are both subtracted."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.2.1",
+  "difficulty": "Standard",
+  "prompt": "Simplify $4a^2 + 3a - a^2 + 2a$.",
+  "options": [
+   "$8a^2$",
+   "$3a^2 + 5a$",
+   "$3a^2 + a$",
+   "$5a^2 + 5a$"
+  ],
+  "answer": "B",
+  "explanation": "$a^2$ terms and $a$ terms are not like terms, so they are collected separately: $4a^2 - a^2 = 3a^2$ and $3a + 2a = 5a$. Adding $3a^2$ and $5a$ to make $8a^2$ mixes unlike terms."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C2.2.1",
+  "difficulty": "Standard",
+  "prompt": "A rectangle has length $5p - 2q$ and width $p + 5q$. An equilateral triangle has the same perimeter as the rectangle.\nFind expressions, in their simplest form, for the perimeter of the rectangle and for the length of one side of the triangle.",
+  "marks": 3,
+  "model_answer": "Length + width $= 5p - 2q + p + 5q = 6p + 3q$.\nPerimeter $= 2(6p + 3q) = 12p + 6q$.\nOne side of the triangle $= (12p + 6q) \\div 3 = 4p + 2q$.",
+  "mark_scheme": "Adds all four sides, or doubles length + width (1); $12p + 6q$ (1); $4p + 2q$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.2.2",
+  "difficulty": "Intro",
+  "prompt": "Expand $-2(3x - 5)$.",
+  "options": [
+   "$-6x - 10$",
+   "$-6x - 5$",
+   "$-6x + 10$",
+   "$6x - 10$"
+  ],
+  "answer": "C",
+  "explanation": "Multiply both terms by $-2$: $-2 \\times 3x = -6x$ and $-2 \\times (-5) = +10$. A common mistake is to leave the second term negative."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.2.2",
+  "difficulty": "Standard",
+  "prompt": "Expand and simplify $(x - 3)(x + 7)$.",
+  "options": [
+   "$x^2 - 21$",
+   "$x^2 - 4x - 21$",
+   "$x^2 + 4x - 21$",
+   "$x^2 + 4x + 4$"
+  ],
+  "answer": "C",
+  "explanation": "The four products are $x^2$, $+7x$, $-3x$ and $-21$, and $7x - 3x = 4x$. The answer $x^2 - 21$ leaves out the two middle products."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C2.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A rectangular sheet of metal has length $(2x + 5)$ cm and width $(x + 3)$ cm. A square of side $x$ cm is cut out of it.\nFind an expression for the area of metal that is left. Give your answer in its simplest form.",
+  "marks": 4,
+  "model_answer": "Area of the rectangle $= (2x + 5)(x + 3) = 2x^2 + 6x + 5x + 15 = 2x^2 + 11x + 15$.\nArea left $= 2x^2 + 11x + 15 - x^2 = x^2 + 11x + 15$ cm².",
+  "mark_scheme": "At least three of $2x^2$, $6x$, $5x$ and 15 (1); $2x^2 + 11x + 15$ (1); subtracts $x^2$ (1); $x^2 + 11x + 15$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.2.3",
+  "difficulty": "Standard",
+  "prompt": "Factorise fully $12x^2 - 18xy$.",
+  "options": [
+   "$3x(4x - 6y)$",
+   "$6(2x^2 - 3xy)$",
+   "$6x(2x - 3y)$",
+   "$6x(2x - 18y)$"
+  ],
+  "answer": "C",
+  "explanation": "The highest common factor of the two terms is $6x$, and $6x(2x - 3y)$ expands to $12x^2 - 18xy$. The forms $3x(4x - 6y)$ and $6(2x^2 - 3xy)$ are also equal to it, but their brackets still have a common factor."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.2.3",
+  "difficulty": "Intro",
+  "prompt": "What is the highest common factor of $8a^2b$ and $20ab^2$?",
+  "options": [
+   "$2ab$",
+   "$4ab$",
+   "$4a^2b^2$",
+   "$40a^2b^2$"
+  ],
+  "answer": "B",
+  "explanation": "The highest common factor of 8 and 20 is 4. Both terms contain at least one $a$ and at least one $b$, so the answer is $4ab$. The expression $40a^2b^2$ is the lowest common multiple."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "MA-0580-C2.2.3",
+  "difficulty": "Standard",
+  "prompt": "Thandi factorises $15p^2q + 10pq - 5p$ and writes $5p(3pq + 2q)$.\nExplain what Thandi has done wrong, write the correct factorisation, and show by expanding that your answer is right.",
+  "marks": 3,
+  "model_answer": "Thandi has left out the last term. Dividing $-5p$ by $5p$ gives $-1$, not nothing, so the bracket must have three terms.\nThe correct answer is $5p(3pq + 2q - 1)$.\nCheck: $5p \\times 3pq + 5p \\times 2q - 5p \\times 1 = 15p^2q + 10pq - 5p$.",
+  "mark_scheme": "The bracket needs a third term, $-1$, because $-5p \\div 5p = -1$ (1); $5p(3pq + 2q - 1)$ (1); correct expansion back to the original expression (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.4.1",
+  "difficulty": "Standard",
+  "prompt": "Which expression is equal to $5y^{-3}$?",
+  "options": [
+   "$\\frac{1}{5y^3}$",
+   "$\\frac{5}{y^3}$",
+   "$-5y^3$",
+   "$-15y$"
+  ],
+  "answer": "B",
+  "explanation": "The index $-3$ belongs only to the $y$, so $5y^{-3} = 5 \\times \\frac{1}{y^3} = \\frac{5}{y^3}$. Putting the 5 in the denominator would need brackets, as in $(5y)^{-3}$, and a negative index does not make the value negative."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.4.1",
+  "difficulty": "Standard",
+  "prompt": "Solve $7^{x - 2} = 1$.",
+  "options": [
+   "$x = 0$",
+   "$x = 1$",
+   "$x = 2$",
+   "$x = 3$"
+  ],
+  "answer": "C",
+  "explanation": "Any non-zero number to the power 0 is 1, so $x - 2 = 0$ and $x = 2$. Here it is the whole index that is 0, not $x$."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-C2.4.1",
+  "difficulty": "Standard",
+  "prompt": "Use what you know about positive, zero and negative indices.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Solve $2^x = 128$.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Solve $10^y = 0.001$.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Find the value of $4a^0 + 2a^{-1}$ when $a = 5$.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) $2^7 = 128$, so $x = 7$.\n(b) $0.001 = \\frac{1}{1000} = 10^{-3}$, so $y = -3$.\n(c) $4 \\times 5^0 + 2 \\times 5^{-1} = 4 \\times 1 + 2 \\times \\frac{1}{5} = 4.4$.",
+  "mark_scheme": "(a) 7 (1). (b) $-3$ (1). (c) $4a^0 = 4$ or $2a^{-1} = \\frac{2}{5}$ (1); 4.4 or $4\\frac{2}{5}$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.4.2",
+  "difficulty": "Intro",
+  "prompt": "Simplify $(3x^4)^2$.",
+  "options": [
+   "$3x^8$",
+   "$6x^8$",
+   "$9x^6$",
+   "$9x^8$"
+  ],
+  "answer": "D",
+  "explanation": "Everything in the bracket is squared: $3^2 = 9$ and $(x^4)^2 = x^{4 \\times 2} = x^8$. The indices are multiplied, not added, and the 3 is squared, not doubled."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.4.2",
+  "difficulty": "Standard",
+  "prompt": "Simplify $8a^6 \\div 2a^{-2}$.",
+  "options": [
+   "$4a^{-3}$",
+   "$4a^4$",
+   "$4a^8$",
+   "$6a^8$"
+  ],
+  "answer": "C",
+  "explanation": "Divide the numbers, $8 \\div 2 = 4$, and subtract the indices, $6 - (-2) = 8$. Working out $6 - 2$ instead gives $a^4$, and dividing the indices gives $a^{-3}$."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C2.4.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Simplify $\\frac{6x^7y^2 \\times 2x^{-3}y}{4x^2y^5}$.",
+  "marks": 3,
+  "model_answer": "Numerator: $6 \\times 2 = 12$, $x^{7 + (-3)} = x^4$ and $y^{2 + 1} = y^3$, giving $12x^4y^3$.\n$\\frac{12x^4y^3}{4x^2y^5} = 3x^{4 - 2}y^{3 - 5} = 3x^2y^{-2}$.",
+  "mark_scheme": "Numerator $12x^4y^3$ (1); two of $3$, $x^2$ and $y^{-2}$ correct (1); $3x^2y^{-2}$ or $\\frac{3x^2}{y^2}$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.5.1",
+  "difficulty": "Intro",
+  "prompt": "Which expression means 7 less than three times $n$?",
+  "options": [
+   "$3n - 7$",
+   "$7 - 3n$",
+   "$3(n - 7)$",
+   "$n^3 - 7$"
+  ],
+  "answer": "A",
+  "explanation": "Three times $n$ is $3n$, and 7 less than that is $3n - 7$. Writing $7 - 3n$ follows the order of the words but takes $3n$ away from 7. In $3(n - 7)$ the 7 is subtracted before multiplying."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.5.1",
+  "difficulty": "Standard",
+  "prompt": "At a museum, 2 adults and 3 children pay \\$31, and 1 adult and 5 children pay \\$33. An adult ticket costs $a$ dollars and a child ticket costs $c$ dollars. Which pair of equations is correct?",
+  "options": [
+   "$2a + 3c = 31$ and $a + 5c = 33$",
+   "$3a + 2c = 31$ and $5a + c = 33$",
+   "$2a + 3c = 33$ and $a + 5c = 31$",
+   "$5ac = 31$ and $6ac = 33$"
+  ],
+  "answer": "A",
+  "explanation": "Two adult tickets cost $2a$ and three child tickets cost $3c$, so the first group pays $2a + 3c = 31$. In the same way, the second group pays $a + 5c = 33$. Each number multiplies the price of its own type of ticket."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-C2.5.1",
+  "difficulty": "Standard",
+  "prompt": "A tank holds 900 litres of water. Water drains out at a steady rate of $d$ litres per minute. After $t$ minutes the tank holds $V$ litres.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write a formula for $V$ in terms of $d$ and $t$.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "On another day the tank again starts with 900 litres. Water drains out at the same rate while a hose adds 15 litres per minute. Write a new formula for $V$.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) $dt$ litres have drained out, so $V = 900 - dt$.\n(b) $V = 900 - dt + 15t$",
+  "mark_scheme": "(a) $dt$ seen (1); $V = 900 - dt$ (1). (b) $V = 900 - dt + 15t$ or equivalent (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.5.2",
+  "difficulty": "Intro",
+  "prompt": "Solve $4x - 7 = 2x + 9$.",
+  "options": [
+   "$x = 1$",
+   "$x = 8$",
+   "$x = 16$",
+   "$x = 32$"
+  ],
+  "answer": "B",
+  "explanation": "Subtracting $2x$ from both sides gives $2x - 7 = 9$, and adding 7 gives $2x = 16$, so $x = 8$. Subtracting 7 from the right-hand side instead of adding it gives $x = 1$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.5.2",
+  "difficulty": "Standard",
+  "prompt": "A learner solves $2(x - 3) = 5x + 9$ in four lines.\nLine 1: $2x - 6 = 5x + 9$\nLine 2: $-6 = 3x + 9$\nLine 3: $3 = 3x$\nLine 4: $x = 1$\nIn which line is the first mistake?",
+  "options": [
+   "Line 1",
+   "Line 2",
+   "Line 3",
+   "Line 4"
+  ],
+  "answer": "C",
+  "explanation": "To remove the $+9$, subtract 9 from both sides: $-6 - 9 = -15$, so line 3 should be $-15 = 3x$, which gives $x = -5$. The learner added 9 to the left-hand side instead."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C2.5.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Sefu thinks of a number. Multiplying it by 6 and then subtracting 9 gives the same result as adding 4 to it and then multiplying by 3.\nForm an equation and solve it to find Sefu's number.",
+  "marks": 4,
+  "model_answer": "Let the number be $n$. Then $6n - 9 = 3(n + 4)$.\n$6n - 9 = 3n + 12$\n$3n = 21$\n$n = 7$",
+  "mark_scheme": "$6n - 9$ or $3(n + 4)$ (1); correct equation (1); $3n = 21$ (1); 7 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.5.3",
+  "difficulty": "Standard",
+  "prompt": "Which values satisfy both $3x + y = 11$ and $x - y = 5$?",
+  "options": [
+   "$x = 3,\\ y = 2$",
+   "$x = 4,\\ y = -1$",
+   "$x = 4,\\ y = 1$",
+   "$x = 7,\\ y = 2$"
+  ],
+  "answer": "B",
+  "explanation": "Adding the equations gives $4x = 16$, so $x = 4$, and then $4 - y = 5$ gives $y = -1$. The pair $x = 3$, $y = 2$ fits only the first equation and $x = 7$, $y = 2$ fits only the second."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.5.3",
+  "difficulty": "ExamLevel",
+  "prompt": "At a café, 2 coffees and 3 muffins cost \\$11.50, and 4 coffees and 1 muffin cost \\$13.50. What is the price of one muffin?",
+  "options": [
+   "\\$1.90",
+   "\\$2.30",
+   "\\$2.70",
+   "\\$2.90"
+  ],
+  "answer": "A",
+  "explanation": "With prices $c$ and $m$ in dollars, $2c + 3m = 11.50$ and $4c + m = 13.50$. Doubling the first equation gives $4c + 6m = 23$, and subtracting the second gives $5m = 9.50$, so $m = 1.90$. The value 2.90 is the price of a coffee."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C2.5.3",
+  "difficulty": "Standard",
+  "prompt": "Solve the simultaneous equations.\n$5x + 2y = 4$\n$3x - 4y = 18$",
+  "marks": 3,
+  "model_answer": "Multiply the first equation by 2: $10x + 4y = 8$.\nAdd the second equation: $13x = 26$, so $x = 2$.\nSubstitute: $10 + 2y = 4$, so $2y = -6$ and $y = -3$.",
+  "mark_scheme": "A correct method to eliminate one unknown (1); $x = 2$ (1); $y = -3$ (1)."
+ }
+]

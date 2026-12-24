@@ -1,0 +1,552 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.3.1",
+  "difficulty": "Standard",
+  "prompt": "A region has good rain and fertile soil, but its harvest has fallen by half in two years because farmers have fled from fighting. Which type of factor is reducing the food supply?",
+  "options": [
+   "Natural and climatic",
+   "Natural and biological",
+   "Human and technological",
+   "Human and political"
+  ],
+  "answer": "D",
+  "explanation": "Conflict is a human, political factor. It empties fields and can destroy roads, stores and markets. The good rain and soil show that natural conditions are not the cause."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.3.1",
+  "difficulty": "Standard",
+  "prompt": "Swarms of desert locusts multiplied after unusually heavy rain and ate crops across a dry region. What does this show about natural factors that reduce food supply?",
+  "options": [
+   "Dry regions are not affected by any natural pests",
+   "Pests damage only crops that are already short of water",
+   "One natural event can create the conditions for another",
+   "Heavy rain always increases the harvest in dry regions"
+  ],
+  "answer": "C",
+  "explanation": "The rain made soil damp and helped plants to grow, which gave the insects places to breed and food to eat. Rain that seems helpful can therefore lead to crop losses."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-10.3.1",
+  "difficulty": "Standard",
+  "prompt": "Explain two natural factors and two human factors that can reduce the supply of food in a country.",
+  "marks": 8,
+  "model_answer": "Drought is one natural factor. When rain fails, crops wilt and pasture dries up, so harvests are smaller and animals die. Pests and diseases are another. Insects or fungal diseases can spread quickly through a field where only one crop is grown and destroy most of it. War is a human factor. Farmers may leave their land, and damaged roads prevent food from reaching markets. Overgrazing is also a human factor. When too many animals eat the grass, the bare soil is removed by wind and rain, so less can be grown in future.",
+  "mark_scheme": "first natural factor (1); explained effect on food supply (1); second natural factor (1); explained effect (1); first human factor (1); explained effect (1); second human factor (1); explained effect (1). Natural factors may include drought, floods, storms, pests or poor soil. Human factors may include conflict, overgrazing, poverty, rising prices, lack of investment or crops grown for biofuel"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.3.2",
+  "difficulty": "Standard",
+  "prompt": "After a poor harvest, families in a low-income country sell their oxen in order to buy food. Why may this make the next harvest smaller too?",
+  "options": [
+   "Their fields will receive less rain in the next year",
+   "They will have no animals to plough their fields",
+   "Their crops will be eaten by the oxen they have sold",
+   "They will have more food than they are able to eat"
+  ],
+  "answer": "B",
+  "explanation": "Selling an important farm input solves today's hunger but reduces tomorrow's production. Food insecurity can therefore trap families in a cycle of poverty."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "In a high-income country 8% of households are food insecure, although shops are full. Which problem is most likely to be found among these households?",
+  "options": [
+   "Famine that leads to a very large number of deaths",
+   "Mass migration to refugee camps in another country",
+   "Ill health caused by cheap foods with few nutrients",
+   "Loss of farmland, as families eat the seed for next year"
+  ],
+  "answer": "C",
+  "explanation": "In HICs food insecurity is usually caused by low income. People may skip meals or depend on cheap processed food, which can cause obesity, diabetes and poor concentration. Famine and mass flight are problems of extreme shortage."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-10.3.2",
+  "difficulty": "Standard",
+  "prompt": "Compare the problems caused by food insecurity in LICs and in HICs.",
+  "marks": 4,
+  "model_answer": "In LICs, food insecurity can affect a large part of the population. Children may be too short for their age because of long-term undernutrition, and a severe shortage can cause famine or force people to migrate. In HICs, it usually affects a minority of poorer households, who may depend on food banks and eat cheap, unhealthy food. In both types of country, hungry children find it hard to learn at school, so their future earnings may be reduced.",
+  "mark_scheme": "problem in LICs, such as undernutrition, famine or migration (1); problem in HICs, such as poor diet, obesity or use of food banks (1); contrast in scale or severity (1); similarity, such as poor health, weaker learning or lower productivity (1). Maximum 1 if only one type of country is covered"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.3.3",
+  "difficulty": "Intro",
+  "prompt": "Which strategy increases food supply by reducing losses after the harvest?",
+  "options": [
+   "Storing grain in sealed metal silos",
+   "Planting seeds that resist drought",
+   "Adding fertiliser to young plants",
+   "Pumping river water onto the fields"
+  ],
+  "answer": "A",
+  "explanation": "Sealed stores keep out rats, insects and damp, so more of the food that has been grown can be eaten. The other strategies aim to raise the size of the harvest itself."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.3.3",
+  "difficulty": "Standard",
+  "prompt": "A project increases maize yields from 1.6 to 2.4 tonnes per hectare, and the farmed area stays at 5000 hectares. How much extra maize is produced each year?",
+  "options": [
+   "800 tonnes",
+   "4000 tonnes",
+   "8000 tonnes",
+   "12 000 tonnes"
+  ],
+  "answer": "B",
+  "explanation": "The extra yield is 2.4 − 1.6 = 0.8 tonnes per hectare, so 0.8 × 5000 = 4000 tonnes. The answers of 8000 and 12 000 tonnes are the total harvests before and after the project."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-10.3.3",
+  "difficulty": "Standard",
+  "prompt": "Scientists have produced a type of rice that survives two weeks under floodwater. The seed costs more than ordinary seed.\n\nExplain how this seed could increase food supply, and give one reason why some farmers may not use it.",
+  "marks": 3,
+  "model_answer": "Floods often kill ordinary rice, so a farmer can lose the whole crop. If the new rice survives, there will still be a harvest to eat and sell, and supply will vary less from year to year. Some poor farmers may not be able to afford the more expensive seed unless they can borrow money.",
+  "mark_scheme": "crop survives flooding (1); so harvest is larger or more reliable (1); reason for not using it, such as cost, lack of information, distrust or few suppliers (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.3.4",
+  "difficulty": "Standard",
+  "prompt": "Free grain from abroad is sent to a district for three years, although its harvests recovered after the first year. What is the most likely effect on local farmers?",
+  "options": [
+   "They earn less, because free grain lowers local prices",
+   "They earn more, because free grain raises local prices",
+   "They grow more, because buyers prefer to pay for grain",
+   "They are not affected, because food aid is always free"
+  ],
+  "answer": "A",
+  "explanation": "People do not need to buy grain that they can get free, so demand and prices fall. Farmers may then plant less, which can create dependency on aid."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A district has full markets, but its poorest families lost their income when a flood closed the local factory. Which form of help would improve their food security best without harming local traders?",
+  "options": [
+   "Cash payments to the poorest families",
+   "Free seed for the next planting season",
+   "A ban on sales of food from other areas",
+   "Free rice shipped from a donor country"
+  ],
+  "answer": "A",
+  "explanation": "Food is available but the families cannot afford it. Cash lets them buy it quickly and supports traders. Imported rice would compete with the traders, and factory workers may have no land on which to plant seed."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-10.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Since 2005 Ethiopia's Productive Safety Net Programme has given food or cash to several million people in areas that are often short of food. Most of those who are able to work must help on projects such as building terraces and roads.\n\nEvaluate how far this approach to food aid can improve food security.",
+  "marks": 6,
+  "model_answer": "The programme gives help every year to families who are known to be at risk, so they are less likely to sell their animals or tools when the harvest fails. The projects also improve future food supply. Terraces reduce soil erosion and hold water in the soil, and new roads allow farmers to reach markets. However, the scheme needs a great deal of money and could stop if donors reduced their support. Payments may also be too small when food prices rise or a severe drought occurs, and time spent on projects may be taken from a family's own farm. Overall, it is more sustainable than sending emergency food alone because it deals with some of the causes of food insecurity, but it cannot protect people from every shock.",
+  "mark_scheme": "immediate benefit, such as preventing hunger or the sale of animals (1); long-term benefit of terraces or roads (1); explained link to food supply (1); limitation, such as cost or reliance on donors (1); second limitation, such as low payments, drought or time lost (1); supported judgement (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.3.5",
+  "difficulty": "Standard",
+  "prompt": "On sloping fields a farmer builds low lines of stones that follow the contours. How do they reduce soil erosion?",
+  "options": [
+   "They slow the runoff, so soil is dropped and water soaks in",
+   "They cover the soil fully, so wind and rain cannot reach it",
+   "They make the slope steeper, so water leaves the field faster",
+   "They bind the soil with roots, so it cannot be blown away"
+  ],
+  "answer": "A",
+  "explanation": "Slower water has less energy to carry soil and more time to infiltrate. Only plants have roots to bind soil, and lines of stones do not cover the whole field."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A project on the edge of a desert planted two million seedlings of one foreign tree species. After four years 85% were dead. In a nearby area farmers protected native trees that sprouted from old roots, and most survived. What is the best lesson?",
+  "options": [
+   "Deserts cannot be stopped from spreading by using any trees",
+   "Tree projects should be judged by the number that are planted",
+   "Local species cared for by local people are more sustainable",
+   "Planting more foreign seedlings always raises the survival rate"
+  ],
+  "answer": "C",
+  "explanation": "Native trees are adapted to the climate, have established roots and are looked after by people who benefit from them. The number of trees planted says little if most of them die."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-10.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "In a dry area overgrazing is causing desertification. The government could fence off the land for ten years, or it could help herders to rotate their animals between pastures.\n\nEvaluate both strategies. Which is more sustainable?",
+  "marks": 6,
+  "model_answer": "Fencing off the land would allow grass to grow back without disturbance, and its roots would hold the soil in place. However, herders would lose their pasture for ten years. They might become poorer or move their animals elsewhere and damage new areas. Fences are also expensive to build and guard over a large area. Rotating animals gives each pasture time to recover while others are used, so families keep their income. It costs little and builds on the knowledge of the herders. It works only if everyone follows the plan, which may be difficult in a drought. I think rotation is more sustainable because it protects both the soil and people's livelihoods, although the most damaged areas may need to be fenced first.",
+  "mark_scheme": "strength of fencing, such as recovery of plants and soil (1); weakness of fencing, such as loss of livelihood, cost or pressure moved elsewhere (1); strength of rotation, such as recovery with continued use (1); weakness of rotation, such as need for cooperation or drought (1); one point developed (1); supported judgement that refers to sustainability (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.3.6",
+  "difficulty": "Standard",
+  "prompt": "Before its civil war worsened, Yemen already imported about 90% of its food. Why did fighting around its ports cause severe food insecurity?",
+  "options": [
+   "Food imports were not important to people in the cities",
+   "Fighting raised the amount of food grown in the country",
+   "Most of the country's food was exported through the ports",
+   "Little food could be grown to replace delayed imports"
+  ],
+  "answer": "D",
+  "explanation": "A dry country that depends on imports is very vulnerable when ships cannot unload. Shortages push up prices just as many people are losing their income."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.3.6",
+  "difficulty": "ExamLevel",
+  "prompt": "In southern Niger farmers have protected trees that regrow naturally among their crops on about 5 million hectares. Studies estimate that this has added about 500 000 tonnes of grain a year. How could trees in a field increase the harvest?",
+  "options": [
+   "They use up nutrients so that weeds cannot grow in the soil",
+   "They shelter the soil and their leaves add nutrients to it",
+   "They take the place of crops, so there is less land to farm",
+   "They shade the crops so fully that no water is ever needed"
+  ],
+  "answer": "B",
+  "explanation": "Trees reduce wind erosion and evaporation, and fallen leaves add organic matter. They also provide fodder and firewood. They are kept at a low enough density for crops to grow between them."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-10.3.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Choose one named country or area that has experienced food insecurity. Name it before you answer.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain two causes of food insecurity there.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Describe two problems that food insecurity has caused.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Evaluate one or more strategies used to increase food supply there.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "Malawi.\n(a) Most people live in rural areas and depend on crops watered only by rain. In early 2024 a drought linked to El Niño damaged the maize crop, and the government declared a state of disaster in 23 of its 28 districts. Poverty is another cause. Many families farm very small plots and cannot afford fertiliser, so their yields are low and they have no savings to buy food when prices rise.\n(b) About 5.7 million people were expected to be short of food between October 2024 and March 2025. Long-term undernutrition also means that more than a third of children under five are too short for their age.\n(c) From the 2005/06 season the government subsidised fertiliser and improved maize seed for small farmers. Maize harvests rose sharply over the next two years, although good rain also helped. The subsidy was expensive, and it did not protect farmers from drought because the crops still depended on rain. A large irrigation scheme is now being built in the Shire Valley. It should make harvests there more reliable, but it will serve only one part of the country. Overall, the subsidy increased food supply quickly, but irrigation and more varied crops are needed for lasting food security.",
+  "mark_scheme": "(a) two causes, first identified (1) and explained for the named place (1); second identified (1) and explained (1). (b) any two problems, such as hunger (1); dependence on aid (1); stunting or illness (1); higher prices (1); migration (1). (c) strategy described with detail from the place (1); success explained (1); limitation explained (1); supported judgement (1). Maximum 7 of 10 marks if no place is named"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.4.1",
+  "difficulty": "Standard",
+  "prompt": "Nuclear power stations release very little carbon dioxide while they run. Why is nuclear energy still classed as non-renewable?",
+  "options": [
+   "Its fuel is burned like coal inside a boiler",
+   "Its waste stays dangerous for a very long time",
+   "Its power stations cost a large sum to build",
+   "Its uranium fuel comes from a limited supply"
+  ],
+  "answer": "D",
+  "explanation": "A renewable source is replaced naturally as it is used, but uranium ore is mined and will not be renewed. Waste and cost are real disadvantages, but they do not decide how it is classed. Uranium is split in a reactor, not burned."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.4.1",
+  "difficulty": "Intro",
+  "prompt": "Which list contains only renewable sources of energy?",
+  "options": [
+   "Hydroelectric, gas, wind",
+   "Wind, tidal, geothermal",
+   "Solar, nuclear, wave",
+   "Biomass, oil, tidal"
+  ],
+  "answer": "B",
+  "explanation": "Wind, tides and heat from the Earth are not used up when they produce energy. Nuclear power uses uranium, and oil and gas are fossil fuels, so all three are non-renewable."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "GG-0460-10.4.1",
+  "difficulty": "Standard",
+  "prompt": "A village has 600 hectares of woodland. Each hectare grows 2 tonnes of new wood a year. The village has 900 people, and each person uses 1.5 tonnes of fuelwood a year.\n\nUse calculations to decide whether fuelwood is a renewable or a non-renewable resource in this village. State one change that could alter your decision.",
+  "marks": 4,
+  "model_answer": "Growth = 600 × 2 = 1200 tonnes a year.\nUse = 900 × 1.5 = 1350 tonnes a year.\nThe village uses 150 tonnes more each year than the woodland grows, so the wood is being used up and is a non-renewable resource here. If efficient stoves reduced the amount of wood each person used, it could become renewable.",
+  "mark_scheme": "growth of 1200 tonnes (1); use of 1350 tonnes (1); non-renewable because use is greater than growth (1); suitable change, such as efficient stoves, tree planting, another fuel or fewer users (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.5.1",
+  "difficulty": "Standard",
+  "prompt": "Which change is most likely to reduce the energy consumption of a household, although world consumption is rising?",
+  "options": [
+   "Moving to a house with twice as many rooms",
+   "Changing from a bicycle to a motor scooter",
+   "Buying an air conditioner for hot summers",
+   "Replacing old light bulbs with LED bulbs"
+  ],
+  "answer": "D",
+  "explanation": "LED bulbs give the same light with much less electricity. Cooling, motor transport and larger homes all increase use, and similar choices by billions of people help to explain the world trend."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.5.1",
+  "difficulty": "ExamLevel",
+  "prompt": "In 20 years a country's population grew from 40 million to 50 million, and its yearly energy use for each person grew from 20 to 32 units. By how much did its total energy use rise?",
+  "options": [
+   "25%",
+   "60%",
+   "85%",
+   "100%"
+  ],
+  "answer": "D",
+  "explanation": "Total use rose from 40 million × 20 = 800 million units to 50 million × 32 = 1600 million units, so it doubled. Adding 25% and 60% to get 85% is a mistake, because the extra people also use more energy each."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-10.5.1",
+  "difficulty": "Standard",
+  "prompt": "Explain why the global production and the global consumption of energy have both been increasing.",
+  "marks": 5,
+  "model_answer": "The population of the world is growing, so more homes, schools and vehicles need energy. As countries develop, people can afford refrigerators, cars and air conditioning, and each person uses more. New factories in MICs also need large amounts of electricity. Production has risen to meet this demand and because of new technology. For example, deep-water drilling allows companies to reach oil that could not be used before, and cheaper solar panels have made it easier to produce renewable electricity.",
+  "mark_scheme": "population growth (1); higher incomes mean more appliances or vehicles (1); industrialisation (1); more transport or trade (1); growth of data centres and digital technology (1); technology allows new reserves to be reached (1); lower cost of renewable energy (1); governments or companies invest to meet demand (1). Maximum 5. Maximum 4 if only consumption or only production is explained"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.5.2",
+  "difficulty": "Intro",
+  "prompt": "What does it mean if a country has an energy deficit?",
+  "options": [
+   "It produces all of its energy from fossil fuels",
+   "It exports more energy than it imports",
+   "It uses less energy than it did in the past",
+   "It uses more energy than it produces"
+  ],
+  "answer": "D",
+  "explanation": "A country with a deficit must import energy or go without. A country that produces more than it needs has a surplus and can export energy."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.5.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Four countries each import half of their energy. Which country has the greatest energy security?",
+  "options": [
+   "One that uses a pipeline through a war zone",
+   "One that buys from the cheapest seller each day",
+   "One that imports from one nearby country",
+   "One that imports from eight stable countries"
+  ],
+  "answer": "D",
+  "explanation": "With many reliable suppliers, the loss of one has a small effect. A single supplier or route is a weak point, and daily buying leaves a country open to sudden price rises."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-10.5.2",
+  "difficulty": "Standard",
+  "prompt": "Norway exports most of the oil and gas that it produces. Japan produces only about 15% of the energy that it needs.\n\nExplain why energy security is a greater concern for Japan, and suggest two ways in which Japan could improve it.",
+  "marks": 5,
+  "model_answer": "Norway has an energy surplus, so it can meet its own needs and earn money from exports. Japan has a large deficit because it has very little oil, gas or coal of its own. It depends on fuel that arrives by sea, so a war or a sudden rise in world prices could leave factories and homes short of energy or make energy very expensive. Japan could produce more at home, for example by building offshore wind farms. It could also reduce demand by using energy more efficiently in buildings.",
+  "mark_scheme": "Norway has a surplus and Japan a deficit (1); Japan depends on imports (1); risk explained, such as conflict, blocked routes or price rises (1); any two ways: more renewable energy at home (1); more nuclear energy (1); greater efficiency (1); stored reserves (1); more suppliers (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.5.3",
+  "difficulty": "Standard",
+  "prompt": "In one low-income country most rural homes cook with fuelwood, while homes in the capital use bottled gas. What best explains the difference?",
+  "options": [
+   "Gas is produced only from resources found beneath cities",
+   "Wood gives less smoke indoors than bottled gas would give",
+   "Rural people need less heat to cook the same amount of food",
+   "Rural incomes are lower and wood can be gathered nearby"
+  ],
+  "answer": "D",
+  "explanation": "Bottled gas must be bought and delivered, while wood can often be collected without paying. Wood produces far more smoke, which harms the people who cook."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.5.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Two high-income countries have the same income per person. One produces 70% of its electricity from hydroelectric power and the other produces 5%. Which difference between them is most likely to explain this?",
+  "options": [
+   "Level of development",
+   "Relief and rainfall",
+   "Skills of the engineers",
+   "Demand for electricity"
+  ],
+  "answer": "B",
+  "explanation": "Hydroelectric power needs steep valleys and plenty of water. The two countries have the same income, so physical geography is a better explanation than development or skills."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-10.5.3",
+  "difficulty": "Standard",
+  "prompt": "Explain why HICs and LICs often use different types of energy. Then explain one reason why the types of energy used can vary within a single country.",
+  "marks": 5,
+  "model_answer": "People and governments in HICs can afford power stations, national grids and expensive technology, such as nuclear reactors and offshore wind turbines. They also use large amounts of oil for private cars. In many LICs, rural homes are far from the grid and families have low incomes, so they rely on fuelwood or charcoal. Within a country, resources differ from place to place. Sunny, dry regions may use solar farms, while windy coasts are better for wind power.",
+  "mark_scheme": "HICs can afford advanced technology or grids (1); HICs have high use of oil or electricity for transport, homes or industry (1); many people in LICs use fuelwood or other biomass (1); because of low income or lack of a grid (1); variation within a country explained by resources, climate, relief, income or an urban and rural difference (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.6.1",
+  "difficulty": "Standard",
+  "prompt": "A country needs electricity that can be increased within minutes on a calm winter evening. Which source would be most suitable?",
+  "options": [
+   "An onshore wind farm",
+   "A tidal power station at low tide",
+   "A gas-fired power station",
+   "A solar farm with no batteries"
+  ],
+  "answer": "C",
+  "explanation": "Gas turbines can be turned up quickly at any time. There is no sunlight in the evening and little wind on a calm night, and tidal output depends on the time of the tide. The disadvantage of gas is that it releases carbon dioxide."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.6.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A large dam would provide clean electricity for 2 million people, but its reservoir would flood the homes of 30 000 people. Which statement describes this scheme most accurately?",
+  "options": [
+   "Its energy is non-renewable, because it floods farmland",
+   "Its social costs show that it would produce no benefit",
+   "Its energy is renewable, but it has serious social costs",
+   "It has no disadvantages, because it burns no fossil fuel"
+  ],
+  "answer": "C",
+  "explanation": "Water is replaced by the water cycle, so the energy is renewable. A renewable source can still harm people and habitats, and a judgement must weigh both sides."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-10.6.1",
+  "difficulty": "Standard",
+  "prompt": "Compare the advantages and disadvantages of coal and solar power for producing electricity.",
+  "marks": 6,
+  "model_answer": "Coal can produce electricity at any time of day, while solar panels produce nothing at night and less when it is cloudy. Coal is non-renewable and will run out, but sunlight will not. Burning coal releases carbon dioxide, which contributes to climate change, and other gases that harm health. Solar panels release no gases while they are working, although making them uses energy and materials. Coal must be bought throughout the life of the power station, while sunlight is free once the panels have been paid for. However, a solar farm needs a large area of land to produce as much electricity as a coal power station.",
+  "mark_scheme": "coal is reliable at any time (1); solar varies with daylight or weather (1); coal is non-renewable and solar is renewable (1); coal releases carbon dioxide, which adds to climate change (1); coal releases pollutants that harm health (1); solar has no emissions while operating (1); fuel cost of coal compared with free sunlight (1); solar needs a large area (1); mining coal damages land (1); mining coal is dangerous (1). Maximum 6. Maximum 4 if there is no direct comparison"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.6.2",
+  "difficulty": "Standard",
+  "prompt": "In fracking, water, sand and chemicals are pumped into rock at high pressure. How does this increase energy supplies?",
+  "options": [
+   "It turns the rock into a liquid fuel for vehicles",
+   "It heats the rock so that steam can drive turbines",
+   "It fills the rock so that water can be stored for HEP",
+   "It cracks the rock so that trapped gas can flow out"
+  ],
+  "answer": "D",
+  "explanation": "Fracking opens small cracks in shale and the sand holds them open, so gas or oil can be collected from rock that was once too difficult to use. Using hot rock to produce steam is geothermal energy."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.6.2",
+  "difficulty": "Standard",
+  "prompt": "A country has 5 million homes without electricity. A mini-grid powered by the sun costs \\$90 000 and supplies 150 homes. How much would it cost to supply all of the homes in this way?",
+  "options": [
+   "\\$600 million",
+   "\\$3 billion",
+   "\\$30 billion",
+   "\\$450 billion"
+  ],
+  "answer": "B",
+  "explanation": "The cost is \\$90 000 ÷ 150 = \\$600 for each home, and \\$600 × 5 million = \\$3000 million, or \\$3 billion. \\$450 billion comes from multiplying the number of homes by \\$90 000 without dividing by the 150 homes that each grid supplies."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-10.6.2",
+  "difficulty": "Standard",
+  "prompt": "Describe three different ways in which a country could increase its energy supplies. Give one example of the technique or technology used in each.",
+  "marks": 6,
+  "model_answer": "It could look for new reserves of fossil fuels, for example by using ships to drill for oil in deep water. It could develop renewable energy, for example by building wind turbines in shallow seas where winds are strong. It could also import energy from other countries, for example by laying an electricity cable under the sea to a neighbour that has a surplus.",
+  "mark_scheme": "first way (1); example of technique (1); second way (1); example of technique (1); third way (1); example of technique (1). Ways may include new fossil fuel reserves, renewable energy, nuclear power, imports or biofuels"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.6.3",
+  "difficulty": "Standard",
+  "prompt": "An electricity company charges less at night than in the early evening. How does this help to manage energy supplies?",
+  "options": [
+   "It makes power stations produce most in the evening",
+   "It stops people from using any energy after sunset",
+   "It increases the total amount of energy people need",
+   "It moves some demand away from the busiest time"
+  ],
+  "answer": "D",
+  "explanation": "If people wash clothes or charge cars at night, the evening peak is lower. Fewer power stations are then needed just to meet a short period of high demand."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.6.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A government can spend \\$10 million on one of four schemes. Which scheme would do most to cut both energy use and the bills of poor families for many years?",
+  "options": [
+   "Insulating 5000 old, cold homes",
+   "Giving every home a second heater",
+   "Paying one winter's heating bills",
+   "Building a large store for imported oil"
+  ],
+  "answer": "A",
+  "explanation": "Insulation keeps heat in, so less energy is needed every winter. Paying bills helps for one winter but does not cut use, stored oil improves security only, and more heaters could increase use."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-10.6.3",
+  "difficulty": "ExamLevel",
+  "prompt": "To manage its energy supplies, a country plans to replace its coal power stations with wind and solar farms within ten years.\n\nEvaluate this strategy. Consider how sustainable it is.",
+  "marks": 7,
+  "model_answer": "The strategy would reduce emissions of carbon dioxide and improve air quality, so fewer people would suffer from lung disease. Wind and sunlight will not run out, and the country would need to import less coal, which improves its energy security. However, supply would fall on calm, cloudy days. The country would need batteries, stored water or links with its neighbours, and these cost money. Ten years is also a short time in which to build new power lines, and coal miners could lose their jobs. Overall, the strategy is sustainable in environmental terms. It will be economically and socially sustainable only if the government invests in storage and trains former miners for new work.",
+  "mark_scheme": "lower emissions or cleaner air (1); renewable source (1); better energy security (1); benefit developed (1); unreliable supply (1); high cost (1); need for storage or new power lines (1); social cost, such as loss of coal jobs (1); supported judgement about sustainability (1). Maximum 7. Maximum 5 if only strengths or only weaknesses are given"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.6.4",
+  "difficulty": "Standard",
+  "prompt": "In 2024 a drought left the Kariba reservoir so low that Zambia, which gets more than 80% of its electricity from hydroelectric power, had power cuts lasting many hours a day. What is the best lesson for managing energy supplies?",
+  "options": [
+   "Stop using any renewable energy",
+   "Export more electricity each year",
+   "Build homes further from the dam",
+   "Use a wider mix of energy sources"
+  ],
+  "answer": "D",
+  "explanation": "Relying on one source is risky, even if the source is renewable. Solar power, for example, would continue to produce electricity during a drought. The problem was a lack of variety, not renewable energy itself."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.6.4",
+  "difficulty": "ExamLevel",
+  "prompt": "France produces about two-thirds of its electricity from nuclear energy. In some hot summers it has had to reduce the output of reactors beside rivers. What is the main reason?",
+  "options": [
+   "Uranium cannot be split when the air is very hot",
+   "People use no electricity at all during hot weather",
+   "Rivers in summer have too much water for the reactors",
+   "Warm water returned to the river could harm its wildlife"
+  ],
+  "answer": "D",
+  "explanation": "Reactors take in river water for cooling and return it warmer. When a river is already hot, rules limit the discharge in order to protect fish and other living things. Hot weather also tends to reduce river flow."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-10.6.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Choose one named country and name it before you answer.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the energy mix of the country.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Explain one positive and one negative impact of the types of energy used there.",
+    "marks": 4
+   },
+   {
+    "label": "c",
+    "prompt": "Evaluate how sustainably the country manages its energy supplies.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "Germany.\n(a) In 2024 oil was the largest source of energy, at just over a third of the total, mainly because it is used for transport. Natural gas supplied about a quarter, renewable sources about a fifth, and coal most of the rest. Electricity is different: nearly 60% of what Germany generated came from renewable sources, and wind was the largest of these. Nuclear power is no longer used, because the last three reactors closed in April 2023.\n(b) A positive impact is that wind and solar power release no carbon dioxide while operating, so emissions from electricity have fallen. A negative impact comes from mining lignite, a type of brown coal, in huge open pits. This destroys farmland and villages, and burning the coal releases large amounts of carbon dioxide.\n(c) Germany aims to produce at least 80% of its electricity from renewable sources by 2030 and to stop using coal for electricity by 2038. This is a sustainable strategy because it reduces emissions and the need for imported fuel. The country had depended on Russia for about 55% of its gas in 2021, so in 2022 it opened a terminal to receive gas by ship from other suppliers. This improved energy security, but gas is still a fossil fuel. Overall, Germany has made good progress with electricity, but it will not be fully sustainable until it has more storage for calm, dark days and stops using coal and gas.",
+  "mark_scheme": "(a) main source identified (1); second source or relative importance (1); further detail, such as a figure or a change over time (1). (b) positive impact (1); explained (1); negative impact (1); explained (1). (c) strategy described for the country (1); strength (1); limitation (1); supported judgement about sustainability (1). Maximum 8 of 11 marks if no country is named"
+ }
+]

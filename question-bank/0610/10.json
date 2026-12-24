@@ -1,0 +1,1414 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.11",
+  "difficulty": "Standard",
+  "prompt": "One sycamore tree is food for 5000 aphids. The aphids are eaten by 200 ladybirds, and the ladybirds are eaten by 5 small birds. What is the shape of the pyramid of numbers, starting from the bottom bar?",
+  "options": [
+   "Very wide, narrower, narrower, very narrow",
+   "Very wide, very narrow, wider, very narrow",
+   "Very narrow, very wide, narrower, very narrow",
+   "Very narrow, narrow, wider, very wide"
+  ],
+  "answer": "C",
+  "explanation": "The bars represent 1, 5000, 200 and 5 organisms, so the bottom bar is very narrow and the second is the widest. A pyramid of numbers does not take account of the large size of the tree."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.11",
+  "difficulty": "Standard",
+  "prompt": "A field contains 8000 snails with a mean mass of 2.5 g. Which value should be used for the snails in a pyramid of biomass?",
+  "options": [
+   "2 kg",
+   "3.2 kg",
+   "20 kg",
+   "200 kg"
+  ],
+  "answer": "C",
+  "explanation": "Biomass is the number of organisms multiplied by their mean mass: $8000 \\times 2.5 = 20\\,000$ g, which is 20 kg. Dividing 8000 by 2.5 gives the incorrect value of 3.2 kg."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-19.2.11",
+  "difficulty": "ExamLevel",
+  "prompt": "In a small meadow there are 900 dandelion plants with a mean mass of 40 g. They are eaten by 4 rabbits with a mean mass of 1500 g. The rabbits are hunted by 1 stoat with a mass of 300 g.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the biomass at each trophic level.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Describe how to draw the pyramid of biomass, using a scale of 1 cm to 2000 g.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "The stoat carries 500 fleas, which feed on its blood. Describe how adding the fleas would change the shape of the pyramid of numbers.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Dandelions: 900 x 40 = 36 000 g. Rabbits: 4 x 1500 = 6000 g. Stoat: 1 x 300 = 300 g.\n(b) Draw the bar for the dandelions, 18 cm wide, at the bottom. Centre the bar for the rabbits, 3 cm wide, on top of it, and then the bar for the stoat, which is 0.15 cm wide. All of the bars should have the same height.\n(c) A new bar for the fleas would be added at the top. It would be much wider than the bars for the stoat and the rabbits.",
+  "mark_scheme": "(a) dandelions 36 000 g (1); rabbits 6000 g (1); stoat 300 g (1). (b) bars in the order dandelions, rabbits, stoat from the bottom (1); bars 18 cm, 3 cm and 0.15 cm wide (1). (c) a bar is added at the top (1); it is wider than the bar for the stoat (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.16",
+  "difficulty": "ExamLevel",
+  "prompt": "At one time of year, each square metre of a sea contains 4 g of microscopic algae and 21 g of the tiny animals that eat them. Why would a pyramid of energy still have its widest bar at the bottom?",
+  "options": [
+   "It shows that each gram of animal contains less energy than a gram of algae",
+   "It shows the energy in the algae that are present at one moment only",
+   "It shows the number of algae, which are much smaller than the animals",
+   "It shows the energy in all of the algae produced over a period of time"
+  ],
+  "answer": "D",
+  "explanation": "The algae reproduce very quickly and are eaten almost as fast, so few are present at any one moment. Over a whole year they pass on much more energy than the animals contain, and a pyramid of energy takes this into account."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.16",
+  "difficulty": "Standard",
+  "prompt": "Which statement gives an advantage of a pyramid of energy over a pyramid of biomass?",
+  "options": [
+   "It shows how many organisms are at each trophic level",
+   "It shows how much energy passes to each trophic level",
+   "It can be drawn without collecting any measurements",
+   "It can be drawn after counting the organisms once"
+  ],
+  "answer": "B",
+  "explanation": "A pyramid of energy shows directly how much energy is transferred, so the efficiency of each transfer can be calculated. The data are actually harder to collect than data for the other pyramids."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-19.2.16",
+  "difficulty": "ExamLevel",
+  "prompt": "Two ecologists study a food chain that begins with a few very large baobab trees. One wants to draw a pyramid of numbers and the other wants to draw a pyramid of energy.\n\nDiscuss the advantages of using a pyramid of energy instead of a pyramid of numbers or a pyramid of biomass.",
+  "marks": 4,
+  "model_answer": "A pyramid of numbers would have a narrow bar at the bottom, because it ignores the large size of the trees. A pyramid of biomass takes size into account, but it shows only the mass present at one time, which can change with the season. A pyramid of energy shows the energy transferred to each trophic level over a period of time. It is always widest at the bottom, because energy is lost at each level, and it allows the efficiency of the transfers to be compared.",
+  "mark_scheme": "any four from: a pyramid of numbers does not take account of the size of organisms (1); a pyramid of biomass shows only the mass present at one time (1); a pyramid of energy shows the energy transferred over a period of time (1); a pyramid of energy is never inverted, or always has the correct pyramid shape (1); the efficiency of energy transfer can be calculated or compared (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.12",
+  "difficulty": "Standard",
+  "prompt": "One fig tree supports 3000 fig wasps. In a pyramid of numbers the bar for the tree is narrower than the bar for the wasps. Why does a pyramid of biomass represent this food chain better?",
+  "options": [
+   "It leaves out the producers in the food chain",
+   "It takes account of the large mass of the tree",
+   "It takes account of the short lives of the wasps",
+   "It leaves out organisms that are very small"
+  ],
+  "answer": "B",
+  "explanation": "A single tree contains far more living material than 3000 tiny wasps. Using mass instead of number gives the tree a wide bar at the bottom."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.12",
+  "difficulty": "ExamLevel",
+  "prompt": "For which food chain would a pyramid of biomass be the greatest improvement on a pyramid of numbers?",
+  "options": [
+   "1 cherry tree → 700 caterpillars → 9 robins",
+   "9000 clover plants → 40 hares → 1 lynx",
+   "20 000 algae → 600 water snails → 12 ducks",
+   "50 000 grass plants → 300 voles → 2 kestrels"
+  ],
+  "answer": "A",
+  "explanation": "The pyramid of numbers for the cherry tree has a very narrow bar at the bottom, which gives a misleading idea of how much food there is. In the other three food chains the numbers already form a pyramid shape."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-19.2.12",
+  "difficulty": "Standard",
+  "prompt": "In a cattle pasture there are 12 cows and about 2400 blood-sucking flies that feed on them.\n\nExplain why a pyramid of biomass gives a better picture of this food chain than a pyramid of numbers. State one difficulty in collecting the data for a pyramid of biomass.",
+  "marks": 4,
+  "model_answer": "In a pyramid of numbers the bar for the flies would be 200 times as wide as the bar for the cows, because each organism counts equally whatever its size. A pyramid of biomass uses the total mass at each trophic level. The cows have a much greater total mass than the flies, so their bar is wider and the pyramid gives a better idea of how much food is available. However, it is difficult to find the mass of all of the flies.",
+  "mark_scheme": "a pyramid of numbers ignores the size of the organisms, so the bar for the flies is wider than the bar for the cows (1); a pyramid of biomass takes account of the mass of the organisms (1); the bar for the cows would be wider than the bar for the flies (1); difficulty: organisms must be caught and weighed, or dry mass requires organisms to be killed (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.13",
+  "difficulty": "Intro",
+  "prompt": "What is meant by the trophic level of an organism?",
+  "options": [
+   "Its position in a food chain, food web or pyramid",
+   "Its height above the ground in its habitat",
+   "The number of organisms that it eats in a day",
+   "The amount of energy that it uses in a day"
+  ],
+  "answer": "A",
+  "explanation": "A trophic level is the position of an organism in a food chain, food web or ecological pyramid. It shows how many feeding steps the organism is from the producer."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.13",
+  "difficulty": "Intro",
+  "prompt": "Which two organisms are at the same trophic level?",
+  "options": [
+   "A locust eating grass and a sheep eating grass",
+   "A lizard eating locusts and a hawk eating lizards",
+   "A sheep eating grass and the grass itself",
+   "A locust eating grass and a lizard eating locusts"
+  ],
+  "answer": "A",
+  "explanation": "The locust and the sheep both feed directly on a producer, so they have the same position in their food chains, although they are very different in size. In each of the other pairs, one organism is a step above the other."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-19.2.13",
+  "difficulty": "Standard",
+  "prompt": "In winter a robin eats holly berries. In summer it eats spiders, which feed on small insects that eat leaves.\n\nExplain what is meant by a trophic level and why the robin can be placed at more than one trophic level.",
+  "marks": 3,
+  "model_answer": "A trophic level is the position of an organism in a food chain, food web or ecological pyramid. In winter the robin eats part of a producer, so it is at the second trophic level as a primary consumer. In summer it eats spiders, which are secondary consumers, so it is at the fourth trophic level as a tertiary consumer.",
+  "mark_scheme": "position of an organism in a food chain, food web or ecological pyramid (1); when eating berries it is a primary consumer, or at the second trophic level (1); when eating spiders it is a tertiary consumer, or at the fourth trophic level (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.14",
+  "difficulty": "Intro",
+  "prompt": "Which organisms are represented by the third bar from the bottom of an ecological pyramid?",
+  "options": [
+   "Producers",
+   "Secondary consumers",
+   "Primary consumers",
+   "Tertiary consumers"
+  ],
+  "answer": "B",
+  "explanation": "The bottom bar represents the producers and the second bar the primary consumers, so the third bar represents the secondary consumers. It is easy to forget that the first bar is not a consumer."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.14",
+  "difficulty": "ExamLevel",
+  "prompt": "The energy at four trophic levels of an ecosystem, in kJ per m² per year, is listed in a mixed-up order: 210, 18 000, 20 and 1900. Which value belongs to the secondary consumers?",
+  "options": [
+   "20",
+   "210",
+   "1900",
+   "18 000"
+  ],
+  "answer": "B",
+  "explanation": "Energy decreases at each trophic level, so the order from the bottom is 18 000 for the producers, 1900 for the primary consumers, 210 for the secondary consumers and 20 for the tertiary consumers."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-19.2.14",
+  "difficulty": "Standard",
+  "prompt": "In Lake Baikal, microscopic algae are eaten by small crustaceans called copepods. Copepods are eaten by larger crustaceans called amphipods. Amphipods are eaten by fish called golomyankas, and these are eaten by Baikal seals.\n\nIdentify the trophic level of each of these five organisms.",
+  "marks": 5,
+  "model_answer": "The algae are producers. The copepods are primary consumers, the amphipods are secondary consumers, the golomyankas are tertiary consumers and the Baikal seals are quaternary consumers.",
+  "mark_scheme": "algae: producers (1); copepods: primary consumers (1); amphipods: secondary consumers (1); golomyankas: tertiary consumers (1); Baikal seals: quaternary consumers (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.17",
+  "difficulty": "ExamLevel",
+  "prompt": "A bullock eats grass containing 3000 kJ of energy. Of this, 1800 kJ is lost in faeces and urine and 1080 kJ is released in respiration and lost as heat. What percentage of the energy in the grass is available to the next trophic level?",
+  "options": [
+   "4%",
+   "36%",
+   "40%",
+   "60%"
+  ],
+  "answer": "A",
+  "explanation": "The energy in new tissue is $3000 - 1800 - 1080 = 120$ kJ, and $\\frac{120}{3000} \\times 100 = 4\\%$. The figure of 40% leaves out the energy lost through respiration."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.17",
+  "difficulty": "Standard",
+  "prompt": "Shrews pass on a smaller percentage of the energy in their food to their predators than spiders do. Shrews keep their body temperature constant, but spiders do not. What explains the difference?",
+  "options": [
+   "Shrews store more of the energy of their food in tissue",
+   "Shrews photosynthesise less and make less glucose",
+   "Shrews respire more and lose more energy as heat",
+   "Shrews lose less energy as heat than spiders do"
+  ],
+  "answer": "C",
+  "explanation": "Mammals release a lot of energy in respiration to keep their bodies warm. This energy is lost to the environment as heat, so less is stored in tissue that a predator can eat."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-19.2.17",
+  "difficulty": "Standard",
+  "prompt": "Locusts eat the leaves of maize plants. Only a small part of the energy in the maize plants becomes energy in the bodies of the locusts.\n\nExplain why the transfer of energy from the maize to the locusts is not efficient.",
+  "marks": 4,
+  "model_answer": "The locusts do not eat every part of the maize plants, for example the roots. Some of the leaf that they do eat cannot be digested, so its energy is lost in faeces. Much of the energy that is absorbed is released in respiration, for example for movement, and is lost to the environment as heat. Some energy is also lost in excretory waste.",
+  "mark_scheme": "any four from: not all of the plant is eaten (1); some of the food is not digested, or energy is lost in faeces (1); energy is released in respiration, for example for movement (1); energy is lost to the environment as heat (1); energy is lost in excretory products (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.18",
+  "difficulty": "Standard",
+  "prompt": "The producers in an ecosystem contain 50 000 kJ of energy per m² per year. If 10% of the energy is transferred at each step, how much is available to the quaternary consumers?",
+  "options": [
+   "5 kJ per m² per year",
+   "50 kJ per m² per year",
+   "500 kJ per m² per year",
+   "5000 kJ per m² per year"
+  ],
+  "answer": "A",
+  "explanation": "Quaternary consumers are four steps from the producers, so the energy is multiplied by 0.1 four times: $50\\,000 \\times 0.1^4 = 5$ kJ. With so little energy left, food chains are usually short. The value of 50 kJ is for the tertiary consumers."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.18",
+  "difficulty": "ExamLevel",
+  "prompt": "A warm, sunny ecosystem has food chains with five trophic levels. A cold ecosystem with little light has food chains with three. What is the best explanation?",
+  "options": [
+   "More energy enters the first, so enough is left after the losses at each level",
+   "Predators in the second ecosystem need no energy because it is cold",
+   "No energy is lost between the trophic levels in the first ecosystem",
+   "Energy is recycled from the consumers to the producers in the first ecosystem"
+  ],
+  "answer": "A",
+  "explanation": "Energy is lost at every trophic level in both ecosystems. If the producers trap more energy, it can support more levels before too little is left. Energy is never recycled."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-19.2.18",
+  "difficulty": "Standard",
+  "prompt": "A student asks, \"Lions have no predators, so why is there not a larger animal that lives by hunting lions?\"\n\nAnswer the question in terms of energy loss.",
+  "marks": 4,
+  "model_answer": "Energy is lost at each trophic level, for example as heat from respiration and in faeces, so only about 10% of it is passed on. Lions are already at the third trophic level or higher, so the energy that reaches them is only a small fraction of the energy in the producers. The energy passed on to a predator of lions would be too little to support a population of that predator.",
+  "mark_scheme": "energy is lost at each trophic level (1); by a named route, such as heat from respiration, movement or faeces (1); only a small proportion, or about 10%, is passed to the next level (1); too little energy is left to support a population of predators of lions (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.19",
+  "difficulty": "Standard",
+  "prompt": "A field can feed more people if they eat the wheat grown in it than if they eat the meat of animals fed on the wheat. Why?",
+  "options": [
+   "There is less energy in the wheat than in the animals",
+   "There are fewer trophic levels at which energy is lost",
+   "There is no loss of energy when humans digest wheat",
+   "There is more energy in wheat than the plant absorbed"
+  ],
+  "answer": "B",
+  "explanation": "Feeding the wheat to animals adds a trophic level, and most of the energy in the wheat is then lost through respiration, movement and faeces. Humans who eat wheat still lose energy, but one step has been removed."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.19",
+  "difficulty": "ExamLevel",
+  "prompt": "A field of barley contains 120 000 MJ of energy that humans could eat. If it is fed to turkeys instead, 10% of the energy is transferred to turkey meat. One person needs about 4000 MJ of energy in a year. How many more people can be fed for a year by eating the barley than by eating the turkey meat?",
+  "options": [
+   "3",
+   "27",
+   "30",
+   "33"
+  ],
+  "answer": "B",
+  "explanation": "The barley can feed $120\\,000 \\div 4000 = 30$ people. The turkey meat contains $120\\,000 \\times 0.1 = 12\\,000$ MJ, enough for 3 people. The difference is $30 - 3 = 27$ people."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-19.2.19",
+  "difficulty": "Standard",
+  "prompt": "A city council wants to feed as many people as possible from 50 hectares of land. One plan is to grow maize and beans for people to eat. A second plan is to grow maize to feed ducks, which people will eat.\n\nExplain which plan is more energy efficient.",
+  "marks": 4,
+  "model_answer": "The first plan is more energy efficient. When people eat the maize and beans they are primary consumers, so there is only one transfer of energy after the producer. In the second plan the ducks are an extra trophic level. The ducks lose most of the energy in the maize, for example as heat from respiration, in movement and in faeces, so only a small part of it is in the meat that people eat.",
+  "mark_scheme": "the first plan, growing crops for people to eat (1); the food chain is shorter, or people are primary consumers (1); ducks lose energy by respiration, movement, heat or faeces (1); only a small part of the energy in the maize reaches people who eat duck (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.3.1",
+  "difficulty": "Intro",
+  "prompt": "Which process in the carbon cycle removes carbon dioxide from the atmosphere?",
+  "options": [
+   "Photosynthesis",
+   "Combustion",
+   "Respiration",
+   "Decomposition"
+  ],
+  "answer": "A",
+  "explanation": "In photosynthesis plants use carbon dioxide to make glucose. Respiration, combustion and decomposition all return carbon dioxide to the atmosphere."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A sealed glass tank contains pond water, water plants, fish and bacteria. When it is kept in the dark for a day, the concentration of carbon dioxide in the tank rises. Why?",
+  "options": [
+   "Respiration and decomposition continue but photosynthesis stops",
+   "Respiration starts in the plants because photosynthesis has stopped",
+   "Photosynthesis and respiration continue but decomposition stops",
+   "Combustion of the dead plants begins because there is no light"
+  ],
+  "answer": "A",
+  "explanation": "All of the living organisms respire all the time, releasing carbon dioxide, and bacteria also release it when they decompose dead material. Without light, no carbon dioxide is used in photosynthesis. Plants respire in the light as well as in the dark."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-19.3.1",
+  "difficulty": "Standard",
+  "prompt": "A power station burns coal that was formed from trees living in swamps about 300 million years ago.\n\nDescribe how carbon atoms from the atmosphere of that time became part of the coal, and how they are returned to the atmosphere today.",
+  "marks": 5,
+  "model_answer": "The trees took in carbon dioxide from the atmosphere for photosynthesis, and the carbon became part of their glucose and other organic compounds. When the trees died and were buried in the swamps, they were not fully decomposed. Over millions of years, heat and pressure turned them into coal, a fossil fuel. When the coal is burned, combustion releases the carbon as carbon dioxide.",
+  "mark_scheme": "trees took in carbon dioxide for photosynthesis (1); carbon became part of organic compounds, such as glucose or cellulose (1); dead trees were buried and did not fully decompose (1); fossil fuel formed over millions of years (1); combustion releases carbon dioxide into the atmosphere (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.3.2",
+  "difficulty": "Standard",
+  "prompt": "Nitrogen atoms from the protein in a dead leaf can become part of the protein in a living plant. In which order are these substances formed?",
+  "options": [
+   "Nitrate ions, ammonium ions, amino acids, plant protein",
+   "Ammonium ions, amino acids, nitrate ions, plant protein",
+   "Ammonium ions, nitrate ions, amino acids, plant protein",
+   "Amino acids, nitrate ions, ammonium ions, plant protein"
+  ],
+  "answer": "C",
+  "explanation": "Decomposition of protein forms ammonium ions, and nitrification changes these into nitrate ions. Plants absorb the nitrate ions and use them to make amino acids, which are joined to form proteins."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A field is flooded for several weeks and the soil contains no oxygen. Afterwards the soil has much less nitrate than before, and the crop grows poorly. Apart from loss in the flood water, which process has reduced the nitrate?",
+  "options": [
+   "Denitrification",
+   "Nitrogen fixation",
+   "Deamination",
+   "Nitrification"
+  ],
+  "answer": "A",
+  "explanation": "Denitrifying bacteria thrive in soil without oxygen and change nitrate ions into nitrogen gas. Nitrification would add nitrate, and deamination takes place in the liver of an animal."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-19.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A sheep eats grass on a hillside. Nitrogen atoms from the protein in the grass can return to the soil in the urine of the sheep and later become part of new grass.\n\nDescribe the processes that take place, from the digestion of the grass protein to the formation of protein in new grass.",
+  "marks": 6,
+  "model_answer": "The sheep digests the grass protein into amino acids, which are absorbed. Excess amino acids are broken down in the liver by deamination to form urea, which leaves the body in urine. In the soil, microorganisms break down the urea to ammonium ions. Nitrifying bacteria change the ammonium ions into nitrate ions. The roots of the grass absorb the nitrate ions, and the grass uses them to make amino acids and then proteins.",
+  "mark_scheme": "protein is digested to amino acids (1); deamination of excess amino acids forms urea (1); microorganisms or decomposers form ammonium ions from urea (1); nitrification changes ammonium ions to nitrate ions (1); nitrate ions are absorbed by the roots of the grass (1); the grass uses nitrate ions to make amino acids and proteins (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.3.3",
+  "difficulty": "Standard",
+  "prompt": "Beans were grown in soil containing very little nitrate. The bean plants with bacteria living in swellings on their roots grew well, but the plants without these bacteria grew poorly. What did the bacteria do?",
+  "options": [
+   "They changed the protein in dead roots into glucose for the plants",
+   "They changed nitrate ions in the soil into nitrogen gas",
+   "They changed nitrogen gas into a form that the plants could use",
+   "They changed carbon dioxide into sugars that the plants could use"
+  ],
+  "answer": "C",
+  "explanation": "The bacteria in root nodules carry out nitrogen fixation, which gives the plants a supply of nitrogen compounds. Changing nitrate ions into nitrogen gas is denitrification and would harm the plants."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Dead leaves are mixed with damp soil that contains air. After a month the concentration of ammonium ions has risen, but no nitrate ions have been formed. Which microorganisms are most likely to be missing?",
+  "options": [
+   "Nitrogen-fixing bacteria",
+   "Nitrifying bacteria",
+   "Denitrifying bacteria",
+   "Decomposers"
+  ],
+  "answer": "B",
+  "explanation": "Ammonium ions have been formed, so decomposers must be present. The change that is missing, from ammonium ions to nitrate ions, is nitrification."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-19.3.3",
+  "difficulty": "Standard",
+  "prompt": "Four types of soil microorganism each cause a different change.\nType P changes nitrogen gas into nitrogen compounds.\nType Q changes the proteins in dead organisms into ammonium ions.\nType R changes ammonium ions into nitrate ions.\nType S changes nitrate ions into nitrogen gas.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State the process carried out by each type of microorganism.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "State which type a farmer would want to be least active. Give a reason for your answer.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) P carries out nitrogen fixation, Q carries out decomposition, R carries out nitrification and S carries out denitrification.\n(b) Type S, because it removes nitrate ions that crops need to make amino acids and proteins.",
+  "mark_scheme": "(a) P: nitrogen fixation (1); Q: decomposition (1); R: nitrification (1); S: denitrification (1). (b) type S (1); it removes nitrate ions that plants need for growth or for making proteins (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.4.1",
+  "difficulty": "Intro",
+  "prompt": "Which group of organisms is a population?",
+  "options": [
+   "All the perch living in the lakes of the world",
+   "All the fish living in one lake at present",
+   "All the perch that have ever lived in one lake",
+   "All the perch living in one lake at present"
+  ],
+  "answer": "D",
+  "explanation": "A population is a group of organisms of one species, living in the same area, at the same time. The other groups include more than one species, more than one time or more than one area."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.4.1",
+  "difficulty": "Standard",
+  "prompt": "A student counts all the seabirds nesting on a cliff on 1 June: 400 herring gulls, 950 kittiwakes and 120 razorbills. She writes, \"The population is 1470.\" What is her mistake?",
+  "options": [
+   "She has left out the fish that the birds eat",
+   "She has added together birds of different species",
+   "She has counted only the birds on one cliff",
+   "She has counted all the birds on the same day"
+  ],
+  "answer": "B",
+  "explanation": "A population contains only one species, so there are three populations on the cliff. Counting in one area at one time is exactly what is needed."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-19.4.1",
+  "difficulty": "Standard",
+  "prompt": "A scientist describes 65 African elephants that live in one national park as a population. She does not include the elephants in a zoo in Europe, or the giraffes that live in the park.\n\nExplain her decisions by describing what is meant by a population.",
+  "marks": 3,
+  "model_answer": "A population is a group of organisms of one species, living in the same area, at the same time. The 65 elephants fit this description. The elephants in the zoo live in a different area, and the giraffes are a different species, so neither is part of the population.",
+  "mark_scheme": "one species, so the giraffes are not included (1); living in the same area, so the elephants in the zoo are not included (1); living at the same time (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.4.2",
+  "difficulty": "Intro",
+  "prompt": "A pond contains algae, water snails, newts, sticklebacks and many other species. What is the community of the pond?",
+  "options": [
+   "All of the animals in the pond, but not the algae",
+   "All of the species together with the water and the mud",
+   "All of the populations of the different species in the pond",
+   "All of the sticklebacks that live in the pond"
+  ],
+  "answer": "C",
+  "explanation": "A community is all of the populations of different species in an ecosystem, so it includes the producers. When the water and mud are included as well, the term is ecosystem."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.4.2",
+  "difficulty": "Standard",
+  "prompt": "An ecologist has recorded the number of oak trees in a wood. What else must be recorded to describe the whole community of the wood?",
+  "options": [
+   "The ages and heights of all the oak trees",
+   "The temperature and rainfall of the wood",
+   "The populations of all the other species",
+   "The number of oak trees in other woods"
+  ],
+  "answer": "C",
+  "explanation": "One species gives only one population. The community is made up of the populations of all the species in the ecosystem, but it does not include the physical conditions."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-19.4.2",
+  "difficulty": "Standard",
+  "prompt": "A cave contains 3000 horseshoe bats, 800 cave crickets, 45 cave salamanders and several species of fungi that grow on the droppings of the bats.\n\nUse this information to explain the difference between a population and a community.",
+  "marks": 3,
+  "model_answer": "A population is made up of organisms of one species living in the same area at the same time, such as the 3000 horseshoe bats. The community is all of the populations of the different species in the ecosystem, so it is made up of the bats, crickets, salamanders, fungi and any other species in the cave.",
+  "mark_scheme": "population: organisms of one species in the same area (1); example from the cave, such as the 3000 horseshoe bats (1); community: all of the populations of different species in the cave, or bats, crickets, salamanders and fungi together (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.4.3",
+  "difficulty": "Standard",
+  "prompt": "A biologist has listed every species living in a salt marsh. What must be added so that the description covers the whole ecosystem?",
+  "options": [
+   "The number of organisms in each of the populations",
+   "The names of the species living in nearby woodland",
+   "The environment and how the organisms interact with it",
+   "The class and genus to which each species belongs"
+  ],
+  "answer": "C",
+  "explanation": "An ecosystem is a unit containing the community of organisms and their environment, interacting together. A list of species, even with numbers, describes only the community."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.4.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Which observation of a mangrove swamp shows living organisms and their environment interacting?",
+  "options": [
+   "The swamp contains 14 species of mangrove tree",
+   "Monkeys in the mangrove trees eat the crabs",
+   "Mangrove roots slow the water, so more mud settles",
+   "Crabs of one species fight each other for a mate"
+  ],
+  "answer": "C",
+  "explanation": "The roots are part of the community, and the water and mud are part of the environment. Fighting and feeding are interactions between organisms only, and a count of species describes the community."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-19.4.3",
+  "difficulty": "Standard",
+  "prompt": "An oasis is a small area of a desert with a pool of water. Date palms, reeds, insects, frogs and birds live there. The palms shade the pool, which keeps the water cooler.\n\nExplain why the oasis can be described as an ecosystem.",
+  "marks": 3,
+  "model_answer": "The oasis contains a community, which is all of the palms, reeds, insects, frogs, birds and other organisms. It also contains their environment, such as the water, soil and sunlight. The organisms and the environment interact: for example, the palms use water from the ground and their shade keeps the pool cooler.",
+  "mark_scheme": "contains a community of organisms, or several populations (1); contains the non-living environment, such as water or soil (1); an example of the organisms and environment interacting, such as shade cooling the pool (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.4.4",
+  "difficulty": "Intro",
+  "prompt": "In the 1950s a virus killed most of the wild rabbits in Britain. Which factor reduced the size of the population?",
+  "options": [
+   "Competition",
+   "Predation",
+   "Food supply",
+   "Disease"
+  ],
+  "answer": "D",
+  "explanation": "A virus is a pathogen, so the rabbits were killed by disease. The food supply of the surviving rabbits would in fact have increased."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.4.4",
+  "difficulty": "Standard",
+  "prompt": "Nest boxes for barn owls are put up in a plantation where rats damage the crop. Barn owls move in, and the rat population grows more slowly. Which factor has changed most directly for the rats?",
+  "options": [
+   "Predation has increased",
+   "Disease has decreased",
+   "Food supply has decreased",
+   "Competition has increased"
+  ],
+  "answer": "A",
+  "explanation": "Barn owls hunt rats, so more of the rats are eaten. The owls do not compete with the rats, because they do not eat the crop."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-19.4.4",
+  "difficulty": "ExamLevel",
+  "prompt": "In 1944, 29 reindeer were taken to a remote island where there were no wolves and plenty of slow-growing lichen for the reindeer to eat. By 1963 there were about 6000 reindeer and most of the lichen had been eaten. By 1966 only 42 reindeer were left.\n\nExplain how factors affecting population growth caused these changes.",
+  "marks": 5,
+  "model_answer": "At first there was a plentiful food supply and no predation by wolves, so the reindeer survived and reproduced quickly and the population grew. As the population became very large, competition for lichen increased. The lichen was eaten faster than it could grow, so the food supply ran out. Many reindeer starved, and the population fell sharply.",
+  "mark_scheme": "plentiful food supply at first allowed growth (1); no predation at first allowed growth (1); competition for food increased as the population grew (1); food supply ran out, or lichen was eaten faster than it grew (1); reindeer died of starvation, or the death rate became higher than the birth rate (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.4.5",
+  "difficulty": "Intro",
+  "prompt": "In which order do the phases of a sigmoid population growth curve occur?",
+  "options": [
+   "Lag, stationary, exponential, death",
+   "Stationary, lag, exponential, death",
+   "Lag, exponential, stationary, death",
+   "Exponential, lag, stationary, death"
+  ],
+  "answer": "C",
+  "explanation": "Growth is slow at first in the lag phase, then rapid in the exponential phase. The population then stays about the same in the stationary phase before falling in the death phase."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.4.5",
+  "difficulty": "Standard",
+  "prompt": "Yeast is grown in a flask of sugar solution. The numbers of cells per mm³ are 10 at 0 h, 12 at 3 h, 95 at 6 h, 760 at 9 h, 800 at 12 h, 800 at 15 h and 430 at 18 h. During which period was the yeast in the stationary phase?",
+  "options": [
+   "0 h to 3 h",
+   "6 h to 9 h",
+   "12 h to 15 h",
+   "15 h to 18 h"
+  ],
+  "answer": "C",
+  "explanation": "In the stationary phase the size of the population stays the same, as it does at 800 cells per mm³. From 0 h to 3 h growth was slow, which is the lag phase, and the population was still very small."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-19.4.5",
+  "difficulty": "Standard",
+  "prompt": "Duckweed, a small floating plant, was grown in a tank with a limited supply of mineral ions. The number of plants was 20 on day 0, 23 on day 5, 180 on day 10, 1100 on day 15, 1250 on day 20, 1250 on day 25 and 700 on day 30.\n\nIdentify the four phases of population growth shown by these results and state the days on which each phase was taking place.",
+  "marks": 4,
+  "model_answer": "The lag phase was from day 0 to day 5, when growth was slow. The exponential phase was from day 5 to day 15, when growth was very rapid. The stationary phase was from day 20 to day 25, when the number of plants stayed the same. The death phase was from day 25 to day 30, when the number of plants fell.",
+  "mark_scheme": "lag phase, day 0 to day 5 (1); exponential (log) phase, between day 5 and day 15 (1); stationary phase, day 20 to day 25 (1); death phase, day 25 to day 30 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.4.7",
+  "difficulty": "Standard",
+  "prompt": "What explains a stationary phase in a population that is growing in an environment with limited resources?",
+  "options": [
+   "The organisms have all stopped reproducing",
+   "The organisms are adjusting to their surroundings",
+   "The death rate is greater than the birth rate",
+   "The birth rate is equal to the death rate"
+  ],
+  "answer": "D",
+  "explanation": "In the stationary phase organisms are still being produced and still dying, but at the same rate, so the size of the population stays the same. When the death rate is greater, the population is in the death phase."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.4.7",
+  "difficulty": "ExamLevel",
+  "prompt": "Bacteria are moved from a medium containing glucose to a fresh medium containing only lactose. The population hardly grows for two hours and then increases rapidly. Why is there a lag phase?",
+  "options": [
+   "The cells are making the enzymes needed to use lactose",
+   "The cells are competing for the small amount of lactose",
+   "The cells are dying at a faster rate than they divide",
+   "The cells are being killed by a build-up of toxic waste"
+  ],
+  "answer": "A",
+  "explanation": "In the lag phase the cells adjust to their new conditions, for example by producing enzymes, and few of them are dividing. Competition and toxic waste become limiting only when the population is large."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-19.4.7",
+  "difficulty": "ExamLevel",
+  "prompt": "A few bacteria enter a carton of pasteurised milk that is left in a warm room. The population of bacteria goes through an exponential phase, a stationary phase and a death phase.\n\nExplain the factors that lead to each of these three phases.",
+  "marks": 6,
+  "model_answer": "In the exponential phase there are plenty of nutrients and no limiting factors, so the bacteria divide rapidly and the birth rate is much higher than the death rate. In the stationary phase nutrients become a limiting factor, because so many bacteria are competing for them, and the birth rate becomes equal to the death rate. In the death phase the nutrients have run out and toxic waste products have built up, so the death rate is higher than the birth rate.",
+  "mark_scheme": "exponential: plentiful nutrients, or no limiting factors (1); exponential: birth rate much higher than death rate, or rapid division (1); stationary: a factor such as nutrients becomes limiting (1); stationary: birth rate equals death rate (1); death: nutrients run out, or toxic waste builds up (1); death: death rate higher than birth rate (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.4.6",
+  "difficulty": "Standard",
+  "prompt": "A graph of world population has these points: 1 billion in 1804, 2 billion in 1927 and 4 billion in 1974. What does the graph show about the time taken for the population to double between 1804 and 1974?",
+  "options": [
+   "It became shorter, from 170 years to 123 years",
+   "It became longer, from 47 years to 123 years",
+   "It became shorter, from 123 years to 47 years",
+   "It stayed the same, at about 85 years each time"
+  ],
+  "answer": "C",
+  "explanation": "The first doubling took 1927 - 1804 = 123 years and the second took 1974 - 1927 = 47 years. The curve became steeper because the rate of growth increased."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.4.6",
+  "difficulty": "ExamLevel",
+  "prompt": "The populations of hares and lynxes in a forest are plotted on the same axes over 40 years. Lynxes eat hares. Both lines rise and fall, and each peak in lynxes comes one or two years after a peak in hares. What is the best interpretation?",
+  "options": [
+   "The two populations have no effect on each other over the 40 years",
+   "More hares provide more food, so more lynxes survive and breed",
+   "Fewer hares lead to less competition, so more lynxes are born at once",
+   "More lynxes provide more food, so more hares survive and breed"
+  ],
+  "answer": "B",
+  "explanation": "The number of lynxes follows the number of hares because hares are their food supply. There is a delay because it takes time for the lynxes to breed and for their young to survive."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-19.4.6",
+  "difficulty": "Standard",
+  "prompt": "Seals began to breed on an island. A graph of the number of seals has these points: 50 in year 1, 60 in year 3, 400 in year 6, 1500 in year 9, 1980 in year 12, 2000 in year 15 and 2000 in year 18.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the mean increase in the number of seals per year between year 6 and year 9.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Describe how the shape of the graph changes from year 1 to year 18.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Suggest one reason why there were no more than 2000 seals.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) (1500 - 400) ÷ 3 = 1100 ÷ 3 = 367 seals per year\n(b) The graph rises slowly at first, until year 3. It then becomes much steeper up to year 9, before becoming less steep. After year 15 it is a horizontal line at 2000 seals.\n(c) There was not enough food for a larger population.",
+  "mark_scheme": "(a) 1500 - 400 = 1100 (1); 367 (accept 366.7) seals per year (1). (b) slow rise from year 1 to year 3 (1); steep rise between year 3 and year 9 (1); levels off at about 2000 seals from year 12 or year 15 (1). (c) limited food supply, or competition for food or space, or more disease or predation in a crowded population (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.1.1",
+  "difficulty": "Intro",
+  "prompt": "A farmer sprays a field of carrots with a herbicide. How does this increase the yield of carrots?",
+  "options": [
+   "It reduces competition with weeds for light, water and ions",
+   "It changes the genes of the carrots so that they grow faster",
+   "It adds nitrate ions that the carrots use to make proteins",
+   "It kills insects that damage the leaves and roots of the carrots"
+  ],
+  "answer": "A",
+  "explanation": "Herbicides kill weeds, which leaves more light, water and mineral ions for the crop. Killing insects is the job of an insecticide, and adding nitrate ions is the job of a fertiliser."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.1.1",
+  "difficulty": "Standard",
+  "prompt": "A farm that used to need 40 workers to harvest its wheat now needs one combine harvester and two drivers. How does the machine increase food production?",
+  "options": [
+   "The wheat needs fewer mineral ions from the soil",
+   "Each wheat plant makes more grain while it is growing",
+   "Larger areas can be harvested quickly and efficiently",
+   "Fewer insects are able to feed on the wheat as it ripens"
+  ],
+  "answer": "C",
+  "explanation": "Agricultural machinery allows larger areas of land to be used and saves time and labour. It does not change how much each plant grows; fertilisers and selective breeding do that."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-20.1.1",
+  "difficulty": "Standard",
+  "prompt": "In 1960 a rice farm produced 2 tonnes of rice per hectare. The farm now produces 6 tonnes per hectare. The farmer uses fertiliser, insecticide and a variety of rice produced by selective breeding.\n\nDescribe how each of these three changes helps to increase the production of rice.",
+  "marks": 5,
+  "model_answer": "Chemical fertiliser supplies mineral ions, such as nitrate, that the rice needs for growth, so the yield increases. Insecticide kills insects that eat or damage the rice, which improves both the yield and the quality of the grain. Selective breeding has produced a variety with desirable features, such as more grains on each plant or resistance to disease.",
+  "mark_scheme": "fertiliser supplies mineral ions, such as nitrate (1); for faster growth or for making proteins, so yield is higher (1); insecticide kills insects that damage the crop (1); improving the quality or yield (1); selective breeding gives plants with a higher yield, or another desirable feature (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.1.2",
+  "difficulty": "Standard",
+  "prompt": "For many years, almost all of the bananas exported around the world were of one variety. A fungus then destroyed huge areas of the crop. Why did growing one variety make this worse?",
+  "options": [
+   "The plants were close together and equally likely to be infected",
+   "The plants had many different alleles for resistance to the fungus",
+   "The plants competed with many other species for mineral ions",
+   "The plants had to be harvested at different times of the year"
+  ],
+  "answer": "A",
+  "explanation": "In a monoculture the pathogen can spread easily from one plant to the next, and genetically similar plants are all likely to be harmed. Different alleles for resistance would have helped some of the plants to survive."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.1.2",
+  "difficulty": "Standard",
+  "prompt": "Which statement describes an advantage of growing one crop over a very large area?",
+  "options": [
+   "The soil keeps its mineral ions when the same crop is grown each year",
+   "The crop needs less insecticide because pests spread slowly within it",
+   "The whole crop supports many species of insects, birds and mammals",
+   "The whole crop can be sown, sprayed and harvested by the same machines"
+  ],
+  "answer": "D",
+  "explanation": "All the plants have the same needs and are ready at the same time, so large machines can be used efficiently. Biodiversity is low in a monoculture, the same mineral ions are removed each year and pests spread easily."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-20.1.2",
+  "difficulty": "Standard",
+  "prompt": "A company clears rainforest to plant 5000 hectares of oil palms, with no other crops.\n\nDescribe two advantages and two disadvantages of this large-scale monoculture.",
+  "marks": 4,
+  "model_answer": "One advantage is that machines and labour can be used efficiently, because all of the plants need the same treatment. Another is that a large quantity of palm oil is produced, so it can be sold more cheaply. One disadvantage is that biodiversity is reduced, because few other species can live in the plantation. Another is that pests and diseases can spread quickly through the crop, so more pesticide is needed.",
+  "mark_scheme": "any four from: advantage: efficient use of machinery or labour (1); advantage: high yield, more income or a cheaper product (1); disadvantage: reduces biodiversity or destroys habitats (1); disadvantage: pests or diseases spread easily, or more pesticide is used (1); disadvantage: the same mineral ions are removed from the soil, so more fertiliser is needed (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.1.3",
+  "difficulty": "Standard",
+  "prompt": "Pigs on an intensive farm are kept indoors in warm pens with little space to move. Why do they gain mass more quickly than pigs living outdoors on the same amount of food?",
+  "options": [
+   "They stop respiring when they are kept indoors",
+   "They get extra energy directly from the heating",
+   "They use less energy for movement and keeping warm",
+   "They digest their food without the use of enzymes"
+  ],
+  "answer": "C",
+  "explanation": "Less energy is released in respiration for movement and for keeping warm, so more of the food is used for growth. The heating reduces the loss of heat, but it does not provide energy for making tissue."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.1.3",
+  "difficulty": "Standard",
+  "prompt": "Why are antibiotics often used on farms where thousands of animals are kept close together?",
+  "options": [
+   "The antibiotics supply energy to animals that move very little",
+   "The antibiotics remove harmful gases from the air indoors",
+   "The animals cannot digest their food without antibiotics",
+   "Bacterial diseases can spread easily between the animals"
+  ],
+  "answer": "D",
+  "explanation": "Crowding makes it easy for pathogens to pass from one animal to another. Using antibiotics so widely is a disadvantage, because it favours resistant strains of bacteria."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-20.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A farmer plans to build sheds for 20 000 chickens near a village. He says that this is the best way to provide cheap food.\n\nDiscuss the advantages and disadvantages of this intensive method of livestock production.",
+  "marks": 5,
+  "model_answer": "The farm would produce a large amount of meat from a small area of land. The chickens would grow quickly and need few workers, so the meat would be cheap. However, diseases could spread rapidly between the crowded chickens, so antibiotics might be used too much. The large quantity of waste could pollute rivers near the village and produce unpleasant smells. The welfare of the chickens could also be poor, because they have little space to behave naturally.",
+  "mark_scheme": "any five from: large amount of food from a small area (1); cheaper food, faster growth or less labour (1); disease spreads easily among crowded animals (1); overuse of antibiotics may lead to resistant bacteria (1); waste may pollute water or air (1); poor welfare of the animals (1); large amounts of feed, water or energy are needed (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.2.1",
+  "difficulty": "Standard",
+  "prompt": "Four areas of the same size are surveyed. Which area has the highest biodiversity?",
+  "options": [
+   "An area with 40 species and 5000 organisms",
+   "An area with 3 species and 20 000 organisms",
+   "An area with 15 species and 9000 organisms",
+   "An area with 62 species and 900 organisms"
+  ],
+  "answer": "D",
+  "explanation": "Biodiversity is the number of different species that live in an area. The total number of organisms does not affect it."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.2.1",
+  "difficulty": "Intro",
+  "prompt": "What is meant by the biodiversity of a coral reef?",
+  "options": [
+   "The number of different species living on the reef",
+   "The number of corals of one species on the reef",
+   "The total number of organisms living on the reef",
+   "The total mass of the organisms living on the reef"
+  ],
+  "answer": "A",
+  "explanation": "Biodiversity is the number of different species that live in an area. Counting every organism, or every member of one species, gives the size of a community or a population."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-20.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "In 1990 a meadow contained 45 species of plant. The owner then added fertiliser every year. By 2020 there were many more plants in total, mostly tall grasses, but only 18 species. The owner says, \"The biodiversity of my meadow has increased.\"\n\nExplain whether the owner is correct.",
+  "marks": 3,
+  "model_answer": "The owner is not correct. Biodiversity is the number of different species that live in an area, not the total number of organisms. The number of plant species fell by 27, from 45 to 18, so the biodiversity of the plants has decreased.",
+  "mark_scheme": "the owner is not correct, or biodiversity has decreased (1); biodiversity is the number of different species in an area (1); number of species fell from 45 to 18, or by 27, even though the number of plants rose (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.2.2",
+  "difficulty": "Intro",
+  "prompt": "Which activity destroys a habitat through the extraction of natural resources?",
+  "options": [
+   "Building houses on former woodland",
+   "Releasing factory waste into a lake",
+   "Digging an open mine to obtain copper",
+   "Clearing scrub to make pasture for cattle"
+  ],
+  "answer": "C",
+  "explanation": "Copper ore is a natural resource that is taken out of the ground. The other activities also destroy habitats, but through housing, livestock production and pollution."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.2.2",
+  "difficulty": "Standard",
+  "prompt": "Between 1960 and 2010 most of the water in the rivers flowing into the Aral Sea was taken to irrigate cotton fields, and much of the sea dried up. What was the main reason for the destruction of this habitat?",
+  "options": [
+   "Increased area for crop plant production",
+   "Increased area for livestock production",
+   "Marine pollution by plastic waste",
+   "Increased area for building houses"
+  ],
+  "answer": "A",
+  "explanation": "The water was used to grow cotton, a crop plant, on land that had been too dry. The loss of water, not a pollutant, destroyed the habitat of the fish."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-20.2.2",
+  "difficulty": "Standard",
+  "prompt": "A river flows through a forest to a mangrove swamp on the coast. A growing town lies beside the forest, and oil has been found under the swamp.\n\nDescribe four different reasons why these natural habitats might be destroyed.",
+  "marks": 4,
+  "model_answer": "Forest may be cleared to provide land for houses for the growing town. More forest may be cleared for growing crops or for keeping livestock to feed the people. The swamp may be damaged by the extraction of oil. Sewage or chemicals from the town may pollute the river, and an oil spill may pollute the sea and kill the mangroves.",
+  "mark_scheme": "any four from: land cleared for housing or roads (1); land cleared for crop plants (1); land cleared for livestock (1); extraction of natural resources, such as oil or timber (1); freshwater pollution, such as sewage in the river (1); marine pollution, such as an oil spill (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "In 1958 people in China killed huge numbers of tree sparrows because the birds ate grain. Sparrows also eat insects, including locusts. What happened to the crops as a result of the change to the food web?",
+  "options": [
+   "The crops were not pollinated by the sparrows",
+   "More locusts survived and ate the crops",
+   "Fewer locusts survived, so the crops grew better",
+   "Other birds ate all of the locusts and the crops"
+  ],
+  "answer": "B",
+  "explanation": "Removing a predator allows its prey to increase. With far fewer sparrows, locust numbers rose and the insects damaged the crops."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.2.3",
+  "difficulty": "Standard",
+  "prompt": "Parrotfish graze on the algae that grow over corals. On one reef, people catch nearly all of the parrotfish. How is this most likely to harm the habitat?",
+  "options": [
+   "Corals grow over the algae and block their light",
+   "Algae die because nothing feeds on them",
+   "Algae grow over the corals and block their light",
+   "Corals increase and leave no space for other fish"
+  ],
+  "answer": "C",
+  "explanation": "Removing the grazer changes the food chain, so the algae are no longer kept in check. They cover the corals, and the many species that live among the corals lose their habitat."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-20.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Wolves in Yellowstone National Park, in the USA, were hunted until none were left in the 1920s. Wolves had been the main predators of elk, which are large deer. Elk eat young willow trees that grow beside rivers. Beavers and many birds depend on the willows.\n\nExplain how removing the wolves had a negative impact on the habitat beside the rivers.",
+  "marks": 4,
+  "model_answer": "Without wolves, fewer elk were killed by predators, so the number of elk increased. The elk ate more of the young willows, so fewer trees grew beside the rivers. Beavers and birds lost their food, shelter or nesting places, so their numbers fell and the biodiversity of the habitat was reduced.",
+  "mark_scheme": "fewer elk were eaten, so elk numbers increased (1); more willows were eaten, so fewer willows grew (1); beavers or birds lost food, shelter or nesting sites (1); numbers of these animals fell, or biodiversity was reduced (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.2.4",
+  "difficulty": "Standard",
+  "prompt": "After the trees on a steep hillside were felled, a village in the valley was flooded more often, although the rainfall had not changed. Why?",
+  "options": [
+   "More water was absorbed by the soil after the trees had gone",
+   "Less water was taken up by roots, so more ran off the land",
+   "Less water evaporated from the river, so the river was deeper",
+   "More water was released by the felled trees as they decomposed"
+  ],
+  "answer": "B",
+  "explanation": "Tree roots take up water and leaves slow the rain before it reaches the ground. Without trees, water runs quickly over the surface into the river, and carries soil with it."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.2.4",
+  "difficulty": "Standard",
+  "prompt": "Large areas of forest are felled and the wood is burned. Which two effects both increase the concentration of carbon dioxide in the atmosphere?",
+  "options": [
+   "Less photosynthesis and more combustion",
+   "More photosynthesis and more combustion",
+   "More photosynthesis and less respiration",
+   "Less photosynthesis and less decomposition"
+  ],
+  "answer": "A",
+  "explanation": "With fewer trees, less carbon dioxide is removed from the atmosphere by photosynthesis. Burning the wood releases the carbon stored in it as carbon dioxide."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-20.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "More than 80% of the animal species in Madagascar are found nowhere else on Earth. In parts of the island, forest on steep hills has been cleared, and the rivers there now run red with soil after heavy rain.\n\nExplain the undesirable effects of this deforestation.",
+  "marks": 5,
+  "model_answer": "Many species lose their habitat and food, so biodiversity is reduced. Species that live only in Madagascar could become extinct, because there are no populations anywhere else. The roots of the trees no longer hold the soil together, so soil is washed into the rivers by rain. Less water is taken up by trees, so it runs off the hills and causes flooding. There is also less photosynthesis, so more carbon dioxide stays in the atmosphere.",
+  "mark_scheme": "loss of habitat or food reduces biodiversity (1); species found only in Madagascar may become extinct (1); soil is lost because roots no longer hold it in place, or leaves no longer protect it from rain (1); flooding, because less water is taken up by trees or because soil blocks rivers (1); more carbon dioxide in the atmosphere, because of less photosynthesis or because trees are burned (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.3.4",
+  "difficulty": "Standard",
+  "prompt": "Fertiliser is washed from fields into a lake. In which order do these events then take place?",
+  "options": [
+   "Algae grow rapidly, plants die, decomposers respire more, oxygen falls",
+   "Oxygen falls, decomposers respire more, plants die, algae grow rapidly",
+   "Decomposers respire more, algae grow rapidly, oxygen falls, plants die",
+   "Plants die, algae grow rapidly, oxygen falls, decomposers respire more"
+  ],
+  "answer": "A",
+  "explanation": "The ions in the fertiliser first increase the growth of producers. When these die, decomposers feed on them and multiply, and their aerobic respiration uses up the dissolved oxygen."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A lake undergoing eutrophication is covered by a thick layer of algae. A learner says that the fish die because the algae poison the water. What is the main reason why the fish die?",
+  "options": [
+   "Decomposers use up the dissolved nitrate in making proteins",
+   "Decomposers use up the dissolved oxygen in aerobic respiration",
+   "Algae use up the food that the fish need in order to respire",
+   "Algae use up the dissolved carbon dioxide in photosynthesis"
+  ],
+  "answer": "B",
+  "explanation": "When the algae and shaded plants die, the decomposers that feed on them increase in number. They respire aerobically and remove dissolved oxygen faster than it is replaced, so the fish cannot get enough."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-20.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A stream carries water from sugar cane fields into a small lagoon. After heavy rain washes fertiliser off the fields, the lagoon turns green. Three weeks later the concentration of dissolved oxygen has fallen from 9 mg per litre to 2 mg per litre and many fish are dead.\n\nExplain how the fertiliser led to the death of the fish.",
+  "marks": 6,
+  "model_answer": "The fertiliser increased the availability of nitrate and other ions in the lagoon. Producers such as algae used these ions to grow rapidly, which turned the water green. The algae blocked the light from plants below them, and many producers died. Decomposers fed on the dead material and increased in number. Their aerobic respiration used up much of the dissolved oxygen. The fish did not have enough oxygen for their own respiration, so they died.",
+  "mark_scheme": "any six from: increased availability of nitrate or other ions (1); increased growth of algae or other producers (1); producers die, for example because light is blocked (1); decomposition increases, or decomposers increase in number (1); increased aerobic respiration by decomposers (1); dissolved oxygen is reduced (1); fish die because they lack oxygen for respiration (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Untreated sewage enters a river at one point. The dissolved oxygen is 10 mg per litre upstream of this point, 2 mg per litre 1 km downstream and 9 mg per litre 20 km downstream. Why is the value lowest 1 km downstream?",
+  "options": [
+   "Bacteria feeding on the sewage use oxygen in respiration",
+   "The sewage cools the water so that less oxygen can dissolve",
+   "Fish gather there to feed on the sewage and use the oxygen",
+   "Bacteria feeding on the sewage use oxygen in photosynthesis"
+  ],
+  "answer": "A",
+  "explanation": "Sewage contains organic material that bacteria feed on. They multiply and their aerobic respiration removes dissolved oxygen. Further downstream most of the organic material has been used up, so the oxygen level recovers."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.3.1",
+  "difficulty": "Standard",
+  "prompt": "Which change is likely to be seen first when too much fertiliser enters a clear lake?",
+  "options": [
+   "Fewer decomposers in the mud of the lake",
+   "More algae in the water near the surface",
+   "More dead fish floating on the surface",
+   "Less dissolved oxygen near the lake bed"
+  ],
+  "answer": "B",
+  "explanation": "Fertiliser supplies ions that algae need, so they grow quickly. The fall in oxygen and the death of fish come later, after the algae and plants have died and are being decomposed."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-20.3.1",
+  "difficulty": "Standard",
+  "prompt": "A holiday resort beside a small river releases untreated sewage into the water. Downstream, children in a village become ill after swimming, and fewer species of fish and insect are found in the river.\n\nDescribe how the sewage could have caused these effects.",
+  "marks": 4,
+  "model_answer": "Untreated sewage contains pathogens from faeces, which can cause disease in the children who swallow the water. The sewage also provides food for bacteria, which increase in number. The bacteria use up the dissolved oxygen in the water when they respire. Fish and insects that need a lot of oxygen die or move away, so there are fewer species.",
+  "mark_scheme": "sewage contains pathogens or disease-causing organisms (1); bacteria feed on the sewage and increase in number (1); respiration of the bacteria reduces the dissolved oxygen (1); fish or insects die because of lack of oxygen, so biodiversity falls (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.3.2",
+  "difficulty": "Intro",
+  "prompt": "Plastic bags thrown away beside a road twenty years ago are still there, but banana skins thrown away last year have disappeared. Why?",
+  "options": [
+   "Decomposers can break down plastic but only in water",
+   "Banana skins are washed away more easily than plastic",
+   "Decomposers can break down banana skins but not plastic",
+   "Plastic releases ions that preserve it from the weather"
+  ],
+  "answer": "C",
+  "explanation": "Non-biodegradable plastics cannot be broken down by decomposers, so they stay in the environment for many years. Banana skins are organic material that decomposers can use for energy."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A dead albatross is found with its stomach full of plastic bottle tops and lighters. How is the plastic most likely to have caused its death?",
+  "options": [
+   "It was digested too quickly, so the bird took in too much energy",
+   "It filled the stomach, so the bird could not eat enough food",
+   "It was changed into fertiliser that caused eutrophication",
+   "It increased the oxygen used by the bird in digesting the plastic"
+  ],
+  "answer": "B",
+  "explanation": "Plastic cannot be digested, so it stays in the gut, blocks it and leaves no room for food. The bird then starves even where there is plenty to eat."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-20.3.2",
+  "difficulty": "Standard",
+  "prompt": "Every year large amounts of plastic packaging, bags and old fishing nets are thrown away on land and at sea.\n\nDescribe two harmful effects of non-biodegradable plastics on ecosystems on land and two harmful effects on ecosystems in the sea.",
+  "marks": 4,
+  "model_answer": "On land, grazing animals such as cattle may eat plastic bags, which block the gut. Plastic also stays in the soil for many years, taking up space and making it harder for plant roots to grow. In the sea, turtles and seals can become trapped in old nets and drown. Plastic also breaks into tiny pieces that are eaten by small animals and passed along food chains.",
+  "mark_scheme": "land: animals eat plastic, which blocks the gut or causes choking (1); land: plastic builds up in soil or landfill, or harms plant growth, or releases toxic gases if burned (1); sea: animals become entangled and are injured or drown (1); sea: animals eat plastic, or small pieces enter food chains, or plastic smothers the seabed (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.3.3",
+  "difficulty": "Standard",
+  "prompt": "Which change would do most to reduce the amount of methane released into the atmosphere?",
+  "options": [
+   "Planting more trees and growing more crops in greenhouses",
+   "Keeping fewer cattle and growing less rice in flooded fields",
+   "Burning less coal and using more electricity from the wind",
+   "Using fewer plastic bags and recycling more glass bottles"
+  ],
+  "answer": "B",
+  "explanation": "Bacteria in the digestive systems of cattle and in flooded rice fields produce methane. Burning coal is mainly a source of carbon dioxide, and planting trees removes carbon dioxide."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "How does an increase in carbon dioxide in the atmosphere lead to a warmer Earth?",
+  "options": [
+   "It makes a hole that lets more sunlight reach the Earth",
+   "It increases the light that the Sun gives out",
+   "It reduces the loss of heat from the Earth to space",
+   "It reacts with oxygen and releases heat into the air"
+  ],
+  "answer": "C",
+  "explanation": "Greenhouse gases such as carbon dioxide absorb some of the heat given out by the surface of the Earth, so less of it escapes to space. This is the enhanced greenhouse effect. It is a different problem from damage to the ozone layer."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-20.3.3",
+  "difficulty": "Standard",
+  "prompt": "One country burns coal to generate electricity and has 30 million cattle. Its scientists report that heatwaves and droughts are becoming more frequent.\n\nDescribe how the coal and the cattle pollute the air, and explain how this pollution may be linked to the heatwaves.",
+  "marks": 5,
+  "model_answer": "Burning coal releases carbon dioxide, and the cattle release methane from their digestive systems. Both are greenhouse gases. As their concentrations increase, more of the heat given out by the Earth is trapped in the atmosphere. This enhanced greenhouse effect raises the mean temperature of the Earth and causes climate change, which includes more frequent heatwaves.",
+  "mark_scheme": "burning coal releases carbon dioxide (1); cattle release methane (1); these gases trap heat in the atmosphere, or reduce the loss of heat to space (1); enhanced greenhouse effect, or global warming (1); leads to climate change, such as more frequent extreme weather (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.4.1",
+  "difficulty": "Standard",
+  "prompt": "The trees in a managed forest add 2500 m³ of new wood each year. Which yearly harvest is the largest that would be sustainable?",
+  "options": [
+   "1200 m³",
+   "2400 m³",
+   "2600 m³",
+   "5000 m³"
+  ],
+  "answer": "B",
+  "explanation": "A sustainable resource is produced as rapidly as it is removed. Removing 2400 m³ is less than the 2500 m³ produced, but removing 2600 m³ would make the forest shrink a little each year. Harvesting 1200 m³ is sustainable too, but it is not the largest."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.4.1",
+  "difficulty": "Intro",
+  "prompt": "What makes a resource sustainable?",
+  "options": [
+   "It is replaced as quickly as it is used",
+   "It is cheap to collect and transport",
+   "It is found in many countries",
+   "It is used by only a few people"
+  ],
+  "answer": "A",
+  "explanation": "A sustainable resource is produced as rapidly as it is removed from the environment, so it does not run out. A common or cheap resource can still run out if it is removed too quickly."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-20.4.1",
+  "difficulty": "Standard",
+  "prompt": "A village cuts bamboo to build houses. It cuts 300 stems each year from a grove that produces 320 new stems each year. The village also digs peat for fuel. Peat forms at about 1 mm per year, and the villagers remove a layer 20 mm thick each year.\n\nExplain which of these resources is being used sustainably.",
+  "marks": 3,
+  "model_answer": "A sustainable resource is produced as rapidly as it is removed from the environment, so it does not run out. The bamboo is being used sustainably, because 320 new stems grow each year and only 300 are cut. The peat is not, because it is removed 20 times faster than it forms, so it will run out.",
+  "mark_scheme": "sustainable: produced as rapidly as it is removed, or does not run out (1); bamboo is sustainable because 320 stems are produced and 300 are removed (1); peat is not sustainable because it is removed 20 times as fast as it forms (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.4.5",
+  "difficulty": "Intro",
+  "prompt": "A government sets a quota for a forest of mahogany trees. How does the quota help to conserve the forest?",
+  "options": [
+   "It replaces every tree that is felled with a young tree",
+   "It limits the number of trees that can be felled each year",
+   "It keeps all people out of the forest at all times",
+   "It teaches local people why the forest is important"
+  ],
+  "answer": "B",
+  "explanation": "A quota is a limit on how much of a resource may be taken. If it is set low enough, the trees can grow as rapidly as they are removed. The other methods are replanting, education and strict protection."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.4.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A company replants 100 young pine trees for every 100 mature trees that it fells in an ancient mixed forest. Why is this not enough to conserve the forest?",
+  "options": [
+   "One species does not replace the habitat of the many forest species",
+   "Replanting always removes more trees than it adds to the forest",
+   "Young pine trees cannot carry out photosynthesis until they are mature",
+   "Young trees release more carbon dioxide than they take in"
+  ],
+  "answer": "A",
+  "explanation": "Replanting keeps up a supply of timber, but a stand of young trees of one species supports far fewer species than an old mixed forest. Replanting with native species and protecting some areas would conserve more."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-20.4.5",
+  "difficulty": "Standard",
+  "prompt": "A country is losing 1% of its forest each year, because of illegal logging and because of people collecting firewood.\n\nExplain how education, protected areas, quotas and replanting could each help to conserve the forest.",
+  "marks": 4,
+  "model_answer": "Education helps people to understand why the forest matters, so they may use less wood or choose wood from sustainable sources. In protected areas, felling is banned and rangers can prevent illegal logging, so the habitat is not damaged. Quotas limit the number of trees that companies are allowed to fell, so trees are not removed faster than they grow. Replanting replaces the trees that are felled, so that there will be trees in the future.",
+  "mark_scheme": "education: people understand the importance of forests and use less wood or use sustainable wood (1); protected areas: felling is banned or controlled by law (1); quotas: limit the number of trees felled (1); replanting: new trees replace those removed (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.4.2",
+  "difficulty": "Intro",
+  "prompt": "Which two resources can both be conserved and managed sustainably?",
+  "options": [
+   "Forests and fish stocks",
+   "Coal and crude oil",
+   "Forests and natural gas",
+   "Coal and fish stocks"
+  ],
+  "answer": "A",
+  "explanation": "Trees and fish reproduce, so they can be replaced if they are not removed too quickly. Coal, oil and natural gas take millions of years to form."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.4.2",
+  "difficulty": "Standard",
+  "prompt": "The mass of herring in one sea is estimated each year. Which set of values, in thousands of tonnes, suggests that the herring are being managed sustainably?",
+  "options": [
+   "80, 80, 62, 45, 27",
+   "80, 82, 79, 81, 80",
+   "80, 78, 75, 71, 66",
+   "80, 71, 60, 52, 41"
+  ],
+  "answer": "B",
+  "explanation": "If the stock stays about the same, the fish are being replaced as rapidly as they are caught. Small rises and falls are normal, but a steady fall shows that too many fish are being removed."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-20.4.2",
+  "difficulty": "Standard",
+  "prompt": "An island earns money from timber, from fishing and from drilling for crude oil. The government wants all three to last for ever.\n\nExplain which of these resources can be managed sustainably and which cannot.",
+  "marks": 3,
+  "model_answer": "The forests and the fish stocks can be managed sustainably, because trees and fish reproduce. If they are removed no faster than they are replaced, they will not run out. Crude oil cannot be managed in this way, because it takes millions of years to form, so it will run out.",
+  "mark_scheme": "forests and fish stocks can be managed sustainably (1); they reproduce, or can be replaced as rapidly as they are removed (1); crude oil cannot, because it takes millions of years to form or is not replaced (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.4.6",
+  "difficulty": "Intro",
+  "prompt": "Fishing boats in one area must use nets with larger holes than before. How does this help to conserve the fish stock?",
+  "options": [
+   "Fewer boats are allowed to fish in the area",
+   "Adult fish escape and the young fish are caught",
+   "Fish are protected during the breeding season",
+   "Young fish escape and can grow and reproduce"
+  ],
+  "answer": "D",
+  "explanation": "A larger mesh size lets small, young fish pass through, so they can live long enough to breed. Protecting fish during the breeding season is the purpose of a closed season."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.4.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Nassau groupers gather in large numbers at the same places for a few weeks each winter to spawn. Which rule would protect the species most effectively with the least effect on fishing during the rest of the year?",
+  "options": [
+   "A quota that is shared equally between all months",
+   "A larger mesh size for nets used in the summer",
+   "A campaign to teach people to cook other fish",
+   "A closed season during the weeks of spawning"
+  ],
+  "answer": "D",
+  "explanation": "A closed season stops fishing while the fish are gathered together and breeding, when they are easy to catch in large numbers. Fishing can continue for the rest of the year."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-20.4.6",
+  "difficulty": "ExamLevel",
+  "prompt": "The mass of cod in one part of the Atlantic Ocean fell by over 90% because of overfishing.\n\nExplain how the cod could be conserved. Refer to closed seasons, protected areas, mesh size, quotas and monitoring in your answer.",
+  "marks": 5,
+  "model_answer": "A closed season bans fishing while the cod are breeding, so more young are produced. In protected areas fishing is not allowed, so the fish there can grow and breed safely. Nets with a larger mesh size let young cod escape, so they can grow and reproduce. Quotas limit the mass of cod that each boat can catch, so fish are not removed faster than they are replaced. Monitoring means that scientists estimate the size of the stock and inspectors check the catches, so the quotas can be set at the right level and enforced.",
+  "mark_scheme": "closed season: no fishing during breeding (1); protected areas: fishing banned, so fish can grow and breed there (1); larger mesh size lets young fish escape to reproduce later (1); quotas limit the number or mass of fish caught (1); monitoring: checking the size of stocks or catches, so that rules can be changed or enforced (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.4.3",
+  "difficulty": "Intro",
+  "prompt": "Brown tree snakes reached the island of Guam by accident in the 1940s. Most of the native forest birds have since become extinct there. Which cause of extinction does this show?",
+  "options": [
+   "Overharvesting",
+   "Pollution",
+   "Climate change",
+   "Introduced species"
+  ],
+  "answer": "D",
+  "explanation": "The snake was brought to an island where the birds had no defences against such a predator. Overharvesting would mean that people had taken too many of the birds."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.4.3",
+  "difficulty": "ExamLevel",
+  "prompt": "The American pika is a small mammal that overheats easily and lives only near the tops of cool mountains. Why does climate change put it at greater risk than an animal that lives on a wide plain?",
+  "options": [
+   "It will have to compete with fish as the rivers become warmer",
+   "It cannot breathe as the concentration of oxygen on mountains rises",
+   "It cannot move to a higher, cooler place when its habitat warms",
+   "It will be hunted more often as the mountains become warmer"
+  ],
+  "answer": "C",
+  "explanation": "As the climate warms, the cool zone moves up the mountain until none is left. An animal on a wide plain may be able to move to a cooler region."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-20.4.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Honeycreepers are birds found only in Hawaii. Much of their forest has been cleared for farming. Mosquitoes brought to the islands by ships carry a disease that kills honeycreepers. The birds are safe only in high, cold forests where mosquitoes cannot live, but the islands are becoming warmer.\n\nExplain why several species of honeycreeper have become extinct or endangered.",
+  "marks": 4,
+  "model_answer": "Clearing the forest is habitat destruction, so the birds have less food and fewer places to nest. The mosquitoes are an introduced species, and they spread a disease to which the birds have little resistance. Climate change makes the high forests warmer, so mosquitoes can live there and the birds have fewer safe places. As honeycreepers live nowhere else, a species becomes extinct when it is lost from Hawaii.",
+  "mark_scheme": "habitat destruction leaves less food or fewer nesting places (1); mosquitoes are an introduced species that spreads disease to the birds (1); climate change allows mosquitoes to reach the high forests (1); the birds live nowhere else, so loss from Hawaii means extinction, or small populations are at greater risk (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.4.7",
+  "difficulty": "ExamLevel",
+  "prompt": "Scientists want to protect a wild species of coffee that has bitter beans that nobody uses. Which reason for conservation best supports them?",
+  "options": [
+   "Its beans might be sold in place of the usual coffee",
+   "It is needed so that other species do not evolve",
+   "Its genes might be used to breed disease-resistant crops",
+   "It makes all of the oxygen that is needed by local people"
+  ],
+  "answer": "C",
+  "explanation": "Wild species are a source of genes that may be useful in the future, for example for resistance to disease. Conserving them helps to maintain the provision of resources, even if the plants have no value today."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.4.7",
+  "difficulty": "Standard",
+  "prompt": "A conservation programme protects the fungi, bacteria and earthworms in a woodland, as well as its rare flowers. How does this maintain an ecosystem function?",
+  "options": [
+   "It keeps nutrients cycling through the soil",
+   "It keeps energy cycling through the food web",
+   "It stops natural selection in the woodland",
+   "It stops the growth of trees in the woodland"
+  ],
+  "answer": "A",
+  "explanation": "Decomposers and earthworms help to break down dead material, which returns mineral ions to the soil for plants. Nutrients are cycled in an ecosystem, but energy is not."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-20.4.7",
+  "difficulty": "Standard",
+  "prompt": "A government is deciding whether to spend money on protecting an area of tropical rainforest. A minister asks, \"Why should we pay to conserve it?\"\n\nDescribe four reasons for a conservation programme in the rainforest.",
+  "marks": 4,
+  "model_answer": "The programme would maintain biodiversity, because the forest contains a very large number of species. It would reduce the risk of extinction of species that live only there. It would protect a vulnerable ecosystem that takes a very long time to recover from damage. It would also maintain the provision of resources, such as food, fuel and plants from which new drugs can be made.",
+  "mark_scheme": "any four from: maintains or increases biodiversity (1); reduces extinction (1); protects a vulnerable ecosystem (1); maintains nutrient cycling (1); provides resources, such as food, drugs, fuel or genes (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.4.4",
+  "difficulty": "Standard",
+  "prompt": "What is an advantage of using a seed bank to conserve a rare species of orchid?",
+  "options": [
+   "The seeds grow into new plants while they are in the bank",
+   "The seeds mutate into forms that are better adapted",
+   "The seeds of many plants can be stored in a small space",
+   "The seeds are protected because the habitat is restored"
+  ],
+  "answer": "C",
+  "explanation": "Seeds take up little space and can be stored in cool, dry conditions for many years. They stay dormant and do not grow. A seed bank does not restore the habitat, so habitats must be protected as well."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.4.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A captive breeding programme releases 60 young wild cats into a forest. Most are soon killed by hunters. What should have been done first to make success more likely?",
+  "options": [
+   "Store the seeds of the forest trees in a seed bank",
+   "Keep the cats in the zoo until they were too old to breed",
+   "Release the cats in small groups at different times of day",
+   "Teach local people about the cats and protect the forest"
+  ],
+  "answer": "D",
+  "explanation": "Captive breeding increases numbers, but animals survive after release only if the original threat is removed. Here the threat is hunting, so education and protection are needed."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-20.4.4",
+  "difficulty": "Standard",
+  "prompt": "In 1974 only four Mauritius kestrels were known to be alive in the wild. Eggs were taken to be hatched in captivity, and many young birds were later released. There are now several hundred.\n\nDescribe how captive breeding helped the kestrels, and describe three other ways in which people could conserve them.",
+  "marks": 4,
+  "model_answer": "In captivity the eggs and chicks were kept safe from predators and given enough food, so more birds survived and could be released to increase the wild population. People could also monitor the number of kestrels in the wild, so that any fall is noticed quickly. The forest where they live could be protected by law. Education could teach local people why they should not harm the birds or their nests.",
+  "mark_scheme": "captive breeding: more young survive because of protection, food or care, and can be released (1); monitoring the size of the population (1); protecting the species or its habitat, for example by law or with wardens (1); education of local people or visitors (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.4.8",
+  "difficulty": "Intro",
+  "prompt": "A zoo in Japan and a zoo in Spain want to breed their giraffes, which are not closely related. How does artificial insemination (AI) help?",
+  "options": [
+   "The young giraffe is identical to its mother",
+   "Sperm can be transported instead of the animals",
+   "Embryos are formed without the use of sperm",
+   "The young giraffe develops outside the body"
+  ],
+  "answer": "B",
+  "explanation": "Frozen sperm can be sent from one zoo to the other and placed in the reproductive system of the female. Moving a giraffe is difficult and stressful. Fertilisation then takes place inside the female."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.4.8",
+  "difficulty": "ExamLevel",
+  "prompt": "The last two northern white rhinos are females that cannot carry a pregnancy. Scientists have collected their eggs, and have stored sperm from males that have died. Which plan could produce a northern white rhino calf?",
+  "options": [
+   "Use IVF, then place the embryo in a female of a related subspecies",
+   "Use AI to place the stored sperm in one of the last two females",
+   "Use IVF, then place the embryo in one of the last two females",
+   "Use AI to place the stored sperm in a female of a related subspecies"
+  ],
+  "answer": "A",
+  "explanation": "In IVF the egg is fertilised outside the body, so another female can carry the embryo. AI with a female of another subspecies would give a calf with only one northern white rhino parent."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-20.4.8",
+  "difficulty": "ExamLevel",
+  "prompt": "Female giant pandas are fertile for only two or three days each year, and pandas in captivity often do not mate.\n\nDescribe how artificial insemination (AI) and in vitro fertilisation (IVF) could be used in a captive breeding programme for giant pandas. State one advantage of using these methods.",
+  "marks": 5,
+  "model_answer": "In AI, semen is collected from a male panda and placed in the reproductive system of a female when she is fertile, so fertilisation takes place inside her body. In IVF, eggs are collected from a female and mixed with sperm in a dish, so fertilisation takes place outside the body. The embryos that form are then placed in the uterus of a female. An advantage is that pandas can have offspring even if they will not mate.",
+  "mark_scheme": "AI: semen or sperm collected from a male is placed in the reproductive system of a female (1); AI: fertilisation takes place inside the body, or is timed for when the female is fertile (1); IVF: eggs are mixed with sperm outside the body (1); IVF: embryos are placed in the uterus of a female (1); advantage: animals that do not mate can breed, or sperm can be moved between zoos to increase genetic variation (1)"
+ }
+]

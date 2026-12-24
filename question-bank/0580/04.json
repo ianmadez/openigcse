@@ -1,0 +1,1490 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.12.2",
+  "difficulty": "Intro",
+  "prompt": "Pressure = force ÷ area.\nA stone slab exerts a pressure of 2400 N/m² on the ground. The area in contact with the ground is 0.35 m².\nWhat force does the slab exert on the ground?",
+  "options": [
+   "84 N",
+   "840 N",
+   "6857 N",
+   "8400 N"
+  ],
+  "answer": "B",
+  "explanation": "Force = pressure × area $= 2400 \\times 0.35 = 840$ N. Dividing 2400 by 0.35 gives 6857, which uses the formula the wrong way round."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.12.2",
+  "difficulty": "Standard",
+  "prompt": "A town covers an area of 45 km² and has a population density of 312 people per km². A new housing estate inside the town brings 1560 more people to live there.\nWhat is the new population density, to the nearest whole number?",
+  "options": [
+   "35 people per km²",
+   "277 people per km²",
+   "347 people per km²",
+   "1872 people per km²"
+  ],
+  "answer": "C",
+  "explanation": "The area stays the same, so the density rises by $1560 \\div 45 = 34.7$ to about 347 people per km². Adding 1560 straight to 312 mixes a number of people with a density."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E1.12.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Density = mass ÷ volume.\nA brass block is made by melting together 200 cm³ of copper and 50 cm³ of zinc. The density of copper is 8.9 g/cm³ and the density of zinc is 7.1 g/cm³. The volume of the block is equal to the total volume of the two metals.\nCalculate the density of the brass.",
+  "marks": 4,
+  "model_answer": "Mass of copper: $200 \\times 8.9 = 1780$ g\nMass of zinc: $50 \\times 7.1 = 355$ g\nTotal mass: $1780 + 355 = 2135$ g\nTotal volume: $200 + 50 = 250$ cm³\nDensity: $2135 \\div 250 = 8.54$ g/cm³",
+  "mark_scheme": "1780 g or 355 g (1); total mass 2135 g (1); divides by 250 (1); 8.54 g/cm³ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.12.3",
+  "difficulty": "Standard",
+  "prompt": "Mariam drives 84 km at an average speed of 56 km/h and then 60 km at an average speed of 80 km/h. She does not stop.\nWhat is her average speed for the whole journey?",
+  "options": [
+   "64 km/h",
+   "67 km/h",
+   "68 km/h",
+   "72 km/h"
+  ],
+  "answer": "A",
+  "explanation": "The times are $84 \\div 56 = 1.5$ hours and $60 \\div 80 = 0.75$ hours, so the average speed is $\\frac{144}{2.25} = 64$ km/h. The mean of 56 and 80 is 68, but she spends longer at the lower speed. Writing 2 hours 15 minutes as 2.15 hours gives 67."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.12.3",
+  "difficulty": "Intro",
+  "prompt": "A cross-country skier travels 5.4 km in 18 minutes.\nWhat is the skier's average speed in metres per second?",
+  "options": [
+   "5 m/s",
+   "18 m/s",
+   "90 m/s",
+   "300 m/s"
+  ],
+  "answer": "A",
+  "explanation": "The distance is 5400 m and the time is $18 \\times 60 = 1080$ s, so the speed is $5400 \\div 1080 = 5$ m/s. The value 300 is in metres per minute and 18 is in kilometres per hour."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E1.12.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A train is 180 m long. It travels at a constant speed of 72 km/h through a tunnel of length 1.02 km.\nCalculate the time, in seconds, from when the front of the train enters the tunnel until the back of the train leaves it.",
+  "marks": 4,
+  "model_answer": "The front of the train travels the length of the tunnel plus the length of the train: $1020 + 180 = 1200$ m.\nSpeed: $72 \\times 1000 \\div 3600 = 20$ m/s\nTime: $1200 \\div 20 = 60$ seconds",
+  "mark_scheme": "adds the length of the train to the length of the tunnel (1); 1200 m or 1.2 km (1); converts the speed to 20 m/s, or finds the time as $\\frac{1.2}{72}$ hours (1); 60 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.13.1",
+  "difficulty": "Intro",
+  "prompt": "A cheese is 17.5% protein by mass.\nHow much protein is there in a 640 g block of the cheese?",
+  "options": [
+   "11.2 g",
+   "36.6 g",
+   "109 g",
+   "112 g"
+  ],
+  "answer": "D",
+  "explanation": "$0.175 \\times 640 = 112$ g. The value 109 g comes from using 17% in place of 17.5%, and 36.6 comes from dividing 640 by 17.5."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.13.1",
+  "difficulty": "Standard",
+  "prompt": "1250 people visit a sculpture park. 48% of them take a guided tour, and 35% of the people on the tours also buy a guidebook.\nHow many people take a tour and buy a guidebook?",
+  "options": [
+   "163",
+   "210",
+   "438",
+   "600"
+  ],
+  "answer": "B",
+  "explanation": "$0.48 \\times 1250 = 600$ people take a tour, and $0.35 \\times 600 = 210$ of them buy a guidebook. Taking 35% of all 1250 visitors gives 438."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E1.13.1",
+  "difficulty": "Standard",
+  "prompt": "A furniture seller earns \\$420 each week plus commission. The commission is 6.5% of the value of any sales above \\$2000 in the week.\nOne week the seller makes sales of \\$5400. Calculate the seller's total earnings for that week.",
+  "marks": 3,
+  "model_answer": "Sales above \\$2000: $5400 - 2000 = 3400$\nCommission: $0.065 \\times 3400 = 221$\nTotal: $420 + 221 = 641$, so the seller earns \\$641.",
+  "mark_scheme": "3400 (1); 221 (1); \\$641 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.13.2",
+  "difficulty": "Intro",
+  "prompt": "A 4-hour radio programme includes 36 minutes of news.\nWhat percentage of the programme is news?",
+  "options": [
+   "1.5%",
+   "6.7%",
+   "9%",
+   "15%"
+  ],
+  "answer": "D",
+  "explanation": "4 hours is 240 minutes, and $\\frac{36}{240} \\times 100 = 15$, so 15% is news. The value 9% comes from using 400 minutes for 4 hours."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.13.2",
+  "difficulty": "Standard",
+  "prompt": "A charity aims to raise \\$3200 and actually raises \\$4160.\nWhat is the amount raised as a percentage of the target?",
+  "options": [
+   "23%",
+   "30%",
+   "77%",
+   "130%"
+  ],
+  "answer": "D",
+  "explanation": "$\\frac{4160}{3200} \\times 100 = 130$. The amount raised is more than the target, so the percentage is over 100. The value 30% is only the part above the target."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E1.13.2",
+  "difficulty": "ExamLevel",
+  "prompt": "15 g of salt is stirred into 185 g of water to make a salt solution.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Work out the mass of salt as a percentage of the mass of the solution.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "More water is added until the salt is 6% of the mass of the solution. Work out the mass of water that is added.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The solution has a mass of $15 + 185 = 200$ g.\n$\\frac{15}{200} \\times 100 = 7.5$, so the salt is 7.5% of the solution.\n(b) The 15 g of salt is now 6%, so the new mass is $15 \\div 0.06 = 250$ g.\nThe water added is $250 - 200 = 50$ g.",
+  "mark_scheme": "(a) uses a total of 200 g (1); 7.5% (1). (b) $15 \\div 0.06$ or 250 g (1); 50 g (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.13.3",
+  "difficulty": "Standard",
+  "prompt": "After new insulation is fitted, the energy used to heat an office falls from 64 kWh to 52 kWh per day.\nWhat is the percentage decrease?",
+  "options": [
+   "12%",
+   "18.75%",
+   "23.1%",
+   "81.25%"
+  ],
+  "answer": "B",
+  "explanation": "The decrease is 12 kWh, and $\\frac{12}{64} \\times 100 = 18.75$. Dividing by the new value, 52, gives 23.1%, but a percentage change is always worked out from the original value."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.13.3",
+  "difficulty": "ExamLevel",
+  "prompt": "In a dry season the volume of water in a reservoir decreases by 40%.\nBy what percentage must the new volume increase to return to the original volume?",
+  "options": [
+   "40%",
+   "60%",
+   "66.7%",
+   "167%"
+  ],
+  "answer": "C",
+  "explanation": "Take the original volume as 100. It falls to 60, and must then rise by 40. As a percentage of 60 this is $\\frac{40}{60} \\times 100 = 66.7$. A rise of 40% would add only 24."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E1.13.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A rectangular flag is redesigned. Its length is increased by 30% and its width is decreased by 20%.\nCalculate the percentage change in the area of the flag, and state whether it is an increase or a decrease.",
+  "marks": 3,
+  "model_answer": "The length is multiplied by 1.3 and the width by 0.8.\nThe area is multiplied by $1.3 \\times 0.8 = 1.04$.\nThe area increases by 4%.",
+  "mark_scheme": "1.3 and 0.8 (1); 1.04 (1); 4% increase (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.13.4",
+  "difficulty": "Standard",
+  "prompt": "Dana invests \\$1800 in an account that pays simple interest. After 5 years the account is worth \\$2106.\nWhat is the yearly rate of interest?",
+  "options": [
+   "3.4%",
+   "4.25%",
+   "17%",
+   "23.4%"
+  ],
+  "answer": "A",
+  "explanation": "The interest is $2106 - 1800 = 306$ dollars, which is $306 \\div 5 = 61.2$ dollars a year, and $\\frac{61.2}{1800} \\times 100 = 3.4$. The value 17% is the interest for all 5 years."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.13.4",
+  "difficulty": "Standard",
+  "prompt": "\\$4500 is invested at 2.8% per year compound interest.\nHow much interest is earned in 3 years?",
+  "options": [
+   "\\$378.00",
+   "\\$388.68",
+   "\\$4878.00",
+   "\\$4888.68"
+  ],
+  "answer": "B",
+  "explanation": "The value after 3 years is $4500 \\times 1.028^3 = 4888.68$ dollars, so the interest is $4888.68 - 4500 = 388.68$ dollars. The amount \\$378.00 is simple interest."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E1.13.4",
+  "difficulty": "ExamLevel",
+  "prompt": "\\$2500 is invested at $r$% per year compound interest. After 3 years its value is \\$2812.16.\nCalculate the value of $r$.",
+  "marks": 3,
+  "model_answer": "$2500\\left(1 + \\frac{r}{100}\\right)^3 = 2812.16$\n$\\left(1 + \\frac{r}{100}\\right)^3 = \\frac{2812.16}{2500} = 1.124864$\n$1 + \\frac{r}{100} = \\sqrt[3]{1.124864} = 1.04$\n$r = 4$",
+  "mark_scheme": "$2500\\left(1 + \\frac{r}{100}\\right)^3 = 2812.16$ (1); cube root of 1.124864 (1); 4 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.13.5",
+  "difficulty": "Standard",
+  "prompt": "In a sale the price of a backpack is reduced by 12%. The sale price is \\$66.\nWhat was the original price?",
+  "options": [
+   "\\$54.00",
+   "\\$58.08",
+   "\\$73.92",
+   "\\$75.00"
+  ],
+  "answer": "D",
+  "explanation": "The sale price is 88% of the original, so the original is $66 \\div 0.88 = 75$ dollars. Adding 12% of the sale price gives \\$73.92, but the 12% was taken from the original price."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.13.5",
+  "difficulty": "Standard",
+  "prompt": "The number of members of a chess website is 2484. This is 15% more than a year ago.\nHow many members were there a year ago?",
+  "options": [
+   "2111",
+   "2160",
+   "2469",
+   "2857"
+  ],
+  "answer": "B",
+  "explanation": "2484 is 115% of last year's number, so last year there were $2484 \\div 1.15 = 2160$ members. Taking 15% off 2484 gives 2111, which finds 15% of the wrong number."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E1.13.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A shop takes 20% off the price of a tent. A club member then gets a further 5% off the reduced price and pays \\$182.40.\nCalculate the original price of the tent.",
+  "marks": 3,
+  "model_answer": "The price is multiplied by 0.8 and then by 0.95.\nOriginal price $\\times\\ 0.8 \\times 0.95 = 182.40$\nOriginal price $= 182.40 \\div 0.76 = 240$\nThe original price was \\$240.",
+  "mark_scheme": "0.8 and 0.95 (1); $182.40 \\div (0.8 \\times 0.95)$ or equivalent (1); \\$240 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.14.1",
+  "difficulty": "Standard",
+  "prompt": "What is the value of $\\frac{6.3^2 - \\sqrt{41}}{1.7 \\times 2.4}$, correct to 3 significant figures?",
+  "options": [
+   "1.52",
+   "8.16",
+   "38.1",
+   "47.0"
+  ],
+  "answer": "B",
+  "explanation": "The whole numerator is divided by the whole denominator: $\\frac{39.69 - 6.403...}{4.08} = 8.16$. Dividing by 1.7 and then multiplying by 2.4 gives 47.0, and dividing only the square root by 4.08 gives 38.1."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.14.1",
+  "difficulty": "Intro",
+  "prompt": "A tax of 17.5% is added to the price of a \\$64 lamp.\nWhich single multiplication gives the full price in dollars?",
+  "options": [
+   "$64 \\times 0.175$",
+   "$64 \\times 1.0175$",
+   "$64 \\times 1.175$",
+   "$64 \\times 17.5$"
+  ],
+  "answer": "C",
+  "explanation": "The full price is $100\\% + 17.5\\% = 117.5\\%$ of 64, and $117.5\\% = 1.175$. Multiplying by 0.175 gives only the tax, and 1.0175 adds just 1.75%."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E1.14.1",
+  "difficulty": "Standard",
+  "prompt": "$T = \\sqrt[3]{\\frac{58.6}{3.7 - 1.25}}$",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Use your calculator to find the value of $T$. Write down at least five figures from the display.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Write the value of $T$ correct to 3 significant figures.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Pia types 58.6 ÷ 3.7 − 1.25 before taking the cube root. Explain why Pia's answer is wrong.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) $\\frac{58.6}{2.45} = 23.918...$ and the cube root of this is 2.8812...\n(b) 2.88\n(c) The calculator divides 58.6 by 3.7 first and then subtracts 1.25. Brackets are needed around 3.7 − 1.25 so that 58.6 is divided by 2.45.",
+  "mark_scheme": "(a) 23.9 or 2.45 seen (1); 2.8812... (1). (b) 2.88 (1). (c) only 3.7 is used as the denominator, so brackets are needed (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.14.2",
+  "difficulty": "Intro",
+  "prompt": "A learner wants to work out $\\frac{18}{2.5 \\times 4}$ on a calculator.\nWhich set of keys gives the correct value?",
+  "options": [
+   "18 ÷ 2.5 × 4",
+   "18 ÷ (2.5 × 4)",
+   "(18 ÷ 2.5) × 4",
+   "18 × 4 ÷ 2.5"
+  ],
+  "answer": "B",
+  "explanation": "The brackets make the calculator work out $2.5 \\times 4 = 10$ first, which gives 1.8. Without them it divides by 2.5 and then multiplies by 4, which gives 28.8."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.14.2",
+  "difficulty": "Standard",
+  "prompt": "Ines types sin 30 to find the sine of 30° and her calculator shows −0.988. The correct value is 0.5.\nWhat should she do?",
+  "options": [
+   "Change the angle setting to degrees",
+   "Use the inverse sine key instead",
+   "Leave out the negative sign",
+   "Type 30 sin in place of sin 30"
+  ],
+  "answer": "A",
+  "explanation": "The calculator is set to radians, so it has found the sine of 30 radians. The setting must be degrees. Ignoring the negative sign would still leave 0.988, not 0.5, and the inverse sine finds an angle from a ratio."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E1.14.2",
+  "difficulty": "Standard",
+  "prompt": "Nadim wants the value of $\\frac{4.2 \\times 10^5}{7 \\times 10^{-3}}$. He enters\n4.2 × 10^5 ÷ 7 × 10^(−3)\nand the calculator, which works from left to right, shows 60.\nExplain what is wrong with the way Nadim entered the calculation, and find the correct value in standard form.",
+  "marks": 3,
+  "model_answer": "The calculator divides by 7 but then multiplies by $10^{-3}$ when it should divide by it. Nadim needs brackets around the whole denominator.\n$4.2 \\times 10^5 \\div (7 \\times 10^{-3}) = 60\\,000\\,000 = 6 \\times 10^7$",
+  "mark_scheme": "the calculator multiplies by $10^{-3}$ and does not divide by it (1); the denominator needs brackets or the standard form key (1); $6 \\times 10^7$ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.14.3",
+  "difficulty": "Intro",
+  "prompt": "A calculator is used to find a cost in dollars. The display shows 14.6.\nHow should the cost be written?",
+  "options": [
+   "\\$14.06",
+   "\\$14.60",
+   "\\$146.00",
+   "\\$1460.00"
+  ],
+  "answer": "B",
+  "explanation": "The digit after the decimal point is tenths of a dollar, and 0.6 of a dollar is 60 cents, so the cost is \\$14.60. The amount \\$14.06 has only 6 cents."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.14.3",
+  "difficulty": "Standard",
+  "prompt": "A calculator shows the population of a country as 6.2E7.\nWhat is the population as an ordinary number?",
+  "options": [
+   "352 161",
+   "620 000",
+   "6 200 000",
+   "62 000 000"
+  ],
+  "answer": "D",
+  "explanation": "The display means $6.2 \\times 10^7$, which is 62 000 000. The value 352 161 comes from reading it as $6.2^7$."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E1.14.3",
+  "difficulty": "Standard",
+  "prompt": "A calculator gives these displays. Interpret each one.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "0.1666666667 is the result of a calculation with fractions. Write the exact answer as a fraction.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "7.066666667 is a time in hours. Write the time in hours and minutes.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "12.33333333 is the number of dollars each person pays when 3 people share a bill of 37 dollars. Explain why the bill is not quite paid if each person pays this amount rounded to the nearest cent.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) $\\frac{1}{6}$\n(b) $0.0666... \\times 60 = 4$, so the time is 7 hours 4 minutes.\n(c) To the nearest cent each person pays \\$12.33. Three payments make $3 \\times 12.33 = 36.99$ dollars, which is 1 cent less than the bill.",
+  "mark_scheme": "(a) $\\frac{1}{6}$ (1). (b) multiplies the decimal part by 60 (1); 7 hours 4 minutes (1). (c) rounds to 12.33 (1); $3 \\times 12.33 = 36.99$, which is 1 cent short (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.15.1",
+  "difficulty": "Standard",
+  "prompt": "A satellite takes 96 minutes to go round the Earth once.\nHow many times does it go round the Earth in one week?",
+  "options": [
+   "105",
+   "168",
+   "175",
+   "630"
+  ],
+  "answer": "A",
+  "explanation": "One week is $7 \\times 24 \\times 60 = 10\\,080$ minutes, and $10\\,080 \\div 96 = 105$. The value 168 is the number of hours in a week, and 175 comes from writing 96 minutes as 0.96 hours."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.15.1",
+  "difficulty": "Standard",
+  "prompt": "A potter takes 2 minutes 45 seconds to glaze a tile and works without a break.\nHow long does the potter take to glaze 14 tiles?",
+  "options": [
+   "34 minutes 18 seconds",
+   "34 minutes 30 seconds",
+   "38 minutes 30 seconds",
+   "38 minutes 50 seconds"
+  ],
+  "answer": "C",
+  "explanation": "$2 \\times 60 + 45 = 165$ seconds, and $14 \\times 165 = 2310$ seconds, which is 38 minutes 30 seconds. Using 2.45 minutes in place of 2.75 minutes gives 34 minutes 18 seconds."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E1.15.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A camera makes a film of a flower opening. It takes one photograph every 45 seconds for 6 hours, with the first photograph after 45 seconds. The photographs are then played as a film at 24 photographs per second.\nCalculate the length of the film in seconds.",
+  "marks": 3,
+  "model_answer": "6 hours is $6 \\times 60 \\times 60 = 21\\,600$ seconds.\nNumber of photographs: $21\\,600 \\div 45 = 480$\nLength of the film: $480 \\div 24 = 20$ seconds",
+  "mark_scheme": "21 600 seconds (1); 480 photographs (1); 20 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.15.2",
+  "difficulty": "Intro",
+  "prompt": "A bakery is open from 7.45 a.m. until 6.20 p.m.\nFor how long is it open?",
+  "options": [
+   "10 hours 35 minutes",
+   "11 hours 25 minutes",
+   "11 hours 35 minutes",
+   "12 hours 35 minutes"
+  ],
+  "answer": "A",
+  "explanation": "On the 24-hour clock the times are 07:45 and 18:20. From 07:45 to 17:45 is 10 hours, and then 35 minutes more reaches 18:20."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.15.2",
+  "difficulty": "Standard",
+  "prompt": "A nurse starts a night shift at 21:48. The shift lasts 7 hours 35 minutes.\nAt what time does it end?",
+  "options": [
+   "4.23 a.m.",
+   "5.13 a.m.",
+   "5.23 a.m.",
+   "5.23 p.m."
+  ],
+  "answer": "C",
+  "explanation": "21:48 plus 7 hours is 04:48, and 35 minutes more is 05:23, which is 5.23 a.m. Forgetting to carry the extra hour when the minutes pass 60 gives 4.23 a.m."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E1.15.2",
+  "difficulty": "ExamLevel",
+  "prompt": "The time in Karachi is 10 hours ahead of the time in Lima. An online meeting lasts 1 hour 45 minutes.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "One meeting starts at 2.30 p.m. in Lima on Monday. Find the time and the day in Karachi when it ends. Use the 24-hour clock.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "The next meeting must end by 10.00 p.m. in Karachi. Find the latest time in Lima at which it can start. Use the 24-hour clock.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) 2.30 p.m. is 14:30. Ten hours later is 00:30 on Tuesday, which is the starting time in Karachi. Adding 1 hour 45 minutes gives 02:15 on Tuesday.\n(b) 10.00 p.m. is 22:00. The latest start in Karachi is 1 hour 45 minutes earlier, 20:15. In Lima this is 10 hours earlier, 10:15.",
+  "mark_scheme": "(a) 00:30 in Karachi, or 16:15 as the finishing time in Lima (1); 02:15 on Tuesday (1). (b) 20:15 in Karachi, or 12:00 as the finishing time in Lima (1); 10:15 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.15.3",
+  "difficulty": "Intro",
+  "prompt": "It is afternoon. A clock on a wall has an hour hand and a minute hand. The hour hand is exactly one quarter of the way from the 4 to the 5.\nWhat time is it on the 24-hour clock?",
+  "options": [
+   "04:15",
+   "16:04",
+   "16:15",
+   "16:25"
+  ],
+  "answer": "C",
+  "explanation": "The hour hand moves from the 4 to the 5 in 60 minutes, so a quarter of the way is 15 minutes past 4. In the afternoon this is $12 + 4 = 16$ hours, so the time is 16:15."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.15.3",
+  "difficulty": "Standard",
+  "prompt": "Airport trains leave the city at 07:50, 08:35, 09:20 and 10:05. Each train takes 47 minutes to reach the airport.\nKwame must be at the airport check-in desk by 10:45. It takes him 25 minutes to walk from the train to the desk. What is the latest train he can catch?",
+  "options": [
+   "07:50",
+   "08:35",
+   "09:20",
+   "10:05"
+  ],
+  "answer": "C",
+  "explanation": "Kwame must leave the train by 10:20, so his train must leave the city by 09:33. The latest one is at 09:20. The 10:05 train arrives at 10:52, which is too late even before the walk."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E1.15.3",
+  "difficulty": "Standard",
+  "prompt": "A coach stops at four towns. It leaves Alton at 13:42 and calls at Brede at 14:09, Carrow at 14:51 and Denby at 15:28.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "How long does the coach take from Alton to Denby?",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Between which two stops, one after the other, does the coach take longest? Give the time taken.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "The next coach leaves Alton 35 minutes later and takes 8 minutes longer to reach Denby. At what time does it reach Denby?",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) From 13:42 to 15:28 is 1 hour 46 minutes.\n(b) Alton to Brede takes 27 minutes, Brede to Carrow takes 42 minutes and Carrow to Denby takes 37 minutes. The longest is from Brede to Carrow, 42 minutes.\n(c) It arrives $35 + 8 = 43$ minutes after 15:28, which is 16:11.",
+  "mark_scheme": "(a) 1 hour 46 minutes or 106 minutes (1). (b) Brede to Carrow (1); 42 minutes (1). (c) adds 35 and 8 minutes, or finds the start time 14:17 (1); 16:11 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.16.1",
+  "difficulty": "Standard",
+  "prompt": "A car park charges \\$3.50 for the first 2 hours. After that it charges \\$1.20 for each extra hour or part of an hour.\nA driver parks from 09:10 until 14:25. How much does the driver pay?",
+  "options": [
+   "\\$7.10",
+   "\\$7.40",
+   "\\$8.30",
+   "\\$9.50"
+  ],
+  "answer": "C",
+  "explanation": "The car is parked for 5 hours 15 minutes, which is 3 hours 15 minutes after the first 2 hours. Part of an hour is charged as a full hour, so the cost is $3.50 + 4 \\times 1.20 = 8.30$ dollars. Charging for exactly 3.25 hours gives \\$7.40."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.16.1",
+  "difficulty": "Standard",
+  "prompt": "Elena can get the same phone in two ways.\nContract: \\$180 at the start, then \\$22.50 per month, with calls and data included\nBuying: \\$565 at the start, then \\$9 per month for calls and data\nWhat is the difference between the total costs over 24 months?",
+  "options": [
+   "\\$61",
+   "\\$146",
+   "\\$155",
+   "\\$241"
+  ],
+  "answer": "A",
+  "explanation": "The contract costs $180 + 24 \\times 22.50 = 720$ dollars and buying costs $565 + 24 \\times 9 = 781$ dollars, so the difference is \\$61. Counting the \\$9 only once gives \\$146, and leaving it out gives \\$155."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E1.16.1",
+  "difficulty": "ExamLevel",
+  "prompt": "In one country no tax is paid on the first \\$9000 that a person earns in a year. Tax is paid at 15% on the next \\$20 000 and at 30% on anything above that.\nCalculate the tax paid by a person who earns \\$37 500 in a year.",
+  "marks": 4,
+  "model_answer": "Tax at 15%: $0.15 \\times 20\\,000 = 3000$\nIncome above $9000 + 20\\,000 = 29\\,000$: $37\\,500 - 29\\,000 = 8500$\nTax at 30%: $0.3 \\times 8500 = 2550$\nTotal tax: $3000 + 2550 = 5550$, which is \\$5550.",
+  "mark_scheme": "3000 (1); 8500 (1); 2550 (1); \\$5550 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.16.2",
+  "difficulty": "Standard",
+  "prompt": "A bank changes euros into dollars at a rate of €1 = \\$1.08. It then keeps 2% of the dollars as a fee.\nHow many dollars does a customer receive for €500?",
+  "options": [
+   "\\$453.70",
+   "\\$529.20",
+   "\\$540.00",
+   "\\$550.80"
+  ],
+  "answer": "B",
+  "explanation": "$500 \\times 1.08 = 540$, and after the fee 98% is left: $540 \\times 0.98 = 529.20$. Dividing by 1.08 converts the wrong way and leads to \\$453.70."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.16.2",
+  "difficulty": "ExamLevel",
+  "prompt": "The exchange rates are €1 = \\$1.08 and £1 = \\$1.26.\nWhat is the value of €250 in pounds, to the nearest penny?",
+  "options": [
+   "£183.72",
+   "£214.29",
+   "£291.67",
+   "£340.20"
+  ],
+  "answer": "B",
+  "explanation": "€250 is worth $250 \\times 1.08 = 270$ dollars, and $270 \\div 1.26 = 214.29$ pounds. Multiplying by 1.26 gives £340.20, but a pound is worth more than a euro, so the number of pounds must be smaller than 250."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E1.16.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Petrol costs €1.72 per litre in Italy and \\$3.60 per gallon in one part of the USA.\n€1 = \\$1.10 and 1 gallon = 3.79 litres.\nCalculate the difference between the two prices in dollars per litre. Give your answer correct to 2 decimal places.",
+  "marks": 4,
+  "model_answer": "Italy: $1.72 \\times 1.10 = 1.892$ dollars per litre\nUSA: $3.60 \\div 3.79 = 0.9498...$ dollars per litre\nDifference: $1.892 - 0.9498... = 0.942...$\nThe difference is \\$0.94 per litre.",
+  "mark_scheme": "1.892 (1); $3.60 \\div 3.79$ (1); 0.95 or better (1); \\$0.94 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.17.1",
+  "difficulty": "Standard",
+  "prompt": "A patient has 200 mg of a drug in the blood. The amount decreases by 15% every hour.\nHow much is left after 4 hours, to the nearest milligram?",
+  "options": [
+   "80 mg",
+   "104 mg",
+   "123 mg",
+   "170 mg"
+  ],
+  "answer": "B",
+  "explanation": "Each hour 85% is left, so the amount is $200 \\times 0.85^4 = 104$ mg. Taking off 30 mg every hour gives 80 mg, but the 15% is of a smaller amount each time."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.17.1",
+  "difficulty": "Intro",
+  "prompt": "A colony of 400 yeast cells doubles in number every 3 hours.\nHow many cells are there after 12 hours?",
+  "options": [
+   "1600",
+   "3200",
+   "4800",
+   "6400"
+  ],
+  "answer": "D",
+  "explanation": "In 12 hours there are $12 \\div 3 = 4$ doublings, so the number is $400 \\times 2^4 = 6400$. Multiplying 400 by 4 gives 1600, but the number is multiplied by 2 each time, not increased by the same amount."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E1.17.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A podcast has 12 000 subscribers. The number of subscribers grows exponentially at a rate of 6% per year.\nFind the smallest whole number of years after which there are more than 20 000 subscribers. Show your trials.",
+  "marks": 4,
+  "model_answer": "After $n$ years the number of subscribers is $12\\,000 \\times 1.06^n$.\n$n = 8$: $12\\,000 \\times 1.06^8 = 19\\,126$, which is less than 20 000.\n$n = 9$: $12\\,000 \\times 1.06^9 = 20\\,274$, which is more than 20 000.\nThe smallest number of years is 9.",
+  "mark_scheme": "$12\\,000 \\times 1.06^n$ (1); one correct trial with $n$ at least 2 (1); 19 126 for 8 years and 20 274 for 9 years (1); 9 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.18.1",
+  "difficulty": "Standard",
+  "prompt": "What is $\\sqrt{75} + \\sqrt{12} - \\sqrt{27}$ in its simplest form?",
+  "options": [
+   "$4\\sqrt{3}$",
+   "$2\\sqrt{15}$",
+   "$6\\sqrt{3}$",
+   "$10\\sqrt{3}$"
+  ],
+  "answer": "A",
+  "explanation": "$\\sqrt{75} = 5\\sqrt{3}$, $\\sqrt{12} = 2\\sqrt{3}$ and $\\sqrt{27} = 3\\sqrt{3}$, so the value is $(5 + 2 - 3)\\sqrt{3} = 4\\sqrt{3}$. Adding and subtracting the numbers under the roots gives $\\sqrt{60} = 2\\sqrt{15}$, which is not allowed."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.18.1",
+  "difficulty": "Standard",
+  "prompt": "Which is equal to $\\left(3 + \\sqrt{5}\\right)^2$?",
+  "options": [
+   "$14$",
+   "$14 + 3\\sqrt{5}$",
+   "$14 + 6\\sqrt{5}$",
+   "$34$"
+  ],
+  "answer": "C",
+  "explanation": "$(3 + \\sqrt{5})(3 + \\sqrt{5}) = 9 + 3\\sqrt{5} + 3\\sqrt{5} + 5 = 14 + 6\\sqrt{5}$. Squaring each term separately leaves out the two middle terms and gives 14."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E1.18.1",
+  "difficulty": "Standard",
+  "prompt": "Do not use a calculator.\nThe two shorter sides of a right-angled triangle have lengths $3\\sqrt{2}$ cm and $\\sqrt{30}$ cm.\nFind the length of the longest side. Give your answer in the form $a\\sqrt{b}$, where $a$ and $b$ are integers and $b$ is as small as possible.",
+  "marks": 3,
+  "model_answer": "$\\left(3\\sqrt{2}\\right)^2 = 9 \\times 2 = 18$ and $\\left(\\sqrt{30}\\right)^2 = 30$\nThe longest side is $\\sqrt{18 + 30} = \\sqrt{48}$.\n$\\sqrt{48} = \\sqrt{16} \\times \\sqrt{3} = 4\\sqrt{3}$ cm",
+  "mark_scheme": "18 and 30 (1); $\\sqrt{48}$ (1); $4\\sqrt{3}$ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.18.2",
+  "difficulty": "Standard",
+  "prompt": "Which is equal to $\\frac{12}{\\sqrt{6}}$ with the denominator rationalised?",
+  "options": [
+   "$\\sqrt{2}$",
+   "$2$",
+   "$2\\sqrt{6}$",
+   "$12\\sqrt{6}$"
+  ],
+  "answer": "C",
+  "explanation": "Multiply the top and the bottom by $\\sqrt{6}$: $\\frac{12\\sqrt{6}}{6} = 2\\sqrt{6}$. The answer $12\\sqrt{6}$ has not been divided by 6."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.18.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Which is equal to $\\frac{4}{3 - \\sqrt{5}}$?",
+  "options": [
+   "$\\frac{6 + 2\\sqrt{5}}{7}$",
+   "$3 - \\sqrt{5}$",
+   "$3 + \\sqrt{5}$",
+   "$12 + 4\\sqrt{5}$"
+  ],
+  "answer": "C",
+  "explanation": "Multiply the top and the bottom by $3 + \\sqrt{5}$. The bottom becomes $9 - 5 = 4$, so the result is $\\frac{4(3 + \\sqrt{5})}{4} = 3 + \\sqrt{5}$. Working out the bottom as $9 + 5 = 14$ gives $\\frac{6 + 2\\sqrt{5}}{7}$."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E1.18.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Do not use a calculator.\nWrite $\\frac{5 + \\sqrt{3}}{2 - \\sqrt{3}}$ in the form $a + b\\sqrt{3}$, where $a$ and $b$ are integers.",
+  "marks": 4,
+  "model_answer": "Multiply the top and the bottom by $2 + \\sqrt{3}$.\nTop: $(5 + \\sqrt{3})(2 + \\sqrt{3}) = 10 + 5\\sqrt{3} + 2\\sqrt{3} + 3 = 13 + 7\\sqrt{3}$\nBottom: $(2 - \\sqrt{3})(2 + \\sqrt{3}) = 4 - 3 = 1$\nThe answer is $13 + 7\\sqrt{3}$.",
+  "mark_scheme": "multiplies top and bottom by $2 + \\sqrt{3}$ (1); expands the top to at least three correct terms (1); bottom equal to 1 (1); $13 + 7\\sqrt{3}$ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.1.1",
+  "difficulty": "Intro",
+  "prompt": "$k$ is a multiple of 5.\nWhich expression always gives the next multiple of 5 after $k$?",
+  "options": [
+   "$k + 1$",
+   "$k + 5$",
+   "$5k$",
+   "$5k + 5$"
+  ],
+  "answer": "B",
+  "explanation": "Multiples of 5 are 5 apart, so the next one is $k + 5$. If $k = 10$, the next multiple is 15, but $5k + 5$ gives 55."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A two-digit number has tens digit $t$ and units digit $u$. The digits are swapped to make a new number.\nWhich expression gives the first number minus the new number?",
+  "options": [
+   "$t - u$",
+   "$9t - 9u$",
+   "$9t + 9u$",
+   "$10t - 10u$"
+  ],
+  "answer": "B",
+  "explanation": "The first number is $10t + u$ and the new one is $10u + t$. Subtracting gives $10t + u - 10u - t = 9t - 9u$. For 72 and 27 the difference is 45, which is $9 \\times 7 - 9 \\times 2$."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E2.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Use algebra to prove that the difference between the squares of two consecutive odd numbers is always a multiple of 8.",
+  "marks": 4,
+  "model_answer": "Let the odd numbers be $2n - 1$ and $2n + 1$, where $n$ is an integer.\n$(2n + 1)^2 - (2n - 1)^2 = (4n^2 + 4n + 1) - (4n^2 - 4n + 1)$\n$= 8n$\n$n$ is an integer, so $8n$ is a multiple of 8, and the difference is always a multiple of 8.",
+  "mark_scheme": "writes two consecutive odd numbers in terms of $n$, such as $2n - 1$ and $2n + 1$ (1); expands both squares correctly (1); $8n$ (1); concludes that $8n$ is a multiple of 8 because $n$ is an integer (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.1.2",
+  "difficulty": "Standard",
+  "prompt": "What is the value of $2a^2 - ab$ when $a = -3$ and $b = 2$?",
+  "options": [
+   "−12",
+   "12",
+   "24",
+   "42"
+  ],
+  "answer": "C",
+  "explanation": "$2 \\times (-3)^2 = 18$ and $ab = -6$, so the value is $18 - (-6) = 24$. Subtracting 6 in place of $-6$ gives 12, and squaring $2 \\times (-3)$ gives 42."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.1.2",
+  "difficulty": "Standard",
+  "prompt": "The time for one swing of a pendulum is given by $T = 2\\pi\\sqrt{\\frac{l}{g}}$.\nWhat is the value of $T$ when $l = 2.45$ and $g = 9.8$, correct to 3 significant figures?",
+  "options": [
+   "1.25",
+   "1.57",
+   "3.14",
+   "12.6"
+  ],
+  "answer": "C",
+  "explanation": "$\\frac{2.45}{9.8} = 0.25$ and $\\sqrt{0.25} = 0.5$, so $T = 2\\pi \\times 0.5 = 3.14$. Leaving out the square root gives 1.57, and turning the fraction upside down gives 12.6."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E2.1.2",
+  "difficulty": "Standard",
+  "prompt": "The stopping distance, $d$ metres, of a car travelling at $v$ km/h is estimated by the formula $d = \\frac{v}{5} + \\frac{v^2}{150}$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Work out the stopping distance at 60 km/h.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "A driver says, 'At 120 km/h the stopping distance is double the distance at 60 km/h.' Use the formula to decide whether the driver is right.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) $d = \\frac{60}{5} + \\frac{60^2}{150} = 12 + 24 = 36$ m\n(b) $d = \\frac{120}{5} + \\frac{120^2}{150} = 24 + 96 = 120$ m\nDouble 36 m is 72 m, so the driver is wrong. The distance is more than three times as great.",
+  "mark_scheme": "(a) 12 or 24 (1); 36 (1). (b) 120 (1); not double, since double 36 is 72 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.2.1",
+  "difficulty": "Intro",
+  "prompt": "Simplify $5ab - 3a + 2ba + 7a$.",
+  "options": [
+   "$3ab + 4a$",
+   "$7ab + 4a$",
+   "$7ab + 10a$",
+   "$11a^2b$"
+  ],
+  "answer": "B",
+  "explanation": "$ba$ is the same as $ab$, so $5ab + 2ba = 7ab$, and $-3a + 7a = 4a$. The terms $7ab$ and $4a$ are not like terms, so they cannot be combined."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.2.1",
+  "difficulty": "Intro",
+  "prompt": "Simplify $4x^2y - 3xy^2 + 2x^2y + 5xy^2$.",
+  "options": [
+   "$6x^2y - 8xy^2$",
+   "$6x^2y + 2xy^2$",
+   "$6x^4y^2 + 2x^2y^4$",
+   "$8x^3y^3$"
+  ],
+  "answer": "B",
+  "explanation": "Only the numbers in front change when like terms are collected: $4 + 2 = 6$ and $-3 + 5 = 2$. The powers stay the same, and $x^2y$ and $xy^2$ are different terms."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E2.2.1",
+  "difficulty": "Standard",
+  "prompt": "The perimeter of a triangle is $11a + 4b$. Two of its sides have lengths $3a + 2b$ and $5a - b$.\nFind an expression for the length of the third side, in its simplest form.",
+  "marks": 3,
+  "model_answer": "The two given sides add to $3a + 2b + 5a - b = 8a + b$.\nThird side $= 11a + 4b - (8a + b) = 11a + 4b - 8a - b = 3a + 3b$",
+  "mark_scheme": "$8a + b$ (1); $11a + 4b - (8a + b)$ (1); $3a + 3b$ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.2.2",
+  "difficulty": "Intro",
+  "prompt": "Expand and simplify $(3x - 4)(2x + 5)$.",
+  "options": [
+   "$6x^2 - 20$",
+   "$6x^2 - 7x - 20$",
+   "$6x^2 + 7x - 20$",
+   "$6x^2 + 23x - 20$"
+  ],
+  "answer": "C",
+  "explanation": "The four products are $6x^2$, $15x$, $-8x$ and $-20$, and $15x - 8x = 7x$. Multiplying only the first terms and the last terms leaves out the $x$ term."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "$(x + 1)(x - 2)(x + 4)$ is expanded and simplified.\nWhat is the coefficient of $x$?",
+  "options": [
+   "−10",
+   "−8",
+   "−6",
+   "3"
+  ],
+  "answer": "C",
+  "explanation": "$(x + 1)(x - 2) = x^2 - x - 2$. Multiplying by $x + 4$ gives $x^3 + 3x^2 - 6x - 8$, so the coefficient of $x$ is $-6$. The value 3 is the coefficient of $x^2$ and $-8$ is the constant term."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E2.2.2",
+  "difficulty": "Standard",
+  "prompt": "Expand and simplify $(2x - 1)^2(x + 3)$.",
+  "marks": 3,
+  "model_answer": "$(2x - 1)^2 = 4x^2 - 4x + 1$\n$(4x^2 - 4x + 1)(x + 3) = 4x^3 + 12x^2 - 4x^2 - 12x + x + 3$\n$= 4x^3 + 8x^2 - 11x + 3$",
+  "mark_scheme": "$4x^2 - 4x + 1$ (1); at least four correct terms when multiplying by $x + 3$ (1); $4x^3 + 8x^2 - 11x + 3$ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.2.3",
+  "difficulty": "Intro",
+  "prompt": "Factorise completely $15a^2b - 25ab^3$.",
+  "options": [
+   "$5(3a^2b - 5ab^3)$",
+   "$5ab(3a - 5b^2)$",
+   "$5ab(3a - 5b^3)$",
+   "$5a^2b(3 - 5b^2)$"
+  ],
+  "answer": "B",
+  "explanation": "The highest common factor of the two terms is $5ab$. Dividing gives $15a^2b \\div 5ab = 3a$ and $25ab^3 \\div 5ab = 5b^2$. Taking out only 5 is correct but not complete."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.2.3",
+  "difficulty": "Standard",
+  "prompt": "Factorise $x(m - 3) - 2(m - 3)$.",
+  "options": [
+   "$(m - 3)(x - 2)$",
+   "$(m - 3)(x + 2)$",
+   "$(m - 3)^2(x - 2)$",
+   "$-2x(m - 3)$"
+  ],
+  "answer": "A",
+  "explanation": "The bracket $(m - 3)$ is a common factor of both terms. Taking it out leaves $x$ from the first term and $-2$ from the second. The bracket is taken out once, so it is not squared."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E2.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Do not use a calculator.\nBy factorising, show that $7^{10} + 7^9$ is a multiple of 56.",
+  "marks": 3,
+  "model_answer": "$7^9$ is a common factor, so $7^{10} + 7^9 = 7^9(7 + 1) = 7^9 \\times 8$.\n$7^9 = 7^8 \\times 7$, so this is $7^8 \\times 7 \\times 8 = 7^8 \\times 56$.\n$7^8$ is an integer, so $7^{10} + 7^9$ is a multiple of 56.",
+  "mark_scheme": "$7^9(7 + 1)$ (1); $7^9 \\times 8$ (1); $7^8 \\times 56$ with a conclusion (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.2.4",
+  "difficulty": "Standard",
+  "prompt": "Factorise $6x^2 - x - 12$.",
+  "options": [
+   "$(3x - 4)(2x + 3)$",
+   "$(3x + 4)(2x - 3)$",
+   "$(6x + 4)(x - 3)$",
+   "$(3x + 2)(2x - 6)$"
+  ],
+  "answer": "B",
+  "explanation": "$(3x + 4)(2x - 3) = 6x^2 - 9x + 8x - 12 = 6x^2 - x - 12$. Swapping the signs gives $+x$ in the middle, so it is worth expanding the brackets to check."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.2.4",
+  "difficulty": "Standard",
+  "prompt": "Factorise $2ax - 6ay + bx - 3by$.",
+  "options": [
+   "$(2a + b)(x - 3y)$",
+   "$(2a - b)(x - 3y)$",
+   "$(2a + b)(x + 3y)$",
+   "$(2a + b)(x - 6y)$"
+  ],
+  "answer": "A",
+  "explanation": "Factorise in pairs: $2a(x - 3y) + b(x - 3y) = (2a + b)(x - 3y)$. Both pairs must leave the same bracket."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E2.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Factorise each expression completely.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "$18p^3 - 50pq^2$",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "$2x^3 - 12x^2 + 18x$",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) $18p^3 - 50pq^2 = 2p(9p^2 - 25q^2) = 2p(3p - 5q)(3p + 5q)$\n(b) $2x^3 - 12x^2 + 18x = 2x(x^2 - 6x + 9) = 2x(x - 3)^2$",
+  "mark_scheme": "(a) takes out $2p$ (1); recognises $9p^2 - 25q^2$ as a difference of two squares (1); $2p(3p - 5q)(3p + 5q)$ (1). (b) takes out $2x$ (1); recognises $x^2 - 6x + 9$ as a perfect square, or writes $(x - 3)(x - 3)$ (1); $2x(x - 3)^2$ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.2.5",
+  "difficulty": "Standard",
+  "prompt": "Write $x^2 - 10x + 7$ in the form $(x - a)^2 + b$.",
+  "options": [
+   "$(x - 5)^2 + 7$",
+   "$(x - 5)^2 - 18$",
+   "$(x - 5)^2 + 32$",
+   "$(x - 10)^2 - 93$"
+  ],
+  "answer": "B",
+  "explanation": "$(x - 5)^2 = x^2 - 10x + 25$, so 25 must be taken away: $(x - 5)^2 - 25 + 7 = (x - 5)^2 - 18$. Adding the 25 gives 32, which is wrong."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.2.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Which is equal to $3x^2 + 12x - 1$?",
+  "options": [
+   "$3(x + 2)^2 - 13$",
+   "$3(x + 2)^2 - 5$",
+   "$3(x + 2)^2 - 1$",
+   "$3(x + 4)^2 - 49$"
+  ],
+  "answer": "A",
+  "explanation": "$3(x^2 + 4x) - 1 = 3\\left((x + 2)^2 - 4\\right) - 1 = 3(x + 2)^2 - 12 - 1 = 3(x + 2)^2 - 13$. The 4 must be multiplied by the 3 outside the bracket. Forgetting this gives $-5$."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E2.2.5",
+  "difficulty": "ExamLevel",
+  "prompt": "$5 + 8x - 2x^2 = a - b(x - c)^2$ for all values of $x$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Find the values of $a$, $b$ and $c$.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Write down the greatest value of $5 + 8x - 2x^2$ and the value of $x$ that gives it.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) $5 + 8x - 2x^2 = 5 - 2(x^2 - 4x)$\n$= 5 - 2\\left((x - 2)^2 - 4\\right)$\n$= 13 - 2(x - 2)^2$\nSo $a = 13$, $b = 2$ and $c = 2$.\n(b) $2(x - 2)^2$ is never negative, so the greatest value is 13, when $x = 2$.",
+  "mark_scheme": "(a) $b = 2$ (1); $c = 2$ (1); $a = 13$ (1). (b) 13 (1); $x = 2$ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.3.1",
+  "difficulty": "Standard",
+  "prompt": "Write $\\frac{x + 1}{3} - \\frac{x - 2}{4}$ as a single fraction in its simplest form.",
+  "options": [
+   "$\\frac{x - 2}{12}$",
+   "$\\frac{x + 10}{12}$",
+   "$\\frac{7x - 2}{12}$",
+   "$\\frac{x + 10}{7}$"
+  ],
+  "answer": "B",
+  "explanation": "$\\frac{4(x + 1) - 3(x - 2)}{12} = \\frac{4x + 4 - 3x + 6}{12} = \\frac{x + 10}{12}$. Multiplying $-3$ by $-2$ gives $+6$. Writing $-6$ leads to $\\frac{x - 2}{12}$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.3.1",
+  "difficulty": "Standard",
+  "prompt": "Simplify $\\frac{6a^2}{5b} \\div \\frac{9a}{10b^2}$.",
+  "options": [
+   "$\\frac{4ab}{3}$",
+   "$\\frac{3}{4ab}$",
+   "$\\frac{4a}{3b}$",
+   "$\\frac{27a^3}{25b^3}$"
+  ],
+  "answer": "A",
+  "explanation": "Multiply by the reciprocal of the second fraction: $\\frac{6a^2}{5b} \\times \\frac{10b^2}{9a} = \\frac{60a^2b^2}{45ab} = \\frac{4ab}{3}$. Multiplying without turning the second fraction upside down gives $\\frac{27a^3}{25b^3}$."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E2.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Write $\\frac{4}{x - 3} - \\frac{2}{x + 5}$ as a single fraction in its simplest form.",
+  "marks": 3,
+  "model_answer": "$\\frac{4(x + 5) - 2(x - 3)}{(x - 3)(x + 5)}$\n$= \\frac{4x + 20 - 2x + 6}{(x - 3)(x + 5)}$\n$= \\frac{2x + 26}{(x - 3)(x + 5)}$",
+  "mark_scheme": "common denominator $(x - 3)(x + 5)$ (1); $4(x + 5) - 2(x - 3)$ (1); $\\frac{2x + 26}{(x - 3)(x + 5)}$ or $\\frac{2(x + 13)}{(x - 3)(x + 5)}$ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.3.2",
+  "difficulty": "Standard",
+  "prompt": "Simplify $\\frac{x^2 - 9}{x^2 - x - 6}$.",
+  "options": [
+   "$\\frac{x + 3}{x + 2}$",
+   "$\\frac{x - 3}{x + 2}$",
+   "$\\frac{x + 3}{x - 2}$",
+   "$\\frac{9}{x + 6}$"
+  ],
+  "answer": "A",
+  "explanation": "$\\frac{(x - 3)(x + 3)}{(x - 3)(x + 2)} = \\frac{x + 3}{x + 2}$. Only a factor of the whole top and the whole bottom can be cancelled. Cancelling the $x^2$ terms is not allowed, and it leads to $\\frac{9}{x + 6}$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Simplify $\\frac{2x^2 + 5x - 3}{4x^2 - 1}$.",
+  "options": [
+   "$\\frac{x + 3}{2x + 1}$",
+   "$\\frac{x + 3}{2x - 1}$",
+   "$\\frac{x - 3}{2x + 1}$",
+   "$\\frac{5x + 3}{2x + 1}$"
+  ],
+  "answer": "A",
+  "explanation": "The top is $(2x - 1)(x + 3)$ and the bottom is $(2x - 1)(2x + 1)$. Cancelling the common factor $2x - 1$ leaves $\\frac{x + 3}{2x + 1}$."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E2.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Simplify $\\frac{3x^2 - 12x}{x^2 - 2x - 8}$.",
+  "marks": 4,
+  "model_answer": "Top: $3x^2 - 12x = 3x(x - 4)$\nBottom: $x^2 - 2x - 8 = (x - 4)(x + 2)$\n$\\frac{3x(x - 4)}{(x - 4)(x + 2)} = \\frac{3x}{x + 2}$",
+  "mark_scheme": "$3x(x - 4)$ (1); brackets for the bottom that give two of its three terms correctly (1); $(x - 4)(x + 2)$ (1); $\\frac{3x}{x + 2}$ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.4.1",
+  "difficulty": "ExamLevel",
+  "prompt": "$x$ is positive. Which is equal to $\\left(16x^8\\right)^{-\\frac{1}{4}}$?",
+  "options": [
+   "$-2x^2$",
+   "$\\frac{1}{2x^2}$",
+   "$\\frac{1}{4x^2}$",
+   "$\\frac{2}{x^2}$"
+  ],
+  "answer": "B",
+  "explanation": "The power $\\frac{1}{4}$ gives the fourth root, $2x^2$, and the negative sign gives its reciprocal, $\\frac{1}{2x^2}$. Both the 16 and the $x^8$ are affected, so the 2 belongs on the bottom."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.4.1",
+  "difficulty": "Standard",
+  "prompt": "$x^{\\frac{3}{2}} = 64$\nWhat is the value of $x$?",
+  "options": [
+   "16",
+   "42.7",
+   "96",
+   "512"
+  ],
+  "answer": "A",
+  "explanation": "Raise both sides to the power $\\frac{2}{3}$: $x = 64^{\\frac{2}{3}} = \\left(\\sqrt[3]{64}\\right)^2 = 4^2 = 16$. Working out $64^{\\frac{3}{2}}$ instead gives 512, and dividing 64 by $\\frac{3}{2}$ gives 42.7."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E2.4.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Solve $32^x = 8^{x - 2}$.",
+  "marks": 3,
+  "model_answer": "Write both sides as powers of 2: $\\left(2^5\\right)^x = \\left(2^3\\right)^{x - 2}$.\n$2^{5x} = 2^{3x - 6}$\n$5x = 3x - 6$\n$2x = -6$, so $x = -3$.",
+  "mark_scheme": "$2^{5x}$ or $2^{3(x - 2)}$ (1); $5x = 3(x - 2)$ (1); $x = -3$ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.4.2",
+  "difficulty": "Standard",
+  "prompt": "Simplify $\\frac{12x^7y^2}{3x^{-2}y^5}$.",
+  "options": [
+   "$4x^5y^{-3}$",
+   "$4x^9y^{-3}$",
+   "$4x^9y^3$",
+   "$9x^9y^{-3}$"
+  ],
+  "answer": "B",
+  "explanation": "Divide the numbers and subtract the indices: $12 \\div 3 = 4$, $7 - (-2) = 9$ and $2 - 5 = -3$. Working out $7 - 2 = 5$ ignores the negative index."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.4.2",
+  "difficulty": "Intro",
+  "prompt": "Simplify $\\left(2a^3b\\right)^4$.",
+  "options": [
+   "$2a^{12}b^4$",
+   "$8a^{12}b^4$",
+   "$16a^7b^4$",
+   "$16a^{12}b^4$"
+  ],
+  "answer": "D",
+  "explanation": "Every factor in the bracket is raised to the power 4: $2^4 = 16$, $(a^3)^4 = a^{12}$ and $b^4$. The indices 3 and 4 are multiplied, not added, and $2^4$ is not 8."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E2.4.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Show that the value of $\\frac{\\left(3x^4\\right)^2 \\times 2x^{-3}}{6x^5}$ is the same for every value of $x$ except 0, and state this value.",
+  "marks": 4,
+  "model_answer": "$\\left(3x^4\\right)^2 = 9x^8$\n$9x^8 \\times 2x^{-3} = 18x^5$\n$\\frac{18x^5}{6x^5} = 3x^0 = 3$\nThere is no $x$ left in the result, so the value is always 3.",
+  "mark_scheme": "$9x^8$ (1); $18x^5$ (1); $x^5 \\div x^5 = x^0 = 1$ (1); 3 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.5.1",
+  "difficulty": "Standard",
+  "prompt": "A boat can be hired for a fixed fee of \\$15 plus \\$8 for every half hour.\nWhich formula gives the cost, $C$ dollars, of hiring the boat for $h$ hours?",
+  "options": [
+   "$C = 15 + 4h$",
+   "$C = 15 + 8h$",
+   "$C = 15 + 16h$",
+   "$C = 23h$"
+  ],
+  "answer": "C",
+  "explanation": "There are two half hours in each hour, so the hire costs $2 \\times 8 = 16$ dollars per hour, and the fixed fee is added once. The formula $15 + 8h$ charges \\$8 for a whole hour."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.5.1",
+  "difficulty": "Standard",
+  "prompt": "A rectangular mosaic is $w$ cm wide. Its length is 5 cm more than twice its width, and its area is 88 cm².\nWhich equation is correct?",
+  "options": [
+   "$2w^2 + 5 - 88 = 0$",
+   "$2w^2 + 5w - 88 = 0$",
+   "$2w^2 + 10w - 88 = 0$",
+   "$6w + 10 - 88 = 0$"
+  ],
+  "answer": "B",
+  "explanation": "The length is $2w + 5$, so the area is $w(2w + 5) = 2w^2 + 5w$, and this equals 88. The expression $6w + 10$ is the perimeter."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E2.5.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Lotte cycles 30 km to a lake at an average speed of $x$ km/h. She cycles back along the same route at an average speed of $(x + 5)$ km/h. The total cycling time is 5 hours.\nShow that $x^2 - 7x - 30 = 0$.",
+  "marks": 4,
+  "model_answer": "The times are $\\frac{30}{x}$ hours and $\\frac{30}{x + 5}$ hours, so $\\frac{30}{x} + \\frac{30}{x + 5} = 5$.\nMultiply by $x(x + 5)$: $30(x + 5) + 30x = 5x(x + 5)$.\n$60x + 150 = 5x^2 + 25x$\n$5x^2 - 35x - 150 = 0$\nDivide by 5: $x^2 - 7x - 30 = 0$.",
+  "mark_scheme": "$\\frac{30}{x}$ or $\\frac{30}{x + 5}$ (1); $\\frac{30}{x} + \\frac{30}{x + 5} = 5$ (1); removes the fractions correctly (1); expands and simplifies to the given equation with no errors (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.5.2",
+  "difficulty": "Intro",
+  "prompt": "Solve $7 - 3(x - 2) = 22$.",
+  "options": [
+   "$x = -7$",
+   "$x = -3$",
+   "$x = 3$",
+   "$x = 7.5$"
+  ],
+  "answer": "B",
+  "explanation": "Expanding gives $7 - 3x + 6 = 22$, so $13 - 3x = 22$, $-3x = 9$ and $x = -3$. Writing $-6$ in place of $+6$ gives $x = -7$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.5.2",
+  "difficulty": "Standard",
+  "prompt": "Solve $5x - 4 = 2(x + 7) + 3$.",
+  "options": [
+   "$x = 3$",
+   "$x = 4\\frac{1}{3}$",
+   "$x = 4\\frac{2}{3}$",
+   "$x = 7$"
+  ],
+  "answer": "D",
+  "explanation": "Expanding gives $5x - 4 = 2x + 17$, so $3x = 21$ and $x = 7$. Multiplying only the $x$ by 2 gives $5x - 4 = 2x + 10$ and $x = 4\\frac{2}{3}$."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E2.5.2",
+  "difficulty": "Standard",
+  "prompt": "Ria, Sol and Tess have saved \\$111 between them. Sol has \\$5 less than twice the amount Ria has. Tess has \\$12 more than Ria.\nForm an equation and solve it to find how much Ria has saved.",
+  "marks": 3,
+  "model_answer": "Let Ria's savings be $x$ dollars. Sol has $2x - 5$ and Tess has $x + 12$.\n$x + 2x - 5 + x + 12 = 111$\n$4x + 7 = 111$\n$4x = 104$, so $x = 26$. Ria has saved \\$26.",
+  "mark_scheme": "$2x - 5$ and $x + 12$ (1); $4x + 7 = 111$ (1); \\$26 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.5.3",
+  "difficulty": "Standard",
+  "prompt": "Solve $\\frac{x + 4}{3} + \\frac{x}{2} = 8$.",
+  "options": [
+   "$x = 0$",
+   "$x = 8$",
+   "$x = 8.8$",
+   "$x = 18$"
+  ],
+  "answer": "B",
+  "explanation": "Multiply every term by 6: $2(x + 4) + 3x = 48$, so $5x + 8 = 48$ and $x = 8$. Leaving the 8 on the right unmultiplied gives $x = 0$, and expanding $2(x + 4)$ as $2x + 4$ gives 8.8."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.5.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Solve $\\frac{6}{x - 1} = \\frac{4}{x + 2}$.",
+  "options": [
+   "$x = -8$",
+   "$x = -4$",
+   "$x = -1.5$",
+   "$x = 8$"
+  ],
+  "answer": "A",
+  "explanation": "Multiplying both sides by $(x - 1)(x + 2)$ gives $6(x + 2) = 4(x - 1)$, so $6x + 12 = 4x - 4$, $2x = -16$ and $x = -8$. Not multiplying the second term in each bracket gives $6x + 2 = 4x - 1$ and $x = -1.5$."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E2.5.3",
+  "difficulty": "Standard",
+  "prompt": "Solve $\\frac{3}{2x} + \\frac{5}{3x} = \\frac{1}{12}$.",
+  "marks": 3,
+  "model_answer": "The common denominator on the left is $6x$: $\\frac{9}{6x} + \\frac{10}{6x} = \\frac{19}{6x}$.\n$\\frac{19}{6x} = \\frac{1}{12}$\n$6x = 19 \\times 12 = 228$\n$x = 38$",
+  "mark_scheme": "$\\frac{19}{6x}$, or multiplies every term by $12x$ to get $18 + 20 = x$ (1); a correct equation without fractions (1); $x = 38$ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.5.4",
+  "difficulty": "Standard",
+  "prompt": "Solve the simultaneous equations $3x + 2y = 4$ and $5x - 2y = 28$.",
+  "options": [
+   "$x = -4$, $y = 8$",
+   "$x = 4$, $y = -4$",
+   "$x = 4$, $y = 4$",
+   "$x = 12$, $y = -16$"
+  ],
+  "answer": "B",
+  "explanation": "The $y$ terms have opposite signs, so add the equations: $8x = 32$ and $x = 4$. Then $12 + 2y = 4$, so $y = -4$. Subtracting the equations and dropping the $y$ terms gives $x = 12$, which does not fit the second equation."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.5.4",
+  "difficulty": "Standard",
+  "prompt": "3 crates and 2 sacks have a total mass of 41 kg. 2 crates and 5 sacks have a total mass of 53 kg. All the crates have the same mass and all the sacks have the same mass.\nWhat is the mass of one sack?",
+  "options": [
+   "7 kg",
+   "8.2 kg",
+   "9 kg",
+   "16 kg"
+  ],
+  "answer": "A",
+  "explanation": "With $3c + 2s = 41$ and $2c + 5s = 53$, multiply the first by 2 and the second by 3: $6c + 4s = 82$ and $6c + 15s = 159$. Subtracting gives $11s = 77$, so $s = 7$. The value 9 kg is the mass of a crate, and 16 kg is one crate and one sack together."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E2.5.4",
+  "difficulty": "Standard",
+  "prompt": "Solve the simultaneous equations. You must show all your working.\n$4x - 3y = 23$\n$6x + 5y = -13$",
+  "marks": 4,
+  "model_answer": "Multiply the first equation by 5 and the second by 3.\n$20x - 15y = 115$\n$18x + 15y = -39$\nAdding gives $38x = 76$, so $x = 2$.\n$4 \\times 2 - 3y = 23$, so $-3y = 15$ and $y = -5$.\nThe solution is $x = 2$, $y = -5$.",
+  "mark_scheme": "makes the coefficients of one letter equal (1); adds or subtracts correctly to leave one letter (1); $x = 2$ (1); $y = -5$ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.5.5",
+  "difficulty": "Standard",
+  "prompt": "The line $y = 2x$ crosses the curve $y = x^2 - 3$ at two points.\nWhat are the coordinates of these points?",
+  "options": [
+   "$(3, 6)$ and $(-1, -2)$",
+   "$(3, 6)$ and $(-1, 2)$",
+   "$(-3, -6)$ and $(1, 2)$",
+   "$(3, 6)$ and $(1, 2)$"
+  ],
+  "answer": "A",
+  "explanation": "At the crossing points $x^2 - 3 = 2x$, so $x^2 - 2x - 3 = 0$ and $(x - 3)(x + 1) = 0$. This gives $x = 3$ or $x = -1$, and $y = 2x$ gives $y = 6$ or $y = -2$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.5.5",
+  "difficulty": "ExamLevel",
+  "prompt": "$x^2 + y^2 = 25$ and $y = x + 1$.\nWhich pair of values of $x$ satisfies both equations?",
+  "options": [
+   "$x = -4$ and $x = 3$",
+   "$x = -3$ and $x = 4$",
+   "$x = -\\sqrt{12}$ and $x = \\sqrt{12}$",
+   "$x = -12$ and $x = 1$"
+  ],
+  "answer": "A",
+  "explanation": "Substituting gives $x^2 + (x + 1)^2 = 25$, so $2x^2 + 2x - 24 = 0$, $x^2 + x - 12 = 0$ and $(x + 4)(x - 3) = 0$. Expanding $(x + 1)^2$ as $x^2 + 1$ loses the $2x$ term and gives $x = \\pm\\sqrt{12}$. The values $-3$ and 4 are the values of $y$."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E2.5.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Solve the simultaneous equations. You must show all your working.\n$y = 2x - 7$\n$x^2 - xy = 12$",
+  "marks": 5,
+  "model_answer": "Substitute $y = 2x - 7$ into the second equation.\n$x^2 - x(2x - 7) = 12$\n$x^2 - 2x^2 + 7x = 12$\n$x^2 - 7x + 12 = 0$\n$(x - 3)(x - 4) = 0$, so $x = 3$ or $x = 4$.\nWhen $x = 3$, $y = -1$. When $x = 4$, $y = 1$.",
+  "mark_scheme": "substitutes to leave one unknown (1); $x^2 - 7x + 12 = 0$ (1); $(x - 3)(x - 4)$ or correct use of the formula (1); $x = 3$ and $x = 4$ (1); $y = -1$ and $y = 1$ paired with the correct $x$ values (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.5.6",
+  "difficulty": "Standard",
+  "prompt": "Solve $2x^2 - 7x - 15 = 0$.",
+  "options": [
+   "$x = -1.5$ or $x = 5$",
+   "$x = -5$ or $x = 1.5$",
+   "$x = -3$ or $x = 5$",
+   "$x = 1.5$ or $x = 5$"
+  ],
+  "answer": "A",
+  "explanation": "$2x^2 - 7x - 15 = (2x + 3)(x - 5)$. If $2x + 3 = 0$ then $x = -1.5$, and if $x - 5 = 0$ then $x = 5$. Forgetting to divide by 2 gives $x = -3$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.5.6",
+  "difficulty": "Standard",
+  "prompt": "What are the exact solutions of $x^2 - 6x + 4 = 0$?",
+  "options": [
+   "$x = 3 \\pm \\sqrt{5}$",
+   "$x = 3 \\pm 2\\sqrt{5}$",
+   "$x = 3 \\pm \\sqrt{13}$",
+   "$x = -3 \\pm \\sqrt{5}$"
+  ],
+  "answer": "A",
+  "explanation": "Completing the square gives $(x - 3)^2 - 9 + 4 = 0$, so $(x - 3)^2 = 5$ and $x = 3 \\pm \\sqrt{5}$. Adding 9 and 4 gives $\\sqrt{13}$, and halving only part of the quadratic formula gives $2\\sqrt{5}$."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E2.5.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A ball is thrown upwards from a point 1.5 m above the ground. After $t$ seconds its height above the ground, $h$ metres, is given by $h = 1.5 + 14t - 5t^2$.\nFind the time when the ball hits the ground. Give your answer correct to 2 decimal places and explain why there is only one answer.",
+  "marks": 4,
+  "model_answer": "At the ground $h = 0$, so $5t^2 - 14t - 1.5 = 0$.\n$t = \\frac{14 \\pm \\sqrt{(-14)^2 - 4 \\times 5 \\times (-1.5)}}{2 \\times 5} = \\frac{14 \\pm \\sqrt{226}}{10}$\n$t = 2.903...$ or $t = -0.103...$\nThe ball hits the ground after 2.90 seconds. The negative value is rejected because it is a time before the ball is thrown.",
+  "mark_scheme": "$5t^2 - 14t - 1.5 = 0$ or equivalent (1); correct substitution into the quadratic formula (1); 2.90 (1); rejects $-0.10$ because time cannot be negative here (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.5.7",
+  "difficulty": "Standard",
+  "prompt": "The area of a trapezium is $A = \\frac{h}{2}(a + b)$.\nWhich formula has $a$ as the subject?",
+  "options": [
+   "$a = \\frac{2A}{h} - b$",
+   "$a = \\frac{2A - b}{h}$",
+   "$a = \\frac{A}{2h} - b$",
+   "$a = \\frac{Ah}{2} - b$"
+  ],
+  "answer": "A",
+  "explanation": "Multiply both sides by 2 and divide by $h$ to get $\\frac{2A}{h} = a + b$, then subtract $b$. In $\\frac{2A - b}{h}$ the $b$ has been subtracted before the division, which is the wrong order."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.5.7",
+  "difficulty": "ExamLevel",
+  "prompt": "Make $x$ the subject of $y = \\frac{x + 3}{x - 2}$.",
+  "options": [
+   "$x = \\frac{2y + 3}{y - 1}$",
+   "$x = \\frac{2y + 3}{y + 1}$",
+   "$x = \\frac{2y - 3}{y - 1}$",
+   "$x = \\frac{2y + 3}{y}$"
+  ],
+  "answer": "A",
+  "explanation": "Multiply by $x - 2$: $xy - 2y = x + 3$. Collect the terms in $x$: $xy - x = 2y + 3$. Factorise: $x(y - 1) = 2y + 3$, then divide by $y - 1$."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E2.5.7",
+  "difficulty": "Standard",
+  "prompt": "The time, $T$ seconds, for a mass of $m$ kg to bounce once on a spring is given by $T = 2\\pi\\sqrt{\\frac{m}{k}}$, where $k$ is a constant.\nMake $m$ the subject of the formula.",
+  "marks": 3,
+  "model_answer": "Divide by $2\\pi$: $\\frac{T}{2\\pi} = \\sqrt{\\frac{m}{k}}$\nSquare both sides: $\\frac{T^2}{4\\pi^2} = \\frac{m}{k}$\nMultiply by $k$: $m = \\frac{kT^2}{4\\pi^2}$",
+  "mark_scheme": "divides by $2\\pi$ (1); squares both sides (1); $m = \\frac{kT^2}{4\\pi^2}$ or equivalent (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.6.1",
+  "difficulty": "Intro",
+  "prompt": "A vaccine must be stored above 2 °C, and at 8 °C or below.\nWhich inequality describes the temperature, $T$ °C, at which the vaccine can be stored?",
+  "options": [
+   "$2 < T < 8$",
+   "$2 < T \\leqslant 8$",
+   "$2 \\leqslant T < 8$",
+   "$2 \\leqslant T \\leqslant 8$"
+  ],
+  "answer": "B",
+  "explanation": "'Above 2' does not include 2, so the sign is $<$. '8 or below' does include 8, so the sign is $\\leqslant$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.6.1",
+  "difficulty": "Standard",
+  "prompt": "How many integers $n$ satisfy $-3 < 2n \\leqslant 6$?",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "9"
+  ],
+  "answer": "B",
+  "explanation": "Dividing by 2 gives $-1.5 < n \\leqslant 3$, so $n$ can be $-1$, 0, 1, 2 or 3. That is 5 integers. Counting the values of $2n$ and not $n$ gives 9."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E2.6.1",
+  "difficulty": "Standard",
+  "prompt": "Two inequalities are to be represented on the same number line: $-4 \\leqslant x < 3$ and $x > -1$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how to represent $-4 \\leqslant x < 3$ on the number line.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "List all the integers that satisfy both inequalities.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Write a single statement, using inequality signs, for all the values of $x$ that satisfy both.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Draw a closed circle at $-4$ and an open circle at 3, and join them with a straight line.\n(b) $x$ must be greater than $-1$ and less than 3, so the integers are 0, 1 and 2.\n(c) $-1 < x < 3$",
+  "mark_scheme": "(a) closed circle at $-4$ and open circle at 3 (1); a line joining the two circles (1). (b) two correct integers with no more than one wrong (1); 0, 1 and 2 only (1). (c) $-1 < x < 3$ (1)"
+ }
+]

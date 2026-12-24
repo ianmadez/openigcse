@@ -1,0 +1,1484 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.6.1",
+  "difficulty": "Intro",
+  "prompt": "What makes gonorrhoea a sexually transmitted infection, but not influenza?",
+  "options": [
+   "It affects both men and women",
+   "It is caused by a harmful pathogen",
+   "It is passed on through sexual contact",
+   "It can be passed between people"
+  ],
+  "answer": "C",
+  "explanation": "An STI is an infection that is transmitted through sexual contact. Both diseases are caused by pathogens and can pass from person to person, so these features do not separate them."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.6.1",
+  "difficulty": "Standard",
+  "prompt": "Four conditions are described. Which one is a sexually transmitted infection?",
+  "options": [
+   "A condition of the ovaries caused by a lack of a hormone",
+   "An inherited condition passed from parents to their children",
+   "A bacterial infection passed on during unprotected intercourse",
+   "A bacterial infection passed on by eating undercooked chicken"
+  ],
+  "answer": "C",
+  "explanation": "An STI must be an infection, so it is caused by a pathogen, and it must be passed on through sexual contact. A condition that affects the reproductive organs or is inherited is not an STI."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-16.6.1",
+  "difficulty": "Standard",
+  "prompt": "A student says, 'Any disease of the reproductive system is an STI. Prostate cancer affects the reproductive system, so it is an STI.'\n\nExplain why the student is wrong.",
+  "marks": 3,
+  "model_answer": "An STI is an infection that is transmitted through sexual contact. Prostate cancer is not caused by a pathogen, so it is not an infection, and it cannot be passed to another person by sexual contact.",
+  "mark_scheme": "an STI is an infection, or is caused by a pathogen (1); an STI is transmitted through sexual contact (1); prostate cancer is not an infection or cannot be passed on (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.6.2",
+  "difficulty": "Intro",
+  "prompt": "What type of pathogen is HIV?",
+  "options": [
+   "A virus",
+   "A protoctist",
+   "A fungus",
+   "A bacterium"
+  ],
+  "answer": "A",
+  "explanation": "HIV stands for human immunodeficiency virus. Because it is a virus, antibiotics have no effect on it."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.6.2",
+  "difficulty": "Standard",
+  "prompt": "Which statement about HIV is correct?",
+  "options": [
+   "It is a condition that is inherited in families",
+   "It is a drug that is used to treat an STI",
+   "It is a pathogen that causes an STI",
+   "It is an antibody that is made during an STI"
+  ],
+  "answer": "C",
+  "explanation": "HIV is the virus itself, a pathogen that can be transmitted through sexual contact. Antibodies are made by the body in response to a pathogen."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-16.6.2",
+  "difficulty": "Standard",
+  "prompt": "HIV can be transmitted through sexual contact and enters cells of the human body, where it reproduces and causes harm.\n\nState what the letters HIV stand for, and use the information to explain why HIV is described as a pathogen that causes an STI.",
+  "marks": 3,
+  "model_answer": "HIV stands for human immunodeficiency virus. It is a pathogen because it is an organism that causes disease. The infection it causes is an STI because it can be transmitted through sexual contact.",
+  "mark_scheme": "human immunodeficiency virus (1); pathogen because it causes disease or harm to the body (1); STI because it is transmitted through sexual contact (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.6.3",
+  "difficulty": "Standard",
+  "prompt": "What is the relationship between HIV and AIDS?",
+  "options": [
+   "HIV and AIDS are caused by different viruses",
+   "Infection with AIDS may lead to HIV",
+   "HIV and AIDS are two names for one virus",
+   "Infection with HIV may lead to AIDS"
+  ],
+  "answer": "D",
+  "explanation": "HIV is the virus. AIDS is the condition that may develop some time after infection with HIV. A person can have HIV without having AIDS."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.6.3",
+  "difficulty": "Standard",
+  "prompt": "A blood test shows that a man has been infected with HIV for two years. He feels well and has no signs of illness. Which statement about him is correct?",
+  "options": [
+   "He has HIV and AIDS, because the two always occur together",
+   "He has AIDS, which may lead to HIV if it is not treated",
+   "He has neither HIV nor AIDS, because he does not feel ill",
+   "He has HIV, which may lead to AIDS if it is not treated"
+  ],
+  "answer": "D",
+  "explanation": "HIV infection may lead to AIDS, often only after many years, and treatment can prevent this. Feeling well does not mean that a person is free of the virus."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-16.6.3",
+  "difficulty": "Standard",
+  "prompt": "A newspaper reports: 'Blood tests found the AIDS virus in 30 people, so all 30 now have AIDS.'\n\nIdentify two errors in this report and correct them.",
+  "marks": 2,
+  "model_answer": "The virus is called HIV; AIDS is not a virus but a condition. The people have been infected with HIV, but this does not mean that they have AIDS. HIV infection may lead to AIDS later on.",
+  "mark_scheme": "the virus is HIV, not AIDS (1); infection with HIV may lead to AIDS, so the 30 people do not necessarily have it (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.6.4",
+  "difficulty": "Standard",
+  "prompt": "In which situation could HIV be transmitted from one person to another?",
+  "options": [
+   "Sharing a needle to inject drugs",
+   "Sitting close together on a bus",
+   "Shaking hands with bare hands",
+   "Sharing a towel after swimming"
+  ],
+  "answer": "A",
+  "explanation": "HIV is transmitted in body fluids such as blood. Blood left in a used needle can carry the virus into another person. It is not passed on by touch or through the air."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.6.4",
+  "difficulty": "Standard",
+  "prompt": "Which body fluids can transmit HIV from an infected person?",
+  "options": [
+   "Blood, semen and breast milk",
+   "Semen, urine and sweat",
+   "Tears, saliva and breast milk",
+   "Blood, sweat and tears"
+  ],
+  "answer": "A",
+  "explanation": "HIV is transmitted in blood, semen, vaginal fluids and breast milk. Sweat, tears, saliva and urine do not transmit it."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-16.6.4",
+  "difficulty": "Standard",
+  "prompt": "A health worker is asked how a baby, a surgeon and a married adult might each become infected with HIV.\n\nDescribe one likely method of transmission for each person.",
+  "marks": 3,
+  "model_answer": "The baby could be infected by its mother, across the placenta, during birth or through breast milk. The surgeon could be infected by blood from an infected patient, for example through a cut from a needle or scalpel. The married adult could be infected by having unprotected sexual intercourse with an infected partner.",
+  "mark_scheme": "baby: from the mother across the placenta, during birth or in breast milk (1); surgeon: infected blood entering through a cut or needle injury (1); adult: unprotected sexual intercourse with an infected person (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.6.5",
+  "difficulty": "Standard",
+  "prompt": "How does using a condom reduce the spread of STIs?",
+  "options": [
+   "It kills pathogens that are present in semen",
+   "It helps the body to make antibodies faster",
+   "It stops body fluids passing between partners",
+   "It stops egg cells from leaving the ovaries"
+  ],
+  "answer": "C",
+  "explanation": "A condom is a barrier that stops the fluids carrying pathogens from passing from one person to another. It does not kill the pathogens."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.6.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A clinic asks people who are diagnosed with an STI to tell their recent sexual partners. How does this help to control the spread of the infection?",
+  "options": [
+   "Partners can no longer pass on the infection once they are told",
+   "Partners can become immune by learning about the infection",
+   "Partners can be tested and treated before they infect others",
+   "Partners can be given contraceptive pills to kill the pathogen"
+  ],
+  "answer": "C",
+  "explanation": "People may be infected without knowing it. When partners are told, they can be tested and treated, so the infection is not passed on. Contraceptive pills do not protect against STIs."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-16.6.5",
+  "difficulty": "ExamLevel",
+  "prompt": "In one city, the number of new cases of an STI fell from 840 to 310 a year after a campaign. The campaign included free condoms, free testing at clinics and lessons in schools.\n\nExplain how each of these three actions could have helped to reduce the number of new cases.",
+  "marks": 4,
+  "model_answer": "Condoms form a barrier that prevents contact with body fluids containing the pathogen during intercourse. Testing finds people who are infected but do not know it, so that they can be treated and avoid passing the infection to others. Lessons teach young people how the infection is transmitted, so that they choose safer behaviour, such as using condoms or having fewer partners.",
+  "mark_scheme": "condoms prevent transfer of body fluids or are a barrier to pathogens (1); testing identifies people who are infected (1); so they can be treated or avoid infecting others (1); lessons teach how the infection spreads, so people change their behaviour, such as having fewer partners (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.1.1",
+  "difficulty": "Intro",
+  "prompt": "Which list is in order of size, starting with the largest?",
+  "options": [
+   "Base, gene, chromosome",
+   "Gene, chromosome, base",
+   "Chromosome, gene, base",
+   "Chromosome, base, gene"
+  ],
+  "answer": "C",
+  "explanation": "A chromosome is made of a long molecule of DNA. Each gene is a section of this DNA, and each gene contains many bases."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.1.1",
+  "difficulty": "Standard",
+  "prompt": "A chemical is found to break down DNA but not protein. Which part of a cell would be damaged most?",
+  "options": [
+   "Ribosomes",
+   "Cytoplasm",
+   "Chromosomes",
+   "Cell membrane"
+  ],
+  "answer": "C",
+  "explanation": "Chromosomes are made of DNA, so this chemical would destroy the genetic information that they carry."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-17.1.1",
+  "difficulty": "Standard",
+  "prompt": "Describe how the terms chromosome, DNA, gene and genetic information are related to each other.",
+  "marks": 3,
+  "model_answer": "Chromosomes are found in the nucleus and are made of DNA. The DNA contains genetic information. This information is in the form of genes, which are sections of the DNA.",
+  "mark_scheme": "chromosomes are made of DNA (1); DNA contains genetic information (1); the information is in the form of genes, which are lengths of the DNA (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.1.2",
+  "difficulty": "Standard",
+  "prompt": "Part of a DNA molecule contains the instructions for making the protein keratin. What is this part called?",
+  "options": [
+   "A chromosome",
+   "A nucleus",
+   "A gene",
+   "A genotype"
+  ],
+  "answer": "C",
+  "explanation": "A gene is a length of DNA that codes for a protein. A chromosome is much longer and contains many genes."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Scientists study a stretch of DNA in a bacterium. Which finding would show that the stretch is a gene?",
+  "options": [
+   "It contains four different bases",
+   "It is joined to other lengths of DNA",
+   "It codes for a particular protein",
+   "It is found in every living cell"
+  ],
+  "answer": "C",
+  "explanation": "A gene is defined by what it does: it codes for a protein. All DNA contains bases, whether or not it is part of a gene."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-17.1.2",
+  "difficulty": "Standard",
+  "prompt": "One human chromosome carries the instructions for making the protein insulin, and also the instructions for making hundreds of other proteins.\n\nDefine the term gene, and use the example to explain the difference between a gene and a chromosome.",
+  "marks": 3,
+  "model_answer": "A gene is a length of DNA that codes for a protein. The insulin gene is only one short section of the DNA of the chromosome. The chromosome is a much longer piece of DNA that carries hundreds of genes, each coding for a different protein.",
+  "mark_scheme": "a gene is a length of DNA (1); that codes for a protein (1); a chromosome contains many genes, of which the insulin gene is only one (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.1.3",
+  "difficulty": "Standard",
+  "prompt": "In snapdragon plants, one gene controls flower colour. One form of the gene gives red flowers and another gives white flowers. What are these two forms called?",
+  "options": [
+   "Alleles",
+   "Chromosomes",
+   "Gametes",
+   "Phenotypes"
+  ],
+  "answer": "A",
+  "explanation": "Alleles are alternative forms of the same gene. The flower colours themselves are phenotypes."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Which pair are alleles of each other?",
+  "options": [
+   "The gene for fur colour and the gene for tail length on the same chromosome",
+   "The form of a gene for black fur and the form of the same gene for brown fur",
+   "The gene for fur colour in a rabbit and the gene for fur colour in a horse",
+   "The black fur of one rabbit and the brown fur of another rabbit in its litter"
+  ],
+  "answer": "B",
+  "explanation": "Alleles are alternative forms of one gene. Two genes for different characteristics are not alleles, and fur colours are phenotypes, not genes."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-17.1.3",
+  "difficulty": "Standard",
+  "prompt": "A student writes, 'Sheep have a gene for white wool and a gene for black wool.'\n\nRewrite the statement using the terms gene and allele correctly, and explain your change.",
+  "marks": 3,
+  "model_answer": "Sheep have a gene for wool colour, with one allele for white wool and another allele for black wool. White and black are alternatives for the same characteristic, so they are controlled by two forms of one gene and not by two genes.",
+  "mark_scheme": "one gene for wool colour (1); an allele for white and an allele for black (1); alleles are alternative forms of the same gene (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.1.4",
+  "difficulty": "Standard",
+  "prompt": "Which gametes fuse to form a zygote that will develop into a boy?",
+  "options": [
+   "An egg cell with a Y and a sperm with an X",
+   "An egg cell with a Y and a sperm with a Y",
+   "An egg cell with an X and a sperm with an X",
+   "An egg cell with an X and a sperm with a Y"
+  ],
+  "answer": "D",
+  "explanation": "Males have the sex chromosomes XY. All egg cells contain an X chromosome, so the Y chromosome must come from the sperm."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A couple have three daughters. What is the probability that their next child will be a boy?",
+  "options": [
+   "0.25",
+   "0.50",
+   "0.75",
+   "1.00"
+  ],
+  "answer": "B",
+  "explanation": "Half of the sperm contain an X chromosome and half contain a Y, so the probability is 0.5 for every child. Earlier children make no difference."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-17.1.4",
+  "difficulty": "Standard",
+  "prompt": "In the past, some kings blamed their wives for not giving birth to a son.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State the sex chromosomes in the body cells of a woman and of a man.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why it is the father's gamete that determines the sex of a child.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) A woman has XX and a man has XY.\n(b) All egg cells contain an X chromosome. Half of the sperm contain an X and half contain a Y. If a sperm with a Y fertilises the egg cell the child is male, and if a sperm with an X does so the child is female.",
+  "mark_scheme": "(a) woman: XX (1); man: XY (1)\n(b) all egg cells contain an X chromosome (1); sperm contain either an X or a Y chromosome (1); Y from the sperm gives a male, or X from the sperm gives a female (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.1.5",
+  "difficulty": "Standard",
+  "prompt": "What does the sequence of bases in a gene determine?",
+  "options": [
+   "The number of ribosomes in the cytoplasm",
+   "The order of the genes along a chromosome",
+   "The order of the amino acids in a protein",
+   "The number of chromosomes in a nucleus"
+  ],
+  "answer": "C",
+  "explanation": "The sequence of bases in a gene is a code for the sequence of amino acids used to make a specific protein."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Two genes contain the same number of bases, and all four types of base are present in equal numbers in each gene. The genes code for different proteins. How is this possible?",
+  "options": [
+   "The genes are copied a different number of times",
+   "The bases are of a different size in each gene",
+   "The bases are in a different order in each gene",
+   "The genes are found in the nuclei of different cells"
+  ],
+  "answer": "C",
+  "explanation": "It is the sequence of the bases that carries the code, not just how many there are. A different sequence gives a different sequence of amino acids."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-17.1.5",
+  "difficulty": "Standard",
+  "prompt": "The gene for a protein in the blood of one person differs from the usual gene by a single base. The person's protein contains one amino acid that is different from the usual one.\n\nExplain how a change in one base can cause this difference in the protein.",
+  "marks": 2,
+  "model_answer": "The sequence of bases in a gene determines the sequence of amino acids in the protein it codes for. Changing one base changes the sequence of bases, so a different amino acid is used at one position in the protein.",
+  "mark_scheme": "sequence of bases determines the sequence of amino acids (1); changing one base changes the code or sequence, so a different amino acid is put in (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.1.6",
+  "difficulty": "Standard",
+  "prompt": "Two proteins are each made from 150 amino acids, but they have very different shapes. What causes this?",
+  "options": [
+   "Their amino acids are joined in different sequences",
+   "Their amino acids are made in different organs",
+   "Their amino acids are absorbed from different foods",
+   "Their amino acids are joined at different temperatures"
+  ],
+  "answer": "A",
+  "explanation": "The sequence of amino acids determines how the chain folds, and so determines the shape of the protein molecule."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A change in a gene causes one amino acid in an enzyme to be replaced by another. The enzyme no longer works. What is the best explanation?",
+  "options": [
+   "The enzyme molecule has a different shape, so it is digested as a food",
+   "The enzyme molecule has a different shape, so its substrate no longer fits",
+   "The enzyme molecule has fewer amino acids, so it has too little energy",
+   "The enzyme molecule has the same shape, but its substrate has changed"
+  ],
+  "answer": "B",
+  "explanation": "A different sequence of amino acids can give the protein a different shape. If the active site changes shape, it is no longer complementary to the substrate."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-17.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "An antibody and the enzyme amylase are both proteins. Each has a molecule with a different shape.\n\nExplain why their shapes are different, and why the shape of each one is important for its function.",
+  "marks": 4,
+  "model_answer": "The two proteins are made from different sequences of amino acids, which makes their molecules fold into different shapes. An antibody must have a shape that is complementary to a particular antigen so that it can bind to it. Amylase must have an active site with a shape that is complementary to starch, its substrate.",
+  "mark_scheme": "different sequences of amino acids (1); give the molecules different shapes (1); shape of the antibody is complementary to its antigen (1); shape of the active site of amylase is complementary to starch (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.1.7",
+  "difficulty": "Standard",
+  "prompt": "How does the DNA in the nucleus of a cell control what the cell does?",
+  "options": [
+   "It controls which proteins the cell makes",
+   "It moves around the cell and speeds up reactions",
+   "It releases the energy that the cell needs",
+   "It lets substances pass through the cell membrane"
+  ],
+  "answer": "A",
+  "explanation": "DNA controls cell function by controlling the production of proteins. It is these proteins, such as enzymes and membrane carriers, that carry out the work."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.1.7",
+  "difficulty": "ExamLevel",
+  "prompt": "A faulty gene means that a neurone cannot make one type of receptor protein. Which process is affected directly?",
+  "options": [
+   "Osmosis of water through the cell membrane",
+   "Binding of a neurotransmitter at the synapse",
+   "Diffusion of oxygen across the cell membrane",
+   "Release of energy by aerobic respiration"
+  ],
+  "answer": "B",
+  "explanation": "Receptor proteins on a neurone bind with neurotransmitter molecules. Oxygen diffuses through the membrane without a receptor protein, so its movement is not affected directly."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-17.1.7",
+  "difficulty": "ExamLevel",
+  "prompt": "DNA codes for proteins, yet it controls nearly everything that a cell does.\nCell 1 is in the lining of the small intestine and takes up glucose by active transport.\nCell 2 is in the salivary glands and produces amylase.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain how a fault in one gene could prevent cell 1 from taking up glucose by active transport.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain how the DNA in cell 2 controls the digestion of starch, which takes place outside the cell.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Name one other type of protein, not mentioned above, whose production is controlled by DNA.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The gene may code for the protein carrier that moves glucose through the cell membrane. If the gene is faulty, the carrier is not made, or has the wrong shape, so glucose cannot be moved.\n(b) The DNA contains a gene that codes for amylase, which is a protein. The cell uses this gene to make amylase, and the enzyme is released and breaks down starch.\n(c) Receptors for neurotransmitters.",
+  "mark_scheme": "(a) gene codes for a protein carrier in the cell membrane (1); faulty gene means the carrier is not made or does not work (1)\n(b) a gene in the DNA codes for amylase, which is a protein or enzyme (1); amylase made by the cell then breaks down starch (1)\n(c) receptor for neurotransmitters, antibody, haemoglobin or another correct protein (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.1.8",
+  "difficulty": "Standard",
+  "prompt": "What is the role of messenger RNA in making a protein?",
+  "options": [
+   "It carries a copy of a gene from the nucleus to the ribosomes",
+   "It carries amino acids from the ribosomes to the nucleus",
+   "It carries finished proteins from the nucleus to the ribosomes",
+   "It carries the gene itself from the nucleus to the ribosomes"
+  ],
+  "answer": "A",
+  "explanation": "The gene stays in the nucleus. The mRNA is a copy of the gene and moves to the cytoplasm, where it passes through ribosomes."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.1.8",
+  "difficulty": "ExamLevel",
+  "prompt": "A drug prevents mRNA from leaving the nucleus of a cell. What is the effect on the cell?",
+  "options": [
+   "The ribosomes read the genes directly to assemble new proteins",
+   "New proteins are assembled in the nucleus and not the cytoplasm",
+   "The mRNA is made, but no new proteins are assembled",
+   "No mRNA is made, so the genes move into the cytoplasm"
+  ],
+  "answer": "C",
+  "explanation": "Proteins are assembled by ribosomes in the cytoplasm. The mRNA is still made in the nucleus, but if it cannot reach the ribosomes, no amino acids are joined together."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-17.1.8",
+  "difficulty": "ExamLevel",
+  "prompt": "Cells in the pancreas make the protein insulin.\n\nExplain how the information in the insulin gene is used to make a molecule of insulin.",
+  "marks": 6,
+  "model_answer": "The insulin gene remains in the nucleus. A copy of the gene, called messenger RNA, is made in the nucleus. The mRNA moves out to the cytoplasm and passes through a ribosome. The ribosome assembles amino acids into the protein. The sequence of bases in the mRNA determines the sequence of the amino acids, so insulin and no other protein is made.",
+  "mark_scheme": "gene remains in the nucleus (1); mRNA, a copy of the gene, is made in the nucleus (1); mRNA moves to the cytoplasm (1); mRNA passes through ribosomes (1); ribosome assembles amino acids into the protein (1); sequence of bases in the mRNA determines the sequence of amino acids (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.1.9",
+  "difficulty": "Standard",
+  "prompt": "A nerve cell and a liver cell from the same person look different and do different jobs. What is the reason?",
+  "options": [
+   "Different genes are expressed in each cell",
+   "Different genes are present in each cell",
+   "Each cell has a different number of chromosomes",
+   "Each cell received genes from a different parent"
+  ],
+  "answer": "A",
+  "explanation": "Most body cells contain the same genes, but each type of cell expresses only those for the proteins it needs."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.1.9",
+  "difficulty": "ExamLevel",
+  "prompt": "The gene for haemoglobin is found in the nucleus of a cell in a person's cheek, but the cell contains no haemoglobin. Why?",
+  "options": [
+   "The gene is present but it is not expressed in this cell",
+   "The gene is a different allele from that in developing blood cells",
+   "The gene is expressed, but haemoglobin is moved into the blood",
+   "The gene has been removed because the cell does not need it"
+  ],
+  "answer": "A",
+  "explanation": "Body cells contain the same genes, including those they do not use. A cheek cell does not need haemoglobin, so the gene is not expressed."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-17.1.9",
+  "difficulty": "ExamLevel",
+  "prompt": "Cells in the retina of the eye make a protein that absorbs light. Cells in the stomach lining make a protein-digesting enzyme. The DNA from the two types of cell in one person is found to be the same.\n\nExplain how cells with the same DNA can make different proteins.",
+  "marks": 4,
+  "model_answer": "Both types of cell contain the same genes, including the gene for the light-absorbing protein and the gene for the enzyme. However, many genes in a cell are not expressed. The retina cell expresses the gene for the light-absorbing protein but not the gene for the enzyme, and the stomach cell does the opposite. Each cell makes only the specific proteins it needs.",
+  "mark_scheme": "both cells contain the same genes (1); many of the genes in each cell are not expressed (1); each cell expresses only the genes for the proteins it needs (1); example: the gene for the enzyme is expressed in the stomach cell but not in the retina cell, or the reverse for the light-absorbing protein (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.1.10",
+  "difficulty": "Standard",
+  "prompt": "What is a haploid nucleus?",
+  "options": [
+   "A nucleus with a single set of chromosomes",
+   "A nucleus with two sets of chromosomes",
+   "A nucleus with a single long chromosome",
+   "A nucleus with a single pair of chromosomes"
+  ],
+  "answer": "A",
+  "explanation": "A haploid nucleus contains one complete set of chromosomes, that is, one of each type. It does not mean that there is only one chromosome."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.1.10",
+  "difficulty": "ExamLevel",
+  "prompt": "The nuclei of four cells from a fruit fly are examined. The fly has four types of chromosome, called 1, 2, 3 and X. Which nucleus is haploid?",
+  "options": [
+   "1, 1, 2, 2, 3, 3, X, X",
+   "1, 1, 2, 2",
+   "1, 2, 3, X",
+   "1, 2, 3, 3, X, X"
+  ],
+  "answer": "C",
+  "explanation": "A haploid nucleus has a single set, which means one of each type of chromosome. Two copies of only some types is not a set, and two of every type is diploid."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-17.1.10",
+  "difficulty": "Standard",
+  "prompt": "The nucleus of a moss cell contains 10 chromosomes. All 10 are different from each other in length and in the genes they carry.\n\nState whether this nucleus is haploid or diploid. Explain how you can tell.",
+  "marks": 3,
+  "model_answer": "The nucleus is haploid. All the chromosomes are different, so there is only one of each type and no pairs. This means that there is a single set of chromosomes.",
+  "mark_scheme": "haploid (1); no pairs, or only one of each type of chromosome (1); so there is a single set of chromosomes (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.1.11",
+  "difficulty": "Standard",
+  "prompt": "The nucleus of a cell in a barley leaf is diploid and contains 14 chromosomes. Which statement is correct?",
+  "options": [
+   "It has seven sets of 2 chromosomes",
+   "It has two sets of 7 chromosomes",
+   "It has two sets of 14 chromosomes",
+   "It has one set of 14 chromosomes"
+  ],
+  "answer": "B",
+  "explanation": "A diploid nucleus contains two sets of chromosomes. The total is 14, so there are 7 in each set."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.1.11",
+  "difficulty": "Intro",
+  "prompt": "Which human cell has a nucleus with two sets of chromosomes?",
+  "options": [
+   "A mature red blood cell",
+   "An egg cell in the oviduct",
+   "A sperm cell in the sperm duct",
+   "A cell in the lining of the cheek"
+  ],
+  "answer": "D",
+  "explanation": "Body cells such as cheek cells are diploid. Sperm and egg cells are haploid, and mature red blood cells have no nucleus."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-17.1.11",
+  "difficulty": "Standard",
+  "prompt": "A body cell of a tiger contains 38 chromosomes.\n\nExplain what is meant by describing its nucleus as diploid. Include the number of chromosomes in each set and where the sets came from.",
+  "marks": 3,
+  "model_answer": "A diploid nucleus contains two sets of chromosomes. In a tiger, each set has 19 chromosomes. One set came from the mother, in the egg cell, and the other came from the father, in the sperm.",
+  "mark_scheme": "contains two sets of chromosomes (1); 19 chromosomes in each set (1); one set from each parent (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.1.12",
+  "difficulty": "Standard",
+  "prompt": "How are the chromosomes arranged in types in the nucleus of a human skin cell?",
+  "options": [
+   "23 pairs, with 23 chromosomes in total",
+   "46 pairs, with 46 chromosomes in total",
+   "46 pairs, with 92 chromosomes in total",
+   "23 pairs, with 46 chromosomes in total"
+  ],
+  "answer": "D",
+  "explanation": "A human diploid cell has 23 pairs of chromosomes. Each pair is two chromosomes, so the total is 46."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.1.12",
+  "difficulty": "ExamLevel",
+  "prompt": "The cells of a person with Down's syndrome have three copies of chromosome 21 and a normal pair of every other type. How many chromosomes are in each of these cells?",
+  "options": [
+   "24",
+   "46",
+   "47",
+   "69"
+  ],
+  "answer": "C",
+  "explanation": "There are normally 23 pairs, which is 46 chromosomes. One extra copy of chromosome 21 gives 47. An answer of 69 would need three copies of every type."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-17.1.12",
+  "difficulty": "Standard",
+  "prompt": "A laboratory worker photographs the chromosomes from one diploid human cell, cuts them out and matches them by type.\n\nDescribe what she should find. Explain what she could conclude if she found only 23 chromosomes, all of different types.",
+  "marks": 3,
+  "model_answer": "She should find that there is a pair of each type of chromosome, making 23 pairs. If there were only 23 chromosomes, one of each type, she could conclude that the cell was haploid and must have been a gamete.",
+  "mark_scheme": "a pair of each type of chromosome (1); 23 pairs (1); with 23 single chromosomes, the cell is haploid or is a gamete (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.2.1",
+  "difficulty": "Standard",
+  "prompt": "A cell of a hamster has 44 chromosomes. It divides once by mitosis. Which cells are formed?",
+  "options": [
+   "Four different cells, each with 22 chromosomes",
+   "Two identical cells, each with 22 chromosomes",
+   "Two different cells, each with 44 chromosomes",
+   "Two identical cells, each with 44 chromosomes"
+  ],
+  "answer": "D",
+  "explanation": "Mitosis gives rise to genetically identical cells with the same number of chromosomes as the original. Halving the number happens in meiosis."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "The DNA of one cell was compared with the DNA of the two cells formed when it divided. Which result shows that the division was mitosis?",
+  "options": [
+   "The DNA of each new cell is half that of the original",
+   "The DNA of all three cells is the same",
+   "The DNA of the two new cells is different",
+   "The DNA of only one new cell matches the original"
+  ],
+  "answer": "B",
+  "explanation": "Mitosis produces cells that are genetically identical to each other and to the original cell. If only one matches the original, something has gone wrong."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-17.2.1",
+  "difficulty": "Standard",
+  "prompt": "One cell in the root tip of an onion divides by mitosis. The new cells also divide by mitosis, and so on. After three days there is a group of 8 cells.\n\nDescribe mitosis, and state how the genes in the 8 cells compare with those in the first cell. Give a reason.",
+  "marks": 3,
+  "model_answer": "Mitosis is a type of nuclear division that gives rise to genetically identical cells. All 8 cells have the same genes as the first cell, because each of the divisions was by mitosis.",
+  "mark_scheme": "mitosis is nuclear division (1); it gives rise to genetically identical cells (1); all 8 cells have the same genes as the first cell (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.2.2",
+  "difficulty": "Standard",
+  "prompt": "Which of these events involves meiosis?",
+  "options": [
+   "A grazed knee being covered by new skin",
+   "Sperm being made in a testis",
+   "A child becoming taller between two birthdays",
+   "A tulip bulb producing two new bulbs"
+  ],
+  "answer": "B",
+  "explanation": "Mitosis is used for growth, repair, replacement of cells and asexual reproduction. The production of gametes such as sperm involves meiosis."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.2.2",
+  "difficulty": "Standard",
+  "prompt": "Cells lining a healthy person's small intestine live for only about four days, but the lining does not become thinner. Which role of mitosis explains this?",
+  "options": [
+   "Growth of the organism",
+   "Repair of damaged tissues",
+   "Replacement of cells",
+   "Asexual reproduction"
+  ],
+  "answer": "C",
+  "explanation": "Cells that are lost in the normal course of life are replaced by mitosis. The tissue has not been injured, and it is not growing."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-17.2.2",
+  "difficulty": "Standard",
+  "prompt": "Mitosis has several roles in living organisms.\nP: a lizard's tail wound heals over after an attack.\nQ: a kitten's leg bones become longer.\nR: a hydra forms a bud that breaks away as a new animal.\nS: worn-out cells on the surface of a person's tongue are renewed each week.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State the role of mitosis shown in P, Q, R and S.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why it is important that the new cells in P are made by mitosis.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) P shows repair of damaged tissue, Q shows growth, R shows asexual reproduction and S shows replacement of cells.\n(b) Mitosis produces genetically identical cells, so the new cells have the same genes as the cells that were lost and can do the same job.",
+  "mark_scheme": "(a) P: repair of damaged tissue (1); Q: growth (1); R: asexual reproduction (1); S: replacement of cells (1)\n(b) new cells are genetically identical to the original cells (1); so they can carry out the same function (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.2.3",
+  "difficulty": "Standard",
+  "prompt": "What must happen to the chromosomes in a cell before mitosis begins?",
+  "options": [
+   "Half of them leave the nucleus",
+   "Each one is cut into genes",
+   "Each one is copied exactly",
+   "Half of them are broken down"
+  ],
+  "answer": "C",
+  "explanation": "The chromosomes are replicated exactly before mitosis, so that there is a complete copy for each daughter cell."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "The mass of DNA in a mouse cell is 6 units. The cell prepares to divide by mitosis. What is the mass of DNA in the cell just before mitosis begins?",
+  "options": [
+   "3 units",
+   "6 units",
+   "12 units",
+   "24 units"
+  ],
+  "answer": "C",
+  "explanation": "The chromosomes are replicated exactly before mitosis, so the mass of DNA doubles from 6 to 12 units. Each daughter cell then receives 6 units."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-17.2.3",
+  "difficulty": "Standard",
+  "prompt": "A cell is treated with a chemical that prevents its chromosomes from being replicated.\n\nExplain why this cell cannot divide to form two normal daughter cells by mitosis.",
+  "marks": 2,
+  "model_answer": "The chromosomes must be exactly replicated before mitosis. Without this, there is only one copy of each chromosome to share out, so the two daughter cells could not both receive a complete set of the genetic information.",
+  "mark_scheme": "exact replication of chromosomes must take place before mitosis (1); without it there are not enough copies for both daughter cells to receive all the chromosomes or genes (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.2.4",
+  "difficulty": "Standard",
+  "prompt": "What happens to the copies of the chromosomes during mitosis?",
+  "options": [
+   "They stay together, and are replicated again in each daughter cell",
+   "They separate, and one copy of each goes to each daughter cell",
+   "They stay together, and half of the pairs go to each daughter cell",
+   "They separate, and all the copies go to one of the daughter cells"
+  ],
+  "answer": "B",
+  "explanation": "The copies of each chromosome separate, so each daughter cell receives one copy of every chromosome. This keeps the chromosome number the same."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A cell with 16 chromosomes divides by mitosis. In error, the two copies of one chromosome do not separate and both go into the same daughter cell. How many chromosomes do the two daughter cells contain?",
+  "options": [
+   "9 and 7",
+   "16 and 16",
+   "17 and 15",
+   "18 and 14"
+  ],
+  "answer": "C",
+  "explanation": "Normally each daughter cell would receive 16. Here one cell receives an extra copy, giving 17, and the other is missing that chromosome, giving 15."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-17.2.4",
+  "difficulty": "Standard",
+  "prompt": "A cell in a growing pea shoot has 14 chromosomes. It divides by mitosis to form two daughter cells.\n\nExplain why each daughter cell also has 14 chromosomes, and not 7.",
+  "marks": 3,
+  "model_answer": "Before mitosis each of the 14 chromosomes is copied. During mitosis the two copies of each chromosome separate, and one copy goes to each daughter cell. Each cell therefore receives all 14 chromosomes, so the chromosome number is maintained.",
+  "mark_scheme": "there are two copies of each chromosome, made before mitosis (1); the copies separate during mitosis (1); each daughter cell receives one copy of every chromosome, so the number is maintained (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.2.5",
+  "difficulty": "Standard",
+  "prompt": "Which statement describes a stem cell?",
+  "options": [
+   "An unspecialised cell that can divide to form cells that become specialised",
+   "A specialised cell that cannot divide and cannot change its function",
+   "An unspecialised cell that cannot divide but can become specialised",
+   "A specialised cell that can divide to form cells that become unspecialised"
+  ],
+  "answer": "A",
+  "explanation": "Stem cells are unspecialised. They divide by mitosis, and their daughter cells can become specialised for specific functions."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.2.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Cells from human bone marrow are grown in two dishes with different chemicals. In one dish they form red blood cells and in the other they form white blood cells. What does this show about the original cells?",
+  "options": [
+   "They were unspecialised cells whose daughter cells could specialise",
+   "They were specialised cells that had lost their genetic information",
+   "They were red blood cells, some of which changed into white cells",
+   "They were a mixture of gametes that had fused to form new cells"
+  ],
+  "answer": "A",
+  "explanation": "The same type of cell gave rise to two kinds of specialised cell, so the original cells were stem cells. Mature red blood cells have no nucleus and cannot divide."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-17.2.5",
+  "difficulty": "Standard",
+  "prompt": "In a disease called leukaemia, a patient's bone marrow produces faulty blood cells. The patient's bone marrow cells can be destroyed and replaced with stem cells from a healthy donor.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State two features of stem cells.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain how a small number of donated stem cells can provide the patient with healthy blood cells for many years.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) They are unspecialised, and they can divide by mitosis.\n(b) The stem cells divide by mitosis again and again, which produces many more cells. Some of the daughter cells become specialised as red or white blood cells, while others remain as stem cells that can keep dividing.",
+  "mark_scheme": "(a) unspecialised (1); divide by mitosis (1)\n(b) any two from: repeated division by mitosis produces many cells (1); daughter cells become specialised as blood cells (1); some daughter cells remain as stem cells and keep dividing (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.3.1",
+  "difficulty": "Intro",
+  "prompt": "In which organ of a stallion does meiosis take place?",
+  "options": [
+   "Bladder",
+   "Prostate gland",
+   "Testis",
+   "Pancreas"
+  ],
+  "answer": "C",
+  "explanation": "Meiosis is involved in the production of gametes. In a male mammal, the gametes are sperm and they are made in the testes."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.3.1",
+  "difficulty": "Standard",
+  "prompt": "Where in a flowering plant would you look for cells that are dividing by meiosis?",
+  "options": [
+   "In the tip of a growing shoot",
+   "In the petals of an open flower",
+   "In the anthers of a flower bud",
+   "In the tip of a growing root"
+  ],
+  "answer": "C",
+  "explanation": "Meiosis is involved in making gametes, and the male gametes are formed in pollen grains in the anthers. Cells in root and shoot tips divide by mitosis for growth."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-17.3.1",
+  "difficulty": "Standard",
+  "prompt": "Cells taken from four parts of a woman's body are dividing: skin, ovary, bone marrow and the lining of the intestine.\n\nIdentify the part in which meiosis could take place, and explain your choice.",
+  "marks": 2,
+  "model_answer": "The ovary. Meiosis is involved in the production of gametes, and egg cells are the gametes made in the ovary. The cells in the other parts are body cells, which divide by mitosis.",
+  "mark_scheme": "ovary (1); meiosis is involved in producing gametes, and egg cells are produced there (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.3.2",
+  "difficulty": "Standard",
+  "prompt": "A diploid cell in a cat has 38 chromosomes. It divides by meiosis. Which cells are formed?",
+  "options": [
+   "Genetically different cells, each with 19 chromosomes",
+   "Genetically identical cells, each with 38 chromosomes",
+   "Genetically identical cells, each with 19 chromosomes",
+   "Genetically different cells, each with 38 chromosomes"
+  ],
+  "answer": "A",
+  "explanation": "Meiosis is a reduction division. The chromosome number is halved, from diploid to haploid, and the cells formed are genetically different."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "What would happen over several generations if gametes were made by mitosis instead of meiosis?",
+  "options": [
+   "The chromosome number would halve in each generation",
+   "The chromosome number would increase by one in each generation",
+   "The chromosome number would stay the same in each generation",
+   "The chromosome number would double in each generation"
+  ],
+  "answer": "D",
+  "explanation": "Gametes made by mitosis would be diploid. When two of them fused, the zygote would have twice the normal number. Meiosis halves the number so that fertilisation restores it."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-17.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Cells in one organ of a male chimpanzee were studied. Cells of type P contain 48 chromosomes. Cells of type Q are formed when cells of type P divide, and contain 24 chromosomes.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Name the type of nuclear division that forms Q from P. Give a reason for your answer.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why this type of division is called a reduction division and why it is needed before sexual reproduction.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "The DNA of two cells of type Q, formed from the same cell of type P, was compared. Predict the result.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Meiosis, because the chromosome number has been halved, from 48 to 24.\n(b) It is called a reduction division because it reduces the number of chromosomes from diploid to haploid. This is needed so that, when two gametes fuse, the zygote has the normal diploid number and not twice as many.\n(c) The DNA would be different, because meiosis results in genetically different cells.",
+  "mark_scheme": "(a) meiosis (1); chromosome number is halved, or diploid to haploid (1)\n(b) reduces the chromosome number from diploid to haploid (1); so that fusion of gametes restores the diploid number (1)\n(c) the two cells are genetically different (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.1",
+  "difficulty": "Standard",
+  "prompt": "Which of these is an example of inheritance?",
+  "options": [
+   "A calf receiving an allele for a white coat from its father",
+   "A calf learning to follow its mother to a stream to drink",
+   "A calf catching a virus from another calf in the same herd",
+   "A calf growing faster because its mother makes more milk"
+  ],
+  "answer": "A",
+  "explanation": "Inheritance is the transmission of genetic information from generation to generation. Learning, infection and food can pass between animals but do not involve genetic information."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.1",
+  "difficulty": "Standard",
+  "prompt": "What is transmitted from parents to their offspring in inheritance?",
+  "options": [
+   "Blood groups",
+   "Genetic information",
+   "Body cells",
+   "Acquired skills"
+  ],
+  "answer": "B",
+  "explanation": "Offspring receive genetic information, in the DNA of the gametes. A characteristic such as a blood group is a result of this information and is not itself passed on."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-17.4.1",
+  "difficulty": "Standard",
+  "prompt": "A man with dyed blue hair has a scar on his arm. He can roll his tongue because of his genes.\n\nState the meaning of inheritance, and explain which of these three features his children could inherit from him.",
+  "marks": 3,
+  "model_answer": "Inheritance is the transmission of genetic information from generation to generation. His children could inherit the ability to roll their tongues, because it is controlled by genes. They could not inherit the dyed hair or the scar, because these are not caused by genetic information.",
+  "mark_scheme": "transmission of genetic information from generation to generation (1); tongue rolling could be inherited because it is controlled by genes (1); dyed hair and the scar are not, because they are not in the genetic information (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.2",
+  "difficulty": "Intro",
+  "prompt": "In mice, B is the allele for black fur and b is the allele for brown fur. Which of these is a genotype?",
+  "options": [
+   "B",
+   "Bb",
+   "Brown fur",
+   "Black fur"
+  ],
+  "answer": "B",
+  "explanation": "A genotype describes the alleles present in an organism, and a mouse has two alleles of this gene. Fur colours are phenotypes, and a single letter is just one allele."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.2",
+  "difficulty": "Standard",
+  "prompt": "Two pea plants both have purple flowers, but one has the alleles PP and the other has Pp. Which statement is correct?",
+  "options": [
+   "They have different genotypes and different phenotypes",
+   "They have different genotypes but the same phenotype",
+   "They have the same genotype and the same phenotype",
+   "They have the same genotype but different phenotypes"
+  ],
+  "answer": "B",
+  "explanation": "The genotype is the alleles present, and these differ. The observable feature, purple flowers, is the same in both plants."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-17.4.2",
+  "difficulty": "Standard",
+  "prompt": "In foxes, the allele R gives red fur and the allele r gives silver fur. A fox has inherited R from its mother and r from its father.\n\nState the meaning of the term genotype, and state the genotype of this fox.",
+  "marks": 2,
+  "model_answer": "The genotype is the genetic make-up of an organism, in terms of the alleles that are present. The genotype of this fox is Rr.",
+  "mark_scheme": "genetic make-up of an organism, in terms of the alleles present (1); Rr (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.3",
+  "difficulty": "Intro",
+  "prompt": "Which statement describes the phenotype of a tomato plant?",
+  "options": [
+   "It has 24 chromosomes",
+   "It has the allele r in half its gametes",
+   "It has yellow fruit",
+   "It has the alleles rr"
+  ],
+  "answer": "C",
+  "explanation": "The phenotype is the observable features of an organism. The alleles present are the genotype, which cannot be seen by looking at the plant."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A visitor to a farm writes four notes about one goat. Which note is not about its phenotype?",
+  "options": [
+   "It has long, pale brown hair",
+   "It is heterozygous for the horn gene",
+   "It has horns that curve backwards",
+   "It has blood of group B"
+  ],
+  "answer": "B",
+  "explanation": "The phenotype is the observable features, including ones such as blood group that need a test. Being heterozygous describes the alleles present, so it is about the genotype."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-17.4.3",
+  "difficulty": "Standard",
+  "prompt": "Two budgerigars have the same genotype, Gg, for feather colour, and both are green. A third budgerigar has the genotype gg and is blue.\n\nState the meaning of the term phenotype, and give the phenotype of each of the three birds.",
+  "marks": 3,
+  "model_answer": "The phenotype is the observable features of an organism. The first two birds have the phenotype green feathers. The third bird has the phenotype blue feathers.",
+  "mark_scheme": "observable features of an organism (1); first two birds: green feathers (1); third bird: blue feathers (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.4",
+  "difficulty": "Intro",
+  "prompt": "The letters A and a stand for two alleles of one gene. Which genotypes are homozygous?",
+  "options": [
+   "Aa and aa",
+   "AA and Aa",
+   "AA and aa",
+   "Aa only"
+  ],
+  "answer": "C",
+  "explanation": "Homozygous means having two identical alleles of a particular gene. This can be two dominant alleles or two recessive alleles."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.4",
+  "difficulty": "Standard",
+  "prompt": "A cat has the genotype LL dd for two genes: L or l controls hair length and D or d controls how strong its hair colour is. Which description is correct?",
+  "options": [
+   "Homozygous for both genes",
+   "Homozygous for hair length only",
+   "Heterozygous for both genes",
+   "Homozygous for hair colour only"
+  ],
+  "answer": "A",
+  "explanation": "For each gene the two alleles are identical, LL and dd. An organism with two recessive alleles is just as homozygous as one with two dominant alleles."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-17.4.4",
+  "difficulty": "Standard",
+  "prompt": "A student says, 'A plant with genotype tt cannot be homozygous, because homozygous means having two dominant alleles.'\n\nExplain why the student is wrong.",
+  "marks": 2,
+  "model_answer": "Homozygous means having two identical alleles of a particular gene. The two alleles in tt are identical, so the plant is homozygous. It does not matter that the alleles are recessive.",
+  "mark_scheme": "homozygous means having two identical alleles of a gene (1); both alleles in tt are identical, although they are recessive (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.5",
+  "difficulty": "Standard",
+  "prompt": "Two guinea pigs are both homozygous for the allele for rough coat. They breed together many times. What can be said about their offspring?",
+  "options": [
+   "All of them have a rough coat",
+   "Three quarters have a rough coat",
+   "Half of them have a rough coat",
+   "None of them has a rough coat"
+  ],
+  "answer": "A",
+  "explanation": "Both parents can pass on only the allele for rough coat, so every one of their offspring is the same. The parents are pure-breeding."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.5",
+  "difficulty": "ExamLevel",
+  "prompt": "The allele F is dominant to f. Which cross involves two pure-breeding parents and gives offspring that are also pure-breeding?",
+  "options": [
+   "ff × ff",
+   "FF × ff",
+   "FF × Ff",
+   "Ff × Ff"
+  ],
+  "answer": "A",
+  "explanation": "Pure-breeding individuals are homozygous. When both parents are ff, all the offspring are ff. In FF × ff both parents are pure-breeding, but all the offspring are Ff, which are not."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-17.4.5",
+  "difficulty": "Standard",
+  "prompt": "A farmer wants a flock of chickens in which every chick, in every generation, has white feathers. White feathers in this breed are caused by a recessive allele, w.\n\nState the genotype of the birds he should use to start the flock, and explain why they will be pure-breeding.",
+  "marks": 3,
+  "model_answer": "He should use birds with the genotype ww. They are homozygous and have identical alleles, so every gamete contains the allele w. All the offspring will be ww with white feathers, and so will the generations after them.",
+  "mark_scheme": "ww for both parents (1); both are homozygous, so all gametes contain w (1); all offspring are ww, or have white feathers, in every generation (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.6",
+  "difficulty": "Standard",
+  "prompt": "What makes an organism heterozygous for a gene?",
+  "options": [
+   "It has two different alleles of the gene",
+   "It has only one allele of the gene in each cell",
+   "It has two identical alleles of the gene",
+   "It has two different genes for one feature"
+  ],
+  "answer": "A",
+  "explanation": "Heterozygous means having two different alleles of a particular gene, such as Hh."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.6",
+  "difficulty": "Standard",
+  "prompt": "A male rabbit has the genotype EE and a female has the genotype ee. Which statement describes their offspring?",
+  "options": [
+   "None is heterozygous",
+   "All are heterozygous",
+   "Half are heterozygous",
+   "All are homozygous"
+  ],
+  "answer": "B",
+  "explanation": "Each offspring receives E from the male and e from the female, so all of them are Ee, with two different alleles."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-17.4.6",
+  "difficulty": "Standard",
+  "prompt": "Four dogs have these genotypes for a gene that affects coat type: WW, Ww, ww and Ww.\n\nState how many of the dogs are heterozygous, and explain your answer.",
+  "marks": 2,
+  "model_answer": "Two of the dogs are heterozygous, the ones with genotype Ww. Heterozygous means having two different alleles of a particular gene, and only these two dogs have both W and w.",
+  "mark_scheme": "two (1); heterozygous means having two different alleles of a gene, here W and w (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.7",
+  "difficulty": "Standard",
+  "prompt": "A gardener crosses two red-flowered plants of the same variety. Some of the offspring have white flowers. What does this show about the red-flowered parents?",
+  "options": [
+   "They are not pure-breeding",
+   "They are homozygous dominant",
+   "They are homozygous recessive",
+   "They are different species"
+  ],
+  "answer": "A",
+  "explanation": "Pure-breeding parents would give only red-flowered offspring. Both parents must be heterozygous, carrying a hidden allele for white flowers."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.7",
+  "difficulty": "ExamLevel",
+  "prompt": "A breeder has mice with these genotypes: HH, Hh and hh. She wants to sell only pure-breeding mice. Which mice should she not sell?",
+  "options": [
+   "hh only",
+   "Hh and hh",
+   "HH and Hh",
+   "Hh only"
+  ],
+  "answer": "D",
+  "explanation": "A heterozygous mouse can pass on either allele, so its offspring may differ. Both HH and hh mice are homozygous and pure-breeding, even though hh has the recessive phenotype."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-17.4.7",
+  "difficulty": "Standard",
+  "prompt": "A seed company sells tall maize plants that are all heterozygous, Tt, where T is the allele for tall. A farmer keeps grains from these plants after they have pollinated each other. The following year, some of the maize is short.\n\nExplain why this happened.",
+  "marks": 3,
+  "model_answer": "The heterozygous plants are not pure-breeding. Some of their gametes contained the allele t instead of T. When two gametes with t fused, the offspring were tt, which are short.",
+  "mark_scheme": "heterozygous plants are not pure-breeding (1); their gametes contain either T or t (1); some offspring receive t from both parents, so they are tt and short (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.8",
+  "difficulty": "Standard",
+  "prompt": "What does it mean to say that an allele is dominant?",
+  "options": [
+   "It is expressed only if two copies are present",
+   "It is expressed if it is present in the genotype",
+   "It is always more useful than any other allele",
+   "It is found in more individuals than other alleles"
+  ],
+  "answer": "B",
+  "explanation": "A dominant allele is expressed even when only one copy is present. It is a common mistake to think that dominant alleles must be common or helpful."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.8",
+  "difficulty": "ExamLevel",
+  "prompt": "Having extra fingers can be caused by a dominant allele, but very few people have extra fingers. What explains this?",
+  "options": [
+   "Two copies of the allele are always needed",
+   "Few people carry the dominant allele",
+   "The dominant allele is rarely expressed",
+   "A recessive allele prevents its expression"
+  ],
+  "answer": "B",
+  "explanation": "A dominant allele is expressed whenever it is present. The feature is rare because the allele itself is rare in the population."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-17.4.8",
+  "difficulty": "Standard",
+  "prompt": "In a breed of cattle, the allele for having no horns, N, is dominant to the allele for horns, n.\n\nState the possible genotypes of an animal with no horns. Use the meaning of the term dominant to explain why there is more than one.",
+  "marks": 2,
+  "model_answer": "An animal with no horns could be NN or Nn. A dominant allele is expressed if it is present in the genotype, so one copy of N is enough to give an animal with no horns.",
+  "mark_scheme": "NN and Nn (1); a dominant allele is expressed if it is present, so one copy is enough (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.9",
+  "difficulty": "Standard",
+  "prompt": "In tomato plants, the allele for yellow fruit is recessive to the allele for red fruit. A plant has yellow fruit. What can be concluded?",
+  "options": [
+   "It has no allele for red fruit",
+   "It has two alleles for red fruit",
+   "It has one allele for red fruit",
+   "It has one allele for yellow fruit"
+  ],
+  "answer": "A",
+  "explanation": "A recessive allele is expressed only when no dominant allele of the gene is present, so the plant must have two alleles for yellow fruit."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.9",
+  "difficulty": "Standard",
+  "prompt": "Two parents do not have cystic fibrosis, but their son has. The condition is caused by a recessive allele. How did the son come to have the condition?",
+  "options": [
+   "He received one dominant allele and one recessive allele",
+   "He received the dominant allele from both of his parents",
+   "He received the recessive allele from both parents",
+   "He received the recessive allele from his mother only"
+  ],
+  "answer": "C",
+  "explanation": "A recessive allele is expressed only when there is no dominant allele. Each parent must have had one hidden copy, and the son received both."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-17.4.9",
+  "difficulty": "Standard",
+  "prompt": "In peppers, the allele h for a mild taste is recessive to the allele H for a hot taste.\n\nExplain why a pepper plant with the genotype Hh does not have mild fruit, and state the genotype of a plant that does.",
+  "marks": 3,
+  "model_answer": "A recessive allele is expressed only when there is no dominant allele of the gene in the genotype. In Hh the dominant allele H is present, so the fruit is hot. A plant with mild fruit has the genotype hh.",
+  "mark_scheme": "recessive allele is expressed only when no dominant allele is present (1); H is present in Hh, so the fruit is hot (1); hh (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.10",
+  "difficulty": "Standard",
+  "prompt": "In a family, Joe and Ana do not have a certain inherited condition. They have two children: Rosa, who has the condition, and Luis, who does not. The condition is controlled by one gene with two alleles. What does the pedigree show?",
+  "options": [
+   "Joe does not carry the allele for the condition",
+   "Luis must carry the allele for the condition",
+   "The allele for the condition is recessive",
+   "The allele for the condition is dominant"
+  ],
+  "answer": "C",
+  "explanation": "Rosa received the allele from her parents, yet neither of them has the condition. The allele must be hidden in both parents, so it is recessive. Luis may or may not carry it."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.10",
+  "difficulty": "ExamLevel",
+  "prompt": "A recessive allele, d, causes deafness in a family. A hearing man and a deaf woman have four children: three can hear and one is deaf. What are the genotypes of the parents?",
+  "options": [
+   "Man dd, woman Dd",
+   "Man Dd, woman dd",
+   "Man DD, woman dd",
+   "Man Dd, woman Dd"
+  ],
+  "answer": "B",
+  "explanation": "The deaf woman must be dd. The deaf child received d from both parents, so the hearing man must carry d and is Dd."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-17.4.10",
+  "difficulty": "ExamLevel",
+  "prompt": "A pedigree diagram gives this information about a condition caused by a recessive allele, k. The dominant allele is K.\nGeneration 1: Hugo does not have the condition. Irma has the condition.\nGeneration 2: Hugo and Irma have three children, Jon, Kira and Leo. None of them has the condition. Kira marries Milan, who does not have the condition.\nGeneration 3: Kira and Milan have two children. Nina has the condition and Otto does not.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State the genotypes of Irma and Nina.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain how you can be certain of Kira's genotype.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Identify the possible genotypes of Otto, and explain why his genotype cannot be known for certain.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Both are kk.\n(b) Kira does not have the condition, so she must have at least one K allele. Her mother, Irma, is kk and can pass on only k. Kira is therefore Kk.\n(c) Otto could be KK or Kk. Both of his parents are Kk, so he could have received K from both of them, or K from one and k from the other. Neither genotype gives the condition.",
+  "mark_scheme": "(a) Irma: kk (1); Nina: kk (1)\n(b) Kira does not have the condition, so she has a K allele (1); she must have received k from Irma, or passed k to Nina (1); so she is Kk (1)\n(c) KK or Kk (1); both genotypes give the same phenotype, because K is dominant (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.11",
+  "difficulty": "Standard",
+  "prompt": "In pea plants, the allele for green pods, G, is dominant to the allele for yellow pods, g. Two heterozygous plants are crossed. Which ratio of phenotypes is expected in the offspring?",
+  "options": [
+   "1 green : 1 yellow",
+   "1 green : 3 yellow",
+   "1 green : 0 yellow",
+   "3 green : 1 yellow"
+  ],
+  "answer": "D",
+  "explanation": "The cross Gg × Gg gives GG, Gg, Gg and gg. Three of the four have at least one G and are green, and one is yellow."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.11",
+  "difficulty": "ExamLevel",
+  "prompt": "Black fur in mice is dominant to brown fur. A cross between a black mouse and a brown mouse gave 27 black and 25 brown offspring over several litters. What were the genotypes of the parents?",
+  "options": [
+   "Bb and Bb",
+   "Bb and bb",
+   "bb and bb",
+   "BB and bb"
+  ],
+  "answer": "B",
+  "explanation": "The numbers are close to a 1 : 1 ratio, which is expected from a heterozygous parent and a homozygous recessive parent. BB × bb would give only black offspring, and Bb × Bb would give about 3 : 1."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-17.4.11",
+  "difficulty": "ExamLevel",
+  "prompt": "In a species of poppy, the allele for red petals, R, is dominant to the allele for white petals, r. A heterozygous red poppy is crossed with a white poppy, and 180 seeds are grown.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write out a genetic diagram for this cross. Give the genotypes of the parents, the gametes, and the genotypes and phenotypes of the offspring.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "State the expected ratio of phenotypes and calculate the number of plants expected to have white petals.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "In fact, 84 plants had white petals. Suggest why the number was not exactly as expected.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Parents: Rr × rr\nGametes: R and r from the red poppy; r from the white poppy\nOffspring genotypes: Rr and rr\nOffspring phenotypes: red and white\n(b) The expected ratio is 1 red : 1 white. Half of the plants should be white: 180 ÷ 2 = 90.\n(c) The ratio gives a probability only. It is a matter of chance which gametes fuse, so the actual numbers differ slightly from those expected.",
+  "mark_scheme": "(a) parents Rr and rr (1); gametes R and r, and r (1); offspring genotypes Rr and rr (1); Rr is red and rr is white (1)\n(b) 1 : 1 (1); 90 (1)\n(c) fertilisation is random, or the ratio only gives a probability (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.13",
+  "difficulty": "Standard",
+  "prompt": "A ram with white wool may be homozygous or heterozygous. White is dominant to black. Which ewe should be used in a test cross to find the genotype of the ram?",
+  "options": [
+   "A white ewe of unknown genotype",
+   "A white ewe that is heterozygous",
+   "A ewe with black wool",
+   "A white ewe that is homozygous"
+  ],
+  "answer": "C",
+  "explanation": "In a test cross, the unknown individual is crossed with a homozygous recessive one. The black ewe can pass on only the recessive allele, so the lambs reveal which alleles the ram has."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.13",
+  "difficulty": "ExamLevel",
+  "prompt": "In a test cross, a long-winged fly is crossed with a short-winged fly. Long wings are dominant. Of the 60 offspring, 31 have long wings and 29 have short wings. What does this show about the long-winged parent?",
+  "options": [
+   "It is heterozygous, because some offspring have short wings",
+   "It is homozygous, because some offspring have long wings",
+   "It is heterozygous, because most offspring have long wings",
+   "It is homozygous, because the two numbers are nearly equal"
+  ],
+  "answer": "A",
+  "explanation": "Each short-winged fly must have received a recessive allele from both parents, so the long-winged parent carries one. A homozygous dominant parent would have given only long-winged offspring."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-17.4.13",
+  "difficulty": "ExamLevel",
+  "prompt": "A plant breeder has a melon plant with orange flesh. The allele for orange flesh, M, is dominant to the allele for green flesh, m.\n\nExplain how she could use a test cross to find out whether the plant is MM or Mm. Include the results she would expect in each case.",
+  "marks": 4,
+  "model_answer": "She should cross the plant with a homozygous recessive plant, mm, which has green flesh. She should then grow many of the seeds and record the colour of the flesh of the offspring. If the plant is MM, all the offspring will be Mm and have orange flesh. If the plant is Mm, about half of the offspring will be Mm with orange flesh and half will be mm with green flesh.",
+  "mark_scheme": "cross with a homozygous recessive plant, mm, with green flesh (1); observe the flesh colour of a large number of offspring (1); if all offspring are orange, the plant is MM (1); if some offspring are green, or the ratio is about 1 : 1, the plant is Mm (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.12",
+  "difficulty": "Standard",
+  "prompt": "A Punnett square is drawn for the cross Tt × tt. Which genotypes are possible in the offspring?",
+  "options": [
+   "TT, Tt and tt",
+   "TT and Tt only",
+   "TT and tt only",
+   "Tt and tt only"
+  ],
+  "answer": "D",
+  "explanation": "The first parent gives gametes T and t, and the second gives only t. The boxes contain Tt and tt. TT is not possible because only one parent has a T allele."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.12",
+  "difficulty": "ExamLevel",
+  "prompt": "A Punnett square is drawn for a cross between two heterozygous parents, Aa × Aa. What fraction of the offspring with the dominant phenotype would be expected to be heterozygous?",
+  "options": [
+   "1/4",
+   "1/2",
+   "2/3",
+   "3/4"
+  ],
+  "answer": "C",
+  "explanation": "The boxes contain AA, Aa, Aa and aa. Three of them have the dominant phenotype, and two of these three are Aa. The answer 1/2 comes from counting all four boxes."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-17.4.12",
+  "difficulty": "Standard",
+  "prompt": "In dogs, the allele for short hair, S, is dominant to the allele for long hair, s. Two short-haired dogs, both with the genotype Ss, are bred together.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State the alleles that would be written along the top and down the side of a Punnett square for this cross.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "List the genotypes that would appear in the four boxes of the square.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "State the probability that a puppy will have long hair.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) S and s along the top, and S and s down the side.\n(b) SS, Ss, Ss and ss\n(c) 1/4, because only ss puppies have long hair, and one box in four is ss.",
+  "mark_scheme": "(a) S and s along the top (1); S and s down the side (1)\n(b) SS once and ss once (1); Ss twice (1)\n(c) 1/4, 0.25 or 25% (1)"
+ }
+]

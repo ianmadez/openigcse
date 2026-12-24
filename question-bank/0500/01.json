@@ -1,0 +1,1540 @@
+[
+ {
+  "kind": "Structured",
+  "objective_code": "EN-0500-1.1.1",
+  "difficulty": "Intro",
+  "prompt": "Read this extract from a memoir.\n\nMy grandfather's repair shop was barely wider than its own door. Radios climbed the walls in leaning towers, and somewhere inside them a clock ticked that nobody had ever managed to find. He worked without hurrying. Customers who came in cross, slapping a dead kettle on the counter, usually left calmer than they arrived, though he seldom said more than five words to any of them. He charged what he thought a person could spare. In the evenings he counted the day's takings into a tobacco tin, shrugged, and boiled some water for tea, always in a kettle he had mended himself.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Give two details which show that the shop was small or crowded.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Identify a word or phrase from the text which suggests the same idea as the words in capitals.\n(i) The repairer RARELY spoke much to his customers.\n(ii) Each evening he counted THE MONEY HE HAD EARNED.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Using your own words, explain what the text means by: \"He charged what he thought a person could spare.\"",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The shop was hardly any wider than its door, and radios were piled up the walls in towers.\n(b) (i) seldom (ii) the day's takings\n(c) He did not have fixed prices. He judged how much each customer could afford to pay without going short, and asked for that amount.",
+  "mark_scheme": "(a) barely wider than its door (1); radios stacked up the walls, or a clock lost among them (1). (b) (i) seldom (1); (ii) (the day's) takings (1). (c) the price changed from customer to customer, or was his own judgement (1); it depended on what they could afford without hardship (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EN-0500-1.1.1",
+  "difficulty": "Standard",
+  "prompt": "Read this extract from a travel book.\n\nThe night train was due at nine. At ten the stationmaster strolled out, studied the empty rails as though they had let him down personally, and announced that it was \"practically here\". At midnight he said so again, with rather less conviction. Nobody complained. Families had already colonised the platform: blankets spread, stoves hissing, a small boy asleep across two suitcases like a forgotten coat. An old woman beside me was knitting something long and green. \"When I started this,\" she said, holding it up, \"it was going to be a scarf for my grandson. Now I think it will be for the train.\"",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Using your own words, explain what the text means by \"with rather less conviction\".",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "What does the word \"colonised\" suggest about the way the families were using the platform?",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain the old woman's joke and what it implies about the train.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The stationmaster sounded less sure of what he was saying than he had at ten o'clock, as if he no longer quite believed it himself.\n(b) They had taken over the whole space and settled in as though they lived there, with bedding and cooking stoves, ready for a long stay.\n(c) She says the scarf has grown so long while she waited that it would now fit a train instead of a child. This implies that the delay has been extremely long, and that she accepts it with good humour.",
+  "mark_scheme": "(a) he sounded less certain, or less convincing (1); than the first time, because he was starting to doubt it himself (1). (b) they had taken over or claimed the space (1); they had settled in as if at home, with details such as blankets and stoves (1). (c) the scarf has become long enough for a train because she has been knitting for so long (1); the train is extremely late, or she is patient and amused about it (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-1.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Read this extract from a short story.\n\n\"It's wonderful news,\" Leila said, and she went on saying it while she filled the kettle, while she looked for cups she had already put on the table. The letter lay between us with its gold crest. Four years, all fees paid, eleven hours away by plane. Her father had read it aloud twice to the neighbours.\n\n\"You'll need a proper coat,\" I said.\n\n\"Yes,\" said Leila. She was watching her little brother through the window; he was teaching the dog to shake hands. \"He starts school in January,\" she said. \"Somebody will have to show him the short cut.\" Then she laughed, and wiped the clean table.\n\nLeila never says directly how she feels about the letter. What can you infer about her feelings? Support each of your three points with a detail from the text.",
+  "marks": 6,
+  "model_answer": "Leila seems to be trying to convince herself that she is happy. She keeps repeating \"It's wonderful news\", as if saying it often enough will make it true.\n\nShe is also unsettled and distracted. She searches for cups that are already on the table and wipes a table that is clean, which suggests that her hands need something to do while her mind is elsewhere.\n\nAbove all, she is sad, and perhaps guilty, about leaving her brother. When she is told she needs a coat she barely answers, but she watches him through the window and worries that \"somebody\" will have to show him the short cut, because she knows it will not be her.",
+  "mark_scheme": "Three inferences, each supported. Inferences such as: she is forcing her happiness or has doubts (1) with repetition of \"wonderful news\" (1); she is anxious or distracted (1) with the cups or the clean table (1); she is sad or guilty about leaving her brother (1) with watching him or the remark about the short cut (1). Also accept: she feels the pressure of family pride (1) with her father reading the letter to the neighbours (1). Maximum 6."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EN-0500-1.1.1",
+  "difficulty": "Standard",
+  "prompt": "Read this restaurant review.\n\nCafé Mirador has been \"opening soon\" for two years, so expectations have had time to ripen. The dining room is handsome, if a little pleased with itself: every chair seems to be posing. Service is brisk to the point of abruptness. My soup was whisked away while I was still negotiating with the last spoonful. What arrived next, though, silenced me. The lamb was modest to look at and magnificent to eat, and the cook, who wandered out in an apron that had seen battle, would say only that the secret was \"time\". Go hungry. Go early. Do not go if you wish to linger.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Using your own words, explain what the reviewer means by \"expectations have had time to ripen\".",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Using your own words, explain what the reviewer means by \"brisk to the point of abruptness\".",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "What is the reviewer's overall opinion of the restaurant? Refer to one strength and one weakness.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) People have waited so long for the café to open that their hopes of how good it will be have grown and grown.\n(b) The waiters are quick and efficient, but so quick that they seem rude.\n(c) The reviewer recommends it, with a warning. The food is outstanding, since the lamb is called \"magnificent to eat\", but customers are hurried, because the soup was taken before it was finished. It is a place to eat well rather than to relax.",
+  "mark_scheme": "(a) hopes have become greater (1); because of the long wait for the opening (1). (b) the service is fast or efficient (1); so much so that it seems rude or unfriendly (1). (c) strength: the quality of the food, or the handsome room (1); weakness: hurried service, or a room that is too pleased with itself (1); overall judgement that it is recommended in spite of the weakness (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EN-0500-1.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Read this piece of personal writing.\n\nPeople suppose that because I won't swim I must dislike the sea. I have lived forty metres from it for sixty-one years. I know its moods the way you know a difficult cousin's: when to visit, when to leave it alone. My brother trusted it, and it kept him. I don't hold that against the water; it never made him any promises. But each morning I take my tea down to the wall and we look at each other, the sea and I, and each evening I check that it is still there. I have never once got my feet wet.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "What does the phrase \"it kept him\" imply about the narrator's brother?",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "A student writes: \"The narrator hates the sea because of what happened to her brother.\" Explain why this is a misreading. Use details from the text to show what the narrator really feels.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) It implies that he drowned, or was lost at sea.\n(b) The narrator says plainly that she does not hold her brother's death \"against the water\", so she does not blame it. She has chosen to stay only forty metres away for sixty-one years, and she visits it every morning and evening, almost as if keeping an old friend company. Her real feeling is a wary respect: she compares it to \"a difficult cousin\", someone who belongs to the family but has to be handled with care. That is why she never gets her feet wet.",
+  "mark_scheme": "(a) he drowned or was lost at sea (1). (b) she says she does not blame it: \"I don't hold that against the water\" (1); she has stayed close to it, or visits it daily, which suggests attachment (1); the \"difficult cousin\" comparison shows familiarity (1); her true feeling is identified as respect mixed with caution, linked to never swimming or never getting her feet wet (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-1.1.2",
+  "difficulty": "Intro",
+  "prompt": "Read this article.\n\nWhen St Brigid's Hospital put a garden on its roof, the accountants called it an expensive hat. Three years on, nobody is laughing. The soil acts as a thick blanket, so the top-floor wards cost less to keep warm. Rain that once poured into overloaded street drains now soaks into the beds instead. Nurses say they take real breaks up there rather than eating a sandwich beside a printer. The kitchen has fresh herbs all summer. My own favourite is the lavender, though the head gardener prefers the beans. And patients recovering from operations, who used to walk the corridor because they were told to, now walk because they want to see what has flowered.\n\nList four ways in which the roof garden has been useful. Use your own words as far as possible and write no more than one short sentence for each.",
+  "marks": 4,
+  "model_answer": "1. It lowers the hospital's heating costs.\n2. It absorbs rainwater, so the drains are under less pressure.\n3. It gives staff somewhere to rest properly.\n4. It encourages patients to exercise while they recover.",
+  "mark_scheme": "Any four of: it reduces heating costs or insulates the top floor (1); it soaks up rain, or relieves the drains (1); staff have proper breaks (1); it supplies the kitchen with herbs (1); patients are keener to walk or exercise (1). Do not credit the lavender, the beans or the accountants' joke. Maximum 4."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-1.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Read this account by a cook at a polar research station.\n\nPeople imagine the hardest part of my job is the cold. In fact my kitchen is the warmest room for a thousand kilometres. The trouble is that one ship calls each year, in January, so I must order every egg and onion twelve months ahead and then live with my mistakes. One year I forgot yeast. By August there is nothing fresh, and I am expected to make tinned carrots exciting for the two-hundredth time. Water comes from melted snow, so washing up is rationed. I learned to cook in Lisbon, in my aunt's café, where people went home after lunch. Here nobody goes home. If somebody dislikes my stew, I will see that face at breakfast, dinner and breakfast again. And in the dark months, when spirits sink, dinner is the only event of the day. Forty people come through the door hoping I can cheer them up with a potato. Some nights I can.\n\nSummarise what makes the cook's job difficult. Write no more than 80 words, in continuous prose and in your own words as far as possible.",
+  "marks": 8,
+  "model_answer": "The cook has to plan supplies a full year in advance because only one ship visits, and anything forgotten cannot be replaced. Fresh ingredients run out long before the next delivery, leaving the same preserved food to be made interesting again and again. Water is limited, which makes cleaning awkward. The cook also lives alongside the diners, so there is no escape from anyone who is dissatisfied. Finally, in the dark winter, everyone depends on meals to lift their mood.",
+  "mark_scheme": "Content, any five of: supplies must be ordered a year ahead (1); mistakes or omissions cannot be put right (1); no fresh food later in the year (1); the same tinned ingredients must be made interesting (1); water is limited (1); the cook cannot get away from dissatisfied diners (1); the cook is responsible for keeping spirits up in winter (1). Maximum 5 for content. Writing: mostly own words (1); points linked in fluent, organised prose (1); within 80 words, leaving out the café in Lisbon, the warm kitchen and the yeast (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-1.1.2",
+  "difficulty": "Standard",
+  "prompt": "Read what a cave guide told a journalist.\n\nI've led people through Marrow Cave for nineteen years and lost nobody, though I did once lose a hat. They will come in sandals. The floor is wet all year, and I have watched a grown man travel ten metres on his back. Then there are the lights: everybody relies on a phone, the phone dies within the hour, and it is darker in there than the inside of a boot. The bats don't mind us if we whisper; shout, and you wake four thousand of them. Last spring a lady snapped off a stalactite for her mantelpiece. It had been growing since before the pyramids. And please, eat before you come. One crumb brings rats, and the rats go for the young bats.\n\nUse this material to write four rules for a visitors' leaflet. Each rule should be one clear sentence that gives an instruction and the reason for it.",
+  "marks": 8,
+  "model_answer": "1. Wear shoes with a good grip, because the cave floor is wet and slippery all year round.\n2. Bring a proper torch, as phone batteries often run out and the cave is completely dark.\n3. Keep your voices low so that you do not disturb the thousands of bats that live here.\n4. Do not touch or break the rock formations, which have taken thousands of years to grow.",
+  "mark_scheme": "Any four rules, 2 marks each: 1 for the instruction and 1 for the matching reason. Wear shoes with grip (1), wet or slippery floor (1); bring a proper torch (1), phones run out or total darkness (1); speak quietly (1), noise disturbs the bats (1); do not touch or remove rock formations (1), they are ancient and cannot be replaced (1); do not bring food (1), crumbs attract rats that attack young bats (1). Maximum 8. Do not credit rules that keep the guide's anecdotes instead of turning them into instructions."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EN-0500-1.1.2",
+  "difficulty": "Standard",
+  "prompt": "Read this news article and a student's summary of it.\n\nARTICLE\nVeldmere's bicycle hire scheme closed last week, eighteen months after the mayor wobbled across the square to launch it. The bicycles were as heavy as wardrobes, which in a town built on two hills was unfortunate. Docking points stood at the railway station and the stadium but not near the college or the clinic, where people had asked for them. Payment needed a smartphone, so many older residents never tried. And when bicycles broke, they stayed broken: by spring one in three had a flat tyre or no chain.\n\nSTUDENT'S SUMMARY OF WHY THE SCHEME FAILED\nThe mayor launched it and he wobbled. The bicycles were as heavy as wardrobes. I think it was a silly idea from the start. Some had flat tyres.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Identify three weaknesses in the student's summary.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Write a better summary of why the scheme failed, in no more than 50 words.",
+    "marks": 5
+   }
+  ],
+  "model_answer": "(a) It includes a detail that has nothing to do with the failure, the mayor's wobble. It copies the phrase \"as heavy as wardrobes\" instead of using the student's own words. It gives the student's own opinion that the idea was silly, which is not in the article.\n(b) The scheme failed because the bicycles were too heavy for a hilly town and could not be collected where people most needed them. Paying by smartphone excluded many older residents. Finally, broken bicycles were not repaired, so many could not be used.",
+  "mark_scheme": "(a) Any three of: includes an irrelevant detail (the mayor) (1); copies or lifts a phrase from the article (1); adds a personal opinion (1); leaves out key reasons, such as the docking points or payment (1); gives an example (flat tyres) without the general point about repairs (1). Maximum 3. (b) bicycles too heavy for the hills (1); docking points in the wrong places (1); payment method excluded people without smartphones (1); bicycles were not repaired (1); concise, in own words and within 50 words (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-1.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Read these two texts about volunteering on a turtle patrol.\n\nTEXT A: a volunteer's diary\nNight three. Nobody warned me that \"a gentle stroll\" meant nine kilometres of soft sand. My white torch was taken away at once, because bright light confuses the turtles; we use red ones. At two in the morning a shape heaved itself out of the surf, and we lay flat and silent for an hour while she dug. I have never been so cold or so happy.\n\nTEXT B: an email from the organiser\nPlease remind new people that we cannot promise turtles. Last week two teams saw nothing at all. Patrols run from ten until four, whatever the weather. Phones stay in pockets: one camera flash can send a female back to the sea with her eggs unlaid. And they must never touch a nest, even to help.\n\nUsing ideas from both texts, write a briefing of about 100 words for new volunteers. Tell them what to expect and how to behave.",
+  "marks": 10,
+  "model_answer": "Welcome to the turtle patrol. You will be on the beach from ten at night until four in the morning in all weathers, so dress warmly. Expect to walk about nine kilometres on soft sand, which is tiring.\n\nIf a turtle comes ashore, lie down, stay silent and be patient. Use only the red torch we give you, and keep your phone in your pocket, because bright light or a camera flash may frighten her away before she has laid her eggs. Never touch a nest, even if you think you are helping.\n\nSome nights we see nothing. When a turtle does appear, you will not regret the wait.",
+  "mark_scheme": "Content, any six of: hours from ten to four (1); any weather, or dress warmly (1); a long walk on soft sand (1); red torches only (1); no phones or flash (1); lie still and keep silent (1); never touch nests (1); turtles are not guaranteed (1); the experience is worth it (1). Maximum 6 for content. Writing: both texts combined, not one after the other (1); clear order that a newcomer could follow (1); tone suits a briefing, welcoming but firm (1); accurate, in own words and close to 100 words (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EN-0500-1.1.3",
+  "difficulty": "Intro",
+  "prompt": "Read this extract from a local newspaper.\n\nThe Harbour Museum reopened on 3 May after eleven months of repairs. Its new entrance is the ugliest in the city. An adult ticket now costs the same as a seat at the cinema, which is far too much for a collection of 400 model boats. As everyone knows, children find model boats dull. On the opening weekend 2,300 people came through the doors, and the queue stretched as far as the fish market. The café, at least, is a triumph.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Give two facts from the extract.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Give two opinions from the extract.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why the words \"As everyone knows\" should make a careful reader suspicious.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The museum reopened on 3 May. The collection has 400 model boats.\n(b) The new entrance is the ugliest in the city. The café is a triumph.\n(c) The phrase presents the writer's own opinion as if it were an accepted fact. No evidence is given, and the wording makes readers feel foolish for questioning it.",
+  "mark_scheme": "(a) Any two facts that could be checked, such as the reopening date, eleven months of repairs, the ticket price matching a cinema seat, 400 boats, 2,300 visitors or the length of the queue (2). (b) Any two of: the entrance is the ugliest (1); the price is far too much (1); children find the boats dull (1); the café is a triumph (1); maximum 2. (c) it disguises an opinion as an agreed fact (1); it gives no evidence, or discourages the reader from questioning it (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-1.1.3",
+  "difficulty": "Standard",
+  "prompt": "Read this extract from a head teacher's newsletter.\n\nSince our chess club opened in January, all twelve of its members have gone up in mathematics. The message could not be clearer: chess makes pupils better at maths. One member told me that she now \"sees patterns everywhere\". From September, therefore, every pupil in the school will play chess for an hour a week, and I confidently expect our examination results to follow. Parents who doubt this are welcome to come and be beaten by a ten-year-old.\n\nEvaluate how convincing the head teacher's argument is. Refer to one strength and to weaknesses in the evidence, and reach a judgement.",
+  "marks": 5,
+  "model_answer": "The argument has some support, because every one of the twelve members improved, not just a few. However, twelve is a very small number on which to base a decision for a whole school. The members also chose to join, so they may already have been keen on puzzles and numbers. We are not told whether pupils outside the club improved too; if they did, chess may have nothing to do with it. Overall the claim is interesting but not proved, and the confident tone hides how thin the evidence is.",
+  "mark_scheme": "Strength: all the members improved (1). Weaknesses, any three of: very small group (1); members chose to join, so may already have been keen or able (1); no comparison with pupils who did not play (1); one pupil's remark is not proof (1); other causes, such as teaching, are not considered (1). Clear overall judgement that follows from the points made (1). Maximum 5."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-1.1.3",
+  "difficulty": "Standard",
+  "prompt": "Read this extract from a story.\n\nOld Pasko has rowed people across our river for thirty years: the priest, the postman, brides holding their skirts out of the wet. He takes coins, eggs or news. In March the new road bridge opens two hundred metres upstream. The doctor will reach us in ten minutes instead of an hour. The school bus will come. The mayor says the river \"will finally stop being a problem\". Pasko has painted his boat blue. \"For whom?\" I asked. He shrugged. \"It needed paint.\"\n\nWhat might the village gain, and what might it lose, when the bridge opens? Use three details from the text and develop each one with an idea of your own.",
+  "marks": 6,
+  "model_answer": "The village will be safer, because the doctor will arrive in ten minutes instead of an hour. In an emergency those fifty minutes could decide whether somebody lives.\n\nThe school bus will be able to reach them, so children may stay in education for longer and go on to jobs that their parents could not have considered.\n\nOn the other hand, the village will lose what happened in the boat. Pasko accepts \"news\" as payment, which suggests that the crossing is where people meet and talk. In cars they will pass one another without a word, and Pasko himself may lose his purpose as well as his living.",
+  "mark_scheme": "Three details, each developed. 1 mark for a relevant detail and 1 for a sensible idea that goes beyond the text: the doctor arrives sooner (1), developed, for example lives saved or older people feeling secure (1); the school bus (1), developed, for example wider opportunities (1); Pasko's payment, passengers or freshly painted boat (1), developed, for example loss of community, tradition or purpose (1). Both gain and loss must be covered for full marks. Maximum 6."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-1.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Two readers wrote to a newspaper about a plan to switch off the streetlights at midnight.\n\nWRITER A\nSwitching off the lights is madness. Only burglars and owls will thank the council. My neighbour already carries a torch the size of a rolling pin. Do we really want to live in the Middle Ages?\n\nWRITER B\nThe council says that lighting the streets after midnight costs 90,000 dollars a year, at a time when fewer than forty people an hour are outdoors. The lights near the hospital and the station would stay on. I would miss the glow at my window, but two neighbouring towns made the same change three years ago, and neither has reported a rise in crime.\n\nWhich writer argues more effectively? Analyse the methods used by both, and include one weakness in the stronger argument.",
+  "marks": 8,
+  "model_answer": "Writer B argues more effectively. Writer A relies on emotion and humour. Calling the plan \"madness\" insults it without explaining what is wrong, and the rhetorical question about the Middle Ages exaggerates, since lights would go off only at midnight. The joke about burglars does hint at a real worry, safety, but A offers no evidence that crime would increase.\n\nWriter B uses evidence. The cost and the number of people outdoors show how much is spent on how few. B also answers a likely objection by explaining that lights near the hospital and station would stay on, and admits to missing the glow, which makes B sound fair.\n\nHowever, B's argument is not perfect. That two towns have not \"reported\" a rise in crime does not prove that there has been none, and those towns may be different from this one. Even so, B gives readers reasons to weigh up, while A gives them only a mood.",
+  "mark_scheme": "Writer A: identifies emotive or exaggerated language, such as \"madness\" or the Middle Ages (1); explains its effect or why it does not prove anything (1); notes the lack of evidence, or the real concern beneath the joke (1). Writer B: identifies use of figures (1); explains how they support the case (1); identifies the answer to an objection or the admission that makes B seem balanced (1). Weakness in B, for example \"neither has reported\" is not proof, or the towns may differ (1). Clear, reasoned judgement about which is more effective (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EN-0500-1.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Read this newspaper column.\n\nEvery guidebook tells you to find the \"real\" island, away from the tourists. So we drove inland, forty of us in eleven hire cars, all following the same page, and found a village where a man was mending a wall. We photographed him. He was extremely real. It did occur to me, as I queued to stand where everyone else had stood, that he might have preferred a morning without us. His daughter sold us lemonade at three times the price they charge on the coast, and I thought: good.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "What contradiction does the writer expose in the tourists' search for the \"real\" island?",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "What does the comment \"and I thought: good\" reveal about the writer's opinion?",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "\"Tourism like this harms the places it admires.\" Evaluate how far the passage supports this statement.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) They want to escape from tourists, but they are tourists themselves, travelling in a crowd and all following the same guidebook page.\n(b) The writer thinks the visitors deserve to be overcharged. It shows some guilt about the intrusion and sympathy for the villagers, who are at least getting something back.\n(c) The passage supports the statement to some extent. The man is treated as a sight rather than a person, since he is photographed while working and nobody is said to have asked him. The queue of forty people also suggests that the peace they came for is being spoiled. On the other hand, the daughter earns money from the visitors, so the village gains something. We are also told only that he \"might have preferred\" to be left alone, which is the writer's guess. The passage therefore suggests disturbance more strongly than lasting harm.",
+  "mark_scheme": "(a) they want to avoid tourists (1); yet they are a crowd of tourists all following the same advice (1). (b) the writer approves of the high price, or feels the tourists deserve it (1); because of guilt, or sympathy with the villagers (1). (c) evidence of harm: the man is photographed like an exhibit, or his morning is disturbed (1); the crowd or queue spoils the peace (1); evidence against: the family profits, or his feelings are only the writer's guess (1); a judgement about how far the statement is supported (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-1.1.4",
+  "difficulty": "Intro",
+  "prompt": "Read this extract from a story.\n\nThe old lift swallowed us, grumbled, and began to climb. Mr Adeyemi pressed the button for the sixth floor twice, to be polite. Between the third floor and the fourth it stopped to think. Nobody spoke. The light above the door blinked at us. Somewhere over our heads a cable gave a long, thoughtful groan, and then the lift, having made up its mind, dropped the width of a hand.\n\nExplain how the writer makes the lift seem alive and unsettling. Choose two examples of the writer's language.",
+  "marks": 4,
+  "model_answer": "The writer says that the lift \"swallowed us\", which makes it sound like a creature that has eaten the passengers. This makes them seem helpless, because they are trapped inside it.\n\nThe lift also \"stopped to think\" and later is described as \"having made up its mind\". Giving it thoughts makes it seem to be deciding what to do with the passengers, and this is unsettling because they cannot know or control what it will choose.",
+  "mark_scheme": "Any two examples, 2 marks each: 1 for a relevant quotation and 1 for explaining its effect. \"swallowed\" (1), like a creature eating them, so they are trapped or helpless (1); \"grumbled\" or \"groan\" (1), sounds bad-tempered or in pain, so they fear it will fail (1); \"stopped to think\" or \"made up its mind\" (1), it has a will of its own and they are at its mercy (1); \"blinked at us\" (1), as if watching them (1). Maximum 4."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-1.1.4",
+  "difficulty": "Standard",
+  "prompt": "Read this charity appeal.\n\nBefore you finish this sentence, you could have turned on a tap. Nadia cannot. She is nine. Each morning, while your alarm is still thinking about ringing, she walks five kilometres for water the colour of tea, and then she walks back, slower. She would like to be a pilot. She is usually late for school. We do not need you to be a hero. We need the price of two coffees a month. Nadia has already done her part: she has been up since four.\n\nExplain three ways in which the writer tries to influence the reader to give money.",
+  "marks": 6,
+  "model_answer": "The writer speaks directly to \"you\" and contrasts the reader's life with Nadia's. While \"your alarm is still thinking about ringing\", she is already walking, which makes readers feel how comfortable they are and perhaps guilty.\n\nThe writer also focuses on one named child instead of thousands. Learning that Nadia is nine and wants to be a pilot makes her a real person whose future is being wasted, so readers care what happens to her.\n\nFinally, the request is made to sound small. \"The price of two coffees a month\" compares the gift with something readers buy without thinking, so it is hard to find an excuse not to help.",
+  "mark_scheme": "Any three methods, 2 marks each: 1 for the method with a reference to the text and 1 for its effect on the reader. Direct address or contrast between \"you\" and Nadia (1), makes readers aware of their comfort or guilty (1); one named child with an age and an ambition (1), creates sympathy or makes the problem personal (1); short, blunt sentences such as \"Nadia cannot\" (1), shock or stress the unfairness (1); the small cost, \"two coffees\" (1), makes giving seem easy (1); the final sentence about being up since four (1), implies that the reader should now do their part (1). Maximum 6."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-1.1.4",
+  "difficulty": "Standard",
+  "prompt": "Read this extract from a memoir.\n\nThe market swept me along, past the pyramids of oranges and the man who sold only keys, past drums and frying onions and a goat in somebody's arms, past a hundred elbows and a hundred bags, and all the while I was telling my mother about the kite I wanted, the red one, the one with the tail, and I reached up to pull her sleeve so that she would look.\n\nIt was the wrong sleeve.\n\nExplain how the writer uses sentence structure to create an effect in this extract.",
+  "marks": 5,
+  "model_answer": "The first sentence is extremely long. Its list of sights, joined by the repeated word \"past\", hurries the reader through the market without a pause, so we feel swept along in the crowd as the child is. The sentence also mixes the crowd with the child's excited chatter about the kite, so we are distracted, just as the child is, and do not notice that anything is wrong.\n\nThen a sentence of only five words stands alone as a paragraph. The sudden stop is like the child's own shock. The writer does not say \"I was lost\"; the reader has to work it out in the silence that follows, which makes the moment more frightening.",
+  "mark_scheme": "Identifies the very long first sentence, or its list or repeated \"past\" (1); explains that it copies the rush, noise or crowding of the market (1); explains that it carries the reader along with the child's chatter, so the danger goes unnoticed (1); identifies the short sentence set alone in its own paragraph (1); explains its effect, for example sudden shock, or leaving the reader to realise that the child is lost (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-1.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Read this description of a city in a heatwave.\n\nBy noon the city had been put under a grill. Tar softened and took the print of every shoe. Dogs lay in doorways like dropped rugs. The river, shrunk to a brown thread, had stopped pretending to go anywhere, and the air over the car roofs trembled as if it, too, were running a fever.\n\nThen, at four, a single drop struck the dust and left a crater. Another. The sky held its breath, and let go of everything at once. Rain drummed on tin, gargled in gutters, flung itself down steps three at a time. Children poured out of doorways after it, shrieking, mouths open. The whole street, an hour ago a photograph, was suddenly a dance.\n\nExplain how the writer uses language to convey the heat in the first paragraph and the change in the second. Choose two examples from each paragraph.",
+  "marks": 8,
+  "model_answer": "In the first paragraph the city has \"been put under a grill\". This metaphor turns the people into food being cooked: the heat comes from above, it is fierce, and there is no way out from under it. Dogs lie \"like dropped rugs\", a simile that makes them seem lifeless and flat, as though the heat has taken the bones out of them and nobody has the energy to pick them up.\n\nIn the second paragraph the writer uses lively verbs. The rain \"flung itself down steps three at a time\", which makes it sound like an excited child let out of school and contrasts with the exhausted stillness before. The final sentence compares the street with \"a photograph\" and then \"a dance\". A photograph is frozen and silent, while a dance is full of movement, sound and shared joy, so the two metaphors sum up how completely the rain has brought the city back to life.",
+  "mark_scheme": "Four examples, two from each paragraph, 2 marks each: 1 for a well-chosen word or image with its meaning, and 1 for explaining its effect in this context. Paragraph 1, such as: \"under a grill\", being cooked, inescapable (2); \"dropped rugs\", limp, lifeless (2); river \"shrunk to a brown thread\" or \"stopped pretending\", drained and giving up (2); air \"running a fever\", the whole city ill (2). Paragraph 2, such as: \"crater\", force of the first drop (2); \"held its breath\", tension before release (2); \"drummed\", \"gargled\" or \"flung itself\", noise, energy, playfulness (2); children \"poured\", as if they were rain themselves (2); photograph and dance, stillness turned to life (2). Maximum 4 for each paragraph. Naming a device without explaining its effect earns no more than 1 mark."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-1.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Read this extract from a comic travel book.\n\nI do not get lost. I would like that written down. On the Tuesday in question I was exploring an alternative route, which happened to be in a different valley, and which happened to contain a bull. I was not running. I was testing my boots. The farmer who pulled me out of the hedge said he had seen \"a lot of your sort\", by which I understood him to mean experienced walkers. He kindly drove me the four miles to where I had meant to be, and I spent the journey giving him advice about his gates.\n\nExplain how the writer creates humour and influences the reader's opinion of the narrator.",
+  "marks": 6,
+  "model_answer": "The humour comes from the gap between what the narrator claims and what obviously happened. \"I do not get lost\" is followed at once by proof that he was lost, because his \"alternative route\" was \"in a different valley\". The reader enjoys seeing through him.\n\nHe also hides embarrassing events behind dignified phrases. \"I was testing my boots\" is plainly an excuse for running away from the bull, and the calm, serious tone makes the picture of him in the hedge even funnier.\n\nFinally, he misunderstands other people. The farmer's \"a lot of your sort\" is an insult, but he takes it as praise, and he repays the farmer's kindness by lecturing him about gates. We conclude that he is vain and has learned nothing, though his cheerfulness makes him more ridiculous than unpleasant.",
+  "mark_scheme": "Any three methods, 2 marks each: 1 for the method with a reference to the text and 1 for explaining the humour or the opinion of the narrator it creates. Claims contradicted by events (1), the reader sees that he is lost and will not admit it (1); grand or euphemistic phrases such as \"alternative route\" or \"testing my boots\" (1), comic excuses that reveal pride (1); short, solemn statements such as \"I would like that written down\" (1), self-importance in a silly situation (1); misreading the farmer's remark (1), shows vanity, or that he is unaware of how others see him (1); advice about the gates (1), he has learned nothing (1). Maximum 6."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-1.1.5",
+  "difficulty": "Intro",
+  "prompt": "Read this notice from a community centre.\n\nCLIMBING: Saturdays at ten in the morning. Shoes provided. First floor, stairs only.\nPOTTERY: Tuesdays at six in the evening. Ground floor. Clay and aprons provided.\nCHOIR: Wednesdays at seven in the evening. Main hall, with ramp. Bring your own songbook, on sale at the desk.\nSEWING: Mondays at two in the afternoon. Ground floor. Machines and cloth provided.\nAll sessions are free for anyone under sixteen.\n\nGrace is fourteen and uses a wheelchair. She is at school until four o'clock from Monday to Friday, and she does not want to spend any money. Which session should she choose? Select three details from the notice that make it suitable for her.",
+  "marks": 4,
+  "model_answer": "Grace should choose pottery. It takes place at six in the evening, after school has finished. It is on the ground floor, so she can reach it in her wheelchair. The clay and aprons are provided and the session is free for under-sixteens, so she will not have to pay anything.",
+  "mark_scheme": "Pottery (1). Three details, 1 mark each: it is at six in the evening, after school (1); it is on the ground floor (1); materials are provided, or it is free for under-sixteens (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EN-0500-1.1.5",
+  "difficulty": "Standard",
+  "prompt": "Read this extract from a story.\n\nDr Sen reached the radio studio forty minutes early and said she was perfectly relaxed. She said it to the receptionist, the sound engineer and a potted plant. She had brought three copies of her notes. The presenter, a tall man with a yellow tie, offered her a glass of water; she drank it, thanked him, and drank his. When the red light came on she nodded warmly at the wrong microphone. Then somebody asked her about beetles, and her hands, which had been folding and unfolding a bus ticket, lay down and were still.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Select three details which suggest that Dr Sen is nervous.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "A student uses the words \"perfectly relaxed\" as evidence that Dr Sen is calm. Explain why this is a poor choice of evidence.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Select the detail which shows that her nerves disappear.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) She has brought three copies of her notes. She drinks the presenter's water as well as her own. She keeps folding and unfolding a bus ticket.\n(b) These are only her own words, and she repeats them to everyone, even a plant, which suggests that she is trying to convince herself. Everything she does shows the opposite.\n(c) Her hands \"lay down and were still\".",
+  "mark_scheme": "(a) Any three of: arriving forty minutes early (1); telling everyone, even a plant, that she is relaxed (1); three copies of her notes (1); drinking the presenter's water (1); nodding at the wrong microphone (1); folding and unfolding the ticket (1). Maximum 3. (b) it is what she claims, not what is true, or she says it too often to be believed (1); her actions contradict it (1). (c) her hands \"lay down and were still\" (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EN-0500-1.1.5",
+  "difficulty": "Standard",
+  "prompt": "Read this information about a mountain hut.\n\nCorrie Hut was built in 1911 by two sisters who were tired of being told that the ridge could not be climbed in skirts. It sleeps sixteen, on wooden platforms without mattresses. There is a stove but no fuel. The stream behind the hut freezes from December. For years the visitors' book was guarded by a goat called Professor, who ate the pages for 1938. The door is never locked, and the nearest telephone is five hours' walk away.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Select three pieces of information that a hiker planning a night there in January would need. For each one, say what the hiker should do about it.",
+    "marks": 6
+   },
+   {
+    "label": "b",
+    "prompt": "A journalist is writing an article called \"The hut with a sense of humour\". Select two different details that would suit it.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) There are no mattresses, so the hiker should bring a sleeping mat. There is no fuel for the stove, so the hiker must carry some. The stream will be frozen, so the hiker should carry water or be ready to melt snow.\n(b) The hut was built by two sisters who wanted to prove people wrong about climbing in skirts, and a goat called Professor ate part of the visitors' book.",
+  "mark_scheme": "(a) Any three pieces of information (1 each) with a sensible action (1 each): no mattresses (1), bring a mat (1); no fuel (1), carry fuel (1); frozen stream (1), carry water or melt snow (1); telephone five hours away (1), tell someone the plan or carry first aid (1); only sixteen places (1), have a tent or go early (1). Maximum 6. (b) the sisters and the skirts (1); the goat guarding the book or eating the pages (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EN-0500-1.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Read this extract from a town council's report.\n\nThe old railway line has carried nothing but brambles since 1974. A survey last year counted thirty-one kinds of bird along it. A cycle path would give 600 pupils a route to school away from the main road, where two were hurt last winter. The path would cost 1.2 million dollars, roughly what the town spends on its parks in three years, although a national fund might pay half. Most shopkeepers near the old station are in favour. Farmers whose fields touch the line worry about dropped litter and loose dogs.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Select two pieces of information that a speaker in favour of the cycle path should use.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Select two pieces of information that a speaker against the path should use.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain how the sentence about the cost could be used by both speakers.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Six hundred pupils would have a route to school away from the main road, and most shopkeepers near the station support the plan.\n(b) Thirty-one kinds of bird live along the line and could be disturbed, and farmers are worried about litter and loose dogs.\n(c) An opponent could stress that the path costs as much as three years of spending on parks. A supporter could stress that a national fund might pay half, so the town might get it far more cheaply.",
+  "mark_scheme": "(a) Any two of: a safer route for 600 pupils (1); two pupils hurt on the main road (1); shopkeepers in favour (1); the line is unused at present (1); maximum 2. (b) any two of: thirty-one kinds of bird (1); farmers' worries about litter (1); farmers' worries about dogs (1); maximum 2. (c) against: the high total, or the comparison with three years of park spending (1); in favour: half might be paid by a national fund (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-1.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Read this profile of a volunteer.\n\nInes Duarte, 67, likes crosswords and cannot stand coriander. She learned to swim at fifty, after a flood took the lower half of her street and a neighbour had to carry her out of her own kitchen. \"I decided that would not happen twice,\" she says. Within two years she had qualified as an instructor. Since then she has taught 740 people, most of them over sixty, in the early hour when the town pool used to stand empty. She charges nothing. She has been late once, because of a flat tyre. Three of her pupils have since pulled someone from the river.\n\nThe town gives an annual award \"for service to others\". Select suitable information and write a nomination for Ines of 60 to 80 words.",
+  "marks": 8,
+  "model_answer": "I nominate Ines Duarte, who has made our town safer. After being rescued from a flood, she learned to swim at the age of fifty and qualified as an instructor within two years. She has since taught 740 people, mostly over sixty, giving up early mornings and never asking for payment. Her service reaches beyond the pool: three pupils have rescued others from the river. Few people have turned a frightening experience into so much good.",
+  "mark_scheme": "Selection, any four of: the flood as her reason for starting (1); learned at fifty and qualified within two years (1); taught 740 people, or mostly older people (1); early mornings (1); charges nothing (1); pupils have rescued others (1). Maximum 4. Leaves out irrelevant details such as crosswords, coriander and the flat tyre (1). Writing: links the information to the idea of service (1); formal, persuasive tone that suits a nomination (1); accurate and within 60 to 80 words, allowing a few either way (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EN-0500-1.1.6",
+  "difficulty": "Intro",
+  "prompt": "Read this description of a kitchen on the morning of a wedding.\n\nAt five o'clock the kitchen woke up and began shouting orders. Pans clanged. Steam rolled along the ceiling like slow weather. My aunt was the general of this army: she pointed her spoon at the onions, and the onions were dealt with. Cousins marched in with trays and marched out again. By nine there were forty loaves on the table, eleven cakes, and one small boy asleep underneath it with icing on his nose.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Find one example of each of these in the text: a simile, personification, onomatopoeia.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "\"My aunt was the general of this army.\" Name the device used here and explain two things it suggests about the aunt or the kitchen.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) Simile: steam \"like slow weather\". Personification: \"the kitchen woke up and began shouting orders\". Onomatopoeia: \"clanged\".\n(b) It is a metaphor. It suggests that the aunt is firmly in command and that everyone obeys her at once. It also suggests that the kitchen is highly organised, with the cousins working together like soldiers on a campaign.",
+  "mark_scheme": "(a) simile: \"like slow weather\" (1); personification: the kitchen \"woke up\" or was \"shouting orders\" (1); onomatopoeia: \"clanged\" (1). (b) metaphor (1); any two suggestions, such as she is in charge or is obeyed (1), the work is organised or disciplined (1), the task is as serious or large as a battle (1); maximum 2 for suggestions."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-1.1.6",
+  "difficulty": "Standard",
+  "prompt": "Read these two extracts. Each describes the moon.\n\nEXTRACT A\nI had missed the last bus, and the road home went on for ever. The shops were shut, the houses were shut, even the dogs seemed shut. Over the petrol station hung the moon, a small dull coin that nobody had bothered to pick up.\n\nEXTRACT B\nAll night the fever came and went, and each time I opened my eyes the moon had moved a little further along the window, leaning over the roofs like a nurse checking a ward.\n\nCompare how the two images of the moon reflect the feelings of the narrators.",
+  "marks": 6,
+  "model_answer": "In Extract A the moon is a metaphor, \"a small dull coin that nobody had bothered to pick up\". It seems worthless and forgotten, which matches the way the narrator feels: left behind by the bus and ignored in a town where everything is shut. The moon gives no comfort.\n\nIn Extract B the moon is personified in a simile, \"like a nurse checking a ward\". A nurse is gentle and watchful, so the sick narrator seems to feel cared for during a long, frightening night.\n\nThe two images therefore work in opposite ways. In A the moon shares the narrator's loneliness, while in B it relieves it, although both narrators are alone and awake at night.",
+  "mark_scheme": "Extract A: identifies the coin image or metaphor (1); explains that it suggests something worthless, dull or neglected (1); links this to feeling lonely or abandoned (1). Extract B: explains that the nurse image suggests care or watchfulness (1); links this to an ill narrator being comforted (1). A direct comparison of the two, for example the moon as a fellow outcast against the moon as a comforter (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-1.1.6",
+  "difficulty": "Standard",
+  "prompt": "Read this extract from an autobiography.\n\nMy grandmother's memory is a big house, and someone is going round it turning off the lights. The attic went first: last week's visitors, this morning's breakfast. Now whole landings are dark. She stands in doorways, feeling for the switch. But downstairs, at the back, one room is still blazing. It is 1958 in there. There is a dance band, and a boy with terrible shoes, and she can tell you the name of every tune. So that is where we visit her. We wipe our feet, and we go in.\n\nExplain how the writer develops the metaphor of the house to describe the grandmother's memory loss and the family's response to it.",
+  "marks": 6,
+  "model_answer": "The writer compares the grandmother's memory to a house in which the lights are being turned off. This suggests that she is losing her memories one after another, and \"someone\" makes it seem that this is being done to her and that she cannot stop it.\n\nThe metaphor is then developed. The dark attic stands for recent memories, such as breakfast, which have gone first. When she is \"feeling for the switch\" we picture her trying to remember, confused in a place she should know well.\n\nThe room that is \"still blazing\" is her youth in 1958, still bright, warm and full of music. The family \"wipe our feet, and we go in\", as polite guests would. This shows that they no longer correct her but respectfully join her in the memories she has left, which makes the ending tender instead of only sad.",
+  "mark_scheme": "Lights going off: memories disappearing one by one (1); \"someone\" suggests that it is beyond her control (1). Attic or dark landings: recent memories are lost first, or the loss is spreading (1). \"Feeling for the switch\": her confusion or effort to remember (1). The \"blazing\" room: the past remains vivid, warm or happy (1). \"Wipe our feet, and we go in\": the family respectfully share the memories she still has (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-1.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Read this poem.\n\nThe tide goes out on tiptoe,\nslips its silver from the stones,\nhushes past the sleeping harbour\nand the upturned boats like bones.\n\nThe tide comes in with baggage,\nbangs its boxes on the quay,\ndrags its chains across the shingle,\nshouts its name: I am the sea.\n\nExplain how the poet uses sound and imagery to present two different moods of the tide.",
+  "marks": 8,
+  "model_answer": "In the first verse the tide is quiet and secretive. It is personified as someone who leaves \"on tiptoe\", as if trying not to wake a household, and \"slips its silver from the stones\" even makes it sound like a careful thief. The soft \"s\" sounds in \"slips\", \"silver\" and \"stones\", together with \"hushes\", imitate the whisper of water drawing back. The simile \"boats like bones\" adds a colder note, because the beach left behind looks bare and lifeless.\n\nIn the second verse the tide becomes a noisy traveller arriving \"with baggage\". The hard \"b\" sounds of \"baggage\", \"bangs\" and \"boxes\" are like heavy blows against the quay, and \"drags its chains\" suggests both the scrape of water on shingle and something strong that has broken loose. It finally \"shouts its name\", so the creature that crept away returns proud and sure of its power.\n\nBy starting both verses with \"The tide\", the poet reminds us that the gentle thief and the loud traveller are the same sea.",
+  "mark_scheme": "First verse: identifies a sound device, such as sibilance or \"hushes\" (1), and explains the quiet or whispering effect (1); identifies an image, such as \"tiptoe\", \"slips its silver\" or \"like bones\" (1), and explains the secretive, gentle or eerie mood (1). Second verse: identifies a sound device, such as the repeated \"b\" or \"bangs\" (1), and explains the heavy, noisy effect (1); identifies an image, such as the traveller with baggage, the chains or the shout (1), and explains the powerful or proud mood (1). Maximum 8."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EN-0500-1.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Read this piece of humorous writing.\n\nMy brother has been learning the trumpet for a thousand years, or since September, depending on whom you ask. He practises in the bathroom, for the echo. The first note limps out, looks round and dies. The second sounds like a goose receiving bad news. In the deafening silence that follows we all hold our breath, even the cat, who used to live here full time. Then he starts again, and next door, very gently, somebody closes a window.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Name the device in \"for a thousand years\" and explain what it suggests about the family's experience.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Name the device in \"deafening silence\" and explain its effect here.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Choose one image that describes the notes. Explain how it creates both comedy and sympathy.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) It is hyperbole. It suggests that the practising feels endless to those who have to listen.\n(b) It is an oxymoron. The silence is so noticeable after the noise that it seems loud itself, and the family wait tensely for the next note.\n(c) \"The first note limps out, looks round and dies\" personifies the note as a wounded creature. This is comic because a trumpet should sound bold and triumphant, and the note collapses instead. It also creates sympathy, because something that limps is weak but still trying, just as the brother is.",
+  "mark_scheme": "(a) hyperbole or exaggeration (1); the practice feels endless or hard to bear (1). (b) oxymoron (1); the silence is so striking after the noise that it feels loud, or is full of tension (1). (c) a relevant image, \"limps out, looks round and dies\" or \"a goose receiving bad news\" (1); explains the comedy, for example the contrast with how a trumpet should sound (1); explains the sympathy, for example the note or player seems weak, sad or brave (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-2.1.1",
+  "difficulty": "Intro",
+  "prompt": "A student has written: \"I was jealous of my cousin's new bicycle.\"\n\nRewrite this in three or four sentences so that the reader can tell how the narrator feels without being told. Do not use the word \"jealous\" or \"envious\".",
+  "marks": 4,
+  "model_answer": "I said it was a nice colour. Then I pointed out that the bell was on the wrong side, and that the tyres would probably not last. My cousin rode another circle round the yard, laughing, while I leaned on my own bicycle and pushed the rust off the handlebars with my thumb.",
+  "mark_scheme": "The feeling is clear although it is never named (1); shown through an action, speech or thought that a jealous person might really have (1); at least one precise detail, such as the rust or the bell (1); controlled, accurate sentences (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-2.1.1",
+  "difficulty": "Standard",
+  "prompt": "Describe a place just after everyone has left it, for example a stadium, a classroom or a wedding tent. Write 80 to 100 words. Create one clear mood and do not tell a story.",
+  "marks": 8,
+  "model_answer": "The tent breathes in and out now that nobody is holding it up with laughter. Chairs stand at angles, still turned towards one another, as if the conversations were going on without the people. On the top table a candle has drowned in its own wax. Confetti has gathered in the corners like shy guests. There is one silver shoe beneath a bench, and one glass with a perfect red kiss on its rim. Somewhere a string of lights ticks as it cools. The grass, flattened by dancing, is slowly beginning to stand up again.",
+  "mark_scheme": "Content: the place is clearly just abandoned, with traces of the people who were there (1); specific, well-observed details (1); more than one sense used (1); one consistent mood, without sliding into a story (1). Style: precise or original vocabulary (1); at least one effective image (1); varied sentence lengths or openings (1); accurate spelling and punctuation (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-2.1.1",
+  "difficulty": "Standard",
+  "prompt": "A character has broken something valuable and is standing outside a closed door, about to own up. Write their thoughts in the moments before they knock. Write 80 to 100 words in the first person.",
+  "marks": 8,
+  "model_answer": "Knock now. No, count to ten first. The pieces are in my pocket, and every time I breathe they click together like teeth. She will be reading. She will look up over her glasses and smile, and that is the part I can't bear, the smile, because it will still be there when I open my hand. I could say the cat did it. We haven't got a cat. Seven, eight. She carried that bird across two borders wrapped in a sock, and it survived everything except me. Nine. My knuckles are already touching the wood.",
+  "mark_scheme": "Content: a believable reason for guilt or fear (1); conflicting thoughts, such as excuses against honesty (1); feelings suggested through detail as well as stated (1); stays in the moment before the knock (1). Style: a convincing first-person voice (1); sentence structure that reflects the state of mind, such as fragments or short sentences (1); effective word choice or image (1); accurate spelling and punctuation (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-2.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Write the opening of a story that begins with this sentence: \"The parcel was addressed to somebody who had left the house forty years ago.\"\n\nWrite 120 to 150 words, including the given sentence. Your opening should create curiosity about both the parcel and the person who finds it.",
+  "marks": 10,
+  "model_answer": "The parcel was addressed to somebody who had left the house forty years ago. Tomas knew this because the somebody was his grandfather, and because nobody in the family was allowed to say the name.\n\nHe read it aloud now, quietly, to see what would happen. Nothing did. The refrigerator hummed. Rain ran down the back of the postman, who was already at the gate.\n\nIt was a small parcel, heavy at one end, tied with the sort of string people used to save. The stamps came from a country that had since changed its name. When he tilted it, something inside slid, stopped, and slid back, like a drawer opening in another room.\n\n\"Who was that?\" his mother called from upstairs.\n\nTomas looked at the parcel. Then he looked at the cupboard under the stairs.\n\n\"Nobody,\" he said.",
+  "mark_scheme": "Content: starts from the given sentence and builds on it logically (1); gives the parcel intriguing physical detail (1); hints at a character, relationship or secret (1); withholds information so that questions are raised (1); ends at a point that makes the reader want more (1). Style: details and dialogue used with control (1); effective vocabulary or imagery (1); varied sentences and paragraphs used for pace (1); consistent tense and viewpoint (1); accurate spelling and punctuation, including speech (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-2.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Describe the same view from a window twice: first as it seems to someone on the morning they must leave home, and then as it seems to the same person on the day they return. Write about 150 words in total. Change the mood, not the view.",
+  "marks": 10,
+  "model_answer": "On the last morning the yard looked like something already being forgotten. The water tank squatted on its legs. The washing hung without moving, all the arms pointing down. Beyond the wall the road ran off between the thorn trees, straight and pale, in a hurry to be somewhere else, and a single hen crossed it as if that were easy. I counted things so that I could keep them: one tank, nine shirts, one hen.\n\nTwo years later the tank was still there on its thin legs, like an uncle who has waited all day at a bus stop and will not admit it. The washing was dancing. Somebody had hung out the shirts by their tails, and every arm was waving. The road came in between the thorn trees and stopped at our gate, because there was nowhere better to go. I began to count, and then I didn't need to.",
+  "mark_scheme": "Content: the same features appear in both parts (1); the first part conveys the feelings of leaving (1); the second conveys the feelings of returning (1); feelings are carried by the way the details are described and not only stated (1); the two parts are clearly connected, for example by an echo or a reversal (1). Style: imagery that suits each mood (1); precise vocabulary (1); varied and controlled sentences (1); clear division into two parts with a fitting ending (1); accurate spelling and punctuation (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EN-0500-2.1.2",
+  "difficulty": "Intro",
+  "prompt": "These five sentences belong in one paragraph, but they are in the wrong order.\n\n1. As a result, the water had turned green within a week.\n2. Last summer our caretaker decided to clean the school pond.\n3. Next, he threw out the old plants, scrubbed the stones and filled the pond from the tap.\n4. First, he moved the fish into buckets.\n5. What he did not know was that tap water can contain nutrients that feed algae, and that the plants had been keeping the algae under control.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write the numbers of the sentences in the best order.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Explain how two words or phrases in the sentences helped you to decide.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) 2, 4, 3, 5, 1\n(b) \"First\" and \"Next\" show the order of the caretaker's actions, so sentence 4 comes before sentence 3. \"As a result\" shows that sentence 1 is the consequence of what is explained in sentence 5.",
+  "mark_scheme": "(a) 2, 4, 3, 5, 1 fully correct (3); one sentence out of place (2); sentence 2 placed first but two or more others out of place (1). (b) Any two, with an explanation: \"First\" or \"Next\" gives the order of steps (1); \"As a result\" introduces a consequence, so it follows the cause (1); \"Last summer\" sets the scene, so it opens the paragraph (1); \"What he did not know\" follows the actions it comments on (1). Maximum 2."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EN-0500-2.1.2",
+  "difficulty": "Standard",
+  "prompt": "You are planning an article for the school magazine arguing that the school should open a breakfast club. These are your notes.\n\n- A baker near the school has offered yesterday's bread free.\n- Teachers say some pupils cannot concentrate before eleven o'clock.\n- Two parents have volunteered to serve.\n- In a class survey, 9 out of 30 pupils had eaten nothing that morning.\n- Some people will say that breakfast is the family's job.\n- Many parents start work before six, so nobody is at home to cook.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Sort the six notes into three paragraphs of two notes each. Give each paragraph a short heading.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why you would put the three paragraphs in the order you have chosen.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Write the topic sentence that would open your first paragraph.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The problem: 9 out of 30 had eaten nothing; some pupils cannot concentrate before eleven.\nAn objection answered: some say breakfast is the family's job; many parents leave for work before six.\nHow it could work: free bread from the baker; two parents have volunteered.\n(b) Readers must first be convinced that there is a problem. Next I answer the most likely objection, so that they are ready to listen to the solution. Ending with the practical plan leaves them feeling that it can be done.\n(c) On the morning of our survey, nearly a third of the class was trying to learn on an empty stomach.",
+  "mark_scheme": "(a) 1 mark for each sensible pair with a suitable heading: need (survey and concentration) (1); objection and answer (family's job and early work) (1); practical plan (bread and volunteers) (1). Accept another grouping if the headings justify it. (b) a reason linked to the first paragraph, such as establishing the problem (1); a reason linked to what follows, such as answering doubts before the solution or ending with action (1). (c) one clear sentence that introduces the main idea of the paragraph (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-2.1.2",
+  "difficulty": "Standard",
+  "prompt": "Write one persuasive paragraph of 90 to 120 words arguing that a town library should open on Sundays. Use at least two of the facts below, include one objection and answer it.\n\nFacts:\n- The library is open from Monday to Friday, nine to five.\n- 1,150 people signed a request for Sunday opening.\n- Opening for four hours each Sunday would cost 9,000 dollars a year.\n- Half of the town's teenagers share a bedroom.",
+  "marks": 8,
+  "model_answer": "Our library is open only when most of us cannot use it. From Monday to Friday, nine to five, the people who need it are at school or at work. On Sundays the doors are locked. This matters most to the half of our teenagers who share a bedroom and have nowhere quiet to study. Some councillors object that four extra hours a week would cost 9,000 dollars a year. That is a fair concern, but the building and its books have already been paid for, and they stand idle every weekend. More than a thousand residents have signed a request for this change. They are not asking for a new library, only for the key to the old one.",
+  "mark_scheme": "Content: a clear opinion stated early (1); two facts used accurately (2); facts developed or explained, not just listed (1); an objection included and answered (1). Organisation and style: ideas in a logical order with linking words (1); persuasive tone or technique suitable for adults (1); accurate spelling, punctuation and grammar (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-2.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Your school may replace the end-of-year trip with a day of community work. Read these two views.\n\nTEACHER: \"The trip costs each family sixty dollars, and every year several pupils stay at home because of it. A day spent repairing the clinic garden would cost nothing, and everyone could come.\"\n\nPUPIL: \"We work all year. The trip is the one day when we are not being improved. Friendships are made on that coach that last longer than any flower bed.\"\n\nWrite a letter to the head teacher giving your views. Evaluate the ideas in both comments, support your opinion with ideas of your own, and organise your letter clearly. Write 180 to 220 words.",
+  "marks": 15,
+  "model_answer": "Dear Mrs Moyo,\n\nI am writing about the proposal to replace the end-of-year trip with a day of community work.\n\nThe strongest argument for the change is fairness. If a trip costs sixty dollars, it is not really a trip for the whole school, and the pupils who stay at home must feel this keenly. I also agree that the clinic garden needs attention.\n\nHowever, I am not persuaded that the two events do the same job. Community work is valuable, but it is still work. As one pupil said, the trip is a day when we are \"not being improved\", and friendships grow best when nobody is watching them. It is an exaggeration to say that they are made only on a coach, but a shared day out does bring together pupils who never normally speak.\n\nThe real problem is therefore the price, not the trip. We could choose somewhere closer, such as the lake, and pay for the bus by holding two cake sales. The clinic garden could be repaired on a Saturday in spring by volunteers, who would do it more willingly than pupils who feel they have lost their treat.\n\nI hope you will consider keeping both ideas, and giving each its own day.\n\nYours sincerely,\nTariro Banda",
+  "mark_scheme": "Ideas from the texts, up to 5: uses the teacher's point about cost or exclusion (1); uses the point about helping the community at no cost (1); uses the pupil's point about rest or friendship (1); questions or weighs at least one of the views instead of repeating it (1); develops with own ideas, such as a compromise (1). Writing, up to 10: letter form with a suitable opening and ending (1); respectful, formal tone for a head teacher (1); clear opinion held throughout (1); paragraphs each with one main idea (1); logical order leading to a conclusion (1); effective links between ideas (1); precise vocabulary (1); varied sentences (1); mostly accurate spelling and grammar (1); accurate punctuation (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-2.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "The paragraph below has good material but is badly organised.\n\n\"Repair cafés are great. A woman of eighty mended my radio. You take a broken thing and volunteers help you mend it. There are thousands of them in the world now. My radio had been silent for a year. They save money. The first one was held in Amsterdam in 2009. Also they stop things being thrown away. You learn how to do it yourself, too.\"\n\nRewrite it as one well-organised paragraph of 80 to 110 words. Keep the facts and the personal example, group related ideas, and link them.",
+  "marks": 6,
+  "model_answer": "A repair café is a place where you take something broken and volunteers help you to mend it. The first was held in Amsterdam in 2009, and there are now thousands around the world. It is easy to see why the idea has spread. Repairing things saves money and keeps them out of the rubbish; better still, you learn to do the job yourself. I have seen it for myself. My radio had been silent for a year until, at a repair café, a woman of eighty mended it for me. When the music came back, I understood why so many people give up an afternoon to be there.",
+  "mark_scheme": "Begins by explaining what a repair café is (1); background facts (Amsterdam 2009, thousands now) placed together (1); benefits grouped: money, waste, learning (1); the two radio sentences joined into one developed example in a sensible place (1); links between ideas are clear, through connectives or reference words (1); accurate, with a consistent tone and a sense of completion (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-2.1.3",
+  "difficulty": "Intro",
+  "prompt": "A writer wants readers to dislike a character who is careful with money. Which word gives the most negative impression?",
+  "options": [
+   "thrifty",
+   "economical",
+   "miserly",
+   "prudent"
+  ],
+  "answer": "C",
+  "explanation": "\"Miserly\" means unwilling to spend even when it would be right to do so, so it criticises the character. \"Thrifty\", \"economical\" and \"prudent\" all describe care with money as sensible."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-2.1.3",
+  "difficulty": "Standard",
+  "prompt": "Which word best completes this sentence in a formal report?\n\n\"After considering the cost, the committee has ______ its plan for a second swimming pool.\"",
+  "options": [
+   "ditched",
+   "abandoned",
+   "binned",
+   "dumped"
+  ],
+  "answer": "B",
+  "explanation": "\"Abandoned\" is a neutral, standard word that suits a formal report. The other three have the same basic meaning here but are informal, so they suit conversation."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-2.1.3",
+  "difficulty": "Standard",
+  "prompt": "Which verb best fits this sentence?\n\n\"The old man ______ along the icy path, testing each step before he trusted his weight to it.\"",
+  "options": [
+   "strode",
+   "sauntered",
+   "trudged",
+   "edged"
+  ],
+  "answer": "D",
+  "explanation": "\"Edged\" means moved slowly and cautiously, which matches testing each step. \"Trudged\" is also slow, but it suggests tiredness and heavy steps, not care. \"Strode\" is confident and \"sauntered\" is relaxed."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-2.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Two villages are arguing about a boundary. They agree to ask a judge who has nothing to gain, whichever side wins. Which word describes this quality of the judge most precisely?",
+  "options": [
+   "disinterested",
+   "uninterested",
+   "unconcerned",
+   "inattentive"
+  ],
+  "answer": "A",
+  "explanation": "\"Disinterested\" means having no personal advantage at stake, and therefore impartial. It is often confused with \"uninterested\", which means bored or not caring, and nobody would want that in a judge."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-2.1.3",
+  "difficulty": "Intro",
+  "prompt": "Rewrite this paragraph, replacing each use of the word \"nice\" with a more precise word or phrase. Do not use the same replacement twice.\n\n\"We had a nice time at my uncle's farm. The weather was nice, his neighbours were nice to us, and there was a nice smell coming from the bread oven.\"",
+  "marks": 4,
+  "model_answer": "We had a memorable time at my uncle's farm. The weather was mild and sunny, his neighbours were welcoming to us, and there was a mouth-watering smell coming from the bread oven.",
+  "mark_scheme": "1 mark for each precise replacement that suits what it describes: the time, such as memorable, restful, lively (1); the weather, such as mild, sunny, crisp (1); the neighbours, such as welcoming, generous (1); the smell, such as rich, mouth-watering, yeasty (1). Do not credit vague words such as \"good\" or \"lovely\"."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-2.1.3",
+  "difficulty": "Standard",
+  "prompt": "The two words in each pair are close in meaning but not the same. For each pair, explain the difference.\n\n(i) famous / notorious\n(ii) childlike / childish\n(iii) persuade / pressurise",
+  "marks": 6,
+  "model_answer": "(i) Both mean widely known, but \"notorious\" means known for something bad, such as a crime, while \"famous\" is neutral or positive.\n(ii) Both compare someone to a child, but \"childlike\" praises good qualities such as innocence or wonder, while \"childish\" criticises immature behaviour.\n(iii) Both mean trying to make someone do something, but to \"persuade\" is to win them over with reasons, while to \"pressurise\" is to force them by making it hard to refuse.",
+  "mark_scheme": "(i) famous: widely known, neutral or positive (1); notorious: known for something bad (1). (ii) childlike: approving, such as innocent or full of wonder (1); childish: disapproving, immature (1). (iii) persuade: convince through reasons or appeal (1); pressurise: push someone unfairly so that refusing is difficult (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-2.1.3",
+  "difficulty": "Standard",
+  "prompt": "Describe a fishing harbour at the moment the boats come in. Write 60 to 80 words. Use precise nouns and verbs, and do not use the words \"busy\", \"loud\", \"smell\" or \"very\".",
+  "marks": 6,
+  "model_answer": "Gulls wheel and squabble above the masts as the trawlers nudge the quay. Ropes slap on to wet stone. Men in yellow oilskins swing crates ashore, and the mackerel inside them flash like spilled cutlery. A buyer bellows a price; a boy hoses scales into the gutter. Diesel, salt and yesterday's bait hang in the air. Beside the ice shed, a cat has already chosen her supper and is waiting for somebody to blink.",
+  "mark_scheme": "Precise nouns, such as trawlers, quay, crates or mackerel (1); vigorous, exact verbs, such as nudge, slap or bellows (1); sound or smell conveyed without the banned words (1); at least one fresh image (1); vocabulary builds a consistent sense of activity (1); accurate, within the length and avoiding all four banned words (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EN-0500-2.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A football has broken a window in the science laboratory during break. Nobody was hurt. You saw what happened.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write two or three sentences about the incident for the school's official accident report.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Write two or three sentences about the same incident in a message to a close friend.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) At approximately 10.40 a.m. a football struck and shattered the left-hand window of the science laboratory. The room was unoccupied and there were no injuries. The broken glass was removed by the caretaker, and the area has been closed until the window is replaced.\n(b) You missed it! Kofi went for a screamer from the halfway line and put it straight through the lab window. Glass everywhere, total silence, and then Mr Dube's face slowly rising behind the hole like a very cross moon.",
+  "mark_scheme": "(a) exact factual details, such as time, place or damage (1); formal, neutral vocabulary, such as \"struck\" or \"unoccupied\" (1); impersonal, without opinion, jokes or slang (1); accurate and clear (1). (b) informal vocabulary or expressions that suit a friend (1); lively or exaggerated word choice (1); personal voice or reaction (1); still clear, and consistent with the facts in (a) (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-2.1.4",
+  "difficulty": "Intro",
+  "prompt": "Which of these is a complex sentence, with a main clause and a subordinate clause?",
+  "options": [
+   "The rain stopped and the match began.",
+   "The rain stopped; the match began.",
+   "Although the rain had stopped, the match was cancelled.",
+   "The heavy rain stopped the match in the second half."
+  ],
+  "answer": "C",
+  "explanation": "\"Although the rain had stopped\" cannot stand alone, so it is a subordinate clause that depends on \"the match was cancelled\". The versions joined by \"and\" or a semicolon have two equal main clauses, and the last has only one clause."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-2.1.4",
+  "difficulty": "Standard",
+  "prompt": "Which sentence is correctly constructed?",
+  "options": [
+   "Running for the bus, my bag split open.",
+   "Running for the bus, I felt my bag split open.",
+   "Running for the bus, the rain soaked my coat.",
+   "Running for the bus, there was a shout behind me."
+  ],
+  "answer": "B",
+  "explanation": "The person doing the running must be the subject that follows the comma, and here that is \"I\". In the other sentences it sounds as if the bag or the rain was running, or nobody is named as running at all."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-2.1.4",
+  "difficulty": "Standard",
+  "prompt": "\"Somebody stole the painting during the night.\"\n\nA reporter wants the sentence to begin with the painting, and to leave out the unknown thief altogether. Which version uses the passive voice to do this?",
+  "options": [
+   "The painting was stolen during the night.",
+   "It was the painting that somebody stole during the night.",
+   "The painting, during the night, somebody stole.",
+   "The painting had somebody steal it during the night."
+  ],
+  "answer": "A",
+  "explanation": "In the passive \"was stolen\", the painting becomes the subject and the thief does not need to be mentioned. All the other versions still include \"somebody\"."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-2.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A writer has two facts: the violin was cracked, and it sounded beautiful. The writer wants the beautiful sound in the main clause and the crack in a subordinate clause. Which sentence does this?",
+  "options": [
+   "Although it sounded beautiful, the violin was cracked.",
+   "The violin was cracked, but it sounded beautiful.",
+   "The violin, which sounded beautiful, was cracked.",
+   "Although the violin was cracked, it sounded beautiful."
+  ],
+  "answer": "D",
+  "explanation": "\"It sounded beautiful\" is the main clause and \"Although the violin was cracked\" depends on it, so the sound receives the emphasis. With \"but\", the two clauses are equal. The other two sentences put the crack in the main clause."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-2.1.4",
+  "difficulty": "Intro",
+  "prompt": "Join each pair of sentences into one sentence, using the word in brackets. Change or leave out words where necessary.\n\n(i) The goats escaped. The gate had been left open. (because)\n(ii) My aunt runs a garage. She taught me to change a tyre. (who)\n(iii) The film was three hours long. Nobody left early. (although)",
+  "marks": 3,
+  "model_answer": "(i) The goats escaped because the gate had been left open.\n(ii) My aunt, who runs a garage, taught me to change a tyre.\n(iii) Although the film was three hours long, nobody left early.",
+  "mark_scheme": "(i) a correct sentence in which \"because\" introduces the open gate (1); (ii) a correct sentence with a \"who\" clause next to \"aunt\" (accept \"My aunt, who taught me to change a tyre, runs a garage\") (1); (iii) a correct sentence in which \"although\" introduces the length of the film (1). Ignore missing commas if the structure is correct."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-2.1.4",
+  "difficulty": "Standard",
+  "prompt": "Every sentence in this paragraph begins in the same way. Rewrite it so that the sentence structures are varied. Keep all the events, but you may join sentences and change their order.\n\n\"I woke up early. I heard a noise in the roof. I took a torch. I climbed the ladder. I was frightened. I opened the hatch. I saw two green eyes. I realised it was an owl.\"",
+  "marks": 6,
+  "model_answer": "Early one morning a noise in the roof woke me. Taking a torch, I climbed the ladder, although my knees were shaking with fear. Slowly, I pushed open the hatch. Two green eyes stared back at me. For a moment neither of us moved, and it was only when the creature turned its whole head round to look behind it that I understood what I had found. It was an owl.",
+  "mark_scheme": "All the main events kept in a clear order (1); at least three different ways of opening a sentence (1); at least one sentence with a subordinate clause (1); at least one participle or adverbial opening, such as \"Taking a torch\" (1); a short sentence used for effect (1); accurate punctuation of the new structures (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EN-0500-2.1.4",
+  "difficulty": "Standard",
+  "prompt": "\"The diver swam cautiously into the wreck when the current dropped, holding her lamp in front of her.\"",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Rewrite this sentence so that it begins with an adverb.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Rewrite it so that it begins with a subordinate clause of time.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Rewrite it so that it begins with an -ing word.",
+    "marks": 1
+   },
+   {
+    "label": "d",
+    "prompt": "Which of your three versions would you use to stress the diver's fear? Give a reason.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Cautiously, the diver swam into the wreck when the current dropped, holding her lamp in front of her.\n(b) When the current dropped, the diver swam cautiously into the wreck, holding her lamp in front of her.\n(c) Holding her lamp in front of her, the diver swam cautiously into the wreck when the current dropped.\n(d) I would use the version that begins with \"Cautiously\". The first word tells the reader how she feels before we know where she is going, so we share her nervousness from the start.",
+  "mark_scheme": "(a) begins \"Cautiously\" and is a complete, correct sentence (1). (b) begins \"When the current dropped,\" and is complete and correct (1). (c) begins \"Holding her lamp in front of her,\" with the diver as the next subject (1). (d) a choice of version (1); a reason that explains the effect of what comes first in the sentence (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EN-0500-2.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A goalkeeper is waiting to face the last penalty of a cup final.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write 60 to 90 words describing this moment. Include one sentence of at least 30 words and one sentence of no more than four words.",
+    "marks": 5
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why you placed your long sentence and your short sentence where you did.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) She walked back along her line, touching one post and then the other, while forty thousand people whistled and stamped and the referee moved a photographer and the striker placed the ball, stepped away, came back and placed it again as though it might have forgotten where to sit. The whistle blew. He ran. She had promised herself that she would wait, and she waited, until his hip turned and gave away the secret.\n(b) The long sentence comes first because it stretches out the waiting: one small action follows another and the reader cannot reach the full stop, just as the goalkeeper cannot make the moment come. \"He ran\" is short because everything suddenly becomes simple and fast. Placing it straight after the slow sentence makes the change of speed a shock.",
+  "mark_scheme": "(a) one controlled sentence of at least 30 words (1); one sentence of no more than four words (1); the two are placed so that the pace changes (1); tension created through detail (1); accurate punctuation (1). (b) explains the effect of the long sentence, such as delay, build-up or a rush of detail (1); explains the effect of the short sentence, such as shock, speed or finality (1); explains why the contrast or order matters (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-2.1.5",
+  "difficulty": "Intro",
+  "prompt": "A formal letter begins \"Dear Ms Osei\". Which ending follows the usual rule for a formal letter to a person who is named?",
+  "options": [
+   "Yours faithfully",
+   "Best of luck",
+   "Yours sincerely",
+   "Bye for now"
+  ],
+  "answer": "C",
+  "explanation": "A formal letter to a named person ends \"Yours sincerely\". \"Yours faithfully\" is also formal, but it goes with \"Dear Sir or Madam\", when the name is not used."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-2.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Read this text.\n\n\"Harlow Baths has three pools, a wave machine and a café. It opens at seven. It also has, according to last month's budget, eleven weeks to live. If you learned to swim there, you might like to know that the council meets on Thursday at six, and that there are two hundred empty chairs in the public gallery.\"\n\nWhat is the main purpose of the text?",
+  "options": [
+   "To inform swimmers of the opening hours",
+   "To persuade readers to help save the baths",
+   "To advise readers on how to learn to swim",
+   "To describe the pleasures of a day at the baths"
+  ],
+  "answer": "B",
+  "explanation": "The text begins like plain information, but \"eleven weeks to live\" is emotive, and the time of the meeting and the empty chairs hint that readers should go and protest. The facts are there to persuade."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-2.1.5",
+  "difficulty": "Standard",
+  "prompt": "A museum needs a sign explaining to seven-year-olds how a scab forms. Which version suits this audience and purpose best?",
+  "options": [
+   "Platelets gather at the site of the wound and help to form a clot.",
+   "When skin is damaged, the process of coagulation begins at once.",
+   "The blood's clotting response limits further loss from the vessel.",
+   "When you cut your knee, tiny bits in your blood stick together to plug the hole."
+  ],
+  "answer": "D",
+  "explanation": "It speaks to the child as \"you\", uses an everyday example and avoids scientific terms, but it is still accurate. The other versions are correct, but words such as \"platelets\", \"coagulation\" and \"vessel\" would lose a seven-year-old."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-2.1.5",
+  "difficulty": "Standard",
+  "prompt": "All four sentences are about the same flood. Which is the opening of a news report?",
+  "options": [
+   "Forty families were moved to a school hall last night after the River Tarn burst its banks.",
+   "I can still hear the water under the floorboards, and I don't think I shall sleep tonight.",
+   "How many more floods will it take before somebody in an office decides to listen to us?",
+   "Friends, tonight we stand together in a hall full of borrowed blankets and good neighbours."
+  ],
+  "answer": "A",
+  "explanation": "A news report opens with the main facts: who, what, when, where and why, in the third person and without opinion. The others have the features of a diary, an opinion column and a speech."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-2.1.5",
+  "difficulty": "Intro",
+  "prompt": "You sent this message to a friend:\n\n\"cant make practice 2moro, gran's in hospital, gutted!! tell coach soz x\"\n\nNow write an email to the coach, Mr Banda, giving the same information. Write 40 to 60 words.",
+  "marks": 5,
+  "model_answer": "Dear Mr Banda,\n\nI am sorry to let you know that I will not be able to attend practice tomorrow, as my grandmother is in hospital and my family will be visiting her. I am disappointed to miss the session. I hope to be back next week.\n\nKind regards,\nRudo",
+  "mark_scheme": "Includes the necessary information: missing practice tomorrow and the reason (1); suitable greeting and ending (1); polite, fairly formal tone, with an apology or regret (1); no text abbreviations, slang or kisses (1); accurate sentences and punctuation (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EN-0500-2.1.5",
+  "difficulty": "Standard",
+  "prompt": "A beach will be closed from 1 to 14 June so that sand can be replaced after storms. The car park and the café will stay open, and a smaller beach one kilometre north is safe for swimming. Lorries will use Shore Road between 7 a.m. and 4 p.m.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write a short notice (40 to 60 words) for tourists arriving at the beach.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Write a short notice (40 to 60 words) to be delivered to people who live on Shore Road.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Explain one choice you made in (a) that you did not make in (b), and why.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Welcome! Our beach is having a makeover and will be closed from 1 to 14 June while we replace the sand lost in the winter storms. You can still swim: the lovely North Beach is only one kilometre away. The car park and café are open as usual, so why not stay for breakfast?\n(b) Dear resident, from 1 to 14 June lorries carrying sand will use Shore Road between 7 a.m. and 4 p.m. We apologise for the noise and disturbance. Please avoid parking on the road during these hours, and take care when crossing with children. Thank you for your patience.\n(c) In (a) I told readers about North Beach and the café, because visitors want to know how to enjoy their day. Residents already know the area; they need to know how the work will affect their street.",
+  "mark_scheme": "(a) gives the closure and dates (1); includes information useful to visitors, such as the other beach or the café (1); friendly, welcoming tone in notice form (1). (b) gives the lorry times and dates (1); addresses residents' concerns, such as noise, parking or safety (1); considerate, more formal tone (1). (c) identifies a real difference in content, tone or form (1); explains it through the needs of the audience or the purpose (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EN-0500-2.1.5",
+  "difficulty": "Standard",
+  "prompt": "A police officer has been asked to give a talk to eleven-year-olds about cycling safely. This is how the draft begins:\n\n\"It is incumbent upon all users of the public highway to exercise due care. Statistics pertaining to collisions involving juvenile cyclists remain a matter of concern. I shall now read the relevant regulations in full.\"",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Identify three ways in which this opening does not suit its audience, purpose or form.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Write a better opening of 50 to 70 words.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) The vocabulary, such as \"incumbent\" and \"pertaining\", is too difficult for eleven-year-olds. The tone is cold, because it never speaks to the children directly. Announcing that the regulations will be read out in full would bore listeners, when a talk should hold their attention and help them to ride safely.\n(b) Hands up if you came to school by bicycle today. Keep your hand up if you looked over your shoulder before you turned the last corner. Ah. A few hands have gone down! That one small look takes less than a second, and it could save your life. This morning I am going to show you three habits that keep good cyclists safe, and we shall start with that look.",
+  "mark_scheme": "(a) Any three of: vocabulary too formal or difficult (1); does not address the children directly (1); no examples or interest for that age (1); promises a long reading instead of a talk (1); gives a warning without practical advice (1). Maximum 3. (b) speaks directly to the children, or involves them (1); vocabulary and examples suit eleven-year-olds without being babyish (1); makes the safety message clear (1); works aloud and is accurate (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-2.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Write a short speech for pupils in the year below you, encouraging them to take up something they are bad at. Write 130 to 160 words. Your speech should sound natural when spoken aloud and suit listeners about a year younger than you.",
+  "marks": 12,
+  "model_answer": "Good morning, everyone. I would like to begin with a confession: I am the worst juggler in this school.\n\nI have proof. I have broken two lamps and an egg. My sister leaves the room when I pick up an orange. So why, after a whole year, do I still do it?\n\nBecause it is the only thing I do that nobody marks. When I juggle, I am allowed to be terrible, so I laugh when I drop things. And here is the strange part: I am less frightened of dropping things everywhere else.\n\nSo here is my challenge. This week, choose something you cannot do. Sing. Skate. Bake a cake that leans. Do it badly, do it cheerfully, and do it again next week.\n\nYou may never become good at it. I haven't. But I can promise you this: you will never be bored, and you will always need a new egg.\n\nThank you.",
+  "mark_scheme": "Content, up to 5: a clear message kept in focus (1); a personal or concrete example (1); a reason that would persuade this age group (1); an idea that is developed (1); a clear call to action (1). Audience, purpose and form, up to 4: speaks directly to the listeners (1); features of a speech, such as questions, repetition or groups of three (1); tone suits slightly younger pupils and does not talk down to them (1); effective opening and ending (1). Accuracy and style, up to 3: varied sentences that work aloud (1); well-chosen vocabulary (1); accurate spelling and punctuation (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-2.1.6",
+  "difficulty": "Intro",
+  "prompt": "Three girls each own one bicycle. Which sentence uses the apostrophe correctly?",
+  "options": [
+   "The three girl's bicycles were chained to the gate.",
+   "The three girls' bicycles were chained to the gate.",
+   "The three girls bicycle's were chained to the gate.",
+   "The three girls bicycles' were chained to the gate."
+  ],
+  "answer": "B",
+  "explanation": "The owners are \"girls\", a plural that already ends in s, so the apostrophe goes after that s: \"girls'\". Putting it before the s would mean that there was only one girl, and \"bicycles\" is a simple plural that needs no apostrophe."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-2.1.6",
+  "difficulty": "Standard",
+  "prompt": "Which sentence is punctuated correctly?",
+  "options": [
+   "The lift was broken, we took the stairs.",
+   "The lift was broken we took the stairs.",
+   "The lift was broken; we took the stairs.",
+   "The lift, was broken so we took the stairs."
+  ],
+  "answer": "C",
+  "explanation": "A semicolon can join two complete sentences that are closely related. A comma alone cannot do this (the mistake is called a comma splice), and a comma must not separate a subject from its verb."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-2.1.6",
+  "difficulty": "Standard",
+  "prompt": "In which sentence does the verb agree with its subject in standard formal English?",
+  "options": [
+   "Each of the players has been given a new shirt.",
+   "The list of new players were pinned to the door.",
+   "One of the players have forgotten to bring boots.",
+   "The reasons for the delay was never explained."
+  ],
+  "answer": "A",
+  "explanation": "\"Each\" is singular, so it takes \"has\", even though \"players\" comes between them. The common mistake is to match the verb with the nearest noun: the true subjects of the other sentences are \"list\", \"one\" and \"reasons\"."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-2.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Which sentence is punctuated correctly?",
+  "options": [
+   "'If you leave now', said Marta, 'You will catch the ferry.'",
+   "'If you leave now,' said Marta. 'You will catch the ferry.'",
+   "'If you leave now' said Marta, 'you will catch the ferry.'",
+   "'If you leave now,' said Marta, 'you will catch the ferry.'"
+  ],
+  "answer": "D",
+  "explanation": "Marta says one sentence that is interrupted by \"said Marta\". The comma after \"now\" goes inside the speech mark, a comma follows \"Marta\", and \"you\" has a small letter because her sentence is continuing."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-2.1.6",
+  "difficulty": "Intro",
+  "prompt": "There are five spelling mistakes in this message from a hotel. Write each misspelt word correctly.\n\n\"We have recieved your booking and will definately keep a room for you. Breakfast is served in a seperate building. It is not neccessary to bring towels. We hope you enjoy your stay in our newest accomodation.\"",
+  "marks": 5,
+  "model_answer": "received, definitely, separate, necessary, accommodation",
+  "mark_scheme": "received (1); definitely (1); separate (1); necessary (1); accommodation (1). Each word must be spelt correctly to earn the mark."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-2.1.6",
+  "difficulty": "Standard",
+  "prompt": "Copy out this passage, adding capital letters, punctuation and speech marks. Set it out as two lines of dialogue. Do not change any words.\n\n\"where have you been asked my father i have been looking for you since six oclock im sorry i said the bus from mutare broke down\"",
+  "marks": 6,
+  "model_answer": "'Where have you been?' asked my father. 'I have been looking for you since six o'clock.'\n'I'm sorry,' I said. 'The bus from Mutare broke down.'",
+  "mark_scheme": "Speech marks around the spoken words only (1); question mark after \"been\", inside the speech marks (1); a new line for the second speaker (1); commas and full stops correct around \"asked my father\" and \"I said\" (1); apostrophes in \"o'clock\" and \"I'm\" (1); capital letters for sentence openings, \"I\" and \"Mutare\" (1). Accept single or double speech marks. Accept a comma after \"I said\" followed by a small \"the\"."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-2.1.6",
+  "difficulty": "Standard",
+  "prompt": "This paragraph should be in the past tense, but the writer slips into the present and makes other grammatical mistakes. Find six errors and write the correction for each.\n\n\"Yesterday we visited the caves. Our guide, who's name was Peter, gives us helmets. Me and Ada went in first. It was so dark that we can hardly see our hands. There was hundreds of bats on the roof. We should of brought a better torch.\"",
+  "marks": 6,
+  "model_answer": "1. who's: whose\n2. gives: gave\n3. Me and Ada: Ada and I\n4. can: could\n5. There was: There were\n6. should of: should have",
+  "mark_scheme": "whose (1); gave (1); Ada and I (1); could (1); there were (1); should have (1). The correction must be given, not just the error."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EN-0500-2.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Punctuation can change meaning. Explain clearly the difference in meaning between the two versions in each pair.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "My sister who lives in Perth is a vet.\nMy sister, who lives in Perth, is a vet.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "The pilot said the engineer was mistaken.\nThe pilot, said the engineer, was mistaken.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "They bought a little used car.\nThey bought a little-used car.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Without commas, \"who lives in Perth\" tells us which sister is meant, so the speaker has more than one. With commas, it is only extra information about the sister, and the sentence suggests that there is just one.\n(b) In the first, the pilot is speaking and thinks that the engineer was wrong. In the second, the engineer is speaking and thinks that the pilot was wrong.\n(c) A \"little used car\" is a small second-hand car. A \"little-used car\" is one that has not been driven much, whatever its size.",
+  "mark_scheme": "(a) without commas: identifies which one of several sisters (1); with commas: extra information about the only sister being discussed (1). (b) first: the pilot speaks and the engineer is wrong (1); second: the engineer speaks and the pilot is wrong (1). (c) without a hyphen: a small, second-hand car (1); with a hyphen: a car that has rarely been used (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-3.1.1",
+  "difficulty": "Standard",
+  "prompt": "A student is giving a talk about a power cut. Which sentence reflects on the experience instead of only describing it?",
+  "options": [
+   "The power failed at six o'clock and did not come back until nine.",
+   "My father lit four candles and found his old radio in the cupboard.",
+   "I realised how seldom we talk without a screen somewhere in the room.",
+   "We sat round the kitchen table and played cards until it was late."
+  ],
+  "answer": "C",
+  "explanation": "Reflecting means saying what an experience meant or taught you, and \"I realised\" introduces a thought about family life. The other sentences report what happened, however vivid the details may be."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-3.1.1",
+  "difficulty": "Intro",
+  "prompt": "A classmate has just finished a talk about moving to a new country. Which question would best encourage them to reflect on the experience?",
+  "options": [
+   "How long did your journey take?",
+   "What do you now see differently about home?",
+   "Which airport did you fly from?",
+   "Did you travel with your family?"
+  ],
+  "answer": "B",
+  "explanation": "It asks how the move changed the speaker's thinking, so it needs a thoughtful answer. The others are reasonable questions, but each can be answered with a single fact."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-3.1.1",
+  "difficulty": "Standard",
+  "prompt": "Read this extract from a talk.\n\n\"We climbed the mountain on Saturday. We left at five. We had sandwiches at the first ridge. It was cold at the top. We took a photo. Then we came down, and we got home at about seven.\"\n\nWhat is the main weakness of this extract as a talk about a personal experience?",
+  "options": [
+   "It tells the events out of order, so listeners become lost.",
+   "It spends too long on one moment and neglects the rest.",
+   "It uses formal language, which hides the speaker's feelings.",
+   "It lists events without showing what they meant to the speaker."
+  ],
+  "answer": "D",
+  "explanation": "The order is perfectly clear and the language is simple. What is missing is any sense of why the climb mattered: there are no feelings, no chosen moment and no thoughts about it."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-3.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "In a talk about learning to drive a tractor, a speaker says:\n\n\"At the time I was furious that my aunt wouldn't help me. Now I think she was standing closer than I knew.\"\n\nHow do these two sentences show reflection?",
+  "options": [
+   "They compare how the speaker felt then with how the speaker understands it now.",
+   "They describe the setting first and then explain how the accident happened.",
+   "They give the speaker's opinion first and then the aunt's opinion of the event.",
+   "They blame the aunt at first and then prove that the speaker was right to do so."
+  ],
+  "answer": "A",
+  "explanation": "\"At the time\" and \"Now\" mark two points of view belonging to the same person, before and after thinking about the event. The aunt's own opinion is never given, and the second sentence softens the blame."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-3.1.1",
+  "difficulty": "Intro",
+  "prompt": "Each sentence below describes something that happened. For each one, write one more sentence that the speaker could add to reflect on it.\n\n(i) \"I forgot my lines in the school play, and my friend whispered them to me.\"\n(ii) \"I spent the whole holiday helping my uncle to sell fruit.\"\n(iii) \"Our team lost every match that season.\"",
+  "marks": 3,
+  "model_answer": "(i) I learned that being rescued in front of two hundred people is less embarrassing than being alone up there.\n(ii) I used to think that selling was about fruit, but I discovered that it is mostly about remembering people's names.\n(iii) Looking back, I think that was the year I stopped playing to win and started playing because I liked the others.",
+  "mark_scheme": "1 mark for each sentence that gives a thought, feeling or lesson linked to the event and does not simply add another event: (i) (1); (ii) (1); (iii) (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-3.1.1",
+  "difficulty": "Standard",
+  "prompt": "You are giving a talk called \"A time I was completely wrong\". Write the first 100 to 120 words exactly as you would say them. Describe the experience and begin to reflect on it.",
+  "marks": 8,
+  "model_answer": "When I was ten, I knew for certain that our new neighbour was a spy. She went out at midnight. She came home at dawn. She carried a black case and never said what was in it. So I did what any sensible person would do: I kept a notebook. Eleven pages of it.\n\nThen one night my little brother stopped breathing properly, and my mother ran next door in her bare feet. The black case was open on our kitchen table within a minute. Our spy was a nurse.\n\nI still have that notebook. I keep it because it reminds me how easy it is to collect facts, true ones, and to build something completely false out of them.",
+  "mark_scheme": "Content: a clear, specific experience that suits the title (1); concrete details that help listeners picture it (1); feelings or beliefs at the time are shown (1); reflection on what was learned or how the speaker changed (1). Spoken style: an opening that catches attention (1); natural to say aloud and directed at listeners (1); events well ordered, with some variety of pace (1); clear, accurate and suitable language (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-3.1.1",
+  "difficulty": "Standard",
+  "prompt": "After a talk about working in a bakery during the holidays, a student is asked: \"What was the hardest part?\" The student replies: \"Getting up early.\"\n\nWrite a fuller answer of 60 to 80 words that the student could have given. It should describe the difficulty and reflect on it.",
+  "marks": 5,
+  "model_answer": "Getting up at three was hard, but honestly the hardest part was being slow. The bakers could shape a loaf in four seconds, and mine looked like something that had been sat on. For a week I felt useless. Then one of them told me she had cried on her first day. After that I stopped comparing my hands with theirs. I think I had never been a real beginner at anything before, and it was good for me.",
+  "mark_scheme": "Answers the question that was asked (1); describes the difficulty with specific detail (1); expresses feelings at the time (1); reflects on what it meant or taught the speaker (1); fluent, natural spoken style within the length (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EN-0500-3.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Read this transcript of part of a student's talk about looking after a neighbour's horse.\n\n\"So, basically, I had to feed him every day, and he was called Captain, and he was massive. The first morning he stood on my foot. It hurt a lot. I was scared of him after that, to be honest. My neighbour was away for three weeks in, um, I think it was Spain, or it could have been Portugal. By the end he used to put his head on my shoulder when I came in. It was nice. So yes, that was Captain.\"",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Identify two strengths of this extract as a description of an experience.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Identify two weaknesses, and explain how each could be improved.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) It includes vivid physical details, such as the horse standing on the speaker's foot. It also shows a relationship changing, from fear on the first morning to the horse resting his head on the speaker's shoulder.\n(b) The uncertainty about Spain or Portugal is a distraction, because where the neighbour went does not matter, so it should be cut. The most important moment is passed over with \"It was nice\". The speaker should pause there and explain what it felt like to be trusted by an animal that had once been frightening, and what this taught them about patience.",
+  "mark_scheme": "(a) Any two of: specific or physical details (1); honest feelings, such as fear (1); a clear change from beginning to end (1); an engaging, natural voice (1). Maximum 2. (b) Any two weaknesses (1 each) with a suitable improvement (1 each): irrelevant detail about Spain or Portugal (1), cut it (1); vague comment \"It was nice\" (1), explain the feeling precisely (1); little reflection (1), say what was learned or how the speaker changed (1); weak ending (1), finish with a clear closing thought (1); fillers such as \"basically\" and \"um\" (1), pause or rehearse instead (1). Maximum 4."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-3.1.2",
+  "difficulty": "Standard",
+  "prompt": "In a discussion, Amara says: \"I think I'd hate to live for ever. Nothing would feel special.\"\n\nWhich reply develops Amara's idea?",
+  "options": [
+   "I'd like to live for ever, because then I could see every country.",
+   "Yes, perhaps a birthday only matters because we get so few of them.",
+   "That is an interesting idea. What shall we talk about next?",
+   "Some tortoises live for well over a hundred years, I believe."
+  ],
+  "answer": "B",
+  "explanation": "It takes Amara's point, that limits make things special, and extends it with an example. Another reply gives a different view without dealing with Amara's reason, one changes the subject, and one offers a fact that is only loosely connected."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-3.1.2",
+  "difficulty": "Intro",
+  "prompt": "Which opening invites listeners to imagine something that is not real?",
+  "options": [
+   "I noticed yesterday that the streets were empty at noon.",
+   "I have always believed that children should walk to school.",
+   "Suppose we woke tomorrow and nobody could tell a lie.",
+   "I felt relieved when the judge finally read out the result."
+  ],
+  "answer": "C",
+  "explanation": "\"Suppose\" asks listeners to picture an imaginary situation. The other openings introduce an observation, an opinion and a feeling about something that really happened."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-3.1.2",
+  "difficulty": "Standard",
+  "prompt": "A friend says: \"I was so upset when they cut down the old tree outside school.\" You think the tree was dangerous and had to go. Which reply gives your opinion while respecting your friend's feelings?",
+  "options": [
+   "It was only a tree, and there are plenty of others.",
+   "Well, the school had to do it, so there's no point being sad.",
+   "I agree with you. They should never have cut it down.",
+   "I can see why it hurt. I still think it had to go, because it was unsafe."
+  ],
+  "answer": "D",
+  "explanation": "It accepts the feeling first and then gives a different opinion with a reason. Two of the other replies dismiss the feeling, and one hides what you really think."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-3.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Read this discussion about whether robots could be friends.\n\nLINDI: A robot could never be a real friend. It doesn't feel anything.\nSIPHO: True, it wouldn't miss me if I left. But I've told secrets to my dog, and he doesn't understand a word. So maybe being a friend is partly about how it makes us feel.\n\nWhat does Sipho do in this reply?",
+  "options": [
+   "Accepts part of Lindi's point, then uses an example to question her definition",
+   "Rejects Lindi's point, then gives evidence that robots do have feelings",
+   "Repeats Lindi's point in new words, then agrees with her conclusion",
+   "Ignores Lindi's point, then introduces a new subject of his own"
+  ],
+  "answer": "A",
+  "explanation": "\"True\" grants that robots do not feel, but the example of the dog challenges the idea that a friend must understand us. He never claims that robots have feelings, and he stays on Lindi's subject."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-3.1.2",
+  "difficulty": "Intro",
+  "prompt": "A partner asks you: \"Would you rather be able to fly or to be invisible?\" Write the answer you would give aloud in three or four sentences. Include your choice, two reasons and how you think it would feel.",
+  "marks": 4,
+  "model_answer": "I'd choose to fly, without any doubt. I live at the top of a hill, so I would never have to wait for the bus again, and I could visit my cousins whenever I liked. I think it would feel frightening for the first minute and then wonderfully quiet, like swimming with no water. Being invisible sounds lonely to me.",
+  "mark_scheme": "A clear choice (1); a first reason (1); a second, different reason (1); an imagined feeling expressed in natural spoken English (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-3.1.2",
+  "difficulty": "Standard",
+  "prompt": "In a discussion you are asked: \"Imagine that every clock in your town stopped for one day. What would that day be like, and would you enjoy it?\" Write your spoken answer in 80 to 100 words.",
+  "marks": 6,
+  "model_answer": "I think the morning would be chaos. People would knock on one another's doors asking whether school had started, and the bus driver would simply leave when the bus was full. But by the afternoon I imagine something nicer. We would eat when we were hungry. My grandmother says that is how it was on the farm: you trusted the sun and your stomach. I'd enjoy it for one day, because I'm always counting minutes. I wouldn't want it for longer, though. My sister takes medicine at exact times, and for her a clock isn't a nuisance, it's a friend.",
+  "mark_scheme": "Imagines the day with at least two specific details (2); explains whether the speaker would enjoy it, with a reason (1); develops or qualifies the idea, for example by considering someone else or a disadvantage (1); expresses feelings as well as facts (1); clear, natural spoken style (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-3.1.2",
+  "difficulty": "Standard",
+  "prompt": "Two friends, Mia and Joel, have just watched a play in which a woman hides a letter to protect her brother. Mia thinks she was right to hide it. Joel does not. Write their conversation in six to eight short turns. Each speaker should respond to what the other has said, and give thoughts and feelings.",
+  "marks": 8,
+  "model_answer": "MIA: I thought she was brave. He was so happy that night, and the letter would have destroyed him.\nJOEL: But it was his letter. I felt quite angry when she put it in the drawer.\nMIA: Angry? She was crying while she did it.\nJOEL: That made it worse, for me. She knew it was wrong and she carried on.\nMIA: Or she knew it would cost her something, and she did it anyway. Isn't that love?\nJOEL: Maybe. But imagine being him, ten years later, finding that drawer. Would you feel loved, or fooled?\nMIA: Fooled, at first. All right, I'd want to be told. Just not on that night.\nJOEL: I could live with that. She could have waited a day. She waited ten years.",
+  "mark_scheme": "Content: Mia's view given with a reason (1); Joel's view given with a reason (1); feelings expressed as well as opinions (1); an imagined situation or fresh idea that takes the discussion further (1). Interaction and style: turns respond directly to one another (1); at least one question or challenge moves the talk on (1); views are adjusted, or the disagreement is made clearer, by the end (1); natural, accurate dialogue, clearly set out (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-3.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "You are asked to discuss this statement: \"Being bored is good for you.\"\n\nWrite what you would say in 120 to 150 words. Include what you think, an experience and how it made you feel, and one imagined situation. Consider another point of view.",
+  "marks": 8,
+  "model_answer": "I think boredom is good for you, but only in small helpings.\n\nLast year our internet failed for four days. On the first day I was so bored that I felt almost angry. On the second I started drawing the view from my window, badly, and by the fourth I'd filled half a book. I was disappointed when the connection came back. Nobody told me to draw. The boredom did.\n\nImagine a child who is never bored, because the moment it begins somebody hands over a screen. How would that child ever find out what they like?\n\nOf course, it's easy for me to say that. If you're stuck in a hospital bed for a month, or doing the same dull job every day, boredom isn't a gift. So perhaps I should put it like this: boredom is good for you when you are free to do something about it.",
+  "mark_scheme": "A clear opinion on the statement (1); a relevant experience with detail (1); the feelings it caused (1); an imagined situation that supports a point (1); another point of view fairly considered (1); the opinion refined or concluded as a result (1); ideas ordered and linked so that a listener can follow (1); confident, natural spoken style (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-3.1.3",
+  "difficulty": "Intro",
+  "prompt": "A speaker is starting a talk about salt. Which sentence best tells listeners how the talk will be organised?",
+  "options": [
+   "Salt has fascinated me since I first visited the sea with my family.",
+   "I shall explain where salt comes from, then why wars were fought over it.",
+   "There is probably a small white packet of it in your kitchen right now.",
+   "Many surprising things can be said about salt, and I hope to say some."
+  ],
+  "answer": "B",
+  "explanation": "It names the parts of the talk in the order in which they will come, so listeners know what to expect. The others may be good ways to catch attention, but they give no plan."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-3.1.3",
+  "difficulty": "Standard",
+  "prompt": "A student is preparing a talk called \"Why our town should save its old cinema\". Which fact would support the talk most directly?",
+  "options": [
+   "Cinemas became popular in the early twentieth century.",
+   "The owner's brother runs the bakery in the next street.",
+   "Last year 8,000 tickets were sold there, in a town of 5,000 people.",
+   "Many films made today are more than two hours long."
+  ],
+  "answer": "C",
+  "explanation": "It shows that the cinema is still well used by the town, which is a reason to save it. The other facts are about cinemas, films or the owner in general and do not help to prove the case."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-3.1.3",
+  "difficulty": "Standard",
+  "prompt": "These are four cue cards for a talk about water leaks in a town.\n\n1. So please sign the sheet beside the door.\n2. One litre in four leaks away before it reaches a tap.\n3. The pipes are eighty years old and were never replaced.\n4. Replacing the pipes in the two worst streets would halve the leaks.\n\nWhich order follows the pattern: problem, cause, solution, appeal?",
+  "options": [
+   "1, 2, 3, 4",
+   "2, 3, 4, 1",
+   "3, 2, 4, 1",
+   "4, 2, 3, 1"
+  ],
+  "answer": "B",
+  "explanation": "The lost water is the problem, the old pipes are the cause, new pipes are the solution, and the request to sign is the appeal. Starting with the pipes would give the cause before listeners know that there is a problem."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-3.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A speaker claims: \"Teenagers in our town are borrowing more books than they used to.\" Which piece of evidence supports this claim most strongly?",
+  "options": [
+   "The library bought 300 new books for teenagers last year.",
+   "In a survey, most teenagers said that reading was important.",
+   "My sister and all of her friends borrow books every week.",
+   "Loans to teenagers rose from 4,100 to 5,900 in two years."
+  ],
+  "answer": "D",
+  "explanation": "The claim is about a change in borrowing, and this evidence measures exactly that over time. Buying books or valuing reading does not show that more were borrowed, and one group of friends cannot represent a town."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-3.1.3",
+  "difficulty": "Intro",
+  "prompt": "Cue cards should contain key words, not full sentences. Turn this part of a talk into a cue card of five short notes, with no more than four words in each.\n\n\"Bamboo is one of the fastest-growing plants in the world. Because it is hollow, it is light, but it is also very strong. In Hong Kong, builders have used it for scaffolding on tall buildings. You can eat the young shoots. And when you cut it, it grows again from the same roots.\"",
+  "marks": 5,
+  "model_answer": "- grows extremely fast\n- hollow: light but strong\n- Hong Kong scaffolding\n- young shoots eaten\n- cut, then regrows",
+  "mark_scheme": "1 mark for each note that captures a separate point in no more than four words: fast growth (1); light and strong, or hollow (1); scaffolding (1); edible shoots (1); regrows after cutting (1). Do not credit full sentences copied from the text."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EN-0500-3.1.3",
+  "difficulty": "Standard",
+  "prompt": "You are preparing a three-minute talk for classmates called \"Why every street needs trees\". You have made these notes.\n\nA. Shaded streets are cooler in hot weather.\nB. My favourite tree is the jacaranda.\nC. Roots can lift paving stones.\nD. Tree roots and leaves slow down rainwater, which reduces flooding.\nE. Paper is made from trees.\nF. Trees give birds somewhere to nest.\nG. The word \"tree\" is very old.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Which three notes would you leave out? Give a reason that applies to them.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Which note works against your argument? Explain how you could still use it.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Put the remaining three notes in the order you would use, and explain your choice.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) I would leave out B, E and G. They are about trees, but none of them gives a reason for having trees in a street.\n(b) Note C works against it. I could mention it myself and answer it, by saying that the problem can be reduced by choosing kinds of tree with less spreading roots. That would show that I had thought about both sides.\n(c) A, F, D. I would begin with shade because everyone has felt it, and finish with flooding because it is the most serious reason and listeners remember the last point best.",
+  "mark_scheme": "(a) B, E and G (1); not relevant to why streets need trees (1). (b) C (1); raise it and answer it, for example by choosing suitable trees or by showing that the benefits are greater (1). (c) A, D and F in any stated order (1); a sensible reason for the order, such as building to the strongest point or starting with what listeners know (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EN-0500-3.1.3",
+  "difficulty": "Standard",
+  "prompt": "You are giving a talk about sleep. The middle section will include these facts:\n- Teenagers are usually advised to sleep for eight to ten hours a night.\n- In a survey of your year group, the average was six and a half hours.\n- Many said they used a phone in bed.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write an introduction of 40 to 60 words that catches attention and tells listeners what the talk is about.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Write a conclusion of 40 to 60 words that uses at least one of the facts and leaves listeners with something to do or think about.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) Look at the person next to you. Are they awake? Are you sure? This morning I want to talk about something that all of us do, most of us do badly, and nobody gives us homework on: sleep. I'll tell you how much we need, how much we get, and what is stealing the rest.\n(b) So we need at least eight hours, and we are getting six and a half. Over a school week that is almost a whole night lost. Tonight, try one thing. Leave your phone in the kitchen. It will be fine without you, and tomorrow the person sitting next to you might be properly awake.",
+  "mark_scheme": "(a) catches attention, for example with a question or a surprising idea (1); states the subject clearly (1); indicates what will follow (1); suits classmates and sounds natural aloud (1). (b) uses at least one fact accurately (1); sums up the main message without simply repeating the introduction (1); gives an action or a final thought (1); clear, memorable last sentence (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-3.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "You have been asked to give a three-minute talk persuading your school to keep hens. Write a plan in note form with five numbered sections. Your plan should include at least two reasons, one fact you would need to find out, one objection with your answer, and an ending. Then explain in two sentences why you have chosen this order.",
+  "marks": 8,
+  "model_answer": "1. Opening: hold up an egg and ask who knows where this one came from.\n2. Reason one: responsibility. Pupils would feed and clean on a rota, even at weekends.\n3. Reason two: learning and food. Science lessons on life cycles; eggs for the canteen. Find out: how many eggs six hens lay in a week.\n4. Objection: \"Who will look after them in the holidays?\" Answer: four families near the school could take turns, and keep the eggs.\n5. Ending: back to the egg. \"This one travelled 200 kilometres. The next one could travel twenty metres.\"\n\nI begin and end with the egg so that the talk feels complete and has something to look at. I leave the objection until after the reasons because listeners will be more willing to solve a problem once they want the hens.",
+  "mark_scheme": "Opening designed to interest listeners (1); first relevant reason (1); second, different reason (1); a specific fact to find out that would help the case (1); a realistic objection (1); a convincing answer to it (1); an ending that links to the message or asks for action (1); a clear explanation of the order (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-3.1.4",
+  "difficulty": "Standard",
+  "prompt": "A speaker wants an analogy for this idea: after you have had some infections, your body recognises the germ and fights it more quickly the next time. Which analogy fits the idea best?",
+  "options": [
+   "A wall that grows a little thicker every day",
+   "A fire that dies when it has nothing left to burn",
+   "A runner who becomes tired after many races",
+   "A doorman who remembers a troublemaker's face"
+  ],
+  "answer": "D",
+  "explanation": "The idea has two parts, recognising and then reacting faster, and the doorman does both. A wall that thickens every day is protective, but it does not recognise anything, and the other two are about running out of fuel or strength."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-3.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A speaker says:\n\n\"When my neighbour lends me her ladder, she never says when she wants it back. If she said Friday, I would return it on Friday and forget about it. Because she says nothing, I think of her kindness every time I walk past it.\"\n\nWhat idea is the speaker conveying?",
+  "options": [
+   "People who lend things should always agree a date for their return.",
+   "A favour with no conditions can make us feel more grateful than one with rules.",
+   "It is unwise to borrow from neighbours, because it causes constant worry.",
+   "Neighbours who say nothing are usually annoyed about what has been borrowed."
+  ],
+  "answer": "B",
+  "explanation": "The speaker contrasts a debt that can be settled and forgotten with an open favour that stays in the mind as \"kindness\". The tone is warm, so ideas about worry or annoyance misread it, and no advice is given about setting dates."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-3.1.4",
+  "difficulty": "Intro",
+  "prompt": "A speaker has just explained something difficult and wants to say it again more simply. Which phrase signals this to listeners?",
+  "options": [
+   "On the other hand",
+   "As a result",
+   "In other words",
+   "In addition"
+  ],
+  "answer": "C",
+  "explanation": "\"In other words\" tells listeners that the same idea is coming in a new form. \"On the other hand\" introduces a contrast, \"As a result\" a consequence, and \"In addition\" a further point."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-3.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A speaker argues that having more choice can make people less satisfied. Which example illustrates this idea?",
+  "options": [
+   "Given fifty jams, a shopper picks one and then keeps wondering about the rest.",
+   "Given only one jam, a shopper complains that the shop has a poor selection.",
+   "Given fifty jams, a shopper quickly finds the favourite and leaves happy.",
+   "Given two jams, a shopper buys both because they are being sold cheaply."
+  ],
+  "answer": "A",
+  "explanation": "It shows a wide choice leading directly to doubt and dissatisfaction. The shopper with one jam is unhappy because of too little choice, which points the other way, and the remaining shoppers are satisfied."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-3.1.4",
+  "difficulty": "Intro",
+  "prompt": "Three speakers have used a comparison to explain a difficult idea. For each one, state in plain words the idea that is being explained.\n\n(i) \"A rumour is like a snowball rolling downhill.\"\n(ii) \"Learning a language is like filling a bucket with a small hole in it.\"\n(iii) \"Trust is like a glass: easy to drop, slow to mend.\"",
+  "marks": 3,
+  "model_answer": "(i) A rumour gets bigger and faster as it is passed on.\n(ii) You must keep practising, because you are always forgetting a little of what you have learned.\n(iii) Trust can be lost in a moment, but it takes a long time to rebuild.",
+  "mark_scheme": "(i) it grows as it spreads (1); (ii) some is always being forgotten, so practice must continue (1); (iii) quickly broken and hard or slow to repair (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-3.1.4",
+  "difficulty": "Standard",
+  "prompt": "When we look at a distant star, we see it as it was long ago, because its light has taken many years to reach us. Write what you would say to explain this idea to an eight-year-old. Use 70 to 100 words and include a comparison from everyday life.",
+  "marks": 5,
+  "model_answer": "Imagine that your cousin lives far away and sends you a letter saying, \"I'm eating an ice cream!\" The letter takes a week to arrive. When you read it, is she still eating the ice cream? No, she finished it days ago! You are reading old news. Starlight is like that letter. Light travels faster than anything else, but stars are so far away that it can take hundreds of years to get here. So when you look up at a star, you are seeing how it looked long ago, perhaps before your great-grandmother was born.",
+  "mark_scheme": "Explains that light takes time to travel (1); explains that we therefore see the star as it was in the past (1); a comparison that matches the idea of a delay (1); the comparison is clearly linked back to the star (1); vocabulary and tone suit an eight-year-old (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EN-0500-3.1.4",
+  "difficulty": "Standard",
+  "prompt": "In a class discussion Ravi says:\n\n\"People say we should learn from our mistakes, but I'm not sure we do. When I fail, I'm so busy feeling awful that I don't look at what went wrong. I think I learn more from things that nearly go wrong, because then I'm calm enough to look.\"",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Sum up Ravi's argument in one or two sentences, in your own words.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Write a question that would help Ravi to explain his idea further.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Write a reply of two or three sentences that challenges his view politely, with a reason.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Ravi thinks that failing teaches us less than people claim, because our feelings stop us from examining it. Near misses are more useful, since we can think about them calmly.\n(b) Can you give an example of something that nearly went wrong, and tell us what you learned from it?\n(c) I see what you mean about feeling awful, but I think that feeling fades. A week later you can look back calmly, and because the failure hurt, you are more likely to remember the lesson than you would be after a near miss.",
+  "mark_scheme": "(a) failure is hard to learn from because of strong feelings (1); near misses teach more because we are calm (1). (b) an open, relevant question that asks for an example, a reason or clarification (1). (c) a polite challenge that deals with his actual point (1); a reason or example that supports it (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-3.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Prepare part of a talk on this idea: \"Rules can make us more free.\" Write 120 to 150 words, as you would say them. Explain what the idea means, use two examples and deal with one difficulty in it.",
+  "marks": 8,
+  "model_answer": "It sounds like nonsense, doesn't it? A rule tells you what you can't do. So how could it make you more free?\n\nThink of a road. Nobody enjoys a red light. But take every traffic light and every rule away, and you wouldn't feel free at that junction. You'd feel terrified, and you'd probably stay at home. The rule stops you for one minute so that you can cross the whole city.\n\nOr think of music. If each of us in the orchestra played whenever we liked, nobody would be free to make a symphony. We'd only be free to make a noise.\n\nNow, not every rule does this. A rule that says only some people may use the road takes freedom away. So the test, I think, is simple. Ask who the rule is for. If it protects everybody's choices, it is not a wall. It is a floor.",
+  "mark_scheme": "Explains the apparent contradiction clearly (1); first example (1), linked to how the rule gives freedom (1); second, different example (1), linked to the idea (1); recognises a difficulty, such as unfair rules (1); reaches a conclusion that deals with the difficulty (1); clear spoken style that guides the listener, for example with questions or signposts (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-3.1.5",
+  "difficulty": "Intro",
+  "prompt": "You are telephoning for an ambulance. Which opening gives the operator the most useful information?",
+  "options": [
+   "Please hurry, something terrible has happened and I don't know what to do!",
+   "Hello, I hope I have the right number. I'd like to report an accident, please.",
+   "A man has fallen at 14 Mill Road. He's awake but he can't move his leg.",
+   "My neighbour was on a ladder, which I told him last week was a bad idea."
+  ],
+  "answer": "C",
+  "explanation": "The operator needs to know where to send help, what has happened and the person's condition, and this version gives all three at once. The others are natural things to say in a crisis, but none gives the place."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-3.1.5",
+  "difficulty": "Standard",
+  "prompt": "A visitor asks the way to the station. A local person says: \"Turn left where the old post office used to be.\" Why is this instruction not clear for the visitor?",
+  "options": [
+   "It depends on knowledge that a visitor does not have.",
+   "It uses formal words that a visitor may not understand.",
+   "It contains too many steps for a visitor to remember.",
+   "It gives the visitor an opinion instead of a direction."
+  ],
+  "answer": "A",
+  "explanation": "Only someone who has known the town for years could find a building that is no longer there. The words themselves are simple, there is only one step, and it is a real direction."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-3.1.5",
+  "difficulty": "Standard",
+  "prompt": "At an interview for a holiday job in a bookshop, you are asked why you want the job. Which answer is clearest and best suited to the situation?",
+  "options": [
+   "Um, well, it's a job, and I just kind of need one at the moment, really.",
+   "I enjoy helping people to find books, and I'd like to learn how a shop runs.",
+   "It has long been my profound ambition to dwell among volumes of literature.",
+   "My cousin worked here last year and she said it was easy, so here I am."
+  ],
+  "answer": "B",
+  "explanation": "It answers the question directly, gives two relevant reasons and sounds polite but natural. Two of the other answers are too casual for an interview, and one is so grand that it sounds insincere."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-3.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A speaker says this sentence aloud, stressing one word heavily:\n\n\"I didn't say she broke the cup.\"\n\nWhich word should be stressed to suggest that somebody else broke it?",
+  "options": [
+   "I",
+   "say",
+   "she",
+   "cup"
+  ],
+  "answer": "C",
+  "explanation": "Stressing \"she\" contrasts her with another person who did break it. Stressing \"I\" suggests that someone else made the accusation, stressing \"say\" suggests that it was only hinted at, and stressing \"cup\" suggests that she broke something different."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-3.1.5",
+  "difficulty": "Intro",
+  "prompt": "This announcement was made at a sports day. Rewrite it so that it is clear and brief. Write no more than 40 words.\n\n\"Right, hello, so, there's been a bit of a change, because of the rain, well, not the rain exactly but the mud, and so the long jump, which was going to be at two, is going to be at half past three, and it's in the hall now, not the field, so bring indoor shoes if you've got them, if you're in it.\"",
+  "marks": 5,
+  "model_answer": "Attention, please. The long jump has been moved because the field is muddy. It will now take place at half past three in the hall. If you are competing, please bring indoor shoes. Thank you.",
+  "mark_scheme": "States that the long jump has changed (1); new time, half past three (1); new place, the hall (1); competitors need indoor shoes (1); clear order, no unnecessary words and within 40 words (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-3.1.5",
+  "difficulty": "Standard",
+  "prompt": "You have found a lost dog. Its collar gives a telephone number but no name. Nobody answers, so you must leave a voice message. Write exactly what you would say, in 60 to 80 words.",
+  "marks": 6,
+  "model_answer": "Hello. My name is Chipo, and I think I have found your dog. He's small and brown, with one white ear, and this number is on his collar. I found him near the swimming pool on Park Street at about four o'clock today, Tuesday. He's safe and he's had some water. Please ring me on 555 0142. I'll say that again: 555 0142. I shall be at home all evening. Thank you. Goodbye.",
+  "mark_scheme": "Says who is calling and why, near the start (1); describes the dog so that the owner can be sure (1); says where and when it was found (1); gives a contact number or other clear way to reply (1); reassures or says what will happen next (1); clear, polite spoken style in a sensible order and close to the length (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-3.1.5",
+  "difficulty": "Standard",
+  "prompt": "You are going to read this aloud to a school assembly.\n\n\"For eleven days nobody heard from the boat. Eleven days. Then, on the twelfth morning, a boy looking for crabs heard someone singing.\"\n\nExplain how you would use your voice to make the reading effective. Refer to three different features, such as pace, pause, volume or stress, and to particular words.",
+  "marks": 6,
+  "model_answer": "I would repeat \"Eleven days\" more slowly and quietly than the first time, so that listeners feel how long the families had to wait. After it I would pause for about two seconds, because silence lets the audience imagine the worst. I would read \"a boy looking for crabs\" in a light, ordinary tone, and then stress the final word, \"singing\", because it is the surprise: it tells us that somebody is alive.",
+  "mark_scheme": "Three different features, 2 marks each: 1 for a feature applied to particular words and 1 for explaining the effect on listeners. For example: slower pace on the second \"Eleven days\" (1), stresses the length of the wait (1); a pause before \"Then\" (1), builds suspense (1); stress on \"singing\" (1), brings out the surprise or hope (1); lower volume on \"nobody heard\" (1), creates worry (1). Maximum 6."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EN-0500-3.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "The school concert on Friday has been cancelled because the hall roof is leaking. A new date has not been fixed. Your friend Zuva has practised a solo for three months.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write what you would say to announce the news to the whole school. Use 50 to 70 words.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Write what you would say to Zuva in private. Use 50 to 70 words.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) Good morning, everyone. I'm sorry to announce that Friday's concert has been cancelled, because the roof of the hall is leaking and the building isn't safe. We don't yet have a new date, but we shall tell you as soon as one is fixed. If you have bought a ticket, please keep it. Thank you to all the performers, who have worked so hard. You will be heard.\n(b) Zuva, I wanted to tell you before you heard it from somebody else. Friday's off. The hall roof is leaking. I know, I'm so sorry. I've heard you through that wall every evening since the summer, and you're ready. They're looking for another date, and nobody can say when yet. Do you want to talk about it, or shall we just walk for a bit?",
+  "mark_scheme": "(a) gives the cancellation and the reason clearly (1); says that there is no new date yet and what will happen next (1); formal, public tone that addresses everyone (1); concise and well ordered (1). (b) gives the news clearly and does not hide it (1); recognises what it means to Zuva in particular (1); warm, personal tone (1); invites a response or offers support (1)."
+ }
+]

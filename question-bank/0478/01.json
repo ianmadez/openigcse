@@ -1,0 +1,1707 @@
+[
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-1.1.2",
+  "difficulty": "Standard",
+  "prompt": "A car park machine stores each ticket number as a 16-bit binary integer. One ticket is stored as 0000 0011 1010 1110.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Convert the ticket number to hexadecimal.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Convert the ticket number to denary. Show your working.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "The next ticket is numbered one higher. Give its number in hexadecimal.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Splitting into nibbles: 0011 = 3, 1010 = A and 1110 = E, so the number is 3AE (or 03AE).\n(b) 3AE = 3 × 256 + 10 × 16 + 14 = 768 + 160 + 14 = 942.\n(c) 3AF",
+  "mark_scheme": "(a) 3AE or 03AE (1)\n(b) correct place values added, for example 768 + 160 + 14 or 512 + 256 + 128 + 32 + 8 + 4 + 2 (1); 942 (1)\n(c) 3AF (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-1.1.2",
+  "difficulty": "Standard",
+  "prompt": "Leila converts denary 173 to hexadecimal. Her working is: 173 ÷ 16 = 10 remainder 13, so the answer is 1013.\nExplain Leila's mistake, give the correct hexadecimal value, and show the 8-bit binary value that confirms it.",
+  "marks": 3,
+  "model_answer": "The division is right, but each hexadecimal digit must be a single symbol, so 10 is written as A and 13 as D. The correct value is AD. In binary A is 1010 and D is 1101, so 173 is 1010 1101, and 128 + 32 + 8 + 4 + 1 = 173.",
+  "mark_scheme": "values 10 to 15 must be written as the single digits A to F (1); AD (1); 1010 1101 (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-1.1.3",
+  "difficulty": "Standard",
+  "prompt": "A web designer chooses a blue for a sailing club's site. The colour is stored as three 8-bit values: red 30, green 144 and blue 255.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write the six-digit hexadecimal code for this colour, in the order red, green, blue.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why the designer types colours in hexadecimal instead of binary.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "A trainee says the colour takes up less memory because it was typed in hexadecimal. Explain why the trainee is wrong.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) 30 = 1E, 144 = 90 and 255 = FF, so the code is 1E90FF.\n(b) The hexadecimal code has 6 digits where the binary has 24, so it is quicker to type and the designer is less likely to make a mistake in it.\n(c) The computer converts the code to binary, so the colour is still stored as the same 24 bits.",
+  "mark_scheme": "(a) 1E (1); 90 (1); FF, with the three pairs in the correct order (1)\n(b) hexadecimal is a shorter representation, 6 digits instead of 24 (1); so it is easier to read or type with fewer errors (1)\n(c) the value is still stored in binary, using the same 24 bits (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-1.1.3",
+  "difficulty": "Standard",
+  "prompt": "A network technician copies the MAC address of a printer onto a paper form. The address is written as 12 hexadecimal digits.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the number of bits in the MAC address.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "On an older form the technician had to copy the address in binary. Explain why mistakes were more likely, and harder to spot, on that form.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "State two other uses of hexadecimal in computer science, apart from MAC addresses and colour codes.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) 12 × 4 = 48 bits\n(b) The binary address is a long string of 48 digits that are all 0 or 1, so it is easy to miss out or repeat a digit. Because the whole string looks alike, a person comparing the two copies is unlikely to notice the difference.\n(c) Error codes shown by an operating system, and IPv6 addresses.",
+  "mark_scheme": "(a) 48 (1)\n(b) binary has many more digits to copy, so one is easily missed or repeated (1); only 0 and 1 are used, so an error does not stand out when the copies are compared (1)\n(c) any two from: error codes, IPv6 addresses, memory addresses or memory dumps, assembly language or machine code, URL character codes (2)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-1.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Two gates at a stadium count the people entering. Each count is held as an 8-bit binary integer.\nGate 1: 0110 1110\nGate 2: 0101 0111",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Add the two counts using binary addition. Show your carries.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Gate 3 has counted 0101 1010 people. This is added to the total from part (a) in an 8-bit register. Give the 8 bits left in the register.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why the value in the register is now wrong.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Working from the right, there is a carry out of each of the columns worth 2, 4, 8, 16, 32 and 64. The sum is 1100 0101. Check in denary: 110 + 87 = 197.\n(b) 1100 0101 + 0101 1010 = 1 0001 1111, so the register holds 0001 1111.\n(c) The true total is 287. The largest value that 8 bits can hold is 255, so a ninth bit is needed. That bit is lost, which is an overflow error.",
+  "mark_scheme": "(a) correct carries shown (1); one correct nibble (1); 1100 0101 (1)\n(b) 0001 1111 (1)\n(c) the total of 287 is greater than 255, the largest value 8 bits can represent (1); the ninth bit cannot be stored, so an overflow error occurs (1)"
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "CS-0478-1.1.4",
+  "difficulty": "Standard",
+  "prompt": "An 8-bit register holds 1011 0100. Find, as an 8-bit binary integer, the largest value that can be added to it without causing an overflow. Show your working and explain why a value one larger would overflow.",
+  "marks": 3,
+  "model_answer": "1011 0100 is 128 + 32 + 16 + 4 = 180. The largest 8-bit value is 255, and 255 − 180 = 75, which is 0100 1011. Adding 76 would give 256, which needs 9 bits, so it could not be stored.",
+  "mark_scheme": "converts to 180 and subtracts from 255, or finds the bits needed to make 1111 1111 (1); 0100 1011 (1); adding one more gives 256, which needs a ninth bit (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-1.1.5",
+  "difficulty": "Standard",
+  "prompt": "A register holds the positive binary integer 0001 0110. A programmer uses logical shifts to multiply it.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State the shift that multiplies the integer by 8, and give the contents of the register after it.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "One more left shift of 1 place is carried out. Give the new contents of the register and the denary value it represents.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why the value in part (b) is not twice the value before that shift.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) A logical left shift of 3 places. The register then holds 1011 0000.\n(b) 0110 0000, which is 64 + 32 = 96.\n(c) The most significant bit was a 1. It was pushed out of the register and lost, so 176 did not become 352.",
+  "mark_scheme": "(a) logical left shift of 3 places (1); 1011 0000 (1)\n(b) 0110 0000 (1); 96 (1)\n(c) a 1 was lost from the most significant end of the register (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-1.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "After a logical right shift of 3 places, a register holds 0001 0011. The three bits lost, read from left to right, were 101.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Work out the 8-bit value that was in the register before the shift.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Compare the denary values before and after the shift, and explain why the new value is not exactly one eighth of the old one.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "The register is now shifted 3 places left. State the result in binary, and explain why the original value does not return.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) 1001 1101\n(b) The value was 157 and is now 19. Dividing 157 by 8 gives 19.625. The bits shifted out held the remainder, so only the whole number part is left.\n(c) The register holds 1001 1000. Zeros are shifted in on the right, so the lost bits 101 are not recovered.",
+  "mark_scheme": "(a) 1001 1101 (1)\n(b) 157 before (1); 19 after (1); the bits lost represented the remainder, so only the whole number part of 19.625 is kept (1)\n(c) 1001 1000 (1); zeros are shifted in and the lost bits are not recovered (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-1.1.6",
+  "difficulty": "Standard",
+  "prompt": "A vaccine freezer stores its temperature, in whole degrees Celsius, as an 8-bit two's complement integer.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "At midnight the temperature is −37. Show how this is stored.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "At noon the stored value is 1110 1001. Convert this to denary.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "State whether the freezer became warmer or colder between midnight and noon, and by how many degrees.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) 37 is 0010 0101. Inverting the bits gives 1101 1010, and adding 1 gives 1101 1011.\n(b) −128 + 64 + 32 + 8 + 1 = −23\n(c) It became warmer by 14 degrees.",
+  "mark_scheme": "(a) correct method, for example 0010 0101 with bits inverted and 1 added, or −128 + 91 (1); 1101 1011 (1)\n(b) uses −128 as the value of the most significant bit, or inverts and adds 1 (1); −23 (1)\n(c) warmer by 14 degrees (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-1.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Tomás reads the 8-bit two's complement integer 1000 0110 as −6. He says: \"The first 1 means negative, and the other bits make 6.\"\nExplain his mistake, give the correct denary value, and show how −6 should be represented.",
+  "marks": 4,
+  "model_answer": "In two's complement the most significant bit is not just a sign. It has the place value −128, and the other bits are added to it. So 1000 0110 is −128 + 4 + 2 = −122. To represent −6, write 6 as 0000 0110, invert it to get 1111 1001 and add 1, giving 1111 1010.",
+  "mark_scheme": "the most significant bit has a place value of −128, not just a minus sign (1); −122 (1); correct method for −6, such as invert and add 1 or −128 + 122 (1); 1111 1010 (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-1.2.1",
+  "difficulty": "Standard",
+  "prompt": "In the ASCII character set the letter K has the denary code 75. The codes for the capital letters run in alphabetical order.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Work out the denary code for the letter R.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Give the code for R as an 8-bit binary value.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "A badge printer receives the text RK. Describe how this text is represented in the computer.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) R is 7 letters after K, so its code is 75 + 7 = 82.\n(b) 0101 0010\n(c) Each character is replaced by its own code from the character set. The codes are stored in binary in the order of the letters, so RK is 0101 0010 followed by 0100 1011.",
+  "mark_scheme": "(a) 82 (1)\n(b) 0101 0010 (1)\n(c) each character has its own unique code from the character set (1); the codes are stored as binary in the order of the text (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-1.2.1",
+  "difficulty": "Standard",
+  "prompt": "A messaging app used in Addis Ababa stores text as 7-bit ASCII. Users ask to write in Amharic and to use emojis. The developer decides to change to Unicode.\nExplain why the change is needed, and describe one drawback of it.",
+  "marks": 4,
+  "model_answer": "ASCII with 7 bits has only 128 codes, which cover English letters, digits and punctuation. There is no code for an Amharic character or an emoji, so they cannot be stored. Unicode has far more codes and includes the characters of many languages and emojis. The drawback is that Unicode uses more bits for each character, so messages take more storage and more data to send.",
+  "mark_scheme": "7-bit ASCII can represent only 128 characters (1); it has no codes for Amharic characters or emojis (1); Unicode represents many more characters, including other languages and emojis (1); Unicode uses more bits per character, so messages need more storage or bandwidth (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-1.2.2",
+  "difficulty": "Standard",
+  "prompt": "A ranger records the call of an owl on a digital recorder.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how the sound of the call is turned into data the recorder can store.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "The ranger changes the sample rate from 8,000 to 44,100 samples per second. Explain two effects of this change.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The recorder samples the sound wave, measuring its amplitude at regular intervals. Each measurement is given the nearest value available at the sample resolution. The values are stored in order as binary numbers.\n(b) The recording is closer to the real call because the wave is measured more often. The file is larger because there are more samples to store for each second.",
+  "mark_scheme": "(a) the sound wave is sampled at regular intervals (1); the amplitude is measured at each sample (1); each value is stored as a binary number (1)\n(b) the recording is more accurate because the samples are closer together (1); the file is larger because more samples are stored each second (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-1.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "An audiobook studio changes its sample resolution from 8 bits to 16 bits. The sample rate and the length of each track stay the same.\nCalculate the number of different amplitude values available before and after the change, and explain the effect on the quality and the size of the files.",
+  "marks": 4,
+  "model_answer": "With 8 bits there are $2^8 = 256$ possible values, and with 16 bits there are $2^{16} = 65\\,536$. Each measured amplitude can be stored much closer to its true value, so the playback sounds more like the original. Every sample now takes twice as many bits, so the files are twice the size.",
+  "mark_scheme": "256 values before (1); 65,536 values after (1); each amplitude is stored more accurately, so quality is better (1); each sample uses twice as many bits, so the file size doubles (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-1.2.3",
+  "difficulty": "Standard",
+  "prompt": "A small icon for a sports watch is 4 pixels wide and 3 pixels high. Each pixel is stored as a 2-bit code: 00 is white, 01 is blue, 10 is green and 11 is black.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the number of bits needed to store the pixels of the icon.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "The second row is stored as 0111 1101. List the colours of the four pixels from left to right.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "The designer now wants the icon to use six colours. Explain why the colour depth must change, and state the smallest colour depth that will work.",
+    "marks": 2
+   },
+   {
+    "label": "d",
+    "prompt": "State the effect of this change on the number of bits needed for the pixels.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) 4 × 3 × 2 = 24 bits\n(b) Blue, black, black, blue\n(c) Two bits give only 4 different codes, which is not enough for 6 colours. Three bits give 8 codes, so the smallest colour depth is 3 bits.\n(d) It rises from 24 to 4 × 3 × 3 = 36 bits.",
+  "mark_scheme": "(a) 24 (1)\n(b) blue, black, black, blue (1)\n(c) 2 bits can represent only 4 colours (1); 3 bits (1)\n(d) it increases to 36 bits (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-1.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A botanist has two scans of the same pressed flower.\nScan 1: 4000 × 3000 pixels, 8-bit colour depth\nScan 2: 2000 × 1500 pixels, 24-bit colour depth\nCompare the two scans, and state with a reason which one is better for judging the exact shade of the petals.",
+  "marks": 4,
+  "model_answer": "Scan 1 has a higher resolution, 12 million pixels against 3 million, so it shows finer detail and stays sharper when enlarged. Scan 2 has a greater colour depth. Its 24 bits give over 16 million colours, while 8 bits give only 256. Scan 1 also has the larger pixel data, 96 million bits against 72 million. Scan 2 is better for judging the shade because its colours are closer to the real ones.",
+  "mark_scheme": "Scan 1 has more pixels, so it shows more detail (1); Scan 2 can represent far more colours, over 16 million compared with 256 (1); Scan 1 has more data to store, 96 million bits compared with 72 million (1); Scan 2 chosen because its colours are closer to the true shade (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-1.3.1",
+  "difficulty": "Standard",
+  "prompt": "A security camera has 3 GiB of memory. How many kibibytes is this?",
+  "options": [
+   "3,072",
+   "24,576",
+   "3,000,000",
+   "3,145,728"
+  ],
+  "answer": "D",
+  "explanation": "There are 1024 MiB in a gibibyte and 1024 KiB in a mebibyte, so 3 × 1024 × 1024 = 3,145,728 KiB. Multiplying by 1024 only once gives the number of mebibytes."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-1.3.1",
+  "difficulty": "Standard",
+  "prompt": "A text file has a size of 6 KiB. How many nibbles does it contain?",
+  "options": [
+   "3,072",
+   "6,144",
+   "12,288",
+   "49,152"
+  ],
+  "answer": "C",
+  "explanation": "6 KiB is 6 × 1024 = 6,144 bytes. A nibble is 4 bits, so there are two in every byte: 6,144 × 2 = 12,288."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "CS-0478-1.3.1",
+  "difficulty": "Standard",
+  "prompt": "A radio telescope produces 5 PiB of data in a year. The data is copied to drives that hold 20 TiB each. Calculate the number of drives needed. Show your working.",
+  "marks": 3,
+  "model_answer": "1 PiB = 1024 TiB, so 5 PiB = 5 × 1024 = 5120 TiB. 5120 ÷ 20 = 256 drives.",
+  "mark_scheme": "uses 1024 TiB in 1 PiB (1); 5120 ÷ 20 (1); 256 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-1.3.2",
+  "difficulty": "Standard",
+  "prompt": "An image is 512 pixels wide and 256 pixels high. Its colour depth is 16 bits. What is the size of the image data in kibibytes?",
+  "options": [
+   "128 KiB",
+   "256 KiB",
+   "262 KiB",
+   "2,048 KiB"
+  ],
+  "answer": "B",
+  "explanation": "512 × 256 × 16 bits = 2,097,152 bits. Dividing by 8 gives 262,144 bytes, and dividing by 1024 gives 256 KiB. Leaving out the division by 8 gives 2,048, and dividing by 1000 gives 262."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-1.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A voice message lasts 2 minutes. It is recorded in one channel at 8,192 samples per second with a sample resolution of 16 bits. What is its file size in mebibytes?",
+  "options": [
+   "0.03 MiB",
+   "1.875 MiB",
+   "1.97 MiB",
+   "15 MiB"
+  ],
+  "answer": "B",
+  "explanation": "8,192 × 16 × 120 = 15,728,640 bits, which is 1,966,080 bytes. Dividing by 1024 twice gives 1.875 MiB. The track length must be in seconds, and the bits must be divided by 8."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-1.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A museum guide app has 100 exhibits. Each exhibit has one image and one spoken track. No compression is used.\nImage: 2048 × 1024 pixels, 24-bit colour depth\nTrack: 64 seconds, 32,768 samples per second, 16-bit sample resolution, one channel",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the size of one image in mebibytes. Show your working.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the size of one track in mebibytes. Show your working.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Show whether all the images and tracks fit in 1 GiB of storage.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) 2048 × 1024 × 24 ÷ 8 = 6,291,456 bytes. 6,291,456 ÷ 1024 ÷ 1024 = 6 MiB.\n(b) 32,768 × 16 × 64 ÷ 8 = 4,194,304 bytes. 4,194,304 ÷ 1024 ÷ 1024 = 4 MiB.\n(c) 100 × (6 + 4) = 1000 MiB. 1 GiB is 1024 MiB, so they fit, with 24 MiB to spare.",
+  "mark_scheme": "(a) 2048 × 1024 × 24 with division by 8 and by 1024 twice (1); 6 MiB (1)\n(b) 32,768 × 16 × 64 with division by 8 and by 1024 twice (1); 4 MiB (1)\n(c) 1000 MiB in total (1); compared with 1024 MiB, so they fit (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-1.3.3",
+  "difficulty": "Intro",
+  "prompt": "A news site compresses the photographs on its home page. How does this help a reader with a slow mobile connection?",
+  "options": [
+   "Less data is sent, so the page loads sooner",
+   "The speed of the reader's connection increases",
+   "The photographs gain detail when they arrive",
+   "The data is scrambled, so it cannot be read by others"
+  ],
+  "answer": "A",
+  "explanation": "Compression makes the files smaller, so they need less bandwidth and take less time to send. The connection itself is no faster, and compression is not encryption."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-1.3.3",
+  "difficulty": "Standard",
+  "prompt": "A 90 MiB video is compressed to 30 MiB before it is sent over a connection that carries 2 MiB each second. How much shorter is the transmission time?",
+  "options": [
+   "15 seconds",
+   "30 seconds",
+   "45 seconds",
+   "60 seconds"
+  ],
+  "answer": "B",
+  "explanation": "The original takes 90 ÷ 2 = 45 seconds and the compressed file takes 30 ÷ 2 = 15 seconds, so 30 seconds are saved."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-1.3.3",
+  "difficulty": "Standard",
+  "prompt": "A wildlife camera in a remote valley stores hundreds of images on a memory card. Every night it sends them over a satellite link that is slow and charged by the mebibyte. Explain three benefits of compressing the images.",
+  "marks": 3,
+  "model_answer": "Compressed images are smaller, so more of them fit on the card before it is full. Each image takes less time to send over the slow link. Fewer mebibytes are transmitted, so the link costs less.",
+  "mark_scheme": "less storage space needed, so more images fit on the card (1); shorter transmission time over the slow link (1); less data or bandwidth used, so the charge is lower (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-1.3.4",
+  "difficulty": "Standard",
+  "prompt": "Each option is a row of 12 pixels, with W for white and B for black. Which row is reduced the most by run length encoding?",
+  "options": [
+   "WWBBWWBBWWBB",
+   "WWWWWWWBBBBB",
+   "WBWBWBWBWBWB",
+   "WWWBBWWWWBBB"
+  ],
+  "answer": "B",
+  "explanation": "Run length encoding stores each run as a count and a value. The row with only two runs, 7 white and 5 black, needs the fewest entries. A row that changes at every pixel would become larger."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-1.3.4",
+  "difficulty": "Standard",
+  "prompt": "Which file must be compressed with a lossless method?",
+  "options": [
+   "The source code of a payroll program",
+   "A holiday photograph for a web page",
+   "A song streamed to a mobile phone",
+   "A video clip shown on an advertising screen"
+  ],
+  "answer": "A",
+  "explanation": "Source code must come back exactly as it was, because one missing character can stop the program from working. A small loss of detail in a picture, song or video is hardly noticed."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-1.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A weather map uses one byte for each pixel. One row of 16 pixels is: 7 white, 1 black, 6 white, 2 grey. The row is compressed with run length encoding. Each run is stored as one byte for the count and one byte for the colour.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the number of bytes needed for the row before and after compression.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why this method is lossless.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "A photograph of the same area is made smaller by reducing its colour depth from 24 bits to 8 bits. Explain how this reduces the file size, and why the method is lossy.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) Before: 16 pixels × 1 byte = 16 bytes. After: 4 runs × 2 bytes = 8 bytes.\n(b) The count and colour of every run are kept, so the exact original row can be rebuilt.\n(c) Each pixel is stored in 8 bits instead of 24, so the pixel data is a third of its original size. Many similar shades are replaced by one of 256 colours. The original shades are permanently removed and cannot be recovered.",
+  "mark_scheme": "(a) 16 bytes before (1); 8 bytes after (1)\n(b) the original row can be rebuilt exactly, with no data permanently lost (1)\n(c) fewer bits are stored for each pixel (1); similar shades are merged into a smaller set of colours (1); the original colour data is permanently removed and cannot be restored (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-2.1.1",
+  "difficulty": "Intro",
+  "prompt": "The four packets of a web page arrive at a laptop in the order 3, 1, 4, 2. Which part of each packet lets the laptop put the page back together correctly?",
+  "options": [
+   "The payload",
+   "The packet number",
+   "The destination address",
+   "The originator's address"
+  ],
+  "answer": "B",
+  "explanation": "The packet number in the header gives each packet's place in the sequence, so the packets can be reordered once the last one has arrived. The addresses only say where a packet is going and where it came from."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-2.1.1",
+  "difficulty": "Standard",
+  "prompt": "Which statement about packet switching is correct?",
+  "options": [
+   "Every packet of a file has to follow the same route",
+   "A packet is held back until the one before it arrives",
+   "Routers choose a route for each packet separately",
+   "Each router rebuilds the whole file before passing it on"
+  ],
+  "answer": "C",
+  "explanation": "Routers direct each packet independently, so packets of one file can take different routes and arrive out of order. Only the receiving device puts the file back together."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-2.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A photographer in Lusaka sends a photograph to a magazine in Oslo. The file is sent using packet switching.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how the photograph gets from the photographer's computer to the magazine's computer.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "A link between two routers fails while the packets are being sent. Explain why the photograph can still arrive complete.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The file is split into packets, and each packet is given a header with the destination address, a packet number and the originator's address. Routers send each packet on towards Oslo, and packets may take different routes. The packets may arrive out of order. When the last packet has arrived they are put back in order using the packet numbers.\n(b) The packets do not depend on one fixed route. The routers send the remaining packets around the failed link by another route, and any packet that was lost can be sent again.",
+  "mark_scheme": "(a) the file is broken down into packets (1); each packet has a header holding the addresses and packet number (1); routers control the route of each packet, so routes may differ (1); packets are reordered once the last one has arrived (1)\n(b) there is no single fixed route for the packets (1); routers can direct packets along a different route, or lost packets can be sent again (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-2.1.2",
+  "difficulty": "Intro",
+  "prompt": "Forklift drivers and the office in a warehouse share one radio channel. Anyone can speak, but only one person at a time. Which method of data transmission is this?",
+  "options": [
+   "Simplex",
+   "Half-duplex",
+   "Full-duplex",
+   "Parallel"
+  ],
+  "answer": "B",
+  "explanation": "Data travels in both directions but not at the same time, which is half-duplex. In full-duplex, both ends could speak at once."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-2.1.2",
+  "difficulty": "Standard",
+  "prompt": "Two buildings are joined by a 300 m cable. Why is serial transmission used instead of parallel transmission?",
+  "options": [
+   "Parallel transmission can carry data in only one direction",
+   "Serial transmission sends several bits at once along each wire",
+   "Bits sent on separate wires could arrive out of step over 300 m",
+   "Parallel transmission works only when the data is encrypted first"
+  ],
+  "answer": "C",
+  "explanation": "Over a long distance, bits sent at the same time on different wires can arrive at slightly different times, which is called skew. Serial transmission sends one bit at a time, so the bits stay in order."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-2.1.2",
+  "difficulty": "Standard",
+  "prompt": "A hospital uses two links.\nLink 1: a monitor beside a bed sends heart readings along a 60 m cable to a display. The display never sends anything back.\nLink 2: a doctor and a patient at home talk to each other in a video call.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State the two methods of data transmission that suit Link 1, and give a reason for each.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why Link 2 needs full-duplex transmission.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Serial, because over 60 m the bits sent along a single wire arrive in order without skew. Simplex, because the readings travel only from the monitor to the display.\n(b) Sound and pictures must travel both ways at the same time, so that the doctor and the patient can see each other and speak without waiting for a turn.",
+  "mark_scheme": "(a) serial (1); reliable over a long cable, with no skew (1); simplex (1); data travels in one direction only (1)\n(b) data travels in both directions (1); at the same time, so neither person has to wait (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-2.1.3",
+  "difficulty": "Intro",
+  "prompt": "How is data sent along the cable between a computer and a USB microphone?",
+  "options": [
+   "One bit after another",
+   "Eight bits at a time on eight wires",
+   "One whole file in a single signal",
+   "Two bytes at a time, one in each direction"
+  ],
+  "answer": "A",
+  "explanation": "USB stands for universal serial bus. It uses serial transmission, so the bits are sent one after another."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-2.1.3",
+  "difficulty": "Standard",
+  "prompt": "A technician plans to connect a temperature logger to a computer 30 m away with a single USB cable. What is the main problem with this plan?",
+  "options": [
+   "USB cannot provide power to a connected device",
+   "A USB cable carries data in only one direction",
+   "The distance is longer than a USB cable supports",
+   "The logger would need a new driver every time it is used"
+  ],
+  "answer": "C",
+  "explanation": "Standard USB cables are limited to a few metres, so 30 m is too far. USB can supply power, and a driver usually has to be loaded only once."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-2.1.3",
+  "difficulty": "Standard",
+  "prompt": "A shop buys a label printer that connects to its computer by USB.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe what happens on the computer when the printer is plugged in for the first time.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Explain one benefit and one drawback of using USB for the shop's printer.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The computer detects automatically that a device has been connected. It identifies the device and looks for a matching driver. The driver is loaded so the two can communicate, and if none is found the user is asked to install one.\n(b) The connector fits in only one way, so staff cannot plug the printer in wrongly. The cable can be only a few metres long, so the printer has to stand near the computer.",
+  "mark_scheme": "(a) the computer automatically detects that a device is connected (1); the device is identified and a matching driver is looked for (1); the driver is loaded, or the user is asked to install one (1)\n(b) one benefit explained, such as the connector cannot be fitted wrongly, power comes through the same cable, or USB is a standard found on most computers (1); one drawback explained, such as the short maximum cable length or slower transmission than some other connections (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-2.2.1",
+  "difficulty": "Intro",
+  "prompt": "A device sends 0110 1011. The receiver gets 0110 101. Which type of error has occurred?",
+  "options": [
+   "Data gain",
+   "Data loss",
+   "Data change",
+   "Overflow"
+  ],
+  "answer": "B",
+  "explanation": "Eight bits were sent and seven arrived, so a bit has been lost. In data change there would still be eight bits, but with a different value."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-2.2.1",
+  "difficulty": "Standard",
+  "prompt": "An exam board's file of marks is correct when it is sent. Why should the receiving school's computer still check it for errors?",
+  "options": [
+   "Sending the file rounds its marks to whole numbers",
+   "The receiver must convert the file from hexadecimal",
+   "The file is deleted from the board's computer when it is sent",
+   "Interference on the way may have altered some of the bits"
+  ],
+  "answer": "D",
+  "explanation": "Interference during transmission can cause bits to be lost, gained or changed, even when the original was correct. A check after transmission finds this before the marks are used."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-2.2.1",
+  "difficulty": "Standard",
+  "prompt": "A smart electricity meter sends the number of units used as an 8-bit binary integer.\nSent: 0100 1100\nReceived: 0110 1100",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Name the type of error that has occurred, and state how it could have been caused.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "The company does not check the data after transmission. Explain what this error means for the customer, using denary values in your answer.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) Data change. Interference in the transmission could have turned a 0 into a 1.\n(b) The meter sent 76 units, but 108 were received. The customer would be billed for 32 units that were not used, and nobody would know that the reading was wrong.",
+  "mark_scheme": "(a) data change (1); interference during transmission (1)\n(b) 76 sent and 108 received (1); the customer is charged for 32 units too many (1); the company does not know that the data is wrong (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-2.2.2",
+  "difficulty": "Standard",
+  "prompt": "Two devices use even parity. Which byte must contain an error when it arrives?",
+  "options": [
+   "0011 0110",
+   "0110 1011",
+   "1001 0110",
+   "1110 0111"
+  ],
+  "answer": "B",
+  "explanation": "With even parity every byte should have an even number of 1s. 0110 1011 has five 1s, so at least one bit has changed. The other bytes have four or six 1s."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-2.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "After an echo check, the sender finds that the returned data does not match the data it sent. What can the sender not tell from this result?",
+  "options": [
+   "Whether the data should be sent again",
+   "Whether the two copies are different",
+   "Whether the receiver got the right data",
+   "Whether an error has happened at all"
+  ],
+  "answer": "C",
+  "explanation": "The error could have happened on the way to the receiver or on the way back. If it happened on the way back, the receiver already holds correct data."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-2.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Four bytes are sent with even parity, followed by a parity byte. The first bit of each byte is its parity bit. The block is received as:\nByte 1: 0110 1010\nByte 2: 0011 0011\nByte 3: 0100 0101\nByte 4: 1111 0000\nParity byte: 1110 0100",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "One bit was changed during transmission. Identify the byte and the position of the bit, counting from the left.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain how you found the bit.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Describe how a checksum could be used to check the same data.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) The bit is in byte 3, fifth from the left.\n(b) Byte 3 has three 1s, which is odd, so the error is in that row. Counting down the columns, only the fifth column has an odd number of 1s. The changed bit is where that row and column cross.\n(c) The sender calculates a value from the block of data with an agreed algorithm, and sends the value with the data. The receiver does the same calculation on the data it receives. If the two values are different, an error has occurred.",
+  "mark_scheme": "(a) byte 3 (1); bit 5 (1)\n(b) byte 3 has an odd number of 1s (1); column 5 has an odd number of 1s, and the error is where they cross (1)\n(c) a value is calculated from the data before sending, and sent with it (1); the receiver repeats the calculation on the received data (1); the two values are compared, and a difference shows an error (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-2.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A locker code has four digits and a check digit. The check digit is the remainder when the sum of the four digits is divided by 10. The correct digits are 4826. Which mistake would this check digit fail to detect?",
+  "options": [
+   "Typing 4836",
+   "Typing 4286",
+   "Typing 4926",
+   "Typing 4825"
+  ],
+  "answer": "B",
+  "explanation": "Swapping two digits leaves the sum at 20, so the check digit still matches. Changing one digit changes the sum and the remainder. This is why real systems give each position a different weight."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-2.2.3",
+  "difficulty": "Standard",
+  "prompt": "A cashier types a long bar code number by hand because the label is torn, and enters one digit wrongly. The till rejects the number at once. Which method has detected the mistake?",
+  "options": [
+   "Check digit",
+   "Echo check",
+   "Parity check",
+   "Automatic repeat query"
+  ],
+  "answer": "A",
+  "explanation": "The till recalculates the check digit from the digits typed and compares it with the last digit. The other methods check for errors in data transmission, not in data entry."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-2.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "The first nine digits of a book's 10-digit ISBN are 0 3 1 8 5 2 6 4 7. The check digit is worked out as follows.\nMultiply the digits, from left to right, by 10, 9, 8, 7, 6, 5, 4, 3 and 2.\nAdd the results and find the remainder when the total is divided by 11.\nSubtract the remainder from 11.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the check digit. Show your working.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Describe how a library computer uses the check digit when a librarian types in the full ISBN.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) 0 + 27 + 8 + 56 + 30 + 10 + 24 + 12 + 14 = 181. 181 ÷ 11 = 16 remainder 5. 11 − 5 = 6, so the check digit is 6.\n(b) The computer calculates the check digit again from the first nine digits typed. It compares the result with the tenth digit typed. If they differ, it rejects the ISBN and asks for it again. If they match, it accepts the number.",
+  "mark_scheme": "(a) total of 181 (1); remainder of 5 (1); check digit of 6 (1)\n(b) recalculates the check digit from the first nine digits (1); compares it with the check digit typed (1); rejects the entry or shows an error if they are different (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-2.2.4",
+  "difficulty": "Standard",
+  "prompt": "A sender using automatic repeat query (ARQ) transmits a packet and starts a timer. The time limit is reached and nothing has come back. What does the sender do?",
+  "options": [
+   "Sends the next packet in the sequence",
+   "Sends the same packet again",
+   "Sends a negative acknowledgement",
+   "Closes the connection to the receiver"
+  ],
+  "answer": "B",
+  "explanation": "If no acknowledgement arrives before the timeout, the sender assumes that the packet did not arrive and transmits it again. Acknowledgements are sent by the receiver, not the sender."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-2.2.4",
+  "difficulty": "Standard",
+  "prompt": "In an ARQ system, when does the receiver send a negative acknowledgement?",
+  "options": [
+   "When the last packet of a file has arrived",
+   "When no data has arrived for a set time",
+   "When it needs the sender to work faster",
+   "When its check finds an error in the data"
+  ],
+  "answer": "D",
+  "explanation": "The receiver checks each packet for errors. A negative acknowledgement tells the sender that an error was found, so the data must be sent again."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-2.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A weather balloon sends three packets to a ground station using automatic repeat query (ARQ). Packet 1 arrives without error. Packet 2 arrives with one bit changed. Packet 3 is lost and never arrives.\nDescribe what happens for each packet until the ground station has all the data.",
+  "marks": 5,
+  "model_answer": "The ground station checks packet 1, finds no error and sends a positive acknowledgement. Its check on packet 2 finds the changed bit, so it sends a negative acknowledgement and the balloon sends packet 2 again. The ground station cannot acknowledge packet 3, because it never arrived. When the timeout is reached with no acknowledgement, the balloon sends packet 3 again. This continues until every packet has a positive acknowledgement.",
+  "mark_scheme": "the receiver checks each packet for errors (1); a positive acknowledgement is sent for packet 1 (1); a negative acknowledgement is sent for packet 2 and it is sent again (1); no acknowledgement is received for packet 3 before the timeout (1); so packet 3 is sent again (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-2.3.1",
+  "difficulty": "Standard",
+  "prompt": "A clinic encrypts test results before emailing them. A hacker copies the packets as they travel. What does the encryption achieve?",
+  "options": [
+   "The hacker is blocked from copying the packets",
+   "The hacker cannot make sense of the copied data",
+   "The hacker's copy is deleted after a short time",
+   "The hacker's address is reported to the clinic"
+  ],
+  "answer": "B",
+  "explanation": "Encryption does not stop data from being intercepted. It scrambles the data so that it is meaningless to anyone without the key."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-2.3.1",
+  "difficulty": "Intro",
+  "prompt": "Which of these transmissions has the greatest need for encryption?",
+  "options": [
+   "A bus timetable sent to a display at a bus stop",
+   "A rainfall forecast sent to a radio station",
+   "A list of opening hours sent to a map website",
+   "A passport number sent to a hotel by a guest"
+  ],
+  "answer": "D",
+  "explanation": "A passport number is private and could be used to steal someone's identity. The other data is meant to be public, so little harm is done if it is read."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-2.3.1",
+  "difficulty": "Standard",
+  "prompt": "A courier's handheld device receives customers' names, addresses and door entry codes over the mobile phone network. The manager says that encryption is unnecessary because the network has never been hacked.\nExplain why the data should be encrypted, and state one thing that encryption cannot do.",
+  "marks": 4,
+  "model_answer": "Data sent over a network could be intercepted, and the company might not know that it had happened. The door codes and addresses would let a criminal enter a customer's home. If the data is encrypted, anyone who intercepts it sees only meaningless characters unless they have the key. Encryption cannot stop the data from being intercepted.",
+  "mark_scheme": "data can be intercepted during transmission (1); the data is sensitive and could be misused, for example to enter homes (1); encryption makes the data meaningless without the key (1); it does not prevent interception, or deletion or corruption, of the data (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-2.3.2",
+  "difficulty": "Standard",
+  "prompt": "Two friends use a simple symmetric cipher. The key is 4, and each letter is replaced by the letter 4 places later in the alphabet. One friend receives LIPT. What was the original message?",
+  "options": [
+   "GDKO",
+   "HELP",
+   "KHOS",
+   "PMTX"
+  ],
+  "answer": "B",
+  "explanation": "In symmetric encryption the same key is used to decrypt, so each letter moves back 4 places: L to H, I to E, P to L and T to P. Moving forward again would give PMTX."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-2.3.2",
+  "difficulty": "Standard",
+  "prompt": "Amara sends Bongani a contract using asymmetric encryption. Which key does Amara use to encrypt it?",
+  "options": [
+   "Amara's public key",
+   "Amara's private key",
+   "Bongani's public key",
+   "Bongani's private key"
+  ],
+  "answer": "C",
+  "explanation": "Data encrypted with Bongani's public key can be decrypted only with the matching private key, which Bongani never shares. Amara cannot have that private key."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-2.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A bank has two million customers who send it payment instructions over the internet.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain why it would be a security risk for the bank to use one symmetric key with all its customers.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Describe how asymmetric encryption lets each customer send instructions safely.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) In symmetric encryption the same key encrypts and decrypts. The key would have to be given to every customer, so if one copy was intercepted or leaked, someone could decrypt every customer's instructions.\n(b) The bank has a public key and a private key that are linked. It gives the public key to all its customers. A customer's device encrypts the instructions with the public key. Only the bank's private key can decrypt them, and the bank keeps that key secret.",
+  "mark_scheme": "(a) the same key is used to encrypt and decrypt (1); the key has to be shared, so anyone who obtains it can decrypt all the data (1)\n(b) a matching pair of keys is used, one public and one private (1); the bank's public key is given to all the customers (1); the data is encrypted with the bank's public key (1); it can be decrypted only with the private key, which the bank keeps secret (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.1.1",
+  "difficulty": "Intro",
+  "prompt": "At a shop till, a bar code is scanned, the price is found and the new total is displayed. Which part of this is done by the CPU?",
+  "options": [
+   "Shining light onto the bar code",
+   "Adding the price to the total",
+   "Lighting the pixels of the display",
+   "Keeping the price list overnight"
+  ],
+  "answer": "B",
+  "explanation": "The CPU processes data and instructions, and adding the price is processing. Scanning is input, lighting the display is output, and keeping the list is the job of secondary storage."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.1.1",
+  "difficulty": "Standard",
+  "prompt": "What is a microprocessor?",
+  "options": [
+   "A circuit board that holds the RAM, ROM and ports",
+   "A chip that keeps data when the power is turned off",
+   "A small program that starts the computer",
+   "An integrated circuit that processes data on a single chip"
+  ],
+  "answer": "D",
+  "explanation": "A microprocessor is a type of integrated circuit on a single chip, and it carries out processing. The board that holds all the parts is the motherboard, and a chip that keeps data without power is a kind of storage."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-3.1.1",
+  "difficulty": "Standard",
+  "prompt": "A pianist presses a key on a digital piano, and the matching note is played through its speaker. Describe the role of the piano's CPU between the key press and the note.",
+  "marks": 3,
+  "model_answer": "The key press is input data, and the CPU receives it. The CPU processes the data by carrying out program instructions, for example to work out which note was pressed and how loudly. It then sends the result to be output, so that the speaker plays the note.",
+  "mark_scheme": "receives the input data from the key (1); processes the data by carrying out instructions, such as working out which note to play (1); sends the result to the output device (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.1.2",
+  "difficulty": "Standard",
+  "prompt": "At the start of a fetch-decode-execute cycle the program counter (PC) holds 57. Which register does the value 57 go to next?",
+  "options": [
+   "Memory data register (MDR)",
+   "Current instruction register (CIR)",
+   "Memory address register (MAR)",
+   "Accumulator (ACC)"
+  ],
+  "answer": "C",
+  "explanation": "57 is the address of the next instruction. It is copied to the MAR so that the location can be found in RAM. The MDR receives the contents of that location, not its address."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.1.2",
+  "difficulty": "Standard",
+  "prompt": "The control unit must tell RAM whether to read from a location or write to it. How does this signal reach RAM?",
+  "options": [
+   "Along the control bus",
+   "Along the data bus",
+   "Along the address bus",
+   "Through the accumulator"
+  ],
+  "answer": "A",
+  "explanation": "Signals that manage the other components, such as read and write, travel on the control bus. The address bus carries the location, and the data bus carries the contents."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-3.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A computer with a Von Neumann architecture is running a program. The program counter (PC) holds the address 120. The instruction stored at address 120 tells the CPU to add the number stored at address 205 to the value in the accumulator (ACC).",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how the instruction at address 120 is fetched into the current instruction register (CIR).",
+    "marks": 5
+   },
+   {
+    "label": "b",
+    "prompt": "Describe the part played by the control unit (CU), the arithmetic logic unit (ALU) and the ACC when this instruction is decoded and executed.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) The address 120 is copied from the PC to the MAR. It is sent to RAM along the address bus. The instruction stored at 120 is sent along the data bus to the MDR. It is then copied from the MDR to the CIR. The PC is increased by 1 so that it holds 121, the address of the next instruction.\n(b) The CU decodes the instruction in the CIR and sends the signals needed to fetch the number from address 205. The ALU adds this number to the value in the ACC. The result is stored in the ACC.",
+  "mark_scheme": "(a) address copied from the PC to the MAR (1); address sent to RAM on the address bus (1); the instruction is sent on the data bus to the MDR (1); the instruction is copied from the MDR to the CIR (1); the PC is incremented to 121 (1)\n(b) the CU decodes the instruction and sends control signals (1); the ALU carries out the addition (1); the ACC holds the value being added to and then the result (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.1.3",
+  "difficulty": "Intro",
+  "prompt": "A CPU core has a clock speed of 3.2 GHz. How many clock cycles does it complete each second?",
+  "options": [
+   "3,200",
+   "3,200,000",
+   "3,200,000,000",
+   "3,200,000,000,000"
+  ],
+  "answer": "C",
+  "explanation": "One gigahertz is one thousand million cycles per second, so 3.2 GHz is 3,200,000,000 cycles each second. 3,200,000 cycles would be 3.2 MHz."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A CPU with two cores is replaced by one with four cores of the same type and clock speed. A program runs faster, but not twice as fast. What is the best explanation?",
+  "options": [
+   "Each core must run at half its speed when four are present",
+   "Some of the program's instructions cannot run at the same time",
+   "The two extra cores are used only to store the program's data",
+   "The clock has to send its signal to one core at a time"
+  ],
+  "answer": "B",
+  "explanation": "Extra cores help only when instructions can be carried out at the same time. Some steps must wait for the result of an earlier step, and the cores also spend time communicating with each other."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-3.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A film student compares two laptops for editing video. The editing program can share its work between several cores.\nLaptop X: 2 cores, 3.6 GHz clock speed, 4 MiB cache\nLaptop Y: 6 cores, 2.8 GHz clock speed, 12 MiB cache\nExplain how each of the three features affects performance, and recommend a laptop.",
+  "marks": 5,
+  "model_answer": "Laptop Y has more cores, so it can carry out more instructions at the same time, and this program can use them. Laptop X has a higher clock speed, so each of its cores completes more cycles per second. Laptop Y has a larger cache, so more frequently used instructions and data are kept close to the CPU and less time is spent fetching from RAM. I recommend Laptop Y. Six cores and the larger cache outweigh the slower clock, because the program can share its work between cores.",
+  "mark_scheme": "each core can process a separate instruction at the same time, so more cores means more work done (1); a higher clock speed means more fetch-decode-execute cycles per second (1); cache holds frequently used data and instructions, for faster access than RAM (1); Laptop Y recommended (1); reason linked to the program sharing its work between cores (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.1.4",
+  "difficulty": "Intro",
+  "prompt": "What is an instruction set?",
+  "options": [
+   "The steps a user follows to install a program",
+   "The instructions waiting in RAM to be carried out",
+   "All the commands that a CPU is able to process",
+   "The rules for writing a high-level language"
+  ],
+  "answer": "C",
+  "explanation": "An instruction set is the complete list of commands, in machine code, that a particular CPU can process. The instructions waiting in RAM belong to a program, which uses commands from that list."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A simple CPU has an ADD command in its instruction set, but no command for multiplying. How could it still work out 6 × 14?",
+  "options": [
+   "By asking the operating system to add a multiply command",
+   "By storing the calculation until the program has finished",
+   "By sending the calculation to RAM to be worked out there",
+   "By carrying out a series of ADD commands to build the answer"
+  ],
+  "answer": "D",
+  "explanation": "Every task has to be broken down into commands that the CPU does have. Multiplying by 6 can be done by adding 14 six times. The instruction set is fixed for that CPU, and RAM only stores data."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-3.1.4",
+  "difficulty": "Standard",
+  "prompt": "A railway company has a machine code program for its ticket machines. It replaces the CPU in every machine with a CPU of a different type, and the program no longer runs. Explain why, and state what the company must do to the program.",
+  "marks": 3,
+  "model_answer": "Each type of CPU has its own instruction set, which is the list of machine code commands it can process. The program is made of commands from the old CPU's instruction set, and the new CPU does not recognise them. The program must be rewritten, or its source code translated again, into machine code for the new CPU.",
+  "mark_scheme": "each type of CPU has its own instruction set (1); the new CPU cannot process the machine code commands of the old one (1); the program must be rewritten or translated into machine code for the new CPU (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.1.5",
+  "difficulty": "Intro",
+  "prompt": "Which of these contains an embedded system rather than being a general purpose computer?",
+  "options": [
+   "A laptop used by an accountant",
+   "A tablet used for drawing and email",
+   "An electric pressure cooker with timed programs",
+   "A desktop computer in a public library"
+  ],
+  "answer": "C",
+  "explanation": "The controller in the cooker performs one dedicated job, which is managing the cooking. The other devices can run many different kinds of program."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.1.5",
+  "difficulty": "Standard",
+  "prompt": "Why is an embedded system a better choice than a general purpose computer for controlling a hearing aid?",
+  "options": [
+   "It does one dedicated job, so it can be small and use little power",
+   "It can run many programs at once, so it is useful to the wearer",
+   "It has a larger screen, so its settings are easier to read",
+   "It can be changed to do any task, so the hearing aid never dates"
+  ],
+  "answer": "A",
+  "explanation": "A hearing aid needs only one function, so the hardware can be cut down to exactly what that job requires. It is therefore small, cheap to run and easy on the battery."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-3.1.5",
+  "difficulty": "Standard",
+  "prompt": "A car park uses parking meters that each contain an embedded system. The car park's office uses a laptop. Compare the two computer systems.",
+  "marks": 4,
+  "model_answer": "The meter's embedded system performs a dedicated function, which is taking payments and printing tickets, while the laptop is general purpose and can be used for many tasks such as email and accounts. The meter's processor, memory and software are built into the machine, and its program is rarely changed. The user of the laptop can install and remove programs. The meter has only the inputs and outputs it needs, such as a coin sensor and a small display, so it can be cheaper and use less power than the laptop.",
+  "mark_scheme": "embedded system performs a dedicated function (1); laptop is general purpose and performs many functions (1); embedded system is built into the machine and its software is not usually changed by the user (1); one further comparison, such as the laptop user can install programs, or the meter needs less power, memory or cost (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.2.1",
+  "difficulty": "Standard",
+  "prompt": "A museum wants to make an exact digital copy of the shape of an ancient jug, so that visitors can turn it round on screen. Which input device is the most suitable?",
+  "options": [
+   "2D scanner",
+   "Digital camera",
+   "Optical mouse",
+   "3D scanner"
+  ],
+  "answer": "D",
+  "explanation": "A 3D scanner measures the shape of an object from all round and builds a digital model of it. A 2D scanner or a single photograph records only a flat image."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Workers in a cold store wear thick gloves that do not conduct electricity. They must select items by pressing on a display. Which input device is the most suitable?",
+  "options": [
+   "Resistive touch screen",
+   "Capacitive touch screen",
+   "Optical mouse",
+   "2D scanner"
+  ],
+  "answer": "A",
+  "explanation": "A resistive screen responds to pressure, which pushes two layers together, so it works with any glove. A capacitive screen needs a conductor such as a bare finger to change its electrical field."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-3.2.1",
+  "difficulty": "Standard",
+  "prompt": "A bus company installs a kiosk where passengers can manage their tickets without staff.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State what is meant by an input device.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Identify the most suitable input device for each task.\nTask 1: reading the square code on a ticket shown on a phone\nTask 2: recording a spoken complaint\nTask 3: taking a photograph for a student bus pass",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why the kiosk could not work without any input devices.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) A device that lets data be entered into a computer system.\n(b) Task 1: QR code scanner. Task 2: microphone. Task 3: digital camera.\n(c) The computer would receive no data from passengers, so it would have nothing to process and could not respond to them.",
+  "mark_scheme": "(a) a device that allows data to be entered into a computer (1)\n(b) QR code scanner (1); microphone (1); digital camera (1)\n(c) no data or commands could be entered, so there would be nothing to process (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.2.2",
+  "difficulty": "Intro",
+  "prompt": "The plastic catch on an old suitcase has broken, and the part is no longer sold. The owner has a digital model of it. Which output device can make a new one?",
+  "options": [
+   "Laser printer",
+   "3D printer",
+   "3D scanner",
+   "DLP projector"
+  ],
+  "answer": "B",
+  "explanation": "A 3D printer builds a solid object from a digital model, one layer at a time. A 3D scanner is an input device that could create the model but not the part."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.2.2",
+  "difficulty": "Standard",
+  "prompt": "A microprocessor at a dam decides that a sluice gate should open. Which output device is needed to move the gate?",
+  "options": [
+   "A level sensor",
+   "An LED screen",
+   "An actuator",
+   "A speaker"
+  ],
+  "answer": "C",
+  "explanation": "An actuator turns a signal from the microprocessor into physical movement. The level sensor is an input device, and a screen or speaker could only give a warning."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-3.2.2",
+  "difficulty": "Standard",
+  "prompt": "A theatre is buying output devices.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain why a computer system needs output devices.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "The theatre must print 5,000 copies of a black and white programme the evening before a show. Recommend an inkjet printer or a laser printer, and justify your choice.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) The computer holds its results as binary data, which people cannot see or use directly. An output device presents the results in a form they can use, such as an image, a sound or a printed page.\n(b) I recommend a laser printer. It prints large numbers of pages much faster than an inkjet, so the job can be finished in one evening. A toner cartridge prints many more pages than an ink cartridge, so there are fewer stops and each page costs less.",
+  "mark_scheme": "(a) results are held as digital data inside the computer (1); an output device presents them in a form that people can use, or acts on them (1)\n(b) laser printer (1); prints large volumes quickly (1); toner lasts for many more pages than an ink cartridge, so fewer changes are needed or the cost per page is lower (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.2.3",
+  "difficulty": "Standard",
+  "prompt": "A fuel pump must work out how many litres pass through its hose while a tank is filled. Which sensor is the most suitable?",
+  "options": [
+   "Level sensor",
+   "Pressure sensor",
+   "Flow sensor",
+   "Moisture sensor"
+  ],
+  "answer": "C",
+  "explanation": "A flow sensor measures the rate at which a liquid or gas moves through a pipe, so the volume delivered can be worked out. A level sensor would measure how full a tank is."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.2.3",
+  "difficulty": "Standard",
+  "prompt": "A laptop goes to sleep when its lid is closed. The lid has a small magnet inside it. Which sensor in the base of the laptop detects that the lid is closed?",
+  "options": [
+   "Light sensor",
+   "Acoustic sensor",
+   "Accelerometer",
+   "Magnetic field sensor"
+  ],
+  "answer": "D",
+  "explanation": "As the lid closes, its magnet comes near the base and the magnetic field there becomes stronger. An accelerometer in the base would not detect the lid, because the base stays still."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-3.2.3",
+  "difficulty": "Standard",
+  "prompt": "A mining company monitors its tunnels with sensors connected to a computer.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Identify a suitable sensor for each task.\nTask 1: finding a build-up of methane\nTask 2: detecting vibration in the roof supports\nTask 3: recording how loud the drilling is",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Explain two reasons for using sensors instead of sending a worker to take each reading.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Task 1: gas sensor. Task 2: accelerometer. Task 3: acoustic sensor.\n(b) Sensors take readings all the time, so a dangerous change is noticed at once. Workers do not have to go into an unsafe tunnel to take a reading.",
+  "mark_scheme": "(a) gas sensor (1); accelerometer (1); acoustic sensor (1)\n(b) readings are taken continuously or automatically, so changes are detected quickly (1); workers are kept out of danger, or human error in the readings is avoided (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.3.1",
+  "difficulty": "Standard",
+  "prompt": "Which of these does a laptop keep in ROM?",
+  "options": [
+   "The document being typed at the moment",
+   "The instructions needed to start it up",
+   "The photographs saved by its user",
+   "The web pages open in the browser"
+  ],
+  "answer": "B",
+  "explanation": "ROM is non-volatile, so the start-up instructions are still there each time the laptop is switched on. Work in use is held in RAM, and saved files are kept in secondary storage."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.3.1",
+  "difficulty": "Standard",
+  "prompt": "A power cut happens while a student is typing. The last paragraph, which was not saved, has gone when the computer restarts. Why?",
+  "options": [
+   "ROM is cleared each time the computer starts",
+   "The paragraph was too large for secondary storage",
+   "The CPU deletes data that has not been processed",
+   "RAM is volatile and loses its contents without power"
+  ],
+  "answer": "D",
+  "explanation": "Work in progress is held in RAM, which needs power to keep its contents. ROM does not lose data, and it never held the paragraph."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-3.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A voice-controlled speaker has both RAM and ROM. Explain why it needs each type of memory, and give two differences between them.",
+  "marks": 4,
+  "model_answer": "The speaker needs ROM to hold the instructions that start it up, because these must still be there after it has been unplugged. It needs RAM to hold the programs and data in use, such as the command it has just heard. RAM is volatile while ROM is non-volatile. RAM can be read from and written to, while ROM can normally only be read.",
+  "mark_scheme": "ROM holds the start-up instructions or firmware (1); RAM holds the data and programs currently in use (1); RAM is volatile and ROM is non-volatile (1); RAM can be read from and written to while ROM can only be read (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.3.2",
+  "difficulty": "Standard",
+  "prompt": "A game is installed on a computer's solid-state drive. What has to happen before the CPU can run it?",
+  "options": [
+   "The game must be copied into ROM",
+   "The drive must be connected straight to the CPU",
+   "The parts needed must be loaded into RAM",
+   "The game must be changed into source code"
+  ],
+  "answer": "C",
+  "explanation": "Secondary storage is not directly accessed by the CPU. Instructions are first loaded from it into RAM, which the CPU can access directly."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.3.2",
+  "difficulty": "Intro",
+  "prompt": "An e-book reader needs secondary storage as well as RAM. What is the main reason?",
+  "options": [
+   "Books must still be there after it is switched off",
+   "Pages must reach the CPU without passing through RAM",
+   "The screen can display only data in secondary storage",
+   "RAM is too slow to show a page of text"
+  ],
+  "answer": "A",
+  "explanation": "Secondary storage is non-volatile, so the books are kept when there is no power. RAM would lose them, although it is faster."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-3.3.2",
+  "difficulty": "Standard",
+  "prompt": "Dineo says: \"My new tablet has 16 GiB of RAM, so it does not need any secondary storage.\" Explain why Dineo is wrong.",
+  "marks": 3,
+  "model_answer": "RAM is volatile, so everything in it is lost when the tablet is switched off. The operating system, apps and files need to be kept permanently, and this is what secondary storage is for. When an app is needed, it is copied from secondary storage into RAM so that the CPU can use it.",
+  "mark_scheme": "RAM is volatile and loses its contents without power (1); the operating system, apps and files must be stored permanently (1); secondary storage is non-volatile, and data is loaded from it into RAM when needed (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.3.3",
+  "difficulty": "Standard",
+  "prompt": "How does a DVD drive tell a pit from a land on the surface of a disc?",
+  "options": [
+   "Pits are magnetised in the opposite direction to lands",
+   "Pits hold an electric charge and lands do not",
+   "The laser light is reflected back differently by each",
+   "The laser burns through pits but not through lands"
+  ],
+  "answer": "C",
+  "explanation": "A laser shines on the spinning disc, and a sensor detects how the light is reflected. Pits and lands reflect it differently, and this is read as binary. Magnetic and charge-based methods belong to other kinds of storage."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "How does a USB drive keep a bit of data when it is unplugged?",
+  "options": [
+   "By setting the magnetic direction of a spot on a platter",
+   "By changing how well a spot on a disc reflects light",
+   "By using a small battery to keep its RAM powered",
+   "By trapping electrons in the floating gate of a transistor"
+  ],
+  "answer": "D",
+  "explanation": "Flash memory uses transistors with a control gate and a floating gate. Electrons held in the floating gate stay there without power, and their presence or absence represents a 0 or a 1."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-3.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A film company stores its recordings on hard disk drives (HDDs). Its camera crews record onto SD cards.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how an HDD stores and reads data.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Give two reasons why SD cards suit the camera crews better than HDDs.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) An HDD has one or more platters coated with magnetic material, and they are divided into tracks and sectors. The platters spin. An arm moves the read/write head across them to the right track. The head uses an electromagnet to magnetise tiny areas of the surface when writing, and detects their magnetic direction when reading as 0s and 1s.\n(b) An SD card has no moving parts, so it is not damaged when a camera is knocked or shaken. It is also very small and light, so it fits inside a camera.",
+  "mark_scheme": "(a) platters with a magnetic surface divided into tracks and sectors (1); the platters spin (1); a read/write head is moved across the platters by an arm (1); electromagnets change or detect the magnetism of the surface to represent 0s and 1s (1)\n(b) no moving parts, so it is more durable when knocked (1); one further reason, such as small and light, lower power use, silent or faster access (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.3.4",
+  "difficulty": "Standard",
+  "prompt": "RAM is full and the user opens another program. What does the operating system do if it uses virtual memory?",
+  "options": [
+   "Moves pages that are not needed at the moment to secondary storage",
+   "Deletes the program that has been open for the longest time",
+   "Copies pages that are not needed at the moment into the ROM",
+   "Compresses the new program until it fits into the RAM"
+  ],
+  "answer": "A",
+  "explanation": "Virtual memory is an area of secondary storage used as if it were RAM. Pages not in use are moved there, and they are brought back when they are needed."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.3.4",
+  "difficulty": "Standard",
+  "prompt": "Why does a computer often run more slowly when it relies heavily on virtual memory?",
+  "options": [
+   "The CPU's clock speed falls whenever the RAM is full",
+   "Pages have to be encrypted before they leave RAM",
+   "Moving pages to and from secondary storage takes time",
+   "Programs in virtual memory need more instructions"
+  ],
+  "answer": "C",
+  "explanation": "Secondary storage is much slower to access than RAM. When pages are swapped again and again, the CPU has to wait for each transfer."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-3.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "An architect's computer has 8 GiB of RAM. The programs the architect wants open at the same time need 11 GiB in total.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State the smallest amount of virtual memory needed.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Describe how virtual memory lets the architect use all the programs at once.",
+    "marks": 4
+   },
+   {
+    "label": "c",
+    "prompt": "Suggest why the architect may still decide to buy more RAM.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) 11 − 8 = 3 GiB\n(b) Part of the secondary storage is set aside to act as extra RAM. Programs and data are divided into pages. Pages that are not needed at the moment are moved out of RAM into virtual memory, which makes room for others. When a page in virtual memory is needed, it is moved back into RAM and swapped with one that is not in use.\n(c) Moving pages to and from secondary storage is slow, so the programs would respond faster with enough RAM.",
+  "mark_scheme": "(a) 3 GiB (1)\n(b) an area of secondary storage is used as an extension of RAM (1); data is divided into pages (1); pages not currently needed are moved from RAM to virtual memory (1); pages are moved back into RAM when they are needed (1)\n(c) transferring pages is slow, so more RAM would improve performance (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.3.5",
+  "difficulty": "Standard",
+  "prompt": "A student's essay is saved \"in the cloud\". Where is the data actually kept?",
+  "options": [
+   "In the signals that travel between routers",
+   "In the memory of the student's web browser",
+   "In the cookies saved on the student's laptop",
+   "On physical servers run by the storage provider"
+  ],
+  "answer": "D",
+  "explanation": "Cloud storage still needs physical servers and storage devices. They are in the provider's data centres and are reached through a network, usually the internet."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.3.5",
+  "difficulty": "Intro",
+  "prompt": "Which action uses cloud storage?",
+  "options": [
+   "Copying a report to an SD card to use on another laptop",
+   "Saving a report to an online provider and opening it on another laptop",
+   "Printing a report and scanning it into another laptop",
+   "Saving a report to a drive and moving the drive to another laptop"
+  ],
+  "answer": "B",
+  "explanation": "With cloud storage, the file is held on a provider's remote servers and can be opened from any device with an internet connection. The other actions all rely on moving something by hand."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-3.3.5",
+  "difficulty": "Standard",
+  "prompt": "A choir director keeps sheet music in cloud storage so that singers in three towns can use it. Describe what is meant by cloud storage and how the singers reach the files.",
+  "marks": 3,
+  "model_answer": "Cloud storage means that the files are kept on physical servers in a remote location, not on the director's own computer. The servers are owned and looked after by a storage provider. The singers use the internet to connect to the servers and open the files from their own devices.",
+  "mark_scheme": "data is stored on remote physical servers (1); the servers are run by a third party or provider (1); files are accessed through the internet from any connected device (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.3.6",
+  "difficulty": "Standard",
+  "prompt": "Which user has the strongest reason for choosing local storage instead of cloud storage?",
+  "options": [
+   "A crew that works for weeks at sea with no internet connection",
+   "A team that edits the same documents from five different cities",
+   "A writer who fears that a house fire could destroy the only copy",
+   "A student who uses a phone, a tablet and a school computer"
+  ],
+  "answer": "A",
+  "explanation": "Cloud storage cannot be reached without an internet connection, so the crew could not open its files. The other three users benefit from remote access or from having a copy kept somewhere else."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.3.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A business compares two ways of storing its files.\nCloud: \\$9 each month\nLocal: \\$260 to buy the drives, then \\$40 each year to look after them\nAfter how many complete years has the cloud first cost more in total?",
+  "options": [
+   "2 years",
+   "3 years",
+   "4 years",
+   "5 years"
+  ],
+  "answer": "C",
+  "explanation": "The cloud costs \\$108 a year. After 3 years the totals are \\$324 for the cloud and \\$380 for local storage. After 4 years they are \\$432 and \\$420, so the cloud has become dearer."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-3.3.6",
+  "difficulty": "ExamLevel",
+  "prompt": "An architecture practice has 12 staff who spend most of their time at building sites. It keeps its drawings on a drive in the office and is thinking of moving them to cloud storage. Discuss the advantages and disadvantages of the move, and make a recommendation.",
+  "marks": 6,
+  "model_answer": "With cloud storage, staff could open the latest drawings at any site that has an internet connection, without going back to the office. The provider usually keeps backups, so a fire or theft at the office would not destroy the drawings. More space can be added without buying new drives. However, a site with no signal would have no access. The practice would also depend on the provider to keep the drawings secure, and would have to keep paying fees. I recommend moving to the cloud, because most of the staff work away from the office, but they should download the drawings they need before visiting a site with a poor signal.",
+  "mark_scheme": "drawings can be accessed remotely from any site (1); the provider backs up the data, or storage can be increased easily (1); access depends on an internet connection (1); security is in the hands of the provider, or there is a risk of hacking (1); continuing fees, or the provider could stop the service (1); recommendation supported by a reason linked to staff working on sites (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.4.1",
+  "difficulty": "Intro",
+  "prompt": "A desktop computer works normally, but it has no socket for a network cable and cannot find any wireless networks. Which component is it missing?",
+  "options": [
+   "Domain name server",
+   "Arithmetic logic unit",
+   "Solid-state drive",
+   "Network interface card"
+  ],
+  "answer": "D",
+  "explanation": "A device needs a network interface card (NIC) to connect to a network, by cable or wirelessly. A domain name server is a separate system on the internet, not a part of the computer."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.4.1",
+  "difficulty": "Standard",
+  "prompt": "A smart doorbell connects to a home's wireless network. What does its wireless network interface card do?",
+  "options": [
+   "Turns domain names into IP addresses",
+   "Sends and receives network data by radio",
+   "Keeps recordings when the power is off",
+   "Chooses the route for each packet"
+  ],
+  "answer": "B",
+  "explanation": "A wireless NIC lets a device join a network and exchange data using radio waves. Looking up domain names is done by a DNS, and routes are chosen by routers."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-3.4.1",
+  "difficulty": "Standard",
+  "prompt": "A school is given 20 used computers whose network interface cards (NICs) have been removed. The school wants them to share files and use the internet. Explain why NICs must be fitted, and what each NIC gives its computer that identifies it on the network.",
+  "marks": 3,
+  "model_answer": "Without a NIC a computer has no way to connect to the network, by cable or wirelessly, so it could not send or receive data. Each NIC has a MAC address, which was given to it when it was manufactured. The MAC address is unique, so it identifies that computer on the network.",
+  "mark_scheme": "a NIC is needed to connect a computer to a network, by cable or wirelessly (1); each NIC has a MAC address given at manufacture (1); the MAC address is unique, so it identifies the device (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.4.2",
+  "difficulty": "Standard",
+  "prompt": "A games console has the MAC address 3C-5A-B4-19-7F-02. Which part identifies the manufacturer?",
+  "options": [
+   "3C-5A",
+   "3C-5A-B4",
+   "19-7F-02",
+   "7F-02"
+  ],
+  "answer": "B",
+  "explanation": "The first half of a MAC address, three pairs of hexadecimal digits, is the manufacturer code. The second half is the serial code of the individual device."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.4.2",
+  "difficulty": "Standard",
+  "prompt": "A laptop is used at home and then connected to the network in a hotel. What happens to its addresses?",
+  "options": [
+   "Both the MAC address and the IP address stay the same",
+   "The MAC address changes and the IP address stays the same",
+   "The MAC address stays the same and the IP address changes",
+   "Both the MAC address and the IP address are removed"
+  ],
+  "answer": "C",
+  "explanation": "The MAC address was given to the network interface card when it was made. The IP address is allocated by the network, so the hotel's network gives the laptop a new one."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-3.4.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Two wireless cameras on a farm's network have these MAC addresses.\nCamera 1: 8C-1D-96-44-0A-B1\nCamera 2: 8C-1D-96-44-0A-B2",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State what the two addresses tell you about the cameras. Refer to both parts of the address.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate how many different serial codes can follow one manufacturer code. You may give the answer as a power of 2.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why every device on the network needs its own MAC address.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The first three pairs are the same, so both cameras have the same manufacturer. The last three pairs are different serial codes, so they are two separate devices.\n(b) The serial code has 6 hexadecimal digits, which is 6 × 4 = 24 bits. This allows $2^{24}$ (16,777,216) different codes.\n(c) The address uniquely identifies the device, so data on the network can be delivered to the right one.",
+  "mark_scheme": "(a) same manufacturer code, so made by the same company (1); different serial codes, so they are different devices (1)\n(b) 24 bits (1); $2^{24}$ or 16,777,216 (1)\n(c) it uniquely identifies the device, so data reaches the correct one (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.4.3",
+  "difficulty": "Intro",
+  "prompt": "Which of these is a valid IPv4 address?",
+  "options": [
+   "10.45.7",
+   "88:12:4:201",
+   "172.16.254.3",
+   "192.168.300.4"
+  ],
+  "answer": "C",
+  "explanation": "An IPv4 address has four denary numbers from 0 to 255 separated by full stops. 300 is too large for 8 bits, one of the others has only three numbers, and another uses colons."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.4.3",
+  "difficulty": "Standard",
+  "prompt": "A company runs its own web server. Why is the server given a static IP address?",
+  "options": [
+   "A static address is always shorter than a dynamic one",
+   "A static address does not change, so the server can always be found",
+   "A static address is hidden, so the server cannot be attacked",
+   "A static address changes daily, so the server is harder to trace"
+  ],
+  "answer": "B",
+  "explanation": "Other computers have to be able to find the server at the same address each time. A dynamic address could change when the server reconnects. A static address is not hidden."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-3.4.3",
+  "difficulty": "Standard",
+  "prompt": "Every device on the internet needs an IP address. Compare IPv4 addresses with IPv6 addresses, and explain why IPv6 was introduced.",
+  "marks": 4,
+  "model_answer": "An IPv4 address has 32 bits, while an IPv6 address has 128 bits. IPv4 is written as four denary numbers separated by full stops, while IPv6 is written as eight groups of hexadecimal digits separated by colons. IPv6 was introduced because 32 bits do not give enough different addresses for all the devices now connected to the internet.",
+  "mark_scheme": "IPv4 uses 32 bits and IPv6 uses 128 bits (1); IPv4 is written as four denary numbers with full stops (1); IPv6 is written as eight groups of hexadecimal digits with colons (1); IPv6 gives many more addresses, because IPv4 does not have enough for all the devices (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.4.4",
+  "difficulty": "Standard",
+  "prompt": "A packet arrives at a router. What does the router use to decide where to send the packet next?",
+  "options": [
+   "The payload inside the packet",
+   "The number of packets in the file",
+   "The destination IP address in the header",
+   "The error check in the packet's trailer"
+  ],
+  "answer": "C",
+  "explanation": "The packet header holds the destination address, and the router uses it to choose the next step of the route. The trailer is used for finding errors, not for choosing a route."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-3.4.4",
+  "difficulty": "Standard",
+  "prompt": "A visitor's phone joins the wireless network in a café. Which of these does the router do for the phone?",
+  "options": [
+   "Gives the phone a new MAC address",
+   "Assigns the phone an IP address",
+   "Displays web pages for the phone",
+   "Installs an operating system on the phone"
+  ],
+  "answer": "B",
+  "explanation": "A router can assign an IP address to each device that joins its network. The MAC address was set when the phone's network interface card was made."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-3.4.4",
+  "difficulty": "Standard",
+  "prompt": "A guest house has six computers, a printer and one router. Describe three tasks that the router carries out for the guest house.",
+  "marks": 3,
+  "model_answer": "The router gives each device on the network an IP address. It sends data to the correct device, for example from a computer to the printer. It also connects the local network to the internet, so that guests can visit websites.",
+  "mark_scheme": "assigns IP addresses to the devices (1); sends or directs data to the correct destination on the network (1); connects the local network to the internet (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-4.1.1",
+  "difficulty": "Intro",
+  "prompt": "Which of these is system software?",
+  "options": [
+   "A spreadsheet program",
+   "A photo editing program",
+   "A disk repair utility",
+   "A video calling program"
+  ],
+  "answer": "C",
+  "explanation": "Utility software looks after the computer itself, so it is system software. The other programs each carry out a task that the user wants done, so they are application software."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-4.1.1",
+  "difficulty": "Standard",
+  "prompt": "In which pair is the first item system software and the second item application software?",
+  "options": [
+   "Word processor, then anti-virus software",
+   "Operating system, then device driver",
+   "Web browser, then music composing program",
+   "Device driver, then video editing program"
+  ],
+  "answer": "D",
+  "explanation": "A device driver provides a service the computer needs, and a video editor provides a service the user wants. An operating system and a device driver are both system software."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-4.1.1",
+  "difficulty": "Standard",
+  "prompt": "A travel agent's new computer arrives with an operating system and a backup utility. The agent installs a booking database program and a desktop publishing program.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Sort the four pieces of software into system software and application software.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Describe the difference between system software and application software.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) System software: the operating system and the backup utility. Application software: the booking database program and the desktop publishing program.\n(b) System software provides the services that the computer needs, such as managing its hardware and files. Application software provides the services that the user needs to complete a task, such as designing a brochure.",
+  "mark_scheme": "(a) operating system and backup utility as system software (1); booking database and desktop publishing program as application software (1)\n(b) system software provides services that the computer requires (1); application software provides services that the user requires (1)"
+ }
+]

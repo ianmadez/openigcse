@@ -1,0 +1,1617 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-3.4.4",
+  "difficulty": "Standard",
+  "prompt": "Since 1997 Costa Rica has used a tax on fuel to pay landowners who keep or replant forest on their land. Why has this reduced deforestation?",
+  "options": [
+   "Landowners are now paid more for each tree they cut",
+   "Fuel is now too costly for machines that cut trees",
+   "Standing forest now gives landowners an income",
+   "Landowners must now sell their forest to the state"
+  ],
+  "answer": "C",
+  "explanation": "Before the scheme, a landowner earned money only by clearing forest for cattle or crops. Payments for environmental services mean the forest itself has a value, so there is less reason to clear it."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-3.4.4",
+  "difficulty": "Standard",
+  "prompt": "In 2015 fires used to clear forest and peatland for plantations in Indonesia covered Singapore in thick smoke and closed its schools for a day. What does this show about the impacts of rainforest destruction?",
+  "options": [
+   "They end as soon as the forest has been cleared",
+   "They are felt only after the crops are harvested",
+   "They affect cities more seriously than wildlife",
+   "They can cross borders and harm other countries"
+  ],
+  "answer": "D",
+  "explanation": "Wind carried thick smoke from Sumatra and Borneo to neighbouring countries, where it became a health hazard. This is why international agreements are needed as well as national laws."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-3.4.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Choose one named country or area that has tropical rainforest. Name it before you answer.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain two threats to the rainforest in your chosen area.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Describe two impacts of its destruction.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Evaluate the strategies used to manage the rainforest sustainably.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "The Amazon rainforest in Brazil.\n(a) Cattle ranching is the largest cause of deforestation. Ranchers burn and clear forest to create pasture because beef can be sold in Brazil and abroad. Roads such as the Trans-Amazonian Highway are also a threat. They allow loggers, settlers and miners to reach areas that were once isolated, so clearing spreads out from the road.\n(b) Indigenous peoples have lost land they depend on for food and medicine. Burning the trees releases stored carbon dioxide, which adds to global warming.\n(c) Brazil uses satellites to detect clearing quickly, so that officers can be sent to fine or arrest those responsible. Deforestation fell greatly between 2004 and 2012 while this was strictly enforced, so it can work. However, clearing rose again when enforcement was weaker, and the forest is too large to patrol completely. Reserves for indigenous peoples and rubber tappers are more sustainable because people can earn a living from rubber and nuts without cutting down trees, although illegal loggers sometimes enter them. Overall, the strategies are effective only if governments continue to support and enforce them.",
+  "mark_scheme": "(a) two threats relevant to the named area, each identified (1) and explained (1). (b) any two impacts, such as loss of indigenous land or culture (1); extinction or habitat loss (1); carbon dioxide released (1); soil erosion (1). (c) strategy described for the area (1); strength explained (1); weakness explained (1); supported judgement about sustainability (1). Maximum 7 of 10 marks if no country or area is named"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.1.1",
+  "difficulty": "Standard",
+  "prompt": "Some earthquake waves cannot pass through liquids. These waves travel through the mantle but never pass through the layer beneath it. Which layer is this?",
+  "options": [
+   "Lithosphere",
+   "Inner core",
+   "Outer core",
+   "Oceanic crust"
+  ],
+  "answer": "C",
+  "explanation": "The outer core is liquid iron and nickel, so it blocks waves that need a solid to travel through. The inner core is even hotter but is kept solid by enormous pressure."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.1.1",
+  "difficulty": "Intro",
+  "prompt": "Which parts of the Earth make up the lithosphere?",
+  "options": [
+   "The crust and the whole of the mantle",
+   "The mantle and the liquid outer core",
+   "The outer core and the solid inner core",
+   "The crust and the rigid top of the mantle"
+  ],
+  "answer": "D",
+  "explanation": "The lithosphere is the rigid outer shell of the Earth. It includes the crust and the solid uppermost mantle, and it is broken into tectonic plates. The hotter mantle beneath it can flow slowly."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-4.1.1",
+  "difficulty": "Standard",
+  "prompt": "Four layers of the Earth are described here.\nLayer W: solid metal, over 5000 °C, at the centre of the Earth.\nLayer X: solid rock, between about 5 km and 70 km thick.\nLayer Y: liquid metal, about 2200 km thick.\nLayer Z: mostly solid rock that flows very slowly, about 2900 km thick.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Name layers W, X, Y and Z.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why layer W is solid even though it is hotter than layer Y.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "State two differences between oceanic crust and continental crust.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) W is the inner core, X is the crust, Y is the outer core and Z is the mantle.\n(b) The pressure at the centre of the Earth is so great that the metal cannot melt.\n(c) Oceanic crust is thinner than continental crust. It is also denser, because it is made mainly of basalt rather than granite.",
+  "mark_scheme": "(a) W inner core (1); X crust (1); Y outer core (1); Z mantle (1). (b) extreme pressure keeps it solid (1). (c) any two: oceanic is thinner (1); oceanic is denser (1); oceanic is generally younger (1); oceanic is mainly basalt and continental mainly granite (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.1.2",
+  "difficulty": "Standard",
+  "prompt": "Two plates move apart at an average rate of 4 cm per year. How much wider will the ocean between them be after 2 million years?",
+  "options": [
+   "8 km",
+   "50 km",
+   "80 km",
+   "800 km"
+  ],
+  "answer": "C",
+  "explanation": "4 cm × 2 000 000 = 8 000 000 cm. There are 100 000 cm in a kilometre, so this is 80 km. An answer ten times too small or too large comes from a mistake in changing the units."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.1.2",
+  "difficulty": "Standard",
+  "prompt": "Which two plates meet along the west coast of South America?",
+  "options": [
+   "African Plate and South American Plate",
+   "Nazca Plate and South American Plate",
+   "Pacific Plate and South American Plate",
+   "Nazca Plate and North American Plate"
+  ],
+  "answer": "B",
+  "explanation": "The oceanic Nazca Plate lies between the Pacific Plate and South America, so the Pacific Plate does not touch most of this coast. The African Plate meets the South American Plate in the middle of the Atlantic."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-4.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Tectonic plates that have a long edge sinking into the mantle usually move faster than plates that do not.\n\nExplain how this observation supports the idea of slab pull, and describe one other process that may help to move plates.",
+  "marks": 4,
+  "model_answer": "In slab pull, old oceanic plate becomes cold and dense, so it sinks into the mantle at a subduction zone. Its weight drags the rest of the plate along behind it. A plate with a long sinking edge has more weight pulling on it, so it should move faster, which is what is observed. Convection currents may also help. Hot material in the mantle rises, spreads out beneath the plates and sinks again when it cools, dragging the plates slowly along.",
+  "mark_scheme": "cold, dense plate sinks into the mantle at a subduction zone (1); its weight pulls the rest of the plate (1); more sinking edge gives a greater pull, so faster movement (1); other process described, such as convection currents dragging plates or ridge push from raised ocean ridges (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.1.3",
+  "difficulty": "Standard",
+  "prompt": "A region has the highest mountains on its continent and frequent powerful earthquakes, but no active volcanoes. Which type of plate boundary is it most likely to be?",
+  "options": [
+   "Subduction under a continent",
+   "Collision between continents",
+   "Divergence on a continent",
+   "Divergence beneath an ocean"
+  ],
+  "answer": "B",
+  "explanation": "Where two continental plates collide, neither is dense enough to sink far, so the crust is pushed up into fold mountains. Without subduction there is little magma, so volcanoes are absent. The Himalayas are an example."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.1.3",
+  "difficulty": "Intro",
+  "prompt": "Iceland is slowly growing wider as new rock forms along a line of volcanoes across the island. Which type of plate boundary crosses Iceland?",
+  "options": [
+   "Conservative",
+   "Collision",
+   "Destructive",
+   "Constructive"
+  ],
+  "answer": "D",
+  "explanation": "The North American and Eurasian plates are moving apart in Iceland. Magma rises to fill the gap and forms new crust, so the boundary is constructive, also called divergent."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-4.1.3",
+  "difficulty": "Standard",
+  "prompt": "Around 75% of the world's active volcanoes on land are found around the edge of the Pacific Ocean. Volcanoes also occur in Hawaii, in the middle of the Pacific Plate and thousands of kilometres from its edges.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain why so many volcanoes are found around the edge of the Pacific Ocean.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why there are volcanoes in Hawaii.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "State one part of the world where strong earthquakes are common but there are few or no volcanoes.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Much of the edge of the Pacific Ocean is made up of destructive plate boundaries. Dense oceanic plate is subducted beneath less dense plate there. Magma forms above the sinking plate and rises to the surface, where it erupts to form volcanoes.\n(b) Hawaii lies over a hotspot. A plume of very hot material rises in the mantle and causes melting, so magma breaks through the middle of the plate.\n(c) The Himalayas.",
+  "mark_scheme": "(a) destructive or convergent boundaries around the ocean (1); oceanic plate subducted (1); magma forms and rises to the surface (1). (b) hotspot or mantle plume (1); magma breaks through the plate away from its edges (1). (c) Himalayas or Nepal, or the San Andreas Fault in California (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.2.1",
+  "difficulty": "Standard",
+  "prompt": "Two plates slide past each other in opposite directions. Fences built across the boundary did not bend or break for 90 years, then shifted 4 m in less than a minute. What happened during the 90 years?",
+  "options": [
+   "Friction locked the plates while pressure built up",
+   "Magma filled the fault and held the plates together",
+   "The plates stopped, then began moving once again",
+   "One plate sank slowly and quietly below the other"
+  ],
+  "answer": "A",
+  "explanation": "The plates kept trying to move, but friction held them at the fault, so stress built up in the rock. When it became greater than the friction, the rock slipped suddenly and released the energy as an earthquake."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.2.1",
+  "difficulty": "Intro",
+  "prompt": "Why are there no volcanic eruptions at a typical conservative plate boundary?",
+  "options": [
+   "Plates pull apart, so magma sinks into the mantle",
+   "Plates slide past each other, so no magma forms",
+   "Plates are too light for any magma to form there",
+   "Plates move so slowly that magma can never rise"
+  ],
+  "answer": "B",
+  "explanation": "At a conservative boundary crust is not destroyed or created. No plate is subducted and no gap opens, so magma is not produced. Friction between the plates still causes strong earthquakes."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-4.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Off the coast of Japan, an oceanic plate moves towards and beneath another plate at about 8 cm per year. The area has both powerful earthquakes and explosive volcanoes.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain how the plate movement causes powerful earthquakes.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Explain how the plate movement leads to explosive volcanic eruptions.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) As the oceanic plate is forced under the other plate, friction makes the two plates stick. Pressure builds up over many years. When it becomes too great the plates slip suddenly, and the stored energy is released as seismic waves.\n(b) The oceanic plate is denser, so it is subducted into the mantle. Water carried down with it is released and lowers the melting point of the mantle above, so magma forms. The magma is less dense than the rock around it, so it rises through cracks. It is thick and sticky and traps gas, so pressure builds up until it erupts explosively.",
+  "mark_scheme": "(a) friction locks the plates together (1); pressure or stress builds up (1); sudden slip releases energy as seismic waves (1). (b) denser oceanic plate is subducted (1); melting occurs, helped by water from the plate (1); less dense magma rises (1); sticky magma traps gas and erupts explosively (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.2.2",
+  "difficulty": "Standard",
+  "prompt": "Two earthquakes of the same magnitude occur beneath similar cities. One has a focus 9 km deep and the other has a focus 400 km deep. Why does the first cause much more damage?",
+  "options": [
+   "Its waves travel down and away from the surface",
+   "Its waves contain more energy when they are released",
+   "Its epicentre must lie further away from the city",
+   "Its waves lose less energy before reaching the city"
+  ],
+  "answer": "D",
+  "explanation": "The magnitudes are equal, so both released similar energy. Waves from the shallow focus travel a short distance through rock and arrive with most of their energy, while waves from 400 km weaken on the way."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.2.2",
+  "difficulty": "Intro",
+  "prompt": "What is the epicentre of an earthquake?",
+  "options": [
+   "The place on the surface where most people are killed",
+   "The line along which two tectonic plates are moving",
+   "The point on the surface directly above the focus",
+   "The point underground where the rock first breaks"
+  ],
+  "answer": "C",
+  "explanation": "The rock first breaks at the focus, which is underground. The epicentre is directly above it on the surface. Damage is often worst there, but it can be worse elsewhere if the ground is soft or buildings are weak."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "GG-0460-4.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "An earthquake sends out fast primary waves, which travel at 8 km per second here, and slower secondary waves, which travel at 4 km per second and shake the ground more strongly. A city is 160 km from the focus.\n\nCalculate how many seconds pass between the arrival of the two types of wave in the city, and explain one way in which this time could be used to save lives.",
+  "marks": 4,
+  "model_answer": "Primary waves: 160 ÷ 8 = 20 seconds.\nSecondary waves: 160 ÷ 4 = 40 seconds.\nThe gap is 40 − 20 = 20 seconds.\nSensors could detect the primary waves and send an automatic warning, so that trains brake or people shelter under strong tables before the stronger shaking arrives.",
+  "mark_scheme": "times of 20 s and 40 s (1); gap of 20 seconds (1); first waves detected and used to trigger a warning (1); action that saves lives, such as stopping trains, shutting off gas or taking cover (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.2.3",
+  "difficulty": "Intro",
+  "prompt": "A volcano is 90 km wide at its base, and its sides slope at only about 5°. What does this shape show about its lava?",
+  "options": [
+   "It was mixed with layers of ash in equal amounts",
+   "It was sticky and cooled close to where it erupted",
+   "It was mostly ash that fell back around the vent",
+   "It was runny and flowed a long way before cooling"
+  ],
+  "answer": "D",
+  "explanation": "Runny basaltic lava spreads out in thin sheets before it solidifies, building a wide, gently sloping shield volcano. Sticky lava would pile up near the vent and give steep sides."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.2.3",
+  "difficulty": "Standard",
+  "prompt": "In 1943 a volcano began to grow in a maize field at Parícutin in Mexico. Within a year it was a steep hill over 300 m high, made mainly of loose fragments thrown out of a single vent. Which type of volcano is it?",
+  "options": [
+   "Cinder cone",
+   "Composite cone",
+   "Strato-volcano",
+   "Shield volcano"
+  ],
+  "answer": "A",
+  "explanation": "Cinder cones are small, steep and made of loose fragments that fall back around the vent. Strato-volcano and composite cone are two names for the same type, which is much larger and has layers of both lava and ash."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-4.2.3",
+  "difficulty": "Standard",
+  "prompt": "Compare a shield volcano with a strato-volcano (composite cone). Refer to shape, lava, eruptions and structure.",
+  "marks": 4,
+  "model_answer": "A shield volcano is wide with gentle slopes, whereas a strato-volcano is a tall cone with steep sides. The lava of a shield volcano is runny and flows a long way, while that of a strato-volcano is thick and sticky. Shield volcanoes have frequent, gentle eruptions, but strato-volcanoes erupt less often and more explosively. A shield volcano is made of many layers of lava, whereas a strato-volcano has alternating layers of ash and lava.",
+  "mark_scheme": "shield is wide and gentle, strato-volcano is tall and steep (1); runny lava compared with sticky lava (1); gentle, frequent eruptions compared with explosive, less frequent ones (1); layers of lava compared with alternating ash and lava (1). Each mark needs both sides of the comparison"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.2.4",
+  "difficulty": "Intro",
+  "prompt": "A volcano last erupted about 700 years ago and is quiet today. Magma remains deep beneath it, and scientists think it could erupt again. How should it be classified?",
+  "options": [
+   "Conservative",
+   "Active",
+   "Dormant",
+   "Extinct"
+  ],
+  "answer": "C",
+  "explanation": "A dormant volcano has not erupted for a long time but could do so again. Magma is still present, so it is not extinct. It has been quiet for centuries, so it is not described as active."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.2.4",
+  "difficulty": "Standard",
+  "prompt": "Which evidence gives the strongest support for classifying a volcano as extinct?",
+  "options": [
+   "It has not erupted for the last three centuries",
+   "It has no written records of any past eruptions",
+   "It has been cut off from its supply of magma",
+   "It has forest and farms covering all its slopes"
+  ],
+  "answer": "C",
+  "explanation": "An extinct volcano is not expected to erupt again, which is certain only if its magma supply has gone. A quiet period of a few hundred years is short in a volcano's life, and plants grow well on dormant volcanoes."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-4.2.4",
+  "difficulty": "Standard",
+  "prompt": "A town has grown on the slopes of a volcano that has not erupted for 1200 years. The mayor says, 'It is extinct, so there is no need to spend money on monitoring it.'\n\nExplain why this could be a dangerous decision.",
+  "marks": 4,
+  "model_answer": "The volcano may be dormant rather than extinct. Volcanoes can stay quiet for thousands of years and then erupt again, so 1200 years without an eruption does not prove that it is extinct. Without monitoring, nobody would notice warning signs such as small earthquakes, escaping gas or swelling of the ground. The people of the town would not be evacuated in time. An eruption after a long quiet period can also be very explosive, because pressure has built up beneath the blocked vent.",
+  "mark_scheme": "may be dormant, not extinct (1); 1200 years is short compared with the life of a volcano (1); warning signs missed, with an example (1); no warning or evacuation, so more deaths, or a blocked vent may make the eruption more violent (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.2.5",
+  "difficulty": "Intro",
+  "prompt": "Magma rises from beneath a volcano and erupts from its top. In which order does it pass through these features?",
+  "options": [
+   "Main vent, magma chamber, crater",
+   "Crater, main vent, magma chamber",
+   "Magma chamber, main vent, crater",
+   "Magma chamber, crater, main vent"
+  ],
+  "answer": "C",
+  "explanation": "Magma is stored in the chamber deep underground, rises through the main vent and leaves through the crater, the bowl-shaped opening at the top."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.2.5",
+  "difficulty": "Standard",
+  "prompt": "A smaller cone has grown on the side of a large volcano. What is the most likely reason?",
+  "options": [
+   "Ash from the crater was piled up by a strong wind",
+   "Lava cooled inside the main vent and expanded it",
+   "The crater collapsed and slid down to form a hill",
+   "Magma escaped through a branch from the main vent"
+  ],
+  "answer": "D",
+  "explanation": "When the main vent is blocked or pressure is high, magma can force a way out through a side vent. Lava and ash build up around this opening and form a secondary cone."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-4.2.5",
+  "difficulty": "Standard",
+  "prompt": "Before an eruption, instruments show that the sides of a volcano are bulging outwards. After the eruption, the summit has a much wider crater and there is a new cone on its western slope.\n\nUse your knowledge of the features of volcanoes to explain these three observations.",
+  "marks": 4,
+  "model_answer": "Magma was rising and filling the magma chamber beneath the volcano. The growing pressure pushed the rock outwards, so the sides bulged. The explosion blew away rock around the top of the main vent, which made the crater wider. Some of the magma also forced its way through a secondary vent on the western slope. The ash and lava it threw out built up around this opening to form a secondary cone.",
+  "mark_scheme": "magma fills or rises from the magma chamber (1); pressure pushes the sides outwards (1); explosion removes rock at the top of the vent, widening the crater (1); magma escapes through a side vent and builds a secondary cone (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.2.6",
+  "difficulty": "Standard",
+  "prompt": "A volcano stopped erupting in May. In November a fast river of mud buried a village in a valley below it. What most probably caused this?",
+  "options": [
+   "Lava from May took six months to reach the village",
+   "A pyroclastic flow cooled and turned into liquid mud",
+   "Heavy rain washed loose ash down the slopes",
+   "Toxic gas dissolved the rocks on the valley sides"
+  ],
+  "answer": "C",
+  "explanation": "Loose ash can stay on the slopes for months or years. Heavy rain mixes with it to form a lahar, which follows river valleys. This is why the danger continues after an eruption has ended."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.2.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A pyroclastic flow travels at 300 km per hour towards a town 15 km away. How long after it starts will it reach the town?",
+  "options": [
+   "3 minutes",
+   "5 minutes",
+   "20 minutes",
+   "45 minutes"
+  ],
+  "answer": "A",
+  "explanation": "Time = distance ÷ speed = 15 ÷ 300 = 0.05 hours, and 0.05 × 60 = 3 minutes. People cannot outrun or drive away from a flow like this, so they must be evacuated before the eruption."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-4.2.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Three hazards from one eruption are described here.\nLava flow: moved at 0.2 km per hour and covered 6 km².\nPyroclastic flow: moved at 200 km per hour and covered 25 km².\nAsh fall: covered 9000 km² with ash, 1 cm to 20 cm deep.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain why the lava flow destroyed buildings but killed nobody.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why the pyroclastic flow was the deadliest hazard.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Suggest why the ash fall affected the most people, and describe one effect it would have.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The lava was so slow that people could walk away from it. However, buildings cannot be moved, and lava burns and buries everything in its path.\n(b) At 200 km per hour it moved too fast for people to escape. It is a mixture of gas, ash and rock at several hundred degrees Celsius, so it burns and suffocates people.\n(c) The wind spread the ash over a very large area, so many more people were living beneath it. The ash would bury crops, so farmers would lose their harvest.",
+  "mark_scheme": "(a) slow enough for people to escape (1); buildings cannot move, so they are burned or buried (1). (b) too fast to outrun (1); extremely hot gas and ash burn or suffocate (1). (c) greatest spread, carried by wind (1); effect such as crops buried, roofs collapsing, breathing problems, water polluted or flights stopped (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.3.1",
+  "difficulty": "Intro",
+  "prompt": "A country on a plate boundary heats most of its homes cheaply and cleanly with hot water pumped from underground. Which benefit of living in a volcanic area does this show?",
+  "options": [
+   "Mineral resources",
+   "Geothermal energy",
+   "Fertile volcanic soil",
+   "Tourist income"
+  ],
+  "answer": "B",
+  "explanation": "Hot rock close to the surface heats groundwater, which can be used to warm buildings and generate electricity. Iceland heats most of its homes in this way."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.3.1",
+  "difficulty": "Standard",
+  "prompt": "A volcano erupts about once every 80 years. Farmers return to its slopes soon after each eruption. Which reason best explains their decision?",
+  "options": [
+   "Volcanic slopes are cooler than the land below",
+   "Fresh lava can be ploughed within a few weeks",
+   "High yields in most years outweigh a rare loss",
+   "Eruptions never damage the same slope twice"
+  ],
+  "answer": "C",
+  "explanation": "Weathered ash and lava give very fertile soil, so farmers may earn good incomes for a whole lifetime without an eruption. The risk is seen as small compared with the reward. Fresh lava itself takes a very long time to become soil."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-4.3.1",
+  "difficulty": "Standard",
+  "prompt": "Millions of people live in Istanbul, although scientists warn that a major earthquake is likely there.\n\nExplain why many people stay in a large city that is at risk from earthquakes.",
+  "marks": 4,
+  "model_answer": "Many people stay because their jobs, homes and schools are there and moving would be expensive. They may also have family and friends in the city who support them. Nobody can say when the earthquake will happen, so some people believe that it will not occur in their lifetime. Others trust that modern buildings and the emergency services will protect them.",
+  "mark_scheme": "jobs, services or education are in the city (1); cannot afford to move or have nowhere else to go (1); family, culture or attachment to place (1); risk seen as low or timing unknown (1); trust in building design, planning or emergency services (1). Maximum 4 marks"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.3.2",
+  "difficulty": "Intro",
+  "prompt": "Which of these is a secondary impact of an earthquake?",
+  "options": [
+   "Fire spreading from broken gas pipes",
+   "People injured by glass as windows break",
+   "Cracks opening across a road as it moves",
+   "A bridge collapsing during the shaking"
+  ],
+  "answer": "A",
+  "explanation": "Secondary impacts happen later as a result of the primary ones. The shaking breaks the pipes first, and the fire follows. The other three are caused directly by the ground moving."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.3.2",
+  "difficulty": "Standard",
+  "prompt": "A strong earthquake hit a town at 11 a.m. on a school day. Most homes were strongly built, but the schools were old and made of heavy, unreinforced brick. How would the death toll probably have differed if it had struck at 3 a.m.?",
+  "options": [
+   "Higher, because homes are always weaker than schools",
+   "Lower, because children would have been at home",
+   "Lower, because the shaking is weaker at night",
+   "Higher, because rescue teams do not work at night"
+  ],
+  "answer": "B",
+  "explanation": "Deaths depend on which buildings people are in. Here the homes were the safer place, so fewer people would have died at night. In a town with weak homes the result would be the opposite."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-4.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Two earthquakes had the same magnitude of 7.0 and similar shallow depths.\nEarthquake A struck a crowded capital city in a low-income country. It killed over 100 000 people.\nEarthquake B struck a farming region in a high-income country. It killed 3 people.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain two reasons for the difference in the number of deaths.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why disease might spread in the capital city in the weeks after Earthquake A.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Suggest one economic impact of Earthquake B on the farming region.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Many more people lived close to Earthquake A, so more were in danger when buildings fell. Earthquake B struck an area with few people. Buildings in the low-income country were probably poorly built, with cheap concrete and no building rules, so they collapsed. In the high-income country buildings are more likely to be designed to withstand shaking.\n(b) Water pipes and sewers would be broken, so drinking water could be polluted with sewage. Many homeless people would be living in crowded camps, where diseases such as cholera spread easily.\n(c) Farmers could lose income because damaged roads stop them from taking produce to market.",
+  "mark_scheme": "(a) two reasons, each identified (1) and explained by comparison (1), such as population density, building quality, emergency services or preparation. (b) broken pipes or sewers pollute water (1); crowded camps or lack of medical care help disease to spread (1). (c) one economic impact, such as cost of repairs, lost sales, or damaged roads, barns or irrigation (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A huge eruption sends sulfur dioxide high into the stratosphere. Average world temperatures fall by about 0.5 °C and recover within three years. What best explains this?",
+  "options": [
+   "Heat from the eruption was carried away into space",
+   "Ash made the Earth's surface darker until it washed off",
+   "Volcanic gas absorbed carbon dioxide until it was used up",
+   "Tiny droplets reflected sunlight until they fell out"
+  ],
+  "answer": "D",
+  "explanation": "Sulfur dioxide forms droplets of sulfuric acid that reflect some sunlight back to space, so the surface cools. The droplets gradually fall out of the atmosphere, so the effect lasts only a few years."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.3.3",
+  "difficulty": "Standard",
+  "prompt": "Ash 15 cm deep settles on a town and few roofs fail. The next day it rains heavily and hundreds of roofs collapse. Why?",
+  "options": [
+   "The rain washed the ash away and exposed the roofs",
+   "The rain cooled the ash so that it cracked the roofs",
+   "The rain heated the ash and set the wooden roofs alight",
+   "The rain soaked into the ash and made it heavier"
+  ],
+  "answer": "D",
+  "explanation": "Ash holds water like a sponge, and wet ash can weigh about twice as much as dry ash. Clearing roofs quickly after an ash fall can therefore save lives."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-4.3.3",
+  "difficulty": "Standard",
+  "prompt": "Describe the negative and positive impacts that a volcanic eruption can have on a farming community, both soon after the eruption and many years later.",
+  "marks": 5,
+  "model_answer": "Soon after the eruption, ash can bury crops and pasture, so farmers lose their harvest and animals starve. Homes may be destroyed, and people may be killed or have to move away. Ash can also pollute water supplies. Many years later there can be benefits. Ash and lava break down to form fertile soil, so crop yields increase. Tourists may come to see the volcano, which gives people another source of income.",
+  "mark_scheme": "Up to 3 marks for negative impacts: crops or livestock lost (1); homes, lives or roads lost (1); water polluted, breathing problems or migration (1). Up to 3 marks for positive impacts: weathered ash or lava forms fertile soil (1); higher yields or income follow (1); tourism, minerals or geothermal energy (1). Maximum 5 marks, with both sides needed for more than 3"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.3.4",
+  "difficulty": "Standard",
+  "prompt": "The moment magnitude scale rises by about 32 times in energy for each whole number. About how much more energy does a magnitude 8 earthquake release than a magnitude 6?",
+  "options": [
+   "2 times",
+   "32 times",
+   "64 times",
+   "1000 times"
+  ],
+  "answer": "D",
+  "explanation": "Going up two whole numbers means multiplying by 32 twice: 32 × 32 = 1024, or about 1000. Adding or doubling 32 is a common mistake, because the scale is logarithmic."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.3.4",
+  "difficulty": "Intro",
+  "prompt": "After one earthquake, a report gives the value VIII for a town near the epicentre and IV for a town 200 km away. Which scale is being used?",
+  "options": [
+   "Richter",
+   "Volcanic explosivity index",
+   "Moment magnitude",
+   "Mercalli"
+  ],
+  "answer": "D",
+  "explanation": "The Mercalli scale uses Roman numerals to describe shaking and damage at a place, so its value changes with distance. Richter and moment magnitude give one value for the whole earthquake."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-4.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "The volcanic explosivity index (VEI) runs from 0 to 8. From VEI 2 upwards, each step means that about ten times as much material is erupted. The Mercalli scale is used for earthquakes and is based on what people see and feel.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate how many times more material is erupted in a VEI 6 eruption than in a VEI 4 eruption.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Suggest why an eruption with a low VEI could still kill many people.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain one advantage and one disadvantage of the Mercalli scale compared with the moment magnitude scale.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) 10 × 10 = 100 times.\n(b) VEI measures only how explosive the eruption is and how much material it throws out. A small eruption could still kill many people if a crowded town is close to the volcano and it causes a lahar or releases toxic gas without warning.\n(c) An advantage is that it needs no instruments, so it can be used in remote places or for historical earthquakes. A disadvantage is that it depends on people's opinions and on how strong the buildings are, so it is less accurate than measurements from seismometers.",
+  "mark_scheme": "(a) 100 times (1). (b) VEI does not measure impacts or the number of people nearby (1); reason for deaths such as a dense population, lahar, gas, or no evacuation (1). (c) advantage: no instruments needed, shows effects on people, or can be used for past events (1); disadvantage: subjective, depends on buildings and population, or no use in empty areas (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.4.1",
+  "difficulty": "Intro",
+  "prompt": "Which of these is a secondary (long-term) response to an earthquake?",
+  "options": [
+   "Handing out tents, blankets and bottled water",
+   "Searching ruined buildings for trapped people",
+   "Treating injured people in temporary hospitals",
+   "Rebuilding schools to a stricter building code"
+  ],
+  "answer": "D",
+  "explanation": "Secondary responses take place over months and years and aim to restore the area and reduce future risk. The other three are primary responses, carried out in the first hours and days to keep people alive."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.4.1",
+  "difficulty": "Standard",
+  "prompt": "An earthquake has destroyed a hill town, its only road and its water supply. Which action would save the most lives in the first two days?",
+  "options": [
+   "Flying in rescue teams, medical staff and clean water",
+   "Bringing in heavy lorries loaded with building materials",
+   "Drawing up a plan for a safer town in the next valley",
+   "Collecting money abroad for a new permanent hospital"
+  ],
+  "answer": "A",
+  "explanation": "Trapped and injured people rarely survive for more than a few days without help. Lorries cannot reach the town until the road is repaired, and planning and fundraising help only in the longer term."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-4.4.1",
+  "difficulty": "Standard",
+  "prompt": "After an earthquake, one charity spends all its money on food and tents during the first month. Another spends the same amount over five years on training builders and repairing water pipes.\n\nExplain why both types of response are needed.",
+  "marks": 4,
+  "model_answer": "Food and tents are a primary response. They keep survivors alive in the first weeks, when they have lost their homes and shops are closed, and shelter protects them from cold and disease. However, this help is soon used up and does not reduce future danger. Training builders and repairing pipes is a secondary response. It allows people to return to normal life, gives them skills and jobs, and makes buildings stronger so that fewer people will die in the next earthquake.",
+  "mark_scheme": "primary response meets urgent needs of food or shelter (1); prevents deaths from hunger, cold or disease (1); secondary response restores services, homes or jobs (1); reduces the impact of a future earthquake or reliance on aid (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.4.2",
+  "difficulty": "Standard",
+  "prompt": "Volcanic eruptions can often be predicted, but earthquakes cannot. What is the main reason for this difference?",
+  "options": [
+   "Volcanoes erupt at regular times on fixed dates",
+   "Earthquakes happen where there are no instruments",
+   "Rising magma gives signs that can be monitored",
+   "Volcanoes are found in fewer places than earthquakes"
+  ],
+  "answer": "C",
+  "explanation": "As magma rises it causes small earthquakes, ground swelling and gas release, often for days or weeks. No reliable sign has been found that shows when a fault is about to slip, even in places with many instruments."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.4.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A city in an earthquake zone has enough money for one project. Which would save the most lives in an earthquake during working hours, if 200 000 people work in old brick buildings?",
+  "options": [
+   "Stocking a warehouse with tents, food and blankets",
+   "Adding steel frames to the old brick buildings",
+   "Buying more seismometers to measure the shaking",
+   "Building one new earthquake-proof city hall"
+  ],
+  "answer": "B",
+  "explanation": "Most earthquake deaths are caused by collapsing buildings, so strengthening the places where many people work deals with the main danger. Seismometers record shaking but do not stop it, and tents help only those who survive."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-4.4.2",
+  "difficulty": "ExamLevel",
+  "prompt": "'Money spent on protection is always more useful than money spent on prediction.' Evaluate this statement for both earthquakes and volcanic eruptions.",
+  "marks": 6,
+  "model_answer": "For earthquakes the statement is mostly true. Nobody can predict the time of an earthquake, so money spent on trying may be wasted. Protection works whenever the earthquake happens. Buildings with cross-bracing, or with rubber pads in their foundations, are less likely to collapse, and this saves many lives. However, protection is expensive, so low-income countries may not be able to afford it for every building.\n\nFor volcanic eruptions the statement is less true. Buildings cannot be protected from a pyroclastic flow, so people must leave before it happens. Monitoring gas, ground swelling and small earthquakes can give enough warning for an evacuation. However, false alarms cost money and may make people ignore later warnings.\n\nThe word 'always' is therefore wrong. Protection is more useful for earthquakes, but prediction saves more lives in eruptions. Both also need planning, such as evacuation routes and drills, to be effective.",
+  "mark_scheme": "Up to 2 marks for earthquakes: cannot be predicted reliably (1); building design prevents collapse and saves lives (1). Up to 2 marks for eruptions: monitoring gives warning so people can evacuate (1); little protection is possible against pyroclastic flows (1). Up to 2 marks for evaluation: a limit such as cost or false alarms (1); supported judgement on the statement that separates the two hazards (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.4.3",
+  "difficulty": "Standard",
+  "prompt": "In the 2011 Christchurch earthquake in New Zealand, wet, sandy ground in some suburbs behaved like a liquid, and houses sank or tilted. The government later bought many of these homes and cleared the land. Why did it not simply rebuild them there?",
+  "options": [
+   "The suburbs were too far from the epicentre to be worth saving",
+   "The ground could turn to liquid again in another earthquake",
+   "The new houses would have been too light for the sandy ground",
+   "The liquid ground had buried the suburbs under volcanic mud"
+  ],
+  "answer": "B",
+  "explanation": "This process is called liquefaction, and the same soil would behave in the same way again. Turning the land into open space is a planning strategy that keeps people away from the highest risk."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.4.3",
+  "difficulty": "Standard",
+  "prompt": "After the 2015 Nepal earthquake, aid arrived quickly at the airport in Kathmandu but took much longer to reach many villages. What was the main reason?",
+  "options": [
+   "Landslides had blocked roads through the mountains",
+   "Villages in the mountains had not been damaged",
+   "Aid was used to rebuild the airport runway first",
+   "Villagers had already moved away from the mountains"
+  ],
+  "answer": "A",
+  "explanation": "Nepal is very mountainous, and the shaking set off thousands of landslides. With roads blocked and few helicopters available, remote villages near the epicentre waited for days."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-4.4.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Choose one earthquake in a named country or area that you have studied. Name it before you answer.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain the cause of the earthquake.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Describe three impacts of the earthquake.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Evaluate the responses to the earthquake and the strategies used to reduce the impacts of future earthquakes.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "Haiti, January 2010.\n(a) Haiti lies on the boundary between the Caribbean Plate and the North American Plate, which slide past each other. Friction locked the rocks along a fault, so pressure built up for many years. The rock slipped suddenly and released a magnitude 7.0 earthquake with a shallow focus.\n(b) More than 200 000 people are thought to have died. Over one million people became homeless. The port in the capital, Port-au-Prince, was badly damaged, which made it difficult to bring in aid.\n(c) Many countries sent rescue teams, food and medical help, which saved lives. However, aid was slow to reach people because the port and roads were damaged and government buildings had collapsed. Many people were still living in camps years later, where cholera spread. Some new buildings have been made stronger and builders have been trained, but Haiti is a low-income country and most families cannot afford earthquake-resistant homes. The short-term response was partly successful, but the country is still at great risk.",
+  "mark_scheme": "(a) named plates or type of boundary (1); friction and build-up of pressure (1); sudden release of energy (1). (b) three impacts specific to the earthquake, such as deaths or injuries (1); homelessness or damaged buildings (1); damage to infrastructure, economic loss or disease (1). (c) response described (1); strategy to reduce future impacts described (1); strength or weakness explained (1); supported judgement (1). Maximum 7 of 10 marks if no earthquake is named"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.4.4",
+  "difficulty": "ExamLevel",
+  "prompt": "After eruptions began in 1995, the southern half of Montserrat was made an exclusion zone, and about two-thirds of the population left the island. What long-term problem was most likely to follow from this response?",
+  "options": [
+   "Too few workers and customers for businesses",
+   "Too much farmland for the farmers in the south",
+   "Too many children for the schools in the north",
+   "Too few homes standing empty in the south"
+  ],
+  "answer": "A",
+  "explanation": "The exclusion zone saved lives, but losing so many people, especially those of working age, left the island short of workers, customers and tax income. It has depended heavily on money from the UK since then."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-4.4.4",
+  "difficulty": "Standard",
+  "prompt": "The 2010 eruption of Eyjafjallajökull in Iceland killed nobody directly, but it cost airlines more than a billion dollars. Why were its economic impacts so widespread?",
+  "options": [
+   "Fine ash drifted over Europe and flights were cancelled",
+   "Toxic gas forced cities across Europe to be evacuated",
+   "Lava flowed over the main airports in northern Europe",
+   "Earthquakes damaged runways in several other countries"
+  ],
+  "answer": "A",
+  "explanation": "Volcanic ash can stop jet engines, so much of Europe's airspace was closed for several days. Around 100 000 flights were cancelled, and even flower and vegetable growers in Kenya lost sales."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-4.4.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Choose one eruption of a named volcano that you have studied. Name it before you answer.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain why the volcano erupted.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Describe the impacts of the eruption on people and the environment.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Assess how successful monitoring and planning were in reducing the number of deaths.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "Mount Pinatubo, Philippines, June 1991.\n(a) Pinatubo is near a destructive plate boundary, where oceanic plate is subducted beneath the Philippines. Melting took place and magma rose into a chamber beneath the volcano. Gas trapped in the sticky magma built up pressure until it exploded.\n(b) Several hundred people died, many of them when roofs collapsed under wet ash. Farmland and thousands of homes were buried by ash and later by lahars. Sulfur dioxide from the eruption cooled average world temperatures by about 0.5 °C.\n(c) Scientists from the Philippines and the USA set up instruments when small earthquakes and steam explosions began. They measured the rising gas and earthquakes and gave warnings using a scale of alert levels. Tens of thousands of people were evacuated before the main eruption, which is thought to have saved thousands of lives. However, a typhoon arrived on the same day and made the ash wet and heavy, which had not been planned for. Lahars continued to destroy villages for years afterwards. Overall, monitoring was very successful in preventing deaths from the eruption itself, but less was done to protect homes and farmland.",
+  "mark_scheme": "(a) type of boundary or plate movement for the named volcano (1); magma formed and rose (1); pressure or trapped gas led to the eruption (1). (b) three impacts, to include people and environment for full marks: deaths, injury or displacement (1); homes, crops or infrastructure (1); environmental effect such as lahars, habitat loss or cooling (1). (c) monitoring described (1); planning or evacuation described (1); evidence of success (1); limitation or judgement (1). Maximum 7 of 10 marks if no volcano is named"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-5.1.1",
+  "difficulty": "Standard",
+  "prompt": "How can ice from 2 km below the surface of Antarctica show what the atmosphere was like more than 100 000 years ago?",
+  "options": [
+   "It contains air bubbles sealed in when the snow fell",
+   "It contains salt blown from the sea when the ice melted",
+   "It contains heat left over from the climate of that time",
+   "It contains gases that entered when the ice was drilled"
+  ],
+  "answer": "A",
+  "explanation": "Falling snow traps air between its flakes, and the air is sealed in as the snow turns to ice. Scientists measure the carbon dioxide in the bubbles and can compare it with today's level."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-5.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Paintings from the 1600s show fairs held on the frozen River Thames in London, which no longer freezes there. Why should this not be used alone as proof that the world has warmed?",
+  "options": [
+   "The river has been changed and it shows only one place",
+   "The paintings were made before thermometers existed",
+   "The artists could not have known what ice looked like",
+   "The river freezes more easily when the climate is warmer"
+  ],
+  "answer": "A",
+  "explanation": "The old London Bridge slowed the river, which helped it to freeze, and later changes made it flow faster. One place cannot represent the whole world, so paintings need to be supported by ice cores and temperature records."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-5.1.1",
+  "difficulty": "Standard",
+  "prompt": "The front of a mountain glacier has been recorded in different ways.\n1850: in a painting, the ice reaches a village church.\n1950: in a photograph, the ice is 1.2 km up the valley from the church.\n2020: a satellite measurement places the ice 2.6 km up the valley from the church.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the average rate of retreat, in metres per year, between 1850 and 1950 and between 1950 and 2020.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "State what these results suggest about the rate of climate change.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Explain which of the three sources is the least reliable.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) 1850 to 1950: 1200 m ÷ 100 years = 12 m per year. 1950 to 2020: 2600 − 1200 = 1400 m, and 1400 ÷ 70 = 20 m per year.\n(b) The glacier has retreated faster since 1950, which suggests that warming has become more rapid.\n(c) The painting is the least reliable. The artist may have moved or enlarged the ice to make a better picture, and the exact distance cannot be measured from it.",
+  "mark_scheme": "(a) 12 m per year (1); 20 m per year (1). (b) retreat, and so warming, has become faster (1). (c) the painting (1); artist's view may be inaccurate or exaggerated, or no exact measurement is possible (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-5.1.2",
+  "difficulty": "Standard",
+  "prompt": "Over a period of about 100 000 years, the Earth's orbit changes from almost circular to more oval and back. How does this affect the climate?",
+  "options": [
+   "It changes how much energy the Sun produces",
+   "It changes how much heat escapes from the core",
+   "It changes how much of the Sun's energy arrives",
+   "It changes how much ash volcanoes can release"
+  ],
+  "answer": "C",
+  "explanation": "The shape of the orbit alters the distance between the Earth and the Sun during the year, so the energy received changes. This is one of the Milankovitch cycles, which are linked to ice ages. The output of the Sun itself is affected by sunspots, not by our orbit."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-5.1.2",
+  "difficulty": "Standard",
+  "prompt": "A scientist finds that a period with very few sunspots lasted for 70 years. What effect on the Earth's climate would be expected?",
+  "options": [
+   "Slight warming, as the Sun gives out more energy",
+   "Slight cooling, as sunspots block the sunlight",
+   "Slight warming, as the Earth moves nearer the Sun",
+   "Slight cooling, as the Sun gives out less energy"
+  ],
+  "answer": "D",
+  "explanation": "Sunspots look dark, but the areas around them are brighter, so the Sun gives out a little more energy when there are many. Few sunspots means slightly less energy. A period like this in the late 1600s coincided with cold winters in Europe."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-5.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Since 1980 the average temperature of the Earth has risen quickly. In the same period the Sun's output has not increased, several large volcanic eruptions have taken place, and the Earth's orbit has hardly changed.\n\nExplain why natural factors cannot account for this rise in temperature.",
+  "marks": 4,
+  "model_answer": "If the Sun were causing the warming, its energy output would have to have increased, but it has not. Large eruptions put ash and sulfur dioxide into the atmosphere, which reflect sunlight, so they cool the Earth for a year or two instead of warming it. Orbital changes do affect climate, but they take tens of thousands of years, so they are far too slow to explain a change over a few decades. The rise must therefore have another cause, and it matches the increase in greenhouse gases from human activity.",
+  "mark_scheme": "no increase in solar output or sunspots to cause warming (1); eruptions reflect sunlight and cause short-term cooling (1); orbital cycles are too slow, taking thousands of years (1); so another cause is needed, matching the rise in greenhouse gases (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-5.1.3",
+  "difficulty": "Intro",
+  "prompt": "Which change on farms would do most to reduce the amount of methane entering the atmosphere?",
+  "options": [
+   "Growing less wheat",
+   "Using fewer tractors",
+   "Planting fewer trees",
+   "Keeping fewer cattle"
+  ],
+  "answer": "D",
+  "explanation": "Cattle produce methane as they digest their food. Tractors burn diesel, which gives mainly carbon dioxide. Flooded rice fields also release methane, but wheat is grown on dry land."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-5.1.3",
+  "difficulty": "Standard",
+  "prompt": "Why does burning a forest to clear land increase carbon dioxide in the atmosphere in two ways?",
+  "options": [
+   "It adds methane to soil and stops the trees from breathing",
+   "It adds ash to the clouds and ends all rainfall in the area",
+   "It releases stored carbon and reflects heat from the soil",
+   "It releases stored carbon and ends its removal by trees"
+  ],
+  "answer": "D",
+  "explanation": "Wood is partly made of carbon, which becomes carbon dioxide when it burns. The forest had also been taking in carbon dioxide by photosynthesis, and that stops once the trees are gone."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-5.1.3",
+  "difficulty": "Standard",
+  "prompt": "Explain how the use of coal, oil and gas leads to the enhanced greenhouse effect.",
+  "marks": 5,
+  "model_answer": "Coal, oil and gas are burned in power stations, vehicles and factories, and this releases carbon dioxide that had been stored underground for millions of years. Carbon dioxide is a greenhouse gas, so its concentration in the atmosphere increases. Energy from the Sun passes through the atmosphere and warms the Earth's surface. The surface gives out this heat as long-wave radiation. The extra greenhouse gases absorb more of this heat and send some back towards the surface, so less escapes to space and the Earth becomes warmer than it would be naturally.",
+  "mark_scheme": "burning fossil fuels releases carbon dioxide (1); concentration of greenhouse gases rises (1); short-wave energy from the Sun passes through and warms the surface (1); surface gives out long-wave radiation or heat (1); more heat is absorbed or trapped by the extra gases, raising temperatures above the natural level (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-5.2.1",
+  "difficulty": "Standard",
+  "prompt": "Which two processes are the main causes of the rise in global sea level today?",
+  "options": [
+   "Seawater expanding and ice on land melting",
+   "Seawater expanding and floating sea ice melting",
+   "Rivers flooding and ice on the land melting",
+   "Coasts sinking and floating sea ice melting"
+  ],
+  "answer": "A",
+  "explanation": "Water expands as it warms, and melting glaciers and ice sheets add water that was stored on land. Floating sea ice has already displaced its own weight of water, so its melting makes almost no difference to sea level."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-5.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Scientists predict that a warmer climate will change wheat production. In which area could yields increase, at least for a time?",
+  "options": [
+   "Northern Canada, where cold limits the growing season",
+   "Northern Nigeria, where drought limits the growing season",
+   "Southern Spain, where irrigation water is already scarce",
+   "Central India, where heat already damages the wheat crop"
+  ],
+  "answer": "A",
+  "explanation": "Warmer conditions could lengthen the short growing season in cold places. In areas that are already hot or short of water, further warming is likely to reduce yields. Impacts are therefore uneven around the world."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-5.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A low-lying tropical island nation earns most of its income from fishing and from tourists who visit its beaches and coral reefs. Sea level around it is rising by about 4 mm each year.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the rise in sea level after 50 years if this rate does not change. Give your answer in centimetres.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Suggest why the actual rise could be greater than this.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Explain three ways in which climate change could affect the people of the island.",
+    "marks": 6
+   }
+  ],
+  "model_answer": "(a) 4 × 50 = 200 mm = 20 cm.\n(b) Ice sheets may melt faster as temperatures rise, so sea level could rise more quickly in future.\n(c) Higher sea level will increase flooding and erosion of the beaches, so homes and hotels could be lost. Salt water may also enter the groundwater, so there would be less fresh water for drinking and crops. Warmer seas cause coral bleaching, so there would be fewer fish to catch and fewer divers would visit, and people would lose their incomes.",
+  "mark_scheme": "(a) 20 cm (1). (b) rate may increase as warming or ice melt speeds up (1). (c) three impacts, each identified (1) and developed to show the effect on people (1), such as flooding destroys homes or forces migration; saltwater intrusion reduces water or crops; coral bleaching reduces fish or tourism; stronger storms damage property"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-5.3.1",
+  "difficulty": "Standard",
+  "prompt": "Under the Paris Agreement of 2015, how is the size of each country's cut in emissions decided?",
+  "options": [
+   "Each country sets and updates its own target",
+   "Each country is given a target by the United Nations",
+   "Each country pays others to cut emissions on its behalf",
+   "Each country must make a cut of exactly the same size"
+  ],
+  "answer": "A",
+  "explanation": "Countries submit their own national plans and are expected to strengthen them every five years. The shared aim is to keep warming well below 2 °C above pre-industrial levels."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-5.3.1",
+  "difficulty": "Standard",
+  "prompt": "A government puts a tax on every tonne of carbon dioxide that factories release. How is this expected to reduce emissions?",
+  "options": [
+   "Cleaner technology becomes the cheaper choice",
+   "Carbon dioxide is collected and stored under the sea",
+   "Factories pay the tax and need to change nothing",
+   "Factories are banned from burning any fossil fuel"
+  ],
+  "answer": "A",
+  "explanation": "The tax raises the cost of polluting, so firms can save money by using less energy or switching to renewable power. It does not ban fossil fuels. If the tax is too low, factories may simply pay it."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-5.3.1",
+  "difficulty": "Standard",
+  "prompt": "Describe one strategy to manage climate change that could be used by each of the following: an individual household, a city council, a national government and a group of countries.",
+  "marks": 4,
+  "model_answer": "A household could insulate its roof so that it uses less energy for heating or cooling. A city council could build cycle lanes and run electric buses to reduce emissions from cars. A national government could pay for wind and solar farms to replace coal-fired power stations. A group of countries could sign an agreement to cut greenhouse gas emissions and give money to help poorer countries adapt.",
+  "mark_scheme": "household action, such as insulation, less car use or solar panels (1); city action, such as public transport, tree planting or flood defences (1); national action, such as renewable energy, carbon tax or laws (1); international action, such as an agreement on targets or climate finance (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-5.3.2",
+  "difficulty": "Intro",
+  "prompt": "Which of these is an adaptation to climate change, not a form of mitigation?",
+  "options": [
+   "Growing crops that need less water",
+   "Capturing carbon dioxide at a factory",
+   "Replacing coal power with wind power",
+   "Planting new forests to absorb carbon"
+  ],
+  "answer": "A",
+  "explanation": "Adaptation means adjusting to the effects of climate change, such as drought. Mitigation means reducing its cause, by cutting greenhouse gases or removing them from the air."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-5.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "During hotter summers a city adapts by fitting air conditioning in every flat. Its electricity comes from coal. What is the main weakness of this strategy?",
+  "options": [
+   "It adds to the cause of the problem it responds to",
+   "It cannot lower the temperature inside the flats",
+   "It will take many decades before it has any effect",
+   "It works only if other countries do the same thing"
+  ],
+  "answer": "A",
+  "explanation": "The cooling uses more electricity, so more coal is burned and more carbon dioxide is released. Shade trees, better insulation or solar power would help people cope without increasing emissions."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-5.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "'Countries should spend their money on adapting to climate change instead of trying to prevent it.' To what extent do you agree?",
+  "marks": 6,
+  "model_answer": "Adaptation is necessary because some climate change is already happening. Flood walls, drought-resistant crops and storm shelters protect people straight away. A country that spends money on adaptation gets the benefit itself, which matters to low-income countries that have produced few emissions.\n\nHowever, adaptation does not deal with the cause. If emissions continue, sea level and temperatures will keep rising, and defences will have to be made larger and more expensive until they no longer work. Mitigation, such as renewable energy and international agreements, reduces the problem for everyone. Its weaknesses are that the benefits take decades to appear and that agreements can fail if large polluters do not keep to them.\n\nI disagree with the statement because it suggests choosing only one. High-income countries with large emissions should put most effort into mitigation, while low-income countries at high risk need adaptation first, with financial help. Without mitigation, adaptation will fail in the end.",
+  "mark_scheme": "Up to 2 marks for adaptation: immediate or local protection, with an example (1); does not tackle the cause, or costs keep rising (1). Up to 2 marks for mitigation: reduces the cause or helps everyone, with an example (1); slow to take effect, or depends on international co-operation (1). Up to 2 marks for judgement: clear answer to 'to what extent' (1); supported by reasoning, such as differences between countries or the need for both (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-5.3.3",
+  "difficulty": "Intro",
+  "prompt": "The Maldives has built an artificial island, Hulhumalé, about 2 m above sea level, which is higher than most of its natural islands. Why is this described as adaptation?",
+  "options": [
+   "It helps people live with rising seas",
+   "It removes carbon dioxide from the air",
+   "It stops the country burning fossil fuels",
+   "It slows the rate at which seas rise"
+  ],
+  "answer": "A",
+  "explanation": "Raising the land reduces the risk of flooding but does nothing to stop sea level rising. The Maldives produces very few of the world's emissions, so it cannot solve the cause of the problem alone."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-5.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "In 2011 the Netherlands placed about 21 million cubic metres of sand in one spot on its coast, so that wind and waves would spread it along the shore over many years. Why may this be more sustainable than building higher sea walls?",
+  "options": [
+   "The sand never moves, so nothing has to be repaired",
+   "Natural processes do the work and the beach adjusts",
+   "The project removes the need to monitor the coastline",
+   "The weight of the sand stops the land from sinking"
+  ],
+  "answer": "B",
+  "explanation": "The project, called the Sand Motor, uses longshore drift and wind to feed beaches and dunes, which can build up as the sea rises. The sand is meant to move, and the coast still has to be monitored."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-5.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Choose one named country or region that is affected by climate change. Name it before you answer.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain two impacts of climate change on your chosen country or region.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Describe two strategies being used there to manage climate change.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Evaluate how sustainable these strategies are.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "Bangladesh.\n(a) Much of Bangladesh is a low, flat delta, so rising sea level floods the coast and forces families to move to cities such as Dhaka. Salt water also spreads into fields and wells near the coast, so rice yields fall and people have less safe drinking water.\n(b) Scientists have developed types of rice that can survive in salty or flooded soil. Millions of homes in rural areas have been given access to solar panels, which provide electricity without burning fossil fuels.\n(c) Salt-tolerant rice is sustainable because farmers can keep producing food on their own land, although it may fail if the soil becomes even saltier. Solar panels cut emissions and last for many years, but families may struggle to pay for repairs. Overall, these strategies help people now, but they cannot be sustainable for ever unless the high-emitting countries also reduce their greenhouse gases.",
+  "mark_scheme": "(a) two impacts on the named place, each identified (1) and explained (1). (b) two strategies used in the named place (2). (c) reason why a strategy is sustainable (1); reason why it is limited (1); supported overall judgement (1). Maximum 6 of 9 marks if no country or region is named"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-6.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "In 1970 the world had 3.7 billion people and was growing by 2.1% a year. In 2020 it had 7.8 billion people and was growing by 1.0% a year. About how many people were added in each of these years?",
+  "options": [
+   "37 million in 1970, 78 million in 2020",
+   "78 million in 1970, 78 million in 2020",
+   "78 million in 1970, 39 million in 2020",
+   "210 million in 1970, 100 million in 2020"
+  ],
+  "answer": "B",
+  "explanation": "2.1% of 3.7 billion is about 78 million, and 1.0% of 7.8 billion is also 78 million. The growth rate halved, but it applied to a population twice as large, so a falling rate does not mean a falling population."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-6.1.1",
+  "difficulty": "Standard",
+  "prompt": "The world's population reached 1 billion in about 1804, 2 billion in 1927, 4 billion in 1974 and 8 billion in 2022. Which statement is supported by these figures?",
+  "options": [
+   "Each doubling added the same number of people as the one before",
+   "Each doubling took more time than the one before, until the last",
+   "Each doubling took less time than the one before, until the last",
+   "Each doubling took the same amount of time as the one before"
+  ],
+  "answer": "C",
+  "explanation": "The doublings took 123, 47 and 48 years. The time fell sharply and then stopped falling, which shows that the rate of growth has slowed since the 1970s."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-6.1.1",
+  "difficulty": "Standard",
+  "prompt": "The population of the world is expected to keep growing for several more decades. Most of the increase will be in Africa, while the populations of Japan and Italy are falling.\n\nExplain why population growth differs so much between parts of the world.",
+  "marks": 4,
+  "model_answer": "In many African countries birth rates are still high, because some families need children to work on farms and to care for them in old age, and contraception may be hard to obtain. Death rates have fallen because of vaccination and better health care, so natural increase is high. These countries also have many young people who will soon have children of their own. In Japan and Italy birth rates are very low because women have careers and raising children is expensive. Their populations are also old, so there are more deaths than births.",
+  "mark_scheme": "high birth rate in much of Africa, with a reason (1); death rate has fallen, or there is a youthful population that will have children (1); low birth rate in Japan and Italy, with a reason (1); ageing population means deaths exceed births (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-6.1.2",
+  "difficulty": "Intro",
+  "prompt": "A country has a birth rate of 34 per 1000 and a death rate of 8 per 1000. What is its rate of natural increase?",
+  "options": [
+   "0.26%",
+   "2.6%",
+   "4.2%",
+   "26%"
+  ],
+  "answer": "B",
+  "explanation": "34 − 8 = 26 per 1000. Dividing by 10 gives 2.6 per 100, or 2.6%. Adding the rates gives 4.2%, and forgetting to change from per 1000 gives 26%."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-6.1.2",
+  "difficulty": "Standard",
+  "prompt": "In one year a country had 60 000 births, 75 000 deaths, 40 000 immigrants and 15 000 emigrants. What happened to its population?",
+  "options": [
+   "It fell by 15 000 because of natural change",
+   "It grew by 10 000 because of migration",
+   "It fell by 40 000 because of natural change",
+   "It grew by 25 000 because of migration"
+  ],
+  "answer": "B",
+  "explanation": "Natural change was 60 000 − 75 000 = −15 000. Net migration was 40 000 − 15 000 = +25 000. Together they give +10 000, so migration turned a natural decrease into growth."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-6.1.2",
+  "difficulty": "Standard",
+  "prompt": "In one region the average time girls spend at school rose from 4 years to 11 years over three decades. The fertility rate fell from 6.1 to 2.7 children per woman.\n\nExplain how longer schooling for girls could have helped to reduce the fertility rate.",
+  "marks": 4,
+  "model_answer": "Girls who stay at school tend to marry later, so they have fewer years in which to have children. They learn about contraception and are more able to plan their families. With qualifications they can find paid work, so having many children would mean losing income. They also know more about hygiene, food and health care, so more of their children survive and they do not need to have extra births.",
+  "mark_scheme": "later marriage or first birth (1); knowledge or use of contraception (1); careers or income make large families less attractive (1); better child health lowers infant mortality, so fewer births are needed (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-6.1.3",
+  "difficulty": "Intro",
+  "prompt": "Which of these is a pro-natalist policy?",
+  "options": [
+   "Paying parents a grant for each new baby",
+   "Taxing families that have a third child",
+   "Raising the minimum age for marriage",
+   "Giving away contraceptives at every clinic"
+  ],
+  "answer": "A",
+  "explanation": "A pro-natalist policy encourages people to have more children, for example by lowering the cost. Later marriage, free contraception and extra taxes would all tend to reduce the birth rate."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-6.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A government pays \\$5000 for each baby born. Births rise for two years, then fall back to a level lower than before. What is the most likely explanation?",
+  "options": [
+   "Couples used the grant to pay for extra contraception",
+   "Couples had more children, but in a different country",
+   "Couples stopped wanting children because of the grant",
+   "Couples had children sooner, but not more of them"
+  ],
+  "answer": "D",
+  "explanation": "People who already planned a child brought the birth forward to receive the money. The size of families did not change, so births fell afterwards. This is why the success of a policy should be judged over many years."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-6.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Country M wants to raise its birth rate and offers cheap childcare and long paid parental leave. Country N wants to lower its birth rate and offers free contraception and better schooling for girls.\n\nEvaluate which country is more likely to succeed.",
+  "marks": 6,
+  "model_answer": "Country N is likely to have some success. Free contraception lets women choose how many children to have, and education leads to later marriage and more careers for women. Many countries have seen birth rates fall after improvements like these. However, it may be slow if families still depend on children for farm work, or if religious or cultural beliefs favour large families.\n\nCountry M faces a harder task. Cheap childcare and paid leave remove some of the cost of having a baby and allow parents to keep their jobs, so births may rise a little. However, people may still choose small families because housing is expensive, they marry late or they prefer more freedom. The policy also costs the government a great deal every year.\n\nI think Country N is more likely to succeed, because it helps many people to do what they already want. Country M is trying to change a lifestyle choice that money only partly affects.",
+  "mark_scheme": "Up to 2 marks for Country N: why the policy lowers birth rates (1); factor that could limit it, such as culture or need for labour (1). Up to 2 marks for Country M: why the policy could raise birth rates (1); factor that could limit it, such as cost of living, careers or expense to government (1). Up to 2 marks for evaluation: clear decision (1); justified by comparing the two countries (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-6.1.4",
+  "difficulty": "Standard",
+  "prompt": "A country has a birth rate of 40 per 1000 and a death rate of 16 per 1000. Its death rate was 35 per 1000 thirty years ago, but its birth rate has not changed. Which stage of the demographic transition model fits it best?",
+  "options": [
+   "Stage 1",
+   "Stage 3",
+   "Stage 2",
+   "Stage 4"
+  ],
+  "answer": "C",
+  "explanation": "In Stage 2 the death rate falls quickly while the birth rate stays high, so the population grows rapidly. In Stage 1 both rates are high, in Stage 3 the birth rate is falling, and in Stage 4 both are low."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-6.1.4",
+  "difficulty": "Standard",
+  "prompt": "Between two censuses the population of a country in Stage 4 grew by 18%. Why might the demographic transition model fail to explain this growth?",
+  "options": [
+   "It leaves out the effect of migration",
+   "It leaves out the effect of death rates",
+   "It leaves out the effect of birth rates",
+   "It leaves out the effect of health care"
+  ],
+  "answer": "A",
+  "explanation": "In Stage 4 birth and death rates are both low, so there is little natural increase. The model is based only on births and deaths, so it cannot show growth caused by large numbers of immigrants."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-6.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "The demographic transition model was based on changes in European countries during and after industrialisation.\n\nEvaluate how useful the model is for predicting population change in low-income countries today.",
+  "marks": 6,
+  "model_answer": "The model is useful in some ways. Most countries have seen death rates fall first, followed later by birth rates, just as the model shows. It is simple to understand, allows countries to be compared, and helps governments to plan. For example, a country in Stage 2 can expect rapid growth and a need for more schools.\n\nHowever, it has limitations. It was based on Europe, where death rates fell slowly, whereas vaccines and medicines from abroad have lowered death rates much faster in many low-income countries. It does not include migration, or events such as war and epidemics, which can raise the death rate again. Government policies can also change birth rates more quickly than the model suggests, and it does not say how long each stage will last.\n\nOverall, it is a helpful general guide to the order of changes, but it should not be used alone to predict how fast or how much a population will change.",
+  "mark_scheme": "Up to 2 marks for strengths: general pattern of falling death then birth rates fits many countries (1); simple, allows comparison or helps planning (1). Up to 3 marks for limitations: based on Europe, so timing or causes differ (1); ignores migration (1); ignores policies, war or disease, or gives no timescale (1). 1 mark for a supported judgement on usefulness (1). Maximum 6 marks"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-6.2.1",
+  "difficulty": "Intro",
+  "prompt": "In Qatar there are far more men than women aged 25 to 45. What is the main reason for this?",
+  "options": [
+   "Many women have died during childbirth",
+   "Many women of this age have moved abroad",
+   "Many more boys than girls are born each year",
+   "Many men have arrived to work in construction"
+  ],
+  "answer": "D",
+  "explanation": "Qatar attracts large numbers of male migrant workers, mostly from Asia, to jobs in building and industry. A bulge of working-age men in a population pyramid is a clear sign of labour migration."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-6.2.1",
+  "difficulty": "Intro",
+  "prompt": "The base of a country's population pyramid has become narrower in each of the last three censuses. There has been no migration. What does this show?",
+  "options": [
+   "Infant mortality is falling",
+   "The birth rate is falling",
+   "The death rate is falling",
+   "Life expectancy is falling"
+  ],
+  "answer": "B",
+  "explanation": "The base shows the youngest age group, so a narrower base means fewer children have been born recently. Changes in life expectancy would be seen mainly in the upper part of the pyramid."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-6.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "For 20 years many adults aged 20 to 35 have left a mountain district to work in cities abroad. Few of them have returned.\n\nExplain how this migration is likely to change the shape of the district's population pyramid, now and in the future.",
+  "marks": 4,
+  "model_answer": "The bars for ages 20 to 35 will become shorter because many people of this age have left. If most of the migrants are men, the male side will shrink more than the female side. As these are the ages when people usually have children, fewer babies will be born in the district, so the base of the pyramid will also become narrower. In the future older people will make up a larger share of the population, so the pyramid will look top-heavy.",
+  "mark_scheme": "narrow section at ages 20 to 35, or at older ages as time passes (1); uneven sides if one sex migrates more (1); fewer births, as people of child-bearing age have left, so the base narrows (1); larger proportion of elderly people, or a top-heavy shape (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-6.2.2",
+  "difficulty": "Standard",
+  "prompt": "In a country of 50 million people, 22 million are under 15 and 2 million are over 64. The dependency ratio is the number of dependants for every 100 people of working age. What is it?",
+  "options": [
+   "48",
+   "52",
+   "92",
+   "108"
+  ],
+  "answer": "C",
+  "explanation": "There are 22 + 2 = 24 million dependants and 50 − 24 = 26 million people of working age. 24 ÷ 26 × 100 = 92. The answer 48 is the percentage of the whole population that is dependent, which is a different measure."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-6.2.2",
+  "difficulty": "Standard",
+  "prompt": "A country with an ageing population is short of workers and spends more on pensions each year. Which policy would help with both problems?",
+  "options": [
+   "Raising the number of hospital beds",
+   "Raising the school leaving age by a year",
+   "Raising the age at which people retire",
+   "Raising the amount paid to pensioners"
+  ],
+  "answer": "C",
+  "explanation": "When people retire later they stay in the workforce, pay taxes for longer and draw a pension for fewer years. The policy may be unpopular, however, and it is hard for people in physically demanding jobs."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-6.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Country R: 46% of the population is under 15 and 3% is over 64.\nCountry S: 12% of the population is under 15 and 29% is over 64.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Give one cause of the population structure in each country.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Describe one problem that each government is likely to face now.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "'A youthful population brings more opportunities than an ageing one.' Evaluate this statement.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) Country R has a high birth rate, perhaps because contraception is not widely available. Country S has a low birth rate and a long life expectancy because of good health care.\n(b) The government of Country R must pay for many new schools and teachers. The government of Country S must spend more on pensions and care for the elderly.\n(c) A youthful population will soon provide many workers, who can attract companies, pay taxes and create a large market. However, this happens only if there is enough education and work, otherwise there may be unemployment and poverty. An ageing population has fewer workers, but older people often have savings and skills, can look after grandchildren and create jobs in health care and leisure. I agree with the statement in the long term, but only if the government invests in the young people first.",
+  "mark_scheme": "(a) R: high birth or fertility rate, with or without a reason, or low life expectancy (1); S: low birth rate or long life expectancy (1). (b) R: pressure on schools, child health care, housing or future jobs (1); S: cost of pensions or care, or a shortage of workers (1). (c) opportunity of a youthful population (1); condition or problem that limits it (1); opportunity or problem of an ageing population (1); supported judgement (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-6.2.3",
+  "difficulty": "Standard",
+  "prompt": "In 1987 Singapore began to encourage couples who could afford it to have three or more children. It has offered cash and longer leave since then, but its fertility rate has stayed well below 2. What is the best explanation?",
+  "options": [
+   "The government still limits each family to two children",
+   "The payments are given only to families with no children",
+   "Living costs and careers still favour small families",
+   "Most couples in Singapore live too far from a hospital"
+  ],
+  "answer": "C",
+  "explanation": "Housing and education are expensive, people marry later and many women have careers. Payments cover only part of the cost of a child, so pro-natalist policies often have a limited effect."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-6.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Iran's fertility rate fell from more than 6 in the early 1980s to about 2 by the early 2000s, without a legal limit on family size. Rural health clinics offered free contraception, and many more girls went to school. What does this suggest?",
+  "options": [
+   "Birth rates fall only when many people emigrate",
+   "Birth rates fall only after a country becomes rich",
+   "Birth rates fall quickly only when laws are strict",
+   "Birth rates can fall quickly when choices improve"
+  ],
+  "answer": "D",
+  "explanation": "The fall in Iran was one of the fastest ever recorded, and it was achieved through services and education instead of force. It shows that strict laws and high incomes are not essential."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-6.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Choose one named country that has introduced a policy to change its birth rate. Name it before you answer.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain why the population was growing or declining before the policy began.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Describe the main features of the policy.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Evaluate the impacts of the policy on the country and its people.",
+    "marks": 5
+   }
+  ],
+  "model_answer": "China.\n(a) The population was growing quickly after 1950. Health care and food supplies improved, so the death rate fell. Birth rates stayed high because families wanted children to work and to support them in old age, and for years the government encouraged large families.\n(b) From about 1980 most couples in cities were allowed only one child. Families that followed the rule received benefits, while those that broke it could be fined or lose their jobs.\n(c) The policy helped to slow population growth, which reduced pressure on food, housing and schools and may have helped living standards to rise. However, the birth rate was already falling in the 1970s, so not all of the change was caused by the policy. It had serious negative effects. Some women were forced to have abortions, and a preference for sons left many more young men than women. China now has an ageing population with fewer workers to support it. The limit was raised to two children in 2016 and three in 2021, but births have continued to fall. Overall, the policy achieved its aim of slowing growth, but at a very high social cost.",
+  "mark_scheme": "(a) reasons for population change in the named country: change in death rate, with a reason (1); level of birth rate, with a reason (1); further cause such as government encouragement, culture or migration (1). (b) two features of the policy, such as rules or payments (1); incentives or penalties (1). (c) effect on birth rate or population (1); further positive impact (1); negative impact on people (1); negative impact on population structure or the economy (1); supported judgement (1). Maximum 7 of 10 marks if no country is named"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-6.3.1",
+  "difficulty": "Intro",
+  "prompt": "A journalist flees her country after being threatened for her work. She has arrived in a new country, applied to stay there for safety and is waiting for a decision. What is she at this moment?",
+  "options": [
+   "An asylum seeker",
+   "An internal migrant",
+   "A refugee",
+   "An economic migrant"
+  ],
+  "answer": "A",
+  "explanation": "She has asked for protection, but her claim has not yet been decided, so she is an asylum seeker. If the claim is accepted, she will be recognised as a refugee."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-6.3.1",
+  "difficulty": "Intro",
+  "prompt": "Which person is an economic migrant?",
+  "options": [
+   "A plumber who moves abroad for better pay",
+   "A family who cross a border to escape a war",
+   "A student who goes home after an exchange year",
+   "A tourist who visits another country for a month"
+  ],
+  "answer": "A",
+  "explanation": "An economic migrant chooses to move to find work or a higher income. People who flee a war are forced to leave for their safety, and tourists do not move to live in the country."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-6.3.1",
+  "difficulty": "Standard",
+  "prompt": "Three people have arrived in the same country.\nAmina escaped fighting, and the government has officially accepted that she cannot safely return home.\nLuis has applied for protection and is waiting for an answer.\nPriya has a contract to work as a software engineer.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Identify the type of migrant each person is.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why Priya's move is described as voluntary and Amina's as forced.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Amina is a refugee, Luis is an asylum seeker and Priya is an economic migrant.\n(b) Priya chose to move because the job offered her a better income or career, and she could have stayed at home safely. Amina had no real choice because her life was in danger from the fighting.",
+  "mark_scheme": "(a) Amina, refugee (1); Luis, asylum seeker (1); Priya, economic migrant (1). (b) Priya chose to move for work and could have stayed (1); Amina had to leave to be safe (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-6.3.2",
+  "difficulty": "Intro",
+  "prompt": "A farmer moves abroad after three years of drought. Which of these is a push factor in the decision?",
+  "options": [
+   "Relatives living abroad",
+   "Higher wages abroad",
+   "Better schools abroad",
+   "Failed harvests at home"
+  ],
+  "answer": "D",
+  "explanation": "Push factors are problems in the place people leave. Higher wages, better schools and relatives abroad are all pull factors, because they attract people to the new place."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-6.3.2",
+  "difficulty": "Standard",
+  "prompt": "Wages in Country T are four times higher than in Country U, and the two countries share a border. Even so, very few people migrate from U to T. Which fact would best explain this?",
+  "options": [
+   "Country U has high rates of unemployment",
+   "Country T gives out very few work visas",
+   "Country T has many jobs that are unfilled",
+   "Country U has poor hospitals and schools"
+  ],
+  "answer": "B",
+  "explanation": "Strict visa rules are an obstacle that can stop migration even when push and pull factors are strong. The other three facts would make people more likely to move."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-6.3.2",
+  "difficulty": "Standard",
+  "prompt": "Two sisters grow up in the same village, where farm work is badly paid and the nearest hospital is 90 km away. One moves to another country, but the other decides to stay.\n\nSuggest one push factor and one pull factor for the sister who left, and two reasons why her sister stayed.",
+  "marks": 4,
+  "model_answer": "Low pay for farm work could have pushed the first sister to leave. The chance of a better-paid job in the other country could have pulled her there. Her sister may have stayed because she needed to look after their parents or her own children. She may also have been unable to pay for the journey and a visa.",
+  "mark_scheme": "push factor from the village, such as low pay or poor health care (1); pull factor in the destination, such as higher wages or good hospitals (1); two different reasons for staying, such as family ties (1); cost, visa, language, fear of the journey or land ownership (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-6.3.3",
+  "difficulty": "Standard",
+  "prompt": "A country of 9 million people has 1.5 million citizens working abroad. Each sends home \\$1600 a year on average. What is the total value of the money sent home each year?",
+  "options": [
+   "\\$0.24 billion",
+   "\\$2.4 billion",
+   "\\$14.4 billion",
+   "\\$24 billion"
+  ],
+  "answer": "B",
+  "explanation": "1.5 million × \\$1600 = \\$2400 million, which is \\$2.4 billion. This money is called remittances. Using the whole population of 9 million would give \\$14.4 billion, but only the migrants send money."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-6.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A low-income country pays for 500 nurses to be trained each year, and 300 of them leave to work in richer countries. Which statement best describes the overall result?",
+  "options": [
+   "The destinations pay, and the country of origin gains skills",
+   "The country of origin pays, and the destinations gain skills",
+   "The destinations lose, because the nurses send money home",
+   "The country of origin gains, because fewer nurses need pay"
+  ],
+  "answer": "B",
+  "explanation": "This is known as a brain drain. The country of origin spends money on training but loses the skilled workers, while richer countries gain nurses without paying to train them. Money sent home makes up for only part of the loss."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-6.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A builder moves from a low-income country to a high-income country for five years, leaving his wife and two children at home. He sends them money every month.\n\nExplain one benefit and one problem for each of the following: the builder, his country of origin and the destination country.",
+  "marks": 6,
+  "model_answer": "The builder benefits because he earns more than he could at home. However, he may be lonely away from his family, or he may be badly treated because he does not know his rights or speak the language well.\n\nHis country of origin benefits from the money he sends, which his family spends in local shops and on schooling. It also loses a skilled worker, so there may not be enough builders for its own projects.\n\nThe destination country gains a worker to fill a job for which there are not enough local people, and he pays taxes there. However, there may be more pressure on housing, and some local people may resent competition for jobs.",
+  "mark_scheme": "builder: benefit such as higher income or new skills (1); problem such as separation, discrimination or poor conditions (1). Origin: benefit such as remittances or less unemployment (1); problem such as loss of skilled workers or divided families (1). Destination: benefit such as filling labour shortages, taxes or cultural variety (1); problem such as pressure on housing or services, or social tension (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-6.3.4",
+  "difficulty": "Standard",
+  "prompt": "A country gives visa applicants points for qualifications, language skills and work experience, and accepts those with the highest scores. What is the main aim of this system?",
+  "options": [
+   "To stop all migration from poorer countries",
+   "To choose migrants who fill skill shortages",
+   "To protect people who are escaping from war",
+   "To reunite migrants with their close relatives"
+  ],
+  "answer": "B",
+  "explanation": "A points system selects people whose skills the economy needs. It does not deal with refugees, who need protection whatever their qualifications, so countries usually have a separate system for them."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-6.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A country builds a fence along the busiest part of its border. Crossings there fall by 80%, but deaths among migrants in a nearby desert increase. What does this suggest about the fence?",
+  "options": [
+   "It moved migration without removing its causes",
+   "It stopped people wanting to enter the country",
+   "It made the whole of the border safer for migrants",
+   "It reduced the push factors in the migrants' homes"
+  ],
+  "answer": "A",
+  "explanation": "People still had strong reasons to leave, so some tried more dangerous routes. A strategy judged only by crossings at one place can look more successful than it is."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-6.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A high-income country receives many migrants from a poorer country nearby. It is considering two strategies: spending more on border patrols, or investing in jobs and schools in the poorer country.\n\nEvaluate the two strategies.",
+  "marks": 6,
+  "model_answer": "Border patrols can reduce illegal crossings quickly, and they can also help to catch people smugglers. Voters may like them because the results can be seen. However, they cost a lot every year, and migrants may take more dangerous routes, so more people could die. They do nothing about the reasons why people want to leave.\n\nInvesting in jobs and schools deals with the push factors. If people can earn a good living at home, fewer will need to migrate, and the poorer country will develop. However, this takes many years, the money could be lost through corruption, and at first higher incomes may allow more people to afford the journey.\n\nInvestment is more sustainable because it tackles the causes of migration, while patrols only deal with the results. In practice the country may need some border control in the short term while the investment takes effect.",
+  "mark_scheme": "Up to 2 marks for border patrols: rapid effect or tackles smuggling (1); limit such as cost, dangerous routes or causes ignored (1). Up to 2 marks for investment: reduces push factors or helps development (1); limit such as slow results, corruption or cost (1). Up to 2 marks for evaluation: comparison, for example short term against long term or cause against result (1); supported conclusion (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-6.3.5",
+  "difficulty": "Standard",
+  "prompt": "When Poland joined the European Union in 2004, many Polish workers moved to the UK, although Germany was nearer. Which reason best explains this?",
+  "options": [
+   "The UK had lower wages than Poland, but Germany did not",
+   "The UK gave them all refugee status, but Germany did not",
+   "The UK let them work freely at once, but Germany did not",
+   "The UK shared a land border with Poland, but Germany did not"
+  ],
+  "answer": "C",
+  "explanation": "The UK, Ireland and Sweden opened their job markets immediately, while Germany kept restrictions until 2011. Wages in the UK were much higher than in Poland, and Germany is the country that shares a border with Poland."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-6.3.5",
+  "difficulty": "Standard",
+  "prompt": "In 2015 hundreds of thousands of Syrians sought protection in Germany. The government paid for German lessons and training courses for many of them. What was the main long-term aim of these courses?",
+  "options": [
+   "To help refugees return to Syria as soon as possible",
+   "To persuade more refugees to travel on to Germany",
+   "To help refugees find work and support themselves",
+   "To replace the need to check each asylum application"
+  ],
+  "answer": "C",
+  "explanation": "Language and job skills help refugees to join the workforce, pay taxes and take part in the community. This makes the migration more sustainable for both the refugees and the country, which has an ageing population."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-6.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Choose one international migration that you have studied. Name the country of origin and the destination country before you answer.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain two push factors and one pull factor for this migration.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Describe one impact on the migrants, one on the country of origin and one on the destination country.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Evaluate one way in which this migration has been managed, including how sustainable it is.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "Zimbabwe to South Africa.\n(a) Very high inflation in 2008 made wages and savings in Zimbabwe almost worthless, so people could not afford food. Unemployment was also high, so many people could not earn a living at home. South Africa attracted them because it had more jobs, with higher and more reliable wages.\n(b) Migrants can earn more money, although some have been attacked or treated unfairly. Zimbabwe receives money sent home by migrants, which helps families to pay for food and school fees. South Africa gains workers for farms, restaurants and building sites.\n(c) From 2009 South Africa offered special permits to Zimbabweans who were already in the country. This was useful because it allowed people to work legally, so they were less likely to be exploited, and the government knew who was living there. However, the permits were temporary and had to be renewed, so families could not plan for the future, and many people never received one. The strategy did not deal with the economic problems in Zimbabwe that caused the migration. It was helpful in the short term but is not fully sustainable unless conditions in Zimbabwe also improve.",
+  "mark_scheme": "(a) two push factors from the named country of origin (2); one pull factor to the named destination (1). (b) impact on migrants (1); impact on the country of origin (1); impact on the destination (1). (c) strategy described for this migration (1); strength (1); weakness (1); supported judgement about sustainability (1). Maximum 7 of 10 marks if the two countries are not named"
+ }
+]

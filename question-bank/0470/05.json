@@ -1,0 +1,627 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.3.3",
+  "difficulty": "Intro",
+  "prompt": "In 1943 the Vichy government began sending young Frenchmen to work in Germany under a compulsory labour law. How did many of them react, to the advantage of the Resistance?",
+  "options": [
+   "They hid in the countryside and joined armed groups",
+   "They volunteered for the German army to avoid factory work",
+   "They crossed to Britain with the help of the Vichy police",
+   "They took over the factories in which they had been working"
+  ],
+  "answer": "A",
+  "explanation": "Many men who refused to go hid in hills and forests, where some joined the groups known as the Maquis. The labour law turned people against Vichy who had until then stayed out of politics."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "In Denmark in 1942 the king and an elected parliament were still in place, while in Poland universities had been closed and thousands of teachers and priests had been killed. What best explains this difference?",
+  "options": [
+   "Denmark had been an ally of Germany since 1939",
+   "Poland had never been fully occupied by Germany",
+   "Nazi racial ideas ranked Danes far above Poles",
+   "Danish resistance had forced the Germans to retreat"
+  ],
+  "answer": "C",
+  "explanation": "The Nazis thought of Danes as a related 'Germanic' people and hoped for their co-operation, but regarded Poles as inferior and fit only for labour. Denmark was invaded in 1940; it was not an ally. German rule there became harsher in 1943."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DE.3.3",
+  "difficulty": "Standard",
+  "prompt": "Describe the difficulties faced by civilians in the Netherlands and other occupied countries of western Europe during the war.",
+  "marks": 4,
+  "model_answer": "Food was rationed because much of it was sent to Germany, and in the winter of 1944-45 about 20,000 Dutch people died in a famine. Men were made to work in German factories. Newspapers and radio were censored, there were curfews, and people could be arrested by the Gestapo. Jewish people were forced to wear a yellow star, lost their jobs and property, and most of the Dutch Jews were deported to camps and murdered.",
+  "mark_scheme": "One mark for each difficulty described, up to 4: shortages, rationing or famine (1); forced labour in Germany (1); censorship, curfews or loss of political freedom (1); arrest, reprisals or executions (1); persecution and deportation of Jews (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.3.4",
+  "difficulty": "Standard",
+  "prompt": "By 1944 Tito's Partisans controlled large areas of Yugoslavia. Which condition helped them to become more effective than resistance groups in the Netherlands?",
+  "options": [
+   "The Germans had decided not to send troops to the country",
+   "Mountains and forests gave large groups places to hide",
+   "The Soviet army had crossed the border to join them in 1942",
+   "All Yugoslavs had united behind the king from the beginning"
+  ],
+  "answer": "B",
+  "explanation": "Rough country allowed thousands of fighters to live and move in armed units, while the flat and crowded Netherlands offered few hiding places. Yugoslavs were bitterly divided, and the Germans launched repeated attacks on the Partisans."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.3.4",
+  "difficulty": "Standard",
+  "prompt": "In February 1943 Norwegian agents trained in Britain damaged a factory at Vemork that made 'heavy water'. Why was this small operation considered so valuable?",
+  "options": [
+   "It cut off the electricity supply of the city of Berlin",
+   "It destroyed the main source of fuel for German submarines",
+   "It forced the German army to withdraw from northern Norway",
+   "It delayed a material needed for German atomic research"
+  ],
+  "answer": "D",
+  "explanation": "Heavy water was used in German nuclear experiments, and the Allies feared that Germany might build an atomic bomb. It shows that a few well-trained people with Allied help could achieve a lot."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DE.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "'Resistance movements made little difference to the outcome of the Second World War.' How far do you agree? Explain your answer.",
+  "marks": 6,
+  "model_answer": "There are good reasons to agree. Most resistance groups were small and poorly armed, and none could defeat the German army alone. The Warsaw Rising of August 1944 was crushed after two months, and about 200,000 people, mostly civilians, were killed. Attacks often led to terrible reprisals against villages. However, some movements were effective. In Yugoslavia Tito's Partisans tied down many Axis divisions and freed large areas. In the Philippines guerrillas passed information to the Americans and helped them when they returned in 1944. Resistance groups in many countries also rescued Allied airmen and supplied intelligence. Overall I agree that the war was won mainly by the Allied armies, but resistance made their task easier, especially when it was linked with Allied operations.",
+  "mark_scheme": "Agree, up to 2 marks: groups were small, badly armed or divided and could not defeat regular armies (1); failures or reprisals, for example the Warsaw Rising (1). Disagree, up to 3 marks: resistance tied down enemy troops, for example in Yugoslavia (1); a relevant example from Asia, such as guerrillas in the Philippines or Malaya (1); intelligence, sabotage or escape routes helped the Allies (1). Judgement: a supported decision on the overall effect (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.4.1",
+  "difficulty": "Intro",
+  "prompt": "After the armistice of June 1940, what was the position of the government led by Marshal Pétain at Vichy?",
+  "options": [
+   "It ran the whole of France with no German occupation",
+   "It ran southern France but co-operated with Germany",
+   "It led the Free French forces from a base in London",
+   "It ran northern France on behalf of the British army"
+  ],
+  "answer": "B",
+  "explanation": "Germany occupied the north and the Atlantic coast, while Pétain's government ruled the unoccupied zone in the south until November 1942. The Free French in London were led by Charles de Gaulle."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.4.1",
+  "difficulty": "Intro",
+  "prompt": "About 338,000 Allied soldiers were rescued from Dunkirk between 26 May and 4 June 1940. Why did Churchill still regard events in France as a military disaster?",
+  "options": [
+   "The rescued men had all been French and Belgian troops",
+   "The army had been forced to surrender to the Italians",
+   "The Royal Navy had refused to take part in the rescue",
+   "The army had left most of its heavy equipment behind"
+  ],
+  "answer": "D",
+  "explanation": "The troops came home without most of their guns, tanks and vehicles, and France was about to fall. The Royal Navy carried most of the men, and well over half of those rescued were British."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "HI-0470-DE.4.1",
+  "difficulty": "ExamLevel",
+  "prompt": "In July 1940 Hitler ordered preparations for Operation Sea Lion, the invasion of Britain. In September he postponed it with no new date.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain why Germany needed control of the air before Sea Lion could begin.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain two consequences of the Battle of Britain for the later course of the war.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) The invasion force would have to cross the Channel in slow barges. Unless the RAF was defeated, British aircraft could attack the barges and protect the Royal Navy's ships as they did the same.\n(b) First, Britain stayed in the war, so it could be used as a base for bombing Germany and later for the D-Day landings of 1944. Second, Hitler turned towards the Soviet Union in 1941 with an enemy still undefeated in the west. This meant that Germany would have to fight on more than one front.",
+  "mark_scheme": "(a) The invasion fleet was slow or open to attack while crossing the Channel (1); the RAF could bomb it or protect the Royal Navy unless the RAF was defeated (1). (b) Britain remained in the war or was not invaded (1); so it could serve as a base for bombing, supplies or D-Day (1); Hitler attacked the USSR with Britain undefeated, or the Luftwaffe had suffered its first major failure (1); so Germany faced war on more than one front, or belief in German invincibility was damaged (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.4.2",
+  "difficulty": "Standard",
+  "prompt": "On the first day of Operation Barbarossa, 22 June 1941, the Soviet air force lost more than a thousand aircraft, many of them on the ground. What does this suggest about the reasons for early German success?",
+  "options": [
+   "Stalin had not prepared his forces for an attack at that time",
+   "German aircraft outnumbered the Soviet air force by ten to one",
+   "Soviet pilots had been moved east to fight a war against Japan",
+   "Soviet factories had not yet begun to build modern aircraft"
+  ],
+  "answer": "A",
+  "explanation": "Stalin had ignored warnings, partly because he did not want to provoke Hitler, so aircraft were parked in the open and units were not on alert. The Soviet air force was actually larger than the German force sent against it."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.4.2",
+  "difficulty": "ExamLevel",
+  "prompt": "In September 1941 the Germans captured more than 600,000 Soviet soldiers around Kiev, but this meant delaying the main advance on Moscow. Why might a historian see the victory as costly for Germany?",
+  "options": [
+   "The Soviet Union was able to recapture Kiev before Christmas",
+   "The attack on Moscow then had to be handed over to the Italians",
+   "The attack on Moscow then ran into autumn mud and winter cold",
+   "The Soviet Union was left with no more soldiers to take prisoner"
+  ],
+  "answer": "C",
+  "explanation": "The advance on Moscow began again only at the start of October, and rain, mud and then severe frost slowed it down. Fresh Soviet troops counter-attacked in December. Kiev was not freed until November 1943."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DE.4.2",
+  "difficulty": "Standard",
+  "prompt": "Explain why German forces advanced so quickly into the Soviet Union in the summer of 1941.",
+  "marks": 4,
+  "model_answer": "The Germans attacked with about three million men on a very wide front and achieved surprise, because Stalin had not believed the warnings he received. They used Blitzkrieg tactics, in which tanks and aircraft broke through and surrounded whole Soviet armies. The Red Army was badly led, because many experienced officers had been removed in the purges. Stalin also refused to let armies retreat in time, so huge numbers of men were captured.",
+  "mark_scheme": "Surprise, as Stalin ignored warnings (1); Blitzkrieg tactics or the size of the invading force led to encirclement of Soviet armies (1); the Red Army lacked experienced officers after the purges, or was still reorganising (1); poor Soviet decisions, such as refusing to allow retreats (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.4.3",
+  "difficulty": "Standard",
+  "prompt": "In November 1942 the Soviet counter-attack at Stalingrad, Operation Uranus, did not strike the strongest German units in the city. Where was it aimed, and why?",
+  "options": [
+   "At the rear, where German reserves were still being trained",
+   "At the airfields, where the Italian air force was refuelling",
+   "At the flanks, which were held by weaker Romanian troops",
+   "At the city centre, where the Germans had run out of tanks"
+  ],
+  "answer": "C",
+  "explanation": "The Soviets broke through the less well-equipped Romanian armies north and south of the city and met behind it. This trapped more than 200,000 Axis troops."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.4.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Göring promised to supply the trapped Sixth Army at Stalingrad by air. It needed at least 300 tonnes a day but usually received about 100. Which decision was based on this promise?",
+  "options": [
+   "Paulus's plan to move his whole army to the Caucasus oilfields",
+   "Hitler's order that the army should stay and not break out",
+   "Hitler's order that the army should attack towards Moscow",
+   "Paulus's request for permission to surrender in November"
+  ],
+  "answer": "B",
+  "explanation": "Hitler believed that the Luftwaffe could keep the army alive until it was relieved, so he forbade a retreat. Instead the men starved and froze, and the last of them surrendered on 2 February 1943."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DE.4.3",
+  "difficulty": "ExamLevel",
+  "prompt": "'Hitler himself was to blame for the German defeat at Stalingrad.' How far do you agree? Explain your answer.",
+  "marks": 6,
+  "model_answer": "Hitler deserves much of the blame. In the summer of 1942 he divided his forces, sending some to the Caucasus and others to Stalingrad, so neither was strong enough. When the Sixth Army was surrounded he refused to let it break out, and he accepted Göring's promise that it could be supplied by air. However, the Soviets also won the battle through their own efforts. Soldiers under Chuikov fought for every building and kept the Germans fixed in the city. Zhukov and other commanders secretly gathered huge forces for Operation Uranus and attacked the weak flanks. The harsh winter also made German supply problems worse. I think that Hitler's decisions turned a defeat into a catastrophe, but it was Soviet planning that created the trap.",
+  "mark_scheme": "Agree, up to 3 marks: he divided his forces between Stalingrad and the Caucasus (1); he refused to allow retreat or a break-out (1); he relied on an air supply that failed (1). Disagree, up to 2 marks: determined Soviet defence of the city (1); well-planned encirclement in Operation Uranus, or the winter and long supply lines (1). Judgement: a supported decision comparing Hitler's mistakes with other causes (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.4.4",
+  "difficulty": "Standard",
+  "prompt": "Japan's leaders knew that American industry was far larger than their own. What did they hope to gain by attacking Pearl Harbor?",
+  "options": [
+   "Time to seize South-East Asia before the fleet could recover",
+   "A quick invasion of California and the American west coast",
+   "Control of Hawaii as a new home for Japanese farmers",
+   "Germany's agreement to send its navy into the Pacific Ocean"
+  ],
+  "answer": "A",
+  "explanation": "Japan wanted the oil, rubber and tin of South-East Asia and planned to build a defensive ring that Americans would not think worth the cost of breaking. There was no plan to land troops on Hawaii in this attack."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.4.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Four days after Pearl Harbor, Hitler declared war on the United States. Why did this decision help Britain?",
+  "options": [
+   "It ended American support for the Chinese war against Japan",
+   "It forced the Germans to bring troops back from North Africa",
+   "It meant that Japan would now attack the Soviet Union as well",
+   "It made it easier for Roosevelt to send forces against Germany"
+  ],
+  "answer": "D",
+  "explanation": "Americans were furious with Japan, and Roosevelt might have found it hard to persuade Congress to fight Germany as well. Hitler's declaration removed the problem, and the Allies agreed to defeat Germany first."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "HI-0470-DE.4.4",
+  "difficulty": "Standard",
+  "prompt": "On 7 December 1941 Japanese aircraft attacked the American naval base at Pearl Harbor.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain why a shortage of raw materials pushed Japan towards war.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Describe two consequences of the attack for people inside the United States.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Japan had very little oil or rubber of its own and depended on imports for its industry and armed forces. When American oil supplies were cut off in 1941, seizing the resources of South-East Asia seemed to be the only way to continue its war in China.\n(b) Support for isolationism collapsed and large numbers of men volunteered for the armed forces. About 120,000 people of Japanese origin living mainly on the west coast were moved to internment camps, although most were American citizens.",
+  "mark_scheme": "(a) Japan depended on imports of oil or other materials (1); American restrictions in 1941 meant it had to take resources elsewhere or give up its conquests (1). (b) The country united behind the war, or many joined the forces or war industry (1); Japanese Americans were interned (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.4.5",
+  "difficulty": "Intro",
+  "prompt": "On 10 December 1941 the British warships Prince of Wales and Repulse were sunk off the coast of Malaya. What did their loss show?",
+  "options": [
+   "Large warships could not operate in warm tropical waters",
+   "Large warships were in great danger without air protection",
+   "Japanese submarines controlled the sea around Singapore",
+   "Japanese battleships carried guns with a much longer range"
+  ],
+  "answer": "B",
+  "explanation": "Both ships were sunk by Japanese aircraft, and no fighters were with them when the attack came. Their loss left Japan in control of the sea as well as the air around Malaya."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.4.5",
+  "difficulty": "ExamLevel",
+  "prompt": "When General Percival surrendered Singapore on 15 February 1942, his troops greatly outnumbered the attacking Japanese, who were short of ammunition. Which problem did most to persuade him that he could not hold out?",
+  "options": [
+   "The Australian government had made peace",
+   "The city's garrison had lost contact with London",
+   "The city's water supply was close to failing",
+   "The city's guns were unable to turn inland"
+  ],
+  "answer": "C",
+  "explanation": "The Japanese had taken the island's reservoirs, bombing had broken the pipes, and about a million civilians were crowded into the city. It is a common myth that the big guns could not turn; most could, but their shells were designed for use against ships."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DE.4.5",
+  "difficulty": "Standard",
+  "prompt": "Explain why Japanese forces were able to advance the length of Malaya in less than ten weeks.",
+  "marks": 4,
+  "model_answer": "The Japanese landed in northern Malaya and southern Thailand on 8 December 1941 and quickly won control of the air, because the British had few modern aircraft. Their troops moved fast, using bicycles and light tanks along the good roads. When they met a defensive position they went round it through the jungle or by sea, which the British had not expected. Many of the defenders were poorly trained for this kind of fighting and had no tanks, and repeated retreats damaged their morale.",
+  "mark_scheme": "Japanese control of the air or sea (1); rapid movement using bicycles or light tanks (1); outflanking of British positions through the jungle or by sea (1); British weaknesses, such as poor training, lack of tanks, poor planning or underestimating the Japanese (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.4.6",
+  "difficulty": "Standard",
+  "prompt": "In May 1942 American codebreakers knew that Japan would attack a place it called 'AF'. The base on Midway was told to report, falsely, that it was short of fresh water. What was the purpose of the trick?",
+  "options": [
+   "To test whether American radio messages could reach Hawaii",
+   "To persuade the Japanese that Midway was not worth attacking",
+   "To make the Japanese fleet carry extra water instead of fuel",
+   "To see whether Japanese messages then said 'AF' lacked water"
+  ],
+  "answer": "D",
+  "explanation": "The Japanese soon reported that 'AF' was short of water, which proved that 'AF' meant Midway. Admiral Nimitz could then place his carriers ready to surprise the Japanese fleet."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.4.6",
+  "difficulty": "ExamLevel",
+  "prompt": "On 4 June 1942 American dive-bombers hit three Japanese carriers within a few minutes. Why did the attack do so much damage?",
+  "options": [
+   "Aircraft were being armed and refuelled inside the ships",
+   "The carriers had stopped to pick up troops from Midway Island",
+   "The carriers had run out of fuel on the journey from Japan",
+   "Aircraft had all been sent away to bomb Pearl Harbor again"
+  ],
+  "answer": "A",
+  "explanation": "Fuel lines and bombs in the hangars caught fire and exploded. The Japanese fighters had also been drawn down to low level by earlier American torpedo attacks, so they could not stop the dive-bombers."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DE.4.6",
+  "difficulty": "Standard",
+  "prompt": "Explain how good intelligence and Japanese mistakes both contributed to the American victory at Midway.",
+  "marks": 4,
+  "model_answer": "American codebreakers had read enough Japanese messages to learn the target and the likely date of the attack. Admiral Nimitz was therefore able to position three carriers near Midway, where the Japanese did not expect them. The Japanese commander, Yamamoto, had divided his large fleet, so many of his ships were too far away to help. The carrier commander, Nagumo, changed his mind about whether to arm his aircraft for land or sea targets, and this delay left his ships open to attack.",
+  "mark_scheme": "Codebreaking revealed the target or date (1); so American carriers were in place to surprise the Japanese (1); the Japanese fleet was split up, or overconfident and poorly informed about the American carriers (1); delay in rearming or refuelling aircraft left the carriers vulnerable (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.4.7",
+  "difficulty": "Standard",
+  "prompt": "During the Blitz of 1940-41 the British government censored photographs of dead civilians but allowed pictures of people clearing up and carrying on. What does this tell a historian about such pictures?",
+  "options": [
+   "They are reliable proof that nobody's morale was damaged by raids",
+   "They must have been published by Germany to frighten the British",
+   "They must have been faked, since London was hardly ever bombed",
+   "They are useful evidence of the message the state wanted to give"
+  ],
+  "answer": "D",
+  "explanation": "The pictures may be real, but they were chosen to support morale, so they show only part of the story. Reports kept secret at the time also recorded fear, exhaustion and looting."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.4.7",
+  "difficulty": "ExamLevel",
+  "prompt": "A British survey after the war found that German weapons production went on rising until the middle of 1944, in spite of heavy bombing. Which conclusion is the most reasonable?",
+  "options": [
+   "Bombing was aimed only at villages and not at industrial areas",
+   "Bombing had no effect at all on how German civilians lived",
+   "Bombing did not break the will or ability of Germans to work",
+   "Bombing helped Germany by destroying only its old factories"
+  ],
+  "answer": "C",
+  "explanation": "Rising output shows that workers stayed at their jobs and that factories were moved or repaired. It does not mean that bombing had no effect: homes and lives were lost, and production might have risen still more without it."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DE.4.7",
+  "difficulty": "ExamLevel",
+  "prompt": "How far did bombing damage the morale of civilians in Europe during the Second World War? Explain your answer.",
+  "marks": 6,
+  "model_answer": "Bombing did damage morale. After the raid on Coventry in November 1940 some people fled into the countryside each night, and there was panic and shock. In Germany the firestorm in Hamburg in 1943 caused hundreds of thousands to leave, and trust in Nazi promises of protection fell. However, morale did not collapse in either country. In London many people sheltered in Underground stations and still went to work next day. German workers also continued to work, and there was no mass revolt. Some of this was due to fear of the Gestapo as well as loyalty. Overall bombing made people tired, frightened and more critical of their leaders, but it did not make them force their governments to give up.",
+  "mark_scheme": "Damaged, up to 3 marks: fear, exhaustion or people leaving cities, for example Coventry (1); firestorms such as Hamburg or Dresden caused shock and mass flight (1); loss of faith in leaders, or crime such as looting (1). Not broken, up to 2 marks: people carried on working or helped one another in Britain (1); German production and order continued, even if partly through fear (1). Judgement: a supported decision on how far morale was damaged (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.4.8",
+  "difficulty": "Intro",
+  "prompt": "In February and March 1942 the Japanese in Singapore ordered Chinese men to report to screening centres. Many thousands were then taken away and shot. Why were the Chinese singled out?",
+  "options": [
+   "Many had refused to work on the Burma-Thailand railway",
+   "Many had supported China in its war against Japan",
+   "Many had served as officials in the British government",
+   "Many had helped Japan's troops to cross into Singapore"
+  ],
+  "answer": "B",
+  "explanation": "Chinese people in Malaya and Singapore had raised money for China and joined volunteer forces, so the Japanese saw them as enemies. The killings became known as Sook Ching."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.4.8",
+  "difficulty": "Standard",
+  "prompt": "In occupied Malaya the Japanese printed large amounts of paper money, nicknamed 'banana money', while less and less rice was imported. What would a family in Kuala Lumpur have noticed by 1944?",
+  "options": [
+   "Food cost far more, and wages bought very little",
+   "Food cost much less, and shops were always full",
+   "Prices stayed steady, because rice was still plentiful",
+   "Prices fell slowly, because few people had any money"
+  ],
+  "answer": "A",
+  "explanation": "Too much money and too few goods produced severe inflation. Many families turned to the black market or grew tapioca and sweet potatoes in place of rice."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DE.4.8",
+  "difficulty": "Standard",
+  "prompt": "Explain how the experience of Japanese occupation differed between Chinese and Malay people in Malaya and Singapore, and describe one hardship that both shared.",
+  "marks": 4,
+  "model_answer": "The Chinese were treated most brutally. Thousands were killed in the Sook Ching massacres of 1942, and the Chinese community was forced to pay the Japanese 50 million dollars. Malays were usually treated less harshly, as the Japanese wanted their support, and some kept posts in the local government and police. Both groups suffered from shortages of rice and medicine, which led to hunger and disease.",
+  "mark_scheme": "The Chinese suffered mass killings such as Sook Ching (1); they were forced to pay a large sum or were watched and arrested as suspected enemies (1); Malays were generally treated less harshly, or some were kept in official posts (1); a shared hardship, such as food shortages, inflation, disease, forced labour or fear of the Kempeitai (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.4.9",
+  "difficulty": "Intro",
+  "prompt": "Soon after the invasion of Poland in 1939 the Germans murdered many Polish teachers, priests, lawyers and officers. What was the main purpose of these killings?",
+  "options": [
+   "To free houses for Jewish families brought from Germany",
+   "To force the Polish government in London to pay reparations",
+   "To remove people who might lead resistance to German rule",
+   "To punish people who had supported the Soviet invasion"
+  ],
+  "answer": "C",
+  "explanation": "The Nazis wanted Poles to become an uneducated workforce for Germany, so they tried to destroy the educated classes. Without leaders, it was thought, the nation would be unable to resist."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.4.9",
+  "difficulty": "ExamLevel",
+  "prompt": "Before 1939 fewer than 600,000 Jews lived in Germany, but over 3 million lived in Poland. How did the conquest of Poland change Nazi policy towards the Jews?",
+  "options": [
+   "Persecution was ended, because it would have angered the Polish people",
+   "Forced emigration no longer seemed practical, so Jews were put in ghettos",
+   "Persecution was reduced, because Jewish workers were needed for the war",
+   "Forced emigration became easier, so most Jews left for the Soviet Union"
+  ],
+  "answer": "B",
+  "explanation": "The Nazis had pushed German Jews to leave, but war closed borders and millions more Jews were now under their control. Ghettos were at first a temporary measure; mass murder in the east from 1941 and the death camps followed."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "HI-0470-DE.4.9",
+  "difficulty": "ExamLevel",
+  "prompt": "In November 1940 the Germans sealed off the Warsaw Ghetto, where more than 400,000 Jews were crowded into a small part of the city.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe conditions in the ghetto.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain how the war against the Soviet Union from June 1941 led towards the mass murder of Jews in death camps.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) Several families often had to share a flat, and food rations were far too small to live on. Tens of thousands of people died of hunger and diseases such as typhus.\n(b) The invasion brought many more Jews under Nazi control. Special units called Einsatzgruppen followed the army and shot hundreds of thousands of Jewish men, women and children. Nazi leaders found shooting slow and hard on the killers, so they turned to poison gas. From the end of 1941 death camps such as Chelmno, Belzec and Treblinka were set up in occupied Poland.",
+  "mark_scheme": "(a) Severe overcrowding or lack of heating and sanitation (1); starvation or disease caused many deaths (1). (b) The invasion brought many more Jews under German rule, or was fought as a racial war (1); Einsatzgruppen carried out mass shootings (1); the Nazis then turned to gas and built death camps in occupied Poland (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.4.10",
+  "difficulty": "Intro",
+  "prompt": "The Malayan People's Anti-Japanese Army fought from jungle camps. Which group provided most of its members and leaders?",
+  "options": [
+   "Dutch soldiers who had escaped from the East Indies",
+   "Malay officials employed by the Japanese government",
+   "Indian soldiers who had joined the Japanese side in 1942",
+   "Chinese supporters of the Malayan Communist Party"
+  ],
+  "answer": "D",
+  "explanation": "The Communist Party organised the MPAJA, and many Chinese joined after the Sook Ching killings. Some Indian prisoners of war joined the Indian National Army, which fought alongside the Japanese."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.4.10",
+  "difficulty": "ExamLevel",
+  "prompt": "In June 1944 French Resistance groups cut railway lines, blew up bridges and destroyed telephone cables. Why were these actions more effective than similar attacks would have been in 1941?",
+  "options": [
+   "They were timed to slow German troops moving to Normandy",
+   "They were carried out while the German army was in Poland",
+   "They were ordered by the Vichy government and its police",
+   "They were aimed at British bases as well as German ones"
+  ],
+  "answer": "A",
+  "explanation": "Sabotage delayed German reinforcements while the Allies were still weak on the beaches. In 1941 there was no Allied army in France to benefit, and the Resistance was small and divided."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DE.4.10",
+  "difficulty": "ExamLevel",
+  "prompt": "Compare the effectiveness of resistance movements in France and in Malaya.",
+  "marks": 5,
+  "model_answer": "Both movements used sabotage and ambushes and collected information for the Allies. In France the groups were brought together under Jean Moulin in 1943, and they gave the Allies useful intelligence before D-Day. In June 1944 they delayed German troops on their way to Normandy. In Malaya the MPAJA attacked police posts and killed people who worked with the Japanese, and it was helped by British agents of Force 136. However, no large Allied landing took place before Japan surrendered in August 1945, so it could not play a similar part in the liberation. In both countries the enemy took revenge on civilians. The French Resistance therefore had more effect on the outcome of the war, mainly because it could work with an invading army.",
+  "mark_scheme": "Similarity in methods, such as sabotage, ambushes or intelligence (1); France: supplied intelligence or was united under Moulin (1); France: delayed German forces around D-Day (1); Malaya: MPAJA attacks or work with Force 136 had limited effect, as no major Allied invasion came before the surrender (1); a supported judgement on which was more effective, or that reprisals limited both (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.4.11",
+  "difficulty": "Intro",
+  "prompt": "What happened to Mussolini shortly after the Allies landed in Sicily in July 1943?",
+  "options": [
+   "He was killed by partisans near Lake Como",
+   "He was dismissed by the king and arrested",
+   "He was replaced in Rome by a German general",
+   "He was captured by the Allies in Palermo"
+  ],
+  "answer": "B",
+  "explanation": "The landings convinced the king and many leading Fascists that the war was lost, and Mussolini was removed on 25 July. German troops later freed him, and partisans shot him in April 1945."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.4.11",
+  "difficulty": "ExamLevel",
+  "prompt": "Italy's new government made an armistice with the Allies in September 1943, yet fighting in Italy went on until May 1945. What is the best explanation?",
+  "options": [
+   "German forces took over and defended a series of mountain lines",
+   "Soviet forces arrived from the north and fought the Western Allies",
+   "Italian forces changed their minds and rejoined the Axis in Rome",
+   "Allied forces moved every one of their divisions to fight in Greece"
+  ],
+  "answer": "A",
+  "explanation": "German troops quickly occupied most of Italy and used rivers and mountains for defence, for example at Monte Cassino. Some Allied divisions were moved for D-Day, but a large army stayed in Italy."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DE.4.11",
+  "difficulty": "Standard",
+  "prompt": "Explain why the campaigns in Sicily and Italy helped the Allies, but also disappointed them.",
+  "marks": 4,
+  "model_answer": "The campaign brought down Mussolini and took Italy out of its alliance with Germany. It also forced Hitler to keep many divisions in Italy that could have been used in France or on the Eastern Front. However, progress was much slower than the Allies had hoped. The Germans defended strong positions such as Monte Cassino, which was not taken until May 1944 after months of fighting, and losses were heavy. German forces in Italy did not surrender until May 1945.",
+  "mark_scheme": "Helped: Mussolini fell or Italy left the Axis (1); helped: German troops were tied down, or airfields and Mediterranean sea routes were gained (1); disappointed: mountains, rivers or strong German defences made the advance slow (1); disappointed: heavy losses or a long campaign, such as Monte Cassino or the German surrender only in May 1945 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.4.12",
+  "difficulty": "Standard",
+  "prompt": "Before D-Day the Allies created an imaginary army in south-east England, with dummy tanks and false radio messages. How did this help the landings in Normandy?",
+  "options": [
+   "Hitler moved his best forces from France to defend Norway only",
+   "The Allies could hide the fact that they were building landing craft",
+   "Hitler kept strong forces near Calais to meet a second landing",
+   "The Allies could land in Normandy without using any aircraft"
+  ],
+  "answer": "C",
+  "explanation": "South-east England is closest to Calais, so the Germans expected the main attack there. Even after 6 June Hitler believed that Normandy might be a trick and held back troops for several weeks."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.4.12",
+  "difficulty": "Standard",
+  "prompt": "In June 1944 the Soviet Union began Operation Bagration in Belarus, a little over two weeks after D-Day. Why was the timing so damaging for Germany?",
+  "options": [
+   "It had just moved its whole army out of France",
+   "It could no longer use its railways in Poland",
+   "It had already signed a peace treaty with Britain",
+   "It could not send enough troops to either front"
+  ],
+  "answer": "D",
+  "explanation": "Germany had to fight two huge offensives at once, with a third army fighting in Italy. Bagration destroyed much of the German Army Group Centre and brought Soviet troops close to Warsaw by August."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DE.4.12",
+  "difficulty": "ExamLevel",
+  "prompt": "'Germany was defeated in 1945 mainly because of the Soviet advance from the east.' How far do you agree? Explain your answer.",
+  "marks": 6,
+  "model_answer": "The Soviet advance was vital. Most of the German army fought on the Eastern Front, and most German military deaths happened there. Operation Bagration in 1944 destroyed a large part of the German forces, and it was the Red Army that captured Berlin in May 1945. However, the Western Allies also played a major part. The D-Day landings opened a second front and freed France, and in March 1945 they crossed the Rhine into the heart of Germany. Their bombing damaged oil supplies and transport, so many German tanks and aircraft could not be used. The United States also sent lorries, food and other supplies to the Soviet Union. I agree that the Soviet Union did the most to destroy the German army, but Germany collapsed so completely because it was attacked from both sides.",
+  "mark_scheme": "Agree, up to 3 marks: most German forces were engaged or lost in the east (1); a major Soviet victory such as Bagration (1); the Red Army took Berlin (1). Disagree, up to 2 marks: D-Day and the western advance forced Germany to fight on two fronts (1); Allied bombing or American supplies weakened Germany or helped the USSR (1). Judgement: a supported decision on the relative importance of the Soviet advance (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.4.13",
+  "difficulty": "Intro",
+  "prompt": "The United States did not attack every Japanese-held island in the Pacific. What was the main idea behind 'island-hopping'?",
+  "options": [
+   "Take key islands for bases and leave strong garrisons cut off",
+   "Take the largest islands first and then move to the smaller ones",
+   "Take every island in turn so that no enemy was left behind",
+   "Take islands only after their garrisons had agreed to surrender"
+  ],
+  "answer": "A",
+  "explanation": "Capturing chosen islands gave the Americans airfields and harbours closer to Japan. Bypassed garrisons, such as the one at Rabaul, could not be supplied and no longer mattered."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.4.13",
+  "difficulty": "ExamLevel",
+  "prompt": "Around 100,000 Japanese troops and local recruits, about 12,000 Americans and tens of thousands of civilians died in the battle for Okinawa in 1945. How did the battle influence American leaders planning the end of the war?",
+  "options": [
+   "They decided that Japan was ready to surrender at once",
+   "They chose to stop bombing Japan until the Soviets attacked",
+   "They concluded that atomic bombs could not be used on cities",
+   "They feared that invading Japan would cost far more lives"
+  ],
+  "answer": "D",
+  "explanation": "The fierce defence, including kamikaze attacks, suggested that an invasion of the main islands would be terribly costly. This was one of the arguments used for dropping the atomic bombs."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DE.4.13",
+  "difficulty": "ExamLevel",
+  "prompt": "'The atomic bombs were the main reason why Japan surrendered in August 1945.' How far do you agree? Explain your answer.",
+  "marks": 6,
+  "model_answer": "The atomic bombs were clearly important. Hiroshima was destroyed on 6 August and Nagasaki on 9 August, with huge loss of life, and the Emperor mentioned the new bomb when he announced the surrender on 15 August. It seemed that Japan could be destroyed without an invasion. However, Japan was already close to defeat. The American blockade had cut off food and oil, and bombing had burned large parts of its cities, including Tokyo in March 1945. On 8 August the Soviet Union declared war and then invaded Manchuria, which ended Japanese hopes that Stalin would help to arrange peace terms. I think the bombs decided the timing of the surrender, but they had this effect because Japan had already lost its navy, its supplies and its last hope of outside help.",
+  "mark_scheme": "Agree, up to 2 marks: the scale of destruction at Hiroshima and Nagasaki (1); the bombs gave the Emperor or peace party a reason to end the war (1). Disagree, up to 3 marks: blockade had cut off oil, food or raw materials (1); defeats or conventional bombing, such as at Okinawa or Tokyo, had already weakened Japan (1); the Soviet declaration of war ended hopes of a negotiated peace (1). Judgement: a supported decision on the importance of the bombs (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.4.14",
+  "difficulty": "Standard",
+  "prompt": "How did the way the Allies governed Japan after 1945 differ from the way they governed Germany?",
+  "options": [
+   "Japan was not allowed to have any government of its own",
+   "Japan was not occupied by any American soldiers",
+   "Japan was not split into zones run by different powers",
+   "Japan was not made to give up its armed forces"
+  ],
+  "answer": "C",
+  "explanation": "Germany was divided between four powers, but in Japan the occupation was led by the United States under General MacArthur, who worked through a Japanese government. Both countries were disarmed."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.4.14",
+  "difficulty": "ExamLevel",
+  "prompt": "At Nuremberg several defendants said that they had only been obeying orders. Why was it important for the future that the judges refused to accept this as a full defence?",
+  "options": [
+   "It meant that whole nations could be put on trial for their crimes",
+   "It meant that individuals could be held responsible for war crimes",
+   "It meant that soldiers no longer had to obey any of their officers",
+   "It meant that only heads of state could ever be tried for war crimes"
+  ],
+  "answer": "B",
+  "explanation": "The trial established that a person who takes part in crimes against humanity cannot hide behind a superior or the state. It judged individuals and certain organisations, not the German people as a whole."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DE.4.14",
+  "difficulty": "Standard",
+  "prompt": "The Allies put leading Germans on trial at Nuremberg and leading Japanese on trial in Tokyo. Explain why these trials have been both praised and criticised.",
+  "marks": 4,
+  "model_answer": "The trials have been praised because leaders had to answer for their crimes in court instead of simply being shot. They also produced a detailed record of evidence, including evidence of the Holocaust, which made the crimes hard to deny. Critics have called them 'victors' justice', because the judges came from the winning side and Allied actions were not examined. In Tokyo Emperor Hirohito was not put on trial, since the Americans thought he would help to keep Japan stable, and this seemed unfair to many people.",
+  "mark_scheme": "Praised: leaders were held to account through a legal process (1); praised: evidence of crimes was recorded, or new principles of international law were set (1); criticised: 'victors' justice', as Allied actions were not tried or the judges came from the winning powers (1); criticised: some people escaped trial, such as Emperor Hirohito (1)."
+ }
+]

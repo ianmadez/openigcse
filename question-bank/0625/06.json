@@ -1,0 +1,1430 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.1.9",
+  "difficulty": "Standard",
+  "prompt": "An electron is placed at a point where the electric field is directed vertically upwards. What is the direction of the electric force on the electron?",
+  "options": [
+   "Vertically downwards",
+   "Vertically upwards",
+   "Horizontally, at right angles to the field",
+   "There is no force, because it is negative"
+  ],
+  "answer": "A",
+  "explanation": "The field direction is that of the force on a positive charge. An electron is negative, so the force on it is in the opposite direction."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.1.9",
+  "difficulty": "Standard",
+  "prompt": "At point P, a small negatively charged sphere experiences an electric force to the left. At point Q, a small positively charged sphere experiences an electric force to the left. What are the directions of the electric field at P and at Q?",
+  "options": [
+   "Left at P, left at Q",
+   "Right at P, right at Q",
+   "Right at P, left at Q",
+   "Left at P, right at Q"
+  ],
+  "answer": "C",
+  "explanation": "The field has the direction of the force on a positive charge. It is therefore the same as the force at Q but opposite to the force on the negative sphere at P."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.2.1.9",
+  "difficulty": "ExamLevel",
+  "prompt": "A smoke particle with a positive charge drifts into the space between two vertical metal plates in a chimney. The electric field there is directed from the left plate to the right plate.\n\nState and explain the direction of the electric force on the particle, and state what would change if the particle were negatively charged.",
+  "marks": 3,
+  "model_answer": "The force on the particle is to the right. The direction of an electric field at a point is defined as the direction of the force on a positive charge at that point, and the particle is positive. If it were negatively charged, the force would be to the left.",
+  "mark_scheme": "to the right (1); field direction is the direction of the force on a positive charge (1); force to the left on a negative particle (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.1.3",
+  "difficulty": "Standard",
+  "prompt": "An uncharged gold-leaf electroscope is used to test a plastic comb. The comb is held near the cap, without touching it, and the leaf rises. What does this show?",
+  "options": [
+   "The comb is uncharged",
+   "The comb is charged",
+   "The comb is a conductor",
+   "The comb is positively charged"
+  ],
+  "answer": "B",
+  "explanation": "Any charged object held near the cap makes the leaf rise, so the comb is charged. The test does not show the sign, because positive and negative charges both have this effect on an uncharged electroscope."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.1.3",
+  "difficulty": "Standard",
+  "prompt": "A learner tries to charge a copper rod by holding it in a bare hand and rubbing it with a cloth. The rod does not pick up scraps of paper. Which change is most likely to make the experiment work?",
+  "options": [
+   "Holding the rod by a plastic handle",
+   "Rubbing the rod for a longer time",
+   "Wetting the cloth before rubbing",
+   "Using larger scraps of paper"
+  ],
+  "answer": "A",
+  "explanation": "Copper is a conductor, so the charge flows away through the learner's hand. A plastic handle insulates the rod. Water on the cloth would help the charge to escape."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.2.1.3",
+  "difficulty": "Standard",
+  "prompt": "Describe a simple experiment, using an acetate strip, a dry cloth and a thin stream of water from a tap, to show that friction can charge an object and to detect the charge. Include a comparison that makes the test fair.",
+  "marks": 4,
+  "model_answer": "Hold the acetate strip near the stream before rubbing it and see that the water runs straight down. Rub the strip with the dry cloth. Hold the strip near the stream again, at the same distance and without touching the water. The stream now bends towards the strip, which shows that rubbing has charged it.",
+  "mark_scheme": "unrubbed strip held near the water has no effect (1); strip rubbed with the dry cloth (1); rubbed strip held close to the stream at the same distance, without touching it (1); stream bends, showing that the strip is charged (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.1.10",
+  "difficulty": "Standard",
+  "prompt": "Which description matches the electric field pattern around an isolated negative point charge?",
+  "options": [
+   "Circles around the charge with arrows pointing clockwise",
+   "Parallel lines with arrows pointing towards the charge",
+   "Straight radial lines with arrows pointing towards the charge",
+   "Straight radial lines with arrows pointing away from the charge"
+  ],
+  "answer": "C",
+  "explanation": "Field lines show the direction of the force on a positive charge, which is attracted to a negative charge, so the arrows point inwards. Circular lines belong to the magnetic field around a current-carrying wire."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.1.10",
+  "difficulty": "ExamLevel",
+  "prompt": "Two parallel metal plates are horizontal. The top plate is negative and the bottom plate is positive. Which description matches the electric field between them?",
+  "options": [
+   "Lines pointing upwards, closest together near the top plate",
+   "Equally spaced lines pointing vertically downwards",
+   "Equally spaced lines pointing vertically upwards",
+   "Lines spreading out from the centre of the bottom plate"
+  ],
+  "answer": "C",
+  "explanation": "The field goes from the positive plate to the negative plate, which is upwards here. Between parallel plates it is uniform, so the lines are evenly spaced."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.2.1.10",
+  "difficulty": "ExamLevel",
+  "prompt": "The dome of a small Van de Graaff generator is a metal sphere with a positive charge.\n\nDescribe the electric field pattern outside the sphere, including its direction. Compare it with the field between two oppositely charged parallel plates.",
+  "marks": 4,
+  "model_answer": "Outside the sphere the field lines are straight and radial, as if they came from its centre. They meet the surface at right angles and the arrows point away from the sphere, because it is positive. The lines spread out as the distance increases. Between parallel plates the lines are parallel and evenly spaced, and they go from the positive plate to the negative plate.",
+  "mark_scheme": "radial straight lines from the surface of the sphere (1); arrows point away from the sphere (1); between plates the lines are parallel and equally spaced (1); directed from the positive to the negative plate (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.1.4",
+  "difficulty": "Standard",
+  "prompt": "A glass rod is rubbed with silk and becomes positively charged. What has happened?",
+  "options": [
+   "Protons have been created on the glass",
+   "Electrons have moved from the glass to the silk",
+   "Protons have moved from the silk to the glass",
+   "Electrons have moved from the silk to the glass"
+  ],
+  "answer": "B",
+  "explanation": "Only electrons move when solids are charged by friction. The glass has lost electrons and is left with more positive than negative charge. Positive charges in a solid stay fixed."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A plastic ruler and a dry duster are both neutral. After rubbing, the ruler has a charge of −3 nC. What is the charge on the duster, assuming that no charge escapes?",
+  "options": [
+   "+3 nC, because it has lost electrons",
+   "0 nC, because only the ruler was charged",
+   "−3 nC, because rubbing creates electrons",
+   "+3 nC, because it has gained protons"
+  ],
+  "answer": "A",
+  "explanation": "The electrons gained by the ruler came from the duster, so the duster is left with an equal positive charge. Charge is transferred, not created."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.2.1.4",
+  "difficulty": "Standard",
+  "prompt": "A child slides down a plastic slide wearing a woollen jumper. Afterwards the jumper is positively charged.\n\nA friend explains: 'Positive charges rubbed off the slide on to the jumper.' Explain what really happens, and state the charge on the slide.",
+  "marks": 3,
+  "model_answer": "Positive charges do not move in solids. Friction transfers electrons, which are negative, from the jumper to the slide. The jumper has lost electrons and is left positive, and the slide has gained electrons, so it is negative.",
+  "mark_scheme": "only electrons or negative charges are transferred (1); electrons move from the jumper to the slide (1); slide is negatively charged (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.1.5",
+  "difficulty": "Standard",
+  "prompt": "A learner puts different rods across a gap in a circuit that has a battery and a lamp. The lamp does not light with a graphite rod, although graphite conducts. Which change would make the test more reliable?",
+  "options": [
+   "Removing the battery from the circuit",
+   "Replacing the lamp with a sensitive ammeter",
+   "Using a longer graphite rod",
+   "Adding a second lamp in series"
+  ],
+  "answer": "B",
+  "explanation": "A graphite rod may let through a current too small to light the lamp. A sensitive ammeter detects a small current. A longer rod or a second lamp would make the current smaller still."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.1.5",
+  "difficulty": "Standard",
+  "prompt": "An electroscope is charged so that its leaf stands out. A rod is held in the hand and touched on to the cap. The leaf falls at once with rod X and does not fall with rod Y. What are the rods?",
+  "options": [
+   "X is magnetic and Y is non-magnetic",
+   "X is an insulator and Y is a conductor",
+   "X is charged and Y is uncharged",
+   "X is a conductor and Y is an insulator"
+  ],
+  "answer": "D",
+  "explanation": "Charge flows through conductor X and the person to earth, so the leaf falls. Insulator Y does not let the charge flow away."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.2.1.5",
+  "difficulty": "Standard",
+  "prompt": "Describe an experiment to sort six strips of unknown materials into electrical conductors and insulators, using a circuit. Include one safety or reliability precaution.",
+  "marks": 4,
+  "model_answer": "Connect a cell, a lamp and two crocodile clips in series, leaving a gap between the clips. First touch the clips together to check that the lamp lights. Clip each strip into the gap in turn. If the lamp lights, the strip is a conductor, and if it does not light, the strip is an insulator.",
+  "mark_scheme": "series circuit with a cell or low-voltage supply, a lamp or ammeter and a gap (1); each strip placed in the gap in turn (1); lamp lights or ammeter reads a current for a conductor, and not for an insulator (1); precaution, such as checking the circuit with the clips touching, using a low voltage or cleaning the contacts (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.1.6",
+  "difficulty": "Intro",
+  "prompt": "Which statement uses the electron model correctly to explain why rubber is an insulator?",
+  "options": [
+   "It contains no electrons that could carry a current",
+   "Its electrons are held to their atoms and cannot move through it",
+   "Its free electrons are too heavy to move",
+   "Its protons block the path of the free electrons"
+  ],
+  "answer": "B",
+  "explanation": "All materials contain electrons, but in an insulator they are not free to move through the material. In a metal some electrons are free, which is why metals conduct."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.1.6",
+  "difficulty": "Intro",
+  "prompt": "A mains plug has three brass pins, a plastic case, a copper cable core and a rubber cable cover. Which parts are electrical conductors?",
+  "options": [
+   "The plastic case and the rubber cover",
+   "The brass pins and the copper core",
+   "The copper core and the rubber cover",
+   "The brass pins and the plastic case"
+  ],
+  "answer": "B",
+  "explanation": "Brass and copper are metals with free electrons, so they conduct. Plastic and rubber are insulators and protect the user."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.2.1.6",
+  "difficulty": "Standard",
+  "prompt": "The metal frame of an electric fence is held up on ceramic blocks.\n\nUse a simple electron model to explain why the wires of the fence are metal and why the blocks are ceramic.",
+  "marks": 3,
+  "model_answer": "A metal contains free electrons, which can move through it, so charge can flow along the wires. In a ceramic, the electrons are held firmly in the atoms and are not free to move. Charge cannot flow through the blocks to the ground.",
+  "mark_scheme": "metal has free electrons that can move through it (1); in the ceramic the electrons are not free to move (1); so charge flows along the wires but not through the blocks to the ground (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.2.5",
+  "difficulty": "Standard",
+  "prompt": "A phone battery supplies a steady current of 0.40 A for 2.5 minutes. How much charge flows?",
+  "options": [
+   "1.0 C",
+   "6.25 C",
+   "60 C",
+   "375 C"
+  ],
+  "answer": "C",
+  "explanation": "Q = I × t = 0.40 × 150 = 60 C. The time must be in seconds; using 2.5 gives 1.0 C."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.2.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Each electron carries a charge of 1.6 × 10⁻¹⁹ C. A total of 5.0 × 10¹⁸ electrons pass a point in a wire in 4.0 s. What is the current?",
+  "options": [
+   "0.050 A",
+   "0.20 A",
+   "0.80 A",
+   "3.2 A"
+  ],
+  "answer": "B",
+  "explanation": "The charge is 1.6 × 10⁻¹⁹ × 5.0 × 10¹⁸ = 0.80 C. Current is charge per unit time, so I = 0.80 ÷ 4.0 = 0.20 A. Stopping at 0.80 leaves out the time."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-4.2.2.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A torch battery can deliver a total charge of 7200 C before it is flat.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Define electric current.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "The battery runs flat after 1.0 hour of steady use on the bright setting. Calculate the current.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "On the dim setting the current is 0.50 A. Calculate how many hours the battery lasts.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Electric current is the charge passing a point per unit time.\n(b) I = Q ÷ t = 7200 ÷ 3600 = 2.0 A.\n(c) t = Q ÷ I = 7200 ÷ 0.50 = 14 400 s. In hours this is 14 400 ÷ 3600 = 4.0 hours.",
+  "mark_scheme": "(a) charge passing a point per unit time (1). (b) converts 1.0 hour to 3600 s and divides charge by time (1); 2.0 A (1). (c) t = 7200 ÷ 0.50 = 14 400 s (1); 4.0 hours (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.2.1",
+  "difficulty": "Intro",
+  "prompt": "The current in a lamp is switched on. What is moving through the filament?",
+  "options": [
+   "Charge",
+   "Resistance",
+   "Voltage",
+   "Power"
+  ],
+  "answer": "A",
+  "explanation": "An electric current is a flow of charge. Voltage is applied across a component; it does not flow through it."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.2.1",
+  "difficulty": "Standard",
+  "prompt": "A charged metal dome is joined to earth through a very sensitive ammeter. The meter shows a reading for a moment and then falls to zero. What is the best explanation?",
+  "options": [
+   "The dome gains more and more charge",
+   "Charge flows from the dome until none is left to flow",
+   "Charge is used up in the wire of the ammeter",
+   "The ammeter blocks the current after a moment"
+  ],
+  "answer": "B",
+  "explanation": "A current exists only while charge flows. Once the dome has discharged, there is no more flow, so the reading returns to zero. Charge is not used up in the meter."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.2.2.1",
+  "difficulty": "Standard",
+  "prompt": "A ping-pong ball coated in metal paint swings back and forth between two plates connected to a high-voltage supply, touching each in turn. A sensitive ammeter in one of the leads shows a small current, which is larger when the ball swings faster.\n\nExplain both observations.",
+  "marks": 2,
+  "model_answer": "Each time the ball touches a plate it becomes charged, and it carries this charge across to the other plate. A current is a flow of charge, so the meter shows a reading. When the ball swings faster, more charge crosses each second, so the current is larger.",
+  "mark_scheme": "ball carries charge between the plates and a flow of charge is a current (1); faster swinging transfers more charge each second, so the current is larger (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.2.2",
+  "difficulty": "Standard",
+  "prompt": "An ammeter has ranges of 0 to 100 mA, 0 to 1 A and 0 to 10 A. The current in a motor is about 0.7 A. Which range gives the most precise reading, and how is the meter connected?",
+  "options": [
+   "0 to 1 A, in series with the motor",
+   "0 to 1 A, in parallel with the motor",
+   "0 to 10 A, in series with the motor",
+   "0 to 100 mA, in series with the motor"
+  ],
+  "answer": "A",
+  "explanation": "The best range is the smallest one that is larger than the current: 0 to 1 A. On 0 to 100 mA the reading would go off the scale. An ammeter is always connected in series."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.2.2",
+  "difficulty": "Standard",
+  "prompt": "The scale of an analogue ammeter runs from 0 to 2.0 A and has 50 equal divisions. The pointer is on the 12th division. What is the current?",
+  "options": [
+   "0.12 A",
+   "0.24 A",
+   "0.48 A",
+   "1.2 A"
+  ],
+  "answer": "C",
+  "explanation": "Each division is 2.0 ÷ 50 = 0.04 A, so the reading is 12 × 0.04 = 0.48 A. Reading each division as 0.1 A gives 1.2 A."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.2.2.2",
+  "difficulty": "Standard",
+  "prompt": "A learner has a digital ammeter with ranges of 200 mA and 10 A, and does not know how large the current in a circuit will be.\n\nDescribe how the ammeter should be connected and used to get the best reading, and give one advantage of a digital meter over an analogue meter.",
+  "marks": 4,
+  "model_answer": "Connect the ammeter in series with the component. Start with the 10 A range so that a large current does not damage the meter. If the reading turns out to be less than 200 mA, change to the 200 mA range, which gives a more precise value. A digital meter shows the number directly, so there is no parallax error or need to estimate between marks.",
+  "mark_scheme": "connected in series (1); start on the 10 A range (1); change to the 200 mA range if the current is below 200 mA, for a more precise reading (1); digital meter has no parallax error or is easier to read (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.2.6",
+  "difficulty": "Standard",
+  "prompt": "A resistor is connected between the terminals of a battery. In the wire joined to the negative terminal, which way do the free electrons and the conventional current move?",
+  "options": [
+   "Electrons away from the terminal, conventional current towards it",
+   "Both away from the terminal",
+   "Electrons towards the terminal, conventional current away from it",
+   "Both towards the terminal"
+  ],
+  "answer": "A",
+  "explanation": "Free electrons are negative and flow from negative to positive, so they leave the negative terminal. Conventional current is from positive to negative, so it returns to that terminal."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.2.6",
+  "difficulty": "ExamLevel",
+  "prompt": "In a vacuum tube, electrons travel from a hot plate on the left to a metal plate on the right. What is the direction of the conventional current in the tube, and which plate is positive?",
+  "options": [
+   "Left to right; the left plate is positive",
+   "Left to right; the right plate is positive",
+   "Right to left; the right plate is positive",
+   "Right to left; the left plate is positive"
+  ],
+  "answer": "C",
+  "explanation": "Electrons flow from negative to positive, so the right plate is positive. Conventional current is from positive to negative, which is opposite to the electron flow."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.2.2.6",
+  "difficulty": "Standard",
+  "prompt": "A learner measures the current in a circuit and draws arrows on the wires from the positive terminal of the cell, through the lamp, to the negative terminal. A classmate says the arrows are wrong, because electrons go the other way.\n\nExplain why both learners have a point.",
+  "marks": 2,
+  "model_answer": "The arrows show conventional current, which by agreement is from positive to negative, so the drawing is correct. The classmate is right about the particles: free electrons are negatively charged and flow from the negative terminal to the positive terminal.",
+  "mark_scheme": "conventional current is from positive to negative, so the arrows are correct (1); free electrons flow from negative to positive (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.2.3",
+  "difficulty": "Standard",
+  "prompt": "What happens inside a copper wire when it is connected across a cell?",
+  "options": [
+   "Copper atoms pass protons from one to the next",
+   "Free electrons are pushed out of the cell into an empty wire",
+   "Copper ions drift along the wire and carry the charge",
+   "Free electrons, already moving at random, drift along the wire"
+  ],
+  "answer": "D",
+  "explanation": "The wire is full of free electrons before the cell is connected. The cell makes them drift in one direction. The copper ions stay in the lattice and only vibrate."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.2.3",
+  "difficulty": "Standard",
+  "prompt": "A copper wire and a plastic thread of the same size are each connected across the same battery. There is a current only in the copper. What does copper have that plastic lacks?",
+  "options": [
+   "Negative charges in its atoms",
+   "A greater number of protons that can flow",
+   "Atoms that move along when a battery is connected",
+   "Electrons that are free to move between the ions"
+  ],
+  "answer": "D",
+  "explanation": "Metals have free electrons, not bound to any one atom, that can drift through the lattice. Plastic has electrons too, but they are held in its atoms or molecules."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.2.2.3",
+  "difficulty": "Standard",
+  "prompt": "A lamp lights almost at once when a switch 10 m away is closed, although each electron in the wire drifts less than a millimetre per second.\n\nDescribe how a metal wire conducts and use this to explain why the lamp does not have to wait for electrons to arrive from the switch.",
+  "marks": 3,
+  "model_answer": "A metal contains many free electrons that can move between its fixed positive ions. When the switch is closed, the supply makes the free electrons drift along the wire. There are free electrons everywhere in the wire and in the filament, and they all start to drift at almost the same time, so the lamp lights at once.",
+  "mark_scheme": "metal contains free electrons that can move between fixed ions (1); free electrons drift along the wire when the circuit is complete (1); free electrons are already present throughout the wire and lamp and all start to move at nearly the same time (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.2.4",
+  "difficulty": "Intro",
+  "prompt": "A solar panel supplies direct current and a wall socket supplies alternating current. What is the difference?",
+  "options": [
+   "Direct current keeps reversing; alternating current is in one direction",
+   "Direct current is always larger than alternating current",
+   "Direct current flows only in metals; alternating current flows in air",
+   "Direct current is in one direction; alternating current keeps reversing"
+  ],
+  "answer": "D",
+  "explanation": "d.c. stays in the same direction, while a.c. changes direction again and again. The terms say nothing about the size of the current."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Readings of the current in a wire are taken every 5 ms: +2 A, +4 A, +2 A, +4 A, +2 A, +4 A. How should this current be described?",
+  "options": [
+   "Direct, because its size is constant",
+   "Alternating, because its size changes",
+   "Direct, because its direction does not change",
+   "Alternating, because it repeats regularly"
+  ],
+  "answer": "C",
+  "explanation": "All the readings are positive, so the charge always flows in the same direction and the current is direct. A current is alternating only if it reverses, not simply because its size varies."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.2.2.4",
+  "difficulty": "Standard",
+  "prompt": "Two red lamps are waved quickly from side to side in a dark room. Lamp X, powered by a battery, leaves a continuous streak of light. Lamp Y is an LED, which conducts in one direction only, powered by a low-voltage a.c. supply. It leaves a row of separate dashes.\n\nExplain the difference between the streaks in terms of the two types of current.",
+  "marks": 3,
+  "model_answer": "The battery supplies direct current, which is always in the same direction, so lamp X is lit all the time. The a.c. supply gives a current that repeatedly changes direction. The LED conducts in one direction only, so lamp Y is on for part of each cycle and off for the rest, which leaves gaps between the dashes.",
+  "mark_scheme": "battery gives d.c., which stays in one direction, so X is always lit (1); a.c. repeatedly reverses direction (1); LED lights only when the current is in one direction, so it goes on and off (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.3.6",
+  "difficulty": "Standard",
+  "prompt": "A cell does 54 J of work in moving 36 C of charge around a complete circuit. What is the e.m.f. of the cell?",
+  "options": [
+   "0.67 V",
+   "1.5 V",
+   "18 V",
+   "1944 V"
+  ],
+  "answer": "B",
+  "explanation": "E = W ÷ Q = 54 ÷ 36 = 1.5 V. Dividing the wrong way round gives 0.67."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.3.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A car battery of e.m.f. 12 V supplies a current of 50 A to a starter motor circuit for 2.0 minutes in total. How much work does the battery do?",
+  "options": [
+   "1200 J",
+   "6000 J",
+   "36 000 J",
+   "72 000 J"
+  ],
+  "answer": "D",
+  "explanation": "The charge moved is Q = I × t = 50 × 120 = 6000 C. The work done is W = E × Q = 12 × 6000 = 72 000 J. The value 6000 is the charge, not the work."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-4.2.3.6",
+  "difficulty": "Standard",
+  "prompt": "A 9.0 V battery in a smoke alarm can move a total charge of 1800 C around the circuit during its life.\n\nCalculate the total work done by the battery. A fresh battery of the same e.m.f. is claimed to do 27 000 J of work. Calculate the charge it could move.",
+  "marks": 4,
+  "model_answer": "E = W ÷ Q, so W = E × Q = 9.0 × 1800 = 16 200 J. For the second battery, Q = W ÷ E = 27 000 ÷ 9.0 = 3000 C.",
+  "mark_scheme": "W = E × Q (1); 16 200 J (1); Q = W ÷ E (1); 3000 C (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.3.1",
+  "difficulty": "Standard",
+  "prompt": "Which statement defines the electromotive force (e.m.f.) of a battery?",
+  "options": [
+   "The electrical work done by the battery each second in a complete circuit",
+   "The electrical work done by the battery in moving a unit charge around a complete circuit",
+   "The force that the battery exerts on each electron in the circuit",
+   "The charge that the battery moves around a complete circuit each second"
+  ],
+  "answer": "B",
+  "explanation": "Despite its name, e.m.f. is not a force. It is the work done per unit charge. Work done each second is power, and charge passing each second is current."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Battery X has twice the e.m.f. of battery Y. Each battery moves 1 C of charge around its own complete circuit. Which statement must be true?",
+  "options": [
+   "X does twice as much electrical work as Y",
+   "X moves the charge around in half the time",
+   "X lasts twice as long as Y",
+   "X supplies twice as much current as Y"
+  ],
+  "answer": "A",
+  "explanation": "The e.m.f. is the work done in moving a unit charge around the circuit, so X does twice the work for each coulomb. The current and time also depend on the resistance of each circuit."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.2.3.1",
+  "difficulty": "Standard",
+  "prompt": "A learner writes: 'The e.m.f. of a cell is the force, in newtons, that it puts on the charges.'\n\nWrite a correct definition of e.m.f., and explain what it means to say that a cell has an e.m.f. of 1.5 V.",
+  "marks": 3,
+  "model_answer": "The e.m.f. of a source is the electrical work done by the source in moving a unit charge around a complete circuit. An e.m.f. of 1.5 V means that the cell does 1.5 J of work on each coulomb of charge that goes round the circuit.",
+  "mark_scheme": "electrical work done by the source in moving a unit charge (1); around a complete circuit (1); 1.5 J of work for each coulomb (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.3.2",
+  "difficulty": "Intro",
+  "prompt": "A dynamo is labelled with its e.m.f. and the greatest current it can supply. Which label is possible?",
+  "options": [
+   "e.m.f. 6 N, current 0.5 A",
+   "e.m.f. 6 W, current 0.5 C",
+   "e.m.f. 6 V, current 0.5 A",
+   "e.m.f. 6 A, current 0.5 V"
+  ],
+  "answer": "C",
+  "explanation": "The e.m.f. is measured in volts and the current in amperes. Although e.m.f. stands for electromotive force, its unit is not the newton."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.3.2",
+  "difficulty": "Standard",
+  "prompt": "Which unit is the same as the unit of e.m.f.?",
+  "options": [
+   "newton per coulomb",
+   "joule per coulomb",
+   "joule per second",
+   "coulomb per second"
+  ],
+  "answer": "B",
+  "explanation": "The e.m.f. is work done per unit charge, so its unit, the volt, is the same as a joule per coulomb. A joule per second is a watt and a coulomb per second is an ampere."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.2.3.2",
+  "difficulty": "Intro",
+  "prompt": "A shop sells power packs marked '3.7 V, 2.0 A maximum'.\n\nState which of the two values is the e.m.f., explain how you know, and name the meter that could be used to check it.",
+  "marks": 3,
+  "model_answer": "The e.m.f. is 3.7 V. The e.m.f. is measured in volts, whereas the ampere is the unit of current. A voltmeter could be used to check it.",
+  "mark_scheme": "3.7 V (1); volt is the unit of e.m.f. and ampere is the unit of current (1); voltmeter (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.3.3",
+  "difficulty": "Intro",
+  "prompt": "The p.d. across a heater is larger than the p.d. across a lamp in the same circuit. What does this mean?",
+  "options": [
+   "The heater stores more charge than the lamp",
+   "Each unit of charge does more work in passing through the heater",
+   "More charge passes through the heater each second",
+   "Each unit of charge moves faster through the heater"
+  ],
+  "answer": "B",
+  "explanation": "Potential difference is the work done by a unit charge passing through a component. Charge passing each second is the current, which is a different quantity."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.3.3",
+  "difficulty": "Standard",
+  "prompt": "How does the potential difference across a lamp differ from the e.m.f. of the battery that lights it?",
+  "options": [
+   "The p.d. concerns one component; the e.m.f. concerns the complete circuit",
+   "The p.d. exists only in a.c. circuits; the e.m.f. exists only in d.c. circuits",
+   "The p.d. is a force on the charge; the e.m.f. is the work done on it",
+   "The p.d. is measured in amperes; the e.m.f. is measured in volts"
+  ],
+  "answer": "A",
+  "explanation": "Both are work done per unit charge and both are measured in volts. The p.d. is for charge passing through a component, and the e.m.f. is for the source moving charge around the whole circuit."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.2.3.3",
+  "difficulty": "Standard",
+  "prompt": "The p.d. across a buzzer is 3.0 V.\n\nDefine potential difference and state what happens, in terms of energy and charge, when 1 C passes through the buzzer.",
+  "marks": 2,
+  "model_answer": "Potential difference is the work done by a unit charge passing through a component. When 1 C passes through the buzzer it does 3.0 J of work, and this energy is transferred from the circuit by the buzzer.",
+  "mark_scheme": "work done by a unit charge passing through a component (1); 3.0 J of work is done, or energy transferred, by 1 C (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.3.7",
+  "difficulty": "Standard",
+  "prompt": "A charge of 8.0 C passes through a toaster element. The p.d. across the element is 230 V. How much work is done?",
+  "options": [
+   "29 J",
+   "230 J",
+   "1840 J",
+   "14 720 J"
+  ],
+  "answer": "C",
+  "explanation": "W = V × Q = 230 × 8.0 = 1840 J. Dividing 230 by 8.0 gives about 29, which comes from rearranging the equation wrongly."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.3.7",
+  "difficulty": "ExamLevel",
+  "prompt": "A lamp transfers 180 J of energy in 60 s when the current in it is 0.25 A. What is the p.d. across the lamp?",
+  "options": [
+   "3.0 V",
+   "12 V",
+   "45 V",
+   "720 V"
+  ],
+  "answer": "B",
+  "explanation": "The charge is Q = I × t = 0.25 × 60 = 15 C, so V = W ÷ Q = 180 ÷ 15 = 12 V. Dividing 180 by 60 gives the power, 3.0 W, not the p.d."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-4.2.3.7",
+  "difficulty": "Standard",
+  "prompt": "A charge of 40 C passes in turn through a motor and a resistor connected in series. The p.d. across the motor is 4.5 V. The work done in the resistor is 60 J.\n\nCalculate the work done in the motor and the p.d. across the resistor.",
+  "marks": 4,
+  "model_answer": "V = W ÷ Q. For the motor, W = V × Q = 4.5 × 40 = 180 J. For the resistor, V = W ÷ Q = 60 ÷ 40 = 1.5 V.",
+  "mark_scheme": "W = V × Q (1); 180 J (1); V = 60 ÷ 40 (1); 1.5 V (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.3.4",
+  "difficulty": "Intro",
+  "prompt": "A learner records four readings from a circuit without saying what they are: 0.30 A, 4.5 V, 15 Ω and 1.35 W. Which one is the p.d. between two points?",
+  "options": [
+   "4.5 V",
+   "0.30 A",
+   "15 Ω",
+   "1.35 W"
+  ],
+  "answer": "A",
+  "explanation": "Potential difference is measured in volts. The ampere is the unit of current, the ohm of resistance and the watt of power."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.3.4",
+  "difficulty": "Intro",
+  "prompt": "What is measured in volts?",
+  "options": [
+   "The current through a lamp",
+   "The p.d. between the two ends of a lamp",
+   "The charge that passes through a lamp",
+   "The energy transferred each second by a lamp"
+  ],
+  "answer": "B",
+  "explanation": "The volt is the unit of p.d. (and of e.m.f.). Current is measured in amperes, energy per second in watts and charge in coulombs."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.2.3.4",
+  "difficulty": "Intro",
+  "prompt": "A technician says, 'There are 5 volts through this resistor.'\n\nCorrect the technician's sentence and state the unit of the quantity that really does pass through a resistor as a current.",
+  "marks": 2,
+  "model_answer": "The sentence should say that there is a potential difference of 5 volts across the resistor, or between its two ends. A current passes through it, and the unit of current is the ampere.",
+  "mark_scheme": "p.d. of 5 V is across the resistor, or between its ends (1); ampere (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.3.5",
+  "difficulty": "Standard",
+  "prompt": "A voltmeter has ranges of 0 to 3 V, 0 to 15 V and 0 to 30 V. Which range and connection are best for measuring a p.d. of about 5 V across a heater?",
+  "options": [
+   "0 to 15 V, in parallel with the heater",
+   "0 to 3 V, in parallel with the heater",
+   "0 to 30 V, in parallel with the heater",
+   "0 to 15 V, in series with the heater"
+  ],
+  "answer": "A",
+  "explanation": "A voltmeter is connected in parallel. The best range is the smallest one that still includes 5 V, so the pointer moves a good way across the scale. On 0 to 3 V the reading would go off the scale."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.3.5",
+  "difficulty": "Standard",
+  "prompt": "An analogue voltmeter reads 0.2 V before it is connected to anything. When it is connected across a lamp it reads 3.8 V. What is the best value for the p.d. across the lamp?",
+  "options": [
+   "0.2 V",
+   "3.6 V",
+   "3.8 V",
+   "4.0 V"
+  ],
+  "answer": "B",
+  "explanation": "The meter has a zero error of +0.2 V, so 0.2 V must be subtracted: 3.8 − 0.2 = 3.6 V. Adding the error instead gives 4.0 V."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.2.3.5",
+  "difficulty": "Standard",
+  "prompt": "A multimeter can be used as a voltmeter with ranges of 2 V, 20 V and 200 V. The 200 V range shows readings only to the nearest 1 V. A learner uses it to measure the p.d. across a cell and reads 2 V, but the cell is marked 1.5 V.\n\nExplain why the reading is poor, state how it can be improved, and describe how the voltmeter is connected.",
+  "marks": 3,
+  "model_answer": "The meter shows only whole volts on the 200 V range, so 1.5 V is rounded to 2 V and the reading is not precise. The 2 V range should be used, because it is the smallest range that is larger than 1.5 V and it shows more decimal places. The voltmeter is connected across the cell, in parallel, with its positive lead to the positive terminal.",
+  "mark_scheme": "200 V range shows only whole volts, so the reading is not precise enough for 1.5 V (1); use the 2 V range (1); connected across the terminals of the cell, in parallel (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.4.4",
+  "difficulty": "Standard",
+  "prompt": "The current in a component is measured as the p.d. across it is increased.\n1.0 V: 0.50 A\n2.0 V: 0.80 A\n4.0 V: 1.20 A\n6.0 V: 1.45 A\nWhich component is it, and why?",
+  "options": [
+   "A fixed resistor, because the current increases with the p.d.",
+   "A filament lamp, because its resistance decreases as it gets hotter",
+   "A diode, because the current increases with the p.d.",
+   "A filament lamp, because its resistance increases as it gets hotter"
+  ],
+  "answer": "D",
+  "explanation": "The resistance rises from 1.0 ÷ 0.50 = 2.0 Ω to 6.0 ÷ 1.45 = 4.1 Ω. A larger current heats the filament and its resistance increases, so the graph curves and becomes less steep. For a fixed resistor V ÷ I would stay the same."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.4.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A graph of current (vertical axis) against p.d. (horizontal axis) is drawn for a component. For negative p.d.s the line lies along the horizontal axis. For positive p.d.s it stays close to zero at first and then rises steeply. Which statement explains the part for negative p.d.s?",
+  "options": [
+   "A lamp has a very high resistance when it is cold",
+   "A diode has a very low resistance in the reverse direction",
+   "A diode has a very high resistance in the reverse direction",
+   "A resistor has zero resistance in the reverse direction"
+  ],
+  "answer": "C",
+  "explanation": "A diode conducts in one direction only. With the p.d. reversed its resistance is very high, so the current is almost zero. The graph for a lamp or a resistor has the same shape in both directions."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.2.4.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Current-voltage graphs, with current on the vertical axis, are to be sketched for a resistor of constant resistance and for a filament lamp.\n\nDescribe the shape of each graph for positive p.d.s, and explain the difference between them.",
+  "marks": 5,
+  "model_answer": "The graph for the resistor is a straight line through the origin, because the current is directly proportional to the p.d. when the resistance is constant. The graph for the lamp also starts at the origin, but it is a curve that becomes less steep as the p.d. increases. A larger current makes the filament hotter. The resistance of the filament increases with temperature, so equal increases in p.d. give smaller and smaller increases in current.",
+  "mark_scheme": "resistor: straight line through the origin (1); current is proportional to p.d. because the resistance is constant (1); lamp: curve from the origin that becomes less steep (1); larger current makes the filament hotter (1); resistance of the filament increases with temperature (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.4.1",
+  "difficulty": "Standard",
+  "prompt": "The p.d. across a sensor is 12 V and the current in it is 80 mA. What is its resistance?",
+  "options": [
+   "0.15 Ω",
+   "0.96 Ω",
+   "6.7 Ω",
+   "150 Ω"
+  ],
+  "answer": "D",
+  "explanation": "80 mA is 0.080 A, so R = V ÷ I = 12 ÷ 0.080 = 150 Ω. Leaving the current in milliamperes gives 0.15, and multiplying gives 0.96, which is the power in watts."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.4.1",
+  "difficulty": "Standard",
+  "prompt": "A resistor with a p.d. of 6.0 V across it has a current of 0.30 A. The p.d. is raised to 9.0 V, and the resistance does not change. What is the new current?",
+  "options": [
+   "0.20 A",
+   "0.30 A",
+   "0.45 A",
+   "3.3 A"
+  ],
+  "answer": "C",
+  "explanation": "The resistance is 6.0 ÷ 0.30 = 20 Ω. The new current is I = V ÷ R = 9.0 ÷ 20 = 0.45 A. The current rises in the same proportion as the p.d."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-4.2.4.1",
+  "difficulty": "Standard",
+  "prompt": "An electric toy has a motor with a resistance of 18 Ω. It is connected directly to a 4.5 V battery.\n\nCalculate the current in the motor. The toy is later used with a battery that gives a current of 0.40 A in the same motor. Calculate the p.d. across the motor. Assume that its resistance does not change.",
+  "marks": 4,
+  "model_answer": "R = V ÷ I, so I = V ÷ R = 4.5 ÷ 18 = 0.25 A. With the other battery, V = I × R = 0.40 × 18 = 7.2 V.",
+  "mark_scheme": "I = V ÷ R (1); 0.25 A (1); V = I × R (1); 7.2 V (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.4.2",
+  "difficulty": "Intro",
+  "prompt": "To find the resistance of a coil of wire, how should the meters be connected?",
+  "options": [
+   "Voltmeter in series with the coil, ammeter in parallel with it",
+   "Ammeter and voltmeter both in series with the coil",
+   "Ammeter and voltmeter both in parallel with the coil",
+   "Ammeter in series with the coil, voltmeter in parallel with it"
+  ],
+  "answer": "D",
+  "explanation": "The ammeter must carry the same current as the coil, so it is in series. The voltmeter measures the p.d. between the two ends of the coil, so it is in parallel."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.4.2",
+  "difficulty": "ExamLevel",
+  "prompt": "In an experiment to find the resistance of a wire, the circuit is switched on only while each pair of readings is taken. What is the reason?",
+  "options": [
+   "To prevent the voltmeter using up the charge in the wire",
+   "To prevent the wire heating up and its resistance changing",
+   "To allow the ammeter to return to its zero error",
+   "To make the current smaller while readings are taken"
+  ],
+  "answer": "B",
+  "explanation": "A current warms the wire, and the resistance of a metal increases with temperature. Switching off between readings keeps the temperature nearly constant, so all the pairs of readings give the same resistance."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-4.2.4.2",
+  "difficulty": "Standard",
+  "prompt": "A group determines the resistance of a length of nichrome wire. They have a battery, a switch, a variable resistor, an ammeter, a voltmeter and connecting leads.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the circuit and how it is used to obtain several pairs of readings.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Three pairs of readings are 1.2 V and 0.24 A, 2.0 V and 0.40 A, 3.1 V and 0.62 A. Calculate the resistance from each pair and state the resistance of the wire.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Connect the battery, switch, variable resistor, ammeter and wire in series. Connect the voltmeter across the wire. Close the switch and record the ammeter and voltmeter readings. Change the setting of the variable resistor to change the current, and record several more pairs of readings.\n(b) R = V ÷ I. The three values are 1.2 ÷ 0.24 = 5.0 Ω, 2.0 ÷ 0.40 = 5.0 Ω and 3.1 ÷ 0.62 = 5.0 Ω. The resistance of the wire is 5.0 Ω.",
+  "mark_scheme": "(a) ammeter in series with the wire and voltmeter in parallel with it (1); records current and p.d. (1); changes the variable resistor to get further pairs of readings (1). (b) R = V ÷ I used for each pair (1); 5.0 Ω (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.4.3",
+  "difficulty": "Intro",
+  "prompt": "A cook replaces a long thin extension cable with one made of the same metal that is shorter and thicker. How does the resistance of the wires change?",
+  "options": [
+   "It decreases, for both reasons",
+   "It increases, because thicker wire has more metal",
+   "It stays the same, because the metal is the same",
+   "It increases, for both reasons"
+  ],
+  "answer": "A",
+  "explanation": "A shorter wire has less resistance, and so does a wire with a larger cross-sectional area. Both changes reduce the resistance."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.4.3",
+  "difficulty": "Standard",
+  "prompt": "Four copper wires are at the same temperature. Which one has the greatest resistance?",
+  "options": [
+   "1.0 m long, cross-sectional area 1.0 mm²",
+   "1.0 m long, cross-sectional area 0.5 mm²",
+   "2.0 m long, cross-sectional area 1.0 mm²",
+   "2.0 m long, cross-sectional area 0.5 mm²"
+  ],
+  "answer": "D",
+  "explanation": "Resistance is greater for a longer wire and for a smaller cross-sectional area, so the longest and thinnest wire has the greatest resistance."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.2.4.3",
+  "difficulty": "Standard",
+  "prompt": "The slider of a variable resistor is moved so that the current passes through more of its wire.\n\nState how the resistance and the current change when it is connected to a fixed supply. A second variable resistor has the same length of the same metal wire but the wire is thicker. State how its greatest resistance compares with that of the first.",
+  "marks": 3,
+  "model_answer": "Using a greater length of wire increases the resistance, so the current decreases. The thicker wire has a larger cross-sectional area, so the greatest resistance of the second variable resistor is smaller.",
+  "mark_scheme": "resistance increases (1); current decreases (1); thicker wire gives a smaller greatest resistance (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.4.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A wire of length 1.0 m and cross-sectional area 2.0 mm² has a resistance of 8.0 Ω. What is the resistance of a wire of the same metal that is 3.0 m long with a cross-sectional area of 4.0 mm²?",
+  "options": [
+   "5.3 Ω",
+   "12 Ω",
+   "24 Ω",
+   "48 Ω"
+  ],
+  "answer": "B",
+  "explanation": "Resistance is directly proportional to length, so three times the length gives 24 Ω. It is inversely proportional to area, so doubling the area halves this to 12 Ω."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.4.5",
+  "difficulty": "ExamLevel",
+  "prompt": "The diameter of a wire is doubled but its length and metal are unchanged. The original resistance was 6.0 Ω. What is the new resistance?",
+  "options": [
+   "1.5 Ω",
+   "3.0 Ω",
+   "12 Ω",
+   "24 Ω"
+  ],
+  "answer": "A",
+  "explanation": "Doubling the diameter makes the cross-sectional area four times as large, and resistance is inversely proportional to area, so it falls to 6.0 ÷ 4 = 1.5 Ω. Treating diameter as if it were area gives 3.0 Ω."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-4.2.4.5",
+  "difficulty": "Standard",
+  "prompt": "A 1.5 m length of heating wire has a resistance of 0.90 Ω.\n\nCalculate the resistance of 2.5 m of the same wire. A second wire of the same metal is also 2.5 m long but has one third of the cross-sectional area. Calculate its resistance.",
+  "marks": 4,
+  "model_answer": "Resistance is directly proportional to length, so R = 0.90 × (2.5 ÷ 1.5) = 1.5 Ω. Resistance is inversely proportional to cross-sectional area, so one third of the area gives three times the resistance: 1.5 × 3 = 4.5 Ω.",
+  "mark_scheme": "uses R proportional to length (1); 1.5 Ω (1); one third of the area gives three times the resistance (1); 4.5 Ω (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.5.1",
+  "difficulty": "Intro",
+  "prompt": "A battery lights a lamp in a cold room. Which list gives the path of the energy in the correct order?",
+  "options": [
+   "Battery, surroundings, lamp",
+   "Lamp, battery, surroundings",
+   "Surroundings, battery, lamp",
+   "Battery, lamp, surroundings"
+  ],
+  "answer": "D",
+  "explanation": "The source transfers energy to the components, and the components transfer it to the surroundings by light and heating. Nothing in the circuit creates energy."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.5.1",
+  "difficulty": "Standard",
+  "prompt": "A mains-powered fan runs for an hour in a sealed, well insulated room. The room ends up slightly warmer. Which explanation is correct?",
+  "options": [
+   "Energy is created by the moving blades of the fan",
+   "Energy from the mains is transferred by the fan to the room",
+   "The fan transfers energy from the room to the mains supply",
+   "The fan destroys electrical energy and the air expands"
+  ],
+  "answer": "B",
+  "explanation": "The circuit transfers energy from the mains supply to the motor, and this ends up in the thermal store of the surroundings. Energy is never created or destroyed."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.2.5.1",
+  "difficulty": "Standard",
+  "prompt": "A cordless drill is used to make a hole in a wall.\n\nDescribe the energy transfers that take place from the battery until all of the energy has reached the surroundings.",
+  "marks": 3,
+  "model_answer": "Energy in the chemical store of the battery is transferred electrically to the motor. The motor transfers it to the kinetic store of the drill bit, and some directly to the thermal store of the motor. Friction and sound then transfer the energy from the bit to the thermal store of the wall and the surrounding air.",
+  "mark_scheme": "energy is transferred from the battery's chemical store by the electric current to the motor (1); motor transfers energy to the kinetic store of the bit (1); energy ends in the thermal store of the wall, drill or air (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.5.2",
+  "difficulty": "Standard",
+  "prompt": "A kitchen blender is marked 230 V, 1150 W. What is the current in it when it works normally?",
+  "options": [
+   "0.20 A",
+   "5.0 A",
+   "50 A",
+   "920 A"
+  ],
+  "answer": "B",
+  "explanation": "P = I × V, so I = P ÷ V = 1150 ÷ 230 = 5.0 A. Dividing the other way round gives 0.20, and subtracting the numbers gives 920."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.5.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Lamp X takes 2.5 A from a 12 V supply. Lamp Y takes 4.0 A from a 6.0 V supply. Which statement compares their powers correctly?",
+  "options": [
+   "X and Y have equal powers",
+   "X has the greater power, by 6 W",
+   "Y has the greater power, because its current is greater",
+   "Y has the greater power, by 6 W"
+  ],
+  "answer": "B",
+  "explanation": "P = I × V gives 2.5 × 12 = 30 W for X and 4.0 × 6.0 = 24 W for Y. A greater current does not mean a greater power unless the p.d. is the same."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-4.2.5.2",
+  "difficulty": "Standard",
+  "prompt": "An electric bicycle has a 36 V battery. On a flat road the motor takes a current of 4.0 A. On a hill the power of the motor is 450 W.\n\nCalculate the power on the flat road and the current on the hill.",
+  "marks": 4,
+  "model_answer": "On the flat road, P = I × V = 4.0 × 36 = 144 W. On the hill, I = P ÷ V = 450 ÷ 36 = 12.5 A.",
+  "mark_scheme": "P = I × V (1); 144 W (1); I = P ÷ V (1); 12.5 A (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.5.3",
+  "difficulty": "Standard",
+  "prompt": "A car seat heater works at 12 V with a current of 3.0 A. How much energy does it transfer in 5.0 minutes?",
+  "options": [
+   "36 J",
+   "180 J",
+   "10 800 J",
+   "648 000 J"
+  ],
+  "answer": "C",
+  "explanation": "E = I × V × t = 3.0 × 12 × 300 = 10 800 J. The time must be in seconds: using 5.0 gives 180 J."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.5.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A hairdryer connected to a 230 V supply has a current of 2.5 A. It transfers 69 000 J of energy. For how long is it switched on?",
+  "options": [
+   "30 s",
+   "120 s",
+   "300 s",
+   "575 s"
+  ],
+  "answer": "B",
+  "explanation": "E = I × V × t, so t = 69 000 ÷ (2.5 × 230) = 120 s. The value 575 is the power in watts; dividing the energy by the p.d. alone gives 300, which is a charge in coulombs."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-4.2.5.3",
+  "difficulty": "ExamLevel",
+  "prompt": "An aquarium heater works from a 24 V supply and has a current of 2.0 A. It must supply 86 400 J of energy to keep the water at a steady temperature each time it switches on.\n\nCalculate how many minutes it stays on each time. The heater is replaced by one that takes 3.0 A from the same supply. Explain, without a calculation, how the time changes.",
+  "marks": 4,
+  "model_answer": "E = I × V × t, so t = E ÷ (I × V) = 86 400 ÷ (2.0 × 24) = 1800 s. This is 1800 ÷ 60 = 30 minutes. With a larger current at the same voltage more energy is transferred each second, so the new heater is on for a shorter time.",
+  "mark_scheme": "t = E ÷ (I × V) (1); 1800 s (1); 30 minutes (1); shorter time, because a larger current transfers more energy each second (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.5.4",
+  "difficulty": "Intro",
+  "prompt": "What is one kilowatt-hour?",
+  "options": [
+   "The power of an appliance that is used for 1 hour",
+   "The energy transferred by a 1 kW appliance in 1 hour",
+   "The energy transferred by a 1 kW appliance in 1 second",
+   "The power needed to transfer 1000 J in 1 hour"
+  ],
+  "answer": "B",
+  "explanation": "The kilowatt-hour is a unit of energy, not of power: energy = power in kW × time in hours. The energy transferred by a 1 kW appliance in 1 second is only 1 kJ."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.2.5.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A 2.4 kW dishwasher heats water for 45 minutes in each wash. Electricity costs 30 cents per kW h. What does the heating cost for 20 washes?",
+  "options": [
+   "\\$0.54",
+   "\\$10.80",
+   "\\$14.40",
+   "\\$648"
+  ],
+  "answer": "B",
+  "explanation": "Each wash uses 2.4 × 0.75 = 1.8 kW h, so 20 washes use 36 kW h and cost 36 × 30 = 1080 cents, or \\$10.80. Leaving the time as 45 minutes gives \\$648."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-4.2.5.4",
+  "difficulty": "Standard",
+  "prompt": "An old fridge has an average power of 150 W and runs all day and all night. Electricity costs \\$0.25 per kW h.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Define the kilowatt-hour.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the cost of running the fridge for 30 days.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "A new fridge has an average power of 90 W. Calculate how much money it saves in 30 days.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) A kilowatt-hour is the energy transferred by an appliance with a power of 1 kW in 1 hour.\n(b) The power is 0.15 kW and the time is 30 × 24 = 720 h. Energy = 0.15 × 720 = 108 kW h. Cost = 108 × 0.25 = \\$27.00.\n(c) The new fridge uses 0.090 × 720 = 64.8 kW h, which costs \\$16.20. The saving is 27.00 − 16.20 = \\$10.80.",
+  "mark_scheme": "(a) energy transferred by a 1 kW appliance in 1 hour (1). (b) energy = power in kW × time in hours (1); 108 kW h (1); \\$27.00 (1). (c) cost of new fridge = \\$16.20, or energy saved = 43.2 kW h (1); \\$10.80 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.3.1.1",
+  "difficulty": "Standard",
+  "prompt": "A cell, a fixed resistor and a component Y are in series with an ammeter. When a hand is wrapped around Y to warm it, the ammeter reading rises. The reading does not change when a torch shines on Y. What is Y?",
+  "options": [
+   "A variable resistor",
+   "A light-dependent resistor",
+   "An NTC thermistor",
+   "A fuse"
+  ],
+  "answer": "C",
+  "explanation": "The resistance of an NTC thermistor falls as its temperature rises, so the current increases. A light-dependent resistor would respond to the torch."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.3.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A small battery, a switch and a relay coil form one circuit. The relay contacts, a mains supply and a pump form a second circuit. The switch is closed. What happens?",
+  "options": [
+   "Current from the small battery passes through the contacts to the pump",
+   "The fuse in the relay melts and connects the two circuits",
+   "The coil is magnetised and closes the contacts, so the pump runs",
+   "The coil steps up the battery's voltage to the mains voltage"
+  ],
+  "answer": "C",
+  "explanation": "A relay uses a small current in a coil to operate a switch in a separate circuit. The two circuits are not joined electrically, and the current in the pump comes from the mains."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-4.3.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A garden light has this circuit: a battery, an LDR and a 2000 Ω fixed resistor are all in series. A voltmeter is connected across the LDR.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the circuit symbol for a fixed resistor and how the symbol for a variable resistor differs from it.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "State how the resistance of the LDR changes as it gets dark.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Explain how the current in the circuit and the voltmeter reading change as it gets dark.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) A fixed resistor is drawn as a rectangle with a wire at each end. A variable resistor is the same rectangle with an arrow drawn diagonally through it.\n(b) The resistance of the LDR increases.\n(c) The total resistance of the circuit increases, so the current decreases. The p.d. across the fixed resistor therefore falls. The LDR takes a larger share of the battery's p.d., so the voltmeter reading rises.",
+  "mark_scheme": "(a) rectangle with a wire at each end (1); variable resistor has an arrow diagonally through it (1). (b) resistance increases (1). (c) total resistance increases (1); current decreases (1); voltmeter reading increases, because the LDR has a larger share of the p.d. (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.3.1.2",
+  "difficulty": "Standard",
+  "prompt": "In a circuit diagram, a cell, a lamp and a diode are in series. The triangle of the diode symbol points towards the negative terminal of the cell, following the wire. What happens?",
+  "options": [
+   "The lamp lights, because the diode conducts in this direction",
+   "The lamp flashes, because the diode switches on and off",
+   "The lamp stays off, because the diode has used the current",
+   "The lamp stays off, because the diode blocks this direction"
+  ],
+  "answer": "A",
+  "explanation": "The triangle points in the direction in which conventional current can pass, from positive towards negative. If the diode were turned round, the lamp would stay off."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.3.1.2",
+  "difficulty": "Standard",
+  "prompt": "An LED is connected in series with a resistor to a d.c. supply, but it does not light. All the parts work. What is the most likely mistake?",
+  "options": [
+   "The resistor should be in parallel with the supply",
+   "The supply should be a.c. instead of d.c.",
+   "The LED is connected the wrong way round",
+   "The resistor is on the wrong side of the LED"
+  ],
+  "answer": "C",
+  "explanation": "An LED is a diode, so it conducts and gives out light in one direction only. In a series circuit it makes no difference which side of the LED the resistor is on."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.3.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Two LEDs, one red and one green, are connected in parallel with each other but facing opposite ways. The pair is in series with a resistor and a battery. The red LED lights.\n\nExplain why only one LED lights, state what is seen when the battery is reversed, and describe how the circuit symbol for an LED differs from that for a diode.",
+  "marks": 4,
+  "model_answer": "An LED conducts in one direction only. The red LED is connected so that current can pass through it, while the green one faces the other way and has a very high resistance. When the battery is reversed, the green LED lights and the red one goes out. The symbol for an LED is the diode symbol with two small arrows pointing away from it, which show that it emits light.",
+  "mark_scheme": "LED conducts in one direction only (1); red LED faces the direction of the current and green blocks it (1); on reversal green lights and red goes out (1); LED symbol has two arrows pointing away from the diode symbol (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.3.2.8",
+  "difficulty": "Standard",
+  "prompt": "A battery supplies 0.90 A to a junction where the circuit divides into two branches. The current in one branch is 0.35 A. What is the current in the other branch?",
+  "options": [
+   "0.35 A",
+   "0.45 A",
+   "0.55 A",
+   "1.25 A"
+  ],
+  "answer": "C",
+  "explanation": "The current entering a junction equals the total current leaving it, so 0.90 − 0.35 = 0.55 A. The current divides equally, giving 0.45 A, only when the branches have the same resistance."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.3.2.8",
+  "difficulty": "ExamLevel",
+  "prompt": "A 12 V battery is in series with resistor P and an arrangement of two resistors, Q and R, in parallel with each other. The p.d. across P is 3.5 V. What is the p.d. across R?",
+  "options": [
+   "3.5 V",
+   "4.25 V",
+   "8.5 V",
+   "12 V"
+  ],
+  "answer": "C",
+  "explanation": "The p.d.s in series add up to 12 V, so the parallel arrangement has 12 − 3.5 = 8.5 V across it. Both branches of a parallel arrangement have this same p.d., so it is not shared between Q and R."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-4.3.2.8",
+  "difficulty": "ExamLevel",
+  "prompt": "A resistor of 7.5 Ω is in series with a parallel arrangement of a 12 Ω resistor and a 20 Ω resistor. The p.d. across the parallel arrangement is 6.0 V.\n\nCalculate the current in each of the parallel resistors, the current in the 7.5 Ω resistor, and the p.d. of the supply.",
+  "marks": 5,
+  "model_answer": "Each parallel resistor has 6.0 V across it. The current in the 12 Ω resistor is 6.0 ÷ 12 = 0.50 A and the current in the 20 Ω resistor is 6.0 ÷ 20 = 0.30 A. These currents join, so the current in the 7.5 Ω resistor is 0.50 + 0.30 = 0.80 A. The p.d. across it is 0.80 × 7.5 = 6.0 V. The p.d. of the supply is 6.0 + 6.0 = 12 V.",
+  "mark_scheme": "0.50 A in the 12 Ω resistor (1); 0.30 A in the 20 Ω resistor (1); adds the currents to get 0.80 A (1); p.d. across 7.5 Ω = 6.0 V (1); adds the p.d.s to get 12 V (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.3.2.1",
+  "difficulty": "Intro",
+  "prompt": "A cell, a buzzer and a lamp are in series. The current between the cell and the buzzer is 0.12 A. What is the current between the lamp and the cell?",
+  "options": [
+   "0 A",
+   "0.06 A",
+   "0.12 A",
+   "0.24 A"
+  ],
+  "answer": "C",
+  "explanation": "The current is the same at every point in a series circuit. It is a common mistake to think that each component uses up some of the current."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.3.2.1",
+  "difficulty": "Standard",
+  "prompt": "Three ammeters are placed at different points in one series circuit that contains two different resistors. The readings are 0.31 A, 0.30 A and 0.31 A. What is the best conclusion?",
+  "options": [
+   "The current falls as it moves away from the battery",
+   "The current is smaller between the two resistors",
+   "The current is larger in the resistor with less resistance",
+   "The current is the same everywhere; the meters differ slightly"
+  ],
+  "answer": "D",
+  "explanation": "In a series circuit the current is the same at every point. A difference of 0.01 A is within the uncertainty of the meters; and if current were used up, the last reading would not be back at 0.31 A."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.3.2.1",
+  "difficulty": "Standard",
+  "prompt": "Two identical lamps are connected in series to a battery. A learner predicts: 'The first lamp will be brighter, because it takes some of the current before it reaches the second one.'\n\nState what is actually seen and explain why the prediction is wrong. Describe a measurement that would convince the learner.",
+  "marks": 3,
+  "model_answer": "The lamps are equally bright. The current is the same at every point in a series circuit, because charge is not used up by a lamp. Place an ammeter before the first lamp, then between the lamps, then after the second lamp. All the readings are the same.",
+  "mark_scheme": "lamps are equally bright (1); current is the same at every point and is not used up (1); ammeter at different points gives equal readings (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.3.2.2",
+  "difficulty": "Standard",
+  "prompt": "A designer wants a doorbell to ring when either the front button or the back button is pressed. How should the two buttons be connected?",
+  "options": [
+   "One in series with the bell and one in parallel with the bell",
+   "In parallel with each other, and the pair in series with the bell",
+   "In parallel with each other and with the bell",
+   "In series with each other and with the bell"
+  ],
+  "answer": "B",
+  "explanation": "With the buttons in parallel, closing either one completes the circuit. In series, both would have to be pressed at the same time."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.3.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Lamps X and Y are in parallel across a battery. A switch S is in the same branch as Y. S is opened. The battery has no resistance of its own. What happens?",
+  "options": [
+   "X goes out and Y stays equally bright",
+   "Y goes out and X becomes brighter",
+   "Both lamps go out",
+   "Y goes out and X stays equally bright"
+  ],
+  "answer": "D",
+  "explanation": "Opening S breaks only the branch that contains Y. The p.d. across X is still that of the battery, so its brightness does not change. X does not receive the current that was passing through Y."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.3.2.2",
+  "difficulty": "Standard",
+  "prompt": "A model house needs two lamps and a fan, all worked from one 6 V battery. Each component is designed for 6 V. One switch must turn off everything, and the fan must also have its own switch.\n\nDescribe how to connect the circuit, and explain your choice of series or parallel for the three components.",
+  "marks": 4,
+  "model_answer": "Connect the two lamps and the fan in three parallel branches across the battery. Each component then has the full 6 V across it and works normally. Put the main switch next to the battery, in series with all the branches, so that it carries the whole current. Put the second switch in the same branch as the fan, so that it affects only the fan.",
+  "mark_scheme": "lamps and fan in parallel with each other (1); each has the full 6 V across it, or each can be switched separately (1); main switch in series with the battery, before the branches (1); second switch in series with the fan in its own branch (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.3.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A remote control needs four 1.5 V cells in series, all facing the same way. One of the four is put in the wrong way round. What is the combined e.m.f.?",
+  "options": [
+   "1.5 V",
+   "3.0 V",
+   "4.5 V",
+   "6.0 V"
+  ],
+  "answer": "B",
+  "explanation": "Three cells give 3 × 1.5 = 4.5 V in one direction, and the reversed cell opposes them with 1.5 V, leaving 3.0 V. The reversed cell does not simply count as zero."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.3.2.3",
+  "difficulty": "Intro",
+  "prompt": "A torch holds a 1.5 V cell, a 1.2 V cell and a 3.0 V battery in series, all facing the same way. What is the combined e.m.f.?",
+  "options": [
+   "1.9 V",
+   "3.0 V",
+   "5.7 V",
+   "6.0 V"
+  ],
+  "answer": "C",
+  "explanation": "For sources in series facing the same way, the e.m.f.s are added: 1.5 + 1.2 + 3.0 = 5.7 V. The value 1.9 V is the average, which has no use here."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-4.3.2.3",
+  "difficulty": "Standard",
+  "prompt": "A portable radio needs a supply of 7.2 V. Rechargeable cells have an e.m.f. of 1.2 V each and ordinary cells have an e.m.f. of 1.5 V each.\n\nCalculate the number of rechargeable cells needed in series. The owner puts in the same number of ordinary cells instead. Calculate the combined e.m.f. and state how it compares with the value needed.",
+  "marks": 3,
+  "model_answer": "The number of rechargeable cells is 7.2 ÷ 1.2 = 6. Six ordinary cells in series have a combined e.m.f. of 6 × 1.5 = 9.0 V. This is 1.8 V more than the radio needs.",
+  "mark_scheme": "6 cells (1); 9.0 V (1); greater than needed, by 1.8 V (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.3.2.4",
+  "difficulty": "Intro",
+  "prompt": "Resistors of 47 Ω, 100 Ω and 220 Ω are connected in series. What is their combined resistance?",
+  "options": [
+   "28 Ω",
+   "122 Ω",
+   "220 Ω",
+   "367 Ω"
+  ],
+  "answer": "D",
+  "explanation": "Resistances in series are added: 47 + 100 + 220 = 367 Ω. The combined value must be larger than the largest single resistance."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.3.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A 9.0 V battery drives a current of 0.15 A through three resistors in series. Two of them are 24 Ω and 16 Ω. What is the resistance of the third?",
+  "options": [
+   "20 Ω",
+   "40 Ω",
+   "60 Ω",
+   "100 Ω"
+  ],
+  "answer": "A",
+  "explanation": "The total resistance is 9.0 ÷ 0.15 = 60 Ω. The other two add up to 40 Ω, which leaves 60 − 40 = 20 Ω."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-4.3.2.4",
+  "difficulty": "Standard",
+  "prompt": "A 6.0 V battery is connected to a 15 Ω lamp in series with a variable resistor. The variable resistor can be set to any value from 0 Ω to 25 Ω. The resistance of the lamp stays constant.\n\nCalculate the largest and the smallest current in the circuit.",
+  "marks": 4,
+  "model_answer": "The current is largest when the variable resistor is set to 0 Ω, so the total resistance is 15 Ω and I = 6.0 ÷ 15 = 0.40 A. The current is smallest when it is set to 25 Ω. The total resistance is then 15 + 25 = 40 Ω, so I = 6.0 ÷ 40 = 0.15 A.",
+  "mark_scheme": "uses 15 Ω for the largest current (1); 0.40 A (1); total resistance 15 + 25 = 40 Ω (1); 0.15 A (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.3.2.9",
+  "difficulty": "Standard",
+  "prompt": "Why must the total current out of a junction equal the total current into it?",
+  "options": [
+   "Charge is conserved and cannot collect at the junction",
+   "Each branch has the same resistance",
+   "Energy is shared equally at the junction",
+   "The junction has no resistance, so the current speeds up"
+  ],
+  "answer": "A",
+  "explanation": "Current is charge per unit time. Charge cannot be created, destroyed or stored at a junction, so as much must leave each second as arrives. This is true whatever the resistances of the branches."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.3.2.9",
+  "difficulty": "ExamLevel",
+  "prompt": "Four wires meet at a junction. Currents of 5 A and 2 A flow into the junction in two of the wires, and 3 A flows out in the third. What charge passes along the fourth wire in 10 s, and in which direction?",
+  "options": [
+   "100 C, out of the junction",
+   "40 C, out of the junction",
+   "40 C, into the junction",
+   "4 C, out of the junction"
+  ],
+  "answer": "B",
+  "explanation": "The current in is 7 A, so 7 A must leave. The fourth wire carries 7 − 3 = 4 A outwards, and in 10 s this is 4 × 10 = 40 C."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.3.2.9",
+  "difficulty": "ExamLevel",
+  "prompt": "In 2.0 s, 6.0 C of charge arrives at a junction in a circuit. The circuit then divides into two branches, and 4.5 C passes into the first branch in the same time.\n\nUse the idea of charge to explain how much current is in the second branch.",
+  "marks": 3,
+  "model_answer": "Charge cannot be lost, made or stored at the junction, so the charge that leaves in 2.0 s must equal the 6.0 C that arrives. The second branch receives 6.0 − 4.5 = 1.5 C in 2.0 s. The current is 1.5 ÷ 2.0 = 0.75 A.",
+  "mark_scheme": "charge is conserved, so charge out equals charge in (1); 1.5 C passes into the second branch (1); 0.75 A (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.3.2.5",
+  "difficulty": "Intro",
+  "prompt": "Two resistors in parallel are connected to a cell. The current from the cell is 0.60 A. Which pair of branch currents is possible?",
+  "options": [
+   "0.60 A and 0.60 A",
+   "0.70 A and 0.10 A",
+   "0.20 A and 0.40 A",
+   "0.30 A and 0.90 A"
+  ],
+  "answer": "C",
+  "explanation": "The current from the source is larger than the current in each branch, and the branch currents add up to 0.60 A. The value 0.60 A in both branches describes a series circuit, not a parallel one."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.3.2.5",
+  "difficulty": "Standard",
+  "prompt": "A heater and a lamp are connected in parallel to a battery. Ammeters are placed next to the battery (reading P), in the heater branch (reading Q) and in the lamp branch (reading R). Q is greater than R. What is the order of the readings, largest first?",
+  "options": [
+   "Q, R, P",
+   "Q, P, R",
+   "P, R, Q",
+   "P, Q, R"
+  ],
+  "answer": "D",
+  "explanation": "The current from the source divides between the branches, so it is larger than the current in each one. P is the largest, followed by Q and then R."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.3.2.5",
+  "difficulty": "Standard",
+  "prompt": "A caravan has several lamps connected in parallel to one battery. A fuse is fitted in the wire next to the battery.\n\nState how the current in the fuse compares with the current in each lamp, and explain what happens to the current in the fuse as more lamps are switched on.",
+  "marks": 3,
+  "model_answer": "The current in the fuse is larger than the current in any one lamp, because the current from the battery divides between the branches. When another lamp is switched on, there is another branch with a current in it. The battery has to supply this current as well, so the current in the fuse increases.",
+  "mark_scheme": "current in the fuse is larger than that in each lamp (1); current from the source is the sum of the branch currents (1); each extra branch adds its current, so the current in the fuse increases (1)"
+ }
+]

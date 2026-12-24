@@ -1,0 +1,1607 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.1.2.7",
+  "difficulty": "ExamLevel",
+  "prompt": "The molecules of a gas make $6 \\times 10^{21}$ collisions each second with a wall of area 40 cm² in container X. In container Y the same kind of gas, at the same temperature, makes $3 \\times 10^{21}$ collisions each second with a wall of area 10 cm².\n\nHow does the pressure in Y compare with the pressure in X?",
+  "options": [
+   "It is twice as large",
+   "It is the same",
+   "It is four times as large",
+   "It is half as large"
+  ],
+  "answer": "A",
+  "explanation": "Each collision exerts the same average force, so pressure depends on collisions per second on each square centimetre: $0.15 \\times 10^{21}$ in X and $0.30 \\times 10^{21}$ in Y. Comparing only the total number of collisions gives half, which ignores the area."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.1.2.7",
+  "difficulty": "Standard",
+  "prompt": "Gas molecules hitting the plunger of a sealed syringe exert a total average force of 30 N on it. The area of the plunger is 2.5 cm².\n\nWhat is the pressure of the gas?",
+  "options": [
+   "0.0075 Pa",
+   "12 Pa",
+   "1200 Pa",
+   "120 000 Pa"
+  ],
+  "answer": "D",
+  "explanation": "The area is $2.5 \\times 10^{-4}$ m², so $p = \\frac{F}{A} = \\frac{30}{2.5 \\times 10^{-4}} = 1.2 \\times 10^{5}$ Pa. Leaving the area in cm² gives 12, which is in N/cm² and not in pascals."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-2.1.2.7",
+  "difficulty": "ExamLevel",
+  "prompt": "A rigid steel box contains argon gas. One flat face of the box has twice the area of the face next to it.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain, in terms of momentum, how the argon atoms exert a force on a face of the box.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Compare the pressure on the two faces and the force on the two faces. Explain your answer in terms of collisions.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) When an atom hits a face it rebounds, so its momentum changes. The face must exert a force on the atom to change its momentum, and the atom exerts an equal and opposite force on the face.\n(b) The pressure on the two faces is the same, because the same number of atoms hit each square centimetre every second with the same average force. The larger face has twice the area, so it receives twice as many collisions each second and the total force on it is twice as large.",
+  "mark_scheme": "(a) momentum of the atom changes when it rebounds (1); so there is a force between the atom and the face (1).\n(b) pressure is the same on both faces (1); same rate of collisions on each unit of area (1); force on the larger face is twice as large (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.1.2.3",
+  "difficulty": "Intro",
+  "prompt": "Helium gas is sealed inside a party balloon. What causes the pressure of the helium on the rubber?",
+  "options": [
+   "Helium particles float up and rest on the rubber",
+   "Helium particles keep hitting the rubber",
+   "Helium particles vibrate while touching the rubber",
+   "Helium particles keep hitting each other"
+  ],
+  "answer": "B",
+  "explanation": "Gas particles move about freely and at random. Each time one hits the rubber it pushes on it, and the huge number of hits makes a steady pressure. Collisions between particles do not push on the rubber."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.1.2.3",
+  "difficulty": "Standard",
+  "prompt": "A diver uses some of the air in a steel cylinder. When the cylinder has returned to its original temperature, the pressure of the air inside is lower than before.\n\nWhich statement explains the lower pressure?",
+  "options": [
+   "Fewer particles are left, so they hit the walls less often",
+   "Fewer particles are left, so they hit each other less often",
+   "The particles have spread out, so each one moves more slowly",
+   "The particles have less energy, so they hit the walls less hard"
+  ],
+  "answer": "A",
+  "explanation": "The temperature is unchanged, so the particles have the same average speed as before. There are fewer of them in the same space, so there are fewer hits on the walls each second."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-2.1.2.3",
+  "difficulty": "Standard",
+  "prompt": "A learner says: \"Particles of a gas are pulled down by gravity, so the gas in a sealed tin only presses on the bottom of the tin.\"\n\nExplain, in terms of particles, why the gas presses on every inside surface of the tin.",
+  "marks": 3,
+  "model_answer": "The gas particles move quickly and at random, in all directions, and they fill the whole tin. They therefore collide with the lid and the sides as well as with the base. Every collision pushes on the surface that is hit, so there is a pressure on all of the surfaces.",
+  "mark_scheme": "particles move at random in all directions (1); they collide with the lid and sides as well as the base (1); each collision exerts a force on the surface, causing pressure (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.1.2.8",
+  "difficulty": "Standard",
+  "prompt": "Four learners describe what happens in a glass cell of smoke viewed through a microscope. Which description uses the scientific terms correctly?",
+  "options": [
+   "Smoke molecules that can be seen are hit by unseen air molecules",
+   "Air molecules too small to be seen hit the visible smoke particles",
+   "Air molecules that can be seen hit the unseen smoke particles",
+   "Smoke atoms that can be seen are hit by larger air particles"
+  ],
+  "answer": "B",
+  "explanation": "A smoke particle is a microscopic speck made of a huge number of atoms, so it is large enough to be seen with a microscope. The air molecules that strike it are far too small to be seen in this way."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.1.2.8",
+  "difficulty": "ExamLevel",
+  "prompt": "A speck of dust in still air has a mass more than a million times the mass of an air molecule. How are air molecules able to make the speck jerk about?",
+  "options": [
+   "They move slowly, but they stick to the speck and drag it along",
+   "They move fast, and they all travel in the same direction at any moment",
+   "They move slowly, but they attract the speck strongly as they pass",
+   "They move fast, and at any moment the hits on opposite sides are unequal"
+  ],
+  "answer": "D",
+  "explanation": "Light molecules can still have a noticeable effect because they are very fast and there are many of them. The speck moves when more momentum arrives from one side than from the other. If the molecules all moved together there would be a wind, not jerky random movement."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-2.1.2.8",
+  "difficulty": "ExamLevel",
+  "prompt": "A tiny speck released from a pollen grain has a diameter of $1.2 \\times 10^{-6}$ m. The diameter of a water molecule is about $3.0 \\times 10^{-10}$ m.\n\nAfter watching these specks in water through a microscope, a learner writes: \"I saw the water molecules knocking the pollen molecules about.\"",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate how many times wider the speck is than a water molecule.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Identify two mistakes in the learner's sentence and correct them.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain how water molecules can move a speck that is so much larger than they are.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) $\\frac{1.2 \\times 10^{-6}}{3.0 \\times 10^{-10}} = 4000$ times.\n(b) The learner could not have seen water molecules, because they are too small to be seen with this microscope; only their effect can be seen. The specks are not molecules. They are microscopic particles, each made of a very large number of molecules.\n(c) The water molecules move very fast. At any instant more of them may hit one side of the speck than the other, so there is a resultant force on it and it moves.",
+  "mark_scheme": "(a) 4000 (1).\n(b) water molecules are too small to be seen (1); the specks are microscopic particles made of many molecules, not single molecules (1).\n(c) the molecules are fast-moving (1); unequal collisions on different sides give a resultant force (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.1.2.4",
+  "difficulty": "Standard",
+  "prompt": "Which observation is evidence for the kinetic particle model of matter?",
+  "options": [
+   "Graphite specks in still water keep moving at random",
+   "Iron filings near a magnet jump towards it",
+   "Sand grains stirred into water sink to the bottom",
+   "Dust near a hot radiator drifts slowly upwards"
+  ],
+  "answer": "A",
+  "explanation": "Nothing visible pushes the graphite specks and the water is still, so the random movement must come from water particles that are always moving. The dust is carried by a current of warm air, which is a steady flow and not random movement."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.1.2.4",
+  "difficulty": "Standard",
+  "prompt": "Diluted milk is sealed in a thin glass cell and kept at a steady temperature. A week later, the tiny fat droplets seen through a microscope are still moving about at random.\n\nWhat does this suggest?",
+  "options": [
+   "The droplets are slowly sinking through the water",
+   "The particles of the water never stop moving",
+   "The movement from filling the cell has not yet died away",
+   "The fat droplets are living things that can swim"
+  ],
+  "answer": "B",
+  "explanation": "Movement caused by filling the cell would have stopped long before a week had passed. The droplets still move because the water particles around them are in constant random motion and keep hitting them."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-2.1.2.4",
+  "difficulty": "Standard",
+  "prompt": "When the random movement of specks from pollen was first seen in water, some people thought that the specks moved because they were alive. The observation was then repeated with finely powdered glass in water, and the glass specks moved in the same way.\n\nExplain what the experiment with powdered glass shows, and why it supports the kinetic particle model.",
+  "marks": 3,
+  "model_answer": "Glass has never been alive, so the movement cannot be caused by living things. The movement must instead be caused by the water around the specks. This supports the model because it is what we would expect if water is made of particles that are always moving at random and hitting the specks.",
+  "mark_scheme": "glass is not alive, so life is not the cause (1); the movement must be caused by the water around the specks (1); this is evidence that water is made of particles in constant random motion (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.1.2.5",
+  "difficulty": "Intro",
+  "prompt": "A microscope is focused on one tiny speck of gold suspended in water. Which description fits its path?",
+  "options": [
+   "Short straight moves with sudden random changes of direction",
+   "Small vibrations to and fro about one fixed point",
+   "One straight line at a steady speed until it reaches the glass",
+   "A smooth curve that leads slowly down to the bottom"
+  ],
+  "answer": "A",
+  "explanation": "The speck is knocked first one way and then another by collisions with water particles, so its path is a random zigzag. Vibration about a fixed point describes a particle inside a solid."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.1.2.5",
+  "difficulty": "Standard",
+  "prompt": "Specks of printer toner are suspended in water at 20 °C. The water is then warmed to 60 °C. What happens to the movement of the specks, and why?",
+  "options": [
+   "It becomes more rapid because the specks swell and are hit less often",
+   "It becomes less rapid because the water particles are further apart",
+   "It becomes more rapid because the water particles hit the specks harder",
+   "It becomes less rapid because the water particles hit each other more"
+  ],
+  "answer": "C",
+  "explanation": "At a higher temperature the water particles move faster, so their collisions with the specks are harder and more frequent. The specks are therefore jerked about more."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-2.1.2.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Soot specks and grains of sand are both placed in still water. Through a microscope, the soot specks are seen to be in constant motion. The grains of sand are about a thousand times wider and do not appear to jiggle at all.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the motion of a soot speck.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain what causes this motion.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Suggest why the sand grains do not appear to jiggle, although water particles hit them too.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The speck moves in a random, zigzag path. It keeps changing direction and speed suddenly and never settles.\n(b) The particles of the water are moving at random and collide with the speck from all sides. At any moment the collisions on one side are not balanced by those on the other, so the speck is pushed in a direction that keeps changing.\n(c) A sand grain is so large that a huge number of particles hit every side at once, so the pushes very nearly cancel. It also has a much greater mass, so any small unbalanced push has hardly any effect on its motion.",
+  "mark_scheme": "(a) random or zigzag path (1); direction or speed keeps changing suddenly (1).\n(b) moving water particles collide with the speck (1); collisions on different sides are unequal or random (1).\n(c) so many collisions on every side that they balance out (1); much greater mass, so small effect on motion (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.1.3.3",
+  "difficulty": "Standard",
+  "prompt": "A bubble of gas has a volume of 2.4 cm³ on the bed of a lake, where the pressure is 350 kPa. It rises to a depth where the pressure is 140 kPa. The temperature and the mass of gas do not change.\n\nWhat is the new volume of the bubble?",
+  "options": [
+   "0.96 cm³",
+   "3.4 cm³",
+   "6.0 cm³",
+   "8.4 cm³"
+  ],
+  "answer": "C",
+  "explanation": "$p_1V_1 = p_2V_2$, so $V_2 = \\frac{350 \\times 2.4}{140} = 6.0$ cm³. The pressure falls, so the volume must rise. Turning the ratio upside down gives 0.96 cm³."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.1.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "The pressure $p$ and volume $V$ of a fixed mass of nitrogen are measured several times at constant temperature. Which graph is a straight line that slopes upwards from the origin?",
+  "options": [
+   "$pV$ against $\\frac{1}{V}$",
+   "$p$ against $\\frac{1}{V}$",
+   "$p$ against $V$",
+   "$pV$ against $V$"
+  ],
+  "answer": "B",
+  "explanation": "Since $pV$ is constant, $p$ is directly proportional to $\\frac{1}{V}$. A graph of $p$ against $V$ is a falling curve, and any graph of $pV$ is a horizontal line because $pV$ does not change."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-2.1.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A learner slowly compresses a fixed mass of air and records these results.\n\nPressure 100 kPa, volume 60 cm³\nPressure 150 kPa, volume 40 cm³\nPressure 200 kPa, volume 30 cm³\nPressure 240 kPa, volume 27 cm³\n\nThe temperature of the air should stay constant.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Show by calculation that one of the results does not fit the pattern of the others, and give the volume that would fit.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the volume of the air when its pressure is 320 kPa, if the temperature is constant.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Describe the shape of a graph of pressure on the vertical axis against volume on the horizontal axis for this air.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) $100 \\times 60 = 6000$, $150 \\times 40 = 6000$ and $200 \\times 30 = 6000$, but $240 \\times 27 = 6480$. The last result does not fit. The volume should be $\\frac{6000}{240} = 25$ cm³.\n(b) $V = \\frac{6000}{320} = 18.75$ cm³, which is 19 cm³ to 2 significant figures.\n(c) It is a curve that slopes downwards and becomes less steep as the volume increases, without touching the axes.",
+  "mark_scheme": "(a) multiplies p by V for the results (1); 6480 for the last result compared with 6000 for the others (1); 25 cm³ (1).\n(b) uses pV = 6000 (1); 18.75 or 19 cm³ (1).\n(c) falling curve that gets less steep as volume increases (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.1.3.1",
+  "difficulty": "Standard",
+  "prompt": "A sealed aerosol can is left in a hot car. The volume of the can does not change, but the pressure of the gas inside increases. What happens to the gas particles?",
+  "options": [
+   "They move at the same speed but hit the walls more often",
+   "They move further apart and so reach the walls more often",
+   "They move faster and hit the walls harder and more often",
+   "They get larger and take up more of the space in the can"
+  ],
+  "answer": "C",
+  "explanation": "Raising the temperature makes the particles move faster, so there are more hits each second and each hit is harder. The particles themselves do not grow, and in a closed rigid can their average spacing cannot change."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.1.3.1",
+  "difficulty": "Standard",
+  "prompt": "Air is trapped in a syringe by a finger over the end. The plunger is pushed in slowly, so the temperature of the air stays the same.\n\nWhat happens to the average speed of the air particles, and to how often they hit each square centimetre of the wall?",
+  "options": [
+   "The speed is unchanged and they hit less often",
+   "The speed increases and they hit equally often",
+   "The speed increases and they hit more often",
+   "The speed is unchanged and they hit more often"
+  ],
+  "answer": "D",
+  "explanation": "The average speed depends on temperature, which has not changed. The same number of particles now moves in a smaller space, so each square centimetre of wall is hit more often and the pressure rises."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-2.1.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "An empty glass jar is closed tightly in a warm kitchen and put in a freezer. The volume of the jar does not change. An hour later the lid is much harder to pull off.\n\nExplain this in terms of particles and pressure.",
+  "marks": 4,
+  "model_answer": "The air inside the jar cools, so its particles move more slowly. They hit the lid less often and less hard, so the pressure of the air inside the jar falls. The pressure of the air outside is now greater than the pressure inside, so there is a resultant force pushing the lid onto the jar.",
+  "mark_scheme": "particles of the trapped air move more slowly when cooled (1); they hit the lid less often or less hard (1); pressure inside the jar falls (1); pressure outside is now greater than inside, so the lid is pushed on (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.1.3.2",
+  "difficulty": "Intro",
+  "prompt": "The surface of Titan, a moon of Saturn, is at a temperature of 94 K. What is this temperature in degrees Celsius?",
+  "options": [
+   "$-367$ °C",
+   "$-179$ °C",
+   "$179$ °C",
+   "$367$ °C"
+  ],
+  "answer": "B",
+  "explanation": "$\\theta = T - 273 = 94 - 273 = -179$ °C. Adding 273 gives 367, which would be the kelvin value of a temperature of 94 °C."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.1.3.2",
+  "difficulty": "Standard",
+  "prompt": "The temperature of a car's brake disc rises from 20 °C to 65 °C. What is the increase in its temperature, measured in kelvin?",
+  "options": [
+   "45 K",
+   "228 K",
+   "318 K",
+   "338 K"
+  ],
+  "answer": "A",
+  "explanation": "A change of 1 K is the same size as a change of 1 °C, so the increase is $65 - 20 = 45$ K. The number 273 is added only when converting a temperature, not a change in temperature."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-2.1.3.2",
+  "difficulty": "Standard",
+  "prompt": "The magnet in a hospital scanner is cooled from a room temperature of 22 °C to its working temperature of 4 K.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the starting temperature in kelvin.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the working temperature in degrees Celsius.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "A learner finds that the temperature falls by 291 °C and writes: \"This is a fall of $291 + 273 = 564$ K.\" Explain the learner's mistake and state the fall in kelvin.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) $22 + 273 = 295$ K\n(b) $4 - 273 = -269$ °C\n(c) The learner has added 273 to a change in temperature. One kelvin is the same size as one degree Celsius, so 273 is not added to a change. The fall is $295 - 4 = 291$ K.",
+  "mark_scheme": "(a) 295 K (1).\n(b) −269 °C (1).\n(c) a change of 1 K equals a change of 1 °C, so 273 is not added to a temperature change (1); 291 K (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.2.1.3",
+  "difficulty": "Standard",
+  "prompt": "Equal volumes of steel, water and air are each warmed by 30 °C at constant pressure. Why does the air expand the most?",
+  "options": [
+   "Its particles vibrate more widely about fixed positions",
+   "The forces between its particles are strongly repulsive",
+   "The forces between its particles are negligible",
+   "Its particles each expand more than those of steel or water"
+  ],
+  "answer": "C",
+  "explanation": "Particles in a gas are far apart and hardly attract each other, so when they move faster nothing holds them together and they spread out much more. The particles themselves do not expand in any of the three materials."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.2.1.3",
+  "difficulty": "Standard",
+  "prompt": "Samples P, Q and R each have a volume of 1000 cm³. One is a solid, one is a liquid and one is a gas. They are warmed by 10 °C at constant pressure. P expands by 0.5 cm³, Q by 11 cm³ and R by 34 cm³.\n\nWhich statement describes the particles in Q?",
+  "options": [
+   "They are far apart and move freely in all directions",
+   "They are close together and stay in fixed positions",
+   "They are far apart and stay in fixed positions",
+   "They are close together and can move past one another"
+  ],
+  "answer": "D",
+  "explanation": "Solids expand least and gases most, so Q is the liquid. Liquid particles are held less firmly than those in a solid, which is why Q expands more than P, but they still attract one another, which is why Q expands less than R."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-2.2.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A glass flask is filled to the brim of its narrow neck with coloured alcohol. When the flask is placed in hot water, the level of the alcohol first drops slightly. It then rises well above its starting point.\n\nExplain both observations. Include the motion and arrangement of the particles in the glass and in the alcohol.",
+  "marks": 5,
+  "model_answer": "The glass is heated first. It expands, so the flask can hold a little more and the level drops. Energy then reaches the alcohol and it expands too. The particles in the glass are strongly held in fixed positions, so when they vibrate more they move only slightly further apart. The particles of the alcohol can move past each other and are held by weaker forces, so when they move faster they move further apart than the glass particles do. The alcohol therefore expands more than the glass and the level rises above the starting point.",
+  "mark_scheme": "glass warms and expands first, so the flask holds more (1); alcohol then warms and expands more than the glass (1); glass particles vibrate more about fixed positions (1); glass particles are held by strong forces so their separation increases only slightly (1); alcohol particles move past each other with weaker forces so they separate more (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.2.1.1",
+  "difficulty": "Standard",
+  "prompt": "A flat steel washer is a disc with a round hole in its centre. The whole washer is heated evenly. What happens to its outer diameter and to the diameter of the hole?",
+  "options": [
+   "Both diameters increase",
+   "The outer diameter is unchanged and the hole shrinks",
+   "The outer diameter increases and the hole is unchanged",
+   "The outer diameter increases and the hole shrinks"
+  ],
+  "answer": "A",
+  "explanation": "Every part of the washer expands in the same proportion, including the ring of metal around the edge of the hole, so the hole gets larger too. It is a common mistake to think that the metal expands inwards to fill the hole."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.2.1.1",
+  "difficulty": "Standard",
+  "prompt": "A solid block of aluminium is heated from 20 °C to 200 °C. What happens to its mass and to its density?",
+  "options": [
+   "Mass is unchanged and density increases",
+   "Mass increases and density is unchanged",
+   "Mass is unchanged and density decreases",
+   "Mass decreases and density decreases"
+  ],
+  "answer": "C",
+  "explanation": "No material is added or removed, so the mass is the same. The block expands, so the same mass fills a larger volume and the density is lower."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-2.2.1.1",
+  "difficulty": "Intro",
+  "prompt": "A learner heats a brass bar, a flask of cooking oil and a balloon of air by the same amount. The learner sees only the balloon get bigger and concludes that solids and liquids do not expand when heated.\n\nState why the conclusion is wrong, and describe how the expansion of equal volumes of the three materials would compare.",
+  "marks": 3,
+  "model_answer": "Solids and liquids do expand when they are heated, but the change is too small to notice just by looking. For equal volumes and the same rise in temperature, the air expands the most, the oil expands much less than the air, and the brass expands the least.",
+  "mark_scheme": "solids and liquids do expand but the change is too small to see easily (1); the gas expands most (1); the solid expands least, with the liquid in between (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.2.1.2",
+  "difficulty": "Intro",
+  "prompt": "Engineers fit overhead electricity cables between pylons on a hot summer day. Why must they leave the cables hanging loosely?",
+  "options": [
+   "The cables get harder in winter and could no longer be bent",
+   "The cables get heavier in winter and could pull the pylons over",
+   "The cables get longer in winter and could then touch the ground",
+   "The cables get shorter in winter and could snap if tight"
+  ],
+  "answer": "D",
+  "explanation": "Metals contract when they cool. A cable that was already tight in summer would be pulled tighter as it shortened in winter, and it could break."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.2.1.2",
+  "difficulty": "Standard",
+  "prompt": "A strip in a fire alarm is made of brass bonded on top of iron. It is fixed at one end and lies horizontally. For the same rise in temperature, brass expands more than iron.\n\nWhat does the free end of the strip do when it is heated?",
+  "options": [
+   "It bends down, because the iron becomes longer than the brass",
+   "It stays level, because the two metals are bonded together",
+   "It bends up, because the brass becomes longer than the iron",
+   "It bends down, because the brass becomes longer than the iron"
+  ],
+  "answer": "D",
+  "explanation": "The longer metal lies on the outside of the curve. Brass expands more and is on top, so the strip curves downwards towards the iron side."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-2.2.1.2",
+  "difficulty": "Standard",
+  "prompt": "Thermal expansion can be useful, but it can also cause damage.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "A blacksmith makes a steel rim that is slightly too small to fit around a wooden cartwheel. Describe how thermal expansion is used to fit the rim tightly.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Boiling water is poured into a cold, thick glass jug and the jug cracks. Explain why.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The rim is heated so that it expands until it is slightly larger than the wheel. It is then slipped over the wheel while it is still hot. As the rim cools it contracts and grips the wheel tightly.\n(b) The inside surface of the glass gets hot and expands at once. The outside is still cold and has not expanded, because glass conducts poorly, so the inside pushes on the outside and the glass cracks.",
+  "mark_scheme": "(a) heat the rim so that it expands (1); place it over the wheel while hot (1); it contracts on cooling and grips the wheel (1).\n(b) inside of the glass heats up and expands first (1); outside is still cool and does not expand by the same amount, so forces crack the glass (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.2.2.1",
+  "difficulty": "Intro",
+  "prompt": "Which object has gained internal energy because its temperature has risen?",
+  "options": [
+   "A train that has gained speed on a level track",
+   "A suitcase that has been lifted onto a high shelf",
+   "A bow that has been drawn back to fire an arrow",
+   "A nail that has become warm through being hammered"
+  ],
+  "answer": "D",
+  "explanation": "The nail's temperature has risen, so its internal energy has increased. The suitcase gains gravitational potential energy, the train gains kinetic energy and the bow gains elastic energy, all without needing any rise in temperature."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.2.2.1",
+  "difficulty": "Standard",
+  "prompt": "Two blocks are made of the same iron. One has a mass of 1 kg and the other has a mass of 2 kg. Both are warmed from 20 °C to 50 °C.\n\nWhat happens to the internal energies of the blocks?",
+  "options": [
+   "Both increase, and the 2 kg block gains more",
+   "Both increase, and the two gains are equal",
+   "Neither changes, as the blocks are not moving",
+   "Both increase, and the 1 kg block gains more"
+  ],
+  "answer": "A",
+  "explanation": "A rise in temperature always means a rise in internal energy. The 2 kg block has twice as many particles, so it gains more energy for the same rise in temperature. Temperature and internal energy are not the same quantity."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-2.2.2.1",
+  "difficulty": "Standard",
+  "prompt": "A stone at rest on a garden wall cools from 34 °C to 18 °C overnight. A learner says: \"The stone was not moving, so it had no energy to lose.\"\n\nExplain why the learner is wrong and state what happens to the energy of the stone.",
+  "marks": 3,
+  "model_answer": "The stone has internal energy even when it is at rest, because its particles have energy. Its temperature has fallen, so its internal energy has decreased. This energy has been transferred to the cooler surroundings.",
+  "mark_scheme": "the stone has internal energy, the energy of its particles, even at rest (1); a fall in temperature means its internal energy has decreased (1); the energy is transferred to the surroundings (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.2.2.2",
+  "difficulty": "Standard",
+  "prompt": "A gold ring is warmed from 20 °C to 35 °C. What must have increased?",
+  "options": [
+   "The kinetic energy of the ring as a whole",
+   "The size of each gold atom",
+   "The average kinetic energy of the gold atoms",
+   "The number of atoms in the ring"
+  ],
+  "answer": "C",
+  "explanation": "Temperature is linked to the average kinetic energy of the particles. The ring is not moving from place to place, so the ring as a whole has no kinetic energy. Its atoms vibrate more and move slightly further apart, but they do not grow."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.2.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A cup and a bathtub both contain water at 40 °C. How do the kinetic energies of the water molecules compare?",
+  "options": [
+   "The average is the same, but the total is greater in the bathtub",
+   "The average is greater in the bathtub, but the total is the same",
+   "The average is greater in the bathtub, and so is the total",
+   "The average is the same, and so the total is the same as well"
+  ],
+  "answer": "A",
+  "explanation": "Equal temperatures mean equal average kinetic energies. The bathtub contains many more molecules, so the total of all their kinetic energies is much greater."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-2.2.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A learner writes this about water being heated in a pan: \"Each molecule gets hotter, until all of the molecules are moving at the same high speed.\"\n\nIdentify what is wrong with this statement, and write a correct description of what happens to the molecules as the temperature of the water increases.",
+  "marks": 4,
+  "model_answer": "A single molecule does not have a temperature, so it is wrong to say that each molecule gets hotter. It is also wrong to say that the molecules all reach the same speed, because at any temperature some are slow and some are fast. As the water is heated, the average kinetic energy of all its molecules increases. This increase in the average is what a rise in temperature means.",
+  "mark_scheme": "a single molecule does not get hotter or have a temperature (1); molecules have a range of speeds, not one speed (1); the average kinetic energy of the molecules increases (1); this increase in the average corresponds to the rise in temperature (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.2.2.3",
+  "difficulty": "Standard",
+  "prompt": "A heater supplies 36 000 J to a 2.0 kg brick. The temperature of the brick rises from 15 °C to 33 °C. No energy is lost to the surroundings.\n\nWhat is the specific heat capacity of the brick?",
+  "options": [
+   "550 J/(kg °C)",
+   "1000 J/(kg °C)",
+   "1200 J/(kg °C)",
+   "2000 J/(kg °C)"
+  ],
+  "answer": "B",
+  "explanation": "$c = \\frac{\\Delta E}{m \\Delta\\theta} = \\frac{36\\,000}{2.0 \\times 18} = 1000$ J/(kg °C). The rise in temperature is 18 °C. Using the final temperature of 33 °C instead gives about 550."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.2.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Liquids P and Q each receive the same amount of energy. The mass of Q is three times the mass of P. The temperature of P rises by 12 °C and the temperature of Q rises by 6 °C.\n\nWhat is the value of $\\frac{\\text{specific heat capacity of P}}{\\text{specific heat capacity of Q}}$?",
+  "options": [
+   "0.17",
+   "0.67",
+   "1.5",
+   "6.0"
+  ],
+  "answer": "C",
+  "explanation": "With $c = \\frac{\\Delta E}{m \\Delta\\theta}$, compare $m\\Delta\\theta$ for each liquid. For P it is $m \\times 12$ and for Q it is $3m \\times 6 = 18m$. The ratio is $\\frac{18}{12} = 1.5$. The product is larger for Q, so Q has the smaller specific heat capacity."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-2.2.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "An electric kettle with a power of 2200 W is used to heat 1.5 kg of water from 18 °C to 100 °C. The specific heat capacity of water is 4200 J/(kg °C).",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Define specific heat capacity.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the energy needed to heat the water.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Calculate the shortest possible time for the kettle to supply this energy.",
+    "marks": 2
+   },
+   {
+    "label": "d",
+    "prompt": "Suggest why the kettle takes longer than this in practice.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Specific heat capacity is the energy required per unit mass per unit increase in temperature.\n(b) $\\Delta E = mc\\Delta\\theta = 1.5 \\times 4200 \\times (100 - 18) = 516\\,600$ J, which is about $5.2 \\times 10^{5}$ J.\n(c) $t = \\frac{E}{P} = \\frac{516\\,600}{2200} = 235$ s\n(d) Some of the energy heats the kettle itself and some is transferred to the surroundings.",
+  "mark_scheme": "(a) energy per unit mass (1); per unit temperature increase (1).\n(b) uses mcΔθ with Δθ = 82 °C (1); 516 600 J or 5.2 × 10⁵ J (1).\n(c) uses time = energy ÷ power (1); 235 s, accept 230 to 240 s (1).\n(d) energy also heats the kettle or the surroundings (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.2.2.4",
+  "difficulty": "Standard",
+  "prompt": "A learner measures the specific heat capacity of an aluminium block using an electric heater and a joulemeter, but does not put any insulation around the block. How does this affect the calculated value?",
+  "options": [
+   "It is too high, because the measured rise in temperature is too large",
+   "It is too high, because some of the energy supplied does not heat the block",
+   "It is too low, because the measured rise in temperature is too small",
+   "It is too low, because some of the energy supplied does not heat the block"
+  ],
+  "answer": "B",
+  "explanation": "Energy escapes to the surroundings, so the temperature rise is smaller than it should be for the energy supplied. In $c = \\frac{\\Delta E}{m\\Delta\\theta}$ a smaller $\\Delta\\theta$ gives a larger value of $c$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.2.2.4",
+  "difficulty": "Intro",
+  "prompt": "A learner uses an immersion heater connected to a joulemeter to find the specific heat capacity of olive oil. The joulemeter gives the energy supplied. Which other quantities must be found?",
+  "options": [
+   "The power of the heater and the time of heating",
+   "The mass of the oil and its final temperature",
+   "The volume of the oil and the time of heating",
+   "The mass of the oil and its rise in temperature"
+  ],
+  "answer": "D",
+  "explanation": "The equation $c = \\frac{\\Delta E}{m\\Delta\\theta}$ needs the energy, the mass and the change in temperature. The final temperature alone is not enough. Power and time would only give the energy, which the joulemeter has already measured."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-2.2.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A learner plans to measure the specific heat capacity of copper. The apparatus available is a 1.0 kg copper block with two holes drilled in it, an electric heater, a power supply, an ammeter, a voltmeter, a thermometer, a stopwatch and insulating material.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how the learner should carry out the experiment. Include the measurements to be taken.",
+    "marks": 5
+   },
+   {
+    "label": "b",
+    "prompt": "The heater runs at 12 V and 4.0 A for 300 s. The temperature of the block rises from 19 °C to 56 °C. Calculate the specific heat capacity of copper given by these results.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "The thermometer reading continues to rise for a short time after the heater is switched off. State which temperature should be used as the final temperature.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Put the heater in one hole and the thermometer in the other, and wrap the block in the insulating material. Record the starting temperature. Switch on the heater and start the stopwatch at the same time. Record the current and the potential difference while the heater is on. After several minutes switch off, record the time and record the highest temperature reached.\n(b) Energy supplied $= IVt = 4.0 \\times 12 \\times 300 = 14\\,400$ J. The rise in temperature is $56 - 19 = 37$ °C. $c = \\frac{14\\,400}{1.0 \\times 37} = 389$ J/(kg °C), which is about 390 J/(kg °C).\n(c) The highest temperature that the thermometer reaches should be used.",
+  "mark_scheme": "(a) heater and thermometer placed in the holes (1); block wrapped in insulation (1); initial and final temperatures measured (1); current and potential difference measured (1); time of heating measured (1).\n(b) energy = IVt = 14 400 J (1); temperature rise 37 °C used in c = ΔE ÷ (mΔθ) (1); 389 or 390 J/(kg °C) (1).\n(c) the highest reading reached (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.2.3.6",
+  "difficulty": "Intro",
+  "prompt": "Which statement is true of evaporation but not of boiling?",
+  "options": [
+   "It happens only at the surface of the liquid",
+   "It happens at one particular temperature",
+   "It changes a liquid into a gas",
+   "It needs energy to separate the particles"
+  ],
+  "answer": "A",
+  "explanation": "Evaporation takes place at the surface, whereas in boiling bubbles of gas form throughout the liquid. Both processes need energy and both turn liquid into gas. It is boiling that happens at one particular temperature."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.2.3.6",
+  "difficulty": "Standard",
+  "prompt": "Ethanol boils at 78 °C at normal atmospheric pressure. An open dish of ethanol is kept at 50 °C, and its mass slowly falls. Which process is taking place, and what would be seen?",
+  "options": [
+   "Boiling, with no bubbles in the liquid",
+   "Evaporation, with no bubbles in the liquid",
+   "Evaporation, with bubbles throughout the liquid",
+   "Boiling, with bubbles throughout the liquid"
+  ],
+  "answer": "B",
+  "explanation": "The liquid is below its boiling point, so it cannot be boiling. Evaporation happens at any temperature between melting and boiling, and it happens at the surface, so no bubbles of vapour form inside the liquid."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-2.2.3.6",
+  "difficulty": "Standard",
+  "prompt": "Two open beakers contain water. In beaker X the water is at 35 °C, and in beaker Y it is boiling at 100 °C. The amount of water in both beakers is decreasing.\n\nDescribe two differences between the way water is turning into gas in X and the way it is turning into gas in Y.",
+  "marks": 4,
+  "model_answer": "In X the water is evaporating, and this happens only at the surface. In Y the water is boiling, and gas forms throughout the liquid, so bubbles are seen. Evaporation in X can happen at any temperature at which water is liquid, but boiling in Y happens only at the boiling point, 100 °C at normal atmospheric pressure.",
+  "mark_scheme": "X: gas forms only at the surface (1); Y: gas forms throughout the liquid, as bubbles (1); X: happens at any temperature of the liquid, below boiling point (1); Y: happens only at the boiling point (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.2.3.1",
+  "difficulty": "Standard",
+  "prompt": "Solid tin is heated steadily. When it reaches 232 °C it begins to melt, and its temperature stays at 232 °C for four minutes although the heater is still on.\n\nWhat is the energy from the heater doing during these four minutes?",
+  "options": [
+   "Overcoming the forces that hold the particles in place",
+   "Increasing the average speed of the vibrating particles",
+   "Replacing energy that the particles give out as they melt",
+   "Making each of the particles expand and turn into liquid"
+  ],
+  "answer": "A",
+  "explanation": "During melting, the energy supplied is used to overcome the attractive forces between particles so that the solid structure breaks down. The temperature is constant, so the average kinetic energy of the particles is not increasing."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.2.3.1",
+  "difficulty": "Standard",
+  "prompt": "Potatoes are cooking in an open pan of water that is already boiling. The cook turns up the gas. What happens to the water?",
+  "options": [
+   "It boils away faster at the same temperature",
+   "It boils away faster at a higher temperature",
+   "It boils away at the same rate but gets hotter",
+   "It boils away at the same rate and temperature"
+  ],
+  "answer": "A",
+  "explanation": "Boiling happens without a change in temperature, however quickly energy is supplied. The extra energy turns more water into steam each second, so the potatoes do not cook any faster."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-2.2.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A solid wax is heated at a steady rate. Its temperature is recorded every minute, starting at 0 minutes:\n\n40 °C, 48 °C, 55 °C, 55 °C, 55 °C, 55 °C, 61 °C, 67 °C",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State the melting point of the wax.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Describe what is happening to the wax between 2 minutes and 5 minutes. Refer to energy, temperature and state.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "The experiment is repeated with twice the mass of the same wax and the same heater. State two ways in which the readings would be different.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) 55 °C\n(b) The heater is still supplying energy to the wax, but its temperature stays constant at 55 °C. The energy is being used to overcome the forces between the particles, so the wax is changing from solid to liquid.\n(c) The temperature would rise more slowly before and after melting. It would also stay at 55 °C for a longer time, because more energy is needed to melt twice the mass.",
+  "mark_scheme": "(a) 55 °C (1).\n(b) energy is still being supplied to the wax (1); temperature does not change (1); wax changes from solid to liquid (1).\n(c) temperature rises more slowly (1); it stays at 55 °C for longer (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.2.3.2",
+  "difficulty": "Standard",
+  "prompt": "A thermometer has no scale. Its liquid column is 2.0 cm long in pure melting ice and 22.0 cm long in the steam above boiling water, both at standard atmospheric pressure. In a warm room the column is 7.0 cm long. The liquid expands evenly.\n\nWhat is the temperature of the room?",
+  "options": [
+   "25 °C",
+   "32 °C",
+   "35 °C",
+   "70 °C"
+  ],
+  "answer": "A",
+  "explanation": "The two fixed points are 0 °C and 100 °C, and they are 20.0 cm apart. The column is $7.0 - 2.0 = 5.0$ cm above the 0 °C mark, so the temperature is $\\frac{5.0}{20.0} \\times 100 = 25$ °C. Forgetting to subtract the 2.0 cm gives 32 °C or 35 °C."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.2.3.2",
+  "difficulty": "Intro",
+  "prompt": "A sample of pure ice is taken from a freezer at $-3$ °C and slowly warmed to 97 °C at standard atmospheric pressure. Which changes of state have happened?",
+  "options": [
+   "It has boiled but has not melted",
+   "It has melted and has then boiled",
+   "It has melted but has not boiled",
+   "It has neither melted nor boiled"
+  ],
+  "answer": "C",
+  "explanation": "At this pressure pure water melts at 0 °C and boils at 100 °C. The sample has passed 0 °C but has not reached 100 °C."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-2.2.3.2",
+  "difficulty": "Standard",
+  "prompt": "Climbers at a high mountain camp find that pure water boils at 88 °C.\n\nState the melting and boiling temperatures of pure water at standard atmospheric pressure, and explain why the climbers' observation does not show that the standard values are wrong.",
+  "marks": 3,
+  "model_answer": "At standard atmospheric pressure pure water melts at 0 °C and boils at 100 °C. These values are only correct at standard pressure. High on a mountain the atmospheric pressure is lower, so the water boils at a different temperature.",
+  "mark_scheme": "melts at 0 °C (1); boils at 100 °C (1); the standard values apply only at standard atmospheric pressure, and the pressure at the camp is different (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.2.3.3",
+  "difficulty": "Standard",
+  "prompt": "Steam in a bathroom turns into drops of water on a cold mirror. What happens to the water particles as this takes place?",
+  "options": [
+   "They gain energy and move close together",
+   "They lose energy and move close together",
+   "They lose energy and each one gets smaller",
+   "They lose energy and stop moving altogether"
+  ],
+  "answer": "B",
+  "explanation": "Particles of the gas transfer energy to the cold mirror and slow down. The attractive forces can then hold them close together as a liquid. They still move past one another, and their size does not change."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.2.3.3",
+  "difficulty": "Standard",
+  "prompt": "Melted chocolate sets hard as it cools. Which change happens to the motion of its particles?",
+  "options": [
+   "From moving freely far apart to sliding past one another",
+   "From sliding past one another to not moving at all",
+   "From vibrating about fixed positions to not moving at all",
+   "From sliding past one another to vibrating about fixed positions"
+  ],
+  "answer": "D",
+  "explanation": "In a liquid the particles are close together but can move past each other. When it solidifies they are held in fixed positions, where they still vibrate. Particles in a solid have not stopped moving."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-2.2.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Molten bronze at 1000 °C is poured into a mould to make a bell. It cools and solidifies.\n\nDescribe the changes in the motion, the arrangement and the energy of the bronze particles from when the metal is poured until it has completely solidified.",
+  "marks": 4,
+  "model_answer": "In the molten bronze the particles are close together but randomly arranged, and they can move past one another. As the metal cools, energy is transferred from the particles to the mould and they move more slowly. When the bronze solidifies, the forces between the particles hold them in fixed positions in a regular pattern. They can no longer change places, but they continue to vibrate.",
+  "mark_scheme": "particles in the liquid can move past one another (1); energy is transferred away from the particles and they move more slowly (1); particles become held in fixed positions or a regular arrangement (1); they still vibrate in the solid (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.2.3.7",
+  "difficulty": "Intro",
+  "prompt": "Four identical wet football shirts are left to dry. In which conditions does the water evaporate fastest?",
+  "options": [
+   "Folded in half at 28 °C in a breeze",
+   "Spread out flat at 28 °C in still air",
+   "Spread out flat at 15 °C in a breeze",
+   "Spread out flat at 28 °C in a breeze"
+  ],
+  "answer": "D",
+  "explanation": "A larger surface area, a higher temperature and moving air each increase the rate of evaporation. Only one shirt has all three."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.2.3.7",
+  "difficulty": "ExamLevel",
+  "prompt": "Two dishes of water have the same surface area and are kept at the same temperature. A fan blows air across one of them, and that dish loses water faster. Why?",
+  "options": [
+   "The moving air hits the water molecules and knocks them out",
+   "The moving air spreads the water over a larger surface area",
+   "The moving air carries vapour away, so fewer molecules return",
+   "The moving air heats the water, so more of its molecules can escape"
+  ],
+  "answer": "C",
+  "explanation": "Molecules of vapour just above a still surface can fall back into the liquid. Moving air removes them, so the net rate of loss is greater. The question states that the temperature and the surface area are the same for both dishes."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-2.2.3.7",
+  "difficulty": "Standard",
+  "prompt": "On some coasts, salt is made by letting sea water evaporate. The sea water is run into wide, shallow ponds during the hot and windy season.\n\nExplain how each of three features of this method makes the water evaporate quickly.",
+  "marks": 6,
+  "model_answer": "The ponds are wide, so the water has a large surface area. More molecules are at the surface, where they can escape. The season is hot, so the water is warmer. More of its molecules have enough energy to escape from the liquid. It is windy, so air moves over the surface. This carries water vapour away, and fewer molecules return to the liquid.",
+  "mark_scheme": "large surface area (1); so more molecules are at the surface and able to escape (1); high temperature (1); so more molecules have enough energy to escape (1); moving air (1); removes vapour from above the surface so fewer molecules return (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.2.3.4",
+  "difficulty": "Intro",
+  "prompt": "Which particles are most likely to escape from a liquid when it evaporates?",
+  "options": [
+   "Those near the surface that have the most energy",
+   "Those near the bottom that have the most energy",
+   "Those near the surface that have the least energy",
+   "Those near the bottom that have the least energy"
+  ],
+  "answer": "A",
+  "explanation": "To escape, a particle must be close to the surface and must have enough energy to overcome the attraction of the other particles. An energetic particle deep in the liquid soon collides with others before it can leave."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.2.3.4",
+  "difficulty": "Standard",
+  "prompt": "A perfume boils at 78 °C, yet it evaporates from an open bottle at 20 °C. How is this possible?",
+  "options": [
+   "All of its particles have enough energy to leave at 20 °C",
+   "Some of its particles have much more energy than the average",
+   "Its surface is at 78 °C although the rest is at 20 °C",
+   "Particles of the air attract and pull out its particles"
+  ],
+  "answer": "B",
+  "explanation": "At any temperature the particles have a wide range of energies. A few near the surface have enough to escape even when the liquid is well below its boiling point. If all of them could leave at once, the bottle would empty immediately."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-2.2.3.4",
+  "difficulty": "Standard",
+  "prompt": "A fish tank without a lid has to be topped up with water every few days. An identical tank with a tight glass lid hardly ever needs topping up.\n\nDescribe, in terms of particles, how water is lost from the open tank and why much less is lost from the covered one.",
+  "marks": 4,
+  "model_answer": "The water particles move with different speeds. Some of those near the surface have enough energy to overcome the attraction of the other particles, so they escape into the air and move away. In the covered tank particles still escape, but the lid keeps them in the space above the water, so many of them return to the liquid.",
+  "mark_scheme": "some particles have more energy than others (1); more-energetic particles at the surface escape (1); they overcome the attractive forces of the other particles (1); with a lid the escaped particles are trapped and return to the water (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.2.3.8",
+  "difficulty": "Standard",
+  "prompt": "Before an injection, a nurse wipes a patient's arm with alcohol that is at the same temperature as the skin. The arm soon feels cold. What is the reason?",
+  "options": [
+   "Alcohol vapour condenses on the skin and takes energy from it",
+   "Alcohol is a good insulator and stops energy from reaching the skin",
+   "Evaporation warms the alcohol, so energy flows out of it to the air",
+   "Evaporation cools the alcohol, so energy flows into it from the skin"
+  ],
+  "answer": "D",
+  "explanation": "The most energetic alcohol molecules leave, so the liquid that remains on the skin is cooler than the skin. Energy is then transferred from the skin to the alcohol."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.2.3.8",
+  "difficulty": "ExamLevel",
+  "prompt": "Two identical thermometers hang side by side in a room. The bulb of one is dry. The bulb of the other is wrapped in wet cotton and gives a lower reading.\n\nWhich change would make the two readings equal?",
+  "options": [
+   "Wrapping more wet cotton around the bulb",
+   "Blowing air over both of the bulbs",
+   "Wetting the cotton with cooler water",
+   "Letting the cotton dry out completely"
+  ],
+  "answer": "D",
+  "explanation": "The wrapped bulb is cooler because energy flows from it into the evaporating water. When there is no water left to evaporate, both thermometers reach room temperature. Blowing air increases evaporation and makes the difference larger."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-2.2.3.8",
+  "difficulty": "ExamLevel",
+  "prompt": "In hot, dry places, food can be kept cool in a small clay pot that stands inside a larger porous clay pot. The gap between the pots is filled with wet sand. Water slowly seeps through the outer pot and evaporates.\n\nExplain how this keeps the food in the inner pot cooler than the surroundings, and why the sand must be kept wet.",
+  "marks": 4,
+  "model_answer": "The more energetic water molecules escape from the outer surface as the water evaporates. The average kinetic energy of the molecules left behind falls, so the temperature of the remaining water falls. The wet sand is now cooler than the inner pot, so energy is transferred from the food through the pot to the sand and water. The sand must be kept wet because the cooling stops when there is no more water to evaporate.",
+  "mark_scheme": "more-energetic molecules escape during evaporation (1); average kinetic energy and so temperature of the remaining water falls (1); energy is transferred from the food or inner pot to the cooler water (1); without water there is no evaporation, so cooling stops (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.2.3.5",
+  "difficulty": "Standard",
+  "prompt": "Propanone at room temperature is poured into an open dish. A thermometer in the liquid shows its temperature fall from 22 °C to 14 °C. Why does this happen?",
+  "options": [
+   "The least energetic particles leave, so the average energy of the rest falls",
+   "The air is colder than the liquid, so it takes energy from the particles",
+   "The particles all slow down as they spread out over the dish",
+   "The most energetic particles leave, so the average energy of the rest falls"
+  ],
+  "answer": "D",
+  "explanation": "Evaporation removes the particles with the most energy. Those left behind have a lower average energy, so the liquid is cooler. The air is at room temperature, so it cannot cool the liquid to 14 °C."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.2.3.5",
+  "difficulty": "Standard",
+  "prompt": "An open bowl of water has stood for many hours in a room where the air is at 25 °C. The water is found to be at 22 °C. What is the best explanation?",
+  "options": [
+   "Water takes several days to reach room temperature",
+   "The water is evaporating and warming the air",
+   "Evaporation keeps taking energy from the water",
+   "Water always stays cooler than the air around it"
+  ],
+  "answer": "C",
+  "explanation": "Evaporation is always going on at the open surface and it cools the liquid that remains, so the water stays a little cooler than the room. In a sealed container the water would reach 25 °C."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-2.2.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Two identical beakers each hold 250 g of water at 60 °C. A thin layer of oil is floated on the water in beaker Y, but not in beaker X. After 20 minutes the water in X is at 45 °C and its mass has fallen by 4 g. The water in Y is at 52 °C and its mass has not changed.\n\nExplain what these results show about evaporation and cooling. Use the data in your answer.",
+  "marks": 4,
+  "model_answer": "The mass of water in X has fallen by 4 g, so water has evaporated from X. The mass in Y is unchanged, so the oil has prevented evaporation. X cooled by 15 °C but Y cooled by only 8 °C. Both beakers lost energy in other ways, so the extra 7 °C of cooling in X was caused by evaporation.",
+  "mark_scheme": "loss of mass shows that water evaporated from X (1); no loss of mass shows that evaporation was prevented in Y (1); X cooled by 15 °C and Y by 8 °C, or X cooled by 7 °C more (1); the extra cooling was caused by evaporation (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.1.1",
+  "difficulty": "Intro",
+  "prompt": "Rods of the same size, made from different materials, are heated at one end. A drawing pin is stuck with wax to the other end of each rod. The pin falls from rod P after 25 s, from rod Q after 140 s and from rod R after 60 s. The pin on rod S has not fallen after 10 minutes.\n\nWhich conclusion is correct?",
+  "options": [
+   "P is the best conductor and S is the worst",
+   "Q is the best conductor and P is the worst",
+   "S is the best conductor and P is the worst",
+   "P is the best conductor and Q is the worst"
+  ],
+  "answer": "A",
+  "explanation": "The wax melts soonest on the rod that conducts energy fastest, so the best conductor has the shortest time. S is the worst, because the wax on it has not melted at all."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.1.1",
+  "difficulty": "Standard",
+  "prompt": "A piece of ice is held at the bottom of a test-tube of water by a small weight. The water at the top of the tube is heated until it boils, but the ice does not melt for several minutes. What does this show?",
+  "options": [
+   "Water is a poor conductor",
+   "Water is a poor radiator",
+   "Glass is a good conductor",
+   "Ice is a good insulator"
+  ],
+  "answer": "A",
+  "explanation": "Hot water stays at the top because it is less dense, so energy could only reach the ice quickly by conduction down through the water and the glass. The ice stays frozen, so water must be a poor conductor. If glass were a good conductor the ice would melt."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-2.3.1.1",
+  "difficulty": "Standard",
+  "prompt": "Describe an experiment to compare how well three materials conduct thermal energy. You are given long thin strips of brass, aluminium and acrylic, a tank of hot water, some butter and a stopwatch.\n\nInclude how you would make the test fair and how you would use the results.",
+  "marks": 5,
+  "model_answer": "Use strips with the same length, width and thickness. Put an equal small piece of butter on each strip at the same distance from one end. Stand the other ends in the hot water at the same moment and start the stopwatch. Record the time for the butter on each strip to melt. The strip on which the butter melts in the shortest time is the best conductor, and the one that takes longest is the worst.",
+  "mark_scheme": "strips have the same dimensions (1); equal pieces of butter at the same distance from the hot end (1); ends of all the strips placed in the hot water at the same time (1); time for the butter to melt is measured (1); shortest time shows the best conductor (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.1.2",
+  "difficulty": "Standard",
+  "prompt": "Copper is a much better thermal conductor than glass. What is the main reason?",
+  "options": [
+   "Copper has electrons that are free to move through it",
+   "Copper has electrons, but there are none in glass",
+   "Copper has atoms that are free to move through it",
+   "Copper has atoms that vibrate, but those in glass do not"
+  ],
+  "answer": "A",
+  "explanation": "In every solid, energy is passed on by vibrating atoms or molecules. A metal also has delocalised electrons, which travel through it and transfer energy quickly. Glass contains electrons, but they are not free to move through it."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.1.2",
+  "difficulty": "Standard",
+  "prompt": "The top surface of a ceramic tile is heated. How does thermal energy reach the lower surface?",
+  "options": [
+   "Vibrating particles make their neighbours vibrate more",
+   "Hot particles leave the top and move to the bottom",
+   "Particles at the top swell and press on those below",
+   "Free electrons carry energy from the top to the bottom"
+  ],
+  "answer": "A",
+  "explanation": "Ceramic is a non-metal, so it has no free electrons. Its particles stay in the lattice and pass on energy through their vibrations. They do not travel from the hot side to the cold side."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-2.3.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "One end of a long steel poker is left in a fire. After a while the other end becomes too hot to hold.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how the atoms of the steel transfer energy along the poker.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Describe how electrons transfer energy along the poker.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "A glass rod of the same size is used in the same way. State which of these two processes also takes place in the glass.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The atoms at the hot end vibrate with greater amplitude. They make the neighbouring atoms in the lattice vibrate more, so the energy is passed from atom to atom along the poker.\n(b) Steel contains free, or delocalised, electrons. Those at the hot end gain kinetic energy and move quickly through the metal. They collide with atoms and electrons in the cooler parts and transfer energy to them.\n(c) Only the transfer of energy by lattice vibrations takes place in the glass.",
+  "mark_scheme": "(a) atoms at the hot end vibrate more (1); they pass energy to neighbouring atoms in the lattice (1).\n(b) free or delocalised electrons gain kinetic energy at the hot end (1); they move through the metal (1); they transfer energy by collisions in cooler parts (1).\n(c) lattice vibrations only (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.1.3",
+  "difficulty": "Standard",
+  "prompt": "Air is a very poor thermal conductor. What is the reason, in terms of its particles?",
+  "options": [
+   "They are far apart, so energy is passed on by few collisions",
+   "They attract strongly, so they do not share their energy",
+   "They move very slowly, so they rarely reach one another",
+   "They are held in place, so they cannot pass on any energy"
+  ],
+  "answer": "A",
+  "explanation": "In a gas, energy passes from faster particles to slower ones when they collide. The particles are widely spaced, so this happens much less readily than in a solid, where neighbours are close together and strongly linked."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Water is a better thermal conductor than air but a much worse one than steel. Which statement about the particles of water explains this?",
+  "options": [
+   "They are close together but have no lattice and no free electrons",
+   "They are close together in a lattice but there are no free electrons",
+   "They are far apart with no lattice, but there are free electrons",
+   "They are far apart with no lattice and have no free electrons"
+  ],
+  "answer": "A",
+  "explanation": "Water molecules are much closer together than those of air, so energy is passed on more readily. They are not firmly linked in a lattice as the atoms of steel are, and there are no free electrons to carry energy."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-2.3.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "In cold weather a robin fluffs up its feathers, which traps a thick layer of still air next to its body.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain, in terms of particles, why this layer of air reduces the energy lost from the robin by conduction.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Most liquids are poor conductors, but mercury, a metal that is liquid at room temperature, is a good one. Suggest why mercury is different.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The molecules of the air are far apart and there are only weak forces between them. Energy is passed on only when molecules collide, and there are few molecules in the gap to do this. Energy is therefore conducted only slowly from the warm body to the cold air outside.\n(b) Mercury is a metal, so it has free electrons that can move through it and carry energy.",
+  "mark_scheme": "(a) molecules of air are far apart (1); energy is passed on by collisions between molecules (1); there are few molecules or collisions to pass energy on, so the transfer is slow (1).\n(b) mercury contains free or delocalised electrons (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.1.4",
+  "difficulty": "Standard",
+  "prompt": "The rate at which a material conducts can be given as a number. A larger number means a better conductor. The value is 400 for copper, 50 for steel, 0.7 for brick and 0.03 for plastic foam.\n\nWhich conclusion do these values support?",
+  "options": [
+   "Brick conducts better than foam but far less well than steel",
+   "Brick conducts no thermal energy, so it is a perfect insulator",
+   "Brick conducts less well than foam, so it is a better insulator",
+   "Brick conducts almost as well as steel, so it is a good conductor"
+  ],
+  "answer": "A",
+  "explanation": "The value for brick is more than twenty times that of foam, but less than a fiftieth of that of steel. Many solids lie in between the good conductors and the good insulators like this."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.1.4",
+  "difficulty": "Standard",
+  "prompt": "A floor is warmed by hot pipes laid underneath it. Covering the floor with stone tiles warms the room better than covering it with thick carpet. What is the best explanation?",
+  "options": [
+   "Stone conducts better than carpet, though less well than metals",
+   "Stone and carpet are insulators, so they conduct equally well",
+   "Stone conducts less well than carpet, so it keeps the energy in",
+   "Stone conducts better than carpet, and as well as most metals"
+  ],
+  "answer": "A",
+  "explanation": "Stone is neither a good conductor nor a good insulator. It lets energy through from the pipes more easily than carpet, which contains trapped air. Calling every non-metal an insulator hides a large difference between materials."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-2.3.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A learner divides all solids into two lists: \"conductors\" and \"insulators\". A data book gives numbers that show how well some solids conduct, where a larger number means a better conductor: aluminium 240, window glass 1.0, mineral wool 0.04.\n\nUse the data to explain why two lists are not enough to describe how solids conduct thermal energy.",
+  "marks": 3,
+  "model_answer": "Window glass conducts 25 times better than mineral wool, so it should not be put in the same list as a good insulator. It also conducts 240 times less well than aluminium, so it is not a good conductor either. Many solids are like glass and lie between the two groups, so there is a range of conduction and not just two types.",
+  "mark_scheme": "glass conducts much better than mineral wool, about 25 times (1); glass conducts much less well than aluminium, about 240 times (1); many solids lie between good conductors and good insulators, so there is a range (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.2.1",
+  "difficulty": "Intro",
+  "prompt": "Each of these is heated from below. In which one is convection an important method of thermal energy transfer?",
+  "options": [
+   "A pile of lead bars",
+   "A thick sheet of lead",
+   "A solid block of lead",
+   "Melted lead in a deep pot"
+  ],
+  "answer": "D",
+  "explanation": "Convection happens in liquids and gases, because their particles can flow. Melted lead is a liquid. In solid lead the energy is transferred by conduction."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.2.1",
+  "difficulty": "Standard",
+  "prompt": "Why can thermal energy be transferred by convection in oil but not in a brick?",
+  "options": [
+   "The particles of the oil can vibrate when they are heated",
+   "The particles of the oil can pass energy to each other",
+   "The particles of the oil are much further apart",
+   "The particles of the oil can move from place to place"
+  ],
+  "answer": "D",
+  "explanation": "In convection, the heated material itself moves and carries energy with it. Particles in a solid stay in fixed positions, so they cannot do this. Particles vibrate and pass energy to their neighbours in solids too, but that is conduction."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-2.3.2.1",
+  "difficulty": "Standard",
+  "prompt": "Water is a poor thermal conductor. However, when a pan of soup, which is mostly water, is heated from below, the soup at the top soon becomes hot.\n\nExplain this, and suggest why a very thick stew must be stirred to heat it evenly.",
+  "marks": 3,
+  "model_answer": "The main method of energy transfer through the soup is convection, not conduction. Hot soup moves up from the bottom and carries energy to the top. A thick stew cannot flow easily, so convection is weak and the stew must be stirred to spread the energy.",
+  "mark_scheme": "energy is transferred through the soup mainly by convection (1); heated liquid moves and carries energy to the top (1); a thick stew does not flow easily, so there is little convection (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.2.2",
+  "difficulty": "Standard",
+  "prompt": "The cooling unit in a cold store for fruit is fixed near the ceiling. Why is this the best position?",
+  "options": [
+   "Cooled air becomes less dense and sinks through the store",
+   "Cooled air becomes denser and sinks through the store",
+   "Cooled air becomes less dense and stays close to the ceiling",
+   "Cooled air becomes denser and stays close to the ceiling"
+  ],
+  "answer": "B",
+  "explanation": "Air contracts when it is cooled, so it becomes denser and sinks. Warmer air rises to take its place and is cooled in turn, so a convection current cools the whole store."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.2.2",
+  "difficulty": "Intro",
+  "prompt": "A purple crystal is placed at the bottom of a beaker of cold water, close to the left-hand side. The water is gently heated directly under the crystal. Which path does the purple colour take at first?",
+  "options": [
+   "Up the left side, across the top, then down the right side",
+   "Up the left side, then straight back down the left side",
+   "Along the bottom only, spreading slowly to the right side",
+   "Along the bottom, up the right side, then across the top"
+  ],
+  "answer": "A",
+  "explanation": "The heated water expands, becomes less dense and rises, taking the colour with it. It moves across the surface, cools, becomes denser and sinks on the far side, making a convection current."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-2.3.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "On a sunny afternoon at the seaside, the land becomes much hotter than the sea.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain why a breeze blows from the sea towards the land.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Describe an experiment, using a candle and a box with a glass front and two chimneys, to show a convection current in air.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) The hot land warms the air just above it. This air expands and becomes less dense, so it rises. Cooler, denser air from above the sea moves in towards the land to replace it, and this moving air is the breeze.\n(b) Light the candle and stand it in the box under one of the chimneys. Hold a smoking taper just above the other chimney. The smoke is drawn down this chimney, moves across the box and rises out of the chimney above the candle, which shows the path of the current.",
+  "mark_scheme": "(a) air above the land is warmed by the land (1); it expands or becomes less dense (1); it rises (1); cooler, denser air from the sea moves in to replace it (1).\n(b) candle lit beneath one chimney (1); smoke held above the other chimney (1); smoke goes down, across and up above the candle (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.3.1",
+  "difficulty": "Intro",
+  "prompt": "A block of ice is at 0 °C, a person's skin is at 33 °C and a glowing lamp filament is at 2500 °C. Which of them emit infrared radiation?",
+  "options": [
+   "The person and the filament only",
+   "The ice and the filament only",
+   "The filament only",
+   "The ice, the person and the filament"
+  ],
+  "answer": "D",
+  "explanation": "All objects emit thermal radiation, which is infrared, whatever their temperature. Hotter objects emit it at a greater rate, but cold objects such as ice emit it too."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.3.1",
+  "difficulty": "Standard",
+  "prompt": "A rescue helicopter uses a thermal camera to find a walker lost on a dark, cold hillside. What does the camera detect?",
+  "options": [
+   "Infrared radiation that is emitted by the walker",
+   "Visible light from the walker that is too dim for the eye",
+   "Warm air that is carried up to the camera by convection",
+   "Infrared radiation from the camera reflected by the walker"
+  ],
+  "answer": "A",
+  "explanation": "The walker's skin and clothes emit infrared radiation. The walker is warmer than the ground, so more is emitted from there and the camera shows a clear difference. The camera does not need any source of its own."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-2.3.3.1",
+  "difficulty": "Standard",
+  "prompt": "A learner says: \"A parked car in a dark garage at 5 °C gives out no radiation, because it is cold and it is not glowing.\"\n\nExplain why the learner is wrong.",
+  "marks": 3,
+  "model_answer": "All objects emit thermal radiation, even when they are cold, so the car is emitting it. This radiation is infrared. The car does not glow because our eyes cannot detect infrared radiation.",
+  "mark_scheme": "all objects emit thermal radiation at any temperature (1); the radiation is infrared (1); infrared is not visible to the eye, so there is no glow (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.3.2",
+  "difficulty": "Intro",
+  "prompt": "Electronic equipment inside a satellite releases thermal energy. The satellite is surrounded by the vacuum of space. How can the satellite transfer this energy to space?",
+  "options": [
+   "By radiation only",
+   "By convection and radiation",
+   "By conduction and radiation",
+   "By convection only"
+  ],
+  "answer": "A",
+  "explanation": "Conduction and convection both need particles, and there are almost none in space. Thermal radiation is an electromagnetic wave, which does not need a medium."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A hot metal ball hangs from a thin thread in a glass jar full of air. All of the air is then pumped out of the jar. How does this affect the cooling of the ball?",
+  "options": [
+   "It stops cooling, as there are no particles to carry energy",
+   "It cools more slowly, as it can still lose energy by radiation",
+   "It cools at the same rate, as only radiation ever cooled it",
+   "It cools more quickly, as air no longer blocks its radiation"
+  ],
+  "answer": "B",
+  "explanation": "With air present, the ball loses energy by conduction and convection as well as by radiation. Removing the air almost stops the first two, but radiation passes through a vacuum, so the ball still cools."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-2.3.3.2",
+  "difficulty": "Standard",
+  "prompt": "A vacuum flask has double glass walls with a vacuum between them. The walls facing the vacuum are coated with a shiny layer of silver.\n\nExplain why the vacuum is not enough to stop all transfer of thermal energy between the walls, and why the silver layer is needed.",
+  "marks": 4,
+  "model_answer": "The vacuum contains no particles, so there is no conduction or convection across the gap. Thermal radiation does not need a medium, so it can still cross the vacuum. The shiny silver is a poor emitter and a good reflector of infrared radiation, so it reduces this transfer.",
+  "mark_scheme": "vacuum prevents conduction and convection (1); because there are no particles (1); radiation can cross a vacuum, as it needs no medium (1); silver reflects infrared or is a poor emitter of it, so transfer by radiation is reduced (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.3.4",
+  "difficulty": "Intro",
+  "prompt": "A solar water heater absorbs energy from the Sun at a rate of 450 W. The temperature of the heater stays constant at 60 °C. At what rate does it transfer energy away?",
+  "options": [
+   "Exactly 450 W",
+   "Less than 450 W, but not zero",
+   "More than 450 W",
+   "Zero"
+  ],
+  "answer": "A",
+  "explanation": "The temperature is constant, so energy must leave at the same rate as it arrives. If less than 450 W left, the temperature would rise. If more left, it would fall."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "An incubator for hens' eggs is kept at a constant average temperature. Its 1200 W heater is switched on for 15 s in every minute and is off for the rest of the time. What is the average rate at which the incubator transfers energy to its surroundings?",
+  "options": [
+   "80 W",
+   "300 W",
+   "900 W",
+   "1200 W"
+  ],
+  "answer": "B",
+  "explanation": "The energy supplied in each minute is $1200 \\times 15 = 18\\,000$ J. The average rate is $\\frac{18\\,000}{60} = 300$ W. For a constant average temperature, energy must leave at the same average rate."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-2.3.3.4",
+  "difficulty": "Standard",
+  "prompt": "The processor in a laptop receives electrical energy at a rate of 15 W. After a few minutes of use, its temperature stays constant at 62 °C.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State the rate at which the processor transfers energy to its surroundings at 62 °C.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why its temperature does not rise, although it is still being supplied with energy.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Calculate the energy transferred away from the processor in 5.0 minutes at this temperature.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) 15 W\n(b) Energy leaves the processor at the same rate as it is supplied. There is no gain in its internal energy overall, so its temperature is constant.\n(c) $E = Pt = 15 \\times 5.0 \\times 60 = 4500$ J",
+  "mark_scheme": "(a) 15 W (1).\n(b) rate of energy transfer away equals the rate received (1); no overall gain in internal energy, so temperature is constant (1).\n(c) 15 × 300 (1); 4500 J (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.3.3",
+  "difficulty": "Intro",
+  "prompt": "Four metal plates are the same size and at the same high temperature. Which surface emits infrared radiation at the lowest rate?",
+  "options": [
+   "Shiny white",
+   "Shiny black",
+   "Dull black",
+   "Dull white"
+  ],
+  "answer": "A",
+  "explanation": "Black surfaces are better emitters than white ones, and dull surfaces are better emitters than shiny ones. The poorest emitter is therefore both white and shiny."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.3.3",
+  "difficulty": "Standard",
+  "prompt": "At the end of a marathon in cold weather, runners are given thin plastic sheets with a shiny silver outer surface. How does this surface help to keep the runners warm?",
+  "options": [
+   "It is a good absorber of infrared radiation",
+   "It is a poor reflector of infrared radiation",
+   "It is a poor emitter of infrared radiation",
+   "It is a good emitter of infrared radiation"
+  ],
+  "answer": "C",
+  "explanation": "The runner's body warms the sheet, and the outer surface of the sheet emits radiation to the surroundings. A shiny silver surface emits infrared only slowly, so less energy is lost."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-2.3.3.3",
+  "difficulty": "Standard",
+  "prompt": "The pipes on the back of a refrigerator, which must transfer energy to the room, are painted dull black. The outside of a firefighter's suit is shiny and silver.\n\nExplain each choice of surface in terms of infrared radiation.",
+  "marks": 4,
+  "model_answer": "The pipes need to lose energy quickly. Dull black is the best emitter of infrared radiation, so energy is transferred to the room at a high rate. The suit needs to stop energy from the fire from reaching the firefighter. A shiny silver surface is a good reflector of infrared radiation and a poor absorber of it, so little energy enters the suit.",
+  "mark_scheme": "dull black is a good emitter of infrared (1); so the pipes transfer energy to the room at a high rate (1); shiny silver is a good reflector or poor absorber of infrared (1); so little energy from the fire is absorbed by the suit (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.3.5",
+  "difficulty": "Standard",
+  "prompt": "In the morning, sunlight supplies energy to a patch of soil at a rate of 90 W. The soil transfers energy away at a rate of 60 W. What happens to the temperature of the soil?",
+  "options": [
+   "It stays constant, because both of the rates are steady",
+   "It falls, because the soil is transferring energy away",
+   "It rises, because the soil is not losing any energy",
+   "It rises, because energy arrives faster than it leaves"
+  ],
+  "answer": "D",
+  "explanation": "The soil gains 30 J more than it loses each second, so its internal energy and its temperature rise. Losing energy does not mean cooling if energy is being received at a greater rate."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A panel on a spacecraft is in sunlight and at a constant temperature, emitting 300 W. The spacecraft moves into the Earth's shadow, where the panel receives only 40 W. What happens to the panel?",
+  "options": [
+   "It cools at a steady rate until its temperature is 0 K",
+   "It stays at the same temperature and still emits 300 W",
+   "It cools at once to a temperature at which it emits 0 W",
+   "It cools, emitting less and less until it emits 40 W"
+  ],
+  "answer": "D",
+  "explanation": "The panel is losing energy faster than it receives it, so its temperature falls. As it cools, it emits at a lower rate, and its temperature becomes constant when the rate of emission has fallen to 40 W."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-2.3.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A stone oven for baking bread is at room temperature when a wood fire is lit inside it. The fire supplies energy to the stone at a constant rate of 3.0 kW. One hour later the stone is transferring energy to its surroundings at 1.2 kW. After several hours this rate has become 3.0 kW.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain what is happening to the temperature of the stone one hour after the fire is lit.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "State and explain what happens to the temperature when the rate of transfer to the surroundings is 3.0 kW.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "The fire is then put out. Describe and explain what happens to the temperature of the stone.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The temperature is rising. The stone receives energy at 3.0 kW but transfers away only 1.2 kW, so it gains energy.\n(b) The temperature is constant, because the stone is now receiving energy and transferring it away at the same rate.\n(c) The temperature falls. The stone is no longer receiving energy from the fire but is still transferring energy to the surroundings. This continues until it reaches the temperature of the surroundings.",
+  "mark_scheme": "(a) temperature is rising (1); energy is received at a greater rate than it is transferred away (1).\n(b) temperature is constant (1); rates of energy received and transferred away are equal (1).\n(c) temperature falls (1); energy is transferred away faster than it is received (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.3.6",
+  "difficulty": "Standard",
+  "prompt": "The amount of greenhouse gases in the Earth's atmosphere increases, while the radiation arriving from the Sun stays the same. Why does the Earth's surface become warmer?",
+  "options": [
+   "Less of the radiation emitted by the surface escapes to space",
+   "The gases let more of the Sun's radiation reach the surface",
+   "More of the radiation arriving from the Sun is reflected",
+   "The surface emits less radiation than before as it warms"
+  ],
+  "answer": "A",
+  "explanation": "Greenhouse gases absorb some of the infrared radiation emitted by the surface and send part of it back. For a time the Earth receives more energy than it loses, so it warms until the two rates balance again."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.3.6",
+  "difficulty": "ExamLevel",
+  "prompt": "White sea ice melts and uncovers dark ocean water. How does this affect the energy balance at the surface and the temperature there?",
+  "options": [
+   "More radiation is absorbed, so the temperature rises",
+   "Less radiation is absorbed, so the temperature rises",
+   "More radiation is reflected, so the temperature falls",
+   "Less radiation is reflected, so the temperature falls"
+  ],
+  "answer": "A",
+  "explanation": "White ice reflects much of the radiation from the Sun, but dark water absorbs most of it. The surface then receives energy at a greater rate than it emits it, so it becomes warmer."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-2.3.3.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A very large volcanic eruption spreads a layer of fine particles high in the Earth's atmosphere. The particles reflect some of the radiation arriving from the Sun.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain what happens to the average temperature of the Earth's surface soon after the eruption.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why the temperature does not keep falling, even if the layer of particles remains in place.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Less radiation from the Sun reaches the surface, so less energy is absorbed each second. The surface is now emitting energy at a greater rate than it receives it, so its average temperature falls.\n(b) As the surface becomes cooler it emits radiation at a lower rate. When this rate has fallen to equal the rate at which energy is received, the temperature becomes constant at a lower value.",
+  "mark_scheme": "(a) less incoming radiation reaches or is absorbed by the surface (1); rate of emission is greater than the rate at which energy is received (1); temperature falls (1).\n(b) a cooler surface emits radiation at a lower rate (1); a new balance is reached when the rates are equal (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.3.7",
+  "difficulty": "Standard",
+  "prompt": "A hollow metal cube has side faces that are dull black, shiny black, white and polished silver. It is filled with hot water, and an infrared detector is held at the same distance from each side face in turn.\n\nWhy is one cube used, and not four separate metal plates?",
+  "options": [
+   "So that no energy is lost from the hot water",
+   "So that the detector receives more radiation",
+   "So that all of the surfaces are at the same temperature",
+   "So that all of the surfaces emit at the same rate"
+  ],
+  "answer": "C",
+  "explanation": "The rate of emission depends on temperature as well as on the type of surface. Using one container of hot water keeps the faces at the same temperature, so any difference in the readings is caused by the surfaces."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.3.7",
+  "difficulty": "ExamLevel",
+  "prompt": "An infrared detector is held 5 cm from two parts of the same metal can of hot water. It reads 48 units in front of a painted part and 6 units in front of a polished part. A learner decides that the polished part must be much cooler.\n\nWhat is a better explanation?",
+  "options": [
+   "The polished part is a poorer conductor, so it emits less",
+   "The polished part is a poorer emitter at the same temperature",
+   "The polished part is a better absorber, so it keeps its energy in",
+   "The polished part is a better emitter at the same temperature"
+  ],
+  "answer": "B",
+  "explanation": "Both parts are in contact with the same hot water, so they are at nearly the same temperature. A polished surface emits infrared radiation at a much lower rate, which gives the low reading."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-2.3.3.7",
+  "difficulty": "Standard",
+  "prompt": "You are given two identical metal food cans, one painted dull black and the other polished until shiny. You also have two lids, hot water, thermometers, a measuring cylinder and a stopwatch.\n\nDescribe an experiment to find which surface is the better emitter of infrared radiation, and state the result you expect.",
+  "marks": 5,
+  "model_answer": "Pour equal volumes of hot water into the two cans, starting at the same temperature. Put on the lids, with a thermometer through each lid, and stand the cans in the same place, away from draughts. Record the temperature of the water in each can every minute for about 15 minutes. The water in the dull black can cools faster, which shows that dull black is the better emitter.",
+  "mark_scheme": "equal volumes of hot water in each can (1); same starting temperature (1); same surroundings, or lids used on both (1); temperatures recorded at regular times (1); dull black can cools faster, so it is the better emitter (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.3.8",
+  "difficulty": "Intro",
+  "prompt": "A heater stands halfway between two metal plates. The side of plate X that faces the heater is dull black, and the side of plate Y that faces it is shiny. A coin is stuck to the back of each plate with wax. The coin on X falls off first.\n\nWhat does this show?",
+  "options": [
+   "The dull black surface is the better absorber of infrared",
+   "The shiny surface is the better emitter of infrared",
+   "The shiny surface is the better absorber of infrared",
+   "The dull black surface is the better reflector of infrared"
+  ],
+  "answer": "A",
+  "explanation": "The plate whose wax melts first has warmed up faster. Both plates receive the same amount of radiation, so the dull black surface must be absorbing more of it."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.3.8",
+  "difficulty": "Standard",
+  "prompt": "A learner places a dull black can of water 10 cm from a lamp and a shiny can of water 20 cm from the same lamp. The water in the black can warms up faster. The learner says that this proves that dull black is the better absorber.\n\nWhy does this test not prove it?",
+  "options": [
+   "The black can was closer, so it emitted more radiation",
+   "The lamp should have been replaced by a cooler one",
+   "The black can was closer, so more radiation reached it",
+   "The lamp should have been much hotter than it was"
+  ],
+  "answer": "C",
+  "explanation": "Two things were different: the surface and the distance from the lamp. The black can might have warmed faster only because it was closer. A fair test keeps the distance the same."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-2.3.3.8",
+  "difficulty": "ExamLevel",
+  "prompt": "The bulb of thermometer J is painted dull black. The bulb of thermometer K is wrapped in shiny foil. Both are placed near a lamp and their readings are recorded every 2 minutes, starting at 0 minutes.\n\nJ: 20 °C, 29 °C, 35 °C, 38 °C, 39 °C\nK: 20 °C, 22 °C, 24 °C, 25 °C, 26 °C",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State which surface is the better absorber of infrared radiation and give evidence from the readings.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "State two things that must be the same for both thermometers for the test to be fair.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why the reading on J rises more and more slowly.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Dull black is the better absorber. In the first 2 minutes the reading on J rises by 9 °C but the reading on K rises by only 2 °C.\n(b) The two bulbs must be at the same distance from the lamp, and the thermometers must be of the same type.\n(c) As J gets hotter it transfers energy to the surroundings at a greater rate. The difference between the rate at which it receives energy and the rate at which it loses energy becomes smaller, so its temperature rises more slowly.",
+  "mark_scheme": "(a) dull black (1); J rises faster, with figures from the readings (1).\n(b) any two of: same distance from the lamp, same type of thermometer or size of bulb, same starting temperature, same time in front of the lamp: first (1); second (1).\n(c) J loses energy at a greater rate as it gets hotter (1); so the rate lost gets closer to the rate received (1)."
+ }
+]

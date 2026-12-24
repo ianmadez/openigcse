@@ -1,0 +1,1681 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.3.9",
+  "difficulty": "Standard",
+  "prompt": "A 5 kg lump of steel at 900 °C is rolled into a thin sheet and is still at 900 °C. Its surface is the same type as before. How does rolling affect the emission of radiation?",
+  "options": [
+   "The rate falls, because the energy is more spread out",
+   "The rate falls, because the metal is now thinner",
+   "The rate is unchanged, because the temperature is the same",
+   "The rate rises, because the surface area is larger"
+  ],
+  "answer": "D",
+  "explanation": "The rate of emission depends on surface area as well as on temperature. The sheet has a much larger area than the lump, so it emits more radiation each second and cools faster."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.3.9",
+  "difficulty": "Standard",
+  "prompt": "A kiln tile at 400 °C is left to cool in a room at 20 °C. How does the rate at which it emits radiation change as it cools?",
+  "options": [
+   "It decreases, and reaches zero at 20 °C",
+   "It stays constant until the tile reaches 20 °C",
+   "It decreases, but does not reach zero",
+   "It increases, as more energy has been lost"
+  ],
+  "answer": "C",
+  "explanation": "The rate of emission decreases as the surface temperature falls. All objects emit radiation, so at 20 °C the tile is still emitting. It then absorbs radiation from the room at the same rate."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-2.3.3.9",
+  "difficulty": "ExamLevel",
+  "prompt": "The metal cylinder of a motorcycle engine has many thin metal fins on its outside. When the motorcycle climbs a long hill, the engine is working harder and the fins become hotter.\n\nDescribe how the fins affect the rate at which the engine emits radiation, and explain why the temperature of the fins eventually stops rising during the climb.",
+  "marks": 4,
+  "model_answer": "The fins give the engine a large surface area, so it emits radiation at a greater rate than a smooth cylinder at the same temperature. During the climb the fins receive energy at a greater rate, so their temperature rises. As they get hotter they emit radiation at a greater rate. The temperature stops rising when energy is transferred away as fast as it is received.",
+  "mark_scheme": "fins increase the surface area (1); larger area gives a greater rate of emission (1); rate of emission increases as the surface temperature rises (1); temperature is constant when energy is transferred away at the rate it is received (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.4.2",
+  "difficulty": "Standard",
+  "prompt": "Hot coolant flows through the thin metal tubes of a car radiator. Air blows across thin metal fins that are joined to the tubes. How does energy pass from the coolant through the walls of the tubes, and how is most of it then carried away from the fins?",
+  "options": [
+   "By radiation, and then only by conduction",
+   "By conduction, and then only by radiation",
+   "By conduction, and then by the moving air",
+   "By convection, and then by the moving air"
+  ],
+  "answer": "C",
+  "explanation": "The tube walls are solid metal, so energy passes through them by conduction. The air is heated by contact with the fins and carries the energy away as it moves. Despite its name, a car radiator loses only a small part of the energy by radiation."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.4.2",
+  "difficulty": "Standard",
+  "prompt": "People sit in a circle around a wood fire on a still night. Their faces feel hot but their backs feel cold. Which process transfers most of the energy from the fire to their faces?",
+  "options": [
+   "Conduction, which passes energy through the ground",
+   "Radiation, which travels outwards in straight lines",
+   "Convection, which carries hot air sideways to them",
+   "Conduction, which passes energy through the air"
+  ],
+  "answer": "B",
+  "explanation": "Infrared radiation travels directly from the flames and embers to the side of the body facing the fire. The hot air rises above the fire, and both air and soil are poor conductors."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-2.3.4.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A coal fire burns in an iron stove that stands in the middle of a room. The stove has a metal chimney pipe.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain how energy from the burning coal passes to the outside surface of the stove and then reaches a person sitting two metres away.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Explain how the stove heats the air throughout the room.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why some of the energy released by the coal does not heat the room.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The burning coal heats the inside surface of the stove by radiation and by hot gases touching it. Energy passes through the iron by conduction. The hot outer surface emits infrared radiation, which travels to the person.\n(b) Air touching the stove is heated. It expands, becomes less dense and rises. Cooler, denser air moves in to take its place, so a convection current forms and spreads warm air through the room.\n(c) Hot gases rise up the chimney by convection and carry energy out of the room.",
+  "mark_scheme": "(a) coal heats the inside of the stove by radiation or by hot gases (1); conduction through the iron (1); outer surface emits infrared radiation to the person (1).\n(b) air near the stove is heated and becomes less dense (1); it rises (1); cooler air replaces it, giving a convection current (1).\n(c) hot gases carry energy away up the chimney (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.4.1",
+  "difficulty": "Intro",
+  "prompt": "A frying pan has a copper base and a plastic handle. Why are these materials chosen?",
+  "options": [
+   "Copper is a good absorber and plastic is a good reflector",
+   "Copper is a good conductor and plastic is a poor conductor",
+   "Copper is a poor conductor and plastic is a good conductor",
+   "Copper is a good emitter and plastic is a poor emitter"
+  ],
+  "answer": "B",
+  "explanation": "The base must pass energy quickly from the hob to the food by conduction. The handle must not conduct energy to the cook's hand."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-2.3.4.1",
+  "difficulty": "Standard",
+  "prompt": "A small electric heater is fixed high on a wall, close to the ceiling. After an hour the air near the ceiling is hot, but the air near the floor is still cold. Why?",
+  "options": [
+   "Air is a good conductor, so energy goes up into the ceiling",
+   "Heated air is less dense, so it stays at the top of the room",
+   "Air cannot carry energy, so only the ceiling is heated",
+   "Heated air is more dense, so it stays at the top of the room"
+  ],
+  "answer": "B",
+  "explanation": "Air heated near the ceiling has no reason to sink, so there is hardly any convection in the lower part of the room. Energy could reach the cold air below only slowly, because air is a poor conductor."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-2.3.4.1",
+  "difficulty": "Standard",
+  "prompt": "An egg is boiled in a steel pan of water on an electric hotplate. The pan rests on the hotplate.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State how energy is transferred from the hotplate through the base of the pan.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Explain how the energy is then spread through all of the water.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "After cooking, the pan is lifted off and held above a table. A hand placed beside the pan, without touching it, feels warm. State the main process that transfers energy to the hand, and explain why it is not convection.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) By conduction\n(b) The water at the bottom is heated, so it expands and becomes less dense. It rises, and cooler, denser water sinks to take its place. This convection current carries energy through all of the water.\n(c) The energy reaches the hand mainly by radiation. It is not mainly convection because the air heated by the pan rises, and the hand is at the side.",
+  "mark_scheme": "(a) conduction (1).\n(b) heated water becomes less dense (1); it rises (1); cooler, denser water sinks to replace it, giving a convection current (1).\n(c) radiation (1); hot air rises, so convection carries energy upwards and not sideways (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.1.1",
+  "difficulty": "Intro",
+  "prompt": "Ripples from a passing boat travel across a pond and pass a floating leaf. There is no wind. Where is the leaf after the ripples have passed?",
+  "options": [
+   "At the bank that the ripples were moving towards",
+   "At the point where the boat made the ripples",
+   "Close to where it was before the ripples came",
+   "Halfway between the boat and the bank"
+  ],
+  "answer": "C",
+  "explanation": "The ripples transfer energy across the pond but do not carry the water along with them. The leaf bobs as the energy passes and ends up in about the same place."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.1.1",
+  "difficulty": "Standard",
+  "prompt": "Which observation shows energy being transferred by a wave, with no matter carried from the source to the place where the energy arrives?",
+  "options": [
+   "A loud note from a singer makes a distant wine glass vibrate",
+   "A strong wind carries sand from a beach into a nearby street",
+   "A fast river pushes a fallen tree several kilometres downstream",
+   "A thrown cricket ball breaks the window of a parked car"
+  ],
+  "answer": "A",
+  "explanation": "The sound wave passes energy through the air, and no air travels from the singer to the glass. In the other cases the energy is carried by moving matter: the water, the air or the ball."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-3.1.1",
+  "difficulty": "Standard",
+  "prompt": "A storm far out in the ocean makes large waves. Two days later the waves reach a beach 1500 km away and move heavy stones. A learner says: \"Water from the storm has travelled 1500 km to the beach.\"\n\nExplain what has and what has not travelled from the storm to the beach, and state the evidence that the waves have transferred something.",
+  "marks": 3,
+  "model_answer": "Energy has been transferred from the storm to the beach by the waves. The water has not travelled with the waves. It only moves up and down or round about as each wave passes. The stones were moved, which shows that energy has arrived at the beach.",
+  "mark_scheme": "energy has travelled from the storm to the beach (1); the water has not travelled with the wave but only oscillates about its position (1); movement of the stones is evidence of energy transferred (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.1.2",
+  "difficulty": "Intro",
+  "prompt": "A long, soft spring lies stretched along a smooth floor. How should one end be moved to send a longitudinal wave along the spring?",
+  "options": [
+   "From side to side across the length of the spring",
+   "Up and down at right angles to the floor",
+   "Forwards and backwards along the length of the spring",
+   "Round and round in a circle"
+  ],
+  "answer": "C",
+  "explanation": "In a longitudinal wave the coils vibrate parallel to the direction in which the wave travels. Moving the end from side to side or up and down makes a transverse wave."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.1.2",
+  "difficulty": "Standard",
+  "prompt": "A motor makes a dipper vibrate on the surface of water in a shallow tank. The ripples spread out as circles that get larger and larger. What kind of dipper is being used?",
+  "options": [
+   "A long straight bar that lies along the water",
+   "A row of many small balls set close together",
+   "A flat plate that covers one side of the tank",
+   "A small ball that touches the water at one point"
+  ],
+  "answer": "D",
+  "explanation": "Ripples travel outwards at the same speed in all directions from a single point, so they form circles. A straight bar, a flat edge or a close row of balls makes wavefronts that are straight or nearly straight."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-3.1.2",
+  "difficulty": "Standard",
+  "prompt": "One end of a long rope is tied to a gate. A learner holds the other end. A red ribbon is tied to the middle of the rope.\n\nDescribe how the learner can use the rope to show a continuous wave, and describe how the ribbon and the wave each move. Use your answer to explain what is meant by wave motion.",
+  "marks": 4,
+  "model_answer": "The learner moves the end of the rope up and down repeatedly at a steady rate. The wave travels along the rope towards the gate. The ribbon only vibrates up and down about the same position. Wave motion is the passing of vibrations from one point to the next, which transfers energy without moving the rope along.",
+  "mark_scheme": "end of the rope is moved up and down or side to side repeatedly (1); wave travels along the rope (1); ribbon vibrates about a fixed position, at right angles to the rope (1); wave motion is vibrations passed from point to point, transferring energy but not matter (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.1.3",
+  "difficulty": "Intro",
+  "prompt": "The vertical distance from the bottom of a trough to the top of a crest of a water wave is 14 cm. What is the amplitude of the wave?",
+  "options": [
+   "3.5 cm",
+   "7.0 cm",
+   "14 cm",
+   "28 cm"
+  ],
+  "answer": "B",
+  "explanation": "The amplitude is measured from the undisturbed level to a crest or to a trough. This is half of the distance from trough to crest, so it is 7.0 cm."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.1.3",
+  "difficulty": "Standard",
+  "prompt": "Five crests of a wave reach along a harbour wall. The distance from the first crest to the fifth crest is 12 m. What is the wavelength?",
+  "options": [
+   "2.0 m",
+   "2.4 m",
+   "3.0 m",
+   "6.0 m"
+  ],
+  "answer": "C",
+  "explanation": "There are four wavelengths between the first crest and the fifth, so the wavelength is $\\frac{12}{4} = 3.0$ m. Dividing by the number of crests, 5, gives 2.4 m, which is the common mistake."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-3.1.3",
+  "difficulty": "Standard",
+  "prompt": "A fishing float bobs up and down as a steady series of waves passes. The top of the float is 0.90 m above a mark on a post when it is highest and 0.50 m above the mark when it is lowest. It makes 12 complete oscillations in 30 s. The horizontal distance between one trough and the next is 5.0 m.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Determine the amplitude of the waves.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the frequency of the waves.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "State the wavelength of the waves.",
+    "marks": 1
+   },
+   {
+    "label": "d",
+    "prompt": "Seen from above, the crests form long parallel lines. State the term used for each of these lines, and describe how the wave travels relative to it.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Amplitude $= \\frac{0.90 - 0.50}{2} = 0.20$ m\n(b) Frequency $= \\frac{12}{30} = 0.40$ Hz\n(c) 5.0 m\n(d) Each line is a wavefront. The wave travels at right angles to it.",
+  "mark_scheme": "(a) 0.20 m (1).\n(b) number of oscillations ÷ time (1); 0.40 Hz (1).\n(c) 5.0 m (1).\n(d) wavefront (1); wave travels at right angles to the wavefront (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.1.4",
+  "difficulty": "Standard",
+  "prompt": "A bat sends out sound of wavelength 0.0085 m. The speed of sound in air is 340 m/s. What is the frequency of the sound?",
+  "options": [
+   "2.9 Hz",
+   "40 Hz",
+   "4000 Hz",
+   "40 000 Hz"
+  ],
+  "answer": "D",
+  "explanation": "$f = \\frac{v}{\\lambda} = \\frac{340}{0.0085} = 40\\,000$ Hz. Multiplying the two numbers gives 2.9, which is a sign that the equation was not rearranged. This sound is ultrasound, too high for people to hear."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.1.4",
+  "difficulty": "Standard",
+  "prompt": "A motor makes ripples of frequency 5.0 Hz and wavelength 4.0 cm. The frequency of the motor is raised to 8.0 Hz, and the speed of the ripples does not change. What is the new wavelength?",
+  "options": [
+   "0.40 cm",
+   "2.5 cm",
+   "4.0 cm",
+   "6.4 cm"
+  ],
+  "answer": "B",
+  "explanation": "The speed is $v = f\\lambda = 5.0 \\times 4.0 = 20$ cm/s. The new wavelength is $\\frac{20}{8.0} = 2.5$ cm. At constant speed a higher frequency always means a shorter wavelength."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-3.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "In deep ocean a tsunami travels at 200 m/s and has a wavelength of 150 km. As it nears the coast its speed falls to 15 m/s. Its frequency does not change.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the frequency of the tsunami.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate its wavelength near the coast.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The wavelength is $150\\,000$ m. $f = \\frac{v}{\\lambda} = \\frac{200}{150\\,000} = 1.3 \\times 10^{-3}$ Hz\n(b) $\\lambda = \\frac{v}{f} = \\frac{15}{1.33 \\times 10^{-3}} = 11\\,000$ m to 2 significant figures, which is 11 km.",
+  "mark_scheme": "(a) converts 150 km to 150 000 m (1); uses f = v ÷ λ (1); 1.3 × 10⁻³ Hz (1).\n(b) uses λ = v ÷ f with the same frequency (1); 11 000 m, accept 11 000 to 12 000 m (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.1.5",
+  "difficulty": "Intro",
+  "prompt": "Which list contains only waves that can be modelled as transverse?",
+  "options": [
+   "Sound waves, water waves, seismic P-waves",
+   "Radio waves, water waves, seismic P-waves",
+   "Light, water waves, seismic S-waves",
+   "Light, sound waves, seismic S-waves"
+  ],
+  "answer": "C",
+  "explanation": "All electromagnetic radiation, water waves and seismic S-waves are modelled as transverse. Sound waves and seismic P-waves are longitudinal."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.1.5",
+  "difficulty": "Standard",
+  "prompt": "A seismic S-wave travels horizontally due north through rock. In which direction could the rock be vibrating?",
+  "options": [
+   "East and west",
+   "Northwards only",
+   "Southwards only",
+   "North and south"
+  ],
+  "answer": "A",
+  "explanation": "An S-wave is transverse, so the rock vibrates at right angles to the direction of travel. For a wave travelling north, this can be east and west or up and down."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-3.1.5",
+  "difficulty": "Standard",
+  "prompt": "State what is meant by a transverse wave. An earthquake deep underground sends an S-wave vertically upwards to a town. Deduce the direction in which the ground in the town vibrates as this wave arrives, and name one other type of wave that is transverse.",
+  "marks": 4,
+  "model_answer": "In a transverse wave the vibrations are at right angles to the direction in which the wave travels. The S-wave is transverse and is travelling vertically, so the ground vibrates horizontally, from side to side. Light is another transverse wave.",
+  "mark_scheme": "vibration at right angles (1); to the direction of propagation (1); ground vibrates horizontally (1); any electromagnetic wave or water waves (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.1.6",
+  "difficulty": "Standard",
+  "prompt": "A loudspeaker faces due east and gives out a deep, steady note. A light paper strip hangs in front of it. In which direction does the air next to the strip vibrate?",
+  "options": [
+   "Up and down",
+   "Eastwards only",
+   "East and west",
+   "North and south"
+  ],
+  "answer": "C",
+  "explanation": "Sound is a longitudinal wave, so the air vibrates parallel to the direction in which the sound travels. The air moves to and fro about its position and does not flow away from the loudspeaker."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A P-wave and an S-wave from the same earthquake both travel due west along the same path through rock. How does the rock vibrate as each wave passes?",
+  "options": [
+   "P-wave: up and down; S-wave: north and south",
+   "P-wave: east and west; S-wave: at right angles to this",
+   "P-wave: east and west; S-wave: also east and west",
+   "P-wave: up and down; S-wave: east and west"
+  ],
+  "answer": "B",
+  "explanation": "The P-wave is longitudinal, so the vibration is parallel to the direction of travel. The S-wave is transverse, so the vibration is at right angles to it."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-3.1.6",
+  "difficulty": "Standard",
+  "prompt": "A large drum is struck once at one end of a hall. A learner says that the drum pushes a layer of air all the way across the hall to the listener.\n\nDescribe how the air in the middle of the hall really moves as the sound passes, and name the type of seismic wave that makes rock move in a similar way.",
+  "marks": 3,
+  "model_answer": "The air in the middle of the hall vibrates to and fro about its normal position, and it does not travel to the listener. The vibration is parallel to the direction in which the sound travels, because sound is a longitudinal wave. A seismic P-wave makes rock vibrate in the same way.",
+  "mark_scheme": "air vibrates to and fro about a fixed position, and does not travel across the hall (1); vibration is parallel to the direction in which the sound travels (1); P-wave or primary wave (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.1.9",
+  "difficulty": "Standard",
+  "prompt": "Water waves pass through a gap in a barrier. In which case do they spread out the most after the gap?",
+  "options": [
+   "Wavelength 3 cm and gap 12 cm",
+   "Wavelength 3 cm and gap 3 cm",
+   "Wavelength 1 cm and gap 6 cm",
+   "Wavelength 1 cm and gap 3 cm"
+  ],
+  "answer": "B",
+  "explanation": "The spreading is greatest when the width of the gap is about the same as the wavelength. In the other cases the gap is several times wider than the wavelength, so the middle part of each wavefront stays straight."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.1.9",
+  "difficulty": "ExamLevel",
+  "prompt": "A band is practising in a room with an open door. A listener is standing in the corridor, well to one side of the doorway. Low notes sound louder than high notes compared with how they sound inside the room. Why?",
+  "options": [
+   "Low notes have a higher frequency, so they spread out more",
+   "Low notes have a shorter wavelength, so they diffract more",
+   "Low notes travel faster, so more of them reach the listener",
+   "Low notes have a longer wavelength, so they diffract more"
+  ],
+  "answer": "D",
+  "explanation": "At the same speed, a lower frequency means a longer wavelength. The wavelength of a low note is similar to the width of the doorway, so it spreads widely into the corridor. High notes travel on in a narrower beam."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-3.1.9",
+  "difficulty": "ExamLevel",
+  "prompt": "The entrance to a harbour is a gap 60 m wide between two walls. On one day the waves arriving at the gap have a wavelength of 6 m. On another day a swell with a wavelength of 55 m arrives. The depth of the water is the same inside and outside the harbour.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the shape of the wavefronts inside the harbour on each day.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Explain on which day a boat moored close to the wall, well to one side of the entrance, is disturbed more.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "State the wavelength of the swell after it has passed through the gap.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) With a wavelength of 6 m, the wavefronts stay straight and curve only a little at their ends. With a wavelength of 55 m, the wavefronts are almost semicircular and spread out over the whole harbour.\n(b) The boat is disturbed more on the day of the swell. The wavelength is about the same as the width of the gap, so the waves diffract strongly and reach the sides of the harbour.\n(c) 55 m",
+  "mark_scheme": "(a) 6 m waves: mostly straight (1); curved slightly at the ends only (1); 55 m waves: nearly semicircular (1).\n(b) the day of the swell (1); wavelength is similar to the gap width, so diffraction is large (1).\n(c) 55 m (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.1.7",
+  "difficulty": "Intro",
+  "prompt": "Water waves travel from deep water into shallow water, where they move more slowly. Their frequency stays the same. What happens to their wavelength?",
+  "options": [
+   "It becomes shorter",
+   "It becomes longer",
+   "It becomes zero",
+   "It stays the same"
+  ],
+  "answer": "A",
+  "explanation": "Since $v = f\\lambda$ and the frequency is fixed by the source, a lower speed means a shorter wavelength. If the waves arrive at an angle to the boundary, this change of speed also makes them change direction."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.1.7",
+  "difficulty": "Standard",
+  "prompt": "Straight water waves hit a flat harbour wall at an angle and are reflected. The depth of the water is the same everywhere. Which property of the waves is changed by the reflection?",
+  "options": [
+   "Their wavelength",
+   "Their direction of travel",
+   "Their speed",
+   "Their frequency"
+  ],
+  "answer": "B",
+  "explanation": "On reflection the waves stay in water of the same depth, so the speed is unchanged. The frequency is set by the source, so the wavelength cannot change either. The waves simply leave the wall at the same angle as they arrived."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-3.1.7",
+  "difficulty": "Standard",
+  "prompt": "Straight water waves travel from deep water towards a shallow region, where they move more slowly.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "The wavefronts are parallel to the boundary of the shallow region. Describe what happens to the speed, the wavelength and the direction of the waves as they cross the boundary.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "The wavefronts are now at an angle to the boundary. State one further change that is seen, and the name of this effect.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "In another place, the waves pass through a narrow gap in a wall. Describe the shape of the waves beyond the gap.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The speed decreases and the wavelength becomes shorter. The direction does not change, because the waves are travelling along the normal.\n(b) The waves change direction as they cross the boundary. This is refraction.\n(c) They spread out as curved, nearly semicircular waves.",
+  "mark_scheme": "(a) speed decreases (1); wavelength decreases (1); direction is unchanged (1).\n(b) direction of travel changes (1); refraction (1).\n(c) curved or semicircular wavefronts that spread out (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.1.10",
+  "difficulty": "Standard",
+  "prompt": "Waves pass the end of a long sea wall and bend slightly into the calm water behind it. Later the wavelength of the waves becomes much longer. What happens behind the wall?",
+  "options": [
+   "The waves no longer bend past the end of the wall",
+   "The waves bend less far into the calm water",
+   "The waves bend further into the calm water",
+   "The waves bend by the same amount as before"
+  ],
+  "answer": "C",
+  "explanation": "Diffraction at an edge increases with wavelength, so longer waves spread further into the region behind the wall."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.1.10",
+  "difficulty": "ExamLevel",
+  "prompt": "A farmhouse lies in the shadow of a hill. It receives a radio signal of wavelength 1500 m well, but it cannot receive a signal of wavelength 0.5 m from the same mast. Why?",
+  "options": [
+   "The longer waves pass more easily through the rock",
+   "The shorter waves diffract more and go over the house",
+   "The shorter waves travel more slowly and arrive too late",
+   "The longer waves diffract more at the top of the hill"
+  ],
+  "answer": "D",
+  "explanation": "Diffraction at an edge is greater for a longer wavelength. The long waves bend down behind the hill to the farmhouse, while the short waves carry on almost straight and pass above it. All radio waves travel at the same speed in air."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-3.1.10",
+  "difficulty": "ExamLevel",
+  "prompt": "In a ripple tank, straight ripples of wavelength 0.5 cm pass the edge of a barrier. The experiment is repeated with ripples of wavelength 3 cm.\n\nCompare what is seen behind the barrier in the two experiments. Use your answer to suggest why light passing the edge of a door seems to give a sharp shadow.",
+  "marks": 4,
+  "model_answer": "In both experiments the ripples curve round the edge into the space behind the barrier. The 0.5 cm ripples curve only a little, so most of the space behind the barrier is calm. The 3 cm ripples curve much further into this space. The wavelength of light is extremely small, so light diffracts so little at the edge of the door that the effect is not noticed.",
+  "mark_scheme": "ripples curve round the edge behind the barrier (1); 0.5 cm ripples spread only slightly (1); 3 cm ripples spread further (1); light has a very small wavelength, so its diffraction is too small to notice (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.1.8",
+  "difficulty": "Intro",
+  "prompt": "A learner wants to use a ripple tank to show refraction. What should be placed in the tank?",
+  "options": [
+   "Two barriers with a small gap between them",
+   "A tall metal barrier standing in the water",
+   "A sponge fixed along one side of the tank",
+   "A sheet of glass lying under the water"
+  ],
+  "answer": "D",
+  "explanation": "Refraction is caused by a change of speed. The water above the glass sheet is shallower, so the ripples slow down there. Barriers show reflection or diffraction, and a sponge reduces unwanted reflections."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.1.8",
+  "difficulty": "Standard",
+  "prompt": "Ripples pass through a gap between two barriers in a ripple tank and spread out only slightly. The motor speed is not changed. What should be done to make the ripples spread out more?",
+  "options": [
+   "Move both barriers nearer to the dipper",
+   "Move the barriers closer together",
+   "Move both barriers away from the dipper",
+   "Move the barriers further apart"
+  ],
+  "answer": "B",
+  "explanation": "The gap must be made narrower, so that its width is closer to the wavelength. The distance between the dipper and the barriers does not alter the wavelength or the width of the gap."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-3.1.8",
+  "difficulty": "Standard",
+  "prompt": "Describe how a ripple tank is used to show the reflection of straight waves at a plane surface, and how measurements can be taken to compare the angle of incidence with the angle of reflection.",
+  "marks": 5,
+  "model_answer": "Fill the tank with shallow water and let a straight bar, vibrated by a motor, touch the surface to make straight ripples. Put a straight barrier in the water at an angle to the ripples. Shine a lamp from above so that the pattern is seen on a white screen under the tank. Mark on the screen the barrier and the directions of the ripples before and after they are reflected. Draw a normal to the barrier and use a protractor to measure the angle between the normal and each direction. The two angles are equal.",
+  "mark_scheme": "straight vibrating bar used to make straight waves (1); straight barrier placed at an angle to the waves (1); lamp and screen used to view the pattern (1); directions of the incident and reflected waves marked (1); angles to the normal measured and compared, or found to be equal (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.1.1",
+  "difficulty": "Intro",
+  "prompt": "A ray of light strikes a plane mirror. The angle between the ray and the surface of the mirror is 35°. What is the angle of incidence?",
+  "options": [
+   "35°",
+   "55°",
+   "70°",
+   "145°"
+  ],
+  "answer": "B",
+  "explanation": "The angle of incidence is measured from the normal, which is at 90° to the mirror. It is $90° - 35° = 55°$. Measuring from the surface of the mirror is the usual mistake."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.1.1",
+  "difficulty": "Intro",
+  "prompt": "What is the normal, as used in drawings of light being reflected?",
+  "options": [
+   "A line halfway between the incident ray and the surface",
+   "A line along the surface where the ray strikes it",
+   "A line at 90° to the surface where the ray strikes it",
+   "A line that continues the incident ray behind the surface"
+  ],
+  "answer": "C",
+  "explanation": "The normal is drawn perpendicular to the surface at the point where the ray strikes. Both the angle of incidence and the angle of reflection are measured from it."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-3.2.1.1",
+  "difficulty": "Standard",
+  "prompt": "A learner's notes on reflection contain three mistakes:\n\n\"The normal is a line drawn along the mirror. The angle of incidence is the angle between the incident ray and the mirror. The angle of reflection is the angle between the incident ray and the reflected ray.\"\n\nRewrite the notes so that all three definitions are correct.",
+  "marks": 3,
+  "model_answer": "The normal is a line drawn at right angles to the mirror at the point where the ray strikes it. The angle of incidence is the angle between the incident ray and the normal. The angle of reflection is the angle between the reflected ray and the normal.",
+  "mark_scheme": "normal is perpendicular to the surface at the point where the ray strikes (1); angle of incidence is between the incident ray and the normal (1); angle of reflection is between the reflected ray and the normal (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.1.2",
+  "difficulty": "Standard",
+  "prompt": "A dancer stands 1.2 m in front of a large plane mirror and then moves 0.5 m straight towards it. What is now the distance between the dancer and the image?",
+  "options": [
+   "0.7 m",
+   "1.4 m",
+   "1.9 m",
+   "2.4 m"
+  ],
+  "answer": "B",
+  "explanation": "The dancer is now $1.2 - 0.5 = 0.7$ m from the mirror. The image is the same distance behind it, so the two are $2 \\times 0.7 = 1.4$ m apart. The image moves too, so the answer is not 1.9 m."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.1.2",
+  "difficulty": "Intro",
+  "prompt": "A candle 8 cm tall stands 30 cm in front of a plane mirror. Which description of its image is correct?",
+  "options": [
+   "8 cm tall and 30 cm behind the mirror",
+   "4 cm tall and 30 cm behind the mirror",
+   "4 cm tall and 60 cm behind the mirror",
+   "8 cm tall and on the surface of the mirror"
+  ],
+  "answer": "A",
+  "explanation": "The image in a plane mirror is the same size as the object and as far behind the mirror as the object is in front of it. It is not on the surface of the glass."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-3.2.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A customer in a shop looks at a hat in a plane mirror. Describe how light from the hat forms the image that the customer sees. Explain why the image is described as virtual, and state where it is.",
+  "marks": 4,
+  "model_answer": "Light from each point on the hat travels to the mirror and is reflected into the customer's eyes. The reflected rays are spreading apart. The brain assumes that light travels in straight lines, so the rays appear to come from a point behind the mirror. The image is virtual because no light really comes from behind the mirror. It is as far behind the mirror as the hat is in front.",
+  "mark_scheme": "light from the hat is reflected by the mirror into the eyes (1); reflected rays diverge and appear to come from behind the mirror (1); virtual because no rays actually meet at or pass through the image (1); image is the same distance behind the mirror as the hat is in front (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.1.3",
+  "difficulty": "Standard",
+  "prompt": "A ray of light is reflected by a plane mirror. The angle between the incident ray and the reflected ray is 64°. What is the angle of incidence?",
+  "options": [
+   "26°",
+   "32°",
+   "58°",
+   "64°"
+  ],
+  "answer": "B",
+  "explanation": "The angles of incidence and reflection are equal and together make 64°, so each is 32°. The 58° angle lies between each ray and the mirror."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.1.3",
+  "difficulty": "Standard",
+  "prompt": "A ray of light from a laser strikes a plane mirror and travels straight back to the laser along the same path. What is the angle of incidence?",
+  "options": [
+   "0°",
+   "45°",
+   "90°",
+   "180°"
+  ],
+  "answer": "A",
+  "explanation": "The reflected ray lies on top of the incident ray, so the two equal angles must both be zero. The ray meets the mirror along the normal. It makes 90° with the surface, but angles of incidence are measured from the normal."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-3.2.1.3",
+  "difficulty": "Standard",
+  "prompt": "A security beam in a museum is reflected by a small plane mirror. The angle between the incident beam and the surface of the mirror is 28°.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State the law that connects the angle of incidence and the angle of reflection.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the angle of reflection.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Calculate the angle between the incident beam and the reflected beam.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The angle of incidence is equal to the angle of reflection.\n(b) The angle of incidence is $90° - 28° = 62°$, so the angle of reflection is also 62°.\n(c) $62° + 62° = 124°$",
+  "mark_scheme": "(a) angle of incidence equals angle of reflection (1).\n(b) angle of incidence = 90° − 28° (1); 62° (1).\n(c) 124° (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A fixed ray of light strikes a plane mirror at an angle of incidence of 20°. The mirror is then turned so that the angle of incidence becomes 35°. Through what angle does the reflected ray turn?",
+  "options": [
+   "7.5°",
+   "15°",
+   "30°",
+   "70°"
+  ],
+  "answer": "C",
+  "explanation": "The angle between the incident and reflected rays changes from $2 \\times 20° = 40°$ to $2 \\times 35° = 70°$. The incident ray is fixed, so the reflected ray turns through 30°, which is twice the angle turned by the mirror."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Two plane mirrors touch along one edge, and the angle between their reflecting surfaces is 70°. A ray strikes the first mirror at an angle of incidence of 40° and is reflected onto the second mirror. What is the angle of incidence at the second mirror?",
+  "options": [
+   "30°",
+   "40°",
+   "50°",
+   "60°"
+  ],
+  "answer": "A",
+  "explanation": "The reflected ray makes $90° - 40° = 50°$ with the first mirror. The triangle formed by the ray and the two mirrors has a third angle of $180° - 70° - 50° = 60°$. This is measured from the second mirror, so the angle of incidence is $90° - 60° = 30°$."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-3.2.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A lamp is 2.0 m from a long plane mirror on a wall. A person's eye is 4.0 m from the same wall. Measured along the wall, the lamp and the eye are 4.5 m apart. A ray from the lamp is reflected by the mirror into the eye.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how to use a scale drawing to find the point where the ray strikes the mirror.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Show that this point is 1.5 m along the wall from the point directly opposite the lamp.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Calculate the angle of incidence of the ray at the mirror.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Choose a scale and draw the mirror, the lamp and the eye in their correct positions. Mark the image of the lamp 2.0 m behind the mirror, directly opposite the lamp. Draw a straight line from the image to the eye. The ray strikes the mirror where this line crosses it.\n(b) Going from the image to the eye, the line covers 6.0 m at right angles to the wall and 4.5 m along the wall. It reaches the mirror after 2.0 m of the 6.0 m, so the distance along the wall is $\\frac{2.0}{6.0} \\times 4.5 = 1.5$ m.\n(c) $\\tan i = \\frac{1.5}{2.0} = 0.75$, so $i = 37°$.",
+  "mark_scheme": "(a) lamp, eye and mirror drawn to scale (1); image marked 2.0 m behind the mirror, opposite the lamp (1); straight line from image to eye, crossing the mirror at the required point (1).\n(b) uses similar triangles, or equal angles, with a total of 6.0 m (1); 2.0 ÷ 6.0 × 4.5 = 1.5 m (1).\n(c) tan i = 1.5 ÷ 2.0 (1); 37° (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.2.1",
+  "difficulty": "Standard",
+  "prompt": "A ray of light passes from air into a flat sheet of acrylic. The ray in air makes an angle of 30° with the surface. The ray in the acrylic makes an angle of 55° with the surface. What are the angle of incidence and the angle of refraction?",
+  "options": [
+   "Incidence 30°, refraction 35°",
+   "Incidence 30°, refraction 55°",
+   "Incidence 60°, refraction 55°",
+   "Incidence 60°, refraction 35°"
+  ],
+  "answer": "D",
+  "explanation": "Both angles are measured from the normal, not from the surface: $90° - 30° = 60°$ and $90° - 55° = 35°$. The ray bends towards the normal as it enters the acrylic."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.2.1",
+  "difficulty": "Intro",
+  "prompt": "A ray of light passes from air into water. Which angle is the angle of refraction?",
+  "options": [
+   "The angle between the refracted ray and the normal",
+   "The angle between the incident ray and the normal",
+   "The angle between the refracted ray and the incident ray",
+   "The angle between the refracted ray and the surface"
+  ],
+  "answer": "A",
+  "explanation": "All angles in refraction are measured from the normal. The angle of refraction is on the side of the boundary that the ray enters."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-3.2.2.1",
+  "difficulty": "Standard",
+  "prompt": "A ray of light in air meets the surface of a glass block. The angle of incidence is 40°. In the glass, the ray has turned through 14° from its original direction, towards the normal.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Define the term angle of incidence.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the angle of refraction.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "A second ray enters the block along the normal. State its angle of incidence and its angle of refraction.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) It is the angle between the incident ray and the normal at the point where the ray meets the surface.\n(b) $40° - 14° = 26°$\n(c) Both angles are 0°, because the ray travels along the normal and does not change direction.",
+  "mark_scheme": "(a) angle between the incident ray and the normal (1).\n(b) 26° (1).\n(c) angle of incidence 0° (1); angle of refraction 0° (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.2.6",
+  "difficulty": "Standard",
+  "prompt": "The refractive index of ice is 1.31. The speed of light in air is $3.0 \\times 10^{8}$ m/s. What is the speed of light in ice?",
+  "options": [
+   "$1.3 \\times 10^{8}$ m/s",
+   "$2.3 \\times 10^{8}$ m/s",
+   "$3.0 \\times 10^{8}$ m/s",
+   "$3.9 \\times 10^{8}$ m/s"
+  ],
+  "answer": "B",
+  "explanation": "Refractive index is the speed in air divided by the speed in ice, so the speed in ice is $\\frac{3.0 \\times 10^{8}}{1.31} = 2.3 \\times 10^{8}$ m/s. Multiplying gives a speed greater than that of light in air, which cannot be right."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.2.6",
+  "difficulty": "Standard",
+  "prompt": "Ripples travel at 30 cm/s in the deep part of a tank and at 20 cm/s in the shallow part. What is the refractive index for ripples passing from the deep part to the shallow part?",
+  "options": [
+   "0.67",
+   "1.5",
+   "10",
+   "50"
+  ],
+  "answer": "B",
+  "explanation": "The refractive index is the ratio of the speeds in the two regions: $n = \\frac{30}{20} = 1.5$. It is a ratio, so it has no unit. Waves that slow down have a refractive index greater than 1."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-3.2.2.6",
+  "difficulty": "ExamLevel",
+  "prompt": "The window of a large aquarium is made of acrylic 0.60 m thick. The refractive index of the acrylic is 1.5. The speed of light in air is $3.0 \\times 10^{8}$ m/s.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Define refractive index.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the speed of light in the acrylic.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Calculate the time taken for light to pass straight through the window.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Refractive index is the ratio of the speeds of a wave in two different regions.\n(b) $v = \\frac{3.0 \\times 10^{8}}{1.5} = 2.0 \\times 10^{8}$ m/s\n(c) $t = \\frac{0.60}{2.0 \\times 10^{8}} = 3.0 \\times 10^{-9}$ s",
+  "mark_scheme": "(a) ratio of the speeds of a wave in two different regions (1).\n(b) speed in air ÷ refractive index (1); 2.0 × 10⁸ m/s (1).\n(c) distance ÷ speed in acrylic (1); 3.0 × 10⁻⁹ s (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.2.2",
+  "difficulty": "Standard",
+  "prompt": "A ray of light enters one long side of a rectangular glass block at an angle and leaves through the opposite side. How does the ray that leaves compare with the ray that entered?",
+  "options": [
+   "It is parallel to it but shifted to one side",
+   "It is at a larger angle to the normal in the air",
+   "It is parallel to it and exactly in line with it",
+   "It is at a smaller angle to the normal in the air"
+  ],
+  "answer": "A",
+  "explanation": "The ray bends towards the normal on entering and away from it by the same amount on leaving, because the two sides are parallel. It therefore leaves in its original direction, but shifted sideways."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "To study light passing from glass into air, a learner shines a ray at the curved side of a semicircular glass block. The ray is aimed at the centre of the flat side. Why is it aimed in this way?",
+  "options": [
+   "The ray enters along a normal, so it bends only at the flat side",
+   "The ray enters at the critical angle, so no light is reflected",
+   "The ray leaves through the curved side, so it bends only once",
+   "The ray keeps the same speed, so it does not bend anywhere"
+  ],
+  "answer": "A",
+  "explanation": "Any line from the curved side to the centre is a radius, so it meets the curved side at 90° to the surface. The ray slows down there but does not change direction, so the only bending is at the flat side."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-3.2.2.2",
+  "difficulty": "Standard",
+  "prompt": "Describe an experiment to show the refraction of light by a rectangular glass block and to measure the angle of incidence and the angle of refraction. Include how you would find the path of the ray inside the block.",
+  "marks": 5,
+  "model_answer": "Place the block on a sheet of paper and draw round it. Shine a narrow ray from a ray box at an angle to one of the long sides. Mark the ray that enters and the ray that leaves with small crosses. Remove the block and join the points where the ray entered and left, which gives its path inside the glass. Draw a normal where the ray entered, and use a protractor to measure the angles between the normal and the ray in air and the ray in glass.",
+  "mark_scheme": "block placed on paper and its outline drawn (1); ray from a ray box, or pins, directed at an angle to the side (1); incident and emergent rays marked (1); entry and exit points joined to show the path in the block (1); normal drawn and both angles measured from it (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.2.7",
+  "difficulty": "Standard",
+  "prompt": "Light in air strikes the surface of a glass block at an angle of incidence of 50°. The refractive index of the glass is 1.5. What is the angle of refraction?",
+  "options": [
+   "31°",
+   "33°",
+   "40°",
+   "75°"
+  ],
+  "answer": "A",
+  "explanation": "$\\sin r = \\frac{\\sin 50°}{1.5} = \\frac{0.766}{1.5} = 0.511$, so $r = 31°$. Dividing the angle itself by 1.5 gives 33°, which is wrong because the equation uses the sines of the angles."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.2.7",
+  "difficulty": "Standard",
+  "prompt": "Light passes from air into a plastic block. A learner measures several pairs of angles and plots $\\sin i$ on the vertical axis against $\\sin r$ on the horizontal axis. The graph is a straight line through the origin. What does its gradient give?",
+  "options": [
+   "The critical angle of the plastic",
+   "The speed of light in the plastic",
+   "The angle of refraction in the plastic",
+   "The refractive index of the plastic"
+  ],
+  "answer": "D",
+  "explanation": "Since $n = \\frac{\\sin i}{\\sin r}$, it follows that $\\sin i = n \\sin r$. The gradient of the line is therefore the refractive index."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-3.2.2.7",
+  "difficulty": "ExamLevel",
+  "prompt": "A ray of light passes from air into a clear liquid. When the angle of incidence is 40°, the angle of refraction is 29°.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the refractive index of the liquid.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the angle of refraction when the angle of incidence is 65°.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "A learner predicts that doubling the angle of incidence from 40° to 80° will double the angle of refraction to 58°. Show by calculation that the learner is wrong.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) $n = \\frac{\\sin 40°}{\\sin 29°} = \\frac{0.643}{0.485} = 1.33$\n(b) $\\sin r = \\frac{\\sin 65°}{1.33} = 0.681$, so $r = 43°$.\n(c) $\\sin r = \\frac{\\sin 80°}{1.33} = 0.740$, so $r = 48°$. This is much less than 58°, so the angle does not double.",
+  "mark_scheme": "(a) uses n = sin i ÷ sin r (1); 1.33, accept 1.3 (1).\n(b) sin r = sin 65° ÷ 1.33 (1); 43° (1).\n(c) sin r = sin 80° ÷ 1.33 (1); 48°, which is not 58° (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.2.3",
+  "difficulty": "Standard",
+  "prompt": "A ray of light in air enters a block of glass along the normal. What happens to its speed and to its direction?",
+  "options": [
+   "The speed is unchanged and the direction is unchanged",
+   "The speed decreases and the direction is unchanged",
+   "The speed decreases and it bends towards the normal",
+   "The speed is unchanged and it bends towards the normal"
+  ],
+  "answer": "B",
+  "explanation": "Light always travels more slowly in glass than in air. It changes direction only if it meets the boundary at an angle. Along the normal there is no bending, even though the speed has changed."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.2.3",
+  "difficulty": "Intro",
+  "prompt": "A diver shines a torch from under water up into the air. The beam meets the surface at a small angle to the normal. What happens to the beam that enters the air?",
+  "options": [
+   "It slows down and bends away from the normal",
+   "It slows down and bends towards the normal",
+   "It speeds up and bends away from the normal",
+   "It speeds up and bends towards the normal"
+  ],
+  "answer": "C",
+  "explanation": "Light travels faster in air than in water. When light speeds up at a boundary it bends away from the normal."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-3.2.2.3",
+  "difficulty": "Standard",
+  "prompt": "A ray of sunlight strikes a thick, flat glass window at an angle and passes through into a room. Describe what happens to the speed and the direction of the ray at each surface of the glass.",
+  "marks": 4,
+  "model_answer": "At the first surface the ray passes from air into glass, so it slows down and bends towards the normal. At the second surface it passes from glass into air, so it speeds up and bends away from the normal.",
+  "mark_scheme": "slows down on entering the glass (1); bends towards the normal (1); speeds up on leaving the glass (1); bends away from the normal (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.2.4",
+  "difficulty": "Intro",
+  "prompt": "What is the critical angle for light travelling in glass towards air?",
+  "options": [
+   "The angle of incidence for which the light is not reflected",
+   "The angle of refraction for which the angle of incidence is 90°",
+   "The angle of incidence for which the angle of refraction is 90°",
+   "The angle of incidence for which the angle of refraction is 0°"
+  ],
+  "answer": "C",
+  "explanation": "At the critical angle the refracted ray travels along the boundary, so its angle of refraction is 90°. At any larger angle of incidence there is no refracted ray."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.2.4",
+  "difficulty": "Standard",
+  "prompt": "The critical angle for light passing from a type of plastic into air is 42°. A ray inside the plastic meets the surface at an angle of incidence of 38°. What happens at the surface?",
+  "options": [
+   "All of the light leaves the plastic along the normal",
+   "All of the light is reflected back into the plastic",
+   "The light travels along the surface of the plastic",
+   "Some light leaves the plastic and some is reflected"
+  ],
+  "answer": "D",
+  "explanation": "The angle of incidence is less than the critical angle, so a refracted ray leaves the plastic. There is also a weaker reflected ray. The light would travel along the surface only at 42°."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-3.2.2.4",
+  "difficulty": "Standard",
+  "prompt": "State what is meant by critical angle. A learner says: \"The critical angle for light going from air into glass is 42°.\" Explain why this cannot be correct.",
+  "marks": 3,
+  "model_answer": "The critical angle is the angle of incidence in the denser material for which the angle of refraction is 90°. Light going from air into glass slows down and bends towards the normal. Its angle of refraction is always smaller than its angle of incidence, so it can never reach 90°, and there is no critical angle in this direction.",
+  "mark_scheme": "angle of incidence for which the angle of refraction is 90° (1); light going from air into glass bends towards the normal (1); angle of refraction cannot reach 90°, or a critical angle exists only for light going from the denser material (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.2.8",
+  "difficulty": "Standard",
+  "prompt": "The refractive index of diamond is 2.42. What is the critical angle for light passing from diamond into air?",
+  "options": [
+   "0.41°",
+   "24°",
+   "41°",
+   "66°"
+  ],
+  "answer": "B",
+  "explanation": "$\\sin c = \\frac{1}{n} = \\frac{1}{2.42} = 0.413$, so $c = 24°$. The value 0.41 is the sine of the angle, not the angle itself."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.2.8",
+  "difficulty": "Standard",
+  "prompt": "The critical angle for light passing from a clear liquid into air is 49°. What is the refractive index of the liquid?",
+  "options": [
+   "0.75",
+   "1.3",
+   "1.5",
+   "1.8"
+  ],
+  "answer": "B",
+  "explanation": "$n = \\frac{1}{\\sin c} = \\frac{1}{\\sin 49°} = \\frac{1}{0.755} = 1.3$. The value 0.75 comes from leaving out the reciprocal. A refractive index below 1 is not possible for a liquid in air."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-3.2.2.8",
+  "difficulty": "ExamLevel",
+  "prompt": "A periscope uses a glass prism to turn light through 90°. Inside the prism, the light meets one face at an angle of incidence of 45° and must be totally internally reflected there.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "The glass has a refractive index of 1.52. Calculate its critical angle.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why this prism turns the light as required.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "An identical prism is made from clear ice of refractive index 1.31. Show by calculation whether it could be used in the same way.",
+    "marks": 2
+   },
+   {
+    "label": "d",
+    "prompt": "Calculate the smallest refractive index that a material for this prism could have.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) $\\sin c = \\frac{1}{1.52} = 0.658$, so $c = 41°$.\n(b) The angle of incidence of 45° is greater than the critical angle, so all of the light is reflected.\n(c) $\\sin c = \\frac{1}{1.31} = 0.763$, so $c = 50°$. The angle of 45° is less than this, so some of the light would leave the prism and it would not be suitable.\n(d) $n = \\frac{1}{\\sin 45°} = 1.41$",
+  "mark_scheme": "(a) sin c = 1 ÷ 1.52 (1); 41° (1).\n(b) 45° is greater than the critical angle (1).\n(c) critical angle of ice is 50° (1); 45° is less than this, so it is not suitable (1).\n(d) 1.41, accept 1.4 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.2.9",
+  "difficulty": "Standard",
+  "prompt": "Light travels along a glass optical fibre that curves around the corner of a building. Why does the light stay inside the fibre?",
+  "options": [
+   "It meets the sides at angles greater than the critical angle",
+   "It is reflected by a mirror at each bend in the fibre",
+   "It meets the sides at angles smaller than the critical angle",
+   "It is refracted along the outer surface of the fibre"
+  ],
+  "answer": "A",
+  "explanation": "When the angle of incidence inside the glass is greater than the critical angle, total internal reflection takes place and no light is refracted out. This happens again and again along the fibre, so no mirrors are needed."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.2.9",
+  "difficulty": "Standard",
+  "prompt": "A telephone company replaces long copper cables with optical fibres. Which advantage do the fibres have?",
+  "options": [
+   "They let some of the light escape so that it can be checked",
+   "They make the light travel faster than it does in air",
+   "They carry electrical signals with no resistance at all",
+   "They carry more data per second with less loss of signal"
+  ],
+  "answer": "D",
+  "explanation": "Light pulses in a fibre can carry data at a very high rate and lose little energy, so the signals need to be boosted less often. The fibre carries light and not an electric current, and light travels more slowly in glass than in air."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-3.2.2.9",
+  "difficulty": "ExamLevel",
+  "prompt": "A cable on the sea bed contains optical fibres that link the internet networks of two countries.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how information is carried through one of the fibres from one country to the other.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "During repairs, one fibre is bent very sharply and the signal received becomes weaker. Suggest why.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The information is changed into pulses of light or infrared radiation, which are sent into one end of the fibre. Inside, the light strikes the boundary of the glass at an angle greater than the critical angle, so it is totally internally reflected. This is repeated many times along the fibre. At the other end the pulses are detected and changed back into electrical signals.\n(b) At a sharp bend some of the light strikes the boundary at an angle smaller than the critical angle. This light is refracted out of the fibre, so less light reaches the far end.",
+  "mark_scheme": "(a) information sent as pulses of light or infrared (1); light meets the boundary at an angle greater than the critical angle (1); total internal reflection takes place repeatedly along the fibre (1); pulses are detected and changed back to electrical signals at the far end (1).\n(b) angle of incidence at the bend is less than the critical angle for some light (1); this light is refracted out of the fibre (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.2.5",
+  "difficulty": "Standard",
+  "prompt": "A ray of light inside a semicircular glass block meets the middle of its flat side. The angle of incidence is slowly increased from 20° to 60°. The critical angle is 42°. What is seen?",
+  "options": [
+   "The reflected ray gets brighter and the refracted ray disappears",
+   "The reflected ray gets dimmer and the refracted ray gets brighter",
+   "The refracted ray gets brighter and the reflected ray disappears",
+   "The reflected ray appears only when the angle is more than 42°"
+  ],
+  "answer": "A",
+  "explanation": "There is a weak internally reflected ray even at small angles. It becomes brighter as the angle increases. Beyond 42° there is no refracted ray and all of the light is reflected."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.2.5",
+  "difficulty": "Intro",
+  "prompt": "Which of these uses total internal reflection?",
+  "options": [
+   "A flat silvered mirror on a bathroom wall",
+   "A glass lens that focuses light inside a camera",
+   "A shiny metal spoon that shows a person's face",
+   "Glass prisms that turn light inside a pair of binoculars"
+  ],
+  "answer": "D",
+  "explanation": "Light inside each binocular prism meets a glass surface at an angle greater than the critical angle, so all of it is reflected. A mirror and a spoon reflect light from metal, and a lens works by refraction."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-3.2.2.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A diver in a calm swimming pool looks straight up and can see the lights on the ceiling. When the diver looks up at a slant towards a distant part of the surface, it looks like a mirror and shows the floor of the pool.\n\nExplain both observations.",
+  "marks": 4,
+  "model_answer": "Light from the ceiling lights passes through the surface into the water above the diver and is refracted into the diver's eyes, so the lights are seen. Light from the floor of the pool travels up through the water and meets the distant part of the surface at a large angle of incidence. This angle is greater than the critical angle, so the light is totally internally reflected. It travels down to the diver's eyes, so the surface acts as a mirror.",
+  "mark_scheme": "light from the ceiling passes through the surface into the water to the diver (1); light from the floor meets the distant surface from inside the water (1); angle of incidence is greater than the critical angle (1); light is totally internally reflected to the diver (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.3.1",
+  "difficulty": "Standard",
+  "prompt": "A parallel beam of light 4 cm wide passes through a hidden lens. The beam is 2 cm wide at 5 cm beyond the lens, it is a point at 10 cm, and it is 2 cm wide again at 15 cm. What is the lens?",
+  "options": [
+   "Converging, with a focal length of 10 cm",
+   "Converging, with a focal length of 15 cm",
+   "Diverging, with a focal length of 10 cm",
+   "Diverging, with a focal length of 5 cm"
+  ],
+  "answer": "A",
+  "explanation": "The lens brings the parallel beam together at a point 10 cm away, which is the principal focus. The beam widens after this because the rays cross and carry on in straight lines. A diverging lens would make the beam wider all the way."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.3.1",
+  "difficulty": "Intro",
+  "prompt": "A parallel beam of light travels along the principal axis of a thin diverging lens. What happens to the light?",
+  "options": [
+   "It passes through and continues as a parallel beam",
+   "It meets at one point beyond the lens and then stops",
+   "It spreads out as if it came from a point before the lens",
+   "It spreads out after first meeting at a point beyond the lens"
+  ],
+  "answer": "C",
+  "explanation": "A diverging lens bends the rays away from the axis. If the rays are traced backwards, they appear to come from the principal focus on the side from which the light arrived."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-3.2.3.1",
+  "difficulty": "Standard",
+  "prompt": "Two thin lenses look similar, but one is converging and the other is diverging. Describe how a learner could use a parallel beam of light and a sheet of white paper to find out which is which. Include what would be seen with each lens.",
+  "marks": 4,
+  "model_answer": "Send the parallel beam through one lens and hold the paper beyond it. Move the paper slowly away from the lens and watch the patch of light. With the converging lens the patch gets smaller until it is a bright point, and then gets larger. With the diverging lens the patch only gets larger and is never brought to a point.",
+  "mark_scheme": "parallel beam passed through the lens onto the paper (1); paper moved to different distances from the lens (1); converging lens brings the light to a bright point (1); diverging lens spreads the light, so the patch only gets larger (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.3.2",
+  "difficulty": "Intro",
+  "prompt": "What is the focal length of a thin converging lens?",
+  "options": [
+   "The distance from the centre of the lens to the image",
+   "The distance from one edge of the lens to the other",
+   "The distance from the object to the centre of the lens",
+   "The distance from the centre of the lens to the principal focus"
+  ],
+  "answer": "D",
+  "explanation": "Focal length is a property of the lens. It is not the same as the image distance, which changes when the object is moved. The two are equal only when the light from the object is parallel."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.3.2",
+  "difficulty": "Standard",
+  "prompt": "A thin converging lens has a principal focus on each side. The two points are 30 cm apart, measured along the principal axis. What is the focal length of the lens?",
+  "options": [
+   "7.5 cm",
+   "15 cm",
+   "30 cm",
+   "60 cm"
+  ],
+  "answer": "B",
+  "explanation": "The two principal focuses are at equal distances on opposite sides of the lens. Their separation is therefore twice the focal length, and the focal length is $\\frac{30}{2} = 15$ cm."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-3.2.3.2",
+  "difficulty": "Standard",
+  "prompt": "A learner holds a thin converging lens near a white wall opposite a window. The lens makes a sharp image on the wall of a tower several kilometres away. The distance from the lens to the wall is 18 cm.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State what is meant by the principal axis of a lens.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "State what is meant by the principal focus of a converging lens.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "State the focal length of the lens and explain why this method gives it.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) It is the line through the centre of the lens at right angles to the plane of the lens.\n(b) It is the point on the principal axis to which rays parallel to the axis converge after passing through the lens.\n(c) The focal length is about 18 cm. The tower is so far away that the rays from any point on it are almost parallel when they reach the lens, so they are focused at a distance equal to the focal length.",
+  "mark_scheme": "(a) line through the centre of the lens, at right angles to it (1).\n(b) rays parallel to the principal axis (1); meet at this point after passing through the lens (1).\n(c) 18 cm (1); rays from a distant object are parallel, so they are focused one focal length from the lens (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.3.6",
+  "difficulty": "Standard",
+  "prompt": "A converging lens has a focal length of 12 cm. At which distance from the lens must an object be placed for the lens to form a virtual image?",
+  "options": [
+   "8 cm",
+   "12 cm",
+   "18 cm",
+   "24 cm"
+  ],
+  "answer": "A",
+  "explanation": "A converging lens forms a virtual image only when the object is closer than the principal focus. At 18 cm and at 24 cm the image is real, and at 12 cm the rays leave the lens parallel."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.3.6",
+  "difficulty": "Standard",
+  "prompt": "A learner draws two rays from the top of an object that is closer to a converging lens than its principal focus. After the lens, the rays are spreading apart. How should the learner find the top of the image?",
+  "options": [
+   "Extend the rays forwards until they meet beyond the lens",
+   "Mark the principal focus on the far side of the lens",
+   "Extend the rays backwards until they meet on the object's side",
+   "Mark the point where the rays pass through the lens"
+  ],
+  "answer": "C",
+  "explanation": "Rays that are spreading apart never meet beyond the lens. When they are traced back with dashed lines, they meet at a point on the same side as the object, and this is the top of the virtual image."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-3.2.3.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A converging lens has a focal length of 6.0 cm. An object 2.0 cm high stands on the principal axis, 4.0 cm from the centre of the lens. A full-size ray diagram is to be drawn.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how to draw two rays from the top of the object and use them to find the image.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Draw the ray diagram on paper. State the distance of the image from the lens and the height of the image.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "State why this image is virtual.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Draw one ray parallel to the principal axis as far as the lens, and then through the principal focus on the far side. Draw a second ray straight through the centre of the lens. The rays spread apart after the lens, so extend them backwards with dashed lines. The top of the image is where these lines meet.\n(b) The image is 12 cm from the lens, on the same side as the object, and it is 6.0 cm high.\n(c) The rays do not really meet at the image. They only appear to come from it.",
+  "mark_scheme": "(a) ray parallel to the axis, then through the principal focus (1); ray straight through the centre of the lens (1); rays extended backwards to meet (1).\n(b) 12 cm, accept 11 to 13 cm (1); 6.0 cm, accept 5.5 to 6.5 cm (1).\n(c) rays only appear to come from the image and do not meet there (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.3.3",
+  "difficulty": "Standard",
+  "prompt": "An object 3.0 cm high is placed 30 cm from a converging lens of focal length 15 cm. A sharp real image is formed on a screen. How high is the image?",
+  "options": [
+   "1.5 cm",
+   "3.0 cm",
+   "6.0 cm",
+   "9.0 cm"
+  ],
+  "answer": "B",
+  "explanation": "The object is at twice the focal length. The image is then also at twice the focal length, on the other side, and is the same size as the object but inverted."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.3.3",
+  "difficulty": "Intro",
+  "prompt": "In a ray diagram for a converging lens, a ray from the top of the object travels parallel to the principal axis until it reaches the lens. Where does it go after the lens?",
+  "options": [
+   "Through the principal focus on the far side",
+   "Through the centre of the image on the screen",
+   "Back through the principal focus on the near side",
+   "Straight on, still parallel to the principal axis"
+  ],
+  "answer": "A",
+  "explanation": "Rays parallel to the principal axis are refracted through the principal focus on the far side. It is the ray through the centre of the lens that carries straight on."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-3.2.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A converging lens has a focal length of 5.0 cm. An object 1.5 cm high stands on the principal axis, 7.5 cm from the centre of the lens.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the paths of two rays from the top of the object that can be used to locate the image.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Draw a full-size ray diagram on paper. State the distance of the image from the lens and the height of the image.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "State what would be seen on a screen placed 10 cm from the lens, and explain your answer.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) One ray travels parallel to the principal axis and is then refracted through the principal focus on the far side. The other ray passes straight through the centre of the lens.\n(b) The rays meet 15 cm from the lens on the far side, and the image is 3.0 cm high.\n(c) A blurred patch of light would be seen. The rays from each point on the object do not meet until 15 cm from the lens, so at 10 cm they are still spread out.",
+  "mark_scheme": "(a) ray parallel to the axis, then through the principal focus (1); ray straight through the centre of the lens (1).\n(b) 15 cm, accept 14 to 16 cm (1); 3.0 cm, accept 2.8 to 3.2 cm (1).\n(c) blurred image or patch (1); rays from each point have not yet met at 10 cm (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.3.7",
+  "difficulty": "Standard",
+  "prompt": "A stamp collector holds a converging lens of focal length 8 cm at a distance of 6 cm from a stamp and looks through it. What does the collector see?",
+  "options": [
+   "An inverted, enlarged, real image",
+   "An upright, diminished, virtual image",
+   "An inverted, diminished, real image",
+   "An upright, enlarged, virtual image"
+  ],
+  "answer": "D",
+  "explanation": "The stamp is closer to the lens than the principal focus, so the lens acts as a magnifying glass. The rays leaving the lens spread apart and appear to come from a larger, upright image behind the stamp."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.3.7",
+  "difficulty": "ExamLevel",
+  "prompt": "A learner looks at a coin through a converging lens of focal length 10 cm. The lens starts very close to the coin and is slowly moved to 9 cm from it. How does the image change?",
+  "options": [
+   "It stays upright and gets larger",
+   "It becomes inverted and gets larger",
+   "It stays upright and gets smaller",
+   "It becomes inverted and gets smaller"
+  ],
+  "answer": "A",
+  "explanation": "While the coin is closer than the principal focus, the image is virtual, upright and enlarged. It gets larger as the coin gets nearer to the principal focus. It would become inverted only if the lens were moved further than 10 cm from the coin."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-3.2.3.7",
+  "difficulty": "Standard",
+  "prompt": "A watchmaker uses a single lens to look at a tiny gear wheel. State the type of lens that is needed, describe where it must be held, and describe the image that is seen.",
+  "marks": 5,
+  "model_answer": "The watchmaker needs a converging lens. It must be held so that the gear wheel is closer to the lens than the principal focus, which means less than one focal length away. The watchmaker looks through the lens and sees an image that is enlarged and upright. The image is also virtual.",
+  "mark_scheme": "converging lens (1); object is less than one focal length from the lens (1); image is enlarged (1); image is upright (1); image is virtual (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.3.4",
+  "difficulty": "Standard",
+  "prompt": "In a cinema projector, a converging lens forms a picture on a distant screen. The film has to be put into the projector upside down. How is the image compared with the film?",
+  "options": [
+   "Enlarged, inverted and real",
+   "Enlarged, upright and real",
+   "Diminished, inverted and real",
+   "Enlarged, inverted and virtual"
+  ],
+  "answer": "A",
+  "explanation": "The picture can be seen on a screen, so it is real. It is much larger than the film. The film is put in upside down because the lens inverts it, which makes the picture appear the right way up."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.3.4",
+  "difficulty": "Intro",
+  "prompt": "The lens of a camera forms a sharp image of a tall building on a small light sensor. Which words describe the image?",
+  "options": [
+   "Same size, upright, virtual",
+   "Diminished, upright, virtual",
+   "Enlarged, inverted, real",
+   "Diminished, inverted, real"
+  ],
+  "answer": "D",
+  "explanation": "The image is far smaller than the building, so it is diminished. It is formed on a sensor, so it must be real, and a single converging lens always forms an inverted real image."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-3.2.3.4",
+  "difficulty": "Standard",
+  "prompt": "A learner places an object 2.4 cm tall at three different distances from the same converging lens. At position P the image is 1.2 cm tall and upside down on a screen. At position Q the image is 2.4 cm tall and upside down on a screen. At position R the image is 6.0 cm tall and the right way up, but it cannot be formed on a screen.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the image at P using three terms.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "State one way in which the image at Q is different from the image at P.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Describe the image at R using three terms.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) The image is diminished, inverted and real.\n(b) It is the same size as the object and not diminished.\n(c) The image is enlarged, upright and virtual.",
+  "mark_scheme": "(a) diminished (1); inverted (1); real (1).\n(b) same size as the object (1).\n(c) enlarged (1); upright (1); virtual (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.3.5",
+  "difficulty": "Intro",
+  "prompt": "What is meant by a virtual image?",
+  "options": [
+   "Rays of light meet there after passing through a lens",
+   "Rays of light appear to come from it but do not meet there",
+   "Rays of light meet there but are too weak to be seen",
+   "Rays of light are stopped there by a screen"
+  ],
+  "answer": "B",
+  "explanation": "A virtual image is found by tracing diverging rays backwards to the point from which they seem to come. Rays really do meet at a real image, which is why it can be formed on a screen."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.3.5",
+  "difficulty": "Standard",
+  "prompt": "Through a lens, a learner sees a large, upright image of an ant that seems to be 20 cm behind the lens. The learner puts a sheet of white paper at exactly this position, but no image appears on the paper. Why?",
+  "options": [
+   "The rays of light that meet there are spread too thinly",
+   "The paper reflects the rays of light back to the lens",
+   "The image is formed on the other side of the paper",
+   "No rays of light are brought together at that position"
+  ],
+  "answer": "D",
+  "explanation": "The image is virtual. The rays that reach the eye only seem to have come from 20 cm behind the lens, so there is nothing at that place to form a picture on the paper."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-3.2.3.5",
+  "difficulty": "Standard",
+  "prompt": "A door viewer contains a diverging lens. Through it, a person indoors sees a small upright image of a visitor. In a ray diagram of this lens, dashed lines are drawn back from the rays that leave the lens.\n\nExplain what the dashed lines show, and why the image could not be formed on a screen.",
+  "marks": 3,
+  "model_answer": "The rays leaving the lens are spreading apart. The dashed lines extend these rays backwards to the point from which they appear to come, and this is the position of the image. No light rays actually meet there, so the image is virtual and cannot be formed on a screen.",
+  "mark_scheme": "rays leaving the lens are diverging (1); dashed lines are the rays extended backwards to where they appear to come from, which is the image (1); no rays actually meet at the image, so it cannot be formed on a screen (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.3.8",
+  "difficulty": "Standard",
+  "prompt": "A learner can read a book easily, but words on a board at the front of a hall look blurred. What is happening in the eye, and which lens corrects it?",
+  "options": [
+   "Light focuses in front of the retina; use a converging lens",
+   "Light focuses behind the retina; use a converging lens",
+   "Light focuses in front of the retina; use a diverging lens",
+   "Light focuses behind the retina; use a diverging lens"
+  ],
+  "answer": "C",
+  "explanation": "The learner is short-sighted. Light from a distant object is brought together too soon. A diverging lens spreads the rays slightly before they enter the eye, so that they focus on the retina."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.3.8",
+  "difficulty": "Standard",
+  "prompt": "A tailor sees distant objects clearly but needs glasses with converging lenses to thread a needle. What do the lenses do?",
+  "options": [
+   "They bend light inwards so that it focuses on the retina",
+   "They bend light inwards so that it focuses behind the retina",
+   "They bend light outwards so that it focuses on the retina",
+   "They bend light outwards so that it focuses in front of the retina"
+  ],
+  "answer": "A",
+  "explanation": "The tailor is long-sighted, so light from a near object would be focused behind the retina. The converging lens starts to bring the rays together before they reach the eye, which moves the focus forwards onto the retina."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-3.2.3.8",
+  "difficulty": "ExamLevel",
+  "prompt": "Two members of a family share a drawer in which they keep their glasses. One is short-sighted and the other is long-sighted.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the problem that the short-sighted person has with distant objects, and explain how the correct lens solves it.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Describe the problem that the long-sighted person has with near objects, and explain how the correct lens solves it.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Suggest how the family could tell which glasses are which, using only sunlight and a sheet of paper.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Light from a distant object is focused in front of the retina, so the object looks blurred. A diverging lens makes the rays spread out before they enter the eye, so that they focus on the retina.\n(b) Light from a near object would be focused behind the retina, so the object looks blurred. A converging lens bends the rays towards each other before they enter the eye, so that they focus on the retina.\n(c) The lenses that can bring the sunlight together into a small bright spot on the paper are converging, so those glasses belong to the long-sighted person.",
+  "mark_scheme": "(a) light is focused in front of the retina (1); diverging lens used (1); rays are spread out before entering the eye, so they focus on the retina (1).\n(b) light is focused behind the retina (1); converging lens used (1); rays are brought closer together before entering the eye, so they focus on the retina (1).\n(c) glasses that focus sunlight to a bright spot are for the long-sighted person (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.4.1",
+  "difficulty": "Intro",
+  "prompt": "A narrow beam of white light passes through a glass prism and forms a spectrum on a screen. Which colour has been turned through the largest angle?",
+  "options": [
+   "Red",
+   "Yellow",
+   "Green",
+   "Violet"
+  ],
+  "answer": "D",
+  "explanation": "Violet light is refracted the most by glass and red light is refracted the least. The other colours lie between them, in order."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.4.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A prism forms a complete spectrum on a screen. A red filter, which lets only red light through, is then placed in the white beam before it reaches the prism. What is now seen on the screen?",
+  "options": [
+   "A red band where the red was before",
+   "A white band in the middle of the screen",
+   "A red band where the violet was before",
+   "A complete spectrum in shades of red"
+  ],
+  "answer": "A",
+  "explanation": "Only red light now reaches the prism. It is refracted by the same amount as before, so it arrives at the same place. The prism does not add colours to light. It only separates the colours that are already there."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-3.2.4.1",
+  "difficulty": "Standard",
+  "prompt": "Describe an experiment that uses a glass prism to show the dispersion of white light, and explain why the colours separate.",
+  "marks": 4,
+  "model_answer": "Shine a narrow beam of white light at an angle onto one face of a glass prism in a darkened room. Place a white screen where the light comes out on the other side. A band of colours is seen, from red at one end to violet at the other. The colours separate because white light is a mixture of colours and the glass refracts each colour by a different amount.",
+  "mark_scheme": "narrow beam of white light directed at a prism (1); screen placed to receive the light that leaves the prism (1); spectrum seen from red to violet (1); each colour is refracted by a different amount (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.4.3",
+  "difficulty": "Intro",
+  "prompt": "Which beam of light is monochromatic?",
+  "options": [
+   "Light from the Sun after passing through clear glass",
+   "Light from a white lamp after reflection by a mirror",
+   "Light with equal amounts of red, green and blue",
+   "Light with the single frequency $5.8 \\times 10^{14}$ Hz"
+  ],
+  "answer": "D",
+  "explanation": "Monochromatic light has only one frequency. Clear glass and mirrors do not remove any of the many frequencies that make up white light."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.4.3",
+  "difficulty": "Standard",
+  "prompt": "A narrow beam of monochromatic yellow light is directed at one face of a glass prism. What happens to the beam?",
+  "options": [
+   "It passes straight on and spreads into a spectrum",
+   "It passes straight on and remains a single colour",
+   "It changes direction but remains a single colour",
+   "It changes direction and spreads into a spectrum"
+  ],
+  "answer": "C",
+  "explanation": "The prism refracts the light, so the beam changes direction. There is only one frequency present, so there are no other colours to separate and no spectrum is formed."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-3.2.4.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Two lamps look exactly the same shade of yellow. Lamp P emits visible light only at a frequency of $5.1 \\times 10^{14}$ Hz. Lamp Q emits a mixture of red light and green light.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State the term that describes the light from one of these lamps but not the other, and identify the lamp.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "A narrow beam from each lamp is passed through a prism and onto a screen. Describe what is seen with each lamp.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The light from lamp P is monochromatic.\n(b) Lamp P gives a single yellow band. Lamp Q gives two separate bands, one red and one green.",
+  "mark_scheme": "(a) monochromatic (1); lamp P (1).\n(b) P gives one yellow band only (1); Q gives separate red and green bands (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.4.2",
+  "difficulty": "Standard",
+  "prompt": "Which list gives colours of visible light in order from the highest frequency to the lowest frequency?",
+  "options": [
+   "Green, yellow, indigo, orange",
+   "Indigo, green, yellow, orange",
+   "Orange, yellow, green, indigo",
+   "Indigo, yellow, green, orange"
+  ],
+  "answer": "B",
+  "explanation": "Violet has the highest frequency and red has the lowest. From violet the order is violet, indigo, blue, green, yellow, orange, red. The reversed list is in order of increasing frequency."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-3.2.4.2",
+  "difficulty": "Standard",
+  "prompt": "The light from a signal lamp is one of the seven colours of the visible spectrum. Its wavelength is longer than that of green light, and its frequency is higher than that of orange light. What colour is it?",
+  "options": [
+   "Blue",
+   "Red",
+   "Indigo",
+   "Yellow"
+  ],
+  "answer": "D",
+  "explanation": "A wavelength longer than green means yellow, orange or red. A frequency higher than orange means a wavelength shorter than orange, which leaves only yellow."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-3.2.4.2",
+  "difficulty": "Standard",
+  "prompt": "White light is a mixture of the seven colours of the visible spectrum.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "List the seven colours in order of increasing wavelength.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "A learner says: \"Red light has the longest wavelength, so it must also have the highest frequency.\" State whether the learner is correct about the wavelength and about the frequency of red light.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Violet, indigo, blue, green, yellow, orange, red\n(b) The learner is correct that red light has the longest wavelength. The learner is wrong about the frequency, because red light has the lowest frequency.",
+  "mark_scheme": "(a) violet at the start and red at the end (1); indigo, blue, green, yellow and orange in the correct order between them (1).\n(b) correct that red has the longest wavelength (1); wrong about the frequency, as red has the lowest (1)."
+ }
+]

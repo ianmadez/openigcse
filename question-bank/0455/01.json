@@ -1,0 +1,1596 @@
+[
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-1.2.2",
+  "difficulty": "Standard",
+  "prompt": "In one year, a cyclone leaves salt in the soil of a country's coastal rice fields, and a new government scheme teaches 5,000 young people how to plan and finance a business. Explain how each event changes the quantity or quality of a factor of production.",
+  "marks": 4,
+  "model_answer": "The cyclone affects land. The fields still exist, but salty soil grows less rice per hectare, so the quality of land has fallen. The scheme affects enterprise. Young people who know how to plan and finance a business are better at organising the other factors and taking risks, so the quality of enterprise rises, and more of them may start firms, which also raises its quantity.",
+  "mark_scheme": "The cyclone affects land and lowers its quality (1); because the salty soil is less fertile, so output per hectare falls (1); the scheme affects enterprise and raises its quality or quantity (1); because trained people are better able or more willing to organise factors and take business risks (1). Accept labour for the scheme if the explanation is about improved skills."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EC-0455-1.4.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A country can produce a maximum of 400 thousand machines or 900 thousand tonnes of food a year. An earthquake destroys factories, roads and irrigation channels. The maximum becomes 300 thousand machines or 700 thousand tonnes of food.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the effect of the earthquake on the country's production possibility curve (PPC) and identify the factor of production mainly responsible.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain one consequence of this shift for the country's economy.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "After the earthquake the government chooses to produce more machines and less food. Explain how this choice could affect the position of the PPC in future years.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) The PPC shifts inwards, to the left, on both axes. The main factor lost is capital, because factories, roads and irrigation channels are man-made resources.\n(b) The economy's productive capacity is lower. It can no longer make as many goods and services as before, so real GDP is likely to fall and people may have lower living standards.\n(c) Machines are capital goods. Producing more of them adds to the quantity of capital, or replaces what was destroyed. With more capital the country can produce more of both products, so the PPC shifts outwards in future and the economy grows, although people have less food in the meantime.",
+  "mark_scheme": "(a) The PPC shifts inwards or to the left (1); capital (1). (b) Productive capacity or maximum potential output is lower (1); so output, incomes, employment or living standards are likely to fall (1). (c) Machines are capital goods (1); which increase the quantity or quality of capital (1); so the PPC shifts outwards and potential economic growth is higher (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.1.1",
+  "difficulty": "Intro",
+  "prompt": "In March, a hotel in Nairobi agrees to supply rooms for a conference. The contract says that the organisers will pay 600,000 shillings in September. Which function of money makes this agreement possible?",
+  "options": [
+   "Unit of account",
+   "Medium of exchange",
+   "Standard for deferred payment",
+   "Store of value"
+  ],
+  "answer": "C",
+  "explanation": "The payment is agreed now but made later, so money is acting as a standard for deferred payment. A store of value is about keeping wealth in money form, which is not what the contract does."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.1.1",
+  "difficulty": "Standard",
+  "prompt": "A central bank replaces its paper banknotes with plastic notes of the same size and value. The new notes last four times as long and are much harder to forge. Which two characteristics of money have been improved?",
+  "options": [
+   "Acceptability and divisibility",
+   "Durability and limited supply",
+   "Divisibility and portability",
+   "Portability and uniformity"
+  ],
+  "answer": "B",
+  "explanation": "Notes that last longer are more durable, and notes that are hard to forge help to keep the supply of money limited. Size and value are unchanged, so the notes are no easier to carry or to divide."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-3.1.1",
+  "difficulty": "Standard",
+  "prompt": "Farid makes clay pots and wants cooking oil. The oil seller does not want pots. Explain two ways in which using money would solve problems that Farid faces when trading by barter.",
+  "marks": 4,
+  "model_answer": "First, money is a medium of exchange. Farid does not need to find an oil seller who also wants pots, because he can sell pots to anyone for money and then use the money to buy oil. Second, money is a unit of account. Under barter Farid has to work out how many pots equal a litre of oil, and a different rate for every other product, but with money each item has one price, so values are easy to compare.",
+  "mark_scheme": "Money is a medium of exchange or is generally acceptable (1); so there is no need for a double coincidence of wants (1); money is a unit of account or measure of value (1); so the values of pots and oil can be compared using prices (1). Accept other developed points, for example money can be divided for small purchases, or stored more easily than pots."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.1.2",
+  "difficulty": "Intro",
+  "prompt": "Rumours cause thousands of customers of a commercial bank to withdraw their deposits on the same day. The bank's loans are sound, but it is running out of cash, so the central bank lends it funds. Which role is the central bank carrying out?",
+  "options": [
+   "Banker to the government",
+   "Manager of foreign reserves",
+   "Lender of last resort",
+   "Issuer of notes and coins"
+  ],
+  "answer": "C",
+  "explanation": "A central bank acts as lender of last resort when it lends to a commercial bank that cannot obtain cash elsewhere. This protects confidence in the whole banking system."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Many people in a rural region keep their savings at home in cash. A commercial bank opens branches there for the first time. How is this most likely to help the region's economy to grow?",
+  "options": [
+   "The branches can hold the government's tax revenue",
+   "Savings can be lent to firms that want to invest",
+   "The branches can print money for local firms",
+   "Savers can set the rate of interest on loans"
+  ],
+  "answer": "B",
+  "explanation": "Commercial banks accept deposits and lend part of them, so money that was idle can now pay for investment. Issuing notes and holding the government's accounts are roles of a central bank."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EC-0455-3.1.2",
+  "difficulty": "Standard",
+  "prompt": "Lindiwe owns a small printing firm. She has a current account and wants to borrow to buy a digital press. She reads that the country's central bank has just raised its rate of interest.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe two services, other than lending, that a commercial bank could provide for Lindiwe's firm.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain how the central bank's decision could affect Lindiwe's plan to buy the press.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain one reason why a central bank is important to commercial banks.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The bank can keep the firm's money safe in its account, and it can make payments for the firm, such as transferring wages to workers.\n(b) When the central bank raises its rate, commercial banks usually charge more for loans. Borrowing for the press would cost Lindiwe more in interest, so she may delay or cancel the purchase.\n(c) The central bank is a bank for the commercial banks. It can lend to them when they are short of cash, which stops a temporary shortage from turning into a bank failure.",
+  "mark_scheme": "(a) Accepts deposits or keeps money safe (1); makes or receives payments, for example transfers and cards (1). Accept foreign currency exchange or financial advice. (b) Commercial banks are likely to raise the interest rate on loans (1); so borrowing costs more and she may postpone or cancel the purchase (1). (c) It holds their accounts or lends to them in an emergency (1); which keeps them able to pay depositors or maintains confidence in banks (1). Accept a developed point about supervision."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.2.1",
+  "difficulty": "Standard",
+  "prompt": "The Osei household's income rises from \\$800 to \\$1,200 a month. Its saving rises from \\$40 to \\$120 a month. What happens to the proportion of income that it saves?",
+  "options": [
+   "It rises from 5% to 10%",
+   "It rises from 10% to 20%",
+   "It falls from 20% to 10%",
+   "It rises from 5% to 15%"
+  ],
+  "answer": "A",
+  "explanation": "The household saved 40 ÷ 800 = 5% of its income and now saves 120 ÷ 1,200 = 10%. Dividing 120 by the old income gives the mistaken figure of 15%."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A central bank cuts the rate of interest from 6% to 3%, yet households borrow less than before. What is the most likely explanation?",
+  "options": [
+   "Households fear that they will lose their jobs",
+   "Household disposable incomes have recently risen",
+   "Loan repayments take less of household income",
+   "Households earn less interest on their savings"
+  ],
+  "answer": "A",
+  "explanation": "Low confidence can outweigh cheaper loans, because people who fear unemployment avoid debt. Lower returns on saving, cheaper repayments and higher incomes would normally encourage borrowing."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-3.2.1",
+  "difficulty": "Standard",
+  "prompt": "Explain how age and culture may each influence the amount that a household saves.",
+  "marks": 4,
+  "model_answer": "Age matters because income and needs change through life. A couple in their fifties often earn more than when they were young and are preparing for retirement, so they may save a large part of their income, while a retired couple may spend their past savings. Culture matters because attitudes to money differ. In a society where families are expected to pay for weddings and education without going into debt, households are likely to save more than in a society where buying on credit is normal.",
+  "mark_scheme": "Identifies how saving differs between age groups (1); explains why, for example middle-aged people earn more and prepare for retirement or retired people use up savings (1); identifies a cultural attitude to saving, spending or debt (1); explains how it raises or lowers the amount saved (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.3.1",
+  "difficulty": "Standard",
+  "prompt": "Four jobs require the same skills. Which one would a worker choose if only wage factors mattered to them?",
+  "options": [
+   "\\$2,000 a month, plus commission averaging \\$600",
+   "\\$2,400 a month, plus a yearly bonus of \\$1,200",
+   "\\$2,450 a month, plus free use of a staff gym",
+   "\\$2,550 a month, with no additional payments"
+  ],
+  "answer": "A",
+  "explanation": "Commission takes the first job to \\$2,600 a month. The yearly bonus is worth only \\$100 a month, giving \\$2,500, and a gym is a non-wage benefit, so it does not count here."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.3.1",
+  "difficulty": "Intro",
+  "prompt": "A software company cannot afford to increase its workers' pay. Which action would improve a non-wage factor and so help it to attract applicants?",
+  "options": [
+   "Paying commission on every sale",
+   "Raising the hourly rate for overtime",
+   "Offering a bonus for finished projects",
+   "Allowing staff to choose their hours"
+  ],
+  "answer": "D",
+  "explanation": "Flexible hours make the job more attractive without adding to earnings. Overtime rates, commission and bonuses are all parts of pay, so they are wage factors."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EC-0455-3.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Tomas is a qualified electrician. He can work for a city hospital at \\$1,900 a month with a secure contract, 30 days of paid holiday and training. Or he can work on construction sites abroad at \\$3,100 a month on six-month contracts.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Identify two non-wage factors that may attract Tomas to the hospital job.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Discuss whether Tomas should choose the job with the higher wage.",
+    "marks": 6
+   }
+  ],
+  "model_answer": "(a) Job security and paid holiday.\n(b) The construction job pays \\$1,200 a month more. This would raise Tomas's living standards and let him save, perhaps for a house or his own firm. If he is young, with no dependants, the short contracts and time away may not trouble him, and the experience could raise his future earnings. On the other hand, the contracts last only six months, so his income could stop, and gaps between contracts would reduce the yearly difference in pay. He would also be away from family and may face more dangerous work, while the hospital offers training that could lead to promotion. Overall the choice depends on how much Tomas needs the money now compared with security. The higher wage alone does not make it the better job.",
+  "mark_scheme": "(a) Any two of job security, paid holiday, training or staying near home, one mark each (2). (b) Higher pay gives higher living standards or more saving (1); developed, for example the \\$1,200 a month difference or saving towards a goal (1); short contracts mean insecure income (1); developed, for example gaps between contracts reduce yearly earnings (1); another non-wage point such as danger, separation from family or promotion through training (1); supported judgement on what the decision depends on (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "An ageing population needs more care workers. At the same time, many care workers leave for jobs in shops. Assuming a competitive labour market, what must happen to care workers' wages and employment?",
+  "options": [
+   "Wages rise, and employment must also rise",
+   "Wages may rise or fall, but employment rises",
+   "Wages may rise or fall, but employment falls",
+   "Wages rise, but employment may rise or fall"
+  ],
+  "answer": "D",
+  "explanation": "Higher demand and lower supply both push the wage up. They pull employment in opposite directions, so the change in the number employed depends on which shift is larger."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.3.2",
+  "difficulty": "Standard",
+  "prompt": "In a competitive market for security guards, the equilibrium wage is \\$9 an hour. The government raises the national minimum wage from \\$6 to \\$8 an hour. What is the most likely effect on this market?",
+  "options": [
+   "Wages and employment stay the same",
+   "Wages rise by \\$2 and employment falls",
+   "Wages stay at \\$9 and unemployment rises",
+   "Wages fall to \\$8 and employment rises"
+  ],
+  "answer": "A",
+  "explanation": "A minimum wage only affects a market if it is set above the equilibrium wage. Guards already earn \\$9, so a legal minimum of \\$8 changes nothing."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EC-0455-3.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "In the market for hotel cleaners, the number of workers demanded and supplied depends on the hourly wage:\n\\$5: 800 demanded, 400 supplied\n\\$6: 700 demanded, 500 supplied\n\\$7: 600 demanded, 600 supplied\n\\$8: 500 demanded, 700 supplied\nThe government introduces a national minimum wage of \\$8 an hour.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Identify the equilibrium wage and the number of cleaners employed at this wage.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the excess supply of cleaners after the minimum wage is introduced.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why the total amount earned by all cleaners falls after the minimum wage is introduced.",
+    "marks": 2
+   },
+   {
+    "label": "d",
+    "prompt": "Explain one reason why a trade union of hotel cleaners might have weak bargaining power.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The equilibrium wage is \\$7 an hour, with 600 cleaners employed.\n(b) 700 - 500 = 200 cleaners.\n(c) At \\$7 total earnings were 600 × \\$7 = \\$4,200 an hour. At \\$8 only 500 cleaners are employed, so total earnings are 500 × \\$8 = \\$4,000 an hour. The loss of jobs outweighs the higher wage.\n(d) Cleaning needs few qualifications, so hotels can replace striking cleaners easily. The threat of a strike therefore puts little pressure on hotels to raise wages.",
+  "mark_scheme": "(a) \\$7 (1); 600 cleaners (1). (b) 200 (1). (c) Employment falls from 600 to 500 (1); this outweighs the rise in the wage, or \\$4,200 falls to \\$4,000 an hour (1). (d) Valid reason, for example low skills, few members or high unemployment (1); linked to workers being easy to replace or strikes having little effect (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.3.3",
+  "difficulty": "Standard",
+  "prompt": "Teachers in state schools and engineers in private firms have similar qualifications. Over three years, engineers' wages rise by 18% and teachers' wages rise by 3%. Which reason best explains the difference?",
+  "options": [
+   "Engineers have a lower level of productivity",
+   "The supply of engineers has risen sharply",
+   "State schools need fewer qualified staff",
+   "The government is limiting its spending"
+  ],
+  "answer": "D",
+  "explanation": "Public sector wages are paid by the government, so they can be held down when it limits spending. A larger supply or lower productivity of engineers would tend to hold back engineers' wages, not teachers'."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Some employers wrongly believe that women make poor crane operators, so they offer them fewer jobs. Using demand and supply, how does this discrimination affect the wages of female crane operators?",
+  "options": [
+   "Supply of them is higher, so their wage falls",
+   "Demand for them is lower, so their wage rises",
+   "Demand for them is lower, so their wage falls",
+   "Supply of them is lower, so their wage rises"
+  ],
+  "answer": "C",
+  "explanation": "Employers who discriminate are less willing to hire women, which reduces demand for their labour and lowers their wage. The number of women able to do the job has not changed."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-3.3.3",
+  "difficulty": "Standard",
+  "prompt": "In one country, software developers in the tertiary sector earn six times as much as fruit pickers in the primary sector. Explain two reasons for this difference in wages.",
+  "marks": 4,
+  "model_answer": "First, the supply of software developers is limited, because the work needs years of study and practice, whereas most people can pick fruit with little training. A small supply raises developers' wages and a large supply keeps pickers' wages low. Second, a developer produces something of high value that may be sold to millions of users, so firms are willing to pay more to employ one. A picker adds much less to a farm's revenue, so demand for each picker is weaker.",
+  "mark_scheme": "Developers are more skilled or qualified than pickers (1); so their supply is lower and wage higher (1); developers' output is worth more or demand for their services is growing (1); so firms' demand for their labour is higher (1). Accept developed points on bargaining power, for example pickers are often seasonal and not in a trade union."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.3.4",
+  "difficulty": "Standard",
+  "prompt": "There are vacancies for bricklayers in a capital city, while qualified bricklayers in the north of the country are unemployed. Which policy would deal most directly with this problem?",
+  "options": [
+   "Training bricklayers to use new tools",
+   "Increasing benefits paid to the jobless",
+   "Raising the income tax paid by builders",
+   "Building low-rent homes in the capital"
+  ],
+  "answer": "D",
+  "explanation": "The bricklayers already have the right skills, so the problem is geographical immobility. Affordable housing in the capital makes it easier to move. Training would help only if the skills were wrong."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.3.4",
+  "difficulty": "Standard",
+  "prompt": "Former coal miners are given free courses in their home town so that they can work as wind turbine technicians. What is the most likely effect of the courses?",
+  "options": [
+   "The wages of technicians rise",
+   "Structural unemployment falls",
+   "The number of vacancies rises",
+   "Frictional unemployment rises"
+  ],
+  "answer": "B",
+  "explanation": "The courses raise occupational mobility, so workers from a declining industry can move to a growing one. A larger supply of technicians would tend to lower their wages and fill vacancies."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-3.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Analyse how an increase in the geographical mobility of labour could benefit both workers and firms.",
+  "marks": 5,
+  "model_answer": "Workers who can move easily between regions have a wider choice of jobs. Someone unemployed in an area with few vacancies can move to where firms are hiring, so they spend less time without an income and may find a better paid job. Firms also gain, because they can recruit from the whole country. A larger supply of suitable workers makes vacancies quicker to fill and limits the rise in wages that shortages cause. This lowers costs and allows output to grow.",
+  "mark_scheme": "Workers have access to more job opportunities (1); so they are less likely to be unemployed or can earn higher wages (1); firms can recruit from a larger supply of labour (1); so vacancies are filled faster or with better matched workers (1); which reduces wage pressure or raises output (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.3.5",
+  "difficulty": "Standard",
+  "prompt": "Five workers each make complete kites, and each produces 8 kites a day. The work is then divided so that each worker does one task, and the five workers together produce 90 kites a day. By how many kites a day has output per worker increased?",
+  "options": [
+   "10",
+   "18",
+   "50",
+   "90"
+  ],
+  "answer": "A",
+  "explanation": "Output per worker was 8 and is now 90 ÷ 5 = 18, a rise of 10. The figure of 50 is the rise in total output, from 40 to 90."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.3.5",
+  "difficulty": "Standard",
+  "prompt": "Which rise in a firm's costs is most likely to result from the division of labour?",
+  "options": [
+   "Recruitment costs, as bored workers resign",
+   "Wage costs, as workers lose time changing jobs",
+   "Training costs, as staff learn every task",
+   "Tool costs, as each worker needs a full set"
+  ],
+  "answer": "A",
+  "explanation": "Repeating one task can be dull, so workers may leave and have to be replaced. Specialised workers need less training, share fewer kinds of tool and waste less time moving between tasks."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EC-0455-3.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A firm that repairs mobile phones changes its workshop. Each technician used to do whole repairs. Now one opens the phones, one replaces screens, one replaces batteries and one tests the finished phones.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Define division of labour.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain one way in which the change could raise output per worker.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain one risk to the firm of depending on this system.",
+    "marks": 2
+   },
+   {
+    "label": "d",
+    "prompt": "Discuss whether the technicians will benefit from the change.",
+    "marks": 5
+   }
+  ],
+  "model_answer": "(a) Division of labour is when the production process is split into separate tasks and each worker specialises in one of them.\n(b) A technician who replaces screens all day becomes faster and makes fewer mistakes through practice, so more phones are repaired per worker.\n(c) The stages depend on each other. If the only technician who tests phones is absent, finished phones cannot be returned to customers and the whole workshop slows down.\n(d) Technicians may gain because specialising raises their productivity, which could allow the firm to pay higher wages. They may also become experts in one skill. However, doing one task all day may be boring and reduce job satisfaction. They may also lose their wider skills, which would make it harder to find another repair job. They are more likely to benefit if the firm shares the extra revenue and lets them change tasks from time to time.",
+  "mark_scheme": "(a) Production is split into separate tasks (1); each worker specialises in one task (1). (b) Practice increases speed or skill, or less time is lost between tasks (1); so more phones are repaired per worker in a given time (1). (c) The stages are interdependent, or boredom raises labour turnover (1); so absence at one stage delays all output, or recruitment costs rise (1). (d) Higher productivity or greater skill in one task (1); could lead to higher pay (1); work may be repetitive with lower job satisfaction (1); a narrow range of skills reduces occupational mobility (1); supported judgement (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.4.1",
+  "difficulty": "Intro",
+  "prompt": "A railway company carries passengers between cities. Its shares are owned by private investors and are traded on the stock exchange. How should the company be classified?",
+  "options": [
+   "Public sector and tertiary sector",
+   "Private sector and tertiary sector",
+   "Private sector and secondary sector",
+   "Public sector and secondary sector"
+  ],
+  "answer": "B",
+  "explanation": "It is owned by private investors rather than the government, and transport is a service. Serving the public, or selling shares to the public, does not place a firm in the public sector."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.4.1",
+  "difficulty": "Standard",
+  "prompt": "A tailor with two employees makes wedding outfits to order. Nearby, a large factory produces thousands of identical suits. What advantage is the tailor's firm most likely to have because it is small?",
+  "options": [
+   "It can spread its costs over a large output",
+   "It can obtain discounts by buying cloth in bulk",
+   "It can borrow at a lower rate of interest",
+   "It can adapt quickly to what each customer wants"
+  ],
+  "answer": "D",
+  "explanation": "A small firm can keep close contact with customers and change its product easily. Bulk discounts, cheaper borrowing and spreading costs over a large output are advantages of large firms."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-3.4.1",
+  "difficulty": "ExamLevel",
+  "prompt": "In a country's market for bread there are three large bakery firms and over 2,000 small ones. Analyse why small bakeries can survive even though the large firms have lower average costs.",
+  "marks": 5,
+  "model_answer": "Small bakeries do not have to compete only on price. They can bake special breads for local tastes and give personal service, and some customers will pay more for this. They are also close to where people live, so buyers save time and get fresher bread than they would from a distant factory. In addition, a small firm is easy to manage, because the owner deals directly with staff and can change output the same day if demand changes. This keeps waste low and helps them to stay in business.",
+  "mark_scheme": "Offers specialised products or personal service (1); so some customers will pay a higher price (1); serves a small local market or is conveniently located (1); which large firms may not find worthwhile or cannot serve with equally fresh bread (1); quick decisions or easy control of the firm, or government support for small firms (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.4.2",
+  "difficulty": "Intro",
+  "prompt": "A firm that makes sofas merges with a chain of furniture shops. What type of merger is this?",
+  "options": [
+   "Conglomerate",
+   "Vertical",
+   "Multinational",
+   "Horizontal"
+  ],
+  "answer": "B",
+  "explanation": "The two firms are at different stages of producing and selling the same product, so the merger is vertical. It would be horizontal if two sofa makers joined together."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.4.2",
+  "difficulty": "Standard",
+  "prompt": "A toy manufacturer whose sales are falling merges with a firm that owns dental clinics. What is the main advantage that this type of merger offers?",
+  "options": [
+   "The firm removes its closest competitor",
+   "The firm gains a larger share of the toy market",
+   "The risk of failure is spread over different markets",
+   "The supply of raw materials for toys is secured"
+  ],
+  "answer": "C",
+  "explanation": "This is a conglomerate merger, because the products are unrelated. If toys sell badly, income from dental care may continue. Gaining market share and removing a rival are features of a horizontal merger."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EC-0455-3.4.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Two bus companies, Redline and Coastway, run services on the same routes in a city. Redline carries 45% of the city's bus passengers and Coastway carries 30%. They agree to merge.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Identify the type of merger and give a reason for your answer.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the share of the city's bus passengers that the merged firm would carry, if no passengers changed company.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Discuss whether passengers would benefit from the merger.",
+    "marks": 6
+   }
+  ],
+  "model_answer": "(a) It is a horizontal merger, because both firms are at the same stage of production in the same industry.\n(b) 45% + 30% = 75%.\n(c) Passengers could gain. The merged firm may have economies of scale, for example from buying fuel and buses in larger quantities, which lowers average cost and may allow lower fares. It could also join up timetables and tickets, making travel easier. However, it would carry 75% of passengers and face little competition, so it could raise fares or run fewer buses without losing many customers. It would also have less reason to improve quality. A larger firm may be harder to manage, and if average costs rose fares might go up too. Passengers are likely to benefit only if savings are passed on, which is more likely if the government regulates fares or if other forms of transport compete with buses.",
+  "mark_scheme": "(a) Horizontal (1); same industry and same stage of production (1). (b) 75% (1). (c) Economies of scale lower average cost (1); which could lead to lower fares or better buses (1); less competition or greater market power (1); which could lead to higher fares, less choice or lower quality (1); another developed point such as joined-up services or diseconomies of scale (1); supported judgement (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.4.3",
+  "difficulty": "Standard",
+  "prompt": "A firm's average total cost (ATC) at different levels of weekly output is:\n1,000 units: \\$12\n2,000 units: \\$9\n3,000 units: \\$9\n4,000 units: \\$11\nOver which increase in output does the firm have diseconomies of scale?",
+  "options": [
+   "From 1,000 to 2,000 units",
+   "From 1,000 to 3,000 units",
+   "From 2,000 to 3,000 units",
+   "From 3,000 to 4,000 units"
+  ],
+  "answer": "D",
+  "explanation": "Diseconomies of scale occur when average total cost rises as output rises. This happens only after 3,000 units, when ATC goes up from \\$9 to \\$11. Up to 2,000 units the firm has economies of scale."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.4.3",
+  "difficulty": "Standard",
+  "prompt": "Many watchmaking firms are located in one valley. Which event would be an external economy of scale for a watchmaker there?",
+  "options": [
+   "The firm gets a discount for buying more glass",
+   "The firm hires a specialist finance manager",
+   "A local college starts a course in watch repair",
+   "A bank charges the firm less because it is large"
+  ],
+  "answer": "C",
+  "explanation": "An external economy comes from the growth of the whole industry in the area, so every watchmaker gains from the trained workers. The other events come from the growth of the firm itself, so they are internal economies."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EC-0455-3.4.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A guitar maker grows from one workshop to six factories. At first its average total cost (ATC) falls from \\$80 to \\$52 per guitar. After the sixth factory opens, its ATC rises to \\$58 per guitar.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain two internal economies of scale that could have caused the ATC to fall.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Explain one reason why the ATC rose after the sixth factory opened.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Describe the shape of the firm's ATC curve, with output on the horizontal axis.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The firm could have purchasing economies. Buying wood in large quantities brings discounts, so the cost of materials per guitar falls. It could also have technical economies. A large firm can afford advanced cutting machines and use them fully, which raises output and spreads their cost over many guitars.\n(b) The firm may be difficult to manage. With six factories, messages between managers and workers take longer and mistakes are more common, so output is lost and the cost per guitar rises.\n(c) The curve is U-shaped. It slopes down as output rises while there are economies of scale, reaches a lowest point, then slopes up when diseconomies of scale begin.",
+  "mark_scheme": "(a) Names or describes one internal economy, for example purchasing (1); explains how it lowers ATC (1); names or describes a second, for example technical, financial or managerial (1); explains how it lowers ATC (1). (b) Identifies a diseconomy, for example poor communication, slow decisions or poor worker morale (1); explains how it raises cost per unit (1). (c) Falls at first as output rises, or economies of scale (1); then rises after a minimum, or U-shaped (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.5.1",
+  "difficulty": "Standard",
+  "prompt": "A machine operator's wage rises by 5%. In the same period, training raises each operator's output by 12%. Why might a firm now employ more operators?",
+  "options": [
+   "The supply of operators has increased",
+   "The labour cost of each unit has fallen",
+   "The firm's fixed costs have been reduced",
+   "The price of machinery has fallen as well"
+  ],
+  "answer": "B",
+  "explanation": "Productivity has risen by more than the wage, so each unit of output costs less in labour. Nothing in the information shows that machinery is cheaper, that more operators are available or that fixed costs have changed."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.5.1",
+  "difficulty": "Intro",
+  "prompt": "Fewer tourists visit an island, and hotels there offer fewer jobs to waiters. Which influence on the demand for a factor of production does this show?",
+  "options": [
+   "Demand for the final product",
+   "Productivity of the factor",
+   "Price of a substitute factor",
+   "Availability of the factor"
+  ],
+  "answer": "A",
+  "explanation": "Demand for labour is derived from demand for what it produces. With fewer guests, hotels need fewer waiters, even though the waiters' wage, skills and numbers have not changed."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-3.5.1",
+  "difficulty": "Standard",
+  "prompt": "A dumpling maker receives larger orders. Skilled dumpling folders are scarce in the area, and the cost of leasing automatic folding machines has just fallen. Explain how these three facts are likely to affect the firm's demand for folding machines.",
+  "marks": 4,
+  "model_answer": "Larger orders mean that the firm must produce more, so it needs more factors of production, including machines. Because skilled folders are hard to find, it cannot easily increase output by hiring more labour. Capital is available and its price has fallen, so the firm is likely to substitute machines for workers. All three facts work in the same direction, so demand for the machines will increase.",
+  "mark_scheme": "Higher demand for dumplings raises demand for the factors that make it (1); scarce skilled workers are difficult or expensive to hire (1); cheaper leasing lowers the price of capital (1); so the firm uses more machines in place of labour (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.5.2",
+  "difficulty": "Intro",
+  "prompt": "Which business is most likely to choose labour-intensive production?",
+  "options": [
+   "A power station producing electricity from gas",
+   "A studio weaving carpets to buyers' own designs",
+   "A plant refining crude oil for petrol stations",
+   "A works filling cans with a single soft drink"
+  ],
+  "answer": "B",
+  "explanation": "Each carpet is different and depends on personal skill, so labour is the main input. The other three make large amounts of a standard product, which suits expensive machinery."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.5.2",
+  "difficulty": "Standard",
+  "prompt": "Demand for new cars falls sharply. Why might a capital-intensive car maker find this harder to cope with than a labour-intensive firm would?",
+  "options": [
+   "Its workers have few skills",
+   "More of its costs are fixed",
+   "More of its costs are wages",
+   "Its machinery needs no repairs"
+  ],
+  "answer": "B",
+  "explanation": "Much of the car maker's cost, such as payments for machinery, stays the same when output falls. A labour-intensive firm can cut costs more easily by reducing hours or hiring fewer workers."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-3.5.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Tea leaves on a hillside estate are picked by hand by 400 workers. The owner is considering using harvesting machines, which would need only 60 operators. Discuss whether the estate should change to capital-intensive production.",
+  "marks": 8,
+  "model_answer": "Machines could work faster and for longer than people, so output per worker would rise. The estate would pay 60 operators rather than 400 pickers, and if output is large the cost per kilogram of tea could fall. This would help it to compete on price. Machines also avoid the difficulty of finding enough pickers at busy times.\n\nHowever, machines are expensive to buy, and the estate may have to borrow and pay interest. They must also be maintained, and a breakdown at harvest time could stop production. Pickers can select only the best leaves, whereas a machine cuts good and poor leaves together, so quality and price may fall. Steep hillsides may also be hard for machines to work on. Making over 300 workers redundant could cost the estate money and harm its reputation.\n\nThe decision depends on wages, the type of tea and the land. If wages are rising quickly and the tea is sold cheaply in large quantities, machines may be the better choice. If the estate sells high-quality tea and wages are low, it should continue to use hand pickers.",
+  "mark_scheme": "Machines raise labour productivity or output (1); lower wage bill or lower average cost at high output (1); developed, for example lower prices and greater competitiveness, or no shortage of pickers (1); high purchase cost or need to borrow (1); maintenance costs or risk of breakdown (1); hand picking gives better quality or flexibility on steep land (1); redundancy costs or effect on reputation (1); supported judgement based on wages, quality or scale (1). Maximum 7 marks for a one-sided answer with a judgement."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.5.3",
+  "difficulty": "Standard",
+  "prompt": "In May, a garment factory's 40 workers made 2,000 shirts. In June, 50 workers made 2,400 shirts of the same kind. What happened between May and June?",
+  "options": [
+   "Production fell and labour productivity rose",
+   "Production rose and labour productivity fell",
+   "Production fell and labour productivity fell",
+   "Production rose and labour productivity rose"
+  ],
+  "answer": "B",
+  "explanation": "Production rose from 2,000 to 2,400 shirts. Output per worker fell from 2,000 ÷ 40 = 50 to 2,400 ÷ 50 = 48. Higher total output does not always mean higher productivity."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.5.3",
+  "difficulty": "Standard",
+  "prompt": "For several years, firms in a country have spent less on new machinery than the value of machinery wearing out. What is the most likely effect on labour productivity?",
+  "options": [
+   "It falls, as workers have less and older equipment",
+   "It rises, as firms have lower spending on machinery",
+   "It is unchanged, as the number of workers is the same",
+   "It rises, as more labour is needed for each product"
+  ],
+  "answer": "A",
+  "explanation": "Investment here is too low to replace worn-out capital, so each worker has poorer equipment and produces less per hour. Needing more labour for each product is a sign of lower productivity, not higher."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EC-0455-3.5.3",
+  "difficulty": "Standard",
+  "prompt": "A mushroom grower employs 12 workers, who each work 40 hours a week. Together they pick 7,200 kg of mushrooms a week. The grower then buys adjustable trolleys, and the same workers pick 8,640 kg a week in the same hours.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate labour productivity per worker per hour before the trolleys were bought.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the percentage increase in labour productivity after the trolleys were bought.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain one reason, other than new equipment, why labour productivity could rise.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Total hours = 12 × 40 = 480. Productivity = 7,200 ÷ 480 = 15 kg per worker per hour.\n(b) New productivity = 8,640 ÷ 480 = 18 kg per worker per hour. Percentage increase = (18 - 15) ÷ 15 × 100 = 20%.\n(c) The grower could train the workers in a better picking method. More skilled workers waste less time and damage fewer mushrooms, so each picks more per hour.",
+  "mark_scheme": "(a) 480 worker hours, or 600 kg per worker (1); 15 kg per worker per hour (1). (b) New productivity of 18 kg, or a rise of 1,440 kg with hours unchanged (1); 20% (1). (c) Identifies a cause, for example training, experience, better management or bonus pay (1); explains how it raises output per worker per hour (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.6.1",
+  "difficulty": "Intro",
+  "prompt": "Which cost of running an ice-cream van is a variable cost?",
+  "options": [
+   "The yearly trading licence",
+   "Monthly rent for a freezer",
+   "Milk used in the ice cream",
+   "Insurance for the van"
+  ],
+  "answer": "C",
+  "explanation": "The amount of milk needed changes with the number of ice creams made. Insurance, the licence and the rent must be paid whatever the output, so they are fixed costs."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.6.1",
+  "difficulty": "Standard",
+  "prompt": "A canoe maker produces nothing in January but still has a total cost of \\$4,500 for the month. What does this show?",
+  "options": [
+   "Its variable cost is \\$4,500",
+   "Its fixed cost is \\$4,500",
+   "Its average fixed cost is \\$4,500",
+   "Its average total cost is \\$4,500"
+  ],
+  "answer": "B",
+  "explanation": "When output is zero there is no variable cost, so all of the total cost is fixed. An average cost cannot be worked out, because that would mean dividing by zero."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-3.6.1",
+  "difficulty": "Standard",
+  "prompt": "A student writes: \"Average fixed cost stays the same as output rises, because fixed cost does not change.\" Explain why the student is wrong.",
+  "marks": 3,
+  "model_answer": "The student has confused fixed cost with average fixed cost. It is true that fixed cost, such as factory rent, stays the same as output changes. Average fixed cost, however, is fixed cost divided by output. As output rises, the same total is shared between more units, so average fixed cost falls. For example, rent of \\$1,000 is \\$10 a unit for 100 units but only \\$5 a unit for 200 units.",
+  "mark_scheme": "Fixed cost does not change with output (1); average fixed cost is fixed cost divided by output (1); so it falls as output rises because the same cost is spread over more units, or a correct numerical example (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.6.2",
+  "difficulty": "Standard",
+  "prompt": "A candle maker has a fixed cost of \\$600 a month and an average variable cost of \\$4 per candle. What is its average total cost when it makes 200 candles in a month?",
+  "options": [
+   "\\$3",
+   "\\$4",
+   "\\$7",
+   "\\$10"
+  ],
+  "answer": "C",
+  "explanation": "Average fixed cost is \\$600 ÷ 200 = \\$3. Adding the average variable cost of \\$4 gives \\$7. The answers \\$3 and \\$4 each include only one part of the cost."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.6.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A firm's total cost is \\$900 when it makes 50 lamps and \\$1,260 when it makes 80 lamps. Its average variable cost is the same at both outputs. What is its fixed cost?",
+  "options": [
+   "\\$300",
+   "\\$360",
+   "\\$600",
+   "\\$960"
+  ],
+  "answer": "A",
+  "explanation": "Making 30 more lamps adds \\$360, so the variable cost is \\$12 a lamp. The variable cost of 50 lamps is \\$600, which leaves a fixed cost of \\$900 - \\$600 = \\$300."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EC-0455-3.6.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A pottery's total cost (TC) per day at different levels of output is:\n0 vases: \\$240\n10 vases: \\$340\n20 vases: \\$400\n30 vases: \\$540\n40 vases: \\$840",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Identify the pottery's fixed cost.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the average variable cost when output is 20 vases.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Calculate the output, from those listed, at which average total cost is lowest.",
+    "marks": 3
+   },
+   {
+    "label": "d",
+    "prompt": "Describe how the average fixed cost curve would look if it were drawn from these figures.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) \\$240.\n(b) Variable cost = \\$400 - \\$240 = \\$160. Average variable cost = \\$160 ÷ 20 = \\$8.\n(c) Average total cost is \\$340 ÷ 10 = \\$34, \\$400 ÷ 20 = \\$20, \\$540 ÷ 30 = \\$18 and \\$840 ÷ 40 = \\$21. It is lowest at 30 vases.\n(d) The curve would slope downwards from left to right. It would fall steeply at first, from \\$24 at 10 vases to \\$12 at 20 vases, and then more gently, to \\$8 at 30 and \\$6 at 40, without reaching zero.",
+  "mark_scheme": "(a) \\$240 (1). (b) Variable cost of \\$160 (1); \\$8 (1). (c) Divides total cost by output (1); correct values of \\$34, \\$20, \\$18 and \\$21, allowing one error (1); 30 vases (1). (d) Slopes downwards as output rises (1); falls steeply then more gently, or never reaches zero, or correct values quoted (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.6.3",
+  "difficulty": "Intro",
+  "prompt": "What is a firm's average revenue?",
+  "options": [
+   "Total revenue minus total cost",
+   "Total cost divided by quantity made",
+   "Total revenue divided by quantity sold",
+   "Price multiplied by quantity sold"
+  ],
+  "answer": "C",
+  "explanation": "Average revenue is the revenue received per unit sold, so when every unit has one price it equals that price. Price multiplied by quantity gives total revenue, and revenue minus cost gives profit."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.6.3",
+  "difficulty": "Intro",
+  "prompt": "Which figure is a theatre's total revenue from one performance?",
+  "options": [
+   "The value of all tickets sold that night",
+   "The value of the tickets if every seat were sold",
+   "The value of ticket sales after wages are paid",
+   "The average amount paid by each visitor"
+  ],
+  "answer": "A",
+  "explanation": "Total revenue is all the money received from sales, before any costs are taken away. The average amount paid is average revenue, and empty seats bring in nothing."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-3.6.3",
+  "difficulty": "Standard",
+  "prompt": "A florist says: \"I sold 150 bouquets this week and paid \\$900 for flowers and wages. My total revenue was the \\$1,350 I had left.\" Explain the florist's mistake and work out the correct total revenue.",
+  "marks": 3,
+  "model_answer": "The florist has described profit, not total revenue. Total revenue is all the money received from sales before any costs are taken away. The florist had \\$1,350 left after paying \\$900, so total revenue was \\$1,350 + \\$900 = \\$2,250.",
+  "mark_scheme": "The amount left after costs is profit (1); total revenue is all money received from sales, or price multiplied by quantity (1); \\$2,250 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.6.4",
+  "difficulty": "Standard",
+  "prompt": "A cinema cuts its ticket price from \\$10 to \\$8. Weekly ticket sales rise from 300 to 390. What happens to its weekly total revenue?",
+  "options": [
+   "It falls by \\$600",
+   "It rises by \\$720",
+   "It falls by \\$120",
+   "It rises by \\$120"
+  ],
+  "answer": "D",
+  "explanation": "Total revenue was \\$10 × 300 = \\$3,000 and is now \\$8 × 390 = \\$3,120, a rise of \\$120. The figure of \\$600 counts only the lower price on the first 300 tickets, and \\$720 counts only the 90 extra tickets."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.6.4",
+  "difficulty": "Standard",
+  "prompt": "In one day a zoo sells 60 adult tickets at \\$9 each and 40 child tickets at \\$4 each. What is its average revenue per ticket?",
+  "options": [
+   "\\$6.50",
+   "\\$7.00",
+   "\\$13.00",
+   "\\$17.50"
+  ],
+  "answer": "B",
+  "explanation": "Total revenue is \\$540 + \\$160 = \\$700, and \\$700 ÷ 100 tickets = \\$7. Taking the midpoint of the two prices gives \\$6.50, which ignores the fact that more adult tickets were sold."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "EC-0455-3.6.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A firm sells 480 umbrellas a month at \\$15 each. In the rainy season it raises the price by 20% and its total revenue rises to \\$9,360. Calculate the percentage change in the number of umbrellas sold.",
+  "marks": 4,
+  "model_answer": "New price = \\$15 × 1.20 = \\$18.\nNew quantity sold = \\$9,360 ÷ \\$18 = 520 umbrellas.\nChange in quantity = 520 - 480 = 40 umbrellas.\nPercentage change = 40 ÷ 480 × 100 = 8.3%, an increase.",
+  "mark_scheme": "New price of \\$18 (1); new quantity of 520 (1); divides the change of 40 by 480 (1); increase of 8.3% (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.6.5",
+  "difficulty": "Standard",
+  "prompt": "During a deep recession an airline sells seats for less than their average total cost. It plans to raise fares when demand recovers. Which objective is it most likely to have at present?",
+  "options": [
+   "Profit maximisation",
+   "Growth",
+   "Survival",
+   "Social welfare"
+  ],
+  "answer": "C",
+  "explanation": "Selling below average total cost makes a loss, so the airline is not maximising profit. It accepts the loss for a time so that it still exists when demand returns."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.6.5",
+  "difficulty": "Intro",
+  "prompt": "A state-owned telephone company keeps running a service to remote mountain villages, although the charges never cover the cost. Which objective best explains this decision?",
+  "options": [
+   "Growth in market share",
+   "Social welfare",
+   "Profit maximisation",
+   "Survival of the company"
+  ],
+  "answer": "B",
+  "explanation": "The service loses money but lets villagers call doctors, schools and employers, so the aim is the well-being of people. A public sector firm can follow this aim because the government may cover the loss."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-3.6.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A supermarket company opens 40 new stores in two years and cuts its prices to attract customers. Its profit falls. Analyse why a firm might choose growth even though it reduces profit in the short run.",
+  "marks": 5,
+  "model_answer": "Opening stores and cutting prices raises costs and lowers revenue per item, so profit falls at first. However, a larger firm can gain economies of scale, such as bigger discounts from suppliers, and these reduce its average total cost. It may also win market share from its rivals, and some may leave the market. The firm then has more power to set prices. With lower costs, higher sales and less competition, its profit may be greater in the long run than if it had stayed small. Managers may also prefer growth because running a larger firm brings higher pay and status.",
+  "mark_scheme": "Expansion raises costs or lower prices reduce revenue per item in the short run (1); a larger firm gains economies of scale that reduce average cost (1); a larger market share or fewer competitors gives more market power (1); so profit can be higher in the long run (1); a further reason, for example managers' pay and status or greater ability to survive (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.7.1",
+  "difficulty": "Standard",
+  "prompt": "The number of food trucks in a city centre grows from 5 to 60, each with a different owner. What is the most likely effect on the market?",
+  "options": [
+   "Lower prices and higher profit per truck",
+   "Lower prices and lower profit per truck",
+   "Higher prices and lower quality for buyers",
+   "Higher prices and less choice for buyers"
+  ],
+  "answer": "B",
+  "explanation": "With many rivals, each owner has to keep prices down and quality up to attract buyers, so profit per truck tends to fall. Buyers have more choice, not less."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.7.1",
+  "difficulty": "Standard",
+  "prompt": "What is a possible disadvantage for consumers when a market is made up of a very large number of very small firms?",
+  "options": [
+   "Each firm may restrict output to raise price",
+   "Each firm may ignore the prices of its rivals",
+   "Each firm may have loyal buyers with no choice",
+   "Each firm may miss out on economies of scale"
+  ],
+  "answer": "D",
+  "explanation": "Very small firms may produce at a high average cost, which can keep prices higher than large-scale producers would charge. Restricting output and ignoring rivals are possible only when there is little competition."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-3.7.1",
+  "difficulty": "Standard",
+  "prompt": "Explain two ways in which strong competition between hairdressing salons in a town could benefit their customers.",
+  "marks": 4,
+  "model_answer": "Customers can easily move to another salon, so each salon has a reason to keep its prices low. If one charges more for the same haircut, it will lose customers. Salons also compete on quality. To stand out, they may train staff, open for longer or offer new treatments, so customers receive a better service and have more choice.",
+  "mark_scheme": "Lower prices (1); because customers can switch to rival salons (1); better quality or more choice (1); because salons need to attract customers from rivals, for example by training staff or offering new treatments (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.7.2",
+  "difficulty": "Standard",
+  "prompt": "Only one firm supplies piped water to a region. It raises its price by 10% and loses very few customers. Which feature of a monopoly best explains this?",
+  "options": [
+   "It has to accept the price set by the market",
+   "There are no close substitutes for its product",
+   "It has a lower average cost than its rivals",
+   "New firms are free to enter the industry"
+  ],
+  "answer": "B",
+  "explanation": "Customers have nowhere else to go for piped water, so demand changes little when the price rises. A monopoly has no rivals in its market, sets its own price and is usually protected by barriers to entry."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-3.7.2",
+  "difficulty": "Standard",
+  "prompt": "A government allows a single firm to run a country's electricity cables rather than several competing firms. What is the strongest economic reason for this decision?",
+  "options": [
+   "A single firm is certain to charge the lowest price",
+   "Building several sets of cables would waste resources",
+   "Consumers have a wider choice when one firm is in charge",
+   "A single firm has more reason to improve its service"
+  ],
+  "answer": "B",
+  "explanation": "Duplicate networks would be very costly, and one large firm can spread the cost of a single network over all users. Without competition a monopoly has less reason to improve and may charge high prices."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EC-0455-3.7.2",
+  "difficulty": "ExamLevel",
+  "prompt": "In one country, a single company runs all ferries between the mainland and the islands. Last year it made a profit of \\$90 million on revenue of \\$300 million. New firms have been unable to enter the market because the company owns every harbour terminal.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the company's total cost last year.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Identify, using the information, the barrier to entry in this market.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Explain one way in which the company's high profit could benefit passengers in the future.",
+    "marks": 2
+   },
+   {
+    "label": "d",
+    "prompt": "Discuss whether the government should end the company's monopoly by allowing other ferry firms to use the terminals.",
+    "marks": 6
+   }
+  ],
+  "model_answer": "(a) \\$300 million - \\$90 million = \\$210 million.\n(b) The company owns all the harbour terminals, so new firms have nowhere to land.\n(c) The company could invest its profit in faster and safer ferries, so passengers would have shorter and more comfortable journeys.\n(d) Allowing competition could benefit passengers. Rival firms would have to attract customers, so fares might fall, and services could become more frequent or more reliable. The present company would also have to become more efficient. However, one firm may have economies of scale. If passengers were divided among several firms, each might have a higher average cost and fares might not fall. New firms might also serve only the busiest routes, so small islands could lose their service. Competition is a good idea if there are enough passengers to support several firms, but the government may need to protect the less busy routes.",
+  "mark_scheme": "(a) \\$210 million (1). (b) Ownership of all harbour terminals (1). (c) Profit can finance investment or research (1); giving better quality, safety or lower costs for passengers (1). (d) Competition may lower fares (1); because firms must attract passengers from rivals (1); quality, choice or efficiency may improve (1); the monopoly may have economies of scale that would be lost (1); less busy routes may lose their service, or other developed drawback (1); supported judgement (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.1.1",
+  "difficulty": "Intro",
+  "prompt": "A country has economic growth of 3%, unemployment of 4%, inflation of 14% and a small surplus on the current account of its balance of payments. Which macroeconomic aim is it clearly failing to meet?",
+  "options": [
+   "Balance of payments stability",
+   "Low unemployment",
+   "Stable prices",
+   "Economic growth"
+  ],
+  "answer": "C",
+  "explanation": "Many governments aim for inflation of about 2%, so 14% is far from stable prices. The other figures are close to what many governments would hope for."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.1.1",
+  "difficulty": "Standard",
+  "prompt": "A government succeeds in moving its economy close to full employment. Why might this make balance of payments stability harder to achieve?",
+  "options": [
+   "More workers lead to lower prices of exported goods",
+   "Higher incomes lead to more spending on imports",
+   "Higher incomes lead to more saving in local banks",
+   "More workers lead to less output available to export"
+  ],
+  "answer": "B",
+  "explanation": "When more people have jobs, total spending rises and part of it goes on imports, which can worsen the current account. Employing more workers raises output, so it does not reduce the goods available to export."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-4.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Analyse why a government may find it difficult to achieve both economic growth and environmental sustainability.",
+  "marks": 6,
+  "model_answer": "Economic growth means that more goods and services are produced. This usually needs more energy and raw materials. If power stations burn coal or oil, air pollution and emissions rise. Growth may also use up resources that cannot be replaced, such as minerals, or lead to forests being cleared for farms and roads, so future generations have fewer resources. A government that protects the environment may tax polluting firms or limit logging. This raises firms' costs and may reduce output and employment, so growth slows. The conflict is not certain, because growth also raises tax revenue that can pay for renewable energy, and some growing industries cause little pollution.",
+  "mark_scheme": "Growth increases output, so uses more energy or raw materials (1); which can increase pollution or emissions (1); growth may deplete non-renewable resources or destroy habitats (1); which reduces what is available to future generations (1); policies to protect the environment, such as taxes or regulations, raise firms' costs and can slow growth (1); recognises that the conflict may be reduced, for example by cleaner technology (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.2.1",
+  "difficulty": "Standard",
+  "prompt": "In one year a government collects \\$340 billion in taxes and \\$25 billion from other sources. It spends \\$410 billion. What is its budget position?",
+  "options": [
+   "A surplus of \\$365 billion",
+   "A deficit of \\$45 billion",
+   "A surplus of \\$45 billion",
+   "A deficit of \\$70 billion"
+  ],
+  "answer": "B",
+  "explanation": "Total revenue is \\$340 billion + \\$25 billion = \\$365 billion, which is \\$45 billion less than spending. A deficit of \\$70 billion would leave out the revenue from other sources."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.2.1",
+  "difficulty": "Standard",
+  "prompt": "A government's budget deficit falls from \\$30 billion one year to \\$12 billion the next. What must be true in the second year?",
+  "options": [
+   "Spending was still greater than revenue",
+   "Tax revenue was increased by \\$18 billion",
+   "Revenue had become greater than spending",
+   "Government spending was cut by \\$18 billion"
+  ],
+  "answer": "A",
+  "explanation": "A smaller deficit is still a deficit, so spending exceeded revenue by \\$12 billion. The improvement could have come from lower spending, higher revenue or a mixture of the two."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "EC-0455-4.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A government had a budget surplus of \\$6 billion last year, when its spending was \\$150 billion. This year its revenue falls by 5% and its spending rises by 4%. Calculate this year's budget position and state whether it is a deficit or a surplus.",
+  "marks": 4,
+  "model_answer": "Last year's revenue = \\$150 billion + \\$6 billion = \\$156 billion.\nThis year's revenue = \\$156 billion × 0.95 = \\$148.2 billion.\nThis year's spending = \\$150 billion × 1.04 = \\$156 billion.\nBudget position = \\$148.2 billion - \\$156 billion = -\\$7.8 billion, which is a deficit of \\$7.8 billion.",
+  "mark_scheme": "Last year's revenue of \\$156 billion (1); this year's revenue of \\$148.2 billion (1); this year's spending of \\$156 billion (1); deficit of \\$7.8 billion (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.2.2",
+  "difficulty": "Standard",
+  "prompt": "A government pays for a free vaccination programme for all workers. How is this most likely to increase the country's output?",
+  "options": [
+   "More tax is collected on each vaccine",
+   "Fewer firms need to compete for workers",
+   "Fewer working days are lost through illness",
+   "More workers retire at an earlier age"
+  ],
+  "answer": "C",
+  "explanation": "Healthier workers are absent less often and are more productive while at work. Earlier retirement would reduce the labour force and so reduce possible output."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.2.2",
+  "difficulty": "Standard",
+  "prompt": "Why do governments, rather than private firms, usually pay for a country's defence?",
+  "options": [
+   "Defence spending always raises economic growth",
+   "The cost of defence falls as more people use it",
+   "People could be protected without paying for it",
+   "Private firms are not able to employ soldiers"
+  ],
+  "answer": "C",
+  "explanation": "Defence is a public good. Nobody can be kept from its protection, so people have no reason to pay a private firm, and a firm could not make a profit from supplying it."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EC-0455-4.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A government spends its annual budget as follows: 30% on education, 25% on healthcare, 20% on state benefits, 15% on roads and railways and 10% on other areas. Total spending is \\$80 billion. Next year it plans to move \\$4 billion from state benefits to education.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the planned spending on state benefits next year.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain one reason why governments spend money on roads and railways.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Analyse the possible effects of moving \\$4 billion from state benefits to education.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) This year's spending on benefits is 20% of \\$80 billion = \\$16 billion. Next year it will be \\$16 billion - \\$4 billion = \\$12 billion.\n(b) Good transport links lower the time and cost of moving goods and workers. Firms' costs fall, so they can produce more and may be more competitive.\n(c) People who depend on benefits, such as the unemployed, will have less income. They may be unable to afford basic needs, so poverty may rise in the short run. More spending on education can pay for teachers and equipment, so future workers will have better skills. They will be more productive and able to earn higher wages, which can raise economic growth and reduce poverty in the long run.",
+  "mark_scheme": "(a) \\$16 billion this year (1); \\$12 billion next year (1). (b) Reduces transport time or cost, or creates jobs (1); so firms' costs fall, output rises or incomes rise (1). (c) People receiving benefits have lower incomes (1); so poverty or inequality may rise, or total demand may fall (1); better education raises skills or productivity (1); so future output, employment or earnings may rise (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.2.3",
+  "difficulty": "Standard",
+  "prompt": "Under one tax, a person with an income of \\$20,000 pays \\$2,000 and a person with an income of \\$50,000 pays \\$4,000. How should this tax be classified?",
+  "options": [
+   "Redistributive",
+   "Progressive",
+   "Regressive",
+   "Proportional"
+  ],
+  "answer": "C",
+  "explanation": "The first person pays 10% of income and the second pays 8%. A tax is regressive when the percentage of income taken falls as income rises, even if the amount of money paid goes up."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A government places a tax on energy drinks to discourage people from buying them. Demand for energy drinks is very price-inelastic. What is the most likely result?",
+  "options": [
+   "Consumption falls a great deal, but the price is unchanged",
+   "Tax revenue rises, but consumption falls only a little",
+   "Consumption rises, because producers pay the whole tax",
+   "Tax revenue falls, because consumption falls a great deal"
+  ],
+  "answer": "B",
+  "explanation": "When demand is price-inelastic, a higher price causes a smaller percentage fall in quantity. The tax raises a lot of money but is weak at discouraging consumption, and producers can pass most of it on to buyers."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EC-0455-4.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "In one country, income tax is charged at 0% on the first \\$10,000 of annual income, 20% on income between \\$10,000 and \\$30,000, and 40% on income above \\$30,000. The government also charges a 15% sales tax on most goods.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the income tax paid by a person who earns \\$45,000 a year.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why this income tax is progressive.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Identify which of the two taxes is indirect and give a reason.",
+    "marks": 2
+   },
+   {
+    "label": "d",
+    "prompt": "Analyse how raising the 40% rate to 55% could affect workers and the economy.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) Tax on income between \\$10,000 and \\$30,000 = 20% × \\$20,000 = \\$4,000. Tax on income above \\$30,000 = 40% × \\$15,000 = \\$6,000. Total = \\$10,000.\n(b) A progressive tax takes a larger percentage of income as income rises. Someone earning \\$20,000 pays \\$2,000, which is 10%, but someone earning \\$45,000 pays \\$10,000, which is about 22%.\n(c) The sales tax is indirect, because it is placed on spending. Shops pay it to the government but can pass it on to consumers in higher prices.\n(d) Workers with high incomes would keep less of what they earn above \\$30,000. Some may work fewer hours, turn down promotion or move abroad, which would reduce the supply of skilled labour and the output of the economy. However, the government may collect more revenue, which it could spend on benefits or services for people on low incomes, so income would be shared more equally.",
+  "mark_scheme": "(a) \\$4,000 or \\$6,000 correctly calculated (1); \\$10,000 (1). (b) The percentage of income paid in tax rises as income rises (1); supported by the rising rates or by figures (1). (c) Sales tax (1); it is charged on spending or can be passed on to consumers (1). (d) High earners have lower disposable income or less incentive to work (1); so labour supply, output or total demand may fall (1); tax revenue may rise (1); so income can be redistributed or public services improved (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.2.4",
+  "difficulty": "Intro",
+  "prompt": "Which action is an example of fiscal policy?",
+  "options": [
+   "Raising the rate of interest on bank loans",
+   "Increasing the quantity of banknotes in circulation",
+   "Buying foreign currency to lower the exchange rate",
+   "Raising government spending on road repairs"
+  ],
+  "answer": "D",
+  "explanation": "Fiscal policy uses government spending and taxation. Changing interest rates, the exchange rate or the money supply is monetary policy."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.2.4",
+  "difficulty": "Intro",
+  "prompt": "What is meant by fiscal policy?",
+  "options": [
+   "Using taxes and government spending to influence the economy",
+   "Using laws and regulations to change how firms behave",
+   "Using the government budget to pay for public services only",
+   "Using interest rates and the money supply to influence demand"
+  ],
+  "answer": "A",
+  "explanation": "Fiscal policy is about changing taxation and government spending to affect the economy, usually through total demand. Paying for services is one use of the budget, but the policy also covers taxation and has wider aims."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-4.2.4",
+  "difficulty": "Intro",
+  "prompt": "A newspaper reports two decisions on one day. The government cuts the tax on company profits, and the central bank lowers its rate of interest. Explain which decision is fiscal policy and why the other is not.",
+  "marks": 3,
+  "model_answer": "The cut in the tax on company profits is fiscal policy, because fiscal policy is the use of taxation and government spending to influence the economy. The lower interest rate is not fiscal policy. It changes the cost of borrowing and the reward for saving, so it is a monetary policy measure.",
+  "mark_scheme": "The cut in tax on profits is fiscal policy (1); because fiscal policy uses changes in taxes or government spending (1); the interest rate is a monetary policy measure (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.2.5",
+  "difficulty": "Standard",
+  "prompt": "Which pair of measures would increase total demand in an economy the most?",
+  "options": [
+   "Raising income tax and raising spending on schools",
+   "Cutting income tax and reducing spending on schools",
+   "Raising income tax and reducing spending on schools",
+   "Cutting income tax and raising spending on schools"
+  ],
+  "answer": "D",
+  "explanation": "Lower income tax leaves households with more to spend, and higher government spending adds directly to demand. In two of the other pairs one measure works against the other."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.2.5",
+  "difficulty": "Standard",
+  "prompt": "In the same year, a government raises its spending by \\$5 billion and raises taxes so that it collects an extra \\$8 billion. What happens to its budget?",
+  "options": [
+   "A deficit would grow by \\$3 billion",
+   "A deficit would shrink by \\$3 billion",
+   "A surplus would shrink by \\$3 billion",
+   "A surplus would grow by \\$13 billion"
+  ],
+  "answer": "B",
+  "explanation": "Revenue rises by \\$3 billion more than spending. This makes a deficit \\$3 billion smaller, or a surplus \\$3 billion larger. Adding the two changes to get \\$13 billion is a mistake, because they affect the budget in opposite directions."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-4.2.5",
+  "difficulty": "Standard",
+  "prompt": "Describe one tax change and one change in government spending that a government could use to reduce total demand, and explain how each would work.",
+  "marks": 4,
+  "model_answer": "The government could raise the rate of income tax. Workers would have less disposable income, so they would spend less on goods and services. It could also delay building new hospitals. This would directly reduce government spending, and construction firms and their workers would receive less income, so they would spend less too.",
+  "mark_scheme": "Names a suitable tax increase, for example income tax or sales tax (1); explains that disposable income or consumer spending falls, or firms invest less (1); names a suitable spending cut (1); explains that it directly reduces demand or lowers the incomes of those who would have received it (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.2.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A government cuts income tax to reduce unemployment, but unemployment hardly changes. Which fact would best explain this result?",
+  "options": [
+   "Firms had many machines and workers standing idle",
+   "Households spent the extra income at local firms",
+   "Households saved most of the extra income",
+   "Firms had expected sales to rise after the tax cut"
+  ],
+  "answer": "C",
+  "explanation": "If the extra income is saved, total demand and the demand for workers hardly rise. Idle machines and workers, local spending and confident firms would all help the tax cut to create jobs."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.2.6",
+  "difficulty": "Standard",
+  "prompt": "To reduce inflation, a government makes large cuts in its spending. Which other macroeconomic aim is most likely to be harmed by this?",
+  "options": [
+   "Balance of payments stability",
+   "Price stability",
+   "A smaller budget deficit",
+   "Full employment"
+  ],
+  "answer": "D",
+  "explanation": "Lower government spending reduces total demand, so firms may need fewer workers. The current account may improve as people buy fewer imports. A smaller budget deficit is a likely result, not an aim that is harmed."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-4.2.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A country has low inflation, falling output and an unemployment rate of 11%. Its government decides to spend more on building railways. Discuss whether this policy will help the government to achieve its macroeconomic aims.",
+  "marks": 8,
+  "model_answer": "The spending should help to reduce unemployment. Construction firms will need more workers, and those workers will spend their wages in shops and on services, so other firms will also hire. Total demand and output will rise, giving economic growth. As inflation is low and there are many unemployed workers, firms can produce more without large price rises. In the long run, better railways lower firms' transport costs, which increases the economy's capacity.\n\nHowever, railways take years to plan and build, so few jobs may appear quickly. The unemployed may not have engineering skills, and some work may go to foreign firms. As incomes rise, people may buy more imports, which would worsen the current account. The government may also need to borrow, and the interest would have to be paid in the future.\n\nThe policy is likely to help growth and employment, since the economy has spare resources. Its success depends on how quickly the work starts and on whether unemployed people have, or are given, the right skills.",
+  "mark_scheme": "Higher government spending raises total demand (1); creates jobs and lowers unemployment (1); raises output or economic growth (1); low inflation or spare resources limit the risk of rising prices, or better transport raises productive capacity (1); time taken to plan and build (1); skills shortages or a rise in imports limit the benefit (1); borrowing or opportunity cost of the spending (1); supported judgement (1). Maximum 7 marks for a one-sided answer with a judgement."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.3.1",
+  "difficulty": "Intro",
+  "prompt": "Which item is part of a country's money supply?",
+  "options": [
+   "Unused limits on credit cards",
+   "Jewellery made of gold",
+   "Shares in local companies",
+   "Deposits in bank accounts"
+  ],
+  "answer": "D",
+  "explanation": "The money supply includes notes, coins and bank deposits, because these can be used to make payments. Shares and gold must be sold first, and an unused credit limit is only a chance to borrow."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.3.1",
+  "difficulty": "Intro",
+  "prompt": "Which statement defines monetary policy?",
+  "options": [
+   "Decisions on interest rates, the money supply and the exchange rate",
+   "Decisions on training, privatisation and the regulation of firms",
+   "Decisions on wages, prices and output made by large private firms",
+   "Decisions on direct taxes, indirect taxes and government spending"
+  ],
+  "answer": "A",
+  "explanation": "Monetary policy influences the economy through interest rates, the money supply and the exchange rate. Decisions on taxes and government spending are fiscal policy, and training and privatisation are supply-side measures."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-4.3.1",
+  "difficulty": "Intro",
+  "prompt": "Define the money supply and explain the difference between the money supply and monetary policy.",
+  "marks": 3,
+  "model_answer": "The money supply is the total amount of money in an economy at a particular time, including notes, coins and bank deposits. It is a quantity that can be measured. Monetary policy is a set of actions, usually taken by the central bank, to influence the economy by changing interest rates, the exchange rate or the money supply itself.",
+  "mark_scheme": "The money supply is the total amount of money in an economy at a given time (1); including notes, coins and bank deposits (1); monetary policy is action to influence the economy, for example by changing the money supply, interest rates or the exchange rate (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A central bank sells large amounts of its own currency in order to buy US dollars. What is it most likely to be trying to do?",
+  "options": [
+   "Lower the foreign exchange rate of its currency",
+   "Raise the foreign exchange rate of its currency",
+   "Reduce the money supply inside the United States",
+   "Raise the rate of interest paid by home borrowers"
+  ],
+  "answer": "A",
+  "explanation": "Selling its own currency increases the supply of it on the foreign exchange market, which pushes its price down. To raise the exchange rate the central bank would buy its own currency with its dollars."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.3.2",
+  "difficulty": "Standard",
+  "prompt": "Which pair of monetary policy measures would increase total demand?",
+  "options": [
+   "A higher interest rate and a larger money supply",
+   "A lower interest rate and a smaller money supply",
+   "A higher interest rate and a smaller money supply",
+   "A lower interest rate and a larger money supply"
+  ],
+  "answer": "D",
+  "explanation": "A lower interest rate makes borrowing cheaper and saving less rewarding, and a larger money supply makes more money available to lend and spend. In a mixed pair the two measures pull against each other."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-4.3.2",
+  "difficulty": "Standard",
+  "prompt": "Explain two ways in which a rise in the rate of interest could reduce spending by a family that has a large variable-rate loan on its home.",
+  "marks": 4,
+  "model_answer": "First, the payments on the home loan will rise. More of the family's income goes to the bank each month, so less is left for goods and services. Second, saving becomes more rewarding and new borrowing becomes more expensive. The family may therefore put more money into its savings account and delay buying things on credit, such as a car.",
+  "mark_scheme": "Payments on the existing loan rise (1); so the family has less income left to spend (1); new borrowing costs more or saving earns more (1); so the family delays purchases on credit or saves a larger part of its income (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.3.3",
+  "difficulty": "Standard",
+  "prompt": "A central bank raises interest rates to reduce inflation. Which chain of events is it hoping for?",
+  "options": [
+   "Borrowing rises, total demand rises, prices rise more slowly",
+   "Saving rises, total demand rises, prices rise more slowly",
+   "Saving falls, total demand falls, prices rise more slowly",
+   "Borrowing falls, total demand falls, prices rise more slowly"
+  ],
+  "answer": "D",
+  "explanation": "Higher rates make loans dearer and saving more attractive, so spending falls. With weaker demand, firms find it harder to raise prices. More borrowing or higher demand would push prices up faster."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A country's inflation is caused by a rise in the world price of oil. Why might a higher rate of interest be a poor way of dealing with it?",
+  "options": [
+   "It lowers the world price but not the home price",
+   "It cuts demand at home but not the cost of oil",
+   "It makes saving less attractive to home households",
+   "It raises demand at home and lowers import costs"
+  ],
+  "answer": "B",
+  "explanation": "The cause is higher costs, not too much demand at home. A higher interest rate reduces spending and may raise unemployment, while oil stays expensive on world markets."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EC-0455-4.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A country's economy has not grown for a year. Unemployment is 9% and inflation is 1%. The central bank cuts its interest rate from 5% to 2%.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain how the lower interest rate could increase investment by firms.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain how the lower interest rate could help the country's exporters.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Explain one reason why the cut in the interest rate might not reduce unemployment.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Loans cost less, so buying new machines on credit is cheaper. More investment projects become profitable and firms carry out more of them.\n(b) Savers can now earn more in other countries, so some sell the currency to move their money abroad. The supply of the currency rises, demand for it falls and it depreciates. Exports become cheaper for foreign buyers, so exporters should sell more.\n(c) Firms may expect sales to remain weak. If they lack confidence, they will not borrow or hire more workers even though loans are cheap.",
+  "mark_scheme": "(a) Borrowing costs fall (1); so more investment is profitable or affordable (1). (b) Money flows out as returns to saving are lower (1); the currency depreciates (1); exports become cheaper abroad so demand for them rises (1). (c) Identifies a reason, for example low confidence, banks unwilling to lend, a time lag or structural unemployment (1); explains why jobs are not created as a result (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.4.1",
+  "difficulty": "Intro",
+  "prompt": "What is the purpose of supply-side policy?",
+  "options": [
+   "To increase the economy's productive potential",
+   "To increase the amount of money in circulation",
+   "To increase the revenue collected from imports",
+   "To increase total spending by households"
+  ],
+  "answer": "A",
+  "explanation": "Supply-side policy aims to raise the quantity or quality of resources so that the economy can produce more. Raising spending or the amount of money works on demand instead."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.4.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Which policy would shift a country's production possibility curve (PPC) outwards and so is best described as a supply-side policy?",
+  "options": [
+   "Raising the rate of interest for borrowers",
+   "Raising the tax on imported clothing",
+   "Buying foreign currency with home currency",
+   "Paying for engineering apprenticeships"
+  ],
+  "answer": "D",
+  "explanation": "Apprenticeships improve the quality of labour, so the economy is able to produce more. Higher interest rates and currency sales are monetary policy, and a tax on imports restricts trade."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-4.4.1",
+  "difficulty": "Standard",
+  "prompt": "A government spends \\$2 billion on widening the main road between a port and an industrial region. Explain why this can be described as both a fiscal policy measure and a supply-side policy measure.",
+  "marks": 4,
+  "model_answer": "It is fiscal policy because it is a change in government spending, which adds to total demand while the road is being built. It is also supply-side policy because the wider road is an improvement in infrastructure. Lorries can move goods to the port faster and at lower cost, so firms can produce more and the productive capacity of the economy rises.",
+  "mark_scheme": "It is a change in government spending (1); which influences total demand (1); it improves infrastructure or firms' efficiency (1); so total supply or productive capacity rises (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.4.2",
+  "difficulty": "Intro",
+  "prompt": "Long-distance coach routes used to be open only to firms with one of eight government licences. The government abolishes the licences, and 35 new firms begin to run services. Which supply-side measure is this?",
+  "options": [
+   "Labour market reform",
+   "Deregulation",
+   "Infrastructure spending",
+   "Privatisation"
+  ],
+  "answer": "B",
+  "explanation": "Removing rules that limit entry to a market is deregulation. It would be privatisation only if the government sold a state-owned coach company to the private sector."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.4.2",
+  "difficulty": "ExamLevel",
+  "prompt": "An unemployed person receives a benefit of \\$150 a week, which stops when they start work. They are offered a job paying \\$200 a week, on which income tax is 25%. Which change would give them a clear financial reason to accept the job?",
+  "options": [
+   "Raising the income tax rate to 30%",
+   "Cutting the income tax rate to 10%",
+   "Cutting the job's pay to \\$180 a week",
+   "Raising the benefit to \\$160 a week"
+  ],
+  "answer": "B",
+  "explanation": "At present the job pays \\$150 after tax, the same as the benefit. With tax at 10% the worker keeps \\$180 and is \\$30 a week better off. Each of the other changes makes work pay less than the benefit."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EC-0455-4.4.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A government sells its loss-making postal service to private investors.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Identify this supply-side policy measure.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Explain two reasons why the postal service might become more efficient after the sale.",
+    "marks": 4
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why one group of people might lose from the sale.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Privatisation.\n(b) Private owners want to make a profit, so they have a reason to cut waste and find cheaper ways of sorting and delivering letters. The service may also face competition from other delivery firms without government money to cover its losses, so it must improve quality or lose customers.\n(c) People in remote villages might lose. Deliveries there cost a lot and earn little, so a firm aiming for profit may charge more or deliver less often.",
+  "mark_scheme": "(a) Privatisation (1). (b) Profit motive (1); gives a reason to cut costs or raise productivity (1); competition or loss of government support (1); means it must be efficient or improve quality to survive (1). (c) Identifies a group, for example rural customers or postal workers (1); explains the loss, such as higher prices, fewer deliveries or redundancy (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.4.3",
+  "difficulty": "Standard",
+  "prompt": "Why might a large programme of worker training help a government to control inflation in the long run?",
+  "options": [
+   "Higher wages raise the cost of producing each unit",
+   "Higher productivity lowers firms' costs per unit",
+   "Higher skills reduce the supply of qualified labour",
+   "Higher spending on training reduces total demand"
+  ],
+  "answer": "B",
+  "explanation": "Better-trained workers produce more per hour, so the labour cost of each unit falls and firms have less need to raise prices. Spending on training adds to total demand at first rather than reducing it."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.4.3",
+  "difficulty": "Standard",
+  "prompt": "A government facing an election in six months wants a rapid fall in unemployment. Why is spending on primary schools unlikely to achieve this?",
+  "options": [
+   "It lowers the quality of the labour force",
+   "The benefits take many years to appear",
+   "It reduces the productivity of the economy",
+   "The benefits go only to skilled workers"
+  ],
+  "answer": "B",
+  "explanation": "Better primary education raises productivity only when the children start work. Supply-side measures can be powerful, but many of them work slowly."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-4.4.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A government wants to improve the current account of its balance of payments. Analyse how supply-side policy measures could help it to do so.",
+  "marks": 6,
+  "model_answer": "Training workers raises their skills and productivity, so the cost of making each product falls. Firms can then sell exports at lower prices, and foreign demand for them should rise. Better quality products also attract foreign buyers. Spending on ports and roads reduces the cost and time of delivering exports. Lower taxes on company profits leave firms with more money and more reason to invest in new technology, so home products can compete with imports, and home consumers may buy fewer foreign goods. With higher export revenue and lower import spending, the current account improves.",
+  "mark_scheme": "Names a relevant measure, for example training (1); explains that it raises productivity or quality (1); so costs or prices of exports fall and demand for them rises (1); names a second relevant measure, for example infrastructure or lower taxes on profits (1); explains how it lowers costs or encourages investment (1); higher export revenue or lower import spending improves the current account (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.5.1",
+  "difficulty": "Intro",
+  "prompt": "In which situation has a country had economic growth?",
+  "options": [
+   "Its government's tax rates have been raised",
+   "Its output of goods and services has risen",
+   "Its general level of prices has risen",
+   "Its population has risen through migration"
+  ],
+  "answer": "B",
+  "explanation": "Economic growth is an increase in the output of an economy, measured by real GDP. Prices, population and tax rates can all rise while output stays the same or falls."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.5.1",
+  "difficulty": "Standard",
+  "prompt": "A country produced exactly the same quantities of every good and service in two years, but average prices were 5% higher in the second year. A minister claims that the economy grew by 5%. Why is the minister wrong?",
+  "options": [
+   "Growth can be measured only over ten years",
+   "Output fell, because prices were higher",
+   "Output did not rise, only its value in money",
+   "Growth should include the change in population"
+  ],
+  "answer": "C",
+  "explanation": "Economic growth means a rise in real output. The same quantities sold at higher prices increase the money value of output, but nothing extra has been produced."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EC-0455-4.5.1",
+  "difficulty": "Standard",
+  "prompt": "Define economic growth. Explain the difference between actual output rising because idle factories reopen and an increase in an economy's potential output.",
+  "marks": 3,
+  "model_answer": "Economic growth is an increase in the output of goods and services in an economy over time. When idle factories reopen, the economy produces more by using resources that it already had. Potential output rises only when the quantity or quality of resources increases, so that the maximum the economy could produce is higher.",
+  "mark_scheme": "Economic growth is an increase in an economy's output or real GDP over time (1); reopening factories uses existing unemployed resources (1); potential output rises when the quantity or quality of resources increases (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.5.2",
+  "difficulty": "Standard",
+  "prompt": "A country's nominal GDP rises by 7% in a year when its price level rises by 4%. What is the best estimate of the change in its real GDP?",
+  "options": [
+   "A fall of 3%",
+   "A rise of 11%",
+   "A rise of 3%",
+   "A rise of 28%"
+  ],
+  "answer": "C",
+  "explanation": "Real GDP removes the effect of inflation. About 4 percentage points of the 7% rise come from higher prices, which leaves a rise in output of about 3%. The two figures should not be added."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EC-0455-4.5.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A country had economic growth of 3% in year 1. Its real GDP in years 1 to 4 was \\$200 billion, \\$210 billion, \\$214 billion and \\$213 billion. In which year or years was the economic growth rate positive but lower than in the year before?",
+  "options": [
+   "Years 3 and 4",
+   "Year 3 only",
+   "Year 4 only",
+   "Years 2 and 3"
+  ],
+  "answer": "B",
+  "explanation": "Growth was 5% in year 2, about 1.9% in year 3 and negative in year 4. Real GDP was still rising in year 3, but more slowly. In year 4 output fell."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "EC-0455-4.5.2",
+  "difficulty": "Standard",
+  "prompt": "A country's real GDP was \\$640 billion in 2023 and \\$672 billion in 2024. Calculate the rate of economic growth in 2024 and explain why real GDP is used rather than nominal GDP.",
+  "marks": 4,
+  "model_answer": "Change in real GDP = \\$672 billion - \\$640 billion = \\$32 billion.\nGrowth rate = 32 ÷ 640 × 100 = 5%.\nReal GDP is used because it has been adjusted for inflation. It shows the change in the quantity of goods and services produced, whereas nominal GDP can rise simply because prices are higher.",
+  "mark_scheme": "Change of \\$32 billion divided by \\$640 billion (1); 5% (1); real GDP is adjusted for inflation (1); so it shows changes in output rather than changes in prices (1)."
+ }
+]

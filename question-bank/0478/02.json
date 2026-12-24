@@ -1,0 +1,1554 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-4.1.2",
+  "difficulty": "Intro",
+  "prompt": "A user listens to music while a large file downloads and a letter is being typed. Which function of the operating system makes this possible?",
+  "options": [
+   "Managing user accounts",
+   "Managing files",
+   "Managing multitasking",
+   "Providing system security"
+  ],
+  "answer": "C",
+  "explanation": "The operating system shares the CPU's time between several programs, so that they appear to run at the same moment. This is managing multitasking."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-4.1.2",
+  "difficulty": "Standard",
+  "prompt": "A dentist plugs a new X-ray sensor into a computer. What does the operating system do so that the two can work together?",
+  "options": [
+   "Uses a driver to let the computer communicate with the sensor",
+   "Moves the sensor's images to a cloud storage provider",
+   "Gives the sensor its own user account and password",
+   "Rewrites the sensor's firmware in a high-level language"
+  ],
+  "answer": "A",
+  "explanation": "Managing peripherals and drivers is a function of the operating system. The driver translates between the computer and the device."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-4.1.2",
+  "difficulty": "Standard",
+  "prompt": "Three receptionists at a hospital share one computer. The operating system carries out many functions while they work.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Identify the function of the operating system in each case.\nCase 1: each receptionist logs in and sees only their own desktop and settings\nCase 2: a document is renamed and moved to another folder\nCase 3: two open programs are kept from using the same area of RAM",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "One receptionist finds it hard to type commands. Explain how the operating system's interface can help.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Case 1: managing user accounts. Case 2: managing files. Case 3: managing memory.\n(b) The operating system can provide a graphical user interface. The receptionist can then use the computer by choosing icons and menus, without having to remember and type commands.",
+  "mark_scheme": "(a) managing user accounts (1); managing files (1); managing memory (1)\n(b) the operating system can provide a graphical interface (1); icons and menus are selected, so commands do not have to be learnt or typed (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-4.1.3",
+  "difficulty": "Standard",
+  "prompt": "In which order do these start when a computer is switched on?",
+  "options": [
+   "Operating system, bootloader, application software",
+   "Bootloader, operating system, application software",
+   "Bootloader, application software, operating system",
+   "Application software, bootloader, operating system"
+  ],
+  "answer": "B",
+  "explanation": "The bootloader is firmware that runs directly on the hardware and loads the operating system. Applications are then run on the operating system."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-4.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A fault damages the bootloader of a tablet. The rest of its hardware and all its stored files are undamaged. What happens when the tablet is switched on?",
+  "options": [
+   "The applications open, but they cannot save any files",
+   "The operating system starts, but it cannot open applications",
+   "The operating system is not loaded, so no applications can run",
+   "The tablet starts normally, because the files are undamaged"
+  ],
+  "answer": "C",
+  "explanation": "Each layer depends on the one beneath it. Without the bootloader the operating system cannot be loaded, and without the operating system there is no platform for the applications."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-4.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A designer opens a drawing application on a laptop. Explain how the hardware, the firmware and the operating system each make it possible for the application to run.",
+  "marks": 4,
+  "model_answer": "The hardware, such as the CPU and RAM, physically carries out and stores the instructions. The firmware includes the bootloader, which runs on the hardware when the laptop is switched on and loads the operating system. The operating system runs on the firmware and provides the platform on which the application runs. It also manages the hardware for the application, for example by giving it some memory.",
+  "mark_scheme": "hardware carries out or stores the instructions (1); the bootloader or firmware runs on the hardware and loads the operating system (1); the operating system provides the platform for the application (1); the operating system manages resources, such as memory and peripherals, for the application (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-4.1.4",
+  "difficulty": "Intro",
+  "prompt": "Which event causes a software interrupt?",
+  "options": [
+   "A key is pressed on the keyboard",
+   "The mouse is moved across the desk",
+   "A printer runs out of paper",
+   "A program tries to divide by zero"
+  ],
+  "answer": "D",
+  "explanation": "Dividing by zero is an error produced by a running program, so it is a software interrupt. The other events come from hardware devices."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-4.1.4",
+  "difficulty": "Standard",
+  "prompt": "The CPU has just finished an interrupt service routine. No other interrupts are waiting. What does the CPU do next?",
+  "options": [
+   "Restarts the program from its first instruction",
+   "Returns to the task it was carrying out before",
+   "Waits for the user to choose a new program",
+   "Clears the RAM and fetches the program again"
+  ],
+  "answer": "B",
+  "explanation": "The CPU's place in the original task was saved before the interrupt was serviced. It is now restored, so the task continues from the point where it stopped."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-4.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A lawyer is editing a contract while a long document prints. The printer runs out of paper. Describe how an interrupt is used from this moment until the lawyer sees a message on the screen.",
+  "marks": 5,
+  "model_answer": "The printer sends an interrupt signal to the CPU. The operating system checks the priority of the interrupt against the task now being carried out. The CPU stops its current task and saves its place. The interrupt service routine for this interrupt is then run, and it displays the message asking for paper. When the routine has finished, the CPU goes back to the task it had stopped.",
+  "mark_scheme": "the printer generates an interrupt signal (1); the signal is sent to the CPU and its priority is checked (1); the current task is paused and its state is saved (1); the correct interrupt service routine is run, which displays the message (1); the CPU returns to the saved task (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-4.2.1",
+  "difficulty": "Standard",
+  "prompt": "A quiz program written in a high-level language must run on three computers with different types of CPU. Why is a high-level language a good choice?",
+  "options": [
+   "Its instructions are carried out without being translated",
+   "It gives the programmer direct control of each register",
+   "The same source code can be translated for each type of CPU",
+   "The source code is stored as binary, so any CPU can use it"
+  ],
+  "answer": "C",
+  "explanation": "High-level languages are machine independent. The code can be translated into the machine code of each CPU, but it must always be translated before it runs. Direct control of registers is a feature of low-level languages."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-4.2.1",
+  "difficulty": "Standard",
+  "prompt": "Which programming task gives the best reason for using a low-level language?",
+  "options": [
+   "Writing a payroll program that five programmers will update",
+   "Controlling a motor's hardware directly with very little memory",
+   "Writing a revision app that runs on many types of phone",
+   "Teaching beginners how to write a simple number game"
+  ],
+  "answer": "B",
+  "explanation": "A low-level language can manipulate the hardware directly and can make efficient use of memory. The other tasks need code that is easy to read or that runs on many machines, which suits a high-level language."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-4.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A company makes a tiny sensor unit that is attached to a racing bicycle. It has very little memory and must react to its hardware quickly. The company also wants a phone app that shows the results. Recommend a high-level or a low-level language for each program, and justify your choices.",
+  "marks": 6,
+  "model_answer": "The sensor unit should be programmed in a low-level language. The programmer can control the hardware directly, and the finished program can be small and fast enough for the limited memory. The phone app should be written in a high-level language. The code is closer to English, so it is easier to read, write and debug. It is also machine independent, so the same code can be used for different types of phone.",
+  "mark_scheme": "low-level language for the sensor unit (1); it allows direct manipulation of the hardware (1); the program can use less memory or run faster (1); high-level language for the app (1); it is easier to read, write or debug (1); it is machine independent, so it can run on different types of phone (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-4.2.2",
+  "difficulty": "Intro",
+  "prompt": "A program contains these instructions.\nLDD 64\nADD #5\nSTO 65\nWhich translator does it need?",
+  "options": [
+   "Compiler",
+   "Interpreter",
+   "Assembler",
+   "Linker"
+  ],
+  "answer": "C",
+  "explanation": "LDD, ADD and STO are mnemonics, so this is assembly language. An assembler translates assembly language into machine code. Compilers and interpreters translate high-level languages."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-4.2.2",
+  "difficulty": "Standard",
+  "prompt": "Why must an assembly language program be translated before a CPU can carry it out?",
+  "options": [
+   "Its instructions are too long to be held in RAM",
+   "It is written to work on every type of CPU",
+   "It contains errors that only a translator can remove",
+   "The CPU can process only machine code, not mnemonics"
+  ],
+  "answer": "D",
+  "explanation": "Mnemonics such as ADD are for people to read. The CPU processes binary machine code, so each mnemonic has to be translated. Assembly language is written for one type of CPU."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-4.2.2",
+  "difficulty": "Standard",
+  "prompt": "Here is the same instruction written in two languages.\nAssembly language: SUB 30\nMachine code: 0101 0011 0001 1110",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State what is meant by a mnemonic, and identify the mnemonic in this instruction.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why a programmer would prefer to find a mistake in the assembly language version.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why assembly language is still classed as a low-level language.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) A mnemonic is a short code that stands for a machine code operation. Here it is SUB.\n(b) SUB suggests subtraction, so its meaning can be read, while the long string of 0s and 1s looks the same as any other.\n(c) It is written for one type of CPU and works directly with its hardware, such as registers and memory addresses.",
+  "mark_scheme": "(a) a short word or abbreviation that represents an operation (1); SUB (1)\n(b) the mnemonic has a meaning that is easier to recognise than binary digits (1)\n(c) it is specific to one type of CPU, or it works directly with registers and memory addresses (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-4.2.3",
+  "difficulty": "Standard",
+  "prompt": "A high-level program has 30 lines. There are syntax errors on lines 4, 12 and 27, and every line is reached in order. What happens when it is run with an interpreter?",
+  "options": [
+   "No lines are carried out, and three errors are reported",
+   "Lines 1 to 3 are carried out, and one error is reported",
+   "Lines 1 to 3 are carried out, and three errors are reported",
+   "All the correct lines are carried out, and the others are skipped"
+  ],
+  "answer": "B",
+  "explanation": "An interpreter translates and carries out one line at a time, and stops at the first error. It never reaches lines 12 and 27. A compiler would check the whole program and report all three errors."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-4.2.3",
+  "difficulty": "Standard",
+  "prompt": "A compiler finds two errors in a program. What does it produce?",
+  "options": [
+   "An executable file that runs as far as the first error",
+   "An executable file with the two faulty lines left out",
+   "A report of both errors, with no executable file",
+   "A report of the first error, with no executable file"
+  ],
+  "answer": "C",
+  "explanation": "A compiler translates the whole program at once and gives an error report for all of it. An executable file is made only when the program can be fully translated."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-4.2.3",
+  "difficulty": "Standard",
+  "prompt": "Describe how a compiler and an interpreter each translate a program written in a high-level language. Include how each one reports errors.",
+  "marks": 4,
+  "model_answer": "A compiler translates the whole of the source code at once, before any of it is executed, and produces an executable file. If there are errors, it gives one report that covers the whole program. An interpreter translates one line of code, executes it and then moves to the next line. It stops as soon as it finds an error and reports that error.",
+  "mark_scheme": "a compiler translates the whole code at once before execution, producing an executable file (1); a compiler reports the errors for the whole code together (1); an interpreter translates and executes the code line by line (1); an interpreter stops and reports when it finds an error (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-4.2.4",
+  "difficulty": "Standard",
+  "prompt": "A company sells a compiled version of its accounts program. What is the main advantage for the company?",
+  "options": [
+   "Customers cannot read or copy the source code",
+   "Customers can correct errors in the program",
+   "The program will run on any type of computer",
+   "Each line is checked while the program runs"
+  ],
+  "answer": "A",
+  "explanation": "The customer receives an executable file in machine code, so the source code stays private. A compiled file works only on the kind of system it was compiled for."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-4.2.4",
+  "difficulty": "Standard",
+  "prompt": "Why might a programmer prefer an interpreter to a compiler while a program is still being written?",
+  "options": [
+   "The finished program will run faster for its users",
+   "An executable file is saved after every change",
+   "The program can be used without any translator",
+   "Each error is shown at the line where the program stops"
+  ],
+  "answer": "D",
+  "explanation": "An interpreter runs the code straight away and stops at the line with an error, so mistakes can be fixed one at a time. Programs that have been compiled usually run faster and need no translator, which matters more for the finished program."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-4.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A small studio is developing a puzzle game that it will sell online. Explain why the studio may use an interpreter during development but a compiler for the version it sells.",
+  "marks": 5,
+  "model_answer": "During development the code changes often and is not complete. An interpreter lets the programmers run it at once, without translating the whole program first. It stops at the line where an error is found, so the error is easy to locate and fix. The version for sale should be compiled, because this makes an executable file that players can run without having a translator. The file is already translated, so it runs faster. The source code is not included, so it cannot easily be copied.",
+  "mark_scheme": "an interpreter allows code to be run at once or when it is incomplete (1); it stops at each error, which makes debugging easier (1); a compiler produces an executable file that runs without a translator (1); the compiled program runs faster because it is already translated (1); the source code is not given to customers (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-4.2.5",
+  "difficulty": "Intro",
+  "prompt": "Which feature of an IDE shows keywords, strings and comments in different colours and sets out the code clearly?",
+  "options": [
+   "Auto-completion",
+   "Error diagnostics",
+   "Prettyprint",
+   "Run-time environment"
+  ],
+  "answer": "C",
+  "explanation": "Prettyprint sets out the code with colours and indentation, so its structure is easier to follow. It does not change what the code does."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-4.2.5",
+  "difficulty": "Standard",
+  "prompt": "A programmer wants to run a program inside the IDE and watch its output, without making a separate executable file. Which feature is needed?",
+  "options": [
+   "Run-time environment",
+   "Code editor",
+   "Auto-correction",
+   "Prettyprint"
+  ],
+  "answer": "A",
+  "explanation": "A run-time environment lets the program be executed and tested within the IDE. The code editor is for writing and changing the code."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-4.2.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A learner has been writing programs in a plain text editor and moves to an integrated development environment (IDE). Describe three functions of an IDE that the text editor does not have, and explain how each one helps the learner.",
+  "marks": 6,
+  "model_answer": "Error diagnostics point out errors and the lines they are on, so the learner can find and correct them quickly. Auto-completion suggests the rest of a keyword or variable name, so there is less to type and fewer spelling mistakes. A built-in translator turns the code into machine code, so the learner can run the program without opening separate software.",
+  "mark_scheme": "one function named and described, such as error diagnostics (1); how it helps, such as errors are located quickly (1); a second function, such as auto-completion (1); how it helps, such as less typing and fewer spelling mistakes (1); a third function, such as a translator, run-time environment, auto-correction or prettyprint (1); how it helps, such as the program can be run without separate software (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-5.1.1",
+  "difficulty": "Intro",
+  "prompt": "Which of these is part of the world wide web, rather than part of the infrastructure of the internet?",
+  "options": [
+   "An undersea fibre-optic cable",
+   "A router in a telephone exchange",
+   "A satellite link to an island",
+   "The pages of a museum's website"
+  ],
+  "answer": "D",
+  "explanation": "The world wide web is the collection of websites and web pages. Cables, routers and satellite links are part of the internet, the infrastructure that carries the pages."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-5.1.1",
+  "difficulty": "Standard",
+  "prompt": "Which activity uses the internet but does not use the world wide web?",
+  "options": [
+   "Making a voice call from a dedicated calling app",
+   "Reading a news site in a browser",
+   "Looking up a word on a dictionary website",
+   "Buying a train ticket from a web page"
+  ],
+  "answer": "A",
+  "explanation": "The calling app sends its data through the internet's infrastructure without opening any web pages. The other activities all use web pages, which belong to the world wide web."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-5.1.1",
+  "difficulty": "Standard",
+  "prompt": "Kofi says: \"The internet and the world wide web are the same thing, because I need the internet to open any website.\" Explain the difference between them, and why Kofi needs one to use the other.",
+  "marks": 3,
+  "model_answer": "The internet is the infrastructure, which is the worldwide network of connected devices, cables and routers. The world wide web is the collection of websites and web pages. The web pages are held on web servers and are sent to Kofi's device through the internet, so he cannot reach the web without it.",
+  "mark_scheme": "the internet is the infrastructure or global network of connected devices (1); the world wide web is the collection of websites and web pages (1); web pages are accessed using the internet (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-5.1.2",
+  "difficulty": "Intro",
+  "prompt": "What is the domain name in this URL?\nhttps://www.owlwatch.org/guides/barn.html",
+  "options": [
+   "https",
+   "www.owlwatch.org",
+   "/guides/barn.html",
+   "barn.html"
+  ],
+  "answer": "B",
+  "explanation": "The domain name identifies the website. Here https is the protocol, and /guides/barn.html is the path to the file for the web page."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-5.1.2",
+  "difficulty": "Standard",
+  "prompt": "A user types https://www.lakeferry.com/timetabel.html and gets a message from the Lake Ferry website that the page does not exist. The home page of the site opens normally. Which part of the URL is most likely to be wrong?",
+  "options": [
+   "The protocol",
+   "The domain name",
+   "The web page name",
+   "The IP address"
+  ],
+  "answer": "C",
+  "explanation": "The website itself answered, so the protocol and the domain name worked. The file name has been misspelt, so the web server cannot find that page. An IP address is not typed as part of this URL."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-5.1.2",
+  "difficulty": "Standard",
+  "prompt": "A cooking club puts this address on a poster.\nhttps://www.spicekitchen.net/recipes/dal.html",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State what is meant by a uniform resource locator (URL).",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Identify the protocol, the domain name and the file name in this URL.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why the club prints the URL on the poster instead of the web server's IP address.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) It is the text-based address of a web page.\n(b) The protocol is https, the domain name is www.spicekitchen.net and the file name is dal.html.\n(c) Words are easier for people to remember and type correctly than a string of numbers.",
+  "mark_scheme": "(a) a text-based address for a web page (1)\n(b) https (1); www.spicekitchen.net or spicekitchen.net (1); dal.html (1)\n(c) a text address is easier to remember or type than numbers (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-5.1.3",
+  "difficulty": "Standard",
+  "prompt": "What does HTTPS do that HTTP does not?",
+  "options": [
+   "Sends web pages from a web server to a browser",
+   "Finds the IP address that matches a domain name",
+   "Removes viruses from the files that are downloaded",
+   "Encrypts the data sent between browser and web server"
+  ],
+  "answer": "D",
+  "explanation": "Both protocols are used to transfer web pages. HTTPS adds a layer of security, SSL or TLS, that encrypts the data. It does not check that files are free of viruses."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-5.1.3",
+  "difficulty": "Standard",
+  "prompt": "A library's login page uses HTTP. A reader signs in over the public wireless network in a park. What is the main risk?",
+  "options": [
+   "The page may be displayed with the wrong layout",
+   "The password can be read if it is intercepted",
+   "The browser cannot reach the library's server",
+   "The login page will be deleted from the server"
+  ],
+  "answer": "B",
+  "explanation": "HTTP sends data without encryption, so an intercepted password is in readable form. With HTTPS, the interceptor would see only scrambled data."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-5.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A customer opens the login page of an online bank that uses HTTPS. Describe how the browser and the web server set up a secure connection before the customer's password is sent.",
+  "marks": 4,
+  "model_answer": "The browser asks the web server to identify itself. The server sends a copy of its digital certificate. The browser checks whether the certificate is genuine and can be trusted. If it is, the browser tells the server, and an encrypted session begins, so the password is encrypted before it is sent.",
+  "mark_scheme": "the browser asks the web server to identify itself (1); the web server sends its digital certificate (1); the browser checks that the certificate is authentic (1); if it is trusted, an encrypted session starts, so the data sent is encrypted (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-5.1.4",
+  "difficulty": "Intro",
+  "prompt": "What is the main purpose of a web browser?",
+  "options": [
+   "To store the web pages of every website",
+   "To give each website its own IP address",
+   "To render HTML and display web pages",
+   "To connect a home network to the internet"
+  ],
+  "answer": "C",
+  "explanation": "The browser receives HTML from a web server and renders it as the page the user sees. Web pages are stored on web servers, and a router connects a network to the internet."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-5.1.4",
+  "difficulty": "Standard",
+  "prompt": "Last Tuesday a cook read a recipe on a website. The cook did not save it and cannot remember the site's name. Which function of the browser is most likely to find it?",
+  "options": [
+   "Bookmarks",
+   "Address bar",
+   "Multiple tabs",
+   "User history"
+  ],
+  "answer": "D",
+  "explanation": "The browser automatically records the pages that have been visited, with dates. A bookmark would help only if the cook had chosen to save the page."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-5.1.4",
+  "difficulty": "Standard",
+  "prompt": "A student is comparing information from several websites for a history project that will take a month. Explain how three different functions of a web browser can help the student.",
+  "marks": 3,
+  "model_answer": "The student can keep several pages open in different tabs and switch between them to compare what they say. Useful pages can be saved as bookmarks, so they can be opened again next week without a search. The back button returns the student to an earlier page after following a link.",
+  "mark_scheme": "multiple tabs allow several pages to be open for comparison (1); bookmarks or favourites save pages so that they can be found again quickly (1); one further function explained, such as navigation tools to go back, history to find a page that was not saved, or the address bar to type a URL (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-5.1.5",
+  "difficulty": "Standard",
+  "prompt": "A user enters a URL, but the first domain name server (DNS) does not have an IP address for the website. What does this server do next?",
+  "options": [
+   "Sends the user's browser a copy of the home page",
+   "Passes the request on to another DNS",
+   "Creates a new IP address for the website",
+   "Tells the web server to send its address"
+  ],
+  "answer": "B",
+  "explanation": "Each DNS holds only some of the addresses. The request is passed to another server until the matching IP address is found, or an error is reported if there is none."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-5.1.5",
+  "difficulty": "Standard",
+  "prompt": "Which list gives the correct order of events when a web page is opened from its URL?",
+  "options": [
+   "HTML is sent, IP address is found, page is rendered",
+   "Page is rendered, IP address is found, HTML is sent",
+   "IP address is found, page is rendered, HTML is sent",
+   "IP address is found, HTML is sent, page is rendered"
+  ],
+  "answer": "D",
+  "explanation": "The browser first needs the IP address from the DNS. It can then request the page from the web server, which sends the HTML. Only then can the browser render the page."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-5.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A tourist types the URL of a ferry company into the address bar of a browser and presses Enter. Describe how the web page is located, retrieved and displayed.",
+  "marks": 6,
+  "model_answer": "The browser sends the URL to a domain name server (DNS). The DNS looks for the matching IP address, and passes the request to another DNS if it does not have it. The IP address is returned to the browser. The browser sends a request to the web server at that IP address. The web server sends the HTML of the page to the browser. The browser renders the HTML and displays the page.",
+  "mark_scheme": "the browser sends the URL to a DNS (1); the DNS finds the matching IP address, asking another DNS if necessary (1); the IP address is returned to the browser (1); the browser sends a request to the web server at that address (1); the web server sends the HTML back (1); the browser renders the HTML and displays the page (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-5.1.6",
+  "difficulty": "Intro",
+  "prompt": "A cinema's website remembers the seats a customer has picked, but forgets them once the browser is closed. What is being used?",
+  "options": [
+   "A persistent cookie",
+   "A session cookie",
+   "A bookmark",
+   "A digital ledger"
+  ],
+  "answer": "B",
+  "explanation": "A session cookie is held only while the browser is open and is deleted when it closes. A persistent cookie would still be there the next time the site was visited."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-5.1.6",
+  "difficulty": "Standard",
+  "prompt": "Which feature of a website depends on a persistent cookie?",
+  "options": [
+   "The site opens in Swahili a month after the user chose it",
+   "The site shows today's exchange rates to every visitor",
+   "The site opens faster when the connection is better",
+   "The site displays a clock that is updated each minute"
+  ],
+  "answer": "A",
+  "explanation": "A persistent cookie is stored on the user's device until it expires or is deleted, so the site can read the saved preference on a later visit. The other features do not depend on anything saved about the user."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-5.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "An online garden shop uses session cookies and persistent cookies.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State what is meant by a cookie.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Describe two differences between a session cookie and a persistent cookie.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Give one way the shop could use each type of cookie to help a customer.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) A cookie is a small text file that a website stores on the user's device through the browser.\n(b) A session cookie is held in RAM and is deleted when the browser is closed. A persistent cookie is saved in secondary storage and stays there until it expires or the user deletes it.\n(c) A session cookie can hold the plants in the customer's shopping cart during the visit. A persistent cookie can store the customer's login details for the next visit.",
+  "mark_scheme": "(a) a small file of data from a website, stored by the browser on the user's device (1)\n(b) a session cookie is deleted when the browser is closed, while a persistent cookie stays until it expires or is deleted (1); a session cookie is held in RAM, while a persistent cookie is held in secondary storage (1)\n(c) session cookie: holds items in the shopping cart during one visit (1); persistent cookie: stores login details, personal details or preferences for later visits (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-5.2.1",
+  "difficulty": "Intro",
+  "prompt": "What is always true of a digital currency?",
+  "options": [
+   "It has the same value on every day of the year",
+   "It is printed by the bank of the country using it",
+   "It exists only in electronic form",
+   "It can be spent only in the country that made it"
+  ],
+  "answer": "C",
+  "explanation": "A digital currency has no notes or coins and exists only electronically. The value of many digital currencies rises and falls."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-5.2.1",
+  "difficulty": "Standard",
+  "prompt": "A market trader starts to accept payments in a digital currency. What does the trader need so that these payments can be received?",
+  "options": [
+   "A machine that prints the currency as paper notes",
+   "A safe place to keep the coins until they are banked",
+   "A scanner that checks the watermark on each note",
+   "A device that connects to the network to receive the payment"
+  ],
+  "answer": "D",
+  "explanation": "The currency exists only electronically, so payments are sent and received through a network. There is nothing physical to print, store or check."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-5.2.1",
+  "difficulty": "Standard",
+  "prompt": "A guest pays for a hotel room in another country with a digital currency, instead of using banknotes. Explain what is meant by a digital currency, and give one benefit and one drawback of paying in this way.",
+  "marks": 4,
+  "model_answer": "A digital currency exists only electronically. It has no physical notes or coins, and it is used to pay for goods and services through a network. A benefit is that the guest can pay quickly from any place without carrying or exchanging cash. A drawback is that the value of the currency can change suddenly, so the room could cost more than expected.",
+  "mark_scheme": "exists only electronically, with no notes or coins (1); it is used to pay for goods or services online or through a network (1); one benefit, such as no need to carry or exchange cash, or payment across borders is quick (1); one drawback, such as the value can change quickly, it needs an internet connection, or it is not accepted everywhere (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-5.2.2",
+  "difficulty": "Standard",
+  "prompt": "A dishonest user wants to change a payment that was recorded in a blockchain last month. Why is this so difficult?",
+  "options": [
+   "The payment was deleted from the ledger after one week",
+   "Later blocks are linked to it, so the change would be detected",
+   "The payment is kept on a single computer that is locked",
+   "Only the person who received the payment can see the ledger"
+  ],
+  "answer": "B",
+  "explanation": "Each block is linked to the one before it. Changing an old record breaks the links to the blocks after it, and the altered copy no longer matches the others."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-5.2.2",
+  "difficulty": "Intro",
+  "prompt": "What does blockchain provide for a digital currency?",
+  "options": [
+   "A digital ledger of time-stamped transactions",
+   "A paper receipt for each of the payments made",
+   "A fixed exchange rate against other currencies",
+   "A list of the passwords belonging to its users"
+  ],
+  "answer": "A",
+  "explanation": "In its basic form, a blockchain is a digital ledger. It is a time-stamped series of records that cannot be altered, so every transaction can be tracked."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-5.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Ravi sends some digital currency to Mei. Describe how blockchain is used to record the payment, and explain why Ravi cannot later remove the record.",
+  "marks": 4,
+  "model_answer": "The details of the payment are placed in a new record, or block, with a time stamp. The block is added to the end of the chain, which is a digital ledger of every transaction. Copies of the ledger are shared across a network of computers. The block is linked to those around it, so if Ravi altered or removed it, his copy would no longer match the rest and the change would be rejected.",
+  "mark_scheme": "a new block or record stores the details of the transaction (1); the record is time-stamped (1); it is added to the digital ledger or chain of all the transactions (1); records cannot be altered, because the blocks are linked or the copies would no longer match (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-5.3.1",
+  "difficulty": "Standard",
+  "prompt": "A user types the correct URL of a bank but is sent to a fake copy of the site. Software had been secretly installed on the user's computer a week earlier. Which threat is this?",
+  "options": [
+   "Phishing",
+   "Pharming",
+   "Data interception",
+   "Brute-force attack"
+  ],
+  "answer": "B",
+  "explanation": "In pharming, malicious code redirects the user to a fake website, even when the right address is typed. In phishing, the user is tricked into following a link in a message."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-5.3.1",
+  "difficulty": "Standard",
+  "prompt": "Which type of malware can copy itself from computer to computer across a network without anyone opening a file?",
+  "options": [
+   "Virus",
+   "Trojan horse",
+   "Adware",
+   "Worm"
+  ],
+  "answer": "D",
+  "explanation": "A worm replicates and spreads by itself. A virus also replicates, but it is attached to a file or program that has to be opened. A Trojan horse is disguised as useful software and does not replicate."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-5.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A concert ticket website is attacked twice in one week.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "On Monday, a distributed denial of service (DDoS) attack begins one minute before tickets go on sale. Describe how the attack is carried out, and state its aim.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "On Friday, a brute-force attack is used on a manager's account. Describe the process, and state its aim.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The attacker first spreads malware to many computers, which turns them into a botnet. At the chosen time, every computer in the botnet sends requests to the ticket website's server. The server cannot deal with so many requests at once, so it slows down or fails. The aim is to stop genuine customers from using the website.\n(b) Software tries many different passwords, one after another, until the right one is found. The aim is to gain unauthorised access to the account and its data.",
+  "mark_scheme": "(a) malware is used to take control of many computers, forming a botnet (1); the computers all send requests to the web server at the same time (1); the server is flooded with requests and cannot respond (1); the aim is to prevent genuine users from accessing the website (1)\n(b) many combinations of password are tried repeatedly until one works (1); the aim is to gain unauthorised access to the account (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-5.3.2",
+  "difficulty": "Standard",
+  "prompt": "After entering a correct password, a user must also type a code that has been sent to their phone. How does this keep the account safer?",
+  "options": [
+   "The password no longer has to be kept secret by the user",
+   "The code encrypts all the files stored in the account",
+   "A stolen password is not enough to get into the account",
+   "The phone checks the user's computer for malware"
+  ],
+  "answer": "C",
+  "explanation": "This is two-step verification. An attacker who has the password would also need the user's phone to complete the second step."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-5.3.2",
+  "difficulty": "Standard",
+  "prompt": "What does a firewall do to protect a company's network?",
+  "options": [
+   "Makes a second copy of all the files each night",
+   "Checks incoming and outgoing traffic against set rules",
+   "Turns readable data into cipher text before it is sent",
+   "Tests the strength of each password that is chosen"
+  ],
+  "answer": "B",
+  "explanation": "A firewall examines traffic entering and leaving the network, and blocks anything that does not meet its rules. Encryption and backups are different methods of protection."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-5.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A clerk at a shipping firm receives an email that seems to come from the firm's bank. It reads: \"Dear costumer, you're account will be close today. Click hear to save it.\"",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain two checks the clerk should make before deciding whether to trust this email.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "The firm sets access levels for its staff. Explain how this limits the harm if the clerk's account is stolen.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The clerk should check the spelling and tone. The message contains mistakes such as 'costumer' and tries to rush the reader, and a real bank would write more carefully. The clerk should also check the URL attached to the link without opening it. If the address is not the bank's own domain name, the link probably leads to a fake website.\n(b) Access levels give each user permission to see or change only the data they need. The attacker would have only the clerk's permissions, so they could not reach data such as the directors' files.",
+  "mark_scheme": "(a) check the spelling and tone (1); mistakes or urgent wording suggest that it is not genuine (1); check the URL attached to the link (1); an address that does not match the bank's domain name suggests a fake website (1)\n(b) each user can view or edit only the data that their role needs (1); so the attacker can reach only the data allowed to the clerk (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-6.1.1",
+  "difficulty": "Standard",
+  "prompt": "A swimming pool's heating is controlled automatically. What is the job of the microprocessor?",
+  "options": [
+   "To measure the temperature of the water",
+   "To turn the valve on the hot water pipe",
+   "To compare each reading with a stored value",
+   "To change the water's warmth into a signal"
+  ],
+  "answer": "C",
+  "explanation": "The microprocessor compares the data from the sensor with a stored value and decides whether to act. The sensor takes the reading, and an actuator moves the valve."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-6.1.1",
+  "difficulty": "Intro",
+  "prompt": "In an automated system, which component turns the microprocessor's signal into physical movement?",
+  "options": [
+   "Actuator",
+   "Sensor",
+   "Register",
+   "Data bus"
+  ],
+  "answer": "A",
+  "explanation": "An actuator causes something to move, such as a motor turning or a valve opening. A sensor works the other way round and provides input data from the surroundings."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-6.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A road tunnel has an automated system that turns on large fans when too much exhaust gas builds up. Describe how a sensor, a microprocessor and an actuator work together in this system.",
+  "marks": 6,
+  "model_answer": "A gas sensor continuously measures the level of exhaust gas in the tunnel. The readings are converted to digital data and sent to the microprocessor. The microprocessor compares each reading with a stored maximum value. If the reading is higher, it sends a signal to an actuator, which starts the fans. If the reading is not higher, the fans stay off or are switched off. The process repeats continuously.",
+  "mark_scheme": "a gas sensor takes readings of the level of gas (1); the readings are converted to digital and sent to the microprocessor (1); the microprocessor compares each reading with a stored value (1); if the value is exceeded, a signal is sent to the actuator (1); the actuator starts the fans (1); the process is repeated continuously (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-6.1.2",
+  "difficulty": "Standard",
+  "prompt": "A steel mill replaces workers beside the hot rollers with an automated system. Which advantage is most directly linked to this scenario?",
+  "options": [
+   "The system costs nothing to install or repair",
+   "Workers are no longer exposed to extreme heat",
+   "The system can deal with any unexpected event",
+   "Workers no longer need any training"
+  ],
+  "answer": "B",
+  "explanation": "Automation is useful where conditions are dangerous for people. It is expensive to set up, it reacts only as it was programmed to, and staff still have to be trained to run and repair it."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-6.1.2",
+  "difficulty": "Standard",
+  "prompt": "An automated system waters a field whenever the soil is dry. One day it waters the field while heavy rain is starting to fall. What does this show about automated systems?",
+  "options": [
+   "They take longer to respond than a person would",
+   "They cannot work for a whole day without a rest",
+   "They give different results for the same input",
+   "They respond only to the inputs they were designed to use"
+  ],
+  "answer": "D",
+  "explanation": "The system checks only soil moisture, so it cannot take the rain into account as a farmer would. It works quickly, gives consistent results and does not need rest."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-6.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A fruit company sorts 40,000 apples a day by hand. It is considering an automated system that uses cameras and sensors to remove damaged apples. Discuss the advantages and disadvantages of the system for the company.",
+  "marks": 6,
+  "model_answer": "The system can work all day and night without breaks, so it could sort the apples faster than people. It applies the same standard to every apple, while tired workers may miss damage. After it is installed, fewer workers have to be paid. On the other hand, the cameras and machinery are expensive to buy and must be maintained. If the system breaks down, all sorting may stop. It may also fail to recognise an unusual kind of damage that a person would notice.",
+  "mark_scheme": "works continuously without breaks, so more apples are sorted (1); sorts consistently, with fewer errors than tired workers (1); lower wage costs over time (1); high cost to buy, install or maintain (1); a breakdown could stop all the sorting (1); it may not recognise damage it was not programmed to detect, or workers may lose their jobs (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-6.2.1",
+  "difficulty": "Intro",
+  "prompt": "What does the term robotics mean?",
+  "options": [
+   "The use of the internet to control devices in a home",
+   "The study of how people behave when they use machines",
+   "The replacement of all human workers by computers",
+   "The design, construction and operation of robots"
+  ],
+  "answer": "D",
+  "explanation": "Robotics is a branch of computer science. It covers designing robots, building them and operating them."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-6.2.1",
+  "difficulty": "Standard",
+  "prompt": "Which project is an example of robotics?",
+  "options": [
+   "Writing software that suggests films to its users",
+   "Designing a website for a company that sells drones",
+   "Building a drone that flies along power lines to inspect them",
+   "Making a spreadsheet that predicts a factory's sales"
+  ],
+  "answer": "C",
+  "explanation": "The project involves designing, constructing and operating a machine that acts in the physical world. The other projects produce only software or web pages."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-6.2.1",
+  "difficulty": "Standard",
+  "prompt": "A university team is developing a machine that crawls through water pipes to find leaks. Explain why this project is an example of robotics, referring to the three areas of work that robotics includes.",
+  "marks": 3,
+  "model_answer": "Robotics covers the design, construction and operation of robots. The team must design the machine so that it fits and moves in a pipe. It must construct the machine, joining its frame, sensors and motors. It must also program and operate the robot so that it travels through the pipes and reports leaks.",
+  "mark_scheme": "design, such as planning a robot that can fit and move in a pipe (1); construction, such as building the frame with its sensors and motors (1); operation, such as programming or controlling the robot to search for leaks (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-6.2.2",
+  "difficulty": "Standard",
+  "prompt": "A \"search bot\" is a program that visits web pages and lists what it finds. Which characteristic of a robot is it missing?",
+  "options": [
+   "It is not programmable",
+   "It has no mechanical structure",
+   "It cannot repeat its task",
+   "It does not process any data"
+  ],
+  "answer": "B",
+  "explanation": "A robot has a mechanical structure or framework, electrical components, and is programmable. The search bot is programmed and processes data, but it is only software."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-6.2.2",
+  "difficulty": "Standard",
+  "prompt": "A robot that cleans swimming pools used to travel in straight lines. After an update it travels in a spiral, with no change to its parts. Which characteristic of a robot does this show?",
+  "options": [
+   "It has a mechanical framework",
+   "It contains electrical components",
+   "It can work under water",
+   "It is programmable"
+  ],
+  "answer": "D",
+  "explanation": "The robot's behaviour changed because its instructions were changed. Its framework and its components stayed the same. Working under water is a feature of this robot only."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-6.2.2",
+  "difficulty": "Standard",
+  "prompt": "A robot climbs the outside of tall buildings to clean the windows. Describe the three characteristics of a robot, using this robot as your example.",
+  "marks": 6,
+  "model_answer": "A robot has a mechanical structure. This one has a frame that carries the brushes and wheels, so that it can move over the glass. A robot has electrical components. Here, sensors detect the edges of each window, a microprocessor processes the readings, and actuators move the wheels and brushes. A robot is programmable. This robot follows stored instructions that decide its path and when to clean.",
+  "mark_scheme": "a mechanical structure or framework (1); example, such as a frame that holds the wheels and brushes (1); electrical components (1); example, such as sensors to detect the window edge and actuators to move the brushes (1); programmable (1); example, such as instructions that set its path over the windows (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-6.2.3",
+  "difficulty": "Standard",
+  "prompt": "A hospital uses a robot to fetch and count medicines in its pharmacy. Which is the strongest reason for giving this task to a robot?",
+  "options": [
+   "Patients prefer to discuss their illness with a machine",
+   "The robot can decide which medicine a patient needs",
+   "The robot will never need to be repaired or replaced",
+   "Counting is repetitive, and a mistake could harm a patient"
+  ],
+  "answer": "D",
+  "explanation": "Robots carry out repetitive tasks accurately without becoming tired or losing concentration. Choosing a treatment is still done by medical staff, and robots do need maintenance."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-6.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A furniture factory sells tables made to each customer's own unusual design. It replaces its carpenters with robots set up for one standard table. What problem is most likely?",
+  "options": [
+   "The robots will work more slowly at the end of a long day",
+   "The robots will have to be reprogrammed for each new design",
+   "The robots will make each standard table slightly differently",
+   "The robots will refuse to work in the dust of the factory"
+  ],
+  "answer": "B",
+  "explanation": "A robot follows its program, so each new design needs new instructions. Robots suit work that is repeated many times. They do not tire, and they produce the same result every time."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-6.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A vegetable farm is thinking of buying robots that remove weeds from its fields, day and night. At present, 15 workers do this by hand. Evaluate the use of robots for this role.",
+  "marks": 6,
+  "model_answer": "The robots can work for many hours without rest, so the weeding is finished sooner. They do the same movements accurately each time, and the workers are spared tiring work in hot sun. However, the robots are expensive to buy, and the farm would need a trained person to repair them. If a robot fails, weeds could spread before it is mended. The 15 workers may lose their jobs, and a robot might mistake a young vegetable for a weed. For a large farm the robots are probably worth the cost, as long as a few skilled workers stay to supervise them.",
+  "mark_scheme": "can work long hours without breaks (1); accurate or consistent work, or higher productivity (1); removes tiring or unpleasant work from people (1); high cost of purchase or maintenance (1); loss of jobs or of skills, or work stops when a robot fails (1); a judgement supported by the scenario (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-6.3.1",
+  "difficulty": "Intro",
+  "prompt": "Which statement describes artificial intelligence (AI)?",
+  "options": [
+   "The joining of many computers to share files and printers",
+   "The building of machines that move without any software",
+   "The simulation of intelligent behaviour by computers",
+   "The storing of large amounts of data on remote servers"
+  ],
+  "answer": "C",
+  "explanation": "AI is a branch of computer science that deals with the simulation of intelligent behaviours by computers. A system can store data or move without showing any intelligence."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-6.3.1",
+  "difficulty": "Standard",
+  "prompt": "Which program is the best example of artificial intelligence?",
+  "options": [
+   "A program that recognises birds in photographs it has not seen before",
+   "A program that adds up the prices in a shopping basket",
+   "A program that switches on a lamp at 6 pm every day",
+   "A program that prints an address on each envelope"
+  ],
+  "answer": "A",
+  "explanation": "Recognising a bird in a new photograph simulates something that normally needs human intelligence. The others follow a few fixed steps and make no judgement."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-6.3.1",
+  "difficulty": "Standard",
+  "prompt": "Two programs help an airline.\nProgram 1 multiplies the weight of a bag by a fixed charge.\nProgram 2 studies past flights to predict which bags may be delayed, and its predictions improve over time.\nExplain what is meant by artificial intelligence (AI), and which of the programs is an example of it.",
+  "marks": 3,
+  "model_answer": "AI is the simulation of intelligent behaviour by a computer. Program 2 is an example, because it uses collected data to reason about what is likely to happen, and it improves with experience. Program 1 only carries out one fixed calculation, so it does not simulate intelligence.",
+  "mark_scheme": "AI is the simulation of intelligent behaviour by computers (1); Program 2 is AI because it uses data to make predictions, or it learns (1); Program 1 is not AI because it always follows a fixed calculation (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-6.3.2",
+  "difficulty": "Standard",
+  "prompt": "A keyboard app notices the words that its user types most often. After a month, its suggestions suit that user much better. Which characteristic of AI does this improvement show?",
+  "options": [
+   "The ability to store data",
+   "The ability to follow fixed rules",
+   "The ability to learn and adapt",
+   "The ability to connect to a network"
+  ],
+  "answer": "C",
+  "explanation": "The app changes its own behaviour as it gathers more data, which is learning and adapting. A program that only followed fixed rules would give the same suggestions after a month."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-6.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A system holds data about insects and rules for using that data. It is told: six legs, hard wing cases, red with black spots. It concludes that the insect is a ladybird. Which characteristic of AI is shown by reaching the conclusion?",
+  "options": [
+   "Collecting data",
+   "Reasoning",
+   "Learning",
+   "Adapting"
+  ],
+  "answer": "B",
+  "explanation": "The system applies its rules to the facts to work out an answer, which is reasoning. Nothing suggests that it has changed its rules or data, so it has not learned or adapted."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-6.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "An AI app helps farmers by looking at a photograph of a leaf and naming the plant disease. Describe the main characteristics of AI, using this app as your example.",
+  "marks": 4,
+  "model_answer": "AI systems collect data, and this app has a large collection of leaf photographs with known diseases. They have rules for using the data, for example linking yellow rings to a certain fungus. They can reason, so the app compares a new photograph with its data and rules and decides which disease is most likely. They may also learn and adapt. If farmers report that an answer was wrong, the app can change its data or rules to do better next time.",
+  "mark_scheme": "collection of data, such as photographs of diseased leaves (1); rules for using the data, such as linking a pattern to a disease (1); the ability to reason, such as deciding which disease is most likely (1); the ability to learn and adapt, such as improving after feedback (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-6.3.3",
+  "difficulty": "Standard",
+  "prompt": "Which part of an expert system applies the rules to the facts to reach a conclusion?",
+  "options": [
+   "Knowledge base",
+   "Rule base",
+   "Interface",
+   "Inference engine"
+  ],
+  "answer": "D",
+  "explanation": "The inference engine does the reasoning. It uses the rules in the rule base with the facts in the knowledge base. The interface is how the user enters answers and sees the results."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-6.3.3",
+  "difficulty": "Standard",
+  "prompt": "An email service sorts out unwanted messages. Each time users mark a message as unwanted, the program changes the way it judges later messages, without a programmer editing it. What is this an example of?",
+  "options": [
+   "An interpreter",
+   "Machine learning",
+   "An embedded system",
+   "Data encryption"
+  ],
+  "answer": "B",
+  "explanation": "In machine learning, a program automatically adapts its own processes or data. Here it uses the users' decisions to improve, with no change made by a programmer."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-6.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A boat company gives its engineers an expert system that finds the cause of engine faults. Describe how the four components of the expert system work together to suggest a cause.",
+  "marks": 6,
+  "model_answer": "The interface asks the engineer questions, such as whether there is smoke, and accepts the answers. The knowledge base stores facts about engines and their faults. The rule base stores rules that link the facts, for example that black smoke and a loss of power suggest a blocked air filter. The inference engine compares the answers with the knowledge base and applies the rules. It uses each answer to decide what to ask next, until it reaches a conclusion. The interface then shows the likely cause to the engineer.",
+  "mark_scheme": "the interface asks questions and accepts the answers (1); the knowledge base stores facts about engines and faults (1); the rule base stores the rules that link the facts (1); the inference engine applies the rules to the facts and the answers (1); further questions are chosen from earlier answers until a conclusion is reached (1); the interface displays the suggested cause (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-7.1",
+  "difficulty": "Standard",
+  "prompt": "A programmer interviews three vets to list everything that a new appointments program must do. Which stage of the program development life cycle is this?",
+  "options": [
+   "Analysis",
+   "Design",
+   "Coding",
+   "Testing"
+  ],
+  "answer": "A",
+  "explanation": "Finding out the problem and its requirements is part of analysis. Design comes next, when the solution is planned with structure diagrams, flowcharts or pseudocode."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-7.1",
+  "difficulty": "Standard",
+  "prompt": "While writing a program, a developer runs each new procedure, corrects it and runs it again before starting the next one. What is this called, and in which stage does it take place?",
+  "options": [
+   "Abstraction, in the analysis stage",
+   "Decomposition, in the design stage",
+   "Iterative testing, in the coding stage",
+   "Final testing, in the analysis stage"
+  ],
+  "answer": "C",
+  "explanation": "Iterative testing means testing and improving parts of the program again and again while the code is being written. The testing stage comes later, when the whole program is run with test data."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-7.1",
+  "difficulty": "Standard",
+  "prompt": "A kayak hire company wants a program that records hires and works out charges. The program is developed in four stages: analysis, design, coding and testing.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe two tasks that are carried out during analysis for this program.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Identify two ways of presenting the solution during the design stage.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Describe what is done during the testing stage.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The developer finds out what the company needs the program to do, such as working out a charge from the hire time. The developer also uses abstraction to leave out details that do not matter, such as the colour of a kayak.\n(b) A structure diagram and a flowchart.\n(c) The finished program is run with chosen test data, such as hire times that should be accepted and others that should be rejected. The actual results are compared with the expected results to find any errors.",
+  "mark_scheme": "(a) any two from: identify the problem and its requirements, use abstraction to remove unnecessary detail, decompose the problem into smaller parts (2)\n(b) any two from: structure diagram, flowchart, pseudocode (2)\n(c) the program is run with a range of test data (1); actual results are compared with expected results to find errors (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-7.2",
+  "difficulty": "Standard",
+  "prompt": "A theatre booking program is broken down into inputs, processes, outputs and storage. Which of these is storage?",
+  "options": [
+   "The customer chooses a seat on a plan",
+   "The price of three tickets is worked out",
+   "The booking number appears on the screen",
+   "The list of sold seats is kept for later use"
+  ],
+  "answer": "D",
+  "explanation": "Storage is data that must be kept so that it can be used again. Choosing a seat is an input, working out the price is a process, and showing the number is an output."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-7.2",
+  "difficulty": "Intro",
+  "prompt": "Which design method shows a system broken down into sub-systems, level by level?",
+  "options": [
+   "Pseudocode",
+   "Structure diagram",
+   "Trace table",
+   "Flowchart"
+  ],
+  "answer": "B",
+  "explanation": "A structure diagram places the whole system at the top and its sub-systems on the levels below. A flowchart shows the order of the steps in an algorithm."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-7.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A gym has an automatic entry system. A member holds a card against a reader. The system checks that the membership has not expired, opens the gate and keeps a record of the time of entry.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Identify one input, one process, one output and one item of storage in this system.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "The developer draws a structure diagram with \"Gym entry system\" in the top box. Give three sub-systems that could appear on the level below it.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Explain one benefit of decomposing the problem in this way.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Input: the member number read from the card. Process: comparing the expiry date with today's date. Output: the signal that opens the gate. Storage: the record of entry times.\n(b) Read card, check membership and control gate.\n(c) Each sub-system is a smaller problem, so it can be written and tested on its own, even by different programmers.",
+  "mark_scheme": "(a) input, such as the card or member number (1); process, such as checking the expiry date (1); output, such as the gate opening (1); storage, such as the entry times or the membership records (1)\n(b) any three suitable sub-systems, such as read card, check membership, control gate, record entry (3)\n(c) smaller parts are easier to understand, write or test separately, or can be shared between programmers (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-7.3",
+  "difficulty": "Standard",
+  "prompt": "The array Temp holds the noon temperature on each of 30 days. What is the purpose of this algorithm?\n\nCount ← 0\nFOR Day ← 2 TO 30\n  IF Temp[Day] < Temp[Day - 1]\n    THEN\n      Count ← Count + 1\n  ENDIF\nNEXT Day\nOUTPUT Count",
+  "options": [
+   "To find the lowest temperature in the 30 days",
+   "To count the days that were below average",
+   "To find the day with the greatest fall in temperature",
+   "To count the days that were colder than the day before"
+  ],
+  "answer": "D",
+  "explanation": "Each temperature from day 2 onwards is compared with the one for the day before. The count goes up by 1 each time the temperature has fallen. No minimum, average or size of fall is worked out."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-7.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A positive whole number is input. What is the purpose of this algorithm?\n\nINPUT Number\nResult ← 0\nWHILE Number > 0 DO\n  Result ← Result + MOD(Number, 10)\n  Number ← DIV(Number, 10)\nENDWHILE\nOUTPUT Result",
+  "options": [
+   "To add up the digits of the number",
+   "To count the digits of the number",
+   "To reverse the digits of the number",
+   "To divide the number by ten"
+  ],
+  "answer": "A",
+  "explanation": "MOD(Number, 10) gives the last digit, which is added to Result, and DIV(Number, 10) then removes that digit. For 4072 the output is 2 + 7 + 0 + 4 = 13. To count the digits, 1 would be added each time."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-7.3",
+  "difficulty": "Standard",
+  "prompt": "A birdwatcher stores the names of 50 birds in the array Species, in the order in which they were seen. The birdwatcher uses this algorithm.\n\nFound ← 0\nPlace ← 0\nINPUT Wanted\nFOR Index ← 1 TO 50\n  IF Species[Index] = Wanted\n    THEN\n      Found ← Found + 1\n      Place ← Index\n  ENDIF\nNEXT Index\nIF Found = 0\n  THEN\n    OUTPUT \"Not seen\"\n  ELSE\n    OUTPUT Found, \" sightings, last at \", Place\nENDIF",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the purpose of the algorithm.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Identify the two standard methods of solution used in the algorithm.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why the loop does not stop when it first finds the species.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The algorithm searches the whole list for a species that the user inputs. It counts how many times the species was seen and finds the position of the last sighting. It outputs both values, or \"Not seen\" if the species is not in the list.\n(b) Linear search and counting.\n(c) The species could appear again later in the array, so every element must be checked for the count to be correct.",
+  "mark_scheme": "(a) searches the array for the species that was input (1); counts the number of times it appears (1); outputs the count with the position of the last sighting, or a message if it was not seen (1)\n(b) linear search (1); counting (1)\n(c) all the elements must be checked because the species may appear more than once (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-7.4",
+  "difficulty": "Standard",
+  "prompt": "A bubble sort puts this list into ascending order.\n7, 3, 9, 4, 5\nWhat does the list look like after one complete pass?",
+  "options": [
+   "3, 4, 5, 7, 9",
+   "3, 7, 4, 5, 9",
+   "3, 7, 9, 4, 5",
+   "7, 3, 4, 5, 9"
+  ],
+  "answer": "B",
+  "explanation": "Neighbouring values are compared from left to right. 7 and 3 swap, 7 and 9 stay, 9 and 4 swap, and then 9 and 5 swap. The largest value reaches the end, but the list is not yet fully sorted."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-7.4",
+  "difficulty": "ExamLevel",
+  "prompt": "The array Temp holds four temperatures from an Antarctic station: -12, -5, -31 and -8. What is output by this algorithm?\n\nHighest ← 0\nFOR Day ← 1 TO 4\n  IF Temp[Day] > Highest\n    THEN\n      Highest ← Temp[Day]\n  ENDIF\nNEXT Day\nOUTPUT Highest",
+  "options": [
+   "-31",
+   "-12",
+   "-5",
+   "0"
+  ],
+  "answer": "D",
+  "explanation": "No temperature is greater than the starting value of 0, so Highest never changes. The algorithm would find −5 correctly if Highest started with the value of the first element."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-7.4",
+  "difficulty": "Standard",
+  "prompt": "A bubble sort is used to put these four parcel weights into ascending order.\n42, 17, 35, 8",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write the list after the first pass and after the second pass.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "State the total number of swaps needed to sort the list completely.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Explain how the algorithm can tell that the list is sorted.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) After the first pass: 17, 35, 8, 42. After the second pass: 17, 8, 35, 42.\n(b) 3 swaps in the first pass, 1 in the second and 1 in the third, which is 5 swaps.\n(c) The algorithm uses a variable, or flag, to record whether a swap takes place during a pass. If a complete pass is made without any swaps, the list is in order and the loop can stop.",
+  "mark_scheme": "(a) 17, 35, 8, 42 (1); 17, 8, 35, 42 (1)\n(b) 5 (1)\n(c) a flag or variable records whether any swaps were made in a pass (1); a complete pass with no swaps means that the list is sorted (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-7.5",
+  "difficulty": "Intro",
+  "prompt": "A membership code must be two letters followed by three digits, such as KT408. Which validation check tests for this pattern?",
+  "options": [
+   "Range check",
+   "Length check",
+   "Presence check",
+   "Format check"
+  ],
+  "answer": "D",
+  "explanation": "A format check tests that the characters follow a set pattern. A length check would accept any five characters, such as 40KT8."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-7.5",
+  "difficulty": "Standard",
+  "prompt": "A nurse means to type 54 for a patient's age but types 45. The program accepts ages from 0 to 120. Which check is most likely to find this mistake?",
+  "options": [
+   "Range check",
+   "Type check",
+   "Double entry check",
+   "Presence check"
+  ],
+  "answer": "C",
+  "explanation": "45 is a sensible whole number in the range, so the validation checks all pass. In a double entry check the age is typed twice and the two entries are compared, so the difference would be noticed."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-7.5",
+  "difficulty": "Standard",
+  "prompt": "A charity has an online donation form. Donors type their name, a 16-digit card number and an amount.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Identify a suitable validation check for each rule. Use a different check each time.\nRule 1: the name must not be left empty\nRule 2: the card number must have exactly 16 characters\nRule 3: the amount must be from 5 to 500",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "A donor wants to give 50 but types 500 by mistake. Explain why validation does not find this error.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Describe how a visual check could prevent the mistake.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Rule 1: presence check. Rule 2: length check. Rule 3: range check.\n(b) 500 is within the allowed range. Validation checks only that data is reasonable, not that it is what the donor meant.\n(c) The form shows the donor the details that were typed. The donor compares them with what they meant to give, and corrects any mistake before confirming.",
+  "mark_scheme": "(a) presence check (1); length check (1); range check (1)\n(b) 500 meets the rule, and validation checks that data is reasonable but not that it is correct (1)\n(c) the data entered is displayed to the donor (1); the donor compares it with the intended data and confirms or corrects it (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-7.6",
+  "difficulty": "Standard",
+  "prompt": "A program accepts whole numbers from 5 to 20 inclusive. Which pair of values is boundary data for the upper limit?",
+  "options": [
+   "19 and 20",
+   "20 and 21",
+   "20 and 25",
+   "21 and 22"
+  ],
+  "answer": "B",
+  "explanation": "Boundary data is the largest value that is accepted together with the first value beyond it that is rejected. 20 should be accepted and 21 rejected. 19 and 20 would both be accepted."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-7.6",
+  "difficulty": "Intro",
+  "prompt": "A program asks for a month as a whole number from 1 to 12. Which item is abnormal test data?",
+  "options": [
+   "1",
+   "7",
+   "12",
+   "March"
+  ],
+  "answer": "D",
+  "explanation": "Abnormal data should be rejected. March is text, not a whole number. 7 is normal data, and 1 and 12 are extreme data because they are the smallest and largest values accepted."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-7.6",
+  "difficulty": "Standard",
+  "prompt": "A fairground ride lets on people whose height is from 120 cm to 195 cm inclusive. The height is input as a whole number. Give one item of normal data, one item of extreme data, one item of abnormal data, and a pair of boundary data for the lower limit. State whether each item should be accepted or rejected.",
+  "marks": 5,
+  "model_answer": "Normal: 150, accepted. Extreme: 195, accepted. Abnormal: \"tall\", rejected. Boundary: 120 is accepted and 119 is rejected.",
+  "mark_scheme": "normal data between 120 and 195, accepted (1); extreme data of 120 or 195, accepted (1); abnormal data, such as text or 300, rejected (1); boundary value 120, accepted (1); boundary value 119, rejected (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-7.7",
+  "difficulty": "Standard",
+  "prompt": "What is output by this algorithm?\n\nX ← 3\nY ← 20\nWHILE X < Y DO\n  X ← X * 2\n  Y ← Y - 1\nENDWHILE\nOUTPUT X, \" \", Y",
+  "options": [
+   "12 18",
+   "24 17",
+   "24 18",
+   "48 16"
+  ],
+  "answer": "B",
+  "explanation": "The values of X and Y go from 3 and 20 to 6 and 19, then 12 and 18, then 24 and 17. Now X is not less than Y, so the loop ends. Y changes in every pass, including the last one."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-7.7",
+  "difficulty": "Standard",
+  "prompt": "What is output by this algorithm?\n\nTotal ← 0\nFOR Count ← 1 TO 5\n  IF MOD(Count, 2) = 1\n    THEN\n      Total ← Total + Count\n    ELSE\n      Total ← Total - 1\n  ENDIF\nNEXT Count\nOUTPUT Total",
+  "options": [
+   "2",
+   "7",
+   "9",
+   "15"
+  ],
+  "answer": "B",
+  "explanation": "Odd values of Count are added and each even value takes away 1, so Total becomes 1, 0, 3, 2 and then 7. Ignoring the ELSE part gives 9, and stopping one pass early gives 2."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-7.7",
+  "difficulty": "ExamLevel",
+  "prompt": "An airline uses this algorithm to check the weights of bags in kilograms.\n\nHeavy ← 0\nTotal ← 0\nINPUT Weight\nWHILE Weight <> -1 DO\n  IF Weight > 20\n    THEN\n      Heavy ← Heavy + 1\n    ELSE\n      Total ← Total + Weight\n  ENDIF\n  INPUT Weight\nENDWHILE\nOUTPUT Heavy, \" \", Total",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Complete a trace of the algorithm for the input data 12, 25, 8, 20, 31, -1. List in order the values taken by Weight, Heavy and Total, and give the output.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "State the output if the only item of input data is -1, and explain your answer.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Weight: 12, 25, 8, 20, 31, -1\nHeavy: 0, 1, 2\nTotal: 0, 12, 20, 40\nOutput: 2 40\n(b) The output is 0 0. The condition is tested before the loop starts and is false, so the statements in the loop are never carried out.",
+  "mark_scheme": "(a) Weight is 12, 25, 8, 20, 31, -1 (1); Heavy is 0, 1, 2 (1); Total is 0, 12, 20, 40 (1); output is 2 40 (1)\n(b) 0 0 (1); the loop has a pre-condition that is false at once, so its statements are not carried out (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-7.8",
+  "difficulty": "Standard",
+  "prompt": "This algorithm should count down from 10 to 1, but it never stops.\n\nCount ← 10\nWHILE Count > 0 DO\n  OUTPUT Count\n  Count ← Count + 1\nENDWHILE\n\nWhich change corrects it?",
+  "options": [
+   "Change the first line to Count ← 0",
+   "Change the condition to Count < 0",
+   "Change Count + 1 to Count - 1",
+   "Move OUTPUT Count to below the loop"
+  ],
+  "answer": "C",
+  "explanation": "Count goes up each time, so it is always greater than 0 and the loop never ends. Taking 1 away each time outputs 10 down to 1. Changing the condition to Count < 0 would mean that nothing is output."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-7.8",
+  "difficulty": "ExamLevel",
+  "prompt": "A teacher types in marks and then -1 to finish. The algorithm should output the average mark.\n\nTotal ← 0\nCount ← 0\nREPEAT\n  INPUT Mark\n  Total ← Total + Mark\n  Count ← Count + 1\nUNTIL Mark = -1\nOUTPUT Total / Count\n\nFor the inputs 6, 8 and -1 the output is not 7. Why?",
+  "options": [
+   "The final -1 is added to the total and is also counted",
+   "The loop ends before the second mark has been added",
+   "The total goes back to 0 each time the loop repeats",
+   "The average is worked out before the loop has ended"
+  ],
+  "answer": "A",
+  "explanation": "In a post-condition loop, -1 is processed before the condition is tested. The result is 13 ÷ 3 and not 14 ÷ 2. Reading the first mark before a WHILE loop is one way to correct it."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-7.8",
+  "difficulty": "Standard",
+  "prompt": "This algorithm should input 20 test scores from 0 to 100. It should output the number of scores that are 50 or more, and the highest score. It contains four errors.\n\nPasses ← 1\nHighest ← 0\nFOR Index ← 1 TO 20\n  INPUT Score\n  IF Score > 50\n    THEN\n      Passes ← Passes + 1\n  ENDIF\n  IF Score < Highest\n    THEN\n      Highest ← Score\n  ENDIF\nNEXT Score\nOUTPUT \"Passes: \", Passes\nOUTPUT \"Highest: \", Highest\n\nIdentify each error and write the corrected line.",
+  "marks": 4,
+  "model_answer": "1) Passes ← 1 should be Passes ← 0, because no passes have been counted yet.\n2) IF Score > 50 should be IF Score >= 50, because a score of 50 is a pass.\n3) IF Score < Highest should be IF Score > Highest, so that a larger score replaces the old one.\n4) NEXT Score should be NEXT Index, because Index is the loop counter.",
+  "mark_scheme": "Passes ← 0 (1); IF Score >= 50 (1); IF Score > Highest (1); NEXT Index (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-7.9",
+  "difficulty": "Standard",
+  "prompt": "This algorithm should keep asking until a valid month is entered. Which condition completes it?\n\nOUTPUT \"Enter a month from 1 to 12\"\nINPUT Month\nWHILE ______ DO\n  OUTPUT \"Not valid, try again\"\n  INPUT Month\nENDWHILE",
+  "options": [
+   "Month >= 1 AND Month <= 12",
+   "Month < 1 OR Month > 12",
+   "Month < 1 AND Month > 12",
+   "Month > 1 OR Month < 12"
+  ],
+  "answer": "B",
+  "explanation": "The loop must repeat while the month is not valid, which means it is below 1 or above 12. No number can be below 1 and above 12 at once, so using AND there would let every value through."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-7.9",
+  "difficulty": "ExamLevel",
+  "prompt": "Part of a flowchart has a process box, Level ← Level - 5, followed by a decision box, \"Is Level < 20?\". The No line goes back to the process box and the Yes line goes on to Stop. Which pseudocode always does the same?",
+  "options": [
+   "WHILE Level < 20 DO, Level ← Level - 5, ENDWHILE",
+   "WHILE Level >= 20 DO, Level ← Level - 5, ENDWHILE",
+   "REPEAT, Level ← Level - 5, UNTIL Level < 20",
+   "REPEAT, Level ← Level - 5, UNTIL Level >= 20"
+  ],
+  "answer": "C",
+  "explanation": "The process comes before the decision, so it is always carried out at least once. This is a post-condition loop that ends when Level < 20. A WHILE loop would do nothing if Level started at 10, but the flowchart would still take away 5."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-7.9",
+  "difficulty": "ExamLevel",
+  "prompt": "A recycling centre weighs 30 lorries each day. Write an algorithm in pseudocode that:\ninputs the weight of each lorry in tonnes\nrejects any weight that is not more than 0 and at most 40, and asks for it again\noutputs the average weight of the 30 lorries\noutputs the number of lorries that weigh more than 25 tonnes.",
+  "marks": 8,
+  "model_answer": "DECLARE Weight, Total, Average : REAL\nDECLARE Heavy, Lorry : INTEGER\nTotal ← 0\nHeavy ← 0\nFOR Lorry ← 1 TO 30\n  REPEAT\n    OUTPUT \"Enter the weight in tonnes\"\n    INPUT Weight\n  UNTIL Weight > 0 AND Weight <= 40\n  Total ← Total + Weight\n  IF Weight > 25\n    THEN\n      Heavy ← Heavy + 1\n  ENDIF\nNEXT Lorry\nAverage ← Total / 30\nOUTPUT \"Average weight: \", Average\nOUTPUT \"Lorries over 25 tonnes: \", Heavy",
+  "mark_scheme": "Total and Heavy set to 0 before the loop (1); loop that repeats 30 times (1); prompt and input of the weight inside the loop (1); validation loop with a correct condition (1); weight added to Total (1); selection that adds 1 to Heavy when the weight is more than 25 (1); average calculated as Total / 30 after the loop (1); both results output with suitable messages (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-8.1.1",
+  "difficulty": "Standard",
+  "prompt": "Which pseudocode statement correctly creates a constant for a baggage limit of 23 kilograms?",
+  "options": [
+   "DECLARE BaggageLimit : 23",
+   "CONSTANT BaggageLimit ← 23",
+   "CONSTANT 23 ← BaggageLimit",
+   "INPUT BaggageLimit ← 23"
+  ],
+  "answer": "B",
+  "explanation": "A constant is given its name first and then its value, using CONSTANT and the assignment arrow. DECLARE is followed by a data type, not a value."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-8.1.1",
+  "difficulty": "Standard",
+  "prompt": "A program works out the cost of posting parcels. Which item should be a constant?",
+  "options": [
+   "The weight of the parcel now on the scales",
+   "The running total for the customer's parcels",
+   "The maximum weight allowed by the company",
+   "The number of parcels posted so far today"
+  ],
+  "answer": "C",
+  "explanation": "The maximum weight has the same value all the time the program is running. The other three values change as parcels are entered, so they must be variables."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-8.1.1",
+  "difficulty": "Standard",
+  "prompt": "A taxi company charges 1.85 for each kilometre. A program inputs the distance of a journey, which may not be a whole number, and outputs the fare.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write the program in pseudocode. Declare a constant for the price and declare all the variables.",
+    "marks": 5
+   },
+   {
+    "label": "b",
+    "prompt": "The price per kilometre is used in six places in a longer version of the program. Explain one benefit of using a constant for it.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) CONSTANT PricePerKilometre ← 1.85\nDECLARE Distance : REAL\nDECLARE Fare : REAL\nOUTPUT \"Enter the distance in kilometres\"\nINPUT Distance\nFare ← Distance * PricePerKilometre\nOUTPUT \"The fare is \", Fare\n(b) If the price changes, only the line that declares the constant has to be edited. This is quicker, and the old price cannot be left in one of the six places by mistake.",
+  "mark_scheme": "(a) constant declared with the value 1.85 (1); Distance and Fare declared as REAL (1); input of the distance with a prompt (1); fare calculated as distance multiplied by the constant (1); fare output (1)\n(b) the value has to be changed in only one place (1); so the update is quicker, or no old value is left behind by mistake (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-8.1.2",
+  "difficulty": "Standard",
+  "prompt": "Which data type should be used to store a mobile phone number such as 0772 415 908?",
+  "options": [
+   "INTEGER",
+   "REAL",
+   "CHAR",
+   "STRING"
+  ],
+  "answer": "D",
+  "explanation": "A phone number is not used in calculations, and storing it as a number would lose the first 0 and the spaces. CHAR holds only one character."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-8.1.2",
+  "difficulty": "Standard",
+  "prompt": "A program adds the scores 7, 8 and 8 and divides the result by 3. Which data type should the variable for the answer have?",
+  "options": [
+   "INTEGER",
+   "REAL",
+   "BOOLEAN",
+   "CHAR"
+  ],
+  "answer": "B",
+  "explanation": "23 divided by 3 is not a whole number, so the variable must be able to hold a fractional part. An INTEGER variable cannot store it, even though the scores themselves are integers."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-8.1.2",
+  "difficulty": "Standard",
+  "prompt": "A seed company stores these details of each packet it sells.\nCode, for example SP042\nMass of the seeds in grams, for example 2.5\nNumber of seeds, for example 150\nWhether the seeds are organic\nSize of the packet: S, M or L\nWrite a pseudocode declaration for each item. Use a suitable name and a different data type each time.",
+  "marks": 5,
+  "model_answer": "DECLARE PacketCode : STRING\nDECLARE SeedMass : REAL\nDECLARE NumberOfSeeds : INTEGER\nDECLARE Organic : BOOLEAN\nDECLARE PacketSize : CHAR",
+  "mark_scheme": "code declared as STRING (1); mass declared as REAL (1); number of seeds declared as INTEGER (1); organic declared as BOOLEAN (1); size declared as CHAR (1)"
+ }
+]

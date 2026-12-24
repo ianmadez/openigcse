@@ -1,0 +1,1452 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.3.2.10",
+  "difficulty": "Standard",
+  "prompt": "A 30 Ω resistor and a 60 Ω resistor are connected in parallel. What is their combined resistance?",
+  "options": [
+   "0.050 Ω",
+   "20 Ω",
+   "45 Ω",
+   "90 Ω"
+  ],
+  "answer": "B",
+  "explanation": "1/R = 1/30 + 1/60 = 3/60, so R = 60 ÷ 3 = 20 Ω. Forgetting to turn the fraction over gives 0.050, and adding the values is right only for a series circuit."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.3.2.10",
+  "difficulty": "ExamLevel",
+  "prompt": "A 12 Ω resistor is in a circuit. A second resistor is connected in parallel with it so that the combined resistance becomes 4.0 Ω. What is the resistance of the second resistor?",
+  "options": [
+   "3.0 Ω",
+   "6.0 Ω",
+   "8.0 Ω",
+   "16 Ω"
+  ],
+  "answer": "B",
+  "explanation": "1/4.0 − 1/12 = 3/12 − 1/12 = 2/12, so the second resistor is 12 ÷ 2 = 6.0 Ω. Subtracting 4.0 from 12 gives 8.0 Ω, but that works only for resistors in series."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-4.3.2.10",
+  "difficulty": "ExamLevel",
+  "prompt": "A 40 Ω resistor and a 10 Ω resistor are connected in parallel. This pair is in series with a 4.0 Ω resistor and a 12 V battery.\n\nCalculate the total resistance of the circuit and the current from the battery.",
+  "marks": 4,
+  "model_answer": "For the parallel pair, 1/R = 1/40 + 1/10 = 5/40, so R = 40 ÷ 5 = 8.0 Ω. The total resistance is 8.0 + 4.0 = 12 Ω. The current is I = V ÷ R = 12 ÷ 12 = 1.0 A.",
+  "mark_scheme": "1/R = 1/40 + 1/10 (1); 8.0 Ω for the pair (1); total resistance 12 Ω (1); 1.0 A (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.3.2.6",
+  "difficulty": "Standard",
+  "prompt": "A 15 Ω resistor and a 25 Ω resistor are connected in parallel. Without a full calculation, which value could be their combined resistance?",
+  "options": [
+   "9.4 Ω",
+   "15 Ω",
+   "20 Ω",
+   "40 Ω"
+  ],
+  "answer": "A",
+  "explanation": "The combined resistance of two resistors in parallel is less than that of either one, so it must be below 15 Ω. The average, 20 Ω, and the sum, 40 Ω, are both too large."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.3.2.6",
+  "difficulty": "Intro",
+  "prompt": "A resistor is connected to a battery. A second resistor is then added in parallel with the first. What happens to the combined resistance?",
+  "options": [
+   "It becomes less than the resistance of either resistor",
+   "It becomes a value between the two resistances",
+   "It becomes more than the resistance of either resistor",
+   "It stays equal to the resistance of the first resistor"
+  ],
+  "answer": "A",
+  "explanation": "The second resistor gives the charge an extra path, so it is easier for charge to flow and the combined resistance falls below the smaller of the two values."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.3.2.6",
+  "difficulty": "Standard",
+  "prompt": "A learner has a 100 Ω resistor and a 100 000 Ω resistor. The learner says, 'If I add the 100 000 Ω resistor in parallel with the 100 Ω resistor, the combined resistance must be much bigger than 100 Ω.'\n\nState whether the learner is correct and explain what happens to the current from the battery and to the resistance.",
+  "marks": 3,
+  "model_answer": "The learner is wrong. The second resistor adds another path, so the battery supplies a little extra current while the p.d. stays the same. A larger current for the same p.d. means a smaller resistance, so the combined resistance is slightly less than 100 Ω.",
+  "mark_scheme": "learner is wrong (1); extra branch means a larger current from the battery (1); combined resistance is less than 100 Ω (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.3.2.7",
+  "difficulty": "Intro",
+  "prompt": "The lamps in a school corridor are connected in parallel. One lamp fails. What happens to the others?",
+  "options": [
+   "They stay on with the same brightness",
+   "They all go out",
+   "They stay on but become much brighter",
+   "They stay on but become dimmer"
+  ],
+  "answer": "A",
+  "explanation": "Each lamp is in its own branch, so a break in one branch does not affect the others. In a series circuit they would all go out."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.3.2.7",
+  "difficulty": "Standard",
+  "prompt": "Six identical 230 V lamps light a stairway from a 230 V supply. Why are they connected in parallel and not in series?",
+  "options": [
+   "The lamps share the 230 V equally, so none can overheat",
+   "Each lamp has the full 230 V across it and works normally",
+   "The total current from the supply is smaller in parallel",
+   "The combined resistance is larger in parallel, which is safer"
+  ],
+  "answer": "B",
+  "explanation": "In parallel each lamp has the full supply p.d., so it has its normal brightness. In series the 230 V would be shared and all the lamps would be dim. The total current is larger in parallel, not smaller."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.3.2.7",
+  "difficulty": "Standard",
+  "prompt": "A cafe owner strings eight lamps in series across the mains. They are dim, and when one is unscrewed the whole string goes dark.\n\nState three advantages the owner would gain by connecting the lamps in parallel.",
+  "marks": 3,
+  "model_answer": "Each lamp would have the full mains p.d. across it, so it would have its normal brightness. If one lamp failed or was removed, the others would stay on. Each lamp could also have its own switch and be turned on and off separately.",
+  "mark_scheme": "each lamp has the full supply p.d. and is at normal brightness (1); if one lamp fails the others stay on (1); lamps can be switched on and off separately (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.3.3.1",
+  "difficulty": "Standard",
+  "prompt": "A constant current passes through a conductor. The conductor is heated and its resistance increases from 10 Ω to 14 Ω. What happens to the p.d. across it?",
+  "options": [
+   "It stays the same, because the current is constant",
+   "It decreases, because the greater resistance uses up p.d.",
+   "It increases, because V = I × R and I is constant",
+   "It falls to zero, because the resistance opposes the current"
+  ],
+  "answer": "C",
+  "explanation": "For a constant current, p.d. is proportional to resistance, so the p.d. rises in the ratio 14 to 10."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.3.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "The same current passes through resistors X and Y in series. X has a resistance of 3.0 Ω and a p.d. of 6.0 V across it. The resistance of Y is 7.5 Ω. What is the p.d. across Y?",
+  "options": [
+   "2.4 V",
+   "6.0 V",
+   "15 V",
+   "45 V"
+  ],
+  "answer": "C",
+  "explanation": "The current is 6.0 ÷ 3.0 = 2.0 A in both resistors, so the p.d. across Y is 2.0 × 7.5 = 15 V. The greater resistance has the greater p.d. for the same current."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-4.3.3.1",
+  "difficulty": "Standard",
+  "prompt": "A circuit keeps a constant current of 0.020 A in a sensor. The resistance of the sensor is 150 Ω when it is dry and 400 Ω when it is damp.\n\nCalculate the p.d. across the sensor in each state, and state the relationship that your results show.",
+  "marks": 3,
+  "model_answer": "Dry: V = I × R = 0.020 × 150 = 3.0 V. Damp: V = 0.020 × 400 = 8.0 V. For a constant current, the p.d. across a conductor increases as its resistance increases.",
+  "mark_scheme": "3.0 V when dry (1); 8.0 V when damp (1); p.d. increases as resistance increases for a constant current (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.3.3.2",
+  "difficulty": "Standard",
+  "prompt": "A uniform resistance wire is connected across a 6 V battery. A voltmeter is connected between the left end of the wire and a sliding contact. The contact is moved from the left end to the right end. What happens to the reading?",
+  "options": [
+   "It stays at 6 V at all positions",
+   "It jumps from 0 V to 6 V at the middle",
+   "It rises smoothly from 0 V to 6 V",
+   "It falls smoothly from 6 V to 0 V"
+  ],
+  "answer": "C",
+  "explanation": "The voltmeter measures the p.d. across the part of the wire between its two connections. This part gets longer, so its share of the 6 V increases steadily from zero to the full value."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.3.3.2",
+  "difficulty": "Standard",
+  "prompt": "Why is a potential divider chosen to control a model lighthouse lamp instead of a variable resistor in series with it?",
+  "options": [
+   "It makes the p.d. across the lamp larger than that of the battery",
+   "It keeps the current in the lamp the same at all settings",
+   "It needs only one connection to the battery",
+   "It can take the p.d. across the lamp right down to zero"
+  ],
+  "answer": "D",
+  "explanation": "With the slider at one end, the lamp has no p.d. across it. A series variable resistor can make the current small but not zero. A potential divider cannot give more than the p.d. of the supply."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.3.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "The volume control on an old radio is a circular track of resistive material with a sliding contact. The full signal voltage is applied between the two ends of the track. The output is taken between one end and the sliding contact.\n\nDescribe how turning the control changes the output voltage, and explain why this happens.",
+  "marks": 3,
+  "model_answer": "The track acts as two resistors in series, one on each side of the contact, which share the input voltage. Turning the control moves the contact, so the resistance between the output connections increases while the other part decreases. The part with more resistance has a larger share of the p.d., so the output rises, from zero at one end to the full input voltage at the other end.",
+  "mark_scheme": "contact divides the track into two resistances that share the p.d. (1); moving the contact increases the resistance of the output part and reduces the other (1); output increases as its share of the total resistance increases, from zero up to the full input (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.3.3.3",
+  "difficulty": "Standard",
+  "prompt": "Two resistors, 200 Ω and 400 Ω, are used as a potential divider across a 9.0 V supply. What is the p.d. across the 200 Ω resistor?",
+  "options": [
+   "3.0 V",
+   "4.5 V",
+   "6.0 V",
+   "9.0 V"
+  ],
+  "answer": "A",
+  "explanation": "The p.d.s are in the same ratio as the resistances, 1 : 2, and add up to 9.0 V, so the 200 Ω resistor has 3.0 V across it. The larger resistor has 6.0 V."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.3.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A thermistor and a 1500 Ω resistor are in series across a 12 V supply. The p.d. across the 1500 Ω resistor is 7.2 V. What is the resistance of the thermistor?",
+  "options": [
+   "900 Ω",
+   "1000 Ω",
+   "1500 Ω",
+   "2250 Ω"
+  ],
+  "answer": "B",
+  "explanation": "The p.d. across the thermistor is 12 − 7.2 = 4.8 V. R1/R2 = V1/V2, so its resistance is 1500 × 4.8 ÷ 7.2 = 1000 Ω. Using 7.2 ÷ 4.8 the wrong way round gives 2250 Ω, and 7.2 ÷ 12 gives 900 Ω."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-4.3.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A street-light controller has a 5.0 V supply across an LDR in series with a 4500 Ω fixed resistor. The street light switches on when the p.d. across the LDR reaches 2.0 V.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the resistance of the LDR when the street light switches on.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "At noon the resistance of the LDR is 500 Ω. Calculate the p.d. across the LDR and state whether the street light is on.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) The p.d. across the fixed resistor is 5.0 − 2.0 = 3.0 V. Using R₁/R₂ = V₁/V₂, the resistance of the LDR is 4500 × (2.0 ÷ 3.0) = 3000 Ω.\n(b) The total resistance is 500 + 4500 = 5000 Ω, so the p.d. across the LDR is 5.0 × 500 ÷ 5000 = 0.50 V. This is less than 2.0 V, so the street light is off.",
+  "mark_scheme": "(a) p.d. across the fixed resistor = 3.0 V (1); R₁/R₂ = V₁/V₂ used (1); 3000 Ω (1). (b) uses the ratio 500 ÷ 5000 or a current of 0.0010 A (1); 0.50 V (1); off, because it is less than 2.0 V (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.4.1",
+  "difficulty": "Standard",
+  "prompt": "A long extension lead is left tightly coiled on its drum while it powers a 2.5 kW heater. What is the main hazard?",
+  "options": [
+   "The current leaks out of the coil through the insulation",
+   "The coil increases the mains voltage and shocks the user",
+   "The cable overheats and its insulation may melt or catch fire",
+   "The coiled cable reduces the current and damages the heater"
+  ],
+  "answer": "C",
+  "explanation": "The large current heats the cable, and in a tight coil the thermal energy cannot escape easily, so the insulation can melt or start a fire. Coiling does not raise the supply voltage."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.4.1",
+  "difficulty": "Standard",
+  "prompt": "Why is it dangerous to use a mains hairdryer with wet hands?",
+  "options": [
+   "Water raises the voltage of the mains supply, so a shock is more severe",
+   "Water cools the hairdryer, so its fuse cannot melt",
+   "Water lowers the resistance between the user and the supply, so a shock is more severe",
+   "Water increases the resistance of the skin, so the skin burns"
+  ],
+  "answer": "C",
+  "explanation": "Tap water conducts, so damp conditions make it easier for current to pass into the body. The mains voltage itself does not change."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-4.4.1",
+  "difficulty": "Standard",
+  "prompt": "An office has one wall socket behind a desk. An adaptor in the socket feeds a second adaptor, which supplies a kettle, a fan heater, a printer and a lamp. The kettle's cable runs across a sharp metal edge that has cut through its outer covering and insulation.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain the hazard caused by plugging so many appliances into one socket.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "State two hazards caused by the damaged cable.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The currents of all the appliances add up in the one socket and its cable. The total current may be larger than they can safely carry, so they overheat and could start a fire.\n(b) A person who touches the exposed live wire could get an electric shock. The bare live and neutral wires could touch each other and cause a short circuit, which could start a fire.",
+  "mark_scheme": "(a) total current in the socket or cable is too large (1); it overheats and may cause a fire (1). (b) electric shock from touching the exposed live wire (1); short circuit between exposed wires or live metal edge, with risk of fire (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.4.2",
+  "difficulty": "Standard",
+  "prompt": "The switch of a table lamp is fitted in the neutral wire by mistake. The switch is off. Why is it dangerous to change the lamp?",
+  "options": [
+   "The lamp holder is still connected to the live wire",
+   "The earth wire is disconnected by the switch",
+   "The neutral wire is now at a higher voltage than the live wire",
+   "There is still a current through the lamp"
+  ],
+  "answer": "A",
+  "explanation": "The open switch stops the current, so the lamp is off, but the holder is still joined to the live wire. A person who touches it completes a path to earth and gets a shock."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.4.2",
+  "difficulty": "Intro",
+  "prompt": "Which three wires make up a mains circuit?",
+  "options": [
+   "Live, neutral and earth",
+   "Live, positive and negative",
+   "Positive, negative and earth",
+   "Live, neutral and fuse"
+  ],
+  "answer": "A",
+  "explanation": "A mains circuit has a live (line) wire, a neutral wire and an earth wire. The mains is an a.c. supply, so its wires are not called positive and negative."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.4.2",
+  "difficulty": "Standard",
+  "prompt": "An electrician fits a switch for an electric shower that has a metal case.\n\nName the wire in which the switch must be placed, and explain why the shower would not be safe with the switch in either of the other two wires.",
+  "marks": 4,
+  "model_answer": "The switch must be in the live wire, so that opening it disconnects the shower from the high voltage. If the switch were in the neutral wire, opening it would stop the current, but the parts inside would still be live and could give a shock. If the switch were in the earth wire, it would not switch the shower off at all, and opening it would remove the protection of the case.",
+  "mark_scheme": "live wire (1); opening it isolates the shower from the high voltage (1); in the neutral wire, parts would remain live when switched off (1); in the earth wire, the shower would not switch off, or the case would lose its earth connection (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.4.3",
+  "difficulty": "Standard",
+  "prompt": "A food mixer is marked 230 V, 920 W. Fuses of 1 A, 3 A, 5 A and 13 A are available. Which one should be fitted?",
+  "options": [
+   "1 A",
+   "3 A",
+   "5 A",
+   "13 A"
+  ],
+  "answer": "C",
+  "explanation": "The normal current is 920 ÷ 230 = 4.0 A. The fuse should be rated just above this, so 5 A. A 3 A fuse would melt in normal use, and a 13 A fuse would allow a dangerously large current before melting."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.4.3",
+  "difficulty": "Intro",
+  "prompt": "What is one advantage of a trip switch over a fuse?",
+  "options": [
+   "It works only when the appliance has an earth wire",
+   "It lets a larger current flow during a fault",
+   "It can be reset after the fault is repaired",
+   "It does not need to be connected to the live wire"
+  ],
+  "answer": "C",
+  "explanation": "A trip switch opens the circuit when the current is too large and can simply be reset, and it acts quickly. A fuse melts and has to be replaced. Both are placed in the live wire."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-4.4.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A workshop circuit has a 230 V supply. A trip switch protects the circuit. The circuit supplies a 2300 W heater and a 1610 W saw at the same time.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the total current when both are in use, and choose a suitable trip setting from 16 A, 20 A and 40 A.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Describe what happens when a fault makes the current rise to 60 A, and explain why this protects the circuit.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "The saw has a fuse in its plug. Describe how a fuse works.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Total power = 2300 + 1610 = 3910 W. I = P ÷ V = 3910 ÷ 230 = 17 A. The 20 A setting is suitable, because it is just above the normal current.\n(b) The current is above the setting, so the trip switch opens and breaks the live connection. The current stops before the cables can overheat and start a fire.\n(c) The fuse contains a thin wire that heats up and melts when the current is greater than its rating, which breaks the circuit.",
+  "mark_scheme": "(a) I = P ÷ V used (1); 17 A (1); 20 A setting (1). (b) switch opens because the current is above its setting (1); current stops before the cables overheat (1). (c) wire heats and melts when the current is above the rating, breaking the circuit (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.4.4",
+  "difficulty": "Standard",
+  "prompt": "The live wire in a metal toaster comes loose and touches the case. The case is earthed. What happens?",
+  "options": [
+   "The earth wire raises the voltage of the case to that of the mains",
+   "A small current passes to earth and the toaster still works",
+   "A large current passes to earth and the fuse melts",
+   "The case stays live but the toaster stops working"
+  ],
+  "answer": "C",
+  "explanation": "The earth wire has a very low resistance, so a large current passes from the live wire to earth. This melts the fuse or trips the switch, which disconnects the live wire so the case cannot give a shock."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.4.4",
+  "difficulty": "Standard",
+  "prompt": "An electric drill has a tough plastic case and a cable with only live and neutral wires. Why is there no need for an earth wire?",
+  "options": [
+   "The neutral wire connects the case to earth",
+   "The drill uses too little current to give a shock",
+   "The case cannot become live, because it does not conduct",
+   "The fuse in the plug makes the case safe to touch"
+  ],
+  "answer": "C",
+  "explanation": "The drill is double-insulated: the case is an insulator, so even if a wire comes loose inside, the outside cannot become live. A fuse on its own does not stop a metal case becoming live."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.4.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Two electric irons are compared. Iron X has a metal body and its earth wire has been disconnected. Iron Y has a metal body with the earth wire connected. In both, the live wire comes loose inside and touches the body.\n\nExplain what happens to a person who touches each iron.",
+  "marks": 4,
+  "model_answer": "The body of X becomes live and stays live, because there is no low-resistance path to earth and the fuse does not melt. The person provides a path to earth, so a current passes through the person, who gets an electric shock. In Y, the earth wire gives a path of very low resistance, so a large current passes in it as soon as the fault happens. This melts the fuse and cuts off the live wire, so a person who touches Y does not get a shock.",
+  "mark_scheme": "body of X stays live (1); current passes through the person to earth, causing a shock (1); in Y a large current passes through the earth wire (1); fuse melts, or trip switch opens, and disconnects the live wire so there is no shock (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.4.5",
+  "difficulty": "Standard",
+  "prompt": "A plastic-cased, double-insulated radio has a fuse but no earth wire. What does the fuse protect?",
+  "options": [
+   "The radio from being used in damp conditions",
+   "The circuit and its cable from too large a current",
+   "The mains supply from a change in voltage",
+   "The user from touching a live metal case"
+  ],
+  "answer": "B",
+  "explanation": "The fuse melts if the current becomes too large, so the circuit and the cable do not overheat. The plastic case protects the user. A fuse can do this job without an earth wire."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.4.5",
+  "difficulty": "ExamLevel",
+  "prompt": "In a double-insulated lamp, the live and neutral wires touch each other inside the plastic case. There is no earth wire. What happens?",
+  "options": [
+   "The current becomes very small and the lamp dims",
+   "The case becomes live and gives a shock",
+   "The current becomes very large and the fuse melts",
+   "The fuse cannot melt because there is no earth wire"
+  ],
+  "answer": "C",
+  "explanation": "The short circuit has a very low resistance, so there is a large current through the live wire, the fuse and the neutral wire. The fuse melts and protects the cable. An earth wire is not needed for this."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.4.5",
+  "difficulty": "Standard",
+  "prompt": "A learner says: 'There is no point in putting a fuse in the plug of a double-insulated vacuum cleaner, because it has no earth wire.'\n\nExplain why the learner is wrong.",
+  "marks": 3,
+  "model_answer": "A fuse is in the live wire and melts whenever the current is larger than its rating. This can happen without an earth wire, for example if the motor jams or the live wire touches the neutral wire. When the fuse melts the current stops, so the circuit and the cable are protected from overheating.",
+  "mark_scheme": "fuse melts when the current is larger than its rating (1); too large a current can occur without an earth wire, such as in a short circuit between live and neutral (1); this protects the circuit and the cable from overheating or fire (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.1.4",
+  "difficulty": "Standard",
+  "prompt": "The N pole of a magnet is pushed towards the end of a coil that is part of a complete circuit. What is induced at the end of the coil nearest the magnet?",
+  "options": [
+   "An N pole, which repels the magnet",
+   "An N pole, which attracts the magnet",
+   "An S pole, which attracts the magnet",
+   "An S pole, which repels the magnet"
+  ],
+  "answer": "A",
+  "explanation": "The induced e.m.f. opposes the change that causes it. The change is the approach of an N pole, so the coil acts to push it away with an N pole. An S pole would pull the magnet in and create energy from nothing."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A small strong magnet is dropped down a vertical copper pipe. It takes much longer to fall than an unmagnetised piece of steel of the same size. Why?",
+  "options": [
+   "The magnet pushes the air in the pipe down more strongly",
+   "Currents induced in the pipe produce a field that opposes the motion",
+   "The magnet is attracted to the copper, which is a magnetic material",
+   "Currents induced in the pipe reduce the weight of the magnet"
+  ],
+  "answer": "B",
+  "explanation": "The moving magnet changes the magnetic field through the copper, inducing currents whose field opposes the motion. Copper is non-magnetic, so it does not attract the magnet, and the magnet's weight does not change."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.5.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A cyclist's dynamo lamp is switched on while the wheel is spinning freely. The wheel now slows down more quickly than it did with the lamp switched off.\n\nExplain this using the direction of the induced e.m.f. and the idea of energy.",
+  "marks": 3,
+  "model_answer": "With the lamp on, the circuit is complete, so the induced e.m.f. drives a current. The direction of the induced e.m.f. opposes the change causing it, so the current produces a magnetic force that opposes the rotation of the wheel. Energy is transferred from the kinetic store of the wheel to the lamp, so the wheel slows more quickly.",
+  "mark_scheme": "complete circuit, so the induced e.m.f. causes a current (1); induced e.m.f. or current acts to oppose the motion causing it (1); energy for the lamp comes from the kinetic store of the wheel (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.1.1",
+  "difficulty": "Standard",
+  "prompt": "A straight copper wire, joined to a sensitive voltmeter, is held between the poles of a magnet. In which case is there a reading?",
+  "options": [
+   "The wire and the magnet are moved together at the same speed",
+   "The wire is moved along the direction of the field lines",
+   "The wire is moved so that it cuts across the field lines",
+   "The wire is held still in the strongest part of the field"
+  ],
+  "answer": "C",
+  "explanation": "An e.m.f. is induced when a conductor moves across a magnetic field. Moving along the lines, staying still, or moving with the magnet means that no field lines are cut."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.1.1",
+  "difficulty": "Standard",
+  "prompt": "Two separate coils stand side by side. Coil 1 is connected to a battery and a switch, and coil 2 to a sensitive centre-zero ammeter. The switch is closed and left closed. What does the ammeter show?",
+  "options": [
+   "A steady reading while the switch is closed",
+   "A reading that slowly increases",
+   "A brief reading that returns to zero",
+   "No reading at any time, as the coils are not joined"
+  ],
+  "answer": "C",
+  "explanation": "Closing the switch makes the magnetic field through coil 2 change, which induces an e.m.f. Once the current is steady the field no longer changes, so nothing is induced."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.5.1.1",
+  "difficulty": "Standard",
+  "prompt": "A guitar pickup is a coil wound round a small magnet, placed under a steel string. The magnet magnetises the string. When the string vibrates, a small voltage appears across the coil.\n\nExplain how this voltage is produced and why there is no voltage when the string is still.",
+  "marks": 3,
+  "model_answer": "The magnetised string has a magnetic field that passes through the coil. When the string vibrates, the field linking with the coil keeps changing, and a changing field induces an e.m.f. in the coil. When the string is still, the field through the coil is constant, so no e.m.f. is induced.",
+  "mark_scheme": "vibrating string changes the magnetic field through the coil (1); changing field linking with the coil induces an e.m.f. (1); when the string is still the field does not change, so no e.m.f. is induced (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.1.2",
+  "difficulty": "Standard",
+  "prompt": "A learner pushes a magnet into a coil connected to a centre-zero meter, and the needle moves to the right. Which action makes the needle move to the left?",
+  "options": [
+   "Pulling the same pole back out of the coil",
+   "Pushing the same pole in more slowly",
+   "Leaving the magnet at rest inside the coil",
+   "Pushing the same pole in more quickly"
+  ],
+  "answer": "A",
+  "explanation": "Reversing the motion reverses the induced e.m.f. The speed of the push changes only the size of the reading, and a magnet at rest gives no reading."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.1.2",
+  "difficulty": "Intro",
+  "prompt": "Which set of apparatus is enough to demonstrate electromagnetic induction?",
+  "options": [
+   "A coil, a battery and an iron core",
+   "A coil, a bar magnet and a sensitive centre-zero voltmeter",
+   "A coil, a battery and a plotting compass",
+   "A bar magnet, iron filings and a sheet of card"
+  ],
+  "answer": "B",
+  "explanation": "Moving the magnet in or out of the coil induces an e.m.f., which the voltmeter shows. The other sets show the magnetic effect of a current or the pattern of a field."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.5.1.2",
+  "difficulty": "Standard",
+  "prompt": "Describe an experiment, using a length of stiff wire and a U-shaped magnet, to demonstrate electromagnetic induction. State what is observed when the wire is moved, when it is held still and when the movement is reversed.",
+  "marks": 4,
+  "model_answer": "Connect the ends of the stiff wire to a sensitive centre-zero voltmeter or ammeter. Move the wire quickly between the poles of the magnet so that it cuts across the field lines. The needle moves to one side for a moment. When the wire is held still between the poles, the needle stays at zero. When the wire is moved in the opposite direction, the needle moves to the other side.",
+  "mark_scheme": "wire connected to a sensitive centre-zero meter and moved across the field between the poles (1); needle deflects while the wire is moving (1); no reading when it is still (1); deflection in the opposite direction when the movement is reversed (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.1.5",
+  "difficulty": "Standard",
+  "prompt": "A magnetic field is directed into the page. A straight wire in the plane of the page lies from left to right and is moved towards the top of the page. The wire is part of a complete circuit. In which direction is the current induced in the wire?",
+  "options": [
+   "Out of the page",
+   "To the left",
+   "Towards the top of the page",
+   "To the right"
+  ],
+  "answer": "B",
+  "explanation": "Use the right-hand rule: first finger (field) into the page and thumb (motion) towards the top of the page give the second finger (current) pointing left. Using the left hand by mistake gives a current to the right."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.1.5",
+  "difficulty": "Standard",
+  "prompt": "In the right-hand rule for generators, what is the angle between any two of the directions of motion, magnetic field and induced current?",
+  "options": [
+   "0° for each pair",
+   "180° for each pair",
+   "90° for each pair",
+   "45° for each pair"
+  ],
+  "answer": "C",
+  "explanation": "The thumb, first finger and second finger are held at right angles to each other. The thumb shows the motion, the first finger the field and the second finger the current."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.5.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A horizontal metal rod lies in the north-south direction. It is part of a complete circuit and is pushed towards the east through a magnetic field that is directed vertically downwards.\n\nState the direction of the induced current in the rod, explain how you found it, and state two separate changes that would each reverse the current.",
+  "marks": 4,
+  "model_answer": "The induced current is towards the north. Using the right hand with the thumb, first finger and second finger at right angles, point the first finger down along the field and the thumb east along the motion. The second finger then points north, which is the direction of the current. The current would be reversed by pushing the rod towards the west, or by reversing the field so that it points upwards.",
+  "mark_scheme": "current is towards the north (1); right-hand rule with thumb for motion, first finger for field and second finger for current (1); reverse the motion (1); reverse the field (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.1.3",
+  "difficulty": "Standard",
+  "prompt": "A magnet is pushed into a coil and the greatest voltmeter reading is 20 mV. Which single change could give a reading of 40 mV?",
+  "options": [
+   "Using a coil with twice as many turns",
+   "Pushing the magnet in at half the speed",
+   "Using a longer connecting lead",
+   "Turning the magnet round to push in the other pole"
+  ],
+  "answer": "A",
+  "explanation": "The induced e.m.f. increases with the number of turns, the speed of the magnet and the strength of the field. Using the other pole changes the direction of the e.m.f., not its size."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.1.3",
+  "difficulty": "Standard",
+  "prompt": "A wire is pulled across the field between two magnets. Four trials are made with the same wire.\nTrial 1: weak field, slow pull\nTrial 2: weak field, fast pull\nTrial 3: strong field, slow pull\nTrial 4: strong field, fast pull\nWhich trial induces the greatest e.m.f.?",
+  "options": [
+   "Trial 2",
+   "Trial 4",
+   "Trial 3",
+   "Trial 1"
+  ],
+  "answer": "B",
+  "explanation": "A stronger field and a faster movement each increase the induced e.m.f., so the trial with both gives the greatest value."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.5.1.3",
+  "difficulty": "Intro",
+  "prompt": "A hand-cranked torch contains a magnet that spins next to a coil. The light is too dim.\n\nState three changes, to the torch or to the way it is used, that would increase the induced e.m.f.",
+  "marks": 3,
+  "model_answer": "The handle could be turned faster, so that the magnet spins faster. A stronger magnet could be fitted. A coil with more turns could be used.",
+  "mark_scheme": "any three from: turn faster, so the field changes more quickly; stronger magnet; more turns on the coil; coil wound on a soft-iron core; coil closer to the magnet (1) each"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.2.1",
+  "difficulty": "Intro",
+  "prompt": "What is the job of the slip rings and brushes in a simple a.c. generator with a rotating coil?",
+  "options": [
+   "To increase the strength of the magnetic field",
+   "To change the alternating output into a direct output",
+   "To reverse the connections to the coil every half turn",
+   "To connect the turning coil to the fixed external circuit"
+  ],
+  "answer": "D",
+  "explanation": "Each end of the coil is joined to its own ring, and a brush presses on each ring, so the coil can turn without twisting the wires. Reversing the connections every half turn is the job of a split-ring commutator in a motor."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "One type of a.c. generator has a magnet that rotates inside a fixed coil. Why does it not need slip rings and brushes?",
+  "options": [
+   "The magnet gives a direct current, which needs no slip rings",
+   "The magnet is connected to the circuit in place of the coil",
+   "The fixed coil has no e.m.f. induced in it",
+   "The coil does not move, so it can be wired directly to the circuit"
+  ],
+  "answer": "D",
+  "explanation": "Slip rings are needed only to connect to a coil that turns. The rotating magnet still changes the field through the fixed coil, so an alternating e.m.f. is induced."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.5.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A teacher shows a simple a.c. generator in which a coil is turned by hand between the poles of a magnet.\n\nDescribe the parts of the generator that connect the coil to a lamp, and explain why the current in the lamp is alternating.",
+  "marks": 4,
+  "model_answer": "Each end of the coil is connected to its own slip ring, which turns with the coil. A carbon brush presses on each slip ring and is wired to the lamp. As the coil turns, its sides cut the magnetic field, so an e.m.f. is induced. Each side of the coil moves up through the field during one half turn and down during the next, so the e.m.f. and the current reverse every half turn.",
+  "mark_scheme": "each end of the coil is joined to its own slip ring (1); brushes press on the rings and connect to the lamp (1); coil cuts the field so an e.m.f. is induced (1); each side reverses its direction of motion through the field every half turn, so the current reverses (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.2.2",
+  "difficulty": "Standard",
+  "prompt": "A coil spins at a steady rate in a uniform horizontal magnetic field. At which position is the e.m.f. at a peak?",
+  "options": [
+   "At every position, because the rate of turning is steady",
+   "When the plane of the coil is vertical, at right angles to the field",
+   "When the plane of the coil is at 45° to the field",
+   "When the plane of the coil is horizontal, parallel to the field"
+  ],
+  "answer": "D",
+  "explanation": "With the plane of the coil parallel to the field, its sides cut straight across the field lines, so the e.m.f. is greatest. With the plane at right angles to the field, the sides move along the field lines and the e.m.f. is zero."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "The e.m.f. of a simple a.c. generator is zero at 0 ms, a positive peak at 10 ms, zero at 20 ms, a negative peak at 30 ms and zero at 40 ms. How many times does the coil turn each second?",
+  "options": [
+   "25",
+   "50",
+   "100",
+   "400"
+  ],
+  "answer": "A",
+  "explanation": "One complete cycle, which is one turn of the coil, takes 40 ms or 0.040 s, so there are 1 ÷ 0.040 = 25 turns each second. Taking the time between two zeros as a full cycle gives 50."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-4.5.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "The coil of a simple a.c. generator starts with its plane at right angles to the magnetic field and makes one complete turn in 0.20 s. The peak e.m.f. is 3 V.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the shape of the graph of e.m.f. against time for this turn, and give the times at which the e.m.f. is zero.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "State the time of the first peak and the position of the coil at that moment.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "The coil is now turned twice as fast. State two ways in which the graph changes.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The graph is a sine curve that starts at zero, rises to +3 V, falls through zero to −3 V and returns to zero. The e.m.f. is zero at 0 s, 0.10 s and 0.20 s.\n(b) The first peak is at 0.05 s, when the plane of the coil is parallel to the magnetic field.\n(c) The peaks are higher, at 6 V, and there are twice as many cycles in the same time, so each cycle takes 0.10 s.",
+  "mark_scheme": "(a) smooth wave shape starting at zero (1); positive peak of 3 V then negative peak of 3 V (1); zero at 0, 0.10 s and 0.20 s (1). (b) 0.05 s (1); plane of the coil parallel to the field (1). (c) larger peak e.m.f. (1); more cycles in the same time, or a shorter time for each cycle (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.3.4",
+  "difficulty": "Standard",
+  "prompt": "A long straight wire carries a steady current. A sensor is moved from 2 cm to 6 cm away from the wire. How does the strength of the magnetic field at the sensor change?",
+  "options": [
+   "It increases, and the field lines there are closer together",
+   "It stays the same, because the current is steady",
+   "It decreases, and the field lines there are closer together",
+   "It decreases, and the field lines there are further apart"
+  ],
+  "answer": "D",
+  "explanation": "The field around a straight wire is strongest close to the wire and becomes weaker with distance, which is shown by circles spaced further and further apart."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.3.4",
+  "difficulty": "Intro",
+  "prompt": "Where is the magnetic field of a long solenoid strongest and almost uniform?",
+  "options": [
+   "Inside the solenoid, near its middle",
+   "Outside the solenoid, just beyond one end",
+   "Outside the solenoid, beside its middle",
+   "At a distance of one solenoid length from its end"
+  ],
+  "answer": "A",
+  "explanation": "Inside, the fields of all the turns add together, and the lines are parallel, close and evenly spaced. Beyond the ends the lines spread out, and beside the solenoid the field is very weak."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.5.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A sensor measures the strength of a magnetic field in two places. It is moved along the axis from the centre of a long solenoid to a point well beyond one end. It is then moved directly away from a long straight wire. Both carry steady currents.\n\nDescribe how the reading changes in each case.",
+  "marks": 3,
+  "model_answer": "In the solenoid, the reading is large and nearly constant around the middle, because the field there is strong and uniform. It falls near the end and becomes small well outside the solenoid. For the straight wire, the reading is largest next to the wire and decreases continuously as the distance increases.",
+  "mark_scheme": "strong and nearly uniform inside the solenoid (1); weaker near the end and beyond it (1); for the wire, strongest close to it and weaker with increasing distance (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.3.1",
+  "difficulty": "Standard",
+  "prompt": "A straight wire passes vertically through a horizontal card. The conventional current in the wire is upwards. What is the magnetic field on the card, seen from above?",
+  "options": [
+   "Circles around the wire, directed anticlockwise",
+   "Straight lines pointing towards the wire",
+   "Circles around the wire, directed clockwise",
+   "Straight lines pointing away from the wire"
+  ],
+  "answer": "A",
+  "explanation": "Grip the wire with the right hand, thumb pointing up along the current. The fingers curl anticlockwise when seen from above. Radial lines are the pattern of an electric field around a charge."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A solenoid is viewed from its left end. The conventional current in the turns is seen to go clockwise. What is the pole at the left end, and which way does the field point inside the solenoid?",
+  "options": [
+   "S pole; from left to right",
+   "S pole; from right to left",
+   "N pole; from left to right",
+   "N pole; from right to left"
+  ],
+  "answer": "A",
+  "explanation": "A clockwise current seen from an end makes that end an S pole. Outside the solenoid the lines go from N to S, but inside they go from S to N, which is from left to right."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.5.3.1",
+  "difficulty": "Standard",
+  "prompt": "Describe the pattern of the magnetic field around a solenoid that carries a current, and compare it with the field around a straight wire that carries a current.",
+  "marks": 4,
+  "model_answer": "Outside the solenoid the pattern is like that of a bar magnet: curved lines go from the N pole at one end to the S pole at the other. Inside, the lines are straight, parallel and close together. Around a straight wire the lines are circles centred on the wire, and they become further apart with distance. The wire therefore has no poles.",
+  "mark_scheme": "any four from: outside the solenoid the field is like that of a bar magnet, from N to S; inside, straight parallel lines; around a wire the lines are circles centred on the wire; circles become further apart with distance; the wire has no poles (1) each"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.3.2",
+  "difficulty": "Standard",
+  "prompt": "Plotting compasses are placed in a ring on a card around a vertical wire. Before the current is switched on they all point north. What is seen when a large current is switched on?",
+  "options": [
+   "All the needles turn to point south",
+   "Each needle points directly towards the wire",
+   "Each needle lies along a circle centred on the wire",
+   "Each needle points directly away from the wire"
+  ],
+  "answer": "C",
+  "explanation": "The field lines around the wire are circles, and a compass needle lies along the field line at its position. If the needles pointed at the wire, the field would have to be radial."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.3.2",
+  "difficulty": "Standard",
+  "prompt": "A learner wants to find the pattern of the field due to a current in a wire, using iron filings on a card. The filings do not form a clear pattern, even after tapping the card. Which change is most likely to help?",
+  "options": [
+   "Using a larger current in the wire",
+   "Moving the filings further from the wire",
+   "Using copper filings instead of iron filings",
+   "Using a.c. so that the filings spin round"
+  ],
+  "answer": "A",
+  "explanation": "The field of a single wire is weak, so a larger current makes a stronger field that can line up the filings. Copper is non-magnetic, and the field is weaker further away."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.5.3.2",
+  "difficulty": "Standard",
+  "prompt": "Describe an experiment to find the pattern and the direction of the magnetic field inside and around a solenoid that passes through slots in a horizontal sheet of card.",
+  "marks": 4,
+  "model_answer": "Connect the solenoid to a d.c. supply and switch on. Sprinkle iron filings thinly over the card and tap it gently. The filings line up to show the pattern: straight lines inside the solenoid and curved lines outside. Place a plotting compass at different points inside and outside. The N pole of its needle shows the direction of the field at each point, and this is marked with arrows.",
+  "mark_scheme": "direct current passed through the solenoid (1); iron filings sprinkled on the card and the card tapped (1); filings show straight lines inside and curved lines outside (1); plotting compass placed at several points, its N pole showing the direction (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.3.3",
+  "difficulty": "Standard",
+  "prompt": "In a car, turning the ignition key sends a small current through a relay, which switches on the starter motor. Why is a relay used?",
+  "options": [
+   "The small current is made larger inside the coil",
+   "A small current can safely control a much larger one",
+   "The relay changes the d.c. of the battery into a.c.",
+   "The relay increases the voltage of the car battery"
+  ],
+  "answer": "B",
+  "explanation": "The small current in the relay coil makes a magnetic field that closes a switch in the separate high-current motor circuit. The thin wires to the key then never carry the large current."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.3.3",
+  "difficulty": "Standard",
+  "prompt": "The coil of a loudspeaker is fixed to a paper cone and sits in the field of a permanent magnet. What makes the cone vibrate when music is played?",
+  "options": [
+   "The coil is heated by the current and expands",
+   "The permanent magnet turns round as the music is played",
+   "The sound waves from the amplifier push the cone",
+   "The changing current in the coil causes a changing force on it"
+  ],
+  "answer": "D",
+  "explanation": "The current in the coil keeps changing direction and size, so the magnetic field of the coil and the force between it and the magnet change in the same way. The coil and cone move back and forth and produce sound."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.5.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A cold store has an alarm that uses a relay. When the store is too warm, an electronic sensor sends a small current through the coil of the relay, and a powerful mains siren sounds.\n\nDescribe how the relay switches on the siren and explain why the coil has a soft-iron core.",
+  "marks": 4,
+  "model_answer": "The current in the coil makes a magnetic field that magnetises the core. The core attracts an iron armature, which moves and pushes the contacts together. This completes the mains circuit, so the siren sounds. Soft iron is used because it loses its magnetism as soon as the current stops, so the contacts open again and the siren switches off.",
+  "mark_scheme": "current in the coil produces a magnetic field and magnetises the core (1); iron armature is attracted (1); contacts close and complete the siren circuit (1); soft iron loses its magnetism when the current stops, so the contacts open (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.3.5",
+  "difficulty": "Standard",
+  "prompt": "The current in a solenoid is doubled and its direction is reversed. What happens to the magnetic field?",
+  "options": [
+   "It becomes weaker and its poles swap ends",
+   "It keeps the same strength and its poles swap ends",
+   "It becomes stronger and its poles swap ends",
+   "It becomes stronger and its poles stay the same"
+  ],
+  "answer": "C",
+  "explanation": "A larger current gives a stronger field. Reversing the current reverses the field, so the N and S poles change places."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.3.5",
+  "difficulty": "Standard",
+  "prompt": "A compass lies just below a horizontal wire. When a current is switched on, the needle turns a few degrees clockwise. What is seen if a larger current is passed in the opposite direction?",
+  "options": [
+   "It turns anticlockwise through a larger angle",
+   "It turns clockwise through a larger angle",
+   "It turns anticlockwise through a smaller angle",
+   "It turns clockwise through a smaller angle"
+  ],
+  "answer": "A",
+  "explanation": "Reversing the current reverses the field around the wire, so the needle turns the other way. The larger current gives a stronger field, so the needle turns further from north."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.5.3.5",
+  "difficulty": "Standard",
+  "prompt": "A drawing of the field around a straight wire shows four circles with arrows pointing clockwise. The current in the wire is then increased and reversed.\n\nDescribe two changes that should be made to the drawing and state what each one represents.",
+  "marks": 4,
+  "model_answer": "The circles should be drawn closer together, because the larger current makes the field stronger at every distance. The arrows should point anticlockwise, because reversing the current reverses the direction of the field.",
+  "mark_scheme": "circles drawn closer together (1); this shows a stronger field, caused by the larger current (1); arrows drawn anticlockwise (1); this shows that the field has reversed with the current (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.4.2",
+  "difficulty": "Standard",
+  "prompt": "A wire in the plane of the page carries a conventional current from left to right. The magnetic field is directed into the page. What is the direction of the force on the wire?",
+  "options": [
+   "Towards the top of the page",
+   "Towards the bottom of the page",
+   "Out of the page",
+   "To the right"
+  ],
+  "answer": "A",
+  "explanation": "With the left hand, point the first finger (field) into the page and the second finger (current) to the right. The thumb (force) points to the top of the page. The right hand would give the opposite answer."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.4.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A vertical wire hangs in a magnetic field directed towards the east. The force on the wire is towards the north. In which direction is the conventional current in the wire?",
+  "options": [
+   "Downwards",
+   "Towards the south",
+   "Upwards",
+   "Towards the west"
+  ],
+  "answer": "C",
+  "explanation": "With the left hand, point the first finger east (field) and the thumb north (force). The second finger then points upwards, which is the direction of the conventional current."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.5.4.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A horizontal wire in the plane of the page carries electrons that move from left to right. The magnetic field is directed towards the bottom of the page.\n\nDetermine the direction of the force on the wire and explain each step of your reasoning.",
+  "marks": 3,
+  "model_answer": "The electrons move to the right, so the conventional current is to the left. Use the left-hand rule, with the first finger pointing to the bottom of the page for the field and the second finger pointing to the left for the current. The thumb then points out of the page, so the force on the wire is out of the page.",
+  "mark_scheme": "conventional current is to the left, opposite to the electron flow (1); left-hand rule with first finger for field and second finger for current (1); force is out of the page (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.4.1",
+  "difficulty": "Standard",
+  "prompt": "A piece of copper wire rests across two horizontal metal rails between the poles of a magnet. When a current passes, the wire rolls to the left. The current is reversed and the magnet is also turned so that its field is reversed. What happens now?",
+  "options": [
+   "The wire stays at rest",
+   "The wire jumps upwards",
+   "The wire rolls to the right",
+   "The wire rolls to the left"
+  ],
+  "answer": "D",
+  "explanation": "Reversing the current alone reverses the force, and so does reversing the field alone. Reversing both brings the force back to its original direction."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.4.1",
+  "difficulty": "Standard",
+  "prompt": "A magnet stands on an electronic balance. A stiff wire is clamped so that it passes between the poles without touching them. When a current is switched on, the reading rises by 0.8 g. What is expected if the same current is passed in the opposite direction?",
+  "options": [
+   "The reading rises by 1.6 g above its original value",
+   "The reading returns to exactly its original value",
+   "The reading stays 0.8 g above its original value",
+   "The reading falls 0.8 g below its original value"
+  ],
+  "answer": "D",
+  "explanation": "The wire pushes the magnet down with a force equal and opposite to the force on the wire. Reversing the current reverses these forces, so the magnet is pulled up by the same amount."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.5.4.1",
+  "difficulty": "Standard",
+  "prompt": "Describe an experiment, using a strip of aluminium foil, a horseshoe magnet and a low-voltage d.c. supply, to show that a force acts on a conductor carrying a current in a magnetic field. Include how to show the effect of reversing the current and of reversing the field.",
+  "marks": 4,
+  "model_answer": "Hang the strip of foil loosely between the poles of the magnet and connect its ends to the d.c. supply through a switch. When the switch is closed, the foil moves to one side, which shows that there is a force on it. Swap the connections to the supply to reverse the current: the foil moves in the opposite direction. Put the connections back and turn the magnet over to reverse the field: again the foil moves in the opposite direction.",
+  "mark_scheme": "foil hung between the poles and connected to the supply (1); foil moves when the current is switched on, showing a force (1); swapping the supply connections reverses the movement (1); turning the magnet to swap its poles, with the original current, reverses the movement (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.4.3",
+  "difficulty": "Standard",
+  "prompt": "A beam of electrons travels from left to right across the page and enters a magnetic field that is directed into the page. In which direction is the force on the electrons as they enter?",
+  "options": [
+   "Into the page",
+   "Towards the bottom of the page",
+   "Towards the top of the page",
+   "To the left"
+  ],
+  "answer": "B",
+  "explanation": "Electrons moving right are a conventional current to the left. The left-hand rule, with the field into the page and the current to the left, gives a force to the bottom of the page. Taking the current to the right gives the opposite result, which is correct for positive particles."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.4.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Three beams move towards the top of the page and enter a magnetic field directed out of the page. Beam P bends to the right, beam Q bends to the left and beam R goes straight on. What could the beams be?",
+  "options": [
+   "P neutrons, Q electrons, R protons",
+   "P electrons, Q protons, R neutrons",
+   "P protons, Q electrons, R neutrons",
+   "P protons, Q neutrons, R electrons"
+  ],
+  "answer": "C",
+  "explanation": "The left-hand rule for a positive beam moving up the page in a field out of the page gives a force to the right, so P is positive. Q is deflected the opposite way, so it is negative, and R is uncharged."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.5.4.3",
+  "difficulty": "ExamLevel",
+  "prompt": "In a laboratory, a beam of positive ions moves from right to left across the page. A magnetic field is directed towards the top of the page.\n\nDetermine the direction of the force on the ions. State how the force would differ for electrons moving in the same direction, giving a reason.",
+  "marks": 4,
+  "model_answer": "The ions are positive, so the conventional current is in the direction in which they move, to the left. With the left-hand rule, the first finger points to the top of the page and the second finger points left, so the thumb points into the page. The force is into the page. Electrons are negative, so their motion to the left is a conventional current to the right, and the force on them is out of the page.",
+  "mark_scheme": "conventional current is to the left, the same as the motion of the positive ions (1); force into the page, from the left-hand rule (1); force on electrons is out of the page (1); electrons are negative, so the conventional current is opposite to their motion (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.5.2",
+  "difficulty": "Standard",
+  "prompt": "What does the split-ring commutator do in a d.c. motor?",
+  "options": [
+   "It reverses the current in the supply every half turn",
+   "It reverses the field of the magnet every half turn",
+   "It reverses the current in the coil every half turn",
+   "It stops the current in the coil for every other turn"
+  ],
+  "answer": "C",
+  "explanation": "Reversing the current in the coil as it passes the vertical position keeps the turning effect in the same direction. The supply is d.c. and the magnet's field does not change."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.5.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A learner builds a d.c. motor but solders each supply wire directly to one end of the coil, leaving out the split ring and brushes. Ignoring any twisting of the wires, what does the coil do when it is released with its plane parallel to the field?",
+  "options": [
+   "It turns steadily but at half the normal speed",
+   "It stays at rest, because there is no force on it",
+   "It turns steadily in the opposite direction",
+   "It turns about a quarter turn, swings back and forth and settles"
+  ],
+  "answer": "D",
+  "explanation": "The forces turn the coil until its plane is at right angles to the field. Beyond this the turning effect acts backwards, because the current has not been reversed, so the coil swings about this position and stops there."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-4.5.5.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A hand-held cooling fan contains a simple d.c. motor with a rectangular coil between the poles of a magnet. The coil is connected to the battery through brushes and a split-ring commutator.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain why the coil begins to turn when the current is switched on with the plane of the coil parallel to the field.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain how the split ring and brushes keep the coil turning in the same direction.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) Each side of the coil carries a current in a magnetic field, so there is a force on it. The currents in the two sides are in opposite directions, so one side is pushed up and the other is pushed down, and the coil turns.\n(b) The brushes press on the split ring and keep the battery connected to the coil as it rotates. Each time the coil passes the position at right angles to the field, each half of the ring changes over to the other brush. This reverses the current in the coil, so the side that is now on the left is always pushed the same way and the coil goes on turning in one direction.",
+  "mark_scheme": "(a) force acts on each side of the coil because it carries a current in a magnetic field (1); forces on the two sides are in opposite directions, giving a turning effect (1). (b) brushes keep contact between the battery and the turning coil (1); split ring reverses the current in the coil every half turn (1); so the turning effect is always in the same direction (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.5.1",
+  "difficulty": "Intro",
+  "prompt": "An engineer wants a motor to give a greater turning effect without changing the battery or the current. Which change would work?",
+  "options": [
+   "Using a weaker magnet",
+   "Swapping the poles of the magnet",
+   "Using a coil with fewer turns",
+   "Winding more turns on the coil"
+  ],
+  "answer": "D",
+  "explanation": "The turning effect increases with the number of turns, the current and the strength of the field. Swapping the poles only reverses the direction of rotation."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.5.1",
+  "difficulty": "Standard",
+  "prompt": "Four motors have the same size of coil.\nMotor W: 50 turns, 2 A, weak field\nMotor X: 100 turns, 2 A, weak field\nMotor Y: 100 turns, 3 A, weak field\nMotor Z: 100 turns, 3 A, strong field\nWhich motor has the greatest turning effect on its coil?",
+  "options": [
+   "Motor W",
+   "Motor X",
+   "Motor Y",
+   "Motor Z"
+  ],
+  "answer": "D",
+  "explanation": "More turns, a larger current and a stronger field each increase the turning effect. Motor Z has the largest value of all three."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.5.5.1",
+  "difficulty": "Standard",
+  "prompt": "A coil hangs in the magnetic field of a sensitive meter. When a current passes through the coil, it turns against a weak spring and moves a pointer.\n\nExplain why the pointer moves further for a larger current, and suggest two changes to the meter that would make the pointer move further for the same current.",
+  "marks": 3,
+  "model_answer": "A coil that carries a current in a magnetic field has a turning effect on it. A larger current gives a larger turning effect, so the coil turns further against the spring. The pointer would also move further if the coil had more turns or if a stronger magnet were used.",
+  "mark_scheme": "turning effect on the coil increases with the current (1); any two from: more turns on the coil; stronger magnetic field or magnet; weaker spring (1) each"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.6.1",
+  "difficulty": "Intro",
+  "prompt": "Which description of a simple transformer is correct?",
+  "options": [
+   "Two separate insulated coils wound on one steel magnet",
+   "One coil that rotates between two soft-iron cores",
+   "Two separate insulated coils wound on one soft-iron core",
+   "Two bare coils joined end to end on a soft-iron core"
+  ],
+  "answer": "C",
+  "explanation": "The primary and secondary coils are not connected to each other; they are linked only by the magnetic field in the core. Soft iron is used because it magnetises and demagnetises easily."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.6.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A learner builds a transformer with the correct numbers of turns but uses a wooden core. The output voltage is far too small. Why?",
+  "options": [
+   "The wood prevents the current from passing between the two coils",
+   "The wood becomes permanently magnetised and blocks the field",
+   "The turns ratio of the coils is changed by the wood",
+   "Little of the primary's magnetic field passes through the secondary"
+  ],
+  "answer": "D",
+  "explanation": "Soft iron is easily magnetised and guides the changing field from the primary through the secondary. Wood is non-magnetic, so most of the field misses the secondary coil. No current passes between the coils even in a good transformer."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.5.6.1",
+  "difficulty": "Standard",
+  "prompt": "A learner is given a soft-iron ring and a reel of insulated copper wire.\n\nDescribe how to construct a transformer that gives an output voltage larger than its input voltage, and state what type of supply must be connected to it.",
+  "marks": 4,
+  "model_answer": "Wind one coil of insulated wire on one side of the ring. This is the primary coil. Wind a second, separate coil on the other side as the secondary coil, and give it more turns than the primary. Connect the primary to an a.c. supply. The larger output voltage is taken from the ends of the secondary.",
+  "mark_scheme": "primary coil wound on the soft-iron ring (1); separate secondary coil wound on the same ring (1); more turns on the secondary than on the primary (1); alternating supply connected to the primary (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.6.6",
+  "difficulty": "Standard",
+  "prompt": "A steady direct current passes through the primary coil of a transformer. What is the voltage across the secondary coil?",
+  "options": [
+   "Zero, because the magnetic field in the core is not changing",
+   "Alternating, because the core reverses the current",
+   "Zero, because the iron core is not magnetised",
+   "Steady, because the magnetic field in the core is steady"
+  ],
+  "answer": "A",
+  "explanation": "The core is magnetised by the direct current, but its field does not change. An e.m.f. is induced in the secondary only when the field through it changes, which is why transformers need a.c."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.6.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Which sequence explains how energy passes from the primary to the secondary circuit of a transformer?",
+  "options": [
+   "Alternating current, current through the core, induced e.m.f.",
+   "Induced e.m.f., changing field in the core, direct current",
+   "Alternating current, changing field in the core, induced e.m.f.",
+   "Direct current, steady field in the core, induced e.m.f."
+  ],
+  "answer": "C",
+  "explanation": "The alternating current in the primary makes a changing magnetic field in the core. This field passes through the secondary and induces an alternating e.m.f. there. No current travels through the core from one coil to the other."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.5.6.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A cordless toothbrush stands on a charging base. There is a coil in the base and another in the handle, and there are no metal contacts between them. An iron core passes through both coils.\n\nExplain how the battery in the handle can be charged from an a.c. supply connected to the base.",
+  "marks": 4,
+  "model_answer": "The alternating current in the coil in the base produces a magnetic field that keeps changing in the iron core. The core carries this changing field through the coil in the handle. The changing field induces an alternating e.m.f. in this second coil. The e.m.f. drives a current in the handle's circuit, which is made direct and charges the battery.",
+  "mark_scheme": "alternating current in the first coil (1); produces a changing magnetic field in the core (1); changing field passes through the second coil (1); induces an e.m.f. in the second coil, which drives the charging current (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.6.2",
+  "difficulty": "Intro",
+  "prompt": "A phone charger contains a transformer that changes 230 V a.c. to 5 V a.c. Which description is correct?",
+  "options": [
+   "Step-up; the 230 V supply is connected to the primary",
+   "Step-down; the 230 V supply is connected to the secondary",
+   "Step-down; the 230 V supply is connected to the primary",
+   "Step-up; the 230 V supply is connected to the secondary"
+  ],
+  "answer": "C",
+  "explanation": "The coil connected to the supply is the primary, and the output is taken from the secondary. The output voltage is smaller than the input, so this is a step-down transformer."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.6.2",
+  "difficulty": "Standard",
+  "prompt": "A transformer has coils of 200 turns and 1000 turns. How should it be connected to work as a step-up transformer?",
+  "options": [
+   "With both coils connected to the supply",
+   "With the 1000-turn coil as the primary",
+   "With the 200-turn coil as the secondary",
+   "With the 200-turn coil as the primary"
+  ],
+  "answer": "D",
+  "explanation": "A step-up transformer has more turns on the secondary than on the primary. Connecting the 1000-turn coil to the supply would make the same transformer a step-down one."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.5.6.2",
+  "difficulty": "Intro",
+  "prompt": "A transformer in a neon sign has 300 turns on the coil connected to the mains and 12 000 turns on the coil connected to the sign.\n\nState which coil is the primary and which is the secondary, and state with a reason whether the transformer is step-up or step-down.",
+  "marks": 3,
+  "model_answer": "The 300-turn coil is the primary, because it is connected to the supply, and the 12 000-turn coil is the secondary. The transformer is step-up, because there are more turns on the secondary, so the output voltage is larger than the input voltage.",
+  "mark_scheme": "300-turn coil is the primary and 12 000-turn coil is the secondary (1); step-up (1); more turns on the secondary, so the output voltage is larger (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.6.3",
+  "difficulty": "Standard",
+  "prompt": "A transformer has 1200 turns on its primary coil and 60 turns on its secondary coil. The primary voltage is 240 V. What is the secondary voltage?",
+  "options": [
+   "5.0 V",
+   "12 V",
+   "20 V",
+   "4800 V"
+  ],
+  "answer": "B",
+  "explanation": "The secondary has 60 ÷ 1200 = 1/20 of the turns, so it has 1/20 of the voltage: 240 ÷ 20 = 12 V. Using the ratio upside down gives 4800 V."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.6.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A transformer supplies 4.6 V to a night light from the 230 V mains. The primary coil has 1500 turns. How many turns are on the secondary coil?",
+  "options": [
+   "7",
+   "30",
+   "326",
+   "75 000"
+  ],
+  "answer": "B",
+  "explanation": "The secondary turns are 1500 × 4.6 ÷ 230 = 30. The secondary voltage is smaller than the primary voltage, so it must have fewer turns than the primary."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-4.5.6.3",
+  "difficulty": "Standard",
+  "prompt": "A substation transformer reduces 11 000 V to 220 V. There are 6000 turns on its primary coil.\n\nCalculate the number of turns on the secondary coil. The primary voltage falls to 10 500 V on a day of high demand. Calculate the new secondary voltage.",
+  "marks": 4,
+  "model_answer": "$\\frac{V_p}{V_s} = \\frac{N_p}{N_s}$, so the number of secondary turns is 6000 × 220 ÷ 11 000 = 120. When the primary voltage is 10 500 V, the secondary voltage is 10 500 × 120 ÷ 6000 = 210 V.",
+  "mark_scheme": "$V_p/V_s = N_p/N_s$ used (1); 120 turns (1); uses the same turns ratio with 10 500 V (1); 210 V (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.6.7",
+  "difficulty": "Standard",
+  "prompt": "A transformer that is 100% efficient has a primary voltage of 230 V and a primary current of 0.60 A. The secondary voltage is 12 V. What is the secondary current?",
+  "options": [
+   "0.031 A",
+   "0.60 A",
+   "11.5 A",
+   "138 A"
+  ],
+  "answer": "C",
+  "explanation": "For 100% efficiency the input and output powers are equal: 230 × 0.60 = 138 W, so the secondary current is 138 ÷ 12 = 11.5 A. When the voltage is stepped down, the current is stepped up."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.6.7",
+  "difficulty": "ExamLevel",
+  "prompt": "Four identical lamps, each marked 12 V, 36 W, work normally from the secondary coil of a transformer that is 100% efficient. The primary voltage is 240 V. What is the primary current?",
+  "options": [
+   "0.15 A",
+   "0.60 A",
+   "3.0 A",
+   "12 A"
+  ],
+  "answer": "B",
+  "explanation": "The output power is 4 × 36 = 144 W, which equals the input power. The primary current is 144 ÷ 240 = 0.60 A. The value 12 A is the total secondary current, and 0.15 A is for one lamp only."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-4.5.6.7",
+  "difficulty": "ExamLevel",
+  "prompt": "A wind turbine generates 20 kW at 400 V. A transformer raises the voltage to 8000 V. Assume that the transformer is 100% efficient.\n\nCalculate the current in the primary coil and the current in the secondary coil. State one way in which a real transformer differs from this assumption.",
+  "marks": 4,
+  "model_answer": "The primary current is I = P ÷ V = 20 000 ÷ 400 = 50 A. For 100% efficiency, $I_p V_p = I_s V_s$, so the secondary current is 50 × 400 ÷ 8000 = 2.5 A. A real transformer transfers some energy to its surroundings by heating, so its output power is less than its input power.",
+  "mark_scheme": "primary current = 50 A (1); $I_p V_p = I_s V_s$, or input power = output power (1); 2.5 A (1); real transformer wastes some energy as thermal energy, so the output power is lower (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.6.4",
+  "difficulty": "Standard",
+  "prompt": "Electricity is sent from a power station to a distant town. Where are the step-up and step-down transformers placed?",
+  "options": [
+   "Step-up at both ends of the transmission cables",
+   "Step-down near the power station, step-up near the town",
+   "Step-up near the power station, step-down near the town",
+   "Step-down at both ends of the transmission cables"
+  ],
+  "answer": "C",
+  "explanation": "The voltage is raised before transmission, so that the current in the long cables is small, and lowered near the town to a value that is safer to use."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.6.4",
+  "difficulty": "Intro",
+  "prompt": "A generator in a power station produces electricity at 25 kV and the transmission cables work at 400 kV. What is used to make this change?",
+  "options": [
+   "A potential divider",
+   "A step-down transformer",
+   "A relay",
+   "A step-up transformer"
+  ],
+  "answer": "D",
+  "explanation": "A step-up transformer increases an alternating voltage. A potential divider can only give a voltage smaller than its supply, and a relay is a switch."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.5.6.4",
+  "difficulty": "Standard",
+  "prompt": "A hydroelectric station in the mountains supplies a city 300 km away. The generator output is 15 kV, the overhead cables work at 330 kV and homes in the city use 230 V.\n\nDescribe the use of transformers between the generator and the homes, and state why the generator must produce a.c.",
+  "marks": 4,
+  "model_answer": "A step-up transformer at the station raises the voltage from 15 kV to 330 kV for the overhead cables. Near the city, step-down transformers reduce the voltage in stages to 230 V for the homes, which is safer to use. The generator must produce a.c. because transformers work only with a changing current.",
+  "mark_scheme": "step-up transformer at the station, 15 kV to 330 kV (1); electricity transmitted at high voltage through the overhead cables (1); step-down transformers near the city reduce it to 230 V (1); transformers work only with a.c. (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.6.5",
+  "difficulty": "Intro",
+  "prompt": "Which is an advantage of transmitting electrical power at a high voltage?",
+  "options": [
+   "The electricity travels faster along the cables",
+   "The current in the cables is larger",
+   "The cables are safer to touch",
+   "Less energy is wasted by heating in the cables"
+  ],
+  "answer": "D",
+  "explanation": "For the same power, a higher voltage means a smaller current, so less thermal energy is wasted in the cables. High voltage is more dangerous, which is why the cables are held high on pylons."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.6.5",
+  "difficulty": "Standard",
+  "prompt": "Raising the transmission voltage allows a power company to use thinner cables. Why is this an advantage?",
+  "options": [
+   "Thinner cables cost less and need lighter supports",
+   "Thinner cables do not need any insulation from the pylons",
+   "Thinner cables have less resistance and carry more current",
+   "Thinner cables produce a higher voltage at the town"
+  ],
+  "answer": "A",
+  "explanation": "With a smaller current, thinner cables can be used without too much heating. They need less metal and weaker pylons, so they cost less. Thinner cables have more resistance, not less."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-4.5.6.5",
+  "difficulty": "Intro",
+  "prompt": "A council must choose whether a new 40 km power line will run at 11 kV or at 132 kV to deliver the same power.\n\nState two advantages of choosing 132 kV.",
+  "marks": 2,
+  "model_answer": "The current would be smaller, so less energy would be wasted by heating the cables. Thinner cables could also be used, so the line would be cheaper to build.",
+  "mark_scheme": "less energy or power wasted in the cables (1); thinner, lighter or cheaper cables or supports can be used (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.6.8",
+  "difficulty": "Standard",
+  "prompt": "A cable of resistance 4.0 Ω carries a current of 20 A. How much power is lost in the cable?",
+  "options": [
+   "80 W",
+   "100 W",
+   "320 W",
+   "1600 W"
+  ],
+  "answer": "D",
+  "explanation": "P = I²R = 20² × 4.0 = 1600 W. Forgetting to square the current gives 80, which is the p.d. across the cable in volts."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-4.5.6.8",
+  "difficulty": "ExamLevel",
+  "prompt": "The voltage of a transmission line is increased to 5 times its value while the power sent stays the same. How does the power lost in the cables change?",
+  "options": [
+   "It becomes 25 times its value",
+   "It becomes 5 times its value",
+   "It becomes 1/5 of its value",
+   "It becomes 1/25 of its value"
+  ],
+  "answer": "D",
+  "explanation": "For the same power, 5 times the voltage means 1/5 of the current. The loss is I²R, so it falls to (1/5)² = 1/25. Forgetting to square the current gives 1/5."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-4.5.6.8",
+  "difficulty": "ExamLevel",
+  "prompt": "A village needs 100 kW of power. It is supplied through cables that have a total resistance of 3.0 Ω.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the power lost in the cables if the power is sent at 2000 V.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the power lost in the cables if the power is sent at 20 000 V.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Use your answers to explain why power is transmitted at high voltage.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) I = P ÷ V = 100 000 ÷ 2000 = 50 A. Power lost = I²R = 50² × 3.0 = 7500 W.\n(b) I = 100 000 ÷ 20 000 = 5.0 A. Power lost = 5.0² × 3.0 = 75 W.\n(c) Ten times the voltage gives one tenth of the current, and because the loss depends on the current squared it is 100 times smaller.",
+  "mark_scheme": "(a) current = 50 A (1); P = I²R used (1); 7500 W (1). (b) current = 5.0 A (1); 75 W (1). (c) higher voltage gives a smaller current, and the loss depends on the square of the current, so it is much smaller (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.1.1.1",
+  "difficulty": "Intro",
+  "prompt": "Which statement describes the structure of an atom?",
+  "options": [
+   "A positive nucleus with negative electrons inside it",
+   "A positive nucleus with negative electrons in orbit around it",
+   "A neutral nucleus with positive and negative charges in orbit",
+   "A negative nucleus with positive electrons in orbit around it"
+  ],
+  "answer": "B",
+  "explanation": "The nucleus at the centre is positively charged, and the negatively charged electrons orbit it. In a neutral atom the total positive charge equals the total negative charge."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.1.1.1",
+  "difficulty": "Standard",
+  "prompt": "What keeps the electrons of an atom in orbit around the nucleus?",
+  "options": [
+   "The repulsion between like charges",
+   "The attraction between opposite charges",
+   "The attraction between magnetic poles",
+   "The repulsion between opposite charges"
+  ],
+  "answer": "B",
+  "explanation": "The nucleus is positive and the electrons are negative. Opposite charges attract, and this force holds the electrons in the atom."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-5.1.1.1",
+  "difficulty": "Standard",
+  "prompt": "A learner draws a neutral lithium atom as a solid ball of positive charge with three electrons stuck in it like seeds.\n\nDescribe how the drawing should be changed to show the structure of the atom, state the sign of the charge on the electrons, and state how the total positive charge compares with the total negative charge.",
+  "marks": 4,
+  "model_answer": "The positive charge should be drawn in a very small nucleus at the centre of the atom, not spread through a ball. The three negatively charged electrons should be drawn in orbits around the nucleus, with empty space between. The atom is neutral, so the total positive charge equals the total negative charge.",
+  "mark_scheme": "positive charge concentrated in a small nucleus at the centre (1); electrons are negatively charged (1); electrons orbit around the nucleus (1); total positive and negative charges are equal in size (1)"
+ }
+]

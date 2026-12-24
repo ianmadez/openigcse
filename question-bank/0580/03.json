@@ -1,0 +1,1587 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C6.2.1",
+  "difficulty": "Intro",
+  "prompt": "In triangle $PQR$, angle $Q$ is 90°, $PQ = 8$ cm, $QR = 15$ cm and $PR = 17$ cm.\nWhich fraction is equal to $\\cos R$?",
+  "options": [
+   "$\\frac{8}{17}$",
+   "$\\frac{8}{15}$",
+   "$\\frac{15}{17}$",
+   "$\\frac{17}{15}$"
+  ],
+  "answer": "C",
+  "explanation": "The side next to angle $R$ is $QR = 15$ cm and the hypotenuse is $PR = 17$ cm, so $\\cos R = \\frac{15}{17}$. Using $PQ$, the side opposite $R$, gives $\\sin R$ or $\\tan R$ instead."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C6.2.1",
+  "difficulty": "Standard",
+  "prompt": "A straight wheelchair ramp makes an angle of 5° with horizontal ground. The top of the ramp is 0.45 m vertically above the ground.\nWhat is the length of the sloping surface, correct to 3 significant figures?",
+  "options": [
+   "0.0392 m",
+   "0.452 m",
+   "5.14 m",
+   "5.16 m"
+  ],
+  "answer": "D",
+  "explanation": "The height is opposite the 5° angle and the slope is the hypotenuse, so the length is $\\frac{0.45}{\\sin 5°} = 5.16$ m. Dividing by $\\tan 5°$ gives 5.14 m, which is the horizontal distance."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C6.2.1",
+  "difficulty": "Standard",
+  "prompt": "A zip wire in a forest park is a straight cable 64 m long. Its lower end is 15 m vertically below its upper end.\nCalculate the angle the cable makes with the horizontal. Give your answer correct to 1 decimal place.",
+  "marks": 3,
+  "model_answer": "The 15 m drop is opposite the angle and the 64 m cable is the hypotenuse.\n$\\sin x = \\frac{15}{64}$\n$x = \\sin^{-1}\\left(\\frac{15}{64}\\right) = 13.55...$\nThe angle is 13.6°.",
+  "mark_scheme": "chooses sine with 15 opposite and 64 as hypotenuse (1); $x = \\sin^{-1}\\left(\\frac{15}{64}\\right)$ (1); 13.6° (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C6.2.2",
+  "difficulty": "Standard",
+  "prompt": "A drone flies 90 m due north from its launch pad and then 140 m due east.\nWhat is the bearing of the drone from the launch pad, to the nearest degree?",
+  "options": [
+   "033°",
+   "040°",
+   "057°",
+   "147°"
+  ],
+  "answer": "C",
+  "explanation": "The bearing is the angle at the launch pad measured clockwise from north, so $\\tan x = \\frac{140}{90}$ and $x = 57°$. The angle 033° is measured from east instead of from north."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C6.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "The end wall of a barn has a triangular top. The triangle is isosceles, with a horizontal base of 9.6 m and two equal base angles of 35°.\nWhat is the area of the triangle, correct to 3 significant figures?",
+  "options": [
+   "13.2 m²",
+   "16.1 m²",
+   "18.9 m²",
+   "32.3 m²"
+  ],
+  "answer": "B",
+  "explanation": "Half the base is 4.8 m, so the height is $4.8 \\times \\tan 35° = 3.361$ m and the area is $\\frac{1}{2} \\times 9.6 \\times 3.361 = 16.1$ m². The value 32.3 m² comes from leaving out the $\\frac{1}{2}$."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-C6.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A vertical radio mast $TF$ stands on level ground, with its foot at $F$. Two straight cables join the top $T$ to points $A$ and $B$ on the ground. $A$, $F$ and $B$ lie in a straight line, with $F$ between $A$ and $B$.\n$TA = 26$ m, $AF = 10$ m and angle $TBF = 50°$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Show that the height of the mast is 24 m.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the distance $AB$.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) Triangle $TFA$ has a right angle at $F$, so $TF^2 = 26^2 - 10^2 = 676 - 100 = 576$ and $TF = \\sqrt{576} = 24$ m.\n(b) In triangle $TFB$, $\\tan 50° = \\frac{24}{FB}$, so $FB = \\frac{24}{\\tan 50°} = 20.14$ m.\n$AB = 10 + 20.14 = 30.1$ m, correct to 3 significant figures.",
+  "mark_scheme": "(a) $26^2 - 10^2$ (1); $\\sqrt{576} = 24$ (1). (b) $\\tan 50° = \\frac{24}{FB}$ or equivalent (1); $FB = 20.1$ (1); $AB = 30.1$ m (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C7.1.1",
+  "difficulty": "Standard",
+  "prompt": "Triangle $S$ has vertices $(1, 2)$, $(4, 2)$ and $(4, 3)$. Its image has vertices $(-2, 1)$, $(-2, 4)$ and $(-3, 4)$, in the same order.\nWhich single transformation maps $S$ onto its image?",
+  "options": [
+   "Rotation 90° anticlockwise about the origin",
+   "Rotation 90° clockwise about the origin",
+   "Rotation 180° about the origin",
+   "Reflection in the $y$-axis"
+  ],
+  "answer": "A",
+  "explanation": "Each point $(x, y)$ moves to $(-y, x)$, which is a 90° anticlockwise turn about the origin. A clockwise turn would send $(1, 2)$ to $(2, -1)$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C7.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "An enlargement with scale factor 3 maps the point $K(3, 1)$ onto the point $K'(7, 5)$.\nWhat are the coordinates of the centre of enlargement?",
+  "options": [
+   "$(1, -1)$",
+   "$(4, 4)$",
+   "$(5, 3)$",
+   "$(9, 3)$"
+  ],
+  "answer": "A",
+  "explanation": "From the centre $(1, -1)$ to $K$ is 2 right and 2 up. Three times this is 6 right and 6 up, which reaches $(7, 5)$. The pair $(4, 4)$ is only the movement from $K$ to $K'$."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-C7.1.1",
+  "difficulty": "Standard",
+  "prompt": "Triangle $T$ has vertices $(2, 1)$, $(5, 1)$ and $(5, 3)$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Triangle $T$ is reflected in the line $x = 1$. Write down the coordinates of the vertices of the image.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Triangle $V$ has vertices $(-2, -1)$, $(-5, -1)$ and $(-5, -3)$. Describe fully the single transformation that maps triangle $T$ onto triangle $V$.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) Each vertex moves to the same distance on the other side of $x = 1$, and its $y$-coordinate does not change. The image has vertices $(0, 1)$, $(-3, 1)$ and $(-3, 3)$.\n(b) It is a rotation of 180° about the origin.",
+  "mark_scheme": "(a) one or two vertices correct, or all the $y$-coordinates unchanged (1); $(0, 1)$, $(-3, 1)$ and $(-3, 3)$ (1). (b) rotation (1); 180° (1); centre $(0, 0)$ (1); or enlargement (1), scale factor $-1$ (1), centre $(0, 0)$ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C8.1.1",
+  "difficulty": "Intro",
+  "prompt": "A forecast gives the probability of fog at an airport tomorrow morning as 0.15.\nWhich word best describes the chance of fog?",
+  "options": [
+   "Impossible",
+   "Unlikely",
+   "Even",
+   "Likely"
+  ],
+  "answer": "B",
+  "explanation": "On the scale from 0 to 1, a probability of 0.15 is greater than 0 but well below 0.5, so fog is unlikely. Only a probability of 0 means impossible."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C8.1.1",
+  "difficulty": "Standard",
+  "prompt": "Which of these values could be the probability of an event?",
+  "options": [
+   "$\\frac{5}{4}$",
+   "0.07%",
+   "−0.3",
+   "1.02"
+  ],
+  "answer": "B",
+  "explanation": "A probability must lie from 0 to 1. The value 0.07% is 0.0007, which is very small but allowed. The values $\\frac{5}{4}$ and 1.02 are greater than 1, and a probability is never negative."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "MA-0580-C8.1.1",
+  "difficulty": "Standard",
+  "prompt": "A game show has three wheels. The probability of winning a holiday is 35%, the probability of winning a bicycle is $\\frac{3}{8}$ and the probability of winning a voucher is 0.4.\nPut the three prizes in order, starting with the least likely, and state whether any of them is more likely than not to be won. Give a reason.",
+  "marks": 3,
+  "model_answer": "As decimals the probabilities are holiday 0.35, bicycle $\\frac{3}{8} = 0.375$ and voucher 0.4.\nThe order is holiday, bicycle, voucher.\nNone of them is more likely than not, because every probability is less than 0.5.",
+  "mark_scheme": "converts to a common form, for example 0.35, 0.375, 0.4 (1); holiday, bicycle, voucher (1); none, because all are below 0.5 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C8.1.2",
+  "difficulty": "Intro",
+  "prompt": "A letter is chosen at random from the 12 letters of the word ANTANANARIVO.\nWhat is the probability that it is an A?",
+  "options": [
+   "$\\frac{1}{12}$",
+   "$\\frac{1}{7}$",
+   "$\\frac{1}{3}$",
+   "$\\frac{1}{2}$"
+  ],
+  "answer": "C",
+  "explanation": "There are 4 letter As among 12 equally likely letters, so the probability is $\\frac{4}{12} = \\frac{1}{3}$. Counting only the 7 different letters gives $\\frac{1}{7}$, but those are not equally likely."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C8.1.2",
+  "difficulty": "Standard",
+  "prompt": "A fair 20-sided dice is numbered from 1 to 20. It is rolled once.\nWhat is the probability that the number is a multiple of 3 or is greater than 15?",
+  "options": [
+   "$\\frac{1}{4}$",
+   "$\\frac{3}{10}$",
+   "$\\frac{1}{2}$",
+   "$\\frac{11}{20}$"
+  ],
+  "answer": "C",
+  "explanation": "The multiples of 3 are 3, 6, 9, 12, 15 and 18. The numbers greater than 15 are 16, 17, 18, 19 and 20. The number 18 is in both lists but counts once, so there are 10 numbers and the probability is $\\frac{10}{20} = \\frac{1}{2}$."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C8.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A tin contains 12 ginger biscuits, 9 oat biscuits and some lemon biscuits. One biscuit is taken at random. The probability that it is a lemon biscuit is $\\frac{2}{5}$.\nWork out the number of lemon biscuits in the tin.",
+  "marks": 3,
+  "model_answer": "The probability of not lemon is $1 - \\frac{2}{5} = \\frac{3}{5}$.\nThere are $12 + 9 = 21$ biscuits that are not lemon, so $\\frac{3}{5}$ of the total is 21.\nThe total is $21 \\div 3 \\times 5 = 35$.\nThe number of lemon biscuits is $35 - 21 = 14$.",
+  "mark_scheme": "21 biscuits represent $\\frac{3}{5}$ of the total (1); total of 35 (1); 14 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C8.1.3",
+  "difficulty": "Intro",
+  "prompt": "The probability that a ferry leaves late is 0.08.\nWhat is the probability that the ferry does not leave late?",
+  "options": [
+   "0.02",
+   "0.2",
+   "0.92",
+   "1.08"
+  ],
+  "answer": "C",
+  "explanation": "The two probabilities add to 1, so the probability is $1 - 0.08 = 0.92$. An answer of 0.2 comes from reading 0.08 as 0.8."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C8.1.3",
+  "difficulty": "Standard",
+  "prompt": "A scratch card can show a star, a moon, a comet or a blank, and only one of these. The probability of a star is 0.35, of a moon is 0.2 and of a blank is 0.3.\nWhat is the probability that the card does not show a comet?",
+  "options": [
+   "0.15",
+   "0.35",
+   "0.65",
+   "0.85"
+  ],
+  "answer": "D",
+  "explanation": "If the card does not show a comet it shows a star, a moon or a blank, so the probability is $0.35 + 0.2 + 0.3 = 0.85$. The value 0.15 is the probability that it does show a comet."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C8.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A gardener plants an orchid seed. The probability that the seed germinates is 7 times the probability that it does not germinate.\nFind the probability that the seed does not germinate.",
+  "marks": 2,
+  "model_answer": "Let the probability that it does not germinate be $p$. Then the probability that it germinates is $7p$.\nThe two probabilities add to 1, so $p + 7p = 1$ and $8p = 1$.\n$p = \\frac{1}{8}$",
+  "mark_scheme": "$p + 7p = 1$ or equivalent (1); $\\frac{1}{8}$ or 0.125 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C8.2.1",
+  "difficulty": "Intro",
+  "prompt": "Amaya drops a paper cup 250 times. It lands on its side 165 times.\nWhat is the best estimate, from these results, of the probability that the cup lands on its side?",
+  "options": [
+   "0.34",
+   "0.5",
+   "0.66",
+   "1.52"
+  ],
+  "answer": "C",
+  "explanation": "The relative frequency is $\\frac{165}{250} = 0.66$, and this estimates the probability. The value 0.34 is the relative frequency of not landing on its side."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C8.2.1",
+  "difficulty": "Standard",
+  "prompt": "Four students test the same biased spinner to estimate the probability that it lands on red.\nLena: 6 reds in 10 spins\nMarcus: 22 reds in 50 spins\nNoor: 98 reds in 200 spins\nOwen: 231 reds in 500 spins\nUsing only one student's results, which is the most reliable estimate?",
+  "options": [
+   "0.44",
+   "0.462",
+   "0.49",
+   "0.6"
+  ],
+  "answer": "B",
+  "explanation": "Relative frequency becomes a better estimate as the number of trials increases. Owen made the most spins, so $\\frac{231}{500} = 0.462$ is the most reliable of the four."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-C8.2.1",
+  "difficulty": "Standard",
+  "prompt": "Ravi thinks that a six-sided dice may be biased. He rolls it 300 times and gets a six 78 times.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Work out the relative frequency of getting a six.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Do the results suggest that the dice is biased? Give a reason for your answer.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) $\\frac{78}{300} = 0.26$\n(b) Yes. For a fair dice the probability of a six is $\\frac{1}{6}$, so about 50 sixes would be expected in 300 rolls. 78 is much more than 50, and with so many rolls the difference is unlikely to be due to chance.",
+  "mark_scheme": "(a) 0.26 or $\\frac{13}{50}$ (1). (b) compares with $\\frac{1}{6}$, 0.167 or 50 sixes for a fair dice (1); concludes that it is likely to be biased because the difference is large over many rolls (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C8.2.2",
+  "difficulty": "Intro",
+  "prompt": "The probability that a tile made in a factory is cracked is 0.035.\nHow many cracked tiles are expected in a batch of 1200 tiles?",
+  "options": [
+   "4",
+   "35",
+   "42",
+   "420"
+  ],
+  "answer": "C",
+  "explanation": "The expected number is $0.035 \\times 1200 = 42$. An answer of 4 or 420 comes from a place value slip."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C8.2.2",
+  "difficulty": "Standard",
+  "prompt": "A fair spinner has 5 equal sectors. Two sectors are green, two are white and one is black. The spinner is spun 90 times.\nHow many times is it expected not to land on green?",
+  "options": [
+   "18",
+   "36",
+   "45",
+   "54"
+  ],
+  "answer": "D",
+  "explanation": "The probability of not green is $\\frac{3}{5}$, so the expected number is $\\frac{3}{5} \\times 90 = 54$. The value 36 is the expected number of greens."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C8.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "At a toll bridge, 28 of the first 80 drivers one morning pay by card. The bridge company pays a fee of \\$0.12 for each card payment. It expects 1400 drivers during the whole day.\nUse the morning's results to estimate the total card fees for the day.",
+  "marks": 3,
+  "model_answer": "The relative frequency of card payments is $\\frac{28}{80} = 0.35$.\nThe expected number of card payments is $0.35 \\times 1400 = 490$.\nThe estimated fees are $490 \\times 0.12 = 58.8$, which is \\$58.80.",
+  "mark_scheme": "$\\frac{28}{80}$ or 0.35 used as the probability (1); 490 card payments (1); \\$58.80 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C8.3.1",
+  "difficulty": "Standard",
+  "prompt": "Two fair four-sided dice, each numbered 1, 2, 3 and 4, are rolled. The two scores are multiplied.\nWhat is the probability that the product is 4?",
+  "options": [
+   "$\\frac{1}{9}$",
+   "$\\frac{1}{8}$",
+   "$\\frac{3}{16}$",
+   "$\\frac{1}{4}$"
+  ],
+  "answer": "C",
+  "explanation": "The sample space has 16 equally likely outcomes. A product of 4 comes from $(1, 4)$, $(4, 1)$ and $(2, 2)$, so the probability is $\\frac{3}{16}$. Leaving out $(2, 2)$ gives $\\frac{1}{8}$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C8.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A goalkeeper saves each penalty with probability 0.3, whatever happened to the penalty before. She faces two penalties.\nWhat is the probability that she saves exactly one of them?",
+  "options": [
+   "0.09",
+   "0.21",
+   "0.42",
+   "0.51"
+  ],
+  "answer": "C",
+  "explanation": "She can save the first and miss the second, or miss the first and save the second: $0.3 \\times 0.7 + 0.7 \\times 0.3 = 0.42$. The value 0.21 counts only one of these two orders."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-C8.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "In a class of 32 students, 18 play an instrument, 15 sing in a choir and 6 do neither. A Venn diagram is drawn with two overlapping circles, one for students who play an instrument and one for students who sing in a choir.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Work out the number that belongs in the overlap of the two circles.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "A student is picked at random. Find the probability that the student plays an instrument but does not sing in a choir.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Find the probability that the student does exactly one of the two activities.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) $32 - 6 = 26$ students do at least one activity. $18 + 15 = 33$, so the overlap is $33 - 26 = 7$.\n(b) $18 - 7 = 11$ play an instrument only, so the probability is $\\frac{11}{32}$.\n(c) $15 - 7 = 8$ sing in a choir only, and $11 + 8 = 19$, so the probability is $\\frac{19}{32}$.",
+  "mark_scheme": "(a) 26 do at least one activity (1); 7 (1). (b) $\\frac{11}{32}$ (1). (c) 8 sing in a choir only (1); $\\frac{19}{32}$ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C9.1.1",
+  "difficulty": "Intro",
+  "prompt": "A tram company collects four sets of data about its journeys.\nWhich set of data is discrete?",
+  "options": [
+   "The number of passengers on each tram",
+   "The time taken for each journey",
+   "The mass of each tram when full",
+   "The distance travelled by each tram"
+  ],
+  "answer": "A",
+  "explanation": "A number of passengers can only be a whole number, so it is counted and is discrete. Time, mass and distance are measured and can take any value in a range, so they are continuous."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C9.1.1",
+  "difficulty": "Standard",
+  "prompt": "The times, $t$ minutes, that 12 people waited at a clinic were:\n18, 25, 30, 21, 34, 20, 29, 30, 27, 40, 19, 30\nThe data is put into a grouped frequency table. What is the frequency of the class $20 \\leqslant t < 30$?",
+  "options": [
+   "4",
+   "5",
+   "7",
+   "8"
+  ],
+  "answer": "B",
+  "explanation": "The class includes 20 but not 30, so the times in it are 25, 21, 20, 29 and 27. Counting the three times of 30 minutes as well gives 8, but they belong in the next class."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-C9.1.1",
+  "difficulty": "Standard",
+  "prompt": "60 visitors to an aquarium each choose their favourite animal from sharks, rays and turtles. The results are to be put in a two-way table for adults and children.\n26 of the visitors are adults. 9 adults choose sharks and 5 adults choose rays.\n21 visitors altogether choose sharks. 14 children choose turtles.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Work out how many children choose sharks.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Work out how many visitors altogether choose rays.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) $21 - 9 = 12$\n(b) There are $60 - 26 = 34$ children.\nChildren who choose rays: $34 - 12 - 14 = 8$.\nAltogether $5 + 8 = 13$ visitors choose rays.",
+  "mark_scheme": "(a) 12 (1). (b) 34 children (1); 8 children choose rays (1); 13 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C9.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "The monthly rainfall in a town, in millimetres, was:\nJanuary 82\nFebruary 64\nMarch 71\nApril 38\nMay 19\nJune 8\nBetween which two months was the percentage fall in rainfall greatest?",
+  "options": [
+   "January to February",
+   "March to April",
+   "April to May",
+   "May to June"
+  ],
+  "answer": "D",
+  "explanation": "From May to June the fall is $\\frac{11}{19}$, about 58%. March to April has the largest fall in millimetres, 33 mm, but this is only about 46% of 71 mm."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C9.2.1",
+  "difficulty": "Standard",
+  "prompt": "During a power cut the temperature in a freezer was recorded every 2 hours.\n0 hours: −18 °C\n2 hours: −15 °C\n4 hours: −11 °C\n6 hours: −6 °C\n8 hours: 0 °C\nThe points are joined with straight lines on a graph. After how long does the graph reach −8 °C?",
+  "options": [
+   "5 hours",
+   "5 hours 12 minutes",
+   "5 hours 20 minutes",
+   "5 hours 30 minutes"
+  ],
+  "answer": "B",
+  "explanation": "Between 4 and 6 hours the temperature rises 5 °C in 120 minutes. It must rise 3 °C from −11 °C, which takes $\\frac{3}{5} \\times 120 = 72$ minutes, so the time is 5 hours 12 minutes. This is 5.2 hours, which is not 5 hours 20 minutes."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-C9.2.1",
+  "difficulty": "Standard",
+  "prompt": "A school shop records how many bottles of water and cartons of juice it sells in each of four weeks.\nWeek 1: water 40, juice 58\nWeek 2: water 52, juice 50\nWeek 3: water 61, juice 47\nWeek 4: water 75, juice 41",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the trend in the sales of each drink.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "In which week does the shop first sell more water than juice, and how many more?",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Work out the percentage of the drinks sold in week 4 that were water.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Sales of water increase every week. Sales of juice decrease every week.\n(b) In week 2 the shop sells $52 - 50 = 2$ more bottles of water than cartons of juice.\n(c) $75 + 41 = 116$ drinks are sold, and $\\frac{75}{116} \\times 100 = 64.7$, so 64.7% were water.",
+  "mark_scheme": "(a) water sales rise (1); juice sales fall (1). (b) week 2 (1); 2 more (1). (c) $\\frac{75}{116}$ (1); 64.7% (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C9.2.2",
+  "difficulty": "Standard",
+  "prompt": "The delays to trains on two lines were recorded for a month.\nCoast line: median delay 4 minutes, range 21 minutes\nValley line: median delay 6 minutes, range 5 minutes\nWhich statement do these figures support?",
+  "options": [
+   "Coast delays are typically shorter but vary more",
+   "Coast delays are typically shorter and vary less",
+   "Valley delays are typically shorter but vary more",
+   "Valley delays are typically shorter and vary less"
+  ],
+  "answer": "A",
+  "explanation": "The Coast line has the lower median, so its typical delay is shorter. It also has the larger range, so its delays are less consistent. A smaller range does not mean shorter delays."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C9.2.2",
+  "difficulty": "Intro",
+  "prompt": "A farmer tests four plant foods on tomato plants and records the mass of tomatoes from each plant.\nGrovo: mean 5.2 kg, range 1.8 kg\nVitaleaf: mean 6.1 kg, range 0.9 kg\nTerrafeed: mean 6.1 kg, range 2.4 kg\nRootwell: mean 4.8 kg, range 0.6 kg\nThe farmer wants a large crop that varies little from plant to plant. Which food is the best choice?",
+  "options": [
+   "Grovo",
+   "Vitaleaf",
+   "Terrafeed",
+   "Rootwell"
+  ],
+  "answer": "B",
+  "explanation": "Vitaleaf and Terrafeed share the highest mean, 6.1 kg, but Vitaleaf has the smaller range, so its crop is more consistent. Rootwell has the smallest range but also the lowest mean."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C9.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Two 3D printers are each used to make 7 rods. Each rod should be 50 mm long. The lengths, in millimetres, are:\nPrinter X: 49, 50, 52, 50, 49, 51, 49\nPrinter Y: 50, 54, 47, 50, 52, 46, 50\nUse the median and the range to compare the two printers. State, with a reason, which printer should be used.",
+  "marks": 5,
+  "model_answer": "In order, printer X gives 49, 49, 49, 50, 50, 51, 52. The median is 50 mm and the range is $52 - 49 = 3$ mm.\nIn order, printer Y gives 46, 47, 50, 50, 50, 52, 54. The median is 50 mm and the range is $54 - 46 = 8$ mm.\nThe medians are equal, so on average both printers make rods of the correct length. The range for printer X is smaller, so its rods are more consistent.\nPrinter X should be used because its rods are more likely to be close to 50 mm.",
+  "mark_scheme": "both medians 50 mm (1); ranges 3 mm and 8 mm (1); the typical lengths are the same (1); the lengths from X are more consistent because the range is smaller (1); chooses X with a reason linked to consistency (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C9.2.3",
+  "difficulty": "Standard",
+  "prompt": "At 6 am one Monday, a researcher asks 40 swimmers at a town's pool whether the pool should open earlier. 36 of them say yes. The researcher concludes that 90% of the town's people want earlier opening.\nWhy is this conclusion not reliable?",
+  "options": [
+   "The percentage has been worked out incorrectly",
+   "The people asked may not represent the whole town",
+   "A sample must include everybody in the town",
+   "The question should have had more possible answers"
+  ],
+  "answer": "B",
+  "explanation": "Early-morning swimmers are more likely than other people to want earlier opening, so the sample is biased. The percentage is correct, since $\\frac{36}{40} = 90\\%$, and a sample does not need to include everyone."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C9.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "An advert compares sales of two brands of bicycle helmet with a bar chart. Last year Astra sold 490 helmets and Bolt sold 510 helmets. The vertical axis starts at 480. The advert claims that Bolt sells three times as many helmets as Astra.\nWhat is the best explanation of why the bars give a false impression?",
+  "options": [
+   "One year of sales is too short a time to compare",
+   "The heights show only the sales above 480",
+   "The numbers sold should be given as percentages",
+   "A pie chart is the only correct chart for sales"
+  ],
+  "answer": "B",
+  "explanation": "From an axis starting at 480 the bars have heights of 10 and 30, so one looks three times as tall as the other. In fact 510 is only about 4% more than 490."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "MA-0580-C9.2.3",
+  "difficulty": "Standard",
+  "prompt": "A phone maker says, 'The battery in our new phone lasts 30 hours for every customer.' To test this it gave 5 new phones to members of its own staff and recorded how long each battery lasted on one day.\nGive three reasons why the data does not support the claim.",
+  "marks": 3,
+  "model_answer": "Only 5 phones were tested, which is too small a sample to represent every phone sold. The people using the phones were the company's own staff, so they may not use their phones in the way that ordinary customers do. The phones were new and were tested on only one day, so the results do not say how the battery performs after months of use.",
+  "mark_scheme": "any three from: the sample of 5 is too small; staff may not be typical of customers, so the sample may be biased; the test lasted only one day; only new phones were tested, not older batteries (1) each"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C9.3.1",
+  "difficulty": "Standard",
+  "prompt": "The mean mass of 5 parcels is 3.6 kg. A sixth parcel has a mass of 5.4 kg.\nWhat is the mean mass of all 6 parcels?",
+  "options": [
+   "3.0 kg",
+   "3.9 kg",
+   "4.5 kg",
+   "4.7 kg"
+  ],
+  "answer": "B",
+  "explanation": "The total mass is $5 \\times 3.6 + 5.4 = 23.4$ kg, and $23.4 \\div 6 = 3.9$ kg. The value 4.5 kg is halfway between 3.6 and 5.4, but that treats one parcel as if it counted as much as five."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C9.3.1",
+  "difficulty": "Standard",
+  "prompt": "The yearly pay, in thousands of dollars, of the 7 people at a small firm is:\n24, 25, 25, 26, 27, 28, 95\nWhich average gives the most misleading idea of typical pay here, and why?",
+  "options": [
+   "The mean, because one very high value pulls it up",
+   "The median, because it ignores most of the values",
+   "The mode, because only two people have that pay",
+   "The median, because it is lower than the mean"
+  ],
+  "answer": "A",
+  "explanation": "The mean is about 35.7, which is more than six of the seven people earn. The median, 26, and the mode, 25, are both close to what most of the people earn."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C9.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "On each of 5 days Beatriz counts the herons at a lake. Her five counts have a mode of 4, a median of 7, a mean of 8 and a range of 10.\nExactly two of the counts are the same. Find the five counts.",
+  "marks": 4,
+  "model_answer": "The mode is 4, so 4 appears twice, and the median is 7. In order the counts are 4, 4, 7, $a$, $b$.\nThe range is 10, so $b = 4 + 10 = 14$.\nThe total is $5 \\times 8 = 40$, so $a = 40 - 4 - 4 - 7 - 14 = 11$.\nThe counts are 4, 4, 7, 11, 14.",
+  "mark_scheme": "4, 4 and 7 as the three smallest counts (1); largest count 14 (1); total of 40 (1); 4, 4, 7, 11, 14 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C9.4.1",
+  "difficulty": "Intro",
+  "prompt": "In a survey, 14 out of 40 cyclists say that they ride a road bike. The results are drawn on a pie chart.\nWhat is the angle of the sector for road bikes?",
+  "options": [
+   "35°",
+   "50.4°",
+   "126°",
+   "140°"
+  ],
+  "answer": "C",
+  "explanation": "The sector is $\\frac{14}{40}$ of the full circle, and $\\frac{14}{40} \\times 360° = 126°$. The value 35 is the percentage of cyclists, not the angle."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C9.4.1",
+  "difficulty": "Standard",
+  "prompt": "The reaction distances of 10 drivers are recorded in a stem-and-leaf diagram.\n3 | 6 8 9\n4 | 0 2 5 7\n5 | 1 5 8\nKey: 4 | 7 represents 4.7 m\nWhat is the median distance?",
+  "options": [
+   "4.2 m",
+   "4.35 m",
+   "4.5 m",
+   "43.5 m"
+  ],
+  "answer": "B",
+  "explanation": "With 10 values the median is halfway between the 5th and 6th values, which are 4.2 m and 4.5 m, so it is 4.35 m. The key shows that the leaves are tenths, so 43.5 m is wrong."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-C9.4.1",
+  "difficulty": "Standard",
+  "prompt": "A pictogram records the number of bicycles hired from a shop. One full circle represents 8 bicycles, and parts of a circle are used for smaller numbers.\nMonday has 3 circles, Tuesday has $2\\frac{1}{4}$ circles and Wednesday has $1\\frac{1}{2}$ circles. Altogether 76 bicycles are hired from Monday to Thursday.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "How many bicycles are hired on Tuesday?",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Work out how many circles should be drawn for Thursday.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) $2\\frac{1}{4} \\times 8 = 18$\n(b) Monday is $3 \\times 8 = 24$ and Wednesday is $1\\frac{1}{2} \\times 8 = 12$.\nThursday is $76 - 24 - 18 - 12 = 22$ bicycles.\n$22 \\div 8 = 2\\frac{3}{4}$, so $2\\frac{3}{4}$ circles should be drawn.",
+  "mark_scheme": "(a) 18 (1). (b) 24 and 12 for Monday and Wednesday (1); 22 bicycles on Thursday (1); $2\\frac{3}{4}$ circles (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C9.5.1",
+  "difficulty": "Intro",
+  "prompt": "A forester draws a scatter diagram for the trees in a wood. Trunk diameter in centimetres is on the horizontal axis and height in metres is on the vertical axis.\nWhich point represents a tree that is 14 m tall with a trunk diameter of 32 cm?",
+  "options": [
+   "$(14, 32)$",
+   "$(16, 14)$",
+   "$(32, 14)$",
+   "$(32, 1400)$"
+  ],
+  "answer": "C",
+  "explanation": "The diameter is on the horizontal axis, so it is the first coordinate, and the height is the second. The height axis is in metres, so 14 is not changed to centimetres."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C9.5.1",
+  "difficulty": "Standard",
+  "prompt": "A scatter diagram is drawn for six used vans of the same model. The points give age in years, then value in thousands of dollars.\n(1, 17.5), (2, 15), (3, 13.5), (4, 4), (5, 10), (6, 8.5)\nWhich van does not fit the pattern of the others?",
+  "options": [
+   "The 1-year-old van, as its value is the highest",
+   "The 4-year-old van, as its value is far below the trend",
+   "The 5-year-old van, as it is worth more than an older one",
+   "The 6-year-old van, as it is the oldest of the six"
+  ],
+  "answer": "B",
+  "explanation": "The other vans fall steadily in value with age, and a 4-year-old van would be expected to be worth about 12 thousand dollars. A value of 4 thousand dollars is far below this. The newest van having the highest value fits the pattern."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-C9.5.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Eight runners record the distance they train each week and their time for a 5 km race. A scatter diagram is drawn with training distance on the horizontal axis.\nAna: 10 km, 31 min\nBen: 15 km, 29 min\nCem: 20 km, 28 min\nDev: 25 km, 19 min\nEli: 30 km, 25 min\nFay: 35 km, 23 min\nGus: 40 km, 22 min\nHana: 45 km, 21 min",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "One runner's point lies well away from the others. Name this runner and explain how the point is unusual.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Describe the relationship between training distance and race time for the other seven runners.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "What percentage of the eight runners took less than 24 minutes?",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Dev. Dev trains 25 km a week, so a time of about 26 or 27 minutes would fit the pattern, but Dev's time is only 19 minutes.\n(b) There is a negative correlation. The runners who train further each week tend to have shorter race times.\n(c) Dev, Fay, Gus and Hana took less than 24 minutes. $\\frac{4}{8} \\times 100 = 50$, so 50%.",
+  "mark_scheme": "(a) Dev (1); the time is much shorter than the pattern suggests for 25 km of training (1). (b) negative correlation (1); greater training distance goes with a shorter race time (1). (c) 50% (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C9.5.2",
+  "difficulty": "Intro",
+  "prompt": "Which pair of quantities would be expected to have a negative correlation?",
+  "options": [
+   "Outdoor temperature and gas used to heat a house",
+   "Hours worked by a waiter and the total pay earned",
+   "Length of a candle and the time it can burn",
+   "Shoe size of an adult and letters in their surname"
+  ],
+  "answer": "A",
+  "explanation": "As the outdoor temperature rises, less gas is needed for heating, so one quantity falls as the other rises. Hours and pay, and candle length and burning time, rise together. Shoe size and surname length are not related."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C9.5.2",
+  "difficulty": "ExamLevel",
+  "prompt": "In a study of 50 towns, the number of cafés and the number of dentists have a positive correlation.\nWhich conclusion is justified by this information alone?",
+  "options": [
+   "Opening more cafés causes more dentists to work in a town",
+   "Every town with more cafés has more dentists than the others",
+   "Towns with more cafés tend to have more dentists",
+   "Towns with more cafés tend to have fewer dentists"
+  ],
+  "answer": "C",
+  "explanation": "Positive correlation means that the two quantities tend to increase together. It does not prove that one causes the other, as larger towns are likely to have more of both, and it does not hold for every single pair of towns."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "MA-0580-C9.5.2",
+  "difficulty": "Standard",
+  "prompt": "State the type of correlation you would expect between each pair of quantities.\nPair 1: the height of a weather station above sea level and its mean yearly temperature\nPair 2: the number of pages in a paperback book and its mass\nPair 3: a student's house number and the student's score in a mathematics test",
+  "marks": 3,
+  "model_answer": "Pair 1: negative correlation, because it is generally colder higher up.\nPair 2: positive correlation, because more pages make a book heavier.\nPair 3: zero correlation, because a house number has no connection with a test score.",
+  "mark_scheme": "pair 1 negative (1); pair 2 positive (1); pair 3 zero or none (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C9.5.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A caterer records the number of guests, $g$, and the litres of lemonade drunk, $L$, at several parties. The line of best fit passes through $(10, 24)$ and $(30, 64)$, where the first coordinate is $g$.\nWhat does the line predict for a party with 22 guests?",
+  "options": [
+   "36 litres",
+   "44 litres",
+   "48 litres",
+   "53 litres"
+  ],
+  "answer": "C",
+  "explanation": "The gradient is $\\frac{64 - 24}{30 - 10} = 2$ litres for each guest. From 10 to 22 guests is 12 more, so $L = 24 + 12 \\times 2 = 48$. The value 44 comes from $2 \\times 22$, which treats the line as passing through the origin."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C9.5.3",
+  "difficulty": "Intro",
+  "prompt": "The points on a scatter diagram have a strong positive correlation.\nHow should a line of best fit be drawn by eye?",
+  "options": [
+   "Join the points in order from left to right",
+   "Join the first point to the last point",
+   "Draw a ruled line from the origin through one point",
+   "Draw a ruled line along the trend with points balanced on each side"
+  ],
+  "answer": "D",
+  "explanation": "The line should be straight, follow the trend and have the points spread evenly on both sides of it. It does not have to pass through the origin, the end points or any particular point."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-C9.5.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Femi measures the height of sunflower seedlings that are between 5 and 40 days old and draws a scatter diagram. The line of best fit passes through (10, 6) and (30, 15), where the first coordinate is the age in days and the second is the height in centimetres.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Work out the gradient of the line and explain what it means here.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Use the line to estimate the height of a seedling that is 24 days old.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why the line should not be used to estimate the height of a plant that is 120 days old.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The gradient is $\\frac{15 - 6}{30 - 10} = 0.45$. The seedlings grow by about 0.45 cm each day.\n(b) From day 10 to day 24 is 14 days, so the height is $6 + 14 \\times 0.45 = 12.3$ cm.\n(c) 120 days is far outside the ages Femi measured, and the pattern of growth may not continue.",
+  "mark_scheme": "(a) 0.45 (1); height increases by about 0.45 cm per day (1). (b) $6 + 14 \\times 0.45$ or equivalent (1); 12.3 cm (1). (c) 120 days is outside the range of the data, so the trend may not continue (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.1.1",
+  "difficulty": "Standard",
+  "prompt": "Which of these numbers is irrational?",
+  "options": [
+   "$\\sqrt{2.25}$",
+   "$0.\\dot{4}$",
+   "$\\sqrt{8} \\times \\sqrt{2}$",
+   "$\\sqrt{5} + 1$"
+  ],
+  "answer": "D",
+  "explanation": "$\\sqrt{5}$ cannot be written as a fraction, and adding 1 does not change that. The others are rational: $\\sqrt{2.25} = \\frac{3}{2}$, $0.\\dot{4} = \\frac{4}{9}$ and $\\sqrt{8} \\times \\sqrt{2} = \\sqrt{16} = 4$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.1.1",
+  "difficulty": "Standard",
+  "prompt": "Three machines in a factory are oiled automatically. Machine 1 is oiled every 18 minutes, machine 2 every 24 minutes and machine 3 every 40 minutes. All three are oiled together at 06:00.\nWhen are all three next oiled together?",
+  "options": [
+   "07:12",
+   "07:22",
+   "08:00",
+   "12:00"
+  ],
+  "answer": "D",
+  "explanation": "The time needed is the lowest common multiple of 18, 24 and 40. $18 = 2 \\times 3^2$, $24 = 2^3 \\times 3$ and $40 = 2^3 \\times 5$, so it is $2^3 \\times 3^2 \\times 5 = 360$ minutes, or 6 hours. At 08:00 only machines 2 and 3 are oiled together."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E1.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "$N$ is a two-digit prime number. When its digits are reversed the result is also a prime number. The sum of the digits of $N$ is a square number.\nFind all the possible values of $N$. Show your reasoning.",
+  "marks": 4,
+  "model_answer": "The digit sum of a two-digit number is at most 18, so it could be 1, 4, 9 or 16.\nA digit sum of 1 gives only 10, which is not prime. A digit sum of 9 always gives a multiple of 9, so none of those are prime.\nDigit sum 4 gives 13, 22, 31 and 40. Of these 13 and 31 are prime, and each is the reverse of the other.\nDigit sum 16 gives 79, 88 and 97. Of these 79 and 97 are prime, and each is the reverse of the other.\nThe possible values of $N$ are 13, 31, 79 and 97.",
+  "mark_scheme": "considers digit sums 1, 4, 9 and 16 (1); rejects 9 because the number would be a multiple of 9, or tests its cases (1); 13 and 31 (1); 79 and 97 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.2.1",
+  "difficulty": "Standard",
+  "prompt": "$\\mathscr{E} = \\{x : x \\text{ is an integer and } 1 \\leqslant x \\leqslant 12\\}$\n$A = \\{x : x \\text{ is a factor of } 12\\}$\n$B = \\{x : x \\text{ is odd}\\}$\nWhat is $n(A \\cap B')$?",
+  "options": [
+   "2",
+   "4",
+   "6",
+   "8"
+  ],
+  "answer": "B",
+  "explanation": "$A = \\{1, 2, 3, 4, 6, 12\\}$ and $B'$ is the set of even numbers, so $A \\cap B' = \\{2, 4, 6, 12\\}$, which has 4 elements. The value 2 is $n(A \\cap B)$ and 8 is $n(A \\cup B')$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.2.1",
+  "difficulty": "Standard",
+  "prompt": "At a music school, $V$ is the set of violinists, $O$ is the set of students in the orchestra and $J$ is the set of students in the jazz band. Every violinist is in the orchestra. No student is in both the orchestra and the jazz band.\nWhich pair of statements describes this?",
+  "options": [
+   "$O \\subseteq V$ and $O \\cap J = \\varnothing$",
+   "$V \\subseteq O$ and $O \\cup J = \\varnothing$",
+   "$V \\subseteq O$ and $O \\cap J = \\varnothing$",
+   "$V \\in O$ and $O \\cup J = \\varnothing$"
+  ],
+  "answer": "C",
+  "explanation": "Every member of $V$ is in $O$, so $V$ is a subset of $O$. The orchestra and the jazz band have no members in common, so their intersection is empty. An empty union would mean that both groups had no members."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E1.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "50 tourists are asked which places they visited in a city. $M$ is the set who visited the museum, $C$ is the set who visited the castle and $G$ is the set who visited the gardens.\n$n(M) = 28$, $n(C) = 24$ and $n(G) = 20$.\n$n(M \\cap C) = 12$, $n(C \\cap G) = 9$, $n(M \\cap G) = 10$ and $n(M \\cap C \\cap G) = 5$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Find $n(M \\cap C' \\cap G')$.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Find the number of tourists who visited none of the three places.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) $n(M \\cap C)$ and $n(M \\cap G)$ both include the 5 who visited all three.\n$28 - 12 - 10 + 5 = 11$\n(b) Castle but not museum: $24 - 12 = 12$.\nGardens only: $20 - 9 - 10 + 5 = 6$.\nAt least one place: $28 + 12 + 6 = 46$.\nNone: $50 - 46 = 4$.",
+  "mark_scheme": "(a) 7 and 5 for museum with exactly one other place, or $28 - 12 - 10 + 5$ (1); 11 (1). (b) one further correct region, such as 6 for the gardens only or 8 for the castle only (1); 46 visited at least one place (1); 4 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.3.1",
+  "difficulty": "Intro",
+  "prompt": "What is the value of $\\sqrt[3]{125} + \\sqrt{144} - 2^4$?",
+  "options": [
+   "1",
+   "9",
+   "21",
+   "33"
+  ],
+  "answer": "A",
+  "explanation": "$\\sqrt[3]{125} = 5$, $\\sqrt{144} = 12$ and $2^4 = 16$, so the value is $5 + 12 - 16 = 1$. Working out $2^4$ as $2 \\times 4 = 8$ gives 9."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.3.1",
+  "difficulty": "Standard",
+  "prompt": "A cube has a volume of 0.216 m³.\nWhat is the length of one edge, in centimetres?",
+  "options": [
+   "6 cm",
+   "7.2 cm",
+   "60 cm",
+   "72 cm"
+  ],
+  "answer": "C",
+  "explanation": "The edge is $\\sqrt[3]{0.216} = 0.6$ m, because $0.6^3 = 0.216$. This is 60 cm. Dividing the volume by 3 gives 0.072, which leads to 7.2 or 72."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E1.3.1",
+  "difficulty": "Standard",
+  "prompt": "$x$ is a positive number with $x^4 = 1296$, and $y^3 = -0.512$.\nWork out the value of $x + y$.",
+  "marks": 3,
+  "model_answer": "$x = \\sqrt[4]{1296} = 6$, because $6^4 = 1296$.\n$y = \\sqrt[3]{-0.512} = -0.8$, because $(-0.8)^3 = -0.512$.\n$x + y = 6 + (-0.8) = 5.2$",
+  "mark_scheme": "$x = 6$ (1); $y = -0.8$ (1); 5.2 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.4.1",
+  "difficulty": "Intro",
+  "prompt": "Which of these is a proper fraction?",
+  "options": [
+   "$\\frac{9}{8}$",
+   "$1\\frac{2}{5}$",
+   "$\\frac{11}{13}$",
+   "$\\frac{17}{4}$"
+  ],
+  "answer": "C",
+  "explanation": "In a proper fraction the numerator is smaller than the denominator, and only $\\frac{11}{13}$ has this. $\\frac{9}{8}$ and $\\frac{17}{4}$ are improper fractions, and $1\\frac{2}{5}$ is a mixed number."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.4.1",
+  "difficulty": "Standard",
+  "prompt": "A piece of music has 6 beats in each bar. A singer stops after exactly 47 beats.\nHow many bars has the singer sung, as a mixed number?",
+  "options": [
+   "$5\\frac{7}{6}$",
+   "$6\\frac{5}{6}$",
+   "$7\\frac{1}{6}$",
+   "$7\\frac{5}{6}$"
+  ],
+  "answer": "D",
+  "explanation": "$47 \\div 6 = 7$ remainder 5, so the singer has sung 7 full bars and $\\frac{5}{6}$ of the next. In $7\\frac{1}{6}$ the fraction is the part of the bar still to be sung."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E1.4.1",
+  "difficulty": "Standard",
+  "prompt": "A swimmer finishes a race in $2\\frac{3}{5}$ minutes. A newspaper prints the time as 2.35 minutes.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain the mistake that the newspaper has made, and write the time correctly as a decimal number of minutes.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Write the time as an improper fraction of a minute.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Write the time in minutes and seconds.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The newspaper has written the numerator and the denominator as decimal digits. $\\frac{3}{5}$ means $3 \\div 5 = 0.6$, so the time is 2.6 minutes.\n(b) $\\frac{13}{5}$ minutes\n(c) $\\frac{3}{5} \\times 60 = 36$, so the time is 2 minutes 36 seconds.",
+  "mark_scheme": "(a) states that the digits 3 and 5 were used in place of $3 \\div 5$ (1); 2.6 (1). (b) $\\frac{13}{5}$ (1). (c) 2 minutes 36 seconds (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.4.2",
+  "difficulty": "Intro",
+  "prompt": "Which percentage is equal to $\\frac{3}{40}$?",
+  "options": [
+   "0.75%",
+   "3.4%",
+   "7.5%",
+   "13.3%"
+  ],
+  "answer": "C",
+  "explanation": "$3 \\div 40 = 0.075$, and $0.075 \\times 100 = 7.5$, so the percentage is 7.5%. Dividing 40 by 3 gives 13.3."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.4.2",
+  "difficulty": "Standard",
+  "prompt": "Which fraction is equal to $0.2\\dot{7}$?",
+  "options": [
+   "$\\frac{1}{4}$",
+   "$\\frac{27}{100}$",
+   "$\\frac{3}{11}$",
+   "$\\frac{5}{18}$"
+  ],
+  "answer": "D",
+  "explanation": "Let $x = 0.2777...$ Then $100x - 10x = 27.777... - 2.777... = 25$, so $x = \\frac{25}{90} = \\frac{5}{18}$. The fraction $\\frac{3}{11}$ is $0.\\dot{2}\\dot{7}$, where both digits repeat."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E1.4.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Show that $0.1\\dot{3}\\dot{6} = \\frac{3}{22}$.\nYou must show all your working.",
+  "marks": 3,
+  "model_answer": "Let $x = 0.1363636...$\n$1000x = 136.3636...$\n$10x = 1.3636...$\nSubtracting gives $990x = 135$.\n$x = \\frac{135}{990} = \\frac{3}{22}$",
+  "mark_scheme": "writes two multiples of $x$ with the same recurring part, such as $1000x$ and $10x$ (1); $990x = 135$ or equivalent (1); $\\frac{135}{990}$ simplified to $\\frac{3}{22}$ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.5.1",
+  "difficulty": "Standard",
+  "prompt": "Which list is in order of size, starting with the smallest?",
+  "options": [
+   "$61.9\\%,\\ 0.62,\\ \\sqrt{0.39},\\ \\frac{5}{8}$",
+   "$61.9\\%,\\ 0.62,\\ \\frac{5}{8},\\ \\sqrt{0.39}$",
+   "$0.62,\\ 61.9\\%,\\ \\sqrt{0.39},\\ \\frac{5}{8}$",
+   "$\\frac{5}{8},\\ \\sqrt{0.39},\\ 0.62,\\ 61.9\\%$"
+  ],
+  "answer": "A",
+  "explanation": "As decimals, $61.9\\% = 0.619$, $\\sqrt{0.39} = 0.6245...$ and $\\frac{5}{8} = 0.625$. The order is 0.619, 0.62, 0.6245, 0.625. Three decimal places or more are needed to separate $\\sqrt{0.39}$ from $\\frac{5}{8}$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.5.1",
+  "difficulty": "ExamLevel",
+  "prompt": "The number $x$ satisfies $-1 < x < 0$.\nWhich statement is always true?",
+  "options": [
+   "$x^2 < x$",
+   "$x^3 > x$",
+   "$\\frac{1}{x} > x$",
+   "$x^2 < x^3$"
+  ],
+  "answer": "B",
+  "explanation": "Try $x = -0.5$. Then $x^3 = -0.125$, which is greater than $-0.5$. Cubing a number between $-1$ and 0 brings it closer to 0, so this always happens. $x^2$ is positive, so it is greater than $x$ and $x^3$, and $\\frac{1}{x} = -2$ is less than $x$."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E1.5.1",
+  "difficulty": "Standard",
+  "prompt": "Write one of the symbols $<$, $>$ or $=$ between the two values in each part. Show a calculation to support each answer.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "$3^4$ and $4^3$",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "$-\\frac{7}{9}$ and $-0.77$",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "2.5% of 80 and $\\sqrt[3]{8}$",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) $3^4 = 81$ and $4^3 = 64$, so $3^4 > 4^3$.\n(b) $-\\frac{7}{9} = -0.777...$, which is further below zero than $-0.77$, so $-\\frac{7}{9} < -0.77$.\n(c) $0.025 \\times 80 = 2$ and $\\sqrt[3]{8} = 2$, so 2.5% of 80 $= \\sqrt[3]{8}$.",
+  "mark_scheme": "(a) $>$ with 81 and 64 (1). (b) $<$ with $-0.777...$ (1). (c) $=$ with both values equal to 2 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.6.1",
+  "difficulty": "Intro",
+  "prompt": "What is the value of $18 - 6 \\div (-2) \\times 3$?",
+  "options": [
+   "−18",
+   "9",
+   "19",
+   "27"
+  ],
+  "answer": "D",
+  "explanation": "Division and multiplication come before subtraction, working from left to right: $6 \\div (-2) = -3$ and $-3 \\times 3 = -9$, so $18 - (-9) = 27$. Subtracting first gives $12 \\div (-2) \\times 3 = -18$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.6.1",
+  "difficulty": "Standard",
+  "prompt": "What is the value of $2\\frac{1}{4} \\div \\left(1\\frac{1}{2} - \\frac{3}{8}\\right)$?",
+  "options": [
+   "$\\frac{1}{2}$",
+   "$1\\frac{1}{8}$",
+   "$2$",
+   "$2\\frac{17}{32}$"
+  ],
+  "answer": "C",
+  "explanation": "The bracket is $\\frac{12}{8} - \\frac{3}{8} = \\frac{9}{8}$, and $\\frac{9}{4} \\div \\frac{9}{8} = \\frac{9}{4} \\times \\frac{8}{9} = 2$. Ignoring the bracket gives $\\frac{3}{2} - \\frac{3}{8} = 1\\frac{1}{8}$."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E1.6.1",
+  "difficulty": "Standard",
+  "prompt": "Do not use a calculator.\nA barrel holds $4\\frac{1}{2}$ litres of olive oil. $\\frac{2}{5}$ of the oil is used in a kitchen. The rest is poured into bottles that each hold $\\frac{3}{10}$ litre.\nWork out how many bottles can be filled.",
+  "marks": 4,
+  "model_answer": "The fraction left is $1 - \\frac{2}{5} = \\frac{3}{5}$.\nOil left: $\\frac{3}{5} \\times \\frac{9}{2} = \\frac{27}{10}$ litres.\nNumber of bottles: $\\frac{27}{10} \\div \\frac{3}{10} = \\frac{27}{10} \\times \\frac{10}{3} = 9$",
+  "mark_scheme": "$4\\frac{1}{2} = \\frac{9}{2}$ (1); $\\frac{27}{10}$ litres left (1); $\\frac{27}{10} \\times \\frac{10}{3}$ or equivalent (1); 9 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.7.1",
+  "difficulty": "ExamLevel",
+  "prompt": "What is the value of $\\left(\\frac{16}{81}\\right)^{-\\frac{3}{4}}$?",
+  "options": [
+   "$-\\frac{8}{27}$",
+   "$\\frac{8}{27}$",
+   "$\\frac{3}{2}$",
+   "$\\frac{27}{8}$"
+  ],
+  "answer": "D",
+  "explanation": "The negative index gives the reciprocal, $\\left(\\frac{81}{16}\\right)^{\\frac{3}{4}}$. The fourth root is $\\frac{3}{2}$ and its cube is $\\frac{27}{8}$. A negative index does not make the answer negative."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.7.1",
+  "difficulty": "Intro",
+  "prompt": "Which of these has the greatest value?",
+  "options": [
+   "$2^{-3}$",
+   "$16^{-\\frac{1}{2}}$",
+   "$3^0$",
+   "$8^{\\frac{1}{3}}$"
+  ],
+  "answer": "D",
+  "explanation": "The values are $2^{-3} = \\frac{1}{8}$, $3^0 = 1$, $8^{\\frac{1}{3}} = \\sqrt[3]{8} = 2$ and $16^{-\\frac{1}{2}} = \\frac{1}{4}$, so the greatest is 2."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E1.7.1",
+  "difficulty": "Standard",
+  "prompt": "Do not use a calculator.\nWork out the value of $9^{\\frac{3}{2}} \\times 6^{-2}$. Give your answer as a fraction in its simplest form.",
+  "marks": 3,
+  "model_answer": "$9^{\\frac{3}{2}} = \\left(\\sqrt{9}\\right)^3 = 3^3 = 27$\n$6^{-2} = \\frac{1}{6^2} = \\frac{1}{36}$\n$27 \\times \\frac{1}{36} = \\frac{27}{36} = \\frac{3}{4}$",
+  "mark_scheme": "27 (1); $\\frac{1}{36}$ (1); $\\frac{3}{4}$ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.7.2",
+  "difficulty": "Standard",
+  "prompt": "Which is equal to $\\frac{5^7 \\times 5^{-2}}{5^8}$?",
+  "options": [
+   "$5^{-22}$",
+   "$5^{-13}$",
+   "$5^{-3}$",
+   "$5^{3}$"
+  ],
+  "answer": "C",
+  "explanation": "Add the indices on the top: $7 + (-2) = 5$. Then subtract the index on the bottom: $5 - 8 = -3$. Multiplying the indices on the top gives $-14 - 8 = -22$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.7.2",
+  "difficulty": "ExamLevel",
+  "prompt": "$8^x \\times 4 = 2^{14}$\nWhat is the value of $x$?",
+  "options": [
+   "2.8",
+   "4",
+   "5.3",
+   "12"
+  ],
+  "answer": "B",
+  "explanation": "Write both sides as powers of 2: $2^{3x} \\times 2^2 = 2^{3x + 2}$, so $3x + 2 = 14$ and $x = 4$. The value 12 is $3x$, and 2.8 comes from multiplying 8 by 4 before using the index."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E1.7.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Find the value of $k$ when $\\frac{27^4}{9^2 \\times 3^5} = \\left(3^k\\right)^2$.",
+  "marks": 4,
+  "model_answer": "$27^4 = \\left(3^3\\right)^4 = 3^{12}$\n$9^2 \\times 3^5 = 3^4 \\times 3^5 = 3^9$\nThe left side is $3^{12} \\div 3^9 = 3^3$.\nThe right side is $3^{2k}$, so $2k = 3$ and $k = 1.5$.",
+  "mark_scheme": "$3^{12}$ (1); $3^4$ or $3^9$ (1); $3^3$ (1); $k = 1.5$ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.8.1",
+  "difficulty": "Intro",
+  "prompt": "Which number is written in standard form?",
+  "options": [
+   "$6.02 \\times 10^{-4}$",
+   "$0.7 \\times 10^{-2}$",
+   "$10 \\times 10^3$",
+   "$34 \\times 10^5$"
+  ],
+  "answer": "A",
+  "explanation": "In standard form the first number must be at least 1 and less than 10, and 6.02 is. The numbers 34 and 10 are too large, and 0.7 is too small."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.8.1",
+  "difficulty": "Standard",
+  "prompt": "The masses of four dust particles, in grams, are given in standard form.\nWhich mass is closest to $1 \\times 10^{-6}$ g?",
+  "options": [
+   "$9 \\times 10^{-8}$",
+   "$1.3 \\times 10^{-7}$",
+   "$8.2 \\times 10^{-7}$",
+   "$4.6 \\times 10^{-6}$"
+  ],
+  "answer": "C",
+  "explanation": "$1 \\times 10^{-6} = 10 \\times 10^{-7}$, so $8.2 \\times 10^{-7}$ is only $1.8 \\times 10^{-7}$ below it. $4.6 \\times 10^{-6}$ has the same power of 10 but is $3.6 \\times 10^{-6}$ above it."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E1.8.1",
+  "difficulty": "Standard",
+  "prompt": "$p = 6 \\times 10^n$, where $n$ is an integer. $p$ is greater than 5000 and less than 4 000 000.\nFind all the possible values of $n$.",
+  "marks": 3,
+  "model_answer": "$5000 = 5 \\times 10^3$ and $4\\,000\\,000 = 4 \\times 10^6$.\n$6 \\times 10^3$ is greater than $5 \\times 10^3$, so the smallest value of $n$ is 3.\n$6 \\times 10^6$ is greater than $4 \\times 10^6$, so $n = 6$ is too large and the largest value is 5.\nThe possible values of $n$ are 3, 4 and 5.",
+  "mark_scheme": "$5 \\times 10^3$ or $4 \\times 10^6$, or tests a value of $n$ correctly (1); finds 3 as the smallest or 5 as the largest (1); 3, 4 and 5 only (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.8.2",
+  "difficulty": "Intro",
+  "prompt": "A grain of sand is 0.000 307 m wide.\nWhat is this width in standard form?",
+  "options": [
+   "$3.07 \\times 10^{-6}$ m",
+   "$3.07 \\times 10^{-4}$ m",
+   "$3.07 \\times 10^{-3}$ m",
+   "$3.07 \\times 10^{4}$ m"
+  ],
+  "answer": "B",
+  "explanation": "The decimal point moves 4 places to the right to make 3.07, and the number is less than 1, so the power is $-4$. Counting all six decimal places gives $-6$, and counting only the zeros after the decimal point gives $-3$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.8.2",
+  "difficulty": "Standard",
+  "prompt": "A port handles 4.6 million tonnes of cargo in a year. 1 tonne = 1000 kg.\nWhat is this mass in kilograms, in standard form?",
+  "options": [
+   "$4.6 \\times 10^{3}$ kg",
+   "$4.6 \\times 10^{6}$ kg",
+   "$4.6 \\times 10^{8}$ kg",
+   "$4.6 \\times 10^{9}$ kg"
+  ],
+  "answer": "D",
+  "explanation": "One million is $10^6$ and one thousand is $10^3$, so the mass is $4.6 \\times 10^6 \\times 10^3 = 4.6 \\times 10^9$ kg. The value $4.6 \\times 10^6$ is the mass in tonnes."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E1.8.2",
+  "difficulty": "Standard",
+  "prompt": "Convert each number to the form asked for.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write $7.05 \\times 10^5$ as an ordinary number.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Write 0.000 0091 in standard form.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "One microsecond is $10^{-6}$ seconds. Write 480 microseconds in seconds, in standard form.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) 705 000\n(b) $9.1 \\times 10^{-6}$\n(c) $480 \\times 10^{-6} = 4.8 \\times 10^2 \\times 10^{-6} = 4.8 \\times 10^{-4}$ seconds",
+  "mark_scheme": "(a) 705 000 (1). (b) $9.1 \\times 10^{-6}$ (1). (c) $480 \\times 10^{-6}$ or 0.000 48 (1); $4.8 \\times 10^{-4}$ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.8.3",
+  "difficulty": "Standard",
+  "prompt": "What is $(6 \\times 10^5) \\times (4 \\times 10^{-9})$ in standard form?",
+  "options": [
+   "$2.4 \\times 10^{-5}$",
+   "$2.4 \\times 10^{-4}$",
+   "$2.4 \\times 10^{-3}$",
+   "$2.4 \\times 10^{15}$"
+  ],
+  "answer": "C",
+  "explanation": "$6 \\times 4 = 24$ and $10^5 \\times 10^{-9} = 10^{-4}$, which gives $24 \\times 10^{-4} = 2.4 \\times 10^{-3}$. Changing 24 to 2.4 makes the power one greater, not one less."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.8.3",
+  "difficulty": "Standard",
+  "prompt": "One year a country exports $3.2 \\times 10^7$ kg of tea and $9.5 \\times 10^6$ kg of coffee.\nWhat is the total mass of tea and coffee, in standard form?",
+  "options": [
+   "$4.15 \\times 10^{7}$ kg",
+   "$1.27 \\times 10^{8}$ kg",
+   "$4.15 \\times 10^{13}$ kg",
+   "$1.27 \\times 10^{14}$ kg"
+  ],
+  "answer": "A",
+  "explanation": "Make the powers of 10 the same before adding: $3.2 \\times 10^7 + 0.95 \\times 10^7 = 4.15 \\times 10^7$. Adding 3.2 and 9.5 with different powers gives 12.7, which is wrong."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E1.8.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Light travels at $3 \\times 10^8$ metres per second. The distance from a space probe to the Earth is $4.5 \\times 10^{12}$ m.\nCalculate the time, in hours, for a radio signal travelling at the speed of light to reach the Earth. Give your answer correct to 3 significant figures.",
+  "marks": 3,
+  "model_answer": "Time $= \\frac{4.5 \\times 10^{12}}{3 \\times 10^8} = 1.5 \\times 10^4$ seconds.\n$1.5 \\times 10^4 \\div 3600 = 4.166...$\nThe time is 4.17 hours.",
+  "mark_scheme": "$\\frac{4.5 \\times 10^{12}}{3 \\times 10^8}$ or $1.5 \\times 10^4$ (1); divides by 3600 (1); 4.17 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.9.1",
+  "difficulty": "Intro",
+  "prompt": "What is 0.060 48 correct to 3 significant figures?",
+  "options": [
+   "0.060",
+   "0.0604",
+   "0.0605",
+   "0.061"
+  ],
+  "answer": "C",
+  "explanation": "The first significant figure is the 6, so the first three are 6, 0 and 4. The next digit is 8, so the 4 rounds up to 5. The zeros before the 6 are not significant, so 0.060 is not to 3 significant figures."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.9.1",
+  "difficulty": "Standard",
+  "prompt": "What is 49 962 correct to 3 significant figures?",
+  "options": [
+   "500",
+   "49 900",
+   "49 960",
+   "50 000"
+  ],
+  "answer": "D",
+  "explanation": "The third significant figure is the 9 in the hundreds place. The next digit is 6, so the hundreds round up, and 49 900 + 100 = 50 000. The value 49 960 is correct to 4 significant figures."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E1.9.1",
+  "difficulty": "Standard",
+  "prompt": "The attendance at a cricket final is 68 549. Three reporters each round this number.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Ama rounds it to the nearest thousand. Write down Ama's number.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Ben rounds it to the nearest hundred. Write down Ben's number.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Chidi rounds Ben's number to the nearest thousand, then says, 'I must always get the same answer as Ama.' Use the attendance 68 459 to show that Chidi is wrong.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) 69 000\n(b) 68 500\n(c) To the nearest thousand, 68 459 is 68 000. To the nearest hundred, 68 459 is 68 500, and rounding this to the nearest thousand gives 69 000. The two answers are different, so Chidi is wrong.",
+  "mark_scheme": "(a) 69 000 (1). (b) 68 500 (1). (c) 68 459 rounds directly to 68 000 (1); rounding in two steps gives 68 500 and then 69 000 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.9.2",
+  "difficulty": "Standard",
+  "prompt": "By rounding each number to 1 significant figure, what is the estimate for $\\frac{\\sqrt{98.7} \\times 0.0489}{2.13}$?",
+  "options": [
+   "0.025",
+   "0.25",
+   "2.5",
+   "25"
+  ],
+  "answer": "B",
+  "explanation": "To 1 significant figure the numbers are 100, 0.05 and 2, so the estimate is $\\frac{\\sqrt{100} \\times 0.05}{2} = \\frac{0.5}{2} = 0.25$. Taking 0.0489 as 0.5 or 0.005 gives an answer that is 10 times too large or too small."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.9.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Hugo rounds each number to 1 significant figure to estimate $\\frac{8.9 \\times 19.6}{0.52}$.\nWhat is his estimate, and how does it compare with the exact value?",
+  "options": [
+   "90, which is less than the exact value",
+   "90, which is more than the exact value",
+   "360, which is less than the exact value",
+   "360, which is more than the exact value"
+  ],
+  "answer": "D",
+  "explanation": "The estimate is $\\frac{9 \\times 20}{0.5} = 360$. Both numbers on the top were rounded up and the number on the bottom was rounded down, and each change makes the result larger. Dividing by 0.5 doubles 180, it does not halve it."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E1.9.2",
+  "difficulty": "Standard",
+  "prompt": "Two walls of a theatre are to be painted. Each wall is a rectangle 11.8 m long and 4.2 m high. One litre of paint covers 9.7 m² and costs \\$5.85.\nBy rounding each measurement and the cost to 1 significant figure, estimate the total cost of the paint.",
+  "marks": 3,
+  "model_answer": "To 1 significant figure the values are 10 m, 4 m, 10 m² and \\$6.\nArea: $2 \\times 10 \\times 4 = 80$ m²\nPaint: $80 \\div 10 = 8$ litres\nCost: $8 \\times 6 = 48$, so about \\$48.",
+  "mark_scheme": "rounds to 10, 4, 10 and 6 (1); area of 80 m² or 8 litres (1); \\$48 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.9.3",
+  "difficulty": "Standard",
+  "prompt": "Six friends share a restaurant bill of \\$85 equally. A calculator shows $85 \\div 6 = 14.1666...$ Each friend pays the same whole number of cents.\nWhat is the least each must pay so that the bill is covered?",
+  "options": [
+   "\\$14.00",
+   "\\$14.16",
+   "\\$14.17",
+   "\\$14.20"
+  ],
+  "answer": "C",
+  "explanation": "At \\$14.16 each the total is \\$84.96, which is not enough. At \\$14.17 each the total is \\$85.02, which covers the bill. The amount \\$14.20 also covers it but is more than is needed."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.9.3",
+  "difficulty": "Standard",
+  "prompt": "The sides of a rectangular rug are measured as 4.3 m and 2.8 m, each to the nearest 0.1 m. A calculator gives the area as 12.04 m².\nWhich is the most reasonable way to give the area?",
+  "options": [
+   "10 m²",
+   "12 m²",
+   "12.04 m²",
+   "12.040 m²"
+  ],
+  "answer": "B",
+  "explanation": "The lengths are known to only 2 significant figures, so the area should not be given more accurately than that. Writing 12.04 suggests an accuracy that the measurements do not have, and 10 loses accuracy without need."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E1.9.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A vet prescribes a medicine for a dog of mass 18.7 kg. The greatest safe dose is 15 mg for each kilogram of the dog's mass. The medicine comes in 50 mg tablets that cannot be cut.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Work out the greatest number of tablets that can safely be given in one dose. Explain how you rounded your answer.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "The dog is given this number of tablets twice a day for 12 days. The tablets are sold in packs of 28. Work out how many packs are needed.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The greatest safe dose is $18.7 \\times 15 = 280.5$ mg.\n$280.5 \\div 50 = 5.61$\nThis is rounded down to 5 tablets, because 6 tablets would be 300 mg, which is more than the safe dose.\n(b) $5 \\times 2 \\times 12 = 120$ tablets\n$120 \\div 28 = 4.28...$, so 5 packs are needed, as 4 packs would not be enough.",
+  "mark_scheme": "(a) 280.5 mg (1); 5.61 (1); 5 tablets, rounded down so that the safe dose is not exceeded (1). (b) $120 \\div 28$ (1); 5 packs (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.10.1",
+  "difficulty": "Standard",
+  "prompt": "The length of a river is 240 km, correct to 2 significant figures.\nWhat is the lower bound of the length?",
+  "options": [
+   "230 km",
+   "235 km",
+   "239 km",
+   "239.5 km"
+  ],
+  "answer": "B",
+  "explanation": "Two significant figures here means the nearest 10 km, so the length can be up to 5 km below 240 km. The value 239.5 km would be right if the length were correct to the nearest kilometre."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.10.1",
+  "difficulty": "Standard",
+  "prompt": "A swimmer's reaction time is 0.64 s, correct to the nearest 0.02 s.\nWhat is the upper bound of the time?",
+  "options": [
+   "0.644 s",
+   "0.645 s",
+   "0.65 s",
+   "0.66 s"
+  ],
+  "answer": "C",
+  "explanation": "The time can differ from 0.64 s by up to half of 0.02 s, which is 0.01 s, so the upper bound is 0.65 s. Adding the whole 0.02 s gives 0.66 s, and 0.645 s would be for a time correct to the nearest 0.01 s."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E1.10.1",
+  "difficulty": "Standard",
+  "prompt": "A bag of sand has a mass of $m$ kg. The mass is 12.5 kg, correct to the nearest 0.5 kg.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Complete the statement about $m$: $\\ldots \\leqslant m < \\ldots$",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Zara weighs the bag more accurately and gets 12.7 kg. Yusuf weighs it and gets 12.2 kg. State which of these results fits with the first measurement, and explain why the other does not.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Half of 0.5 kg is 0.25 kg, so $12.25 \\leqslant m < 12.75$.\n(b) Zara's result fits, because 12.7 is between 12.25 and 12.75. Yusuf's does not, because 12.2 is less than the lower bound of 12.25 and would round to 12.0 kg.",
+  "mark_scheme": "(a) 12.25 (1); 12.75 (1). (b) Zara's result fits (1); 12.2 is below the lower bound or would round to 12.0 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.10.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A motor boat travels 150 m, correct to the nearest 10 m, in 8.0 s, correct to the nearest 0.1 s.\nWhat is the upper bound of its average speed, correct to 3 significant figures?",
+  "options": [
+   "18.0 m/s",
+   "18.8 m/s",
+   "19.3 m/s",
+   "19.5 m/s"
+  ],
+  "answer": "D",
+  "explanation": "The greatest speed uses the greatest distance and the least time: $\\frac{155}{7.95} = 19.5$ m/s. Using the upper bound of the time as well gives $\\frac{155}{8.05} = 19.3$ m/s, which is not the greatest possible."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.10.2",
+  "difficulty": "Standard",
+  "prompt": "A jug contains 12.6 litres of water. 4.9 litres are poured out. Both amounts are correct to 1 decimal place.\nWhat is the lower bound of the amount left?",
+  "options": [
+   "7.6 litres",
+   "7.65 litres",
+   "7.7 litres",
+   "7.8 litres"
+  ],
+  "answer": "A",
+  "explanation": "The least amount left comes from the least starting amount and the greatest amount poured out: $12.55 - 4.95 = 7.6$ litres. Subtracting the two lower bounds, $12.55 - 4.85$, gives 7.7, which is not the least."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E1.10.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A tank holds 225 litres of juice, correct to the nearest 5 litres. The juice is poured into bottles that each hold 75 cl, correct to the nearest centilitre.\nWork out the greatest number of bottles that are certain to be filled.",
+  "marks": 4,
+  "model_answer": "The least amount of juice is 222.5 litres, which is 22 250 cl.\nThe greatest amount a bottle can hold is 75.5 cl.\n$22\\,250 \\div 75.5 = 294.7...$\n294 bottles are certain to be filled.",
+  "mark_scheme": "222.5 litres (1); 75.5 cl (1); divides their least amount by their greatest bottle size in the same units (1); 294 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.11.1",
+  "difficulty": "Standard",
+  "prompt": "What is the ratio $1\\frac{1}{2} : 2\\frac{1}{4} : \\frac{3}{4}$ in its simplest form?",
+  "options": [
+   "1 : 3 : 1",
+   "2 : 3 : 1",
+   "6 : 9 : 3",
+   "6 : 9 : 4"
+  ],
+  "answer": "B",
+  "explanation": "Multiply every part by 4 to clear the fractions: $6 : 9 : 3$. Then divide by the common factor 3 to get $2 : 3 : 1$. The ratio 6 : 9 : 3 is equal to the first ratio but is not in its simplest form."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.11.1",
+  "difficulty": "ExamLevel",
+  "prompt": "8 identical pumps can empty a flooded quarry in 18 hours. After all 8 have worked for 6 hours, 2 of them break down.\nHow many more hours do the other 6 pumps need to finish the job?",
+  "options": [
+   "9",
+   "12",
+   "16",
+   "24"
+  ],
+  "answer": "C",
+  "explanation": "The job needs $8 \\times 18 = 144$ pump-hours. In 6 hours $8 \\times 6 = 48$ are done, which leaves 96, and $96 \\div 6 = 16$ hours. The value 9 comes from making the time shorter when there are fewer pumps."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E1.11.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A brooch is made of gold, silver and copper. By mass, gold : silver = 5 : 2 and silver : copper = 3 : 1. The mass of the brooch is 69 g.\nWork out the mass of gold in the brooch.",
+  "marks": 4,
+  "model_answer": "Make the silver part the same in both ratios.\ngold : silver = 15 : 6 and silver : copper = 6 : 2\ngold : silver : copper = 15 : 6 : 2, which is $15 + 6 + 2 = 23$ parts.\nOne part is $69 \\div 23 = 3$ g.\nThe mass of gold is $15 \\times 3 = 45$ g.",
+  "mark_scheme": "makes the silver parts equal (1); 15 : 6 : 2 (1); $69 \\div 23$ or 3 g for one part (1); 45 g (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.12.1",
+  "difficulty": "Intro",
+  "prompt": "Tomoko is paid \\$207 for 18 hours of work.\nAt the same hourly rate, how much is she paid for 25 hours?",
+  "options": [
+   "\\$149.04",
+   "\\$214.00",
+   "\\$287.50",
+   "\\$494.50"
+  ],
+  "answer": "C",
+  "explanation": "The hourly rate is $207 \\div 18 = 11.5$, or \\$11.50, and $25 \\times 11.50 = 287.50$. Adding the 7 extra hours to 207 gives 214, which does not use the rate."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E1.12.1",
+  "difficulty": "Standard",
+  "prompt": "Water flows into an empty tank at a steady rate of 36 litres per minute. The tank holds 2.7 m³, and 1 m³ = 1000 litres.\nHow long does it take to fill the tank?",
+  "options": [
+   "7 minutes 30 seconds",
+   "1 hour 15 minutes",
+   "1 hour 25 minutes",
+   "12 hours 30 minutes"
+  ],
+  "answer": "B",
+  "explanation": "The tank holds 2700 litres, and $2700 \\div 36 = 75$ minutes, which is 1 hour 15 minutes. As a decimal this is 1.25 hours, which is not 1 hour 25 minutes."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E1.12.1",
+  "difficulty": "Standard",
+  "prompt": "A hybrid taxi travels 18 km on each litre of fuel. A diesel taxi uses 6.4 litres of fuel for every 100 km. Each taxi travels 450 km in a day.\nCalculate which taxi uses less fuel, and by how many litres.",
+  "marks": 3,
+  "model_answer": "Hybrid: $450 \\div 18 = 25$ litres\nDiesel: $\\frac{450}{100} \\times 6.4 = 28.8$ litres\nThe hybrid taxi uses less, by $28.8 - 25 = 3.8$ litres.",
+  "mark_scheme": "25 litres (1); 28.8 litres (1); hybrid by 3.8 litres (1)"
+ }
+]

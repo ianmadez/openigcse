@@ -1,0 +1,1415 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.1.1",
+  "difficulty": "Intro",
+  "prompt": "Four demands were made in European cities in 1848. Which one was nationalist rather than liberal?",
+  "options": [
+   "An end to Austrian rule in Milan",
+   "A written constitution in Berlin",
+   "An end to press censorship in Vienna",
+   "A wider right to vote in Paris"
+  ],
+  "answer": "A",
+  "explanation": "Nationalists wanted peoples who shared a language and culture to govern themselves, so removing a foreign ruler from Milan was a national aim. Free speech, constitutions and voting rights were liberal aims."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "In 1848 Hungarian leaders demanded self-government from Vienna, but they refused the same right to the Croats and Romanians living in Hungary. What does this suggest about nationalism in 1848?",
+  "options": [
+   "Nationalists put liberal freedoms before territory",
+   "Only the educated classes cared about national claims",
+   "National feeling was limited to western Europe",
+   "One people's national claim could clash with another's"
+  ],
+  "answer": "D",
+  "explanation": "The Hungarians wanted freedom for their own nation but not for other peoples within its borders. Rivalry of this kind divided the rebels, and Croat troops later fought for the Emperor against Hungary."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-A.1.1",
+  "difficulty": "Standard",
+  "prompt": "Explain why both liberalism and nationalism were a threat to the rulers of the Austrian Empire in 1848.",
+  "marks": 4,
+  "model_answer": "Liberals wanted constitutions, elected parliaments and freedom of the press. This threatened the Emperor because he and his ministers governed without having to answer to an elected body. Nationalism was dangerous in a different way. The Empire contained many peoples, including Hungarians, Czechs, Italians and Croats, so if each nation governed itself the Empire would break apart.",
+  "mark_scheme": "Liberals demanded constitutions, elected assemblies or civil freedoms (1); which would limit or end the absolute power of the Emperor (1); the Empire contained many national groups, with an example such as Hungarians, Czechs or Italians (1); so demands for self-government threatened to break up the Empire itself (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.1.2",
+  "difficulty": "Standard",
+  "prompt": "For months in 1847 and early 1848, opponents of King Louis Philippe held banquets at which they called for more Frenchmen to be given the vote. Which government action turned this campaign into a revolution in Paris?",
+  "options": [
+   "Closing the National Workshops in June",
+   "Holding an election for a President",
+   "Banning a banquet planned for 22 February",
+   "Sending troops to restore the Pope in Rome"
+  ],
+  "answer": "C",
+  "explanation": "The ban brought crowds on to the streets, and Louis Philippe abdicated on 24 February. The other actions were all taken by the Republic that replaced him."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "By the end of 1849 the Austrian Emperor had regained control of his lands. Which change made during the revolutions was nevertheless kept?",
+  "options": [
+   "Ministers were answerable to an elected parliament",
+   "Peasants were freed from feudal labour services",
+   "Lombardy was independent of the Empire",
+   "Hungary was ruled by its own separate government"
+  ],
+  "answer": "B",
+  "explanation": "The abolition of the peasants' feudal services in September 1848 was never reversed. Hungary and Lombardy were reconquered, and the constitution was withdrawn at the end of 1851."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-A.1.2",
+  "difficulty": "Standard",
+  "prompt": "In 1848 there were barricades in both Paris and Berlin. Louis Philippe of France lost his throne, but Frederick William IV of Prussia kept his. Explain why the results were different.",
+  "marks": 4,
+  "model_answer": "In Paris the National Guard, which was largely middle class, would no longer defend Louis Philippe. Without its support he abdicated on 24 February and a republic was declared. In Berlin Frederick William gave way at first, promising a constitution and appearing in the German colours, which calmed the crowds. His army stayed loyal, so in November he was able to use it to take back control of the city.",
+  "mark_scheme": "Louis Philippe lost the support of the National Guard or the middle classes (1); so he could not defend his position and abdicated or fled, and a republic was declared (1); Frederick William made concessions, such as promising a constitution, which calmed opposition (1); his army stayed loyal and was used to regain Berlin (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.1.3",
+  "difficulty": "Standard",
+  "prompt": "In the spring of 1849 Hungarian forces drove the Austrians out of much of Hungary, yet in August they surrendered. What did most to change the balance?",
+  "options": [
+   "The Tsar sent a large Russian army into Hungary",
+   "The Frankfurt Parliament withdrew its soldiers",
+   "The French Republic sent troops to defend Vienna",
+   "The Prussians attacked Hungary from the north"
+  ],
+  "answer": "A",
+  "explanation": "Nicholas I feared that revolution would spread to his Polish lands and answered the Emperor's request for help. The Frankfurt Parliament had no army of its own to withdraw."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.1.3",
+  "difficulty": "Standard",
+  "prompt": "In June 1848 Paris workers built barricades after the National Workshops were closed, and thousands were killed or arrested when the army attacked them. How did events like this weaken the revolutions of 1848?",
+  "options": [
+   "Workers in other cities began to support the monarchy",
+   "Army officers began to join the revolutionaries",
+   "Foreign rulers began to send aid to the workers",
+   "Middle-class liberals began to fear the workers"
+  ],
+  "answer": "D",
+  "explanation": "Property owners who had wanted political reform did not want social revolution. Once they feared disorder more than the old rulers, the opposition was split and easier to defeat."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-A.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "'The revolutions of 1848 failed mainly because rulers kept control of their armies.' How far do you agree with this statement? Explain your answer.",
+  "marks": 10,
+  "model_answer": "There is strong evidence for this view. The Austrian army stayed loyal, so Radetzky was able to defeat Piedmont at Custoza and Novara, and Windischgrätz bombarded Prague and retook Vienna in October 1848. In Prussia the king's troops re-entered Berlin in November without serious resistance. Revolutionaries had few trained soldiers of their own, so they could not hold what they had won in March.\n\nHowever, the revolutionaries were also divided. Middle-class liberals wanted constitutions, while workers wanted jobs and better wages, and after the June Days in Paris many liberals preferred order to further change. National groups quarrelled too: Croats fought for the Emperor against the Hungarians. Outside help mattered as well, because it took a Russian army to complete the defeat of Hungary in 1849.\n\nOverall I agree to a large extent. Divisions made the revolutions weak, but they had been just as divided in March when rulers were giving way. What had changed by the autumn was that rulers had recovered their nerve and used loyal armies.",
+  "mark_scheme": "Agree: the Austrian army stayed loyal (1); supported by an example such as Custoza, Novara, Prague or Vienna (1); Prussian troops retook Berlin in November 1848 (1); revolutionaries lacked trained forces, so they could not resist (1). Disagree: liberals and workers wanted different things (1); supported by an example such as the June Days (1); national groups opposed each other, for example Croats and Hungarians (1); Russian intervention defeated Hungary (1). Judgement: a clear decision on how far the statement is true (1); supported by a reason that weighs one factor against another (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.2.1",
+  "difficulty": "Intro",
+  "prompt": "After 1815 Austria influenced much of Italy through treaties and royal relatives, but some land was part of the Austrian Empire itself. Which of these was ruled directly from Vienna?",
+  "options": [
+   "Tuscany",
+   "Naples",
+   "Venetia",
+   "Modena"
+  ],
+  "answer": "C",
+  "explanation": "Lombardy and Venetia were provinces of the Empire. Tuscany and Modena had their own rulers from the Habsburg family, and Naples had a Bourbon king."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.2.1",
+  "difficulty": "Standard",
+  "prompt": "In 1821 an Austrian army marched to Naples and restored the absolute power of King Ferdinand, although Naples was not Austrian territory. Why did Metternich think this was necessary?",
+  "options": [
+   "The Pope had offered the throne of Naples to Austria",
+   "A constitution in Naples might encourage revolt in Austrian lands",
+   "The treaties of 1815 had made Naples an Austrian province",
+   "The king of Piedmont had just conquered Naples"
+  ],
+  "answer": "B",
+  "explanation": "Metternich believed that successful revolution anywhere could spread, and Austria had its own Italian subjects in Lombardy and Venetia. Naples was an independent kingdom, not a province."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-A.2.1",
+  "difficulty": "Standard",
+  "prompt": "Describe two ways in which Austria influenced Italian states that it did not rule directly in the years 1815 to 1848.",
+  "marks": 4,
+  "model_answer": "First, members of the Habsburg family sat on Italian thrones. The rulers of Tuscany and Modena were relatives of the Austrian Emperor, so their policies usually suited Vienna. Second, Austria used its army to protect absolute rulers. It sent troops to Naples in 1821, and in 1831 its soldiers put down risings in Modena and the Papal States.",
+  "mark_scheme": "Family ties to Italian rulers (1); with an example such as Tuscany, Modena or Parma (1); military intervention against revolts (1); with an example such as Naples or Piedmont in 1821, or Modena, Parma or the Papal States in 1831 (1). Also accept treaties, such as the 1815 alliance with Naples, or the garrison at Ferrara, in place of either way."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.2.2",
+  "difficulty": "Standard",
+  "prompt": "Four plans for Italy were discussed in the 1840s. Which one matched the beliefs of Giuseppe Mazzini?",
+  "options": [
+   "A single republic created by the Italian people",
+   "A league of Italian princes protected by France",
+   "A northern kingdom under the ruler of Piedmont",
+   "A federation of states with the Pope as president"
+  ],
+  "answer": "A",
+  "explanation": "Mazzini wanted Italians to free themselves and to live in one democratic republic. The federation led by the Pope was the plan of the priest Vincenzo Gioberti."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.2.2",
+  "difficulty": "Standard",
+  "prompt": "Risings inspired by Mazzini in 1833, 1834 and 1844 all failed quickly. Why do many historians still see Mazzini as important to Italian unification?",
+  "options": [
+   "The great powers were persuaded to act against Austria",
+   "The secret societies were turned into a regular national army",
+   "The peasants of the south became firm supporters of a republic",
+   "The idea of one Italian nation reached many young people"
+  ],
+  "answer": "D",
+  "explanation": "Mazzini's achievement was in ideas: through Young Italy and his writings, thousands of educated Italians, including Garibaldi, came to believe in a united nation. Most peasants were never reached."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-A.2.2",
+  "difficulty": "Standard",
+  "prompt": "Mazzini founded Young Italy in 1831. Explain why it had little practical success before 1848.",
+  "marks": 4,
+  "model_answer": "Young Italy drew most of its members from the educated middle classes. The great majority of Italians were peasants, who were often unable to read its writings and cared more about land and food than about a nation. Mazzini also had to organise it from exile in France, Switzerland and London, so plans were badly coordinated and were often discovered by the police. When risings did begin, they faced Austrian power and rulers who were ready to execute or imprison rebels.",
+  "mark_scheme": "Support was mainly from the educated middle classes (1); so there was no mass support from peasants, who were illiterate or had other concerns (1); Mazzini was in exile, so planning was poor or plots were discovered (1); small risings faced Austrian or royal armies and harsh punishment (1). Accept as an alternative point: his republican aims frightened moderates and rulers who might have helped."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.2.3",
+  "difficulty": "Intro",
+  "prompt": "King Charles Albert of Piedmont fought Austria in 1848 and again in 1849. At which two battles was he decisively beaten?",
+  "options": [
+   "Goito and Pastrengo",
+   "Calatafimi and Volturno",
+   "Custoza and Novara",
+   "Magenta and Solferino"
+  ],
+  "answer": "C",
+  "explanation": "Radetzky defeated him at Custoza in July 1848 and at Novara in March 1849, after which he abdicated. Goito and Pastrengo were Piedmontese successes early in the 1848 campaign, and Magenta and Solferino were fought in 1859."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.2.3",
+  "difficulty": "Standard",
+  "prompt": "In April 1848 Pope Pius IX announced that he would not join a war against Austria. Why was this a serious blow to many Italian nationalists?",
+  "options": [
+   "They had asked him to replace Charles Albert as king",
+   "They had hoped that he would lead a united Italy",
+   "They had expected him to give up his lands",
+   "They had relied on his army, the largest in Italy"
+  ],
+  "answer": "B",
+  "explanation": "His early reforms had made Pius a hero to those who wanted a federation under the Pope. His refusal to fight another Catholic power ended that hope and made it harder for Catholics to support the national cause."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "HI-0470-A.2.3",
+  "difficulty": "Standard",
+  "prompt": "In November 1848 the Pope's chief minister, Rossi, was murdered and Pius IX fled from Rome. A Roman Republic was declared in February 1849, but it had fallen by early July.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the parts played by Mazzini and Garibaldi in the Roman Republic.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why Louis-Napoleon, the President of France, sent an army to destroy the Republic.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) Mazzini was one of the three men, called the Triumvirate, who governed the Republic. Garibaldi led volunteers who defended the city against the French.\n(b) Louis-Napoleon wanted the support of French Catholics, who were angry that the Pope had been driven out. Restoring Pius would win their votes and the backing of the Church. He also did not want Austria to be the power that restored the Pope, because this would increase Austrian influence in Italy at the expense of France.",
+  "mark_scheme": "(a) Mazzini was a member of the Triumvirate or led the government (1); Garibaldi led the defence of the city (1). (b) He wanted the support of French Catholics (1); who wanted the Pope restored to Rome (1); he wanted to prevent Austria from restoring the Pope and gaining influence (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.2.4",
+  "difficulty": "Intro",
+  "prompt": "At Plombières in July 1858 Napoleon III agreed to help Piedmont to drive Austria out of northern Italy. Which lands did he expect France to receive in return?",
+  "options": [
+   "Parma and Modena",
+   "Corsica and Sardinia",
+   "Lombardy and Venetia",
+   "Savoy and Nice"
+  ],
+  "answer": "D",
+  "explanation": "Savoy and Nice lay on the French border and belonged to Piedmont. Lombardy and Venetia were the Austrian lands that Piedmont itself hoped to gain."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.2.4",
+  "difficulty": "Standard",
+  "prompt": "In July 1859 Piedmont was about to gain Lombardy, yet Cavour was so angry that he resigned. What had caused his anger?",
+  "options": [
+   "Napoleon III had made peace while Austria still held Venetia",
+   "Victor Emmanuel had refused to take Lombardy from the French",
+   "French troops had been badly beaten at Solferino",
+   "Garibaldi had sailed to Sicily without his permission"
+  ],
+  "answer": "A",
+  "explanation": "At Villafranca Napoleon III and Franz Joseph agreed terms without consulting Cavour. Plombières had promised that Austria would be driven out of Venetia as well. Solferino had been a costly French and Piedmontese victory."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-A.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Cavour needed Austria to look like the aggressor in 1859. Explain why this mattered to him and how it came about.",
+  "marks": 5,
+  "model_answer": "Napoleon III had promised to help Piedmont only if the war seemed to be caused by Austria, so Cavour could not simply attack. It also made it less likely that other powers, such as Britain or Prussia, would come to Austria's aid. Piedmont therefore prepared for war and recruited volunteers, including men who had left Lombardy, in order to provoke Austria. In April 1859 Austria sent an ultimatum demanding that Piedmont disarm. Cavour rejected it, Austrian troops crossed the border, and France entered the war.",
+  "mark_scheme": "French help depended on Austria being the aggressor (1); other powers were less likely to support Austria (1); Piedmont provoked Austria by mobilising or recruiting volunteers (1); Austria sent an ultimatum in April 1859 demanding disarmament (1); Piedmont rejected it and Austria invaded, bringing in France (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.2.5",
+  "difficulty": "Standard",
+  "prompt": "Garibaldi landed at Marsala in May 1860 with only about 1,000 volunteers, facing a royal army of more than 20,000 in Sicily. Which circumstance helped him most in the first weeks?",
+  "options": [
+   "The army of Piedmont had already captured Palermo",
+   "An anti-Bourbon revolt had already begun there",
+   "A French fleet was already blockading the island",
+   "The Bourbon king had already escaped to Rome"
+  ],
+  "answer": "B",
+  "explanation": "Unrest had broken out in Palermo in April, and many Sicilians joined Garibaldi because they hated rule from Naples. Piedmont gave no open military help at this stage."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.2.5",
+  "difficulty": "ExamLevel",
+  "prompt": "In September 1860 Cavour sent the army of Piedmont south through the Papal States. What was his main reason?",
+  "options": [
+   "To help Garibaldi to capture Rome",
+   "To return Naples to its Bourbon king",
+   "To stop Garibaldi from marching on Rome",
+   "To drive Austrian troops from Naples"
+  ],
+  "answer": "C",
+  "explanation": "French troops protected the Pope in Rome, so an attack by Garibaldi could have brought war with France. Cavour also wanted Victor Emmanuel, not a radical volunteer leader, to control the unification of the south."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-A.2.5",
+  "difficulty": "ExamLevel",
+  "prompt": "'Garibaldi conquered Sicily and Naples because his enemies were weak, not because he was a great leader.' How far do you agree? Explain your answer.",
+  "marks": 8,
+  "model_answer": "The Bourbon kingdom was certainly weak. Francis II was young and inexperienced, and Sicilians had already risen against him. Many of his commanders were hesitant: Palermo was given up although the garrison was far larger than Garibaldi's force. Garibaldi also benefited because the British navy did not stop him from crossing to the mainland.\n\nOn the other hand, others had failed against the same kingdom. Garibaldi's boldness and skill in irregular warfare won the battle of Calatafimi against trained troops, and this victory brought thousands of recruits. His fame and personal courage kept his volunteers loyal, and his promises of land and lower taxes helped to win over peasants at the start.\n\nI only partly agree. Bourbon weakness made success possible, but it took a daring leader to turn a local revolt into the conquest of a kingdom in about four months.",
+  "mark_scheme": "Agree: Bourbon rule was unpopular or a revolt had already begun (1); Francis II or his generals were indecisive, for example at Palermo (1); Britain did not prevent the crossing to the mainland (1). Disagree: his tactics or boldness won victories such as Calatafimi (1); his reputation attracted and inspired volunteers (1); his promises to peasants won early support (1). Judgement: a clear decision on how far (1); supported by a reason that weighs both sides (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.2.6",
+  "difficulty": "Intro",
+  "prompt": "Which two areas were still outside the Kingdom of Italy when it was proclaimed in March 1861?",
+  "options": [
+   "Lombardy and Umbria",
+   "Tuscany and Modena",
+   "Naples and Sicily",
+   "Rome and Venetia"
+  ],
+  "answer": "D",
+  "explanation": "Austria held Venetia until 1866, and French troops protected the Pope in Rome until 1870. The other areas had joined Piedmont in 1859 and 1860."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.2.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Italy gained Venetia in 1866 and Rome in 1870. What did these two gains have in common?",
+  "options": [
+   "Both followed Italian victories over Austria",
+   "Both were won by Garibaldi and his volunteers",
+   "Both depended on Prussia's wars with other powers",
+   "Both were made with the agreement of the Pope"
+  ],
+  "answer": "C",
+  "explanation": "Austria gave up Venetia after its defeat by Prussia, although Italy itself had lost at Custoza. France withdrew its garrison from Rome because of the Franco-Prussian War, which allowed Italian troops to enter."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-A.2.6",
+  "difficulty": "Standard",
+  "prompt": "The Kingdom of Italy was created in 1861, but Rome did not become part of it until September 1870. Explain why it took so long.",
+  "marks": 4,
+  "model_answer": "French troops had protected the Pope in Rome for most of the time since 1849. Napoleon III kept them there, and sent them back in 1867 after a short withdrawal, because he needed the support of French Catholics. The Italian government did not dare to fight France, so in 1862 its own army stopped Garibaldi at Aspromonte when he tried to march on Rome, and in 1867 French soldiers defeated him at Mentana. Only when France needed its troops for the war against Prussia in 1870 was the city left with little protection, and Italian forces then took it.",
+  "mark_scheme": "French troops protected the Pope in Rome (1); because Napoleon III wanted Catholic support in France (1); attempts to take the city failed or were stopped, for example Aspromonte in 1862 or Mentana in 1867 (1); the garrison was withdrawn only because of the Franco-Prussian War in 1870 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "In 1840 there was talk in France of taking back the left bank of the Rhine. Patriotic German songs about guarding the river became hugely popular in many different states. What does this suggest about German nationalism?",
+  "options": [
+   "It could be strengthened by a threat from outside",
+   "It was mainly a demand for freer trade",
+   "It was created by the governments of the states",
+   "It was directed chiefly against Austria"
+  ],
+  "answer": "A",
+  "explanation": "People from separate states reacted together to a danger they believed they shared. The feeling grew from the public, and its target in 1840 was France rather than Austria."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.3.1",
+  "difficulty": "Standard",
+  "prompt": "The Carlsbad Decrees of 1819 were agreed by the German states under pressure from Metternich. What did they control, and why?",
+  "options": [
+   "Customs posts and roads, because they linked the nationalist states",
+   "Universities and newspapers, because they spread nationalist ideas",
+   "Factories and banks, because they paid for nationalist risings",
+   "Churches and monasteries, because they sheltered nationalist rebels"
+  ],
+  "answer": "B",
+  "explanation": "Student societies and the press were the main carriers of liberal and national ideas after the wars against Napoleon. Metternich used the murder of the writer Kotzebue by a student as the reason to act."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-A.3.1",
+  "difficulty": "Standard",
+  "prompt": "German nationalists disagreed over whether to create a 'Grossdeutschland' or a 'Kleindeutschland'. Explain the difference and why the choice mattered to Austria.",
+  "marks": 4,
+  "model_answer": "Supporters of a Grossdeutschland, or greater Germany, wanted to include the German-speaking lands of Austria. Supporters of a Kleindeutschland, or smaller Germany, wanted to leave Austria out, which would make Prussia the leading state. Neither suited Austria. In the first case the Empire might have to be divided, because most of its people were not German. In the second it would lose its leading position in Germany to Prussia.",
+  "mark_scheme": "Grossdeutschland would include German-speaking Austria (1); Kleindeutschland would exclude Austria and be led by Prussia (1); the greater solution threatened to split the Austrian Empire, with its many non-German peoples (1); the smaller solution would end Austria's leading role in Germany (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.3.2",
+  "difficulty": "Intro",
+  "prompt": "A merchant sends cloth from Prussia to Bavaria. How did the start of the Zollverein in 1834 change the merchant's journey?",
+  "options": [
+   "Goods had to be carried on railways owned by Prussia",
+   "Duty was now paid to Austria as well as to Prussia",
+   "Goods from outside the union could no longer be sold",
+   "Duty was no longer paid at each state border on the way"
+  ],
+  "answer": "D",
+  "explanation": "The Zollverein was a customs union: trade between members was free of duty, and a common duty was charged on goods from outside. Austria was not a member."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.3.2",
+  "difficulty": "Standard",
+  "prompt": "Austria was left out of the Zollverein, and Prussia later blocked its attempts to join. What was the political importance of this for Germany?",
+  "options": [
+   "Smaller states had to place their armies under Prussia",
+   "Smaller states became used to working with Prussia as leader",
+   "Smaller states became provinces of the Prussian kingdom",
+   "Smaller states had to leave the German Confederation"
+  ],
+  "answer": "B",
+  "explanation": "Economic leadership gave Prussia influence that Austria could not match. The members kept their own governments and armies, and the Confederation continued to exist until 1866."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-A.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "In the war of 1866 several members of the Zollverein, including Saxony, Hanover and Bavaria, fought on Austria's side against Prussia. Use this fact and your own knowledge to assess how important the Zollverein was in the unification of Germany.",
+  "marks": 6,
+  "model_answer": "The events of 1866 show that the Zollverein did not create political unity. States that had traded freely with Prussia, some of them for thirty years, were still ready to fight against it, because they valued their independence. Unity came through Bismarck's diplomacy and the Prussian army.\n\nHowever, the Zollverein still mattered. It encouraged trade, railways and industry, and Prussia gained most from this, so it could afford a modern army. It also showed that a Germany without Austria could work in practice. I therefore think it was an important foundation for unification, but not the direct cause of it.",
+  "mark_scheme": "Members fought against Prussia, so economic ties did not guarantee political loyalty (1); unification was completed by war or by Bismarck's diplomacy (1); the Zollverein encouraged trade, railways or industry (1); which strengthened Prussia's economy and so its army (1); it excluded Austria and accustomed states to Prussian leadership (1); a supported judgement, such as a foundation rather than a direct cause (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.3.3",
+  "difficulty": "Standard",
+  "prompt": "On 18 and 19 March 1848 more than 200 people died in fighting between soldiers and crowds in Berlin. What did King Frederick William IV do in the days that followed?",
+  "options": [
+   "He ordered his generals to bombard the city",
+   "He fled to Britain and gave up his throne",
+   "He rode through the city wearing the German colours",
+   "He accepted the crown of a united Germany"
+  ],
+  "answer": "C",
+  "explanation": "The king withdrew his troops and tried to calm the people by appearing to support German unity. He was offered the German crown a year later, and refused it."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "From 1849 voters for the lower house in Prussia were placed in three classes according to the tax they paid. Each class chose the same number of electors. What was the effect?",
+  "options": [
+   "A few rich men counted for as much as the mass of the poor",
+   "Each province had the same number of seats",
+   "Working men gained control of the lower house",
+   "Only noble landowners were able to take part in elections"
+  ],
+  "answer": "A",
+  "explanation": "The richest taxpayers, a small part of the population, chose a third of the electors, while the largest and poorest class also chose only a third. Almost all adult men could vote, but their votes were far from equal."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-A.3.3",
+  "difficulty": "Standard",
+  "prompt": "In March 1848 the king of Prussia had to promise reform. By December 1848 he was firmly back in control. Explain how he achieved this.",
+  "marks": 4,
+  "model_answer": "The army had been withdrawn from Berlin but it stayed loyal to the king. In November he appointed a conservative government under Count Brandenburg, and General Wrangel's troops returned to the city. The Prussian Assembly was moved out of Berlin and in December it was dissolved. The king then issued a constitution of his own, which gave moderate liberals some of what they wanted while leaving real power with him. Many middle-class people accepted this because they were afraid of further disorder.",
+  "mark_scheme": "The army remained loyal and returned to Berlin in November (1); a conservative ministry under Brandenburg was appointed (1); the Assembly was moved and then dissolved (1); the king granted his own constitution, which satisfied moderates while protecting his power (1). Accept middle-class fear of disorder as an alternative point."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.3.4",
+  "difficulty": "Standard",
+  "prompt": "In August 1848 Prussia signed a truce with Denmark over Schleswig-Holstein without the agreement of the Frankfurt Parliament. Which weakness of the Parliament did this expose?",
+  "options": [
+   "It had no army of its own to enforce its wishes",
+   "It had no members from the southern states",
+   "It had no interest in the rights of Germans abroad",
+   "It had no plan to write a constitution"
+  ],
+  "answer": "A",
+  "explanation": "The Parliament had relied on Prussian troops to fight Denmark, so it had to accept the truce when Prussia stopped. It did complete a constitution, in March 1849."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.3.4",
+  "difficulty": "Standard",
+  "prompt": "In April 1849 Frederick William IV refused the crown of a united Germany offered to him by the Frankfurt Parliament. What was his main objection?",
+  "options": [
+   "It would force him to give up the throne of Prussia",
+   "It had been offered first to the Emperor of Austria",
+   "It came from an elected assembly and not from the princes",
+   "It would make him ruler of the Hungarians as well"
+  ],
+  "answer": "C",
+  "explanation": "He believed that kings ruled by the will of God, so a crown from the people's representatives was unacceptable. He also knew that Austria would oppose it."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-A.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "'The Frankfurt Parliament failed because its members spent too long talking.' How far do you agree? Explain your answer.",
+  "marks": 7,
+  "model_answer": "There is some truth in this. The members, many of them lawyers, officials and professors, met in May 1848 but did not agree a constitution until March 1849. They spent months debating basic rights and whether Austria should be included, and by the time they had decided the rulers had recovered their confidence.\n\nHowever, there were deeper problems. The Parliament had no army and no power to raise taxes, so it depended on the states, as the truce with Denmark showed. It also needed Prussia, and once Frederick William refused the crown in April 1849 its constitution was useless. Overall I agree only partly, because even a quick decision would have needed the support of a ruler with an army.",
+  "mark_scheme": "Agree: the constitution was not ready until March 1849 (1); because of long debates, for example over basic rights or Austria (1); the delay allowed rulers to recover power (1). Disagree: the Parliament had no army or income of its own (1); so it depended on Prussia or other states (1); Frederick William refused the crown (1). Judgement: a supported decision on how far (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.3.5",
+  "difficulty": "Intro",
+  "prompt": "At Olmütz in November 1850 Prussia gave way to Austria. What did Prussia agree to abandon?",
+  "options": [
+   "Its alliance with the French Republic",
+   "Its membership of the customs union that it had founded",
+   "Its hold on the province of Silesia",
+   "Its plan for a union of German states under its leadership"
+  ],
+  "answer": "D",
+  "explanation": "Prussia dropped the Erfurt Union, and the old German Confederation, led by Austria, was restored. The Zollverein continued, still without Austria."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.3.5",
+  "difficulty": "Standard",
+  "prompt": "Austria was too weak to prevent the election of a German parliament in 1848, but by 1850 it was able to force Prussia to back down. What had changed in between?",
+  "options": [
+   "It had given independence to the Hungarians",
+   "It had defeated the revolts in Hungary and Italy",
+   "It had formed an alliance with Denmark",
+   "It had gained control of the Zollverein"
+  ],
+  "answer": "B",
+  "explanation": "With Piedmont beaten and Hungary reconquered in 1849, Austria could turn its army and attention back to Germany. Its new chief minister, Schwarzenberg, was determined to restore Austrian leadership."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-A.3.5",
+  "difficulty": "Standard",
+  "prompt": "In November 1850 war between Austria and Prussia seemed likely after a dispute over Hesse-Cassel. Explain why Prussia backed down.",
+  "marks": 4,
+  "model_answer": "Austria had the support of the Tsar of Russia, so Prussia risked fighting two great powers. Prussia's own mobilisation was slow and its army was not ready for a major war. Larger states such as Hanover and Saxony had already deserted the Erfurt Union, which left Prussia with little support in Germany. Finally, Frederick William IV and many Prussian conservatives respected Austria and did not want to fight it.",
+  "mark_scheme": "Russia supported Austria (1); the Prussian army was not ready or mobilised badly (1); important German states had left the Erfurt Union or sided with Austria (1); the king or Prussian conservatives were unwilling to fight Austria (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.3.6",
+  "difficulty": "Intro",
+  "prompt": "Why did King William I appoint Bismarck as Minister-President of Prussia in September 1862?",
+  "options": [
+   "The king wanted to give more power to parliament",
+   "Austria had just declared war on Prussia",
+   "Parliament was refusing to pay for army reform",
+   "The liberals had asked for him to lead a government"
+  ],
+  "answer": "C",
+  "explanation": "William I and his minister Roon wanted a larger army, but the liberal majority in parliament would not pass the budget. The king even considered abdicating before he turned to Bismarck."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.3.6",
+  "difficulty": "Standard",
+  "prompt": "Between 1862 and 1866 the Prussian parliament refused to approve the budget. How did Bismarck deal with this?",
+  "options": [
+   "He collected the taxes and spent the money without approval",
+   "He closed parliament for good and ruled by royal decree",
+   "He borrowed the money from Austria until the liberals gave way",
+   "He reduced the army to the size that the liberals wanted"
+  ],
+  "answer": "A",
+  "explanation": "Bismarck claimed that there was a gap in the constitution, so the government had to carry on if king and parliament disagreed. The army reforms continued, and parliament went on meeting but was ignored."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-A.3.6",
+  "difficulty": "ExamLevel",
+  "prompt": "In 1862 most Prussian liberals were bitter opponents of Bismarck. In 1866 a majority of the parliament voted to forgive him for four years of illegal government. Explain why attitudes had changed.",
+  "marks": 4,
+  "model_answer": "The army that Bismarck had paid for without permission had defeated Denmark in 1864 and Austria in 1866, so his policy seemed to have been proved right. Many liberals were also nationalists, and he was now achieving the German unity that they had failed to achieve in 1848. The victory had made him popular, and conservatives gained many seats in the election of July 1866. Finally, by asking for the Indemnity Bill, Bismarck seemed to admit that parliament had the right to approve budgets, which allowed liberals to support him without losing face.",
+  "mark_scheme": "Military success against Denmark and Austria justified the army reforms (1); many liberals were nationalists who welcomed progress towards unity (1); victory made Bismarck popular or conservatives gained seats in 1866 (1); the Indemnity Bill appeared to recognise parliament's rights (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.3.7",
+  "difficulty": "Standard",
+  "prompt": "After defeating Austria in 1866, Bismarck persuaded King William not to march into Vienna or to take Austrian land for Prussia. What was his chief reason?",
+  "options": [
+   "He hoped that Austria would join a new German state",
+   "He knew that the Prussian army had been badly beaten",
+   "He had promised Napoleon III a share of Austrian land",
+   "He wanted Austria to stay neutral in any future war"
+  ],
+  "answer": "D",
+  "explanation": "A humiliated Austria might have joined France in a war of revenge. A mild peace paid off in 1870, when Austria stayed out of the Franco-Prussian War."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.3.7",
+  "difficulty": "Standard",
+  "prompt": "In July 1870 King William I sent Bismarck a report of his talk at Ems with the French ambassador about the Spanish throne. How did Bismarck use it?",
+  "options": [
+   "He hid it so that the king would not discover the French demands",
+   "He shortened it so that each side seemed to have insulted the other",
+   "He showed it to the Spanish to make them withdraw their offer",
+   "He sent it to Austria to win support for an attack on France"
+  ],
+  "answer": "B",
+  "explanation": "The published version made the king appear to have dismissed the ambassador rudely. Public anger rose in both countries, and France declared war on 19 July, so it looked like the aggressor."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "HI-0470-A.3.7",
+  "difficulty": "ExamLevel",
+  "prompt": "Between 1864 and 1866 Prussia went from being the ally of Austria to being its enemy.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how Schleswig-Holstein became a cause of quarrels between Austria and Prussia.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why the defeat of Austria in 1866 was an important step towards the creation of the German Empire.",
+    "marks": 6
+   }
+  ],
+  "model_answer": "(a) In 1864 Austria and Prussia fought together against Denmark and took the two duchies. By the Convention of Gastein in 1865 Prussia was to run Schleswig and Austria was to run Holstein. Holstein was far from Austria and surrounded by Prussian influence, so it was hard to govern. Bismarck complained about Austrian policy there, and in June 1866 Prussian troops occupied Holstein.\n(b) The war removed Austria from German affairs. The German Confederation, which Austria had led, was dissolved, so Prussia no longer had a rival for leadership. Prussia annexed Hanover, Hesse-Cassel and other lands, which made it larger and joined its eastern and western territories. In 1867 the remaining states north of the Main joined the North German Confederation under the king of Prussia, and its constitution later became the model for that of the Empire. The southern states stayed independent, but they were frightened of France and signed military alliances with Prussia. As a result they fought beside Prussia in 1870 and agreed to join the Empire in January 1871.",
+  "mark_scheme": "(a) Austria and Prussia defeated Denmark together in 1864 (1); the Convention of Gastein in 1865 gave Schleswig to Prussian and Holstein to Austrian administration (1); Bismarck complained about Austrian rule in Holstein or the arrangement was hard for Austria to manage (1); Prussian troops occupied Holstein in June 1866 (1). (b) Austria was excluded or the German Confederation ended (1); so Prussia had no rival for leadership (1); Prussia annexed land such as Hanover and grew stronger (1); the North German Confederation was formed under Prussian control (1); southern states made military alliances with Prussia (1); which brought them into the war of 1870 and then the Empire (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.4.1",
+  "difficulty": "Standard",
+  "prompt": "Lincoln won the 1860 election with about 40 per cent of the popular vote, and in most of the Deep South he was not even on the ballot. Why did this result push Southern states towards secession?",
+  "options": [
+   "The North had now voted to free every slave in the South",
+   "The North had now refused to let the South send members to Congress",
+   "The North could now change the Constitution without the states",
+   "The North could now choose a President without Southern votes"
+  ],
+  "answer": "D",
+  "explanation": "The North's larger population gave it enough electoral votes on its own, so the South expected to be permanently outvoted. In 1860 Lincoln opposed the spread of slavery to new territories but did not promise to abolish it where it existed."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.4.1",
+  "difficulty": "Standard",
+  "prompt": "Which development in 1877 did most to leave Black voters in the South without protection?",
+  "options": [
+   "The President gave former Confederate officers control of the army",
+   "The Supreme Court ruled that slavery was legal in the cotton states",
+   "Federal troops stopped guarding the last Republican state governments",
+   "Congress cancelled the amendment that gave Black men the vote"
+  ],
+  "answer": "C",
+  "explanation": "After the disputed election of 1876, the remaining troops were withdrawn from their political role and white Democrats took control across the South. The Fifteenth Amendment stayed in force on paper but was evaded for decades."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-A.4.1",
+  "difficulty": "ExamLevel",
+  "prompt": "'The North won the American Civil War because it had more factories and more men.' How far do you agree with this statement? Explain your answer.",
+  "marks": 10,
+  "model_answer": "The North's resources were a great advantage. It had about 22 million people, while the Confederacy had about 9 million, of whom over 3 million were enslaved. It could therefore replace its losses more easily. It also had the great majority of the country's factories and most of its railway track, so its armies were better supplied with weapons, uniforms and food as the war went on.\n\nHowever, resources did not win battles by themselves, and in 1861 and 1862 the South won several. Lincoln's leadership mattered: he held the Union together, and the Emancipation Proclamation of 1863 weakened the South and allowed nearly 200,000 Black men to serve in Union forces. He also found in Grant and Sherman generals who used the North's strength relentlessly. The naval blockade cut the South's cotton exports and imports of arms. The South had problems of its own too, such as severe inflation, quarrels between states and the government of Jefferson Davis, and its failure to win recognition from Britain or France.\n\nI agree to a large extent. Numbers and industry made a Northern victory likely in a long war, but it took political will and good generalship to keep fighting until they had their effect.",
+  "mark_scheme": "Agree: larger population (1); so losses could be replaced more easily (1); most of the factories or railways (1); so armies were better supplied (1). Disagree: Lincoln's leadership or the effect of emancipation (1); generals such as Grant and Sherman (1); the naval blockade damaged Southern trade (1); weaknesses of the South, such as inflation, divisions or lack of foreign recognition (1). Judgement: a clear decision on how far (1); supported by a reason that links or weighs the factors (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.5.1",
+  "difficulty": "Standard",
+  "prompt": "Britain bought a large share in the Suez Canal Company in 1875 and occupied Egypt in 1882. Which motive for imperialism does this best illustrate?",
+  "options": [
+   "Cultural: teaching English to the ruling class",
+   "Strategic: protecting the sea route to India",
+   "Demographic: finding farms for British emigrants",
+   "Religious: spreading Christianity along the Nile"
+  ],
+  "answer": "B",
+  "explanation": "The canal greatly shortened the voyage to India, so control of it was vital to Britain's trade and defence. Egypt was never planned as a colony for large-scale British settlement."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.5.1",
+  "difficulty": "Standard",
+  "prompt": "A historian is looking for evidence that economic motives drove imperialism in the 1880s. Which of these would be the most useful?",
+  "options": [
+   "A cotton firm's request to its government for new markets",
+   "A mission's request to its government for protection of schools",
+   "An editor's request to his government to match a rival's colonies",
+   "An admiral's request to his government for a coaling station"
+  ],
+  "answer": "A",
+  "explanation": "Wanting markets for manufactured goods is an economic motive. The other requests point to military, religious and prestige motives."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-A.5.1",
+  "difficulty": "Standard",
+  "prompt": "Explain how religious and cultural beliefs were used to justify imperial expansion in the late nineteenth century.",
+  "marks": 4,
+  "model_answer": "Many Europeans believed that it was their duty to spread Christianity. Missionaries travelled to Africa and Asia to win converts, and when they were in danger they often asked their governments to step in. Many also believed that European civilisation, or the white race, was superior. This allowed them to present conquest as a way of helping others by bringing schools, medicine and an end to the slave trade, even when the real result was the loss of land and freedom.",
+  "mark_scheme": "Belief in a duty to spread Christianity (1); so missionaries went abroad and encouraged governments to intervene (1); belief that European culture or race was superior (1); so conquest was presented as a 'civilising mission' that brought benefits such as education or medicine (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.5.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Lugard's system of indirect rule worked more smoothly in northern Nigeria than in the south-east. What is the best explanation?",
+  "options": [
+   "Many south-eastern communities had no powerful chiefs to rule through",
+   "Many south-eastern communities had already been promised independence",
+   "Many south-eastern communities had emirs who refused to raise taxes",
+   "Many south-eastern communities were still governed by France"
+  ],
+  "answer": "A",
+  "explanation": "Indirect rule needed strong local rulers such as the northern emirs. Among the Igbo, decisions were often made by village assemblies, so the British appointed 'warrant chiefs' who had little traditional authority and were often resented."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.5.2",
+  "difficulty": "Standard",
+  "prompt": "In 1908 the Belgian state took the Congo away from its own king, Leopold II. What had brought this about?",
+  "options": [
+   "A ruling by the Berlin Conference against private colonies",
+   "International protest at the brutal treatment of rubber workers",
+   "The collapse of world demand for rubber and ivory",
+   "Military defeat by the French in the lower Congo"
+  ],
+  "answer": "B",
+  "explanation": "Reports by campaigners such as E. D. Morel and the British consul Roger Casement exposed forced labour, hostage-taking and mutilation. World demand for rubber was high, which is why the pressure on workers was so severe."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-A.5.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Compare French rule in Senegal with British rule in northern Nigeria, and explain how each affected the Africans who lived there.",
+  "marks": 6,
+  "model_answer": "The French ruled Senegal directly through their own officials and aimed at assimilation, the idea that Africans could become French in language and culture. Governors such as Faidherbe opened schools for the sons of chiefs and recruited African soldiers. A small number of people in the coastal towns gained the vote, but most Africans remained subjects with few rights and were expected to see French culture as better than their own.\n\nIn northern Nigeria Lugard used indirect rule. The emirs kept their courts and collected taxes, but they had to obey British Residents. Traditional customs and Islam were disturbed less, but the power of the emirs over ordinary people was often strengthened, and little was spent on Western education, so the north fell behind the south. Both systems therefore left real power in European hands, although they treated African culture very differently.",
+  "mark_scheme": "France used direct rule or its own officials with the aim of assimilation (1); supported by detail such as Faidherbe's schools, African troops or the coastal towns (1); effect: only a few gained French rights while most remained subjects, or local culture was undervalued (1); Britain ruled through emirs supervised by Residents (1); effect: customs and religion were largely left alone, or emirs' power over their people was strengthened (1); a direct comparison, such as that both kept real power in European hands or that attitudes to African culture differed (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.5.3",
+  "difficulty": "Standard",
+  "prompt": "Historians separate the long-term causes of the Indian rising of 1857 from the events that triggered it. Which of these was a long-term cause?",
+  "options": [
+   "The march of rebel soldiers to Delhi",
+   "The jailing of soldiers at Meerut in May",
+   "The taking over of Indian states such as Awadh",
+   "The rumours about greased cartridges"
+  ],
+  "answer": "C",
+  "explanation": "The annexation of states in the years before 1857 angered rulers, landowners and the many soldiers who came from Awadh. The cartridge rumours and the events at Meerut belonged to the final months."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.5.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Before 1857 the British had seized several Indian states when their rulers died without a natural son. Which policy of 1858 shows that they had learned from the anger this caused?",
+  "options": [
+   "The East India Company lost its right to govern",
+   "More British soldiers were stationed in India",
+   "A Viceroy was appointed to represent the Queen",
+   "Indian princes were promised that they could adopt heirs"
+  ],
+  "answer": "D",
+  "explanation": "This ended the 'doctrine of lapse' and turned the princes into allies of British rule. The other changes were real, but they dealt with who governed and with security, not with the seizure of states."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-A.5.3",
+  "difficulty": "Standard",
+  "prompt": "Explain how and why the British changed the army in India after the events of 1857.",
+  "marks": 4,
+  "model_answer": "The British increased the proportion of European soldiers, to roughly one for every two Indians, so that any future mutiny could be defeated. They kept most of the artillery in British hands for the same reason. They also recruited more from groups that had stayed loyal, such as Sikhs and Gurkhas, and fewer from the areas where the mutiny had begun. Regiments were organised so that soldiers of different regions and religions balanced each other, which made it harder for them to unite against the British.",
+  "mark_scheme": "The proportion of British to Indian soldiers was raised, or artillery was kept in British hands (1); so that a rising could be put down or would lack heavy weapons (1); recruitment moved to groups seen as loyal, such as Sikhs, Punjabis or Gurkhas, or regiments were mixed (1); because the soldiers of the old Bengal army had rebelled, or to prevent soldiers from uniting (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.5.4",
+  "difficulty": "Intro",
+  "prompt": "In the Treaty of Paris of December 1898 the USA agreed to pay Spain \\$20 million. Which territory was this payment for?",
+  "options": [
+   "Puerto Rico",
+   "Cuba",
+   "Guam",
+   "The Philippines"
+  ],
+  "answer": "D",
+  "explanation": "Spain also gave up Guam and Puerto Rico, but the payment was made for the Philippines. Cuba was not annexed, although American troops occupied it until 1902."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.5.4",
+  "difficulty": "Standard",
+  "prompt": "Cuba became independent in 1902, but its constitution had to include the terms of the American Platt Amendment. How did this limit Cuban independence?",
+  "options": [
+   "The USA could choose the Cuban president",
+   "Spain could take back control of trade",
+   "The USA could send in troops to restore order",
+   "Cuba had to become a state of the USA"
+  ],
+  "answer": "C",
+  "explanation": "The amendment gave the USA a right to intervene and led to a naval base at Guantánamo Bay. American forces returned in 1906 when a disputed election led to revolt."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-A.5.4",
+  "difficulty": "ExamLevel",
+  "prompt": "In February 1899 the US Senate approved the annexation of the Philippines by only one vote more than the two-thirds it needed. Explain the arguments on both sides of the debate.",
+  "marks": 6,
+  "model_answer": "Those in favour argued that the islands would be a base for trade with China and would give American firms new markets. They also said that a naval station in the Pacific would make the USA a world power, and that if it left, Germany or Japan might take the islands. Some claimed that Americans had a duty to 'civilise' the Filipinos.\n\nOpponents, including the Anti-Imperialist League, argued that ruling others without their consent went against the Declaration of Independence. They pointed out that Filipinos had fought Spain for their own independence, not for a new master. Others feared the cost of defending distant islands, or competition from cheap labour, and some opposed annexation for racist reasons.",
+  "mark_scheme": "For: trade or access to Asian markets (1); naval or strategic strength, or keeping out rivals (1); a claimed duty to 'civilise' or Christianise (1). Against: imperialism broke American principles of self-government (1); Filipinos wanted and had fought for independence (1); cost, risk of war, or fear of cheap labour and racist objections (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.6.1",
+  "difficulty": "ExamLevel",
+  "prompt": "The Anglo-Japanese Alliance of 1902 concerned the Far East. How did it help Britain in its naval rivalry with Germany?",
+  "options": [
+   "British warships could be brought home from Asian waters",
+   "Russia had to send its Baltic Fleet to support Britain",
+   "Japanese warships could be sent to patrol the North Sea",
+   "Germany had to stop building ships for its High Seas Fleet"
+  ],
+  "answer": "A",
+  "explanation": "With Japan as a partner against Russia in the Far East, Britain could safely move more of its fleet closer to home. The alliance placed no limit on German shipbuilding."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-A.6.1",
+  "difficulty": "Standard",
+  "prompt": "On 28 July 1914 Austria-Hungary declared war on Serbia. Which decision, taken two days later, did most to turn this local war into a European one?",
+  "options": [
+   "Italy ordered an attack on Serbia in support of Austria",
+   "Russia ordered full mobilisation in support of Serbia",
+   "Britain ordered its army to cross to Belgrade",
+   "France ordered an invasion of Belgium"
+  ],
+  "answer": "B",
+  "explanation": "German plans depended on defeating France before Russia was ready, so Russian mobilisation led Germany to declare war on Russia and then on France. Italy stayed neutral in 1914."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "HI-0470-A.6.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Between 1905 and 1914 a series of crises brought the great powers closer to war.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the Moroccan Crisis of 1905-06.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why the Bosnian Crisis of 1908-09 made a future war more likely.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) France hoped to take control of Morocco. In March 1905 Kaiser Wilhelm II visited Tangier and said that he supported Moroccan independence, partly to test the new Entente between Britain and France. A conference was held at Algeciras in 1906. Germany found itself almost alone there, with Britain supporting France, and French influence in Morocco was confirmed.\n(b) In 1908 Austria-Hungary annexed Bosnia, where many Serbs lived. Serbia was furious because it hoped to unite all the Serbs, and nationalist groups there became more hostile to Austria. Russia supported Serbia but had to give way when Germany backed Austria, because its army had not recovered from the war with Japan. Russia felt humiliated and built up its army, determined not to back down again. Austria, on the other hand, became more confident that Germany would support it in the Balkans.",
+  "mark_scheme": "(a) France wanted to control Morocco (1); the Kaiser visited Tangier in 1905 and supported Moroccan independence (1); the Algeciras Conference met in 1906 (1); Britain supported France and Germany was isolated (1). (b) Annexation angered Serbia, which wanted to unite the Serbs (1); Russia was forced to back down and felt humiliated (1); so it rearmed or was less likely to give way in 1914 (1); Austria was encouraged to expect German support (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.1.1",
+  "difficulty": "Standard",
+  "prompt": "Each of the 'Big Three' left Paris with some of what he wanted. Which part of the Treaty of Versailles best matched Lloyd George's particular priorities?",
+  "options": [
+   "The return of Alsace-Lorraine to France",
+   "The transfer of the Saar's coal to French control",
+   "The loss of Germany's main fleet and its colonies",
+   "The removal of German troops from the Rhineland"
+  ],
+  "answer": "C",
+  "explanation": "Britain's security and trade depended on sea power and empire, so weakening Germany there mattered most to Lloyd George. The other three terms met French demands for security and compensation."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Critics said that the peace settlement broke Wilson's own principle of self-determination. Which decision best supports this criticism?",
+  "options": [
+   "Northern Schleswig was allowed to vote on its future",
+   "Austria was forbidden to unite with Germany",
+   "Germany was made to pay reparations to the Allies",
+   "Germany was allowed an army of only 100,000 men"
+  ],
+  "answer": "B",
+  "explanation": "Many Austrians spoke German and in 1919 wanted union with Germany, but they were not allowed to choose it. The vote in Schleswig is an example of the principle being applied."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-B.1.1",
+  "difficulty": "Standard",
+  "prompt": "Explain why Clemenceau and Wilson disagreed about how Germany should be treated.",
+  "marks": 6,
+  "model_answer": "Clemenceau wanted a harsh peace. France had been invaded by Germany in 1870 and in 1914, and he wanted Germany to be too weak to do it again. France had also lost about 1.3 million soldiers, and its northern industrial region had been wrecked, so the French public demanded compensation.\n\nWilson believed that a very harsh treaty would make Germany want revenge and lead to another war. His Fourteen Points aimed at a lasting peace based on self-determination and a League of Nations. The USA had joined the war only in 1917 and had not been fought over, so there was less pressure on him to punish Germany.",
+  "mark_scheme": "Clemenceau wanted to weaken Germany for France's future security (1); because Germany had invaded France twice in living memory (1); France had suffered huge losses or damage, so its people demanded punishment or compensation (1). Wilson feared that a harsh peace would lead to revenge and war (1); he wanted peace based on principles such as self-determination and the League (1); the USA had suffered much less, having entered in 1917 and not been fought over (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.1.2",
+  "difficulty": "Standard",
+  "prompt": "In 1925 an inspector is checking whether Germany is obeying the Treaty of Versailles. Which of these would he find to be legal?",
+  "options": [
+   "A navy with six battleships",
+   "An army of 100,000 conscripts",
+   "An air force of 100 aircraft",
+   "A flotilla of six submarines"
+  ],
+  "answer": "A",
+  "explanation": "Germany was allowed six battleships and 15,000 sailors. Military aircraft and submarines were banned, and although the army could have 100,000 men they had to be volunteers."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.1.2",
+  "difficulty": "Intro",
+  "prompt": "The Treaty of Versailles placed one area under the League of Nations for fifteen years, after which its people would vote on their future. Which area was it?",
+  "options": [
+   "The Polish Corridor",
+   "Danzig",
+   "Alsace-Lorraine",
+   "The Saar"
+  ],
+  "answer": "D",
+  "explanation": "France received the output of the Saar's coal mines during the fifteen years. Danzig was also linked to the League, but as a Free City with no promised vote."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-B.1.2",
+  "difficulty": "Standard",
+  "prompt": "Article 231 of the Treaty of Versailles, the War Guilt clause, took no land and no money from Germany. Explain why it was nevertheless one of the most important terms.",
+  "marks": 4,
+  "model_answer": "Article 231 made Germany accept responsibility for causing the losses and damage of the war. This gave the Allies the legal basis for demanding reparations, which were fixed at £6,600 million in 1921. It also damaged German pride. Most Germans believed that other countries shared the blame or that they had fought in self-defence, so the clause made the whole treaty seem unjust and gave its opponents a powerful grievance.",
+  "mark_scheme": "Germany had to accept blame for the war and its damage (1); this was the justification for reparations (1); Germans did not believe that they alone were guilty (1); so it caused humiliation or lasting resentment against the treaty (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "By November 1923 a loaf of bread in Berlin cost about 200,000 million marks. Which of these Germans was most likely to have gained from the hyperinflation?",
+  "options": [
+   "A nurse with savings in the post office",
+   "A widow who had lent money to the state",
+   "A retired teacher living on a pension",
+   "A farmer who owed a bank a large loan"
+  ],
+  "answer": "D",
+  "explanation": "Debts fixed in marks could be paid off with almost worthless money, and a farmer also had food to sell. Savings, fixed pensions and government bonds lost their value."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.1.3",
+  "difficulty": "Standard",
+  "prompt": "In March 1920 the Ehrhardt Brigade marched into Berlin and supported Wolfgang Kapp's attempt to seize power. How was this linked to the Treaty of Versailles?",
+  "options": [
+   "The unit was demanding the return of the lost colonies",
+   "The unit was to be disbanded to meet the limit on the army",
+   "The unit had been paid by France to enforce reparations",
+   "The unit had been sent to defend the League of Nations"
+  ],
+  "answer": "B",
+  "explanation": "The government ordered Freikorps units to break up because the treaty limited the army to 100,000 men. Ex-soldiers who faced unemployment, and who hated the treaty, turned against the Republic."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-B.1.3",
+  "difficulty": "Standard",
+  "prompt": "Explain how reparations led to an economic crisis in Germany in 1923.",
+  "marks": 5,
+  "model_answer": "At the end of 1922 Germany fell behind with its deliveries of coal and timber. In January 1923 French and Belgian troops occupied the Ruhr, Germany's main industrial area, to take goods instead of money. The German government told workers to use passive resistance, so production there almost stopped. The government had to support the strikers while its income from taxes and exports was falling. It printed more and more money to meet its costs, and this turned inflation into hyperinflation, which made the mark worthless.",
+  "mark_scheme": "Germany failed to deliver reparations in full (1); France and Belgium occupied the Ruhr in January 1923 (1); passive resistance stopped production in a key industrial area (1); the government paid strikers while its income fell (1); it printed money, which caused hyperinflation (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.1.4",
+  "difficulty": "Standard",
+  "prompt": "The British economist John Maynard Keynes left the Paris peace talks and published a famous attack on the Treaty in 1919. What was his main argument?",
+  "options": [
+   "Heavy reparations would damage the whole European economy",
+   "Germany could easily afford to pay much larger reparations",
+   "Germany should be broken up into several small states",
+   "Reparations should be paid only to France and Belgium"
+  ],
+  "answer": "A",
+  "explanation": "Keynes argued that Europe's prosperity depended on a healthy German economy, so demanding more than Germany could pay would harm everyone. His book encouraged the view in Britain that the treaty was too harsh."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.1.4",
+  "difficulty": "Standard",
+  "prompt": "Marshal Foch of France believed that the Treaty was too weak. Which demand of his had it failed to meet?",
+  "options": [
+   "The return of Alsace-Lorraine to France",
+   "A ban on German military aircraft",
+   "A permanent French frontier on the Rhine",
+   "The payment of German reparations to France"
+  ],
+  "answer": "C",
+  "explanation": "Foch wanted Germany's border to be moved back to the Rhine for good, but France was given only a temporary occupation and a demilitarised zone. The other demands were included in the treaty."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-B.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Explain why people in Britain held different opinions about the Treaty of Versailles in 1919.",
+  "marks": 5,
+  "model_answer": "Many people thought that Germany deserved a harsh treaty. About 750,000 men from the United Kingdom had been killed, and many people blamed Germany for starting the war. Newspapers and politicians in the election of December 1918 had promised that Germany would be made to pay. Others were worried. Lloyd George himself feared that a Germany which felt humiliated would want revenge and cause another war. Economists such as Keynes thought that Britain would suffer if Germany, once an important trading partner, was made too poor to buy its goods.",
+  "mark_scheme": "Heavy losses or suffering led many to want punishment (1); the belief that Germany had caused the war, or promises made in the 1918 election and the press (1); fear that harsh terms would lead to revenge and another war (1); concern about trade or the European economy (1); supported by a named critic with a view, such as Lloyd George in private or Keynes (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.2.1",
+  "difficulty": "Standard",
+  "prompt": "A proposal on an important political dispute is put to the Assembly of the League of Nations. Every country except one votes for it. What was the normal result under the League's rules?",
+  "options": [
+   "It failed, because the Assembly could not vote",
+   "It passed, because a simple majority was enough",
+   "It failed, because the vote had to be unanimous",
+   "It passed, because only the Council had a veto"
+  ],
+  "answer": "C",
+  "explanation": "Decisions on major questions needed the agreement of every member voting, so one country could block action. This rule made the League slow and cautious in a crisis."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.2.1",
+  "difficulty": "Intro",
+  "prompt": "Membership of the League changed over time. Which of these powers was a member throughout the 1920s?",
+  "options": [
+   "Japan",
+   "The USSR",
+   "The USA",
+   "Germany"
+  ],
+  "answer": "A",
+  "explanation": "Japan was a founder member and had a permanent seat on the Council until it announced that it was leaving in 1933. Germany joined in 1926 and the USSR in 1934, and the USA never joined."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-B.2.1",
+  "difficulty": "Standard",
+  "prompt": "Explain why the absence of the USA made it harder for the League of Nations to achieve its aims.",
+  "marks": 4,
+  "model_answer": "The USA was the richest country in the world, so economic sanctions were less effective without it. A country under sanctions could simply buy goods from American firms, and other members feared losing trade to them. The League also lost the influence of a great power. This left Britain and France to lead it, although both had been weakened by the war and often put their own interests first.",
+  "mark_scheme": "The USA was the world's strongest economy or trading nation (1); so sanctions could be avoided by trading with it (1); the League lost the authority or possible military strength of a great power (1); leadership fell to Britain and France, which were weakened or followed their own interests (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.2.2",
+  "difficulty": "Standard",
+  "prompt": "In 1920-21 the League settled the dispute over the Aaland Islands, but it failed over Vilna. What best explains the difference?",
+  "options": [
+   "Vilna lay outside the area that the League was allowed to deal with",
+   "Both Sweden and Finland agreed to accept the League's decision",
+   "The League had troops ready in the Baltic to protect the Aaland Islands",
+   "Poland and Lithuania both asked the League not to take any part"
+  ],
+  "answer": "B",
+  "explanation": "The League had no army, so it succeeded when both sides were willing to obey. Poland kept Vilna because it ignored the League, and Britain and France did not want to act against a possible ally."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.2.2",
+  "difficulty": "Standard",
+  "prompt": "After an Italian general was murdered in 1923, Mussolini occupied Corfu. The final settlement was arranged by the Conference of Ambassadors, and Greece had to pay Italy. What did this show about the League?",
+  "options": [
+   "A powerful member could be made to obey it by sanctions",
+   "A small member could rely on it for military protection",
+   "A small member could use its vote to delay a settlement",
+   "A powerful member could get round it by using another body"
+  ],
+  "answer": "D",
+  "explanation": "Mussolini refused to let the League decide and pressed the ambassadors to change the terms in his favour. The victim of the attack ended up paying the attacker."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-B.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Compare how the League dealt with the Corfu crisis of 1923 and the war between Greece and Bulgaria in 1925. Explain why the results were so different.",
+  "marks": 6,
+  "model_answer": "In both cases one country invaded another after a violent incident. In 1923 Italy bombarded and occupied Corfu. Greece appealed to the League, but Mussolini insisted that the Conference of Ambassadors should decide, and Greece was ordered to pay Italy 50 million lire. In 1925 Greek troops invaded Bulgaria. The League ordered them to withdraw, and Greece obeyed and paid £45,000 in compensation.\n\nThe main reason for the difference was power. Italy was one of the four permanent members of the Council, and France in particular did not want to quarrel with it. Greece was a small country that could not resist pressure from the great powers. In 1925 Britain and France were also united in supporting the League's decision, while in 1923 they had been divided. The League seemed to have one rule for the strong and another for the weak.",
+  "mark_scheme": "Corfu: Italy avoided the League's decision through the Conference of Ambassadors (1); Greece, the victim, had to pay (1). Bulgaria: the League ordered Greece to withdraw (1); Greece obeyed and paid compensation (1). Reasons: Italy was a great power or permanent Council member, while Greece was weak (1); Britain and France were divided in 1923 but acted together in 1925 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.2.3",
+  "difficulty": "Intro",
+  "prompt": "In 1922 Fridtjof Nansen, working for the League, introduced a special document that became known as the 'Nansen passport'. What was it for?",
+  "options": [
+   "Giving doctors the right to work in any member state",
+   "Letting freed slaves claim land in their own countries",
+   "Allowing League officials to inspect weapons factories",
+   "Helping stateless refugees to cross borders legally"
+  ],
+  "answer": "D",
+  "explanation": "War and revolution had left hundreds of thousands of people, many of them Russians, without citizenship of any state. The document allowed them to travel and look for work."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.2.3",
+  "difficulty": "Standard",
+  "prompt": "The International Labour Organization asked members to limit the working day to eight hours, but only a minority of members agreed. What was the most common reason for refusing?",
+  "options": [
+   "Governments feared that it would raise the costs of industry",
+   "Workers feared that it would be used to conscript them",
+   "Trade unions feared that it would weaken their membership",
+   "The Council feared that it would break the League's Covenant"
+  ],
+  "answer": "A",
+  "explanation": "Countries worried that their goods would become more expensive than those of competitors. The ILO could advise and publish information, but it could not force members to act."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-B.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "'The League of Nations achieved more through its humanitarian work than through its peacekeeping in the 1920s.' How far do you agree? Explain your answer.",
+  "marks": 8,
+  "model_answer": "The humanitarian work had impressive results. The League helped about 400,000 prisoners of war to return home. Its Health Organisation fought diseases such as malaria and leprosy, and it organised action that led to the freeing of about 200,000 slaves in Sierra Leone. These changes improved many lives, and much of this work was carried on later by the United Nations.\n\nHowever, there were failures here too, as many countries rejected the eight-hour day. In peacekeeping, meanwhile, there were real successes, such as the Aaland Islands in 1921 and Bulgaria in 1925, although the League failed over Vilna and was pushed aside over Corfu.\n\nI agree on the whole. Peacekeeping worked only when smaller states chose to obey, whereas humanitarian work helped very large numbers of people and did not depend so much on the interests of the great powers.",
+  "mark_scheme": "Agree: work for refugees or prisoners of war, with detail (1); work on health or slavery, with detail (1); peacekeeping failures such as Vilna or Corfu (1). Disagree: peacekeeping success such as the Aaland Islands (1); a second success such as Bulgaria (1); limits of the humanitarian work, such as rejection of the eight-hour day (1). Judgement: a clear decision (1); supported by a reason that compares the two kinds of work (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.2.4",
+  "difficulty": "Standard",
+  "prompt": "The Lytton Report of 1932 said that Japan had been wrong to seize Manchuria. Why did the crisis still damage the League so badly?",
+  "options": [
+   "The Assembly voted against the report by a large majority",
+   "China rejected the report and resigned from the League",
+   "Japan kept Manchuria and no sanctions were imposed",
+   "Britain and the USA recognised the new state of Manchukuo"
+  ],
+  "answer": "C",
+  "explanation": "The Assembly accepted the report with only Japan voting against it, but Japan then left the League and kept the land. Members were not prepared to risk trade or war over a distant region in the Depression."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.2.4",
+  "difficulty": "Intro",
+  "prompt": "In 1935 the League banned the sale of certain goods to Italy. Which product was left off the list, although Mussolini's army in Abyssinia could not have managed without it?",
+  "options": [
+   "Rubber",
+   "Oil",
+   "Tin",
+   "Arms"
+  ],
+  "answer": "B",
+  "explanation": "Britain and France delayed a ban on oil because they feared that it would lead to war or that American firms would sell it instead. Arms, rubber and tin were all included in the sanctions."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "HI-0470-B.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "In October 1935 Italy invaded Abyssinia, a member of the League of Nations.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the Hoare-Laval Plan of December 1935.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why the Abyssinian crisis did more damage to the League than the Manchurian crisis.",
+    "marks": 5
+   }
+  ],
+  "model_answer": "(a) It was a secret plan made by the foreign ministers of Britain and France. Italy would have been given about two thirds of Abyssinia, while Abyssinia would have received a narrow corridor to the sea. It was leaked to the French press, and the public outcry forced both governments to drop it.\n(b) Manchuria was far from Europe, and some members believed that Japan had rights there, so there were excuses for doing little. Abyssinia was close to British and French bases, and Britain controlled the Suez Canal, so the League had a much better chance to stop Italy. Sanctions were tried, but oil was left out and the canal stayed open, which showed that members were not serious. The Hoare-Laval Plan proved that the two leading members were ready to reward an aggressor behind the League's back. As a result small states lost faith in the League, and Hitler used the crisis to send troops into the Rhineland in March 1936.",
+  "mark_scheme": "(a) A secret agreement between the British and French foreign ministers (1); it would have given Italy a large part of Abyssinia (1); it was leaked and dropped after a public outcry (1). (b) Manchuria was distant, but in Abyssinia the League was in a strong position to act (1); weak sanctions left out oil, or the Suez Canal was not closed (1); the Hoare-Laval Plan showed Britain and France working against the League (1); members lost confidence in the League (1); Hitler was encouraged or drew closer to Mussolini (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.3.1",
+  "difficulty": "Intro",
+  "prompt": "One of Hitler's aims was to win Lebensraum, or living space. Which action fits this aim most closely?",
+  "options": [
+   "Bringing German troops into the Rhineland",
+   "Taking Germany out of the League of Nations",
+   "Refusing to pay any more reparations",
+   "Seizing farmland in Poland and the USSR"
+  ],
+  "answer": "D",
+  "explanation": "Lebensraum meant conquering land in the east for German settlers. The other actions were attacks on the Treaty of Versailles and the system that supported it."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Hitler often claimed that he only wanted to unite German-speaking people. Which action made this claim impossible to believe?",
+  "options": [
+   "The occupation of Prague in March 1939",
+   "The return of the Saar in 1935",
+   "The takeover of the Sudetenland in October 1938",
+   "The union with Austria in March 1938"
+  ],
+  "answer": "A",
+  "explanation": "Bohemia and Moravia were mainly Czech, so seizing them was conquest and not self-determination. In the other three areas most people spoke German."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-B.3.1",
+  "difficulty": "Standard",
+  "prompt": "Explain how Hitler's aim of destroying the Treaty of Versailles was connected to his aim of creating a Greater Germany.",
+  "marks": 4,
+  "model_answer": "A Greater Germany meant bringing all German-speaking people into one state. The peace settlement stood in the way because it forbade union with Austria and had left Germans under foreign rule, for example in Poland. The treaty also limited the army to 100,000 men and demilitarised the Rhineland. Hitler therefore had to break these military terms first, because without strong forces he could not threaten his neighbours into giving up land.",
+  "mark_scheme": "Greater Germany meant uniting German speakers in one state (1); the settlement prevented this, for example by banning Anschluss or placing Germans in Poland (1); the treaty limited German armed forces or demilitarised the Rhineland (1); so these terms had to be broken before Hitler could threaten or fight for territory (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.3.2",
+  "difficulty": "Standard",
+  "prompt": "In June 1935 Britain agreed that Germany could build a navy up to 35 per cent of the size of its own. Why did this agreement weaken the Treaty of Versailles?",
+  "options": [
+   "Britain agreed to reduce its navy to Germany's level",
+   "Britain promised to hand back Germany's old fleet",
+   "Britain accepted that Germany could break its limits",
+   "Britain recognised Germany's right to the Rhineland"
+  ],
+  "answer": "C",
+  "explanation": "The Anglo-German Naval Agreement allowed a fleet far larger than the treaty did, including submarines. Britain had not consulted France or Italy, so it also weakened the Stresa Front."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.3.2",
+  "difficulty": "Standard",
+  "prompt": "In October 1933 Hitler took Germany out of the Disarmament Conference. How did he justify this to the world?",
+  "options": [
+   "Germany needed an army to defend its colonies",
+   "Other powers would not disarm to Germany's level",
+   "The League had refused to admit Germany",
+   "The USSR had already invaded eastern Poland"
+  ],
+  "answer": "B",
+  "explanation": "The treaty had suggested that German disarmament would be followed by that of others, but France refused to reduce its forces without guarantees. This allowed Hitler to present rearmament as a demand for equal treatment."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-B.3.2",
+  "difficulty": "Standard",
+  "prompt": "Explain why Britain did little to stop German rearmament between 1933 and 1936.",
+  "marks": 4,
+  "model_answer": "Many people in Britain had come to believe that the Treaty of Versailles was too harsh, so it seemed reasonable for Germany to have forces like those of other countries. Memories of the First World War made the public strongly opposed to risking another one. Britain was also suffering from the Depression, and the government did not want to spend large sums on its own forces. In addition, some politicians saw a stronger Germany as a barrier against the spread of communism from the USSR.",
+  "mark_scheme": "Belief that Versailles was unfair, so rearmament seemed reasonable (1); fear of another war or strong public support for peace (1); economic problems or Britain's own military weakness (1); Germany was seen as a barrier to communism (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.3.3",
+  "difficulty": "Standard",
+  "prompt": "How was Germany's recovery of the Saar in 1935 different from its later gains in Austria and Czechoslovakia?",
+  "options": [
+   "It followed a procedure laid down in the Treaty of Versailles",
+   "It was opposed by the great majority of the local people",
+   "It was agreed by four powers without asking the population",
+   "It was carried out by German troops without any warning"
+  ],
+  "answer": "A",
+  "explanation": "The treaty had promised a vote after fifteen years, and the League organised it. In January 1935 about 90 per cent chose to return to Germany."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Some opponents of the Nazis had fled to the Saar after 1933, yet about 90 per cent of voters chose to rejoin Germany. Which explanation of the result is the strongest?",
+  "options": [
+   "Most people there were Nazi Party members and were ordered to vote",
+   "Most people there were German and felt that they belonged to Germany",
+   "Most people there had been moved in from Germany by the League",
+   "Most people there feared that the alternative was rule by the USSR"
+  ],
+  "answer": "B",
+  "explanation": "The Saar had been separated from Germany only in 1920, and national feeling was stronger than doubts about Hitler. Nazi propaganda and pressure added to the majority, but they did not create it."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-B.3.3",
+  "difficulty": "Standard",
+  "prompt": "Explain two ways in which the result of the Saar vote helped Hitler.",
+  "marks": 4,
+  "model_answer": "First, it was a propaganda triumph. Hitler could claim that Germans outside the Reich freely wanted to live under his rule, which increased his popularity at home. Second, it made Germany stronger. The Saar's coalfields, whose output had gone to France, supported German industry at a time when Hitler was rearming.",
+  "mark_scheme": "A propaganda success (1); because a large majority had chosen Germany in a free or internationally supervised vote, increasing his popularity or confidence (1); an economic gain (1); because the Saar's coal and industry could support rearmament (1). Accept as an alternative: it removed one term of Versailles peacefully, so Hitler could appear reasonable to other countries."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.3.4",
+  "difficulty": "Standard",
+  "prompt": "In March 1936 Hitler claimed that another country's agreement gave him the right to send troops into the Rhineland. Which agreement was it?",
+  "options": [
+   "The Hoare-Laval Plan of Britain and France",
+   "The Stresa Front of Britain, France and Italy",
+   "The naval treaty between Britain and Germany",
+   "The pact between France and the USSR"
+  ],
+  "answer": "D",
+  "explanation": "The French parliament had just approved the pact with the USSR, and Hitler said that it encircled Germany and broke the Locarno Treaties. The naval treaty had been in Germany's favour."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.3.4",
+  "difficulty": "Standard",
+  "prompt": "The German units that entered the Rhineland in 1936 had orders to withdraw if the French army resisted. What does this tell us about Hitler's thinking?",
+  "options": [
+   "He had secretly agreed the move with France",
+   "He was hoping to begin a war with France",
+   "He was gambling that France would not act",
+   "He was relying on Italian troops for support"
+  ],
+  "answer": "C",
+  "explanation": "The German army was still too weak to fight France, so the move was a risk. France would not act without Britain, and Hitler's success made him bolder in later crises."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-B.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "'France and Britain made a serious mistake when they allowed Hitler to remilitarise the Rhineland.' How far do you agree? Explain your answer.",
+  "marks": 8,
+  "model_answer": "There are good reasons to call it a mistake. German rearmament was far from complete, and the French army was much larger, so Hitler could probably have been forced to retreat. Success increased his prestige at home and made his doubtful generals less willing to oppose him. It also allowed Germany to fortify its western border, which later made it harder for France to help allies such as Czechoslovakia and Poland.\n\nHowever, the decision was understandable. Many people in Britain felt that Hitler was only moving into his own territory. France was divided, with an election approaching, and its generals overestimated the size of the German force. Both countries were also occupied with the crisis over Abyssinia and did not want to drive Italy and Germany together.\n\nI mostly agree. Leaders at the time could not know what would follow, but this was probably the last chance to stop Hitler at a low cost.",
+  "mark_scheme": "Agree: Germany was still weak and would have had to withdraw (1); success strengthened Hitler at home or encouraged further demands (1); a fortified border made it harder for France to help its eastern allies (1). Disagree: many saw it as Germany's own territory or thought Versailles unfair (1); France was politically divided or misjudged German strength, and would not act without Britain (1); attention was on Abyssinia (1). Judgement: a clear decision (1); supported by a reason, such as weighing what was known at the time against the results (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.3.5",
+  "difficulty": "Standard",
+  "prompt": "In 1934 Mussolini moved troops to the Austrian border to warn Hitler. By October 1936 the two were partners in the Rome-Berlin Axis. Which event did most to change Mussolini's position?",
+  "options": [
+   "His quarrel with Britain and France over Abyssinia",
+   "His dispute with the USSR over trade in the Black Sea",
+   "His defeat by French forces in North Africa",
+   "His agreement with Germany to divide up Austria"
+  ],
+  "answer": "A",
+  "explanation": "The League's sanctions broke up the Stresa Front, while Germany did not join in them. Cooperation in the Spanish Civil War then drew the dictators closer together."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.3.5",
+  "difficulty": "Intro",
+  "prompt": "Germany and Japan signed the Anti-Comintern Pact in November 1936, and Italy joined a year later. Against what was the pact officially directed?",
+  "options": [
+   "American trade in the Pacific Ocean",
+   "The British Empire in South-East Asia",
+   "The League's sanctions against Italy",
+   "International communism led from Moscow"
+  ],
+  "answer": "D",
+  "explanation": "The Comintern was the organisation through which the USSR encouraged communism in other countries. A secret part of the pact dealt with what would happen if the USSR attacked one of the partners."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-B.3.5",
+  "difficulty": "Standard",
+  "prompt": "Explain how the Rome-Berlin Axis and the Anti-Comintern Pact strengthened Hitler's position in Europe.",
+  "marks": 4,
+  "model_answer": "The Axis ended Germany's isolation, as Italy had stood with Britain and France against Hitler in 1935. It also meant that Mussolini was less likely to defend Austria, and in 1938 he did nothing to prevent Anschluss. The Anti-Comintern Pact linked Germany with Japan, which was a threat to the USSR in the east and to British and French colonies in Asia. This gave Britain and France another reason to avoid a conflict in Europe.",
+  "mark_scheme": "The Axis ended Germany's isolation or broke the Stresa Front (1); Italy no longer protected Austria, which made Anschluss possible (1); the pact brought in Japan as a partner against the USSR (1); Britain and France faced possible threats in several regions, so they were more cautious (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.3.6",
+  "difficulty": "Standard",
+  "prompt": "German aircraft of the Condor Legion bombed Guernica in April 1937. How did fighting in Spain help Germany to prepare for a later war?",
+  "options": [
+   "Its diplomats gained a promise that Spain would fight France",
+   "Its airmen tested methods of bombing and of supporting troops",
+   "Its sailors gained permanent bases on the coast of Spain",
+   "Its generals learned how to use poison gas against trenches"
+  ],
+  "answer": "B",
+  "explanation": "Spain gave the Luftwaffe experience with new aircraft and tactics. Franco gave no permanent bases to Germany and kept Spain out of the Second World War."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.3.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Germany and Italy both joined the Non-Intervention Committee, set up in 1936 to keep other countries out of the Spanish Civil War. Why did the committee help to convince Hitler that Britain and France were weak?",
+  "options": [
+   "They withdrew from it so that they could send troops to Spain",
+   "They used it to recognise Germany's right to rule Austria",
+   "They did little when he and Mussolini went on sending forces",
+   "They allowed it to be led by the government of the USSR"
+  ],
+  "answer": "C",
+  "explanation": "German and Italian help to Franco was an open secret, yet Britain and France kept to the policy because they feared a wider war. Hitler concluded that they would avoid confrontation elsewhere."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-B.3.6",
+  "difficulty": "Standard",
+  "prompt": "Compare the help that Germany and Italy gave to Franco in the Spanish Civil War, and explain one motive of each country.",
+  "marks": 6,
+  "model_answer": "Italy sent far more men. Over the whole war about 75,000 Italians served in Spain, along with aircraft, tanks and submarines. Germany sent a smaller but highly skilled force, the Condor Legion, which usually had about 5,000 men and was strongest in the air. Early in the war German transport aircraft helped to carry Franco's troops from Morocco to Spain. Hitler wanted to test his new air force and to gain supplies of Spanish iron ore. Mussolini wanted the glory of a military victory and a friendly government that would increase Italian power in the Mediterranean.",
+  "mark_scheme": "Italy sent large numbers of ground troops (1); Germany sent a smaller, specialised force, the Condor Legion (1); German strength was in the air, for example the airlift from Morocco or bombing (1); a direct comparison of size or type of help (1); German motive, such as testing weapons, obtaining raw materials or fighting communism (1); Italian motive, such as prestige or power in the Mediterranean (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.3.7",
+  "difficulty": "Standard",
+  "prompt": "Austrian Nazis failed to bring about union with Germany in 1934, but in March 1938 Hitler achieved it without a battle. Which change was the most important?",
+  "options": [
+   "Italy was no longer willing to protect Austria",
+   "The League had removed its ban on union",
+   "Austria had become a member of the Axis",
+   "Britain had promised Hitler its support"
+  ],
+  "answer": "A",
+  "explanation": "In 1934 Mussolini sent troops to the border and Hitler backed away. By 1938 he was Hitler's partner. The union was still forbidden by the peace treaties, and Britain protested but did not act."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.3.7",
+  "difficulty": "Standard",
+  "prompt": "On 9 March 1938 the Austrian Chancellor, Schuschnigg, announced a vote on whether Austria should remain independent. Why did this make Hitler act so quickly?",
+  "options": [
+   "The Austrian Nazis had asked him to wait until after the vote",
+   "The voters were also being asked to restore the Habsburg Emperor",
+   "The result might have shown that Austrians did not want union",
+   "The vote was to be organised by British and French officials"
+  ],
+  "answer": "C",
+  "explanation": "A vote for independence would have destroyed Hitler's claim that Austrians longed to join Germany. He forced Schuschnigg to cancel it and resign, and German troops crossed the border on 12 March."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-B.3.7",
+  "difficulty": "ExamLevel",
+  "prompt": "Explain why Anschluss made Czechoslovakia's position much more dangerous.",
+  "marks": 4,
+  "model_answer": "After March 1938 Germany surrounded the western half of Czechoslovakia on three sides. The strong Czech defences had been built along the old German border, so the frontier with Austria was much less protected. Germany also gained Austria's soldiers, gold and iron ore, which made it more powerful. Finally, Britain and France had done nothing except protest, so Hitler felt encouraged to make his next demand, and Germans in the Sudetenland became bolder and demanded self-government.",
+  "mark_scheme": "Germany now bordered western Czechoslovakia on three sides (1); the main Czech defences did not cover the former Austrian frontier (1); Germany gained resources or troops from Austria (1); the lack of resistance from Britain and France encouraged Hitler or the Sudeten Germans (1)."
+ }
+]

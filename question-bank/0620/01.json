@@ -1,0 +1,1404 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-1.1.1",
+  "difficulty": "Intro",
+  "prompt": "A sealed container holds one pure substance. Which pair of properties shows that the substance is a gas?",
+  "options": [
+   "It has a fixed shape and a fixed volume",
+   "It has a fixed volume but no fixed shape",
+   "It fills its container and is easily compressed",
+   "It has a fixed shape and is easily compressed"
+  ],
+  "answer": "C",
+  "explanation": "A gas has no fixed shape or volume, so it spreads to fill the container and can be squeezed into a smaller space. A fixed volume with no fixed shape describes a liquid."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-1.1.1",
+  "difficulty": "Standard",
+  "prompt": "Dry sand can be poured, and a heap of it takes the shape of the bucket it is in. Why is sand still classed as a solid?",
+  "options": [
+   "Each grain keeps its own shape and volume",
+   "The grains cannot move past one another",
+   "The sand can be squeezed to half its volume",
+   "The sand spreads out to fill any container"
+  ],
+  "answer": "A",
+  "explanation": "The state is decided by the substance in each grain, and every grain has a fixed shape and a fixed volume. Pouring happens only because separate solid grains slide past one another."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-1.1.1",
+  "difficulty": "Standard",
+  "prompt": "A syringe with a blocked nozzle contains 50 cm³ of an unknown substance. The plunger is pushed. The substance is then transferred to a wide, open dish. Describe how the results would show whether the substance is a solid, a liquid or a gas.",
+  "marks": 3,
+  "model_answer": "If the plunger moves in easily, the substance is a gas, because only gases can be compressed. If the plunger does not move in, the substance is a solid or a liquid. In the dish, a solid keeps its own shape, while a liquid flows to take the shape of the bottom of the dish and still has a volume of 50 cm³.",
+  "mark_scheme": "gas: plunger moves in / volume decreases when pushed (1); solid: cannot be compressed and keeps its shape in the dish (1); liquid: cannot be compressed and flows to take the shape of the dish (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-1.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A student heats solid stearic acid steadily and records its temperature.\nFrom 0 to 5 minutes the temperature rises from 20 °C to 69 °C.\nFrom 5 to 9 minutes it stays at 69 °C.\nFrom 9 to 13 minutes it rises from 69 °C to 95 °C.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State the physical state or states present at 7 minutes.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Explain, in terms of particles and energy, why the temperature does not rise between 5 and 9 minutes although heating continues.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Describe how the motion of the particles changes between 9 and 13 minutes.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Solid and liquid are both present.\n(b) The stearic acid is melting. The thermal energy supplied is used to overcome the attractive forces holding the particles in their fixed positions. The average kinetic energy of the particles does not increase, so the temperature stays the same.\n(c) The particles of the liquid move past one another faster, because they gain kinetic energy.",
+  "mark_scheme": "(a) solid and liquid (1). (b) the substance is melting (1); energy is used to overcome attractive forces between particles (1); kinetic energy of the particles does not increase (1). (c) particles move faster / gain kinetic energy (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-1.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Molten tin at 300 °C is poured into a mould and left in a cool room. Its temperature falls to 232 °C, stays at 232 °C for six minutes, then falls to room temperature. The tin loses thermal energy to the room throughout. Explain the shape of this cooling curve in terms of the particles.",
+  "marks": 5,
+  "model_answer": "At first the tin is a liquid. As it loses energy its particles move more slowly, so the temperature falls. At 232 °C the tin freezes. The particles are pulled into fixed, regular positions by the attractive forces between them, and this releases energy. The energy released balances the energy lost to the room, so the temperature stays constant. When all the tin is solid, the particles vibrate less and less, so the temperature falls again.",
+  "mark_scheme": "liquid particles lose kinetic energy / move more slowly as temperature falls (1); tin freezes at 232 °C (1); particles become held in fixed positions by attractive forces (1); energy released on freezing balances the energy lost to the room (1); particles in the solid vibrate less as it cools (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-1.1.3",
+  "difficulty": "Standard",
+  "prompt": "On a cold morning, drops of water appear on the inside of a kitchen window. Later that day a puddle outside disappears, although the temperature never rises above 12 °C. Name the change of state in each case and describe what changes into what.",
+  "marks": 4,
+  "model_answer": "The drops form by condensing: water vapour, a gas, in the warm kitchen air turns into liquid water on the cold glass. The puddle disappears by evaporating: liquid water at its surface turns into water vapour at a temperature below the boiling point.",
+  "mark_scheme": "window: condensing (1); gas / water vapour changes to liquid (1); puddle: evaporating (1); liquid changes to gas below the boiling point / at the surface (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-1.1.3",
+  "difficulty": "Standard",
+  "prompt": "Bromine melts at −7 °C and boils at 59 °C. A sealed tube of bromine is warmed slowly from −20 °C to 70 °C and then cooled to 20 °C. Describe the changes of state that take place, in order, giving the temperature of each one.",
+  "marks": 3,
+  "model_answer": "The bromine starts as a solid. It melts to a liquid at −7 °C. The liquid boils to form a gas at 59 °C. When the tube is cooled, the gas condenses back to a liquid at 59 °C. It is still a liquid at 20 °C, because this is above its freezing point.",
+  "mark_scheme": "melts / solid to liquid at −7 °C (1); boils / liquid to gas at 59 °C (1); condenses / gas to liquid at 59 °C on cooling (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-1.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A weather balloon is sealed and released. As it rises, the pressure of the air outside it falls and the balloon gets bigger. Assume that the temperature stays constant. Explain, in terms of particles, why the volume of the gas in the balloon increases.",
+  "marks": 3,
+  "model_answer": "The gas particles inside the balloon move randomly and collide with the balloon wall, which pushes it outwards. As the balloon rises, there are fewer collisions on the outside of the wall, so the outward push is greater than the inward push and the balloon expands. The particles inside spread further apart and hit each part of the wall less often, until the pressures inside and outside balance.",
+  "mark_scheme": "gas particles inside collide with the wall and exert a pressure (1); outside pressure is lower, so the wall is pushed outwards (1); particles move further apart, so they collide with the wall less often until pressures balance (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-1.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A gas syringe with a freely moving plunger is taken from a freezer at −18 °C into a room at 25 °C. The volume of the gas increases. A student writes: \"The particles expand when they get hot, so they take up more room.\" Explain what is wrong with this statement and give the correct explanation.",
+  "marks": 4,
+  "model_answer": "The particles themselves do not get bigger. On warming, they gain kinetic energy and move faster. They hit the plunger harder and more often, so the plunger is pushed out. The particles end up further apart, and this is why the gas has a larger volume at the same pressure.",
+  "mark_scheme": "the particles do not change size (1); particles gain kinetic energy / move faster (1); they collide with the plunger more often or with more force (1); plunger moves out, so the spaces between particles increase (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-1.1.4",
+  "difficulty": "Standard",
+  "prompt": "A sample of air is trapped in a syringe at constant temperature. Its volume is measured at different pressures.\nAt 100 kPa the volume is 60 cm³.\nAt 150 kPa the volume is 40 cm³.\nAt 200 kPa the volume is 30 cm³.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how the volume of the air changes as the pressure increases.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Use the pattern in the data to predict the volume at 400 kPa. Give your reason.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "The pressure is returned to 100 kPa and the syringe is then placed in hot water. State how the volume compares with 60 cm³.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The volume decreases as the pressure increases.\n(b) Doubling the pressure from 100 kPa to 200 kPa halves the volume, so doubling it again to 400 kPa should halve 30 cm³ to 15 cm³.\n(c) The volume is greater than 60 cm³.",
+  "mark_scheme": "(a) volume decreases (1). (b) doubling the pressure halves the volume (1); 15 cm³ (1). (c) greater than 60 cm³ (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-1.1.4",
+  "difficulty": "Intro",
+  "prompt": "A sealed crisp packet contains nitrogen gas. State what happens to the volume of the nitrogen when the packet is (i) carried up a mountain, where the air pressure is lower but the temperature is the same, and (ii) moved from a warm shelf to a refrigerator at the same air pressure.",
+  "marks": 2,
+  "model_answer": "(i) The volume increases, because the pressure is lower. (ii) The volume decreases, because the temperature is lower.",
+  "mark_scheme": "(i) volume increases (1); (ii) volume decreases (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-1.2.1",
+  "difficulty": "Standard",
+  "prompt": "A drop of blue food dye is placed carefully at the bottom of a glass of still water. The glass is not stirred. The next day all the water is pale blue. Name the process that has taken place and explain it in terms of particles.",
+  "marks": 4,
+  "model_answer": "The process is diffusion. The dye particles and the water particles are always moving in random directions, and they collide with one another. Overall, the dye particles spread from the bottom, where their concentration is high, to places where it is lower. This continues until they are evenly spread through the water.",
+  "mark_scheme": "diffusion (1); particles move randomly / continuously (1); particles collide with one another (1); net movement from higher to lower concentration until evenly spread (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-1.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Particles in the smell of frying onions travel at several hundred metres per second. In a kitchen with completely still air, the smell still takes minutes to reach a person 5 m away. Explain both why the smell spreads and why it takes so long.",
+  "marks": 4,
+  "model_answer": "The smell spreads by diffusion. The gas particles move randomly, so overall they spread from the pan, where their concentration is high, to the rest of the room, where it is low. It is slow because each particle collides with air particles very often. Every collision changes its direction, so it follows a zigzag path that is far longer than 5 m.",
+  "mark_scheme": "gas particles move randomly (1); net movement from high to low concentration / diffusion (1); particles collide frequently with air particles (1); collisions change their direction, so they do not travel straight across the room (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-1.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A long horizontal glass tube is dry and sealed at both ends. Cotton wool soaked in a solution of methylamine is placed at the left end. At the same moment, cotton wool soaked in a solution of hydrogen bromide is placed at the right end. The gases given off react to form a white solid where they meet. Relative molecular masses: methylamine 31, hydrogen bromide 81.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Predict whether the solid forms nearer the left end or the right end. Explain your answer.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "The experiment is repeated with ammonia, relative molecular mass 17, in place of methylamine. Predict how the position of the solid changes and give a reason.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The solid forms nearer the right end. Methylamine has the lower relative molecular mass, so its molecules move faster on average at the same temperature. It diffuses further than hydrogen bromide before the two gases meet.\n(b) The solid forms even closer to the right end, because ammonia has a lower relative molecular mass than methylamine and diffuses faster.",
+  "mark_scheme": "(a) nearer the right end / hydrogen bromide end (1); methylamine has the lower relative molecular mass (1); so it diffuses faster / travels further in the same time (1). (b) closer to the right end (1); ammonia has a lower relative molecular mass, so it diffuses faster (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-1.2.2",
+  "difficulty": "Standard",
+  "prompt": "Two identical rubber balloons are filled to the same size, one with helium ($M_r$ = 4) and one with argon ($M_r$ = 40). Both gases escape slowly through tiny gaps in the rubber. After one day at the same temperature, one balloon is much smaller. Identify this balloon and explain the difference.",
+  "marks": 3,
+  "model_answer": "The helium balloon is smaller. Helium has a much lower relative molecular mass than argon, so its particles move faster on average at the same temperature. Helium therefore diffuses out through the gaps more quickly.",
+  "mark_scheme": "helium balloon (1); helium has the lower relative molecular mass (1); its particles move faster, so it diffuses out at a greater rate (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-2.1.1",
+  "difficulty": "Standard",
+  "prompt": "Classify each substance as an element, a compound or a mixture, giving a reason each time.\nBrass: copper and zinc, in proportions that can be varied.\nMagnesium oxide: always one magnesium ion for every oxide ion.\nOzone: molecules that each contain three oxygen atoms and nothing else.",
+  "marks": 3,
+  "model_answer": "Brass is a mixture, because the copper and zinc are not chemically combined in fixed proportions. Magnesium oxide is a compound, because two different elements are chemically combined in a fixed ratio. Ozone is an element, because it contains only one type of atom.",
+  "mark_scheme": "brass: mixture, as proportions can vary / not chemically combined (1); magnesium oxide: compound, as different elements are chemically combined in a fixed ratio (1); ozone: element, as it contains only one type of atom (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-2.1.1",
+  "difficulty": "Standard",
+  "prompt": "One flask contains hydrogen gas mixed with oxygen gas. Another flask contains steam, which is a compound of hydrogen and oxygen. Describe two differences between the contents of the flasks, other than their appearance. For each difference, refer to both flasks.",
+  "marks": 4,
+  "model_answer": "In the first flask the hydrogen and oxygen are not chemically joined and can be present in any proportions. In steam the hydrogen and oxygen atoms are chemically bonded, always two hydrogen atoms to one oxygen atom. The mixture keeps the properties of its elements, for example the hydrogen in it can still burn. Steam has its own properties, different from those of hydrogen and oxygen.",
+  "mark_scheme": "mixture: elements not chemically combined / in any proportions (1); steam: elements chemically combined / in a fixed ratio (1); mixture: keeps the properties of hydrogen and oxygen (1); steam: has different properties from its elements (1). Accept: a mixture can be separated by physical means but a compound needs a chemical reaction"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-2.2.1",
+  "difficulty": "Intro",
+  "prompt": "An atom of fluorine contains 9 protons, 10 neutrons and 9 electrons. Describe where each type of particle is found in the atom.",
+  "marks": 3,
+  "model_answer": "The 9 protons and 10 neutrons are together in the nucleus, at the centre of the atom. The 9 electrons surround the nucleus in shells, with 2 in the first shell and 7 in the second.",
+  "mark_scheme": "protons and neutrons are in the nucleus (1); nucleus is at the centre of the atom (1); electrons are in shells around the nucleus (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-2.2.1",
+  "difficulty": "Standard",
+  "prompt": "A student describes an aluminium atom: \"The nucleus contains 13 electrons and 14 neutrons. The 13 protons move around it in shells. Most of the mass of the atom is in the shells.\" Identify the three mistakes and correct each one.",
+  "marks": 3,
+  "model_answer": "The electrons are not in the nucleus; they are in the shells. The protons are not in the shells; they are in the nucleus with the neutrons. Most of the mass is not in the shells; it is in the nucleus, because protons and neutrons are much heavier than electrons.",
+  "mark_scheme": "electrons are in shells, not in the nucleus (1); protons are in the nucleus, not in shells (1); most of the mass is in the nucleus, not in the shells (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-2.2.2",
+  "difficulty": "Standard",
+  "prompt": "Separate beams of protons, neutrons and electrons are passed between two charged plates. Beam X bends towards the negative plate. Beam Y goes straight on. Beam Z bends towards the positive plate, and much more sharply than beam X.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Identify the particles in each beam, using their relative charges.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Suggest why beam Z bends more sharply than beam X. Use relative masses in your answer.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) X is protons, which have a relative charge of +1. Y is neutrons, which have a relative charge of 0. Z is electrons, which have a relative charge of −1.\n(b) A proton has a relative mass of 1 but an electron has a relative mass of only about 1/1836. The electrons are much lighter, so they are deflected more easily.",
+  "mark_scheme": "(a) X: protons, +1 (1); Y: neutrons, 0 (1); Z: electrons, −1 (1). (b) relative mass of proton is 1 and of electron is about 1/1836 / 1/2000 / negligible (1); lighter particles are deflected more (1)"
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "CH-0620-2.2.2",
+  "difficulty": "Standard",
+  "prompt": "A particle is made of 12 protons, 12 neutrons and 10 electrons. Use the relative charges and relative masses of these particles to calculate its overall relative charge and its approximate relative mass.",
+  "marks": 3,
+  "model_answer": "Relative charge = 12 × (+1) + 12 × 0 + 10 × (−1) = +2. Each proton and each neutron has a relative mass of 1, and the mass of the electrons is negligible, so the relative mass = 12 + 12 = 24.",
+  "mark_scheme": "charge from protons +12 and from electrons −10 (1); overall charge +2 (1); relative mass 24 (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-2.2.3",
+  "difficulty": "Intro",
+  "prompt": "Define the term proton number. Explain why any particle with 17 protons in its nucleus must be chlorine, even if it has gained an electron.",
+  "marks": 2,
+  "model_answer": "The proton number is the number of protons in the nucleus of an atom. Every element has its own proton number, and chlorine is 17. Gaining an electron does not change the number of protons, so the particle is still chlorine.",
+  "mark_scheme": "number of protons in the nucleus of an atom (1); each element has a unique proton number, which does not change when electrons are gained (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-2.2.3",
+  "difficulty": "Standard",
+  "prompt": "Three particles are described.\nP has 19 protons, 20 neutrons and 18 electrons.\nQ has 18 protons, 22 neutrons and 18 electrons.\nR has 19 protons, 22 neutrons and 19 electrons.\nState which two particles are of the same element. Explain why the matching numbers of electrons or neutrons do not decide this.",
+  "marks": 3,
+  "model_answer": "P and R are the same element, because both have proton number 19. An element is defined by its proton number. The number of electrons can change when an atom forms an ion, and atoms of one element can have different numbers of neutrons, so neither number identifies the element.",
+  "mark_scheme": "P and R (1); both have the same proton number / 19 protons (1); electrons can be lost or gained, and neutrons can vary, within one element (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-2.2.4",
+  "difficulty": "Standard",
+  "prompt": "Define nucleon number. An atom of arsenic has proton number 33 and nucleon number 75. Deduce the numbers of neutrons and electrons in this atom.",
+  "marks": 3,
+  "model_answer": "The nucleon number is the total number of protons and neutrons in the nucleus of an atom. Number of neutrons = 75 − 33 = 42. The atom is neutral, so it has 33 electrons.",
+  "mark_scheme": "total number of protons and neutrons in the nucleus (1); 42 neutrons (1); 33 electrons (1)"
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "CH-0620-2.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "An atom has nucleon number 56. Its nucleus contains four more neutrons than protons. Calculate its proton number, and use the Periodic Table to name the element.",
+  "marks": 3,
+  "model_answer": "Let the number of protons be $p$. The number of neutrons is $p + 4$. So $p + (p + 4) = 56$, which gives $2p = 52$ and $p = 26$. The element is iron.",
+  "mark_scheme": "protons + neutrons = 56 used with neutrons = protons + 4 (1); proton number 26 (1); iron (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-2.2.5",
+  "difficulty": "ExamLevel",
+  "prompt": "An ion with a charge of 2− has the electronic configuration 2,8,8. Deduce the proton number of the element, the electronic configuration of one of its atoms, and the name of the element.",
+  "marks": 3,
+  "model_answer": "The ion has 18 electrons. A 2− charge means the atom gained two electrons, so the atom had 16 electrons and the proton number is 16. The electronic configuration of the atom is 2,8,6. The element is sulfur.",
+  "mark_scheme": "proton number 16 (1); 2,8,6 (1); sulfur (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-2.2.5",
+  "difficulty": "Standard",
+  "prompt": "Phosphorus has proton number 15 and calcium has proton number 20.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write the electronic configuration of a phosphorus atom.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Write the electronic configuration of a calcium ion, $\\mathrm{Ca^{2+}}$.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Name the noble gas whose atoms have the same electronic configuration as $\\mathrm{Ca^{2+}}$.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) 2,8,5\n(b) 2,8,8\n(c) Argon",
+  "mark_scheme": "(a) 2,8,5 (1). (b) 2,8,8 (1). (c) argon (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.2.6",
+  "difficulty": "Standard",
+  "prompt": "An atom has three occupied electron shells and five electrons in its outer shell. Where is the element in the Periodic Table?",
+  "options": [
+   "Period 2, Group V",
+   "Period 3, Group III",
+   "Period 3, Group V",
+   "Period 5, Group III"
+  ],
+  "answer": "C",
+  "explanation": "The number of occupied shells gives the period, so this is Period 3. The number of outer shell electrons gives the group, so this is Group V. Swapping the two rules gives Period 5, Group III."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.2.6",
+  "difficulty": "Standard",
+  "prompt": "Neon atoms have eight outer electrons, but helium atoms have only two. Why is helium still placed in Group VIII?",
+  "options": [
+   "It has two occupied electron shells",
+   "Its one occupied shell is full with two electrons",
+   "It needs six more electrons to fill its shell",
+   "It has the same number of electrons as neon"
+  ],
+  "answer": "B",
+  "explanation": "Group VIII elements have a full outer shell. Helium has only the first shell occupied, and that shell holds a maximum of two electrons. The tempting mistake is to think that a full outer shell always means eight."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-2.2.6",
+  "difficulty": "Standard",
+  "prompt": "Strontium is in Period 5 and Group II. Xenon is in Period 5 and Group VIII. Using only this information, state one similarity and two differences in the arrangement of electrons in their atoms.",
+  "marks": 3,
+  "model_answer": "Both atoms have five occupied electron shells, because both elements are in Period 5. A strontium atom has two electrons in its outer shell, because it is in Group II, whereas a xenon atom has eight. The outer shell of xenon is full, but the outer shell of strontium is not.",
+  "mark_scheme": "both have five occupied shells (1); strontium has two outer electrons and xenon has eight (1); xenon has a full outer shell but strontium does not (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.3.1",
+  "difficulty": "Standard",
+  "prompt": "Each choice gives the contents of two atoms. Which two atoms are isotopes of the same element?",
+  "options": [
+   "8 protons, 8 neutrons and 10 protons, 8 neutrons",
+   "8 protons, 10 neutrons and 10 protons, 8 neutrons",
+   "8 protons, 8 neutrons and 8 protons, 10 neutrons",
+   "9 protons, 10 neutrons and 10 protons, 10 neutrons"
+  ],
+  "answer": "C",
+  "explanation": "Isotopes have the same number of protons but different numbers of neutrons. Two atoms with 8 protons are both oxygen, and having 8 and 10 neutrons makes them different isotopes. Atoms with equal numbers of neutrons but different numbers of protons are different elements."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.3.1",
+  "difficulty": "Intro",
+  "prompt": "Uranium has isotopes with nucleon numbers 235 and 238. How does an atom of uranium-238 differ from an atom of uranium-235?",
+  "options": [
+   "It has three more protons",
+   "It has three more neutrons",
+   "It has three more electrons",
+   "It has three more shells"
+  ],
+  "answer": "B",
+  "explanation": "Both are uranium, so they have the same number of protons and, as atoms, the same number of electrons. The difference of 3 in nucleon number comes from neutrons only."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-2.3.1",
+  "difficulty": "Standard",
+  "prompt": "Natural copper contains copper-63 and copper-65. The proton number of copper is 29. Define the term isotopes, and show that these two atoms fit your definition by working out the numbers of protons and neutrons in each.",
+  "marks": 4,
+  "model_answer": "Isotopes are different atoms of the same element that have the same number of protons but different numbers of neutrons. Both atoms have 29 protons. Copper-63 has 63 − 29 = 34 neutrons and copper-65 has 65 − 29 = 36 neutrons, so they are isotopes.",
+  "mark_scheme": "atoms of the same element / same number of protons (1); different numbers of neutrons (1); both have 29 protons (1); 34 neutrons and 36 neutrons (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.3.3",
+  "difficulty": "Standard",
+  "prompt": "Lithium-6 and lithium-7 react with water in the same way. What is the reason?",
+  "options": [
+   "Their atoms have the same mass",
+   "Their atoms have the same number of neutrons",
+   "Their atoms have the same electronic configuration",
+   "Their atoms have identical nuclei"
+  ],
+  "answer": "C",
+  "explanation": "Chemical reactions depend on electrons. Both isotopes have three electrons arranged 2,1, so they react in the same way. Their nuclei differ, because lithium-7 has one more neutron."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Deuterium is an isotope of hydrogen with one proton and one neutron in its nucleus. How many covalent bonds does a deuterium atom form, and why?",
+  "options": [
+   "One, because it has one electron",
+   "One, because it has one neutron",
+   "Two, because its nucleon number is 2",
+   "None, because the neutron fills its shell"
+  ],
+  "answer": "A",
+  "explanation": "Bonding depends on electrons. A deuterium atom has one electron, just like the common hydrogen atom, so it shares one pair of electrons. The extra neutron changes the mass but has no effect on bonding."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-2.3.3",
+  "difficulty": "Standard",
+  "prompt": "The thyroid gland takes in iodine from food, which is iodine-127. Doctors can treat the thyroid with radioactive iodine-131. Explain why the thyroid takes in iodine-131 in the same way as iodine-127.",
+  "marks": 3,
+  "model_answer": "The two isotopes have the same number of protons and so the same number of electrons. This means that they have the same electronic configuration. Chemical properties depend on the electronic configuration, so iodine-131 has the same chemical properties and the body cannot tell them apart.",
+  "mark_scheme": "same number of electrons (1); same electronic configuration (1); so same chemical properties (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.3.2",
+  "difficulty": "Standard",
+  "prompt": "How many electrons are there in one $^{27}_{13}\\mathrm{Al}^{3+}$ ion?",
+  "options": [
+   "10",
+   "13",
+   "14",
+   "16"
+  ],
+  "answer": "A",
+  "explanation": "The proton number is 13, so an aluminium atom has 13 electrons. A 3+ charge means that three electrons have been lost, leaving 10. Adding three instead of subtracting gives 16, and 14 is the number of neutrons."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A particle contains 16 protons, 18 neutrons and 18 electrons. What is its symbol?",
+  "options": [
+   "$^{34}_{16}\\mathrm{S}^{2-}$",
+   "$^{34}_{16}\\mathrm{S}^{2+}$",
+   "$^{18}_{16}\\mathrm{S}^{2-}$",
+   "$^{34}_{18}\\mathrm{Ar}$"
+  ],
+  "answer": "A",
+  "explanation": "The 16 protons make it sulfur, and the nucleon number is 16 + 18 = 34. There are two more electrons than protons, so the charge is 2−. Choosing argon comes from using the number of electrons instead of the number of protons."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-2.3.2",
+  "difficulty": "Standard",
+  "prompt": "Two particles have the symbols $^{40}_{20}\\mathrm{Ca}^{2+}$ and $^{40}_{18}\\mathrm{Ar}$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Deduce the numbers of protons, neutrons and electrons in the calcium ion.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Deduce the number of neutrons in the argon atom.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Apart from nucleon number, state which number is the same for both particles.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Protons 20; neutrons 40 − 20 = 20; electrons 20 − 2 = 18.\n(b) 40 − 18 = 22 neutrons.\n(c) The number of electrons: both have 18.",
+  "mark_scheme": "(a) 20 protons (1); 20 neutrons (1); 18 electrons (1). (b) 22 (1). (c) number of electrons / 18 electrons (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.3.4",
+  "difficulty": "Standard",
+  "prompt": "A sample of gallium contains 60% gallium-69 and 40% gallium-71. What is the relative atomic mass of gallium in this sample?",
+  "options": [
+   "69.4",
+   "69.8",
+   "70.0",
+   "70.2"
+  ],
+  "answer": "B",
+  "explanation": "$\\frac{(60 \\times 69) + (40 \\times 71)}{100} = 69.8$. The answer must be closer to 69, the more abundant isotope. Taking a simple average gives 70.0, and swapping the percentages gives 70.2."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Rhenium has two isotopes, rhenium-185 and rhenium-187. Its relative atomic mass is 186.2. What percentage of rhenium atoms are rhenium-187?",
+  "options": [
+   "40%",
+   "50%",
+   "60%",
+   "80%"
+  ],
+  "answer": "C",
+  "explanation": "Let the fraction of rhenium-187 be $x$. Then $185(1 - x) + 187x = 186.2$, so $2x = 1.2$ and $x = 0.60$, which is 60%. The value 40% is the percentage of rhenium-185."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "CH-0620-2.3.4",
+  "difficulty": "Standard",
+  "prompt": "A sample of magnesium contains 79% magnesium-24, 10% magnesium-25 and 11% magnesium-26. Calculate the relative atomic mass of magnesium in this sample. Give your answer to one decimal place.",
+  "marks": 3,
+  "model_answer": "$A_r = \\frac{(79 \\times 24) + (10 \\times 25) + (11 \\times 26)}{100} = \\frac{1896 + 250 + 286}{100} = \\frac{2432}{100} = 24.32$, which is 24.3 to one decimal place.",
+  "mark_scheme": "multiplies each nucleon number by its abundance (1); adds and divides by 100, 24.32 (1); 24.3 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.4.5",
+  "difficulty": "Standard",
+  "prompt": "Which particles are the nearest neighbours of a potassium ion inside a crystal of potassium bromide?",
+  "options": [
+   "Bromide ions only",
+   "Potassium ions only",
+   "One bromide ion only",
+   "Potassium and bromide ions equally"
+  ],
+  "answer": "A",
+  "explanation": "Positive and negative ions alternate in the lattice, so each potassium ion is surrounded on all sides by bromide ions. It is not paired with a single bromide ion."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.4.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A student says that a crystal of sodium chloride is made of many NaCl molecules packed together. Which statement corrects the student?",
+  "options": [
+   "The crystal is a regular lattice of alternating ions",
+   "Each sodium ion is joined only to the chloride ion it gave an electron to",
+   "The crystal is a random mixture of positive and negative ions",
+   "The crystal is a regular lattice of atoms sharing electrons"
+  ],
+  "answer": "A",
+  "explanation": "An ionic solid is a giant lattice in which positive and negative ions alternate regularly, so no separate molecules exist. An ion attracts all the oppositely charged ions around it, whichever atom its electron went to."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-2.4.5",
+  "difficulty": "Standard",
+  "prompt": "Magnesium oxide has a giant ionic lattice. Describe the arrangement of the particles in solid magnesium oxide, and state what the word \"giant\" means here.",
+  "marks": 4,
+  "model_answer": "Solid magnesium oxide contains $\\mathrm{Mg^{2+}}$ ions and $\\mathrm{O^{2-}}$ ions. They are in a regular arrangement in which the positive and negative ions alternate. \"Giant\" means that this pattern continues in all directions for a very large number of ions, rather than forming small separate molecules.",
+  "mark_scheme": "contains positive magnesium ions and negative oxide ions (1); regular arrangement (1); positive and negative ions alternate (1); giant: the pattern continues in all directions / contains a very large number of ions (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.4.1",
+  "difficulty": "Intro",
+  "prompt": "Barium is in Group II of the Periodic Table. What happens when a barium atom forms an ion?",
+  "options": [
+   "It gains two electrons and becomes a cation",
+   "It gains two electrons and becomes an anion",
+   "It loses two electrons and becomes a cation",
+   "It loses two electrons and becomes an anion"
+  ],
+  "answer": "C",
+  "explanation": "A barium atom loses its two outer electrons. It then has two more protons than electrons, so the ion is positive, and positive ions are called cations."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.4.1",
+  "difficulty": "Standard",
+  "prompt": "A selenium particle contains 34 protons and 36 electrons. What is this particle?",
+  "options": [
+   "A cation with a charge of 2+",
+   "An anion with a charge of 2−",
+   "An anion with a charge of 36−",
+   "A neutral atom of selenium"
+  ],
+  "answer": "B",
+  "explanation": "There are two more negative electrons than positive protons, so the charge is 2− and the particle is an anion. The charge is the difference between the two numbers, not the number of electrons."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-2.4.1",
+  "difficulty": "Standard",
+  "prompt": "Rubidium is in Group I and sulfur is in Group VI. Describe how an atom of each element forms an ion. For each ion, give its symbol with its charge and state whether it is a cation or an anion.",
+  "marks": 4,
+  "model_answer": "A rubidium atom loses its one outer electron to form $\\mathrm{Rb^{+}}$, which is a cation. A sulfur atom gains two electrons to fill its outer shell and forms $\\mathrm{S^{2-}}$, which is an anion.",
+  "mark_scheme": "rubidium loses one electron (1); $\\mathrm{Rb^{+}}$ and cation (1); sulfur gains two electrons (1); $\\mathrm{S^{2-}}$ and anion (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.4.2",
+  "difficulty": "Intro",
+  "prompt": "What holds the particles together in solid lithium fluoride?",
+  "options": [
+   "Pairs of electrons shared between lithium and fluorine",
+   "Strong attraction between oppositely charged ions",
+   "Weak attraction between neighbouring molecules",
+   "Attraction between positive ions and mobile electrons"
+  ],
+  "answer": "B",
+  "explanation": "Lithium fluoride contains $\\mathrm{Li^{+}}$ and $\\mathrm{F^{-}}$ ions, and an ionic bond is the strong electrostatic attraction between opposite charges. Shared pairs of electrons are found in covalent bonds."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.4.2",
+  "difficulty": "Standard",
+  "prompt": "Which two particles can be held together by an ionic bond?",
+  "options": [
+   "$\\mathrm{Ba^{2+}}$ and $\\mathrm{Na^{+}}$",
+   "$\\mathrm{Cl^{-}}$ and $\\mathrm{O^{2-}}$",
+   "$\\mathrm{Ba^{2+}}$ and $\\mathrm{O^{2-}}$",
+   "$\\mathrm{Cl}$ and $\\mathrm{O}$"
+  ],
+  "answer": "C",
+  "explanation": "An ionic bond needs oppositely charged ions. Two positive ions or two negative ions repel each other, and neutral atoms of non-metals form covalent bonds instead."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-2.4.2",
+  "difficulty": "Standard",
+  "prompt": "A student writes: \"An ionic bond is the transfer of an electron from a metal to a non-metal.\" Explain why this is not a correct definition, and give the correct one.",
+  "marks": 3,
+  "model_answer": "The transfer of electrons is how the ions are formed; it is not the bond itself. An ionic bond is the strong electrostatic attraction between oppositely charged ions.",
+  "mark_scheme": "electron transfer forms the ions but is not the bond (1); strong electrostatic attraction (1); between oppositely charged ions (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.4.6",
+  "difficulty": "Standard",
+  "prompt": "An aluminium atom has the electronic configuration 2,8,3 and a fluorine atom has 2,7. How are electrons transferred when aluminium fluoride forms?",
+  "options": [
+   "One aluminium atom gives three electrons to one fluorine atom",
+   "One aluminium atom gives one electron to each of three fluorine atoms",
+   "Three aluminium atoms each give one electron to one fluorine atom",
+   "Three fluorine atoms each give one electron to one aluminium atom"
+  ],
+  "answer": "B",
+  "explanation": "Aluminium must lose three electrons, but each fluorine atom has room for only one more. One aluminium atom therefore supplies three fluorine atoms, which gives $\\mathrm{AlF_{3}}$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.4.6",
+  "difficulty": "ExamLevel",
+  "prompt": "In a dot-and-cross diagram for calcium oxide, the electrons from calcium are drawn as crosses and the electrons from oxygen as dots. What should the outer shell of the oxide ion contain?",
+  "options": [
+   "Six dots and two crosses",
+   "Seven dots and one cross",
+   "Two dots and six crosses",
+   "Eight dots and no crosses"
+  ],
+  "answer": "A",
+  "explanation": "An oxygen atom has six outer electrons of its own, drawn as dots. It gains two electrons from calcium, drawn as crosses, which gives a full outer shell of eight."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-2.4.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Lithium (electronic configuration 2,1) reacts with nitrogen (electronic configuration 2,5) to form the ionic compound lithium nitride. Describe the changes in electronic configuration that take place, and deduce the formula of lithium nitride.",
+  "marks": 5,
+  "model_answer": "Each lithium atom loses its one outer electron and forms a $\\mathrm{Li^{+}}$ ion with the configuration 2. Each nitrogen atom gains three electrons and forms a $\\mathrm{N^{3-}}$ ion with the configuration 2,8. One nitrogen atom needs electrons from three lithium atoms, so the formula is $\\mathrm{Li_{3}N}$.",
+  "mark_scheme": "each lithium atom loses one electron (1); $\\mathrm{Li^{+}}$ with configuration 2 (1); each nitrogen atom gains three electrons (1); $\\mathrm{N^{3-}}$ with configuration 2,8 (1); $\\mathrm{Li_{3}N}$ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.4.3",
+  "difficulty": "Standard",
+  "prompt": "A potassium atom, 2,8,8,1, reacts with a fluorine atom, 2,7. What are the electronic configurations of the two ions formed?",
+  "options": [
+   "Potassium 2,8,8 and fluoride 2,8",
+   "Potassium 2,8,8 and fluoride 2,7",
+   "Potassium 2,8,8,2 and fluoride 2,6",
+   "Potassium 2,8,7 and fluoride 2,8"
+  ],
+  "answer": "A",
+  "explanation": "Potassium loses its one outer electron, leaving 2,8,8. Fluorine gains that electron to become 2,8. Both ions then have the electronic configuration of a noble gas."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.4.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Which description of the lithium ion is correct for a dot-and-cross diagram of lithium chloride that shows all the electrons?",
+  "options": [
+   "One shell of two electrons, with a charge of 1+",
+   "One shell with one electron, with a charge of 1+",
+   "Two shells, two and one electrons, with no charge",
+   "Two shells, two and eight electrons, with a charge of 1−"
+  ],
+  "answer": "A",
+  "explanation": "A lithium atom is 2,1. It loses its outer electron, so only the first shell is occupied, by two electrons. With three protons and two electrons, the charge is 1+."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-2.4.3",
+  "difficulty": "Standard",
+  "prompt": "Sodium has the electronic configuration 2,8,1 and fluorine has 2,7. Describe the dot-and-cross diagram you would draw to show the ions in sodium fluoride. Include the electrons in every shell and the charges.",
+  "marks": 4,
+  "model_answer": "The sodium ion is drawn with two shells containing 2 and 8 electrons, in brackets with a 1+ charge. The fluoride ion is also drawn with two shells containing 2 and 8 electrons, in brackets with a 1− charge. In its outer shell, seven electrons have one symbol, such as dots, and one has the other symbol, a cross, to show that it came from sodium.",
+  "mark_scheme": "sodium ion 2,8 (1); fluoride ion 2,8 (1); one electron in the outer shell of fluoride shown with the symbol used for sodium (1); charges 1+ on sodium and 1− on fluoride (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.4.7",
+  "difficulty": "ExamLevel",
+  "prompt": "Magnesium oxide melts at about 2850 °C and sodium chloride melts at about 800 °C. Both have giant ionic lattices. What is the best explanation for the difference?",
+  "options": [
+   "Magnesium oxide has stronger forces between its molecules",
+   "The attraction between $\\mathrm{Mg^{2+}}$ and $\\mathrm{O^{2-}}$ is stronger",
+   "Magnesium oxide has more covalent bonds to break",
+   "The electrons in magnesium oxide are more delocalised"
+  ],
+  "answer": "B",
+  "explanation": "Ions with charges of 2+ and 2− attract each other more strongly than ions with charges of 1+ and 1−, so more energy is needed to separate them. Neither compound contains molecules, covalent bonds or delocalised electrons."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.4.7",
+  "difficulty": "Standard",
+  "prompt": "Solid potassium iodide does not conduct electricity, but molten potassium iodide does. What changes when it melts?",
+  "options": [
+   "Its ions become free to move",
+   "Its electrons become free to move",
+   "Its atoms turn into ions",
+   "Its molecules split into atoms"
+  ],
+  "answer": "A",
+  "explanation": "The ions are already there in the solid, but they are held in fixed positions. Melting frees them to move and carry charge. In ionic compounds the current is carried by ions, not by free electrons."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-2.4.7",
+  "difficulty": "ExamLevel",
+  "prompt": "Potassium chloride melts at 770 °C. A circuit with a lamp is used to test it. The lamp stays off when the electrodes touch a dry crystal, but lights when the crystal is dissolved in water and the electrodes are placed in the solution.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain, in terms of structure and bonding, why potassium chloride has a high melting point.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Explain the two results with the lamp.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Potassium chloride is a giant lattice of oppositely charged ions. There are strong electrostatic attractions between the ions, so a large amount of energy is needed to overcome them.\n(b) In the crystal the ions are held in fixed positions and cannot carry charge. In solution the ions are free to move, so they carry the current and the lamp lights.",
+  "mark_scheme": "(a) giant lattice of ions (1); strong electrostatic attraction between oppositely charged ions (1); large amount of energy needed to overcome it (1). (b) in the solid the ions cannot move (1); in solution the ions are free to move and carry charge (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.4.4",
+  "difficulty": "Standard",
+  "prompt": "Which set of properties belongs to an ionic compound?",
+  "options": [
+   "Melts at 86 °C; does not conduct as a solid or when molten",
+   "Melts at 860 °C; conducts when molten but not as a solid",
+   "Melts at 1060 °C; conducts as a solid and when molten",
+   "Melts at 1700 °C; does not conduct as a solid or when molten"
+  ],
+  "answer": "B",
+  "explanation": "Ionic compounds have high melting points and conduct when molten or dissolved, but not when solid. A substance that also conducts as a solid is a metal or graphite."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.4.4",
+  "difficulty": "Intro",
+  "prompt": "Calcium chloride is an ionic compound. In which form will it conduct electricity well?",
+  "options": [
+   "Large dry crystals",
+   "A finely ground dry powder",
+   "A dry pellet pressed from powder",
+   "A solution in water"
+  ],
+  "answer": "D",
+  "explanation": "Ionic compounds conduct when aqueous or molten. Grinding or pressing changes the size and shape of the solid, but it is still solid and still a poor conductor."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-2.4.4",
+  "difficulty": "Standard",
+  "prompt": "A white crystalline solid might be an ionic compound. Describe three pieces of evidence, from tests on melting and on electrical conductivity, that together would support this idea.",
+  "marks": 3,
+  "model_answer": "The solid should have a high melting point, so it should not melt when heated gently. It should not conduct electricity when it is solid. It should conduct electricity when it is melted or dissolved in water.",
+  "mark_scheme": "high melting point / does not melt on gentle heating (1); does not conduct when solid (1); conducts when molten or in aqueous solution (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.5.1",
+  "difficulty": "Intro",
+  "prompt": "How are electrons involved in the bond between the two atoms in a fluorine molecule, $\\mathrm{F_{2}}$?",
+  "options": [
+   "One atom gives an electron to the other",
+   "One pair of electrons is shared by the atoms",
+   "All the outer electrons are shared by the atoms",
+   "One electron moves freely between the atoms"
+  ],
+  "answer": "B",
+  "explanation": "Each fluorine atom has seven outer electrons and needs one more. Each atom contributes one electron to a shared pair, which is a single covalent bond. The other outer electrons are not shared."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.5.1",
+  "difficulty": "Standard",
+  "prompt": "In a molecule of hydrogen bromide, HBr, both atoms have noble gas electronic configurations. Which noble gases do the hydrogen and bromine atoms match?",
+  "options": [
+   "Helium and krypton",
+   "Neon and krypton",
+   "Helium and argon",
+   "Neon and argon"
+  ],
+  "answer": "A",
+  "explanation": "By sharing one pair, hydrogen has two electrons, like helium. Bromine is in Period 4 and gains a share in one more electron, which gives it the configuration of krypton, at the end of the same period."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-2.5.1",
+  "difficulty": "Standard",
+  "prompt": "Two iodine atoms join to form an $\\mathrm{I_{2}}$ molecule, but two xenon atoms do not join together. Iodine is in Group VII and xenon is in Group VIII. Explain this difference in terms of outer shell electrons.",
+  "marks": 3,
+  "model_answer": "An iodine atom has seven outer electrons, one short of a full shell. Two iodine atoms share a pair of electrons, which is a covalent bond, so that each has a noble gas configuration. A xenon atom already has a full outer shell, so it has no need to share electrons.",
+  "mark_scheme": "iodine atom has seven outer electrons / needs one more (1); two iodine atoms share a pair of electrons, giving each a full outer shell (1); xenon already has a full outer shell, so does not share electrons (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.5.2",
+  "difficulty": "Standard",
+  "prompt": "In a molecule of ammonia, $\\mathrm{NH_{3}}$, how many of the electrons in the outer shell of nitrogen are not used in bonding?",
+  "options": [
+   "0",
+   "2",
+   "3",
+   "5"
+  ],
+  "answer": "B",
+  "explanation": "Nitrogen has five outer electrons and uses three of them in three shared pairs with hydrogen. That leaves two electrons, which form one non-bonding pair."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.5.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Phosphorus is in Group V and chlorine is in Group VII. What surrounds the phosphorus atom in a dot-and-cross diagram of $\\mathrm{PCl_{3}}$?",
+  "options": [
+   "Three shared pairs and one non-bonding pair",
+   "Three shared pairs and no non-bonding pairs",
+   "Five shared pairs and no non-bonding pairs",
+   "Four shared pairs and one non-bonding pair"
+  ],
+  "answer": "A",
+  "explanation": "Phosphorus has five outer electrons. Three are used in single bonds to three chlorine atoms, and the other two stay as a non-bonding pair, giving eight electrons in total. Leaving out the non-bonding pair is the common mistake."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-2.5.2",
+  "difficulty": "Standard",
+  "prompt": "Sulfur is in Group VI. Describe the arrangement of outer shell electrons in a molecule of hydrogen sulfide, $\\mathrm{H_{2}S}$, as it would appear in a dot-and-cross diagram.",
+  "marks": 3,
+  "model_answer": "The sulfur atom shares one pair of electrons with each of the two hydrogen atoms. In each shared pair, one electron comes from sulfur and one from hydrogen. The sulfur atom also has two non-bonding pairs, so it has eight outer electrons, and each hydrogen atom has two.",
+  "mark_scheme": "one shared pair between sulfur and each hydrogen atom (1); each shared pair has one electron from sulfur and one from hydrogen (1); two non-bonding pairs on sulfur (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.5.4",
+  "difficulty": "Standard",
+  "prompt": "How many electrons are shared between the two atoms in a molecule of nitrogen, $\\mathrm{N_{2}}$?",
+  "options": [
+   "2",
+   "3",
+   "6",
+   "10"
+  ],
+  "answer": "C",
+  "explanation": "Each nitrogen atom has five outer electrons and needs three more, so the atoms form a triple bond. A triple bond is three shared pairs, which is six electrons. The number 3 counts pairs, not electrons."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.5.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A dot-and-cross diagram of methanol, $\\mathrm{CH_{3}OH}$, shows the outer electrons of every atom. How many shared pairs and non-bonding pairs are there in the whole molecule?",
+  "options": [
+   "Four shared pairs and two non-bonding pairs",
+   "Five shared pairs and one non-bonding pair",
+   "Five shared pairs and two non-bonding pairs",
+   "Six shared pairs and no non-bonding pairs"
+  ],
+  "answer": "C",
+  "explanation": "There are three C–H bonds, one C–O bond and one O–H bond, which makes five shared pairs. Oxygen has six outer electrons and uses two in bonding, so it keeps two non-bonding pairs."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-2.5.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Describe the arrangement of outer shell electrons in a molecule of ethene, $\\mathrm{C_{2}H_{4}}$, and explain how it gives each carbon atom eight outer electrons.",
+  "marks": 4,
+  "model_answer": "The two carbon atoms share two pairs of electrons with each other, which is a double covalent bond. Each carbon atom also shares one pair with each of two hydrogen atoms. Each carbon atom therefore has four electrons in the double bond and four in the two C–H bonds, which makes eight. There are no non-bonding pairs.",
+  "mark_scheme": "two shared pairs / double bond between the carbon atoms (1); each carbon shares one pair with each of two hydrogen atoms (1); no non-bonding pairs on carbon (1); 4 electrons from C=C and 4 from two C–H bonds make 8 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.5.3",
+  "difficulty": "Standard",
+  "prompt": "Which substance is most likely to be made of simple molecules?",
+  "options": [
+   "One that melts at −95 °C and does not conduct as a liquid",
+   "One that melts at 714 °C and conducts as a liquid",
+   "One that melts at 1085 °C and conducts as a solid",
+   "One that melts at 1710 °C and does not conduct as a solid"
+  ],
+  "answer": "A",
+  "explanation": "Simple molecular compounds have low melting points and are poor conductors. A very high melting point with no conductivity suggests a giant covalent structure instead."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.5.3",
+  "difficulty": "Intro",
+  "prompt": "Candle wax is made of simple molecules and melts at about 60 °C. Why is its melting point low?",
+  "options": [
+   "The covalent bonds between its atoms are weak",
+   "The forces between its molecules are weak",
+   "The attractions between its ions are weak",
+   "The bonds between its metal atoms are weak"
+  ],
+  "answer": "B",
+  "explanation": "Melting only separates the molecules from one another, and the forces between molecules are weak. The covalent bonds inside the molecules are strong and do not break when wax melts."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-2.5.3",
+  "difficulty": "Standard",
+  "prompt": "Sulfur hexafluoride, $\\mathrm{SF_{6}}$, is a gas at room temperature. It is used to surround electrical switches because it does not conduct. Describe how the structure and bonding of $\\mathrm{SF_{6}}$ account for it being a gas at room temperature and for its poor electrical conductivity.",
+  "marks": 4,
+  "model_answer": "Sulfur hexafluoride is made of simple molecules, with covalent bonds between the atoms in each one. The forces between the molecules are weak, so little energy is needed to separate them and the compound is a gas at room temperature. The molecules have no overall charge and there are no free electrons or ions, so nothing can carry a current.",
+  "mark_scheme": "simple molecules / covalent bonds within the molecules (1); weak forces between molecules (1); little energy needed to separate them (1); no mobile charged particles / no free ions or electrons (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.5.5",
+  "difficulty": "Standard",
+  "prompt": "What must be overcome when liquid methane, $\\mathrm{CH_{4}}$, boils?",
+  "options": [
+   "Only the C–H bonds in the molecules",
+   "Only the forces between the molecules",
+   "The C–H bonds, then the forces between molecules",
+   "The attractions between carbon ions and hydrogen ions"
+  ],
+  "answer": "B",
+  "explanation": "Methane gas still consists of $\\mathrm{CH_{4}}$ molecules, so no covalent bonds have been broken. Boiling overcomes only the weak intermolecular forces."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.5.5",
+  "difficulty": "ExamLevel",
+  "prompt": "The boiling points of three elements are: chlorine −34 °C, bromine 59 °C, iodine 184 °C. All three are made of diatomic molecules. Why do the boiling points increase in this order?",
+  "options": [
+   "The covalent bond in each molecule gets stronger",
+   "The number of covalent bonds per molecule increases",
+   "The forces between the molecules get stronger",
+   "The charge on each molecule gets larger"
+  ],
+  "answer": "C",
+  "explanation": "Boiling separates whole molecules, so the boiling point depends on the forces between them. These forces are stronger for the larger molecules. Every molecule here has just one covalent bond, and that bond is not broken on boiling."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-2.5.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Solid carbon dioxide turns into a gas at −78 °C. A student concludes: \"The bonds between carbon and oxygen must be very weak.\" Explain why the conclusion is wrong, and explain why solid carbon dioxide does not conduct electricity.",
+  "marks": 4,
+  "model_answer": "The bonds between carbon and oxygen are strong covalent bonds, and they do not break when the solid turns into a gas. Only the weak intermolecular forces between the carbon dioxide molecules are overcome, and this needs little energy. The solid does not conduct because its molecules are neutral, so there are no free electrons or ions to carry charge.",
+  "mark_scheme": "covalent bonds between carbon and oxygen are strong / are not broken (1); weak intermolecular forces are overcome (1); this needs little energy (1); no free electrons or ions to carry charge (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.6.3",
+  "difficulty": "Standard",
+  "prompt": "Both $\\mathrm{SiO_{2}}$ and $\\mathrm{CO_{2}}$ contain covalent bonds. How do their structures differ?",
+  "options": [
+   "$\\mathrm{SiO_{2}}$ is a giant lattice; $\\mathrm{CO_{2}}$ is separate molecules",
+   "$\\mathrm{SiO_{2}}$ is separate molecules; $\\mathrm{CO_{2}}$ is a giant lattice",
+   "$\\mathrm{SiO_{2}}$ is a lattice of ions; $\\mathrm{CO_{2}}$ is separate molecules",
+   "$\\mathrm{SiO_{2}}$ is layers of atoms; $\\mathrm{CO_{2}}$ is a giant lattice"
+  ],
+  "answer": "A",
+  "explanation": "In silicon(IV) oxide the covalent bonds continue from atom to atom through the whole crystal. Carbon dioxide consists of small separate molecules. Similar formulae do not mean similar structures."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.6.3",
+  "difficulty": "ExamLevel",
+  "prompt": "In silicon(IV) oxide every silicon atom is bonded to four oxygen atoms. Why is the formula $\\mathrm{SiO_{2}}$ and not $\\mathrm{SiO_{4}}$?",
+  "options": [
+   "Only two of the four bonds are covalent",
+   "Each oxygen atom is bonded to two silicon atoms",
+   "Each silicon atom forms two double bonds",
+   "Two oxygen atoms are lost when the lattice forms"
+  ],
+  "answer": "B",
+  "explanation": "Each oxygen atom is shared between two silicon atoms, so only half of each one belongs to a given silicon atom. Four halves make two oxygen atoms for every silicon atom."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-2.6.3",
+  "difficulty": "Standard",
+  "prompt": "Quartz is a form of silicon(IV) oxide. Describe its structure and bonding. Include the number of bonds formed by each type of atom.",
+  "marks": 4,
+  "model_answer": "Quartz has a giant covalent structure. Each silicon atom is joined by strong covalent bonds to four oxygen atoms, arranged tetrahedrally around it. Each oxygen atom is joined to two silicon atoms. This arrangement continues throughout the crystal.",
+  "mark_scheme": "giant structure (1); covalent bonds between silicon and oxygen atoms (1); each silicon bonded to four oxygen atoms (1); each oxygen bonded to two silicon atoms (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.6.1",
+  "difficulty": "Intro",
+  "prompt": "How many covalent bonds does each carbon atom form in diamond and in graphite?",
+  "options": [
+   "Diamond three, graphite three",
+   "Diamond three, graphite four",
+   "Diamond four, graphite three",
+   "Diamond four, graphite four"
+  ],
+  "answer": "C",
+  "explanation": "In diamond each carbon atom is bonded to four others in a tetrahedral arrangement. In graphite each is bonded to three others, which makes flat layers of hexagons."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.6.1",
+  "difficulty": "Standard",
+  "prompt": "Which feature is found in the structure of graphite but not in the structure of diamond?",
+  "options": [
+   "Strong covalent bonds between atoms",
+   "Weak forces between layers of atoms",
+   "Atoms of a single element",
+   "A giant arrangement of atoms"
+  ],
+  "answer": "B",
+  "explanation": "Graphite is made of layers with only weak forces between them. Diamond has no layers, because its covalent bonds extend in three dimensions. Both are giant covalent structures of carbon."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-2.6.1",
+  "difficulty": "Standard",
+  "prompt": "Compare the structures of diamond and graphite. Give one similarity and three differences.",
+  "marks": 4,
+  "model_answer": "Both are giant structures in which carbon atoms are joined by strong covalent bonds. In diamond each carbon atom is bonded to four others, but in graphite each is bonded to three. The atoms in diamond form a three-dimensional tetrahedral lattice, whereas those in graphite form flat layers of hexagons. Graphite has delocalised electrons and weak forces between its layers, but diamond has neither.",
+  "mark_scheme": "similarity: both giant covalent structures / both contain strong covalent bonds between carbon atoms (1); four bonds per atom in diamond and three in graphite (1); diamond is tetrahedral and graphite has layers of hexagons (1); graphite has delocalised electrons or weak forces between layers, diamond does not (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.6.2",
+  "difficulty": "Standard",
+  "prompt": "A locksmith puffs powdered graphite into a stiff lock to make the key turn easily. Which feature of graphite makes it suitable?",
+  "options": [
+   "Its layers can slide over one another",
+   "Its atoms are joined by weak covalent bonds",
+   "Its electrons can move along the layers",
+   "Its atoms are arranged tetrahedrally"
+  ],
+  "answer": "A",
+  "explanation": "Only weak forces act between the layers of graphite, so the layers slide and reduce friction. Its delocalised electrons explain why it conducts, not why it is slippery, and the covalent bonds within its layers are strong."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.6.2",
+  "difficulty": "Standard",
+  "prompt": "Diamond tips are fitted to drills used on concrete. Which property and reason explain this use?",
+  "options": [
+   "It is hard, because its layers are packed closely",
+   "It is hard, because each atom has four strong bonds",
+   "It conducts, because its electrons are delocalised",
+   "It is hard, because its ions attract strongly"
+  ],
+  "answer": "B",
+  "explanation": "Each carbon atom in diamond is held by four strong covalent bonds in a rigid three-dimensional lattice, so the material is very hard. Diamond has no layers, no ions and no delocalised electrons."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-2.6.2",
+  "difficulty": "ExamLevel",
+  "prompt": "An inventor suggests using diamond for the electrodes in an electrolysis cell and graphite for the edge of a glass cutter. Explain, in terms of structure and bonding, why neither idea would work.",
+  "marks": 4,
+  "model_answer": "In diamond all four outer electrons of each carbon atom are used in covalent bonds. There are no delocalised electrons to carry charge, so diamond cannot act as an electrode. In graphite the atoms are in layers with only weak forces between them. The layers slide over one another, so graphite is too soft to cut glass.",
+  "mark_scheme": "diamond: all outer electrons are used in bonding / no delocalised electrons (1); so it does not conduct electricity (1); graphite: layers with weak forces between them (1); layers slide, so it is too soft to cut (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.6.4",
+  "difficulty": "Standard",
+  "prompt": "Which property do diamond and silicon(IV) oxide share because of their similar structures?",
+  "options": [
+   "They dissolve easily in water",
+   "They conduct electricity when solid",
+   "They have very high melting points",
+   "They feel soft and slippery"
+  ],
+  "answer": "C",
+  "explanation": "Both are giant covalent lattices, so many strong covalent bonds must be broken to melt them. Softness and electrical conductivity are properties of graphite, which has layers and delocalised electrons."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.6.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Diamond and silicon(IV) oxide are both very hard. Which feature of their structures explains this?",
+  "options": [
+   "Layers of atoms with strong forces between the layers",
+   "Positive and negative ions in a regular lattice",
+   "A rigid tetrahedral network of strong covalent bonds",
+   "Small molecules packed closely by strong forces"
+  ],
+  "answer": "C",
+  "explanation": "In both substances strong covalent bonds link the atoms tetrahedrally throughout the solid, so the atoms are difficult to move apart. Neither has layers, ions or separate molecules."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-2.6.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Sand grains, which are mostly silicon(IV) oxide, are glued to paper to smooth wood. Diamond powder is used to polish gemstones. State two physical properties, other than appearance, that these substances have in common, and explain each one in terms of structure and bonding.",
+  "marks": 4,
+  "model_answer": "Both are very hard, because their atoms are held in a rigid giant lattice by strong covalent bonds. Both have very high melting points, because a large amount of energy is needed to break the many strong covalent bonds.",
+  "mark_scheme": "both hard (1); atoms held rigidly in a giant tetrahedral lattice by strong covalent bonds (1); both have high melting points (1); much energy needed to break many strong covalent bonds (1). Accept for one pair: both are non-conductors, as there are no mobile electrons or ions"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.7.1",
+  "difficulty": "Intro",
+  "prompt": "Which particles attract one another to hold a piece of zinc together?",
+  "options": [
+   "Positive ions and negative ions",
+   "Positive ions and delocalised electrons",
+   "Neutral atoms and delocalised electrons",
+   "Neutral atoms sharing pairs of electrons"
+  ],
+  "answer": "B",
+  "explanation": "In a metal the outer electrons leave their atoms and become delocalised, which leaves positive ions. Metallic bonding is the attraction between these ions and the \"sea\" of electrons."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.7.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Each magnesium atom releases both of its outer electrons in the metal. What does a tiny piece of magnesium made from 100 atoms contain?",
+  "options": [
+   "100 $\\mathrm{Mg}$ atoms and 200 delocalised electrons",
+   "100 $\\mathrm{Mg^{2+}}$ ions and 100 delocalised electrons",
+   "100 $\\mathrm{Mg^{2+}}$ ions and 200 delocalised electrons",
+   "200 $\\mathrm{Mg^{+}}$ ions and 200 delocalised electrons"
+  ],
+  "answer": "C",
+  "explanation": "Each atom becomes one $\\mathrm{Mg^{2+}}$ ion and releases two electrons, so 100 atoms give 100 ions and 200 delocalised electrons. The charges balance: 200 positive and 200 negative."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-2.7.1",
+  "difficulty": "Standard",
+  "prompt": "Describe the structure and bonding in solid aluminium.",
+  "marks": 4,
+  "model_answer": "Aluminium has a giant lattice of positive ions in a regular arrangement. The outer electrons of the atoms are delocalised and form a \"sea\" of electrons that moves through the lattice. The bonding is the electrostatic attraction between the positive ions and the delocalised electrons.",
+  "mark_scheme": "giant lattice / regular arrangement (1); of positive ions (1); delocalised or \"sea\" of electrons (1); electrostatic attraction between the ions and the electrons (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.7.2",
+  "difficulty": "Standard",
+  "prompt": "Gold can be hammered into very thin sheets without breaking. Which explanation is correct?",
+  "options": [
+   "The layers of ions slide while the electrons still hold them together",
+   "The weak covalent bonds between the atoms break easily",
+   "The delocalised electrons move from one end to the other",
+   "The gold ions are squashed into thinner shapes by the hammer"
+  ],
+  "answer": "A",
+  "explanation": "When gold is hammered, layers of positive ions slide over one another. The delocalised electrons move with them and continue to attract the ions, so the metal does not break. The ions themselves do not change shape."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-2.7.2",
+  "difficulty": "Standard",
+  "prompt": "A copper wire conducts electricity, but a solid crystal of copper(II) chloride does not. Which statement explains this?",
+  "options": [
+   "The wire has mobile ions; the crystal has fixed electrons",
+   "The wire has mobile electrons; the crystal has fixed ions",
+   "The wire has charged atoms; the crystal has neutral atoms",
+   "The wire has mobile atoms; the crystal has no charged particles"
+  ],
+  "answer": "B",
+  "explanation": "Metals conduct because their delocalised electrons can move. In a solid ionic crystal the charged particles are ions, and they are held in fixed positions. The positive ions in a metal also stay in place."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-2.7.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Overhead power cables are made by pulling aluminium into long wires. Explain, in terms of structure and bonding, why aluminium can be pulled into wires and why the wires conduct electricity.",
+  "marks": 5,
+  "model_answer": "Aluminium consists of layers of positive ions in a sea of delocalised electrons. When the metal is pulled, the layers of ions can slide over one another. The attraction between the ions and the delocalised electrons is not destroyed, so the metal changes shape without breaking. The delocalised electrons are free to move through the lattice, so they can carry charge along the wire.",
+  "mark_scheme": "positive ions in layers / regular lattice (1); layers can slide over one another (1); attraction to delocalised electrons is maintained, so the metal does not break (1); delocalised electrons (1); are free to move and carry charge (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.1.1",
+  "difficulty": "Intro",
+  "prompt": "What is the formula of ammonium sulfate?",
+  "options": [
+   "$\\mathrm{NH_{4}SO_{4}}$",
+   "$\\mathrm{(NH_{4})_{2}SO_{4}}$",
+   "$\\mathrm{(NH_{3})_{2}SO_{4}}$",
+   "$\\mathrm{NH_{4}(SO_{4})_{2}}$"
+  ],
+  "answer": "B",
+  "explanation": "The ammonium ion is $\\mathrm{NH_{4}^{+}}$ and the sulfate ion is $\\mathrm{SO_{4}^{2-}}$, so two ammonium ions are needed for each sulfate ion. Writing $\\mathrm{NH_{3}}$ confuses ammonium with ammonia."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.1.1",
+  "difficulty": "Standard",
+  "prompt": "In which choice does the name match the formula?",
+  "options": [
+   "Sulfur dioxide, $\\mathrm{SO_{3}}$",
+   "Calcium oxide, $\\mathrm{CaCO_{3}}$",
+   "Nitric acid, $\\mathrm{HNO_{3}}$",
+   "Ammonia, $\\mathrm{NH_{4}^{+}}$"
+  ],
+  "answer": "C",
+  "explanation": "Nitric acid is $\\mathrm{HNO_{3}}$. Sulfur dioxide is $\\mathrm{SO_{2}}$, calcium oxide is $\\mathrm{CaO}$ and ammonia is $\\mathrm{NH_{3}}$; $\\mathrm{NH_{4}^{+}}$ is the ammonium ion."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-3.1.1",
+  "difficulty": "Standard",
+  "prompt": "At a lime works, limestone (calcium carbonate) is heated to make quicklime (calcium oxide) and carbon dioxide. Water is then added to the quicklime to make slaked lime (calcium hydroxide). Write the formulae of calcium carbonate, calcium oxide, carbon dioxide and calcium hydroxide.",
+  "marks": 4,
+  "model_answer": "Calcium carbonate is $\\mathrm{CaCO_{3}}$, calcium oxide is $\\mathrm{CaO}$, carbon dioxide is $\\mathrm{CO_{2}}$ and calcium hydroxide is $\\mathrm{Ca(OH)_{2}}$.",
+  "mark_scheme": "$\\mathrm{CaCO_{3}}$ (1); $\\mathrm{CaO}$ (1); $\\mathrm{CO_{2}}$ (1); $\\mathrm{Ca(OH)_{2}}$ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.1.5",
+  "difficulty": "Standard",
+  "prompt": "Hydrazine, a rocket fuel, has the molecular formula $\\mathrm{N_{2}H_{4}}$. What is its empirical formula?",
+  "options": [
+   "$\\mathrm{N_{2}H_{4}}$",
+   "$\\mathrm{NH_{4}}$",
+   "$\\mathrm{NH_{2}}$",
+   "$\\mathrm{NH}$"
+  ],
+  "answer": "C",
+  "explanation": "The empirical formula is the simplest whole number ratio of atoms. Dividing 2 : 4 by 2 gives 1 : 2, so it is $\\mathrm{NH_{2}}$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Which two compounds have the same empirical formula?",
+  "options": [
+   "$\\mathrm{CH_{4}}$ and $\\mathrm{C_{2}H_{6}}$",
+   "$\\mathrm{C_{2}H_{4}}$ and $\\mathrm{C_{4}H_{8}}$",
+   "$\\mathrm{C_{2}H_{2}}$ and $\\mathrm{C_{2}H_{4}}$",
+   "$\\mathrm{CO}$ and $\\mathrm{CO_{2}}$"
+  ],
+  "answer": "B",
+  "explanation": "Both $\\mathrm{C_{2}H_{4}}$ and $\\mathrm{C_{4}H_{8}}$ simplify to $\\mathrm{CH_{2}}$. Containing the same elements, or being in the same family, is not enough: the simplest ratio of atoms must be identical."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-3.1.5",
+  "difficulty": "Standard",
+  "prompt": "Define the term empirical formula. Give the empirical formula of the oxide $\\mathrm{P_{4}O_{10}}$, and explain why the formula of calcium fluoride, $\\mathrm{CaF_{2}}$, is always an empirical formula.",
+  "marks": 4,
+  "model_answer": "The empirical formula is the simplest whole number ratio of the different atoms or ions in a compound. The empirical formula of $\\mathrm{P_{4}O_{10}}$ is $\\mathrm{P_{2}O_{5}}$. Calcium fluoride is a giant ionic lattice with no molecules, so its formula can only show the simplest ratio of ions, one $\\mathrm{Ca^{2+}}$ to two $\\mathrm{F^{-}}$.",
+  "mark_scheme": "simplest whole number ratio (1); of the different atoms or ions in a compound (1); $\\mathrm{P_{2}O_{5}}$ (1); calcium fluoride is ionic / has no molecules, so its formula shows only the ratio of ions (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.1.2",
+  "difficulty": "Intro",
+  "prompt": "Urea is a fertiliser with the formula $\\mathrm{CO(NH_{2})_{2}}$. How many atoms are there in one molecule of urea?",
+  "options": [
+   "5",
+   "6",
+   "8",
+   "10"
+  ],
+  "answer": "C",
+  "explanation": "There are one carbon atom, one oxygen atom, two nitrogen atoms and four hydrogen atoms, which makes 8. The 2 outside the bracket multiplies both the nitrogen and the hydrogen inside it."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.1.2",
+  "difficulty": "Standard",
+  "prompt": "The structure of ethanoic acid can be written as $\\mathrm{CH_{3}COOH}$. What is its molecular formula?",
+  "options": [
+   "$\\mathrm{CH_{2}O}$",
+   "$\\mathrm{C_{2}H_{3}O_{2}}$",
+   "$\\mathrm{C_{2}H_{4}O_{2}}$",
+   "$\\mathrm{C_{2}H_{4}O}$"
+  ],
+  "answer": "C",
+  "explanation": "Counting all the atoms gives two carbon, four hydrogen and two oxygen. $\\mathrm{CH_{2}O}$ is the simplest ratio, not the number of atoms in one molecule, and $\\mathrm{C_{2}H_{3}O_{2}}$ misses the hydrogen at the end."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-3.1.2",
+  "difficulty": "Standard",
+  "prompt": "One molecule of caffeine contains 8 carbon atoms, 10 hydrogen atoms, 4 nitrogen atoms and 2 oxygen atoms. Define molecular formula, write the molecular formula of caffeine, and explain why $\\mathrm{C_{4}H_{5}N_{2}O}$ is not its molecular formula.",
+  "marks": 4,
+  "model_answer": "The molecular formula is the number and type of different atoms in one molecule. For caffeine it is $\\mathrm{C_{8}H_{10}N_{4}O_{2}}$. The formula $\\mathrm{C_{4}H_{5}N_{2}O}$ has the same ratio of atoms, but it shows only half the number of atoms that are in one molecule.",
+  "mark_scheme": "number and type of different atoms (1); in one molecule (1); $\\mathrm{C_{8}H_{10}N_{4}O_{2}}$ (1); $\\mathrm{C_{4}H_{5}N_{2}O}$ shows only the ratio / half the actual number of atoms (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.1.6",
+  "difficulty": "Standard",
+  "prompt": "Iron(III) sulfate contains $\\mathrm{Fe^{3+}}$ and $\\mathrm{SO_{4}^{2-}}$ ions. What is its formula?",
+  "options": [
+   "$\\mathrm{FeSO_{4}}$",
+   "$\\mathrm{Fe_{3}(SO_{4})_{2}}$",
+   "$\\mathrm{Fe_{2}(SO_{4})_{3}}$",
+   "$\\mathrm{Fe(SO_{4})_{3}}$"
+  ],
+  "answer": "C",
+  "explanation": "The charges must balance. Two $\\mathrm{Fe^{3+}}$ ions give 6+ and three $\\mathrm{SO_{4}^{2-}}$ ions give 6−. Writing each charge beside its own ion, instead of balancing them, gives $\\mathrm{Fe_{3}(SO_{4})_{2}}$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A model of part of an ionic lattice has 4 ions of a metal M and 8 fluoride ions, $\\mathrm{F^{-}}$. The model has no overall charge. What are the formula of the compound and the charge on the metal ion?",
+  "options": [
+   "$\\mathrm{M_{4}F_{8}}$, with ions of charge 2+",
+   "$\\mathrm{MF_{2}}$, with ions of charge 2+",
+   "$\\mathrm{MF_{2}}$, with ions of charge 1+",
+   "$\\mathrm{M_{2}F}$, with ions of charge 1+"
+  ],
+  "answer": "B",
+  "explanation": "The ratio 4 : 8 simplifies to 1 : 2, so the formula is $\\mathrm{MF_{2}}$. Eight fluoride ions have a total charge of 8−, so the four metal ions must each be 2+. Ionic formulae give the simplest ratio, not the number of ions in the model."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-3.1.6",
+  "difficulty": "Standard",
+  "prompt": "Use the charges on the ions, or the numbers of ions given, to deduce each formula.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Magnesium nitride contains $\\mathrm{Mg^{2+}}$ and $\\mathrm{N^{3-}}$ ions. Deduce its formula and show how the charges balance.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Ammonium phosphate contains $\\mathrm{NH_{4}^{+}}$ and $\\mathrm{PO_{4}^{3-}}$ ions. Deduce its formula.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "A model of a chromium oxide lattice contains 12 chromium ions and 18 oxide ions. Deduce its formula.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Three $\\mathrm{Mg^{2+}}$ ions have a total charge of 6+ and two $\\mathrm{N^{3-}}$ ions have a total charge of 6−, so the formula is $\\mathrm{Mg_{3}N_{2}}$.\n(b) $\\mathrm{(NH_{4})_{3}PO_{4}}$\n(c) 12 : 18 simplifies to 2 : 3, so the formula is $\\mathrm{Cr_{2}O_{3}}$.",
+  "mark_scheme": "(a) total charges 6+ and 6− (1); $\\mathrm{Mg_{3}N_{2}}$ (1). (b) $\\mathrm{(NH_{4})_{3}PO_{4}}$ (1). (c) $\\mathrm{Cr_{2}O_{3}}$ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.1.3",
+  "difficulty": "Intro",
+  "prompt": "In a molecular model, one black ball (carbon) is joined to two white balls (hydrogen) and two green balls (chlorine). What is the formula of the compound?",
+  "options": [
+   "$\\mathrm{CHCl}$",
+   "$\\mathrm{C_{2}H_{2}Cl_{2}}$",
+   "$\\mathrm{CH_{2}Cl_{2}}$",
+   "$\\mathrm{CH_{4}Cl_{2}}$"
+  ],
+  "answer": "C",
+  "explanation": "The model has one carbon atom, two hydrogen atoms and two chlorine atoms, so the formula is $\\mathrm{CH_{2}Cl_{2}}$. No number is written for the single carbon atom."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-3.1.3",
+  "difficulty": "Standard",
+  "prompt": "A model shows a chain of three carbon atoms. Each end carbon is joined to three hydrogen atoms and the middle carbon is joined to two. What is the formula of the compound?",
+  "options": [
+   "$\\mathrm{C_{3}H_{5}}$",
+   "$\\mathrm{C_{3}H_{6}}$",
+   "$\\mathrm{C_{3}H_{8}}$",
+   "$\\mathrm{C_{3}H_{9}}$"
+  ],
+  "answer": "C",
+  "explanation": "There are three carbon atoms and 3 + 2 + 3 = 8 hydrogen atoms. Counting only one end gives 5, and giving every carbon three hydrogen atoms gives 9."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-3.1.3",
+  "difficulty": "Standard",
+  "prompt": "A box contains models of identical molecules. The models use 5 sulfur atoms and 15 oxygen atoms altogether, and each molecule contains one sulfur atom. Deduce how many molecules are in the box and the formula of the compound. Explain your reasoning.",
+  "marks": 3,
+  "model_answer": "Each molecule has one sulfur atom, so 5 sulfur atoms means there are 5 molecules. The 15 oxygen atoms are shared equally, which gives 15 ÷ 5 = 3 oxygen atoms in each molecule. The formula is $\\mathrm{SO_{3}}$.",
+  "mark_scheme": "5 molecules (1); 15 ÷ 5 = 3 oxygen atoms per molecule (1); $\\mathrm{SO_{3}}$ (1)"
+ }
+]

@@ -1,0 +1,1403 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.4.9",
+  "difficulty": "Intro",
+  "prompt": "In the document known as his Testament, Lenin commented on several leading Communists. What was his main worry about Stalin?",
+  "options": [
+   "He had gathered great power and might misuse it",
+   "He had opposed the seizure of power in October 1917",
+   "He was too self-confident and absorbed in paperwork",
+   "He wanted to spread revolution abroad too quickly"
+  ],
+  "answer": "A",
+  "explanation": "Lenin wrote that Stalin, as General Secretary, had concentrated enormous power in his hands, and later added that he was too rude and should be removed. The remark about over-confidence was aimed at Trotsky, and the reminder about October 1917 at Zinoviev and Kamenev."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.4.9",
+  "difficulty": "ExamLevel",
+  "prompt": "In May 1924 Zinoviev and Kamenev helped to persuade leading Communists that Lenin's criticisms of Stalin should not be made public. What best explains why they protected him?",
+  "options": [
+   "They had been named by Lenin as his successors",
+   "They thought Stalin alone could end the Civil War",
+   "They wanted Stalin to replace them in the Politburo",
+   "They saw Trotsky as a greater threat than Stalin"
+  ],
+  "answer": "D",
+  "explanation": "Zinoviev and Kamenev were working with Stalin to keep Trotsky from power, and they underestimated Stalin himself. Lenin had named no successor, and the Civil War was already over."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DC.4.9",
+  "difficulty": "Standard",
+  "prompt": "Explain why Lenin's death in January 1924 was followed by a struggle for power and not by a smooth change of leader.",
+  "marks": 4,
+  "model_answer": "Lenin had not chosen a successor, and his Testament found fault with all the leading candidates. The Communist Party had no agreed rules for replacing him, so in theory the Politburo would lead together. In practice its members were rivals, and several of them feared that Trotsky, who had led the Red Army, would make himself a dictator. They also disagreed about policy, especially about how long to keep the New Economic Policy, so personal rivalry became mixed with real arguments about the future.",
+  "mark_scheme": "Lenin named no successor, or criticised all the main candidates in his Testament (1); there was no agreed method of choosing a leader, only a collective leadership of the Politburo (1); personal rivalry or fear, such as fear of Trotsky's link with the Red Army (1); disagreement over policy, such as the future of the NEP or world revolution (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.4.10",
+  "difficulty": "Standard",
+  "prompt": "At Party Congresses in the mid-1920s Trotsky was often a better speaker than Stalin, yet he regularly lost the votes. How did Stalin's post as General Secretary help to cause this?",
+  "options": [
+   "He could order the Red Army to surround the Congress hall",
+   "He could dismiss Politburo members without holding a vote",
+   "He could promote supporters who then attended as delegates",
+   "He could change Party policy without consulting the Congress"
+  ],
+  "answer": "C",
+  "explanation": "The General Secretary controlled appointments, so local officials who chose or became delegates often owed their careers to Stalin. He did not command the army, and in the 1920s he still needed votes to defeat his rivals."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.4.10",
+  "difficulty": "ExamLevel",
+  "prompt": "Between 1924 and 1927 Stalin sided with Bukharin in defending the New Economic Policy. In 1928 he began to attack it, and Bukharin with it. What does this change best suggest about how Stalin rose to power?",
+  "options": [
+   "He depended on Trotsky's support to defeat the right of the Party",
+   "He used policy disputes to isolate one set of rivals at a time",
+   "He avoided taking any side until all his rivals had been defeated",
+   "He followed the policy that Lenin had laid down in his Testament"
+  ],
+  "answer": "B",
+  "explanation": "With Bukharin's help Stalin defeated Trotsky, Zinoviev and Kamenev, who wanted faster industrialisation. Once they were gone he turned on Bukharin. He did take sides, but he changed them when it suited him, and Trotsky was already in exile within the USSR in 1928."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DC.4.10",
+  "difficulty": "ExamLevel",
+  "prompt": "'Stalin became leader by 1928 because his rivals made mistakes.' How far do you agree? Explain your answer.",
+  "marks": 6,
+  "model_answer": "His rivals certainly helped him. Trotsky seemed arrogant, did not build a group of supporters and missed Lenin's funeral, which made him look disrespectful. Zinoviev and Kamenev thought Stalin was dull and harmless, so they helped him against Trotsky and joined Trotsky only in 1926, when it was too late. However, Stalin also had real strengths. As General Secretary he had appointed many officials, so he could count on votes in the Party. He presented himself as Lenin's loyal follower, and 'Socialism in One Country' appealed to people tired of war more than world revolution did. I agree only partly, because the mistakes gave him opportunities, but it was his control of the Party that allowed him to use them.",
+  "mark_scheme": "Agree, up to 3 marks: Trotsky was seen as arrogant, failed to build support or missed Lenin's funeral (1); Zinoviev and Kamenev underestimated Stalin (1); they united with Trotsky too late, in 1926 (1). Disagree, up to 2 marks: Stalin used his post as General Secretary to place supporters and win votes (1); he had popular ideas or posed as Lenin's heir, for example 'Socialism in One Country' (1). Judgement: a supported decision on how far mistakes mattered compared with Stalin's own strengths (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.4.11",
+  "difficulty": "Intro",
+  "prompt": "Which event in December 1934 did Stalin use to justify a wave of arrests inside the Communist Party?",
+  "options": [
+   "The execution of Marshal Tukhachevsky",
+   "The arrival of Trotsky in Mexico City",
+   "The murder of Sergei Kirov in Leningrad",
+   "The death of Lenin at his house in Gorki"
+  ],
+  "answer": "C",
+  "explanation": "Kirov, the popular Party leader in Leningrad, was shot on 1 December 1934, and Stalin claimed that the murder was part of a wide plot. Lenin had died in 1924, and Trotsky reached Mexico and Tukhachevsky was shot only in 1937."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.4.11",
+  "difficulty": "Standard",
+  "prompt": "A Soviet painter in 1936 wants an official exhibition to accept a new work. Which subject would best fit the rules of 'socialist realism'?",
+  "options": [
+   "Bold abstract shapes suggesting the speed of a factory",
+   "Ragged peasants searching an empty field for grain",
+   "A quiet village church surrounded by falling snow",
+   "Cheerful collective farmers bringing in a record harvest"
+  ],
+  "answer": "D",
+  "explanation": "Socialist realism had to be easy to understand and to show Soviet life as heroic and happy. Abstract art was condemned as something ordinary workers could not follow, while hunger and religion were subjects the regime wanted hidden."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DC.4.11",
+  "difficulty": "Standard",
+  "prompt": "Explain how the Purges of the 1930s both strengthened Stalin's position and weakened the Soviet Union.",
+  "marks": 4,
+  "model_answer": "The Purges strengthened Stalin because Old Bolsheviks such as Zinoviev, Kamenev and Bukharin, who might have replaced him, were tried and shot. Ordinary people were so afraid of arrest by the NKVD that few dared to criticise him. The country was weakened, however, because thousands of experienced army officers were removed, including Marshal Tukhachevsky, which left the Red Army badly led when war came. Industry also suffered, since many engineers and managers were arrested and others were too frightened to use their initiative.",
+  "mark_scheme": "Possible rivals were removed, with an example such as Zinoviev, Kamenev or Bukharin (1); fear of arrest or the camps silenced opposition (1); the armed forces lost many experienced officers (1); the economy, science or government lost skilled people or became afraid to show initiative (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.4.12",
+  "difficulty": "Intro",
+  "prompt": "Soviet coal output was about 35 million tonnes in 1927-28 and about 64 million tonnes in 1932. The First Five-Year Plan had set a target of 75 million tonnes. Which conclusion do these figures support?",
+  "options": [
+   "Output more than doubled, so the target was passed",
+   "Output nearly doubled, although the target was missed",
+   "Output stood still, so the plan achieved nothing",
+   "Output rose slightly, because the target was too low"
+  ],
+  "answer": "B",
+  "explanation": "A rise from 35 to 64 million tonnes is growth of a little over 80 per cent, which is nearly double, but it falls 11 million tonnes short of 75. A missed target could still go with very rapid growth."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.4.12",
+  "difficulty": "Standard",
+  "prompt": "Many of the great new industrial centres of the 1930s, such as Magnitogorsk, were built in or beyond the Ural Mountains. Which pair of advantages did this give the Soviet Union?",
+  "options": [
+   "Nearness to minerals and distance from a western invasion",
+   "Easy trade with Germany and control over the Polish border",
+   "A mild climate and a large population of skilled workers",
+   "Nearness to the richest farmland and to the Black Sea ports"
+  ],
+  "answer": "A",
+  "explanation": "The Urals had huge deposits of iron ore, and factories there were hard for an enemy from the west to reach. Conditions were harsh and skilled workers were scarce, so labour had to be brought in."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DC.4.12",
+  "difficulty": "Standard",
+  "prompt": "Explain why collectivisation could be seen as a success by Stalin but as a disaster by many peasants.",
+  "marks": 4,
+  "model_answer": "For Stalin, collectivisation gave the state control of the grain supply, so it could feed the growing towns and export grain to pay for foreign machinery. It also destroyed the kulaks and brought the countryside under Communist control. For peasants it meant losing their land and animals, and those labelled as kulaks were deported or shot. Grain was still taken when harvests failed, and millions starved in the famine of 1932-33, especially in Ukraine.",
+  "mark_scheme": "The state could take grain to feed workers or to export for machinery (1); it removed the kulaks or private farming and gave the Party control of the countryside (1); peasants lost land, animals or freedom, or were deported as kulaks (1); requisitioning and disruption led to famine and millions of deaths in 1932-33 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.4.13",
+  "difficulty": "Standard",
+  "prompt": "In 1936 a new Soviet family law banned most abortions, made divorce harder and gave payments to mothers of very large families. The state was also opening nurseries so that mothers could work. What did it want from women?",
+  "options": [
+   "To replace men as leaders of the Communist Party",
+   "To raise more children while continuing to work",
+   "To leave the factories and return to the home",
+   "To marry later and spend longer in education"
+  ],
+  "answer": "B",
+  "explanation": "The law was designed to increase the birth rate, while nurseries kept women in the workforce that the Five-Year Plans needed. In practice this gave many women a double burden, and few reached the top of the Party."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DC.4.13",
+  "difficulty": "ExamLevel",
+  "prompt": "In 1937 about 170,000 Soviet Koreans were moved by force from the Pacific coast to Central Asia, although most had committed no crime. What was the official reason for treating a whole people in this way?",
+  "options": [
+   "They had refused to learn or to speak Russian",
+   "They were needed to defend the border with China",
+   "They might act as spies for the Japanese empire",
+   "They had led a revolt in support of Trotsky"
+  ],
+  "answer": "C",
+  "explanation": "Japan ruled Korea and had troops in neighbouring Manchuria, so Stalin's government claimed that Koreans near the border could shelter Japanese spies. It shows how an ethnic minority could be punished as a group, without evidence against individuals."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DC.4.13",
+  "difficulty": "Standard",
+  "prompt": "Compare the lives of a Stakhanovite worker in Moscow and a peasant family labelled as kulaks in the 1930s.",
+  "marks": 4,
+  "model_answer": "Stakhanovites were rewarded for beating their targets. They might receive higher pay, a better flat and holidays, and newspapers praised them as heroes. A kulak family was treated as an enemy of the people. Its land and animals were taken, and it could be deported to Siberia or a labour camp, where many died. The difference shows that a person's treatment depended on how useful or how dangerous the state thought they were.",
+  "mark_scheme": "Stakhanovites received material rewards such as higher pay, better housing or holidays (1); they were praised in propaganda (1); kulaks lost their land, animals or home (1); kulaks were deported, imprisoned or killed (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.1.1",
+  "difficulty": "Standard",
+  "prompt": "How did the First World War help to prepare the way for the American boom of the 1920s?",
+  "options": [
+   "American firms took over markets that Europe could not supply",
+   "The United States received large reparations from Germany",
+   "American factories were rebuilt after heavy wartime bombing",
+   "European governments cancelled what the United States owed them"
+  ],
+  "answer": "A",
+  "explanation": "While European industry was tied up in the war, American firms sold to its customers and Europe borrowed from American banks. The debts ran the other way from the one suggested: Europe owed the United States."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Economists sometimes say that a boom 'feeds itself'. Which chain of events in the 1920s is the best example of this?",
+  "options": [
+   "Tariffs make foreign goods dearer, so Europe buys fewer American goods",
+   "Share buyers borrow from brokers, so prices rise above their real value",
+   "Tractors raise the output of farms, so the price of wheat falls each year",
+   "Car sales create jobs in steel and rubber, so more workers can buy goods"
+  ],
+  "answer": "D",
+  "explanation": "In a self-feeding boom, extra demand creates jobs and wages, which create more demand. The other chains did happen, but each one led to a weakness in the economy."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DD.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "'Republican government policies were the main reason for the economic boom of the 1920s.' How far do you agree? Explain your answer.",
+  "marks": 6,
+  "model_answer": "Government policy did help. The Fordney-McCumber tariff of 1922 protected American firms from foreign competition. Taxes were cut, which left businesses and the rich with more to invest, and the Republicans avoided regulating business. However, other causes were at least as important. The United States already had plentiful oil, coal and iron, as well as a large population to buy goods. New methods, especially the moving assembly line, made products such as cars much cheaper, and hire purchase let people buy them without saving first. I think the policies encouraged the boom but did not create it, because there would have been little to protect without cheap mass-produced goods that people wanted.",
+  "mark_scheme": "Agree, up to 3 marks: tariffs protected American industry (1); low taxes left money for spending or investment (1); laissez-faire meant few controls on business (1). Disagree, up to 2 marks, for other causes explained: natural resources or a large home market (1); mass production, new industries, credit or advertising (1). Judgement: a supported decision on the importance of policy compared with another cause (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.1.2",
+  "difficulty": "Intro",
+  "prompt": "Four Americans own businesses in 1925. Which owner is most likely to be enjoying rapid growth in sales?",
+  "options": [
+   "The owner of a tyre factory in Akron, Ohio",
+   "The owner of a small wheat farm in Kansas",
+   "The owner of a coal mine in West Virginia",
+   "The owner of a cotton mill in Massachusetts"
+  ],
+  "answer": "A",
+  "explanation": "Tyres were needed for the fast-growing car industry. Coal faced competition from oil and gas, cotton from artificial fibres and cheaper Southern mills, and wheat prices were low."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.1.2",
+  "difficulty": "Standard",
+  "prompt": "The United States used more energy in the 1920s than ever before, yet many coal mines closed or cut wages. What best explains this?",
+  "options": [
+   "Cheap European coal was allowed in without a tariff",
+   "The government had taken over the largest mines",
+   "Nearly all the coal in the Appalachians had been used",
+   "Customers were changing to oil, gas and electricity"
+  ],
+  "answer": "D",
+  "explanation": "New sources of power took customers from coal while too many mines went on producing, so prices and wages fell. There was no shortage of coal, and the Republicans favoured tariffs and private ownership."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DD.1.2",
+  "difficulty": "Standard",
+  "prompt": "In the 1920s sales of rayon, an artificial fibre, rose quickly while many cotton mills struggled. Explain why two parts of the same clothing trade had such different fortunes.",
+  "marks": 4,
+  "model_answer": "Rayon was a new product that looked like silk but cost much less, so it suited the fashions of the time, such as stockings. It was made in modern factories that needed fewer workers, which kept costs low. Cotton mills often used old machinery and there were too many of them, so they produced more than they could sell. Demand also fell because women's dresses were shorter and used less material.",
+  "mark_scheme": "Rayon was cheap or fashionable compared with silk or cotton (1); it was made by modern methods with lower labour costs (1); cotton suffered from overproduction, old machinery or strong competition (1); demand for cotton fell as fashions changed or customers chose artificial fibres (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.1.3",
+  "difficulty": "Intro",
+  "prompt": "Suppose a Kansas farmer sold 2,000 bushels of wheat at \\$2 a bushel in 1919. In 1922, using a new tractor, the farmer sold 3,000 bushels at \\$1 a bushel. Which problem of American farming does this illustrate?",
+  "options": [
+   "Smaller harvests were pushing prices up",
+   "Higher prices drove customers to Canada",
+   "Larger harvests could bring in less money",
+   "Machines reduced the size of the harvest"
+  ],
+  "answer": "C",
+  "explanation": "Income fell from \\$4,000 to \\$3,000 although the harvest was half as big again. As thousands of farmers grew more, prices fell, and each farmer still had to pay for the machinery."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Congress twice passed a bill under which the government would buy surplus crops to keep farm prices up. President Coolidge vetoed it both times, in 1927 and 1928. Which belief best explains his decision?",
+  "options": [
+   "Farmers should be made to join large collective farms",
+   "The government should not interfere with market prices",
+   "The government should give its money to city workers first",
+   "American farmers were not yet growing enough food"
+  ],
+  "answer": "B",
+  "explanation": "Coolidge believed in laissez-faire, so he opposed using federal money to fix prices. The McNary-Haugen Bill had been proposed precisely because farmers were growing too much."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DD.1.3",
+  "difficulty": "Standard",
+  "prompt": "Explain why American farmers in the 1920s were producing more food at a time when they had fewer customers for it.",
+  "marks": 4,
+  "model_answer": "During the war farmers had been encouraged to plough more land, and many borrowed to do so. Tractors and combine harvesters then raised output further. At the same time Europe's own farms recovered after the war, so it needed less American grain. When the United States put tariffs on foreign goods, other countries replied with tariffs of their own, which made American crops harder to sell abroad.",
+  "mark_scheme": "More land had been farmed because of wartime demand (1); machinery such as tractors or combine harvesters raised output (1); European farming recovered after the war (1); foreign tariffs or competition from countries such as Canada reduced exports, or Prohibition cut demand for barley and grapes (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.1.4",
+  "difficulty": "Intro",
+  "prompt": "A Black family moves from a cotton farm in Mississippi to Chicago in 1925. Which description best fits what many such families found?",
+  "options": [
+   "Higher wages than before, but poor housing and the worst jobs",
+   "Lower wages than before, but equal treatment by employers",
+   "Good housing in the suburbs, but no schools for children",
+   "Skilled factory jobs, but laws keeping them from voting"
+  ],
+  "answer": "A",
+  "explanation": "Northern cities paid better than sharecropping, but Black workers were usually given low-paid jobs and crowded into areas with high rents. Laws and tests that kept Black citizens from voting were a feature of the Southern states."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "It has been estimated that in 1929 about 60 per cent of American families had incomes below \\$2,000, the sum thought necessary for a basic standard of living. A student writes, 'So the boom was a myth.' What is the best criticism of the student?",
+  "options": [
+   "The boom helped poor families more than it helped the rich",
+   "The estimate shows that most families were becoming poorer",
+   "The boom was real, but its benefits were shared unequally",
+   "The estimate proves that American industry was not growing"
+  ],
+  "answer": "C",
+  "explanation": "Output, profits and sales did grow strongly, so the boom was not a myth. The estimate describes how incomes were spread in one year; it cannot show that families were poorer than before."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DD.1.4",
+  "difficulty": "Standard",
+  "prompt": "Explain why Native Americans and recent immigrants gained little from the prosperity of the 1920s.",
+  "marks": 4,
+  "model_answer": "Many Native Americans lived on reservations where the soil was poor, and much of their best land had passed to white settlers or companies. They had few schools or jobs that would let them earn more. Recent immigrants, often from southern and eastern Europe, usually had to take the lowest-paid work, for example in construction. They also met prejudice from employers and were often the first to lose their jobs.",
+  "mark_scheme": "Native Americans lived on poor land or had lost their best land (1); they had poor education or few jobs on the reservations (1); immigrants were concentrated in low-paid or unskilled work (1); discrimination limited immigrants' chances or made their jobs insecure (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.2.1",
+  "difficulty": "Intro",
+  "prompt": "In 1920 there were hardly any radio stations in the United States, but by 1929 about 10 million homes had a set. How did radio help to create a shared national culture?",
+  "options": [
+   "Towns were no longer able to publish local newspapers",
+   "Listeners had to travel to city theatres to hear programmes",
+   "The government used one state station to control opinion",
+   "People in distant states heard the same music and adverts"
+  ],
+  "answer": "D",
+  "explanation": "Networks such as NBC, set up in 1926, broadcast the same programmes across the country. American radio was run by private companies and paid for by advertising, not by the state."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A historian argues that only part of the nation experienced the 'Roaring Twenties'. Which evidence supports this argument best?",
+  "options": [
+   "Huge crowds went to see Babe Ruth play baseball",
+   "Most farms had no electricity at the end of the decade",
+   "Cinemas sold tens of millions of tickets every week",
+   "White visitors crowded into the jazz clubs of Harlem"
+  ],
+  "answer": "B",
+  "explanation": "Without electricity farm families could not use many of the appliances and entertainments linked with the decade. The other facts all show how popular the new entertainment was."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DD.2.1",
+  "difficulty": "Standard",
+  "prompt": "Describe how entertainment changed for people in American cities during the 1920s.",
+  "marks": 4,
+  "model_answer": "Cinema became hugely popular, and stars such as Charlie Chaplin and Clara Bow were famous across the country. In 1927 The Jazz Singer brought recorded speech to feature films. Jazz spread from Black musicians to a wide audience through clubs, records and the radio. Young people danced the Charleston, while large crowds watched sports such as baseball and boxing.",
+  "mark_scheme": "One mark for each change described, up to 4: growth of cinema or its stars (1); arrival of 'talkies' in 1927 (1); spread of jazz or new dances such as the Charleston (1); growth of radio (1); large crowds for sport or the rise of sporting heroes (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.2.2",
+  "difficulty": "Standard",
+  "prompt": "Many people in the United States and abroad protested when Sacco and Vanzetti were executed in 1927. Why did they think the trial had been unfair?",
+  "options": [
+   "The judge was hostile to the men's political beliefs",
+   "The men had been tried in secret by a military court",
+   "The jury was made up entirely of Italian anarchists",
+   "The men had been refused any lawyer to defend them"
+  ],
+  "answer": "A",
+  "explanation": "Judge Thayer was prejudiced against the two Italian immigrants because they were anarchists, and critics felt they were condemned for their beliefs and origins. They were defended by lawyers at an open trial before a jury."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.2.2",
+  "difficulty": "Intro",
+  "prompt": "In 1925 the teacher John Scopes was tried in Dayton, Tennessee, for teaching evolution. Which division in American society did the trial show most clearly?",
+  "options": [
+   "Native-born workers against immigrants from eastern Europe",
+   "Religious traditionalists against supporters of modern science",
+   "Supporters of Prohibition against those who wanted to end it",
+   "Factory owners against members of the new trade unions"
+  ],
+  "answer": "B",
+  "explanation": "Fundamentalist Christians supported the state law against teaching evolution, while many city people and newspapers mocked it. Scopes was convicted, but the case made the law look narrow-minded to much of the country."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DD.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "'Intolerance in the 1920s was mainly a problem of the rural South.' How far do you agree? Explain your answer.",
+  "marks": 6,
+  "model_answer": "There is evidence for this view. Segregation was enforced by law in the Southern states, and most lynchings took place there. The trial of John Scopes in Tennessee in 1925 also showed religious intolerance in the rural South. However, intolerance existed across the country. The Ku Klux Klan was very strong in Indiana and Oregon, not only in the South. In the North Black Americans faced discrimination in housing and jobs, and there had been a serious race riot in Chicago in 1919. The immigration quotas of 1921 and 1924 were national laws aimed at southern and eastern Europeans. I disagree overall. Racial violence was worst in the South, but national laws show that intolerance was widespread.",
+  "mark_scheme": "Agree, up to 2 marks: legal segregation or lynching was concentrated in the South (1); religious intolerance there, for example the Scopes trial (1). Disagree, up to 3 marks: the Klan was strong outside the South, for example in Indiana (1); discrimination or race riots in Northern cities (1); national measures such as immigration quotas or the Palmer Raids (1). Judgement: a supported decision on how widespread intolerance was (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.2.3",
+  "difficulty": "Standard",
+  "prompt": "Campaigners for Prohibition gained support after the United States entered the First World War in 1917. Which argument did the war make possible?",
+  "options": [
+   "Many soldiers had voted for Prohibition while they were in France",
+   "Banning alcohol would persuade Britain to repay its war debts",
+   "Many brewers had German names, so buying beer was unpatriotic",
+   "Alcohol taxes were no longer needed because the war was so cheap"
+  ],
+  "answer": "C",
+  "explanation": "Anti-German feeling was turned against brewing families of German origin, and campaigners also said that grain should be used for food. Taxes on alcohol had in fact been an important source of money for the government."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.2.3",
+  "difficulty": "Standard",
+  "prompt": "Which argument for repealing Prohibition was much more powerful in 1932 than it had been in 1925?",
+  "options": [
+   "Some police officers were accepting bribes",
+   "Gangsters were making fortunes from illegal alcohol",
+   "Large numbers of people were ignoring the law",
+   "Legal brewing would provide jobs and tax revenue"
+  ],
+  "answer": "D",
+  "explanation": "By 1932 the Depression had left millions out of work and reduced government income, so new jobs and taxes mattered greatly. Crime, law-breaking and bribery were already well-known problems in 1925."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DD.2.3",
+  "difficulty": "Standard",
+  "prompt": "Explain why it was so difficult to enforce Prohibition between 1920 and 1933.",
+  "marks": 4,
+  "model_answer": "The government employed only a few thousand agents at most, which was far too few for so large a country. Alcohol could be smuggled in across the long borders with Canada and Mexico or landed on the coast. Many ordinary people did not accept the law and willingly used speakeasies. The profits were so great that gangsters such as Al Capone could bribe police, judges and politicians to look away.",
+  "mark_scheme": "Too few enforcement agents for the size of the country (1); smuggling was easy across long borders and coasts, or alcohol was easy to make at home (1); much of the public was willing to break the law (1); officials were bribed or intimidated by gangsters (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.2.4",
+  "difficulty": "Intro",
+  "prompt": "Which change of 1920 gave a new legal right to American women in every state, whatever their job or income?",
+  "options": [
+   "The right to vote on the same terms as men",
+   "The right to keep a job after marriage",
+   "The right to equal pay for the same work",
+   "The right to free advice on birth control"
+  ],
+  "answer": "A",
+  "explanation": "The Nineteenth Amendment meant that no state could refuse someone the vote because of their sex, although racist rules still kept many Black women in the South from voting. Equal pay and job security after marriage were not guaranteed."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "The number of American women in paid work rose by about 2 million during the 1920s. Which fact would be most useful to a historian who argues that women's roles changed little?",
+  "options": [
+   "Some women became famous as film stars and athletes",
+   "Typing and shop work offered jobs that were once rare",
+   "Many young women bought clothes with their own wages",
+   "Most still held low-paid jobs and earned less than men"
+  ],
+  "answer": "D",
+  "explanation": "If women were kept in low-paid work, higher numbers did not mean equality. The other statements describe new opportunities or independence, so they support the opposite argument."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DD.2.4",
+  "difficulty": "Standard",
+  "prompt": "Compare how far life changed in the 1920s for a young office worker in New York and for a farmer's wife in rural Nebraska.",
+  "marks": 4,
+  "model_answer": "Life could change a good deal for the office worker. She earned her own money, and she might wear short skirts, smoke in public and go dancing without a chaperone. The farmer's wife was more likely to live as her mother had done. Without electricity she could not use the new washing machines or vacuum cleaners, and falling farm incomes left little to spend. Both could vote after 1920, but only the first had much new freedom in daily life.",
+  "mark_scheme": "The office worker had her own wage or independence (1); she had new social freedom, such as in dress, dancing or smoking (1); the farmer's wife had little access to labour-saving goods, or continued with traditional work (1); a direct comparison, such as rural poverty or traditional values limiting change, or both gaining the vote (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.3.1",
+  "difficulty": "Standard",
+  "prompt": "In September 1929 a clerk buys shares worth \\$1,000 'on the margin', paying \\$100 and borrowing the other \\$900 from a broker. In November the shares are sold for \\$700. How much must the clerk still find to repay the loan?",
+  "options": [
+   "\\$100",
+   "\\$200",
+   "\\$300",
+   "\\$900"
+  ],
+  "answer": "B",
+  "explanation": "The sale brings in \\$700 but the loan is \\$900, so \\$200 is still owed, and the \\$100 deposit is lost as well. The fall in value was \\$300, which is the clerk's total loss. This is why buying on the margin was so dangerous when prices fell."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Which piece of evidence best supports the view that the Crash had deeper causes than speculation?",
+  "options": [
+   "Share prices rose much faster than company profits in 1928",
+   "Many buyers planned to sell their shares within a few weeks",
+   "Factories had stocks of unsold goods before October 1929",
+   "Brokers lent more and more money to people buying shares"
+  ],
+  "answer": "C",
+  "explanation": "Unsold goods show that industry was producing more than people could buy, so company profits were likely to fall whatever happened on Wall Street. The other statements all describe speculation itself."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DD.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "'Speculation was the main cause of the Wall Street Crash.' How far do you agree? Explain your answer.",
+  "marks": 6,
+  "model_answer": "Speculation was very important. People bought shares only to sell them at a profit, so prices rose far above what companies were worth. Many bought on the margin with borrowed money, and when prices dipped in October 1929 they had to sell quickly, which turned a fall into a panic. However, there were weaknesses behind this. Factories were making more than could be sold, since most people who could afford cars and appliances already had them. Incomes were unequal, and foreign tariffs limited exports. By the summer of 1929 these problems were reducing production, which made some investors nervous. I think speculation was the main reason why the fall was so sudden and deep, but the weak economy explains why confidence broke.",
+  "mark_scheme": "Agree, up to 3 marks: shares were bought for quick profit, not for their real value (1); buying on the margin meant borrowed money was at risk (1); falling prices forced speculators to sell, causing panic (1). Disagree, up to 2 marks: overproduction or a saturated home market reduced profits (1); unequal incomes, weak exports or poorly regulated banks (1). Judgement: a supported decision on how far speculation was the main cause (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.3.2",
+  "difficulty": "Intro",
+  "prompt": "Many Americans who had never owned a share still lost their savings in the years after the Crash. How did this happen?",
+  "options": [
+   "Their banks had failed after making loans that were not repaid",
+   "Their savings were taken by the government to repay war debts",
+   "Their banks were forced to give savings to the unemployed",
+   "Their savings had been changed into shares by a new federal law"
+  ],
+  "answer": "A",
+  "explanation": "Banks had lent to speculators, businesses and farmers who could not repay, and frightened customers rushed to withdraw their money. Thousands of banks closed, and there was no federal insurance to protect deposits until the New Deal."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Prices in American shops fell sharply between 1929 and 1933, yet most shops sold fewer goods. Which explanation is best?",
+  "options": [
+   "Many people could afford only goods made in other countries",
+   "Factories had stopped making the cheaper kinds of goods",
+   "Hire purchase had been made illegal after the Crash",
+   "Many people had lost jobs, wages or confidence in the future"
+  ],
+  "answer": "D",
+  "explanation": "Lower prices did not help people with no income, and those still in work saved in case they lost their jobs. This lack of demand led to more closures. Hire purchase was not banned, and world trade was shrinking."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DD.3.2",
+  "difficulty": "Standard",
+  "prompt": "Explain how the fall in share prices in October 1929 led to a deep economic depression.",
+  "marks": 4,
+  "model_answer": "The Crash ruined many investors, who could not repay the money they had borrowed, so thousands of banks went out of business. The banks that survived were unwilling to lend, and some called in loans, which forced companies to close or cut back. Workers lost their jobs, and by 1933 about a quarter of the workforce was unemployed. Unemployed people bought less, so more factories cut production and the economy fell into a downward spiral.",
+  "mark_scheme": "Investors could not repay loans, so banks were damaged or failed (1); businesses could no longer borrow or had loans called in (1); firms cut production, wages or jobs, causing mass unemployment (1); lower spending caused further closures, a downward spiral (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.3.3",
+  "difficulty": "Intro",
+  "prompt": "In the early 1930s homeless Americans built settlements of scrap wood and metal on the edges of cities and called them 'Hoovervilles'. What message did the name carry?",
+  "options": [
+   "They wanted the President to visit their new town",
+   "They blamed the President for their poverty",
+   "They thanked the President for his building grants",
+   "They had been employed on the Hoover Dam"
+  ],
+  "answer": "B",
+  "explanation": "The name was a bitter joke at Herbert Hoover's expense, because many people felt that he had done too little to help. The settlements were not built with government money."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.3.3",
+  "difficulty": "Standard",
+  "prompt": "In 1932 unemployment among Black workers in many Northern cities was far higher than the national average. Which reason best explains this?",
+  "options": [
+   "Black workers were barred by federal law from working in factories",
+   "Black workers had refused to accept any cut in their wages",
+   "Employers often dismissed Black workers first and hired them last",
+   "Most Black workers had chosen to return to farming in the South"
+  ],
+  "answer": "C",
+  "explanation": "Discrimination meant that Black workers were 'last hired, first fired', and some lost low-paid jobs to white workers who were now desperate. There was no federal law keeping them out of factories."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DD.3.3",
+  "difficulty": "Standard",
+  "prompt": "Describe the effects of long-term unemployment on American families in the early 1930s.",
+  "marks": 4,
+  "model_answer": "Families that could not pay the rent or mortgage were evicted, and some moved into shacks in Hoovervilles. Many relied on soup kitchens and bread lines run by charities. Some men left home to look for work, travelling across the country illegally on goods trains. Young couples put off marriage and having children, so the marriage and birth rates fell.",
+  "mark_scheme": "One mark for each effect described, up to 4: loss of homes or life in Hoovervilles (1); hunger or dependence on charity (1); family members leaving to seek work, or families breaking up (1); fewer marriages or births (1); loss of self-respect or rising suicide rates (1); children leaving school or suffering poor health (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.3.4",
+  "difficulty": "Standard",
+  "prompt": "In July 1932 troops used tear gas to drive the 'Bonus Army' out of Washington and burned its camp. Why did this damage Hoover so badly in an election year?",
+  "options": [
+   "The marchers were Democrats who had come to hear Roosevelt speak",
+   "The marchers were bankers who had paid for Hoover's campaign",
+   "The marchers were foreign workers with the support of their embassies",
+   "The marchers were former soldiers who were poor and needed help"
+  ],
+  "answer": "D",
+  "explanation": "The marchers were veterans of the First World War asking for early payment of a promised bonus. Using the army against them made Hoover look heartless to millions of voters."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "In 1932 Roosevelt won 42 of the 48 states. Which fact would best support the argument that people voted for Roosevelt himself, and not simply against Hoover?",
+  "options": [
+   "Many voters believed that the Republicans cared only for the rich",
+   "As Governor of New York he had organised help for the unemployed",
+   "Crowds shouted insults and threw objects as Hoover's train passed",
+   "Unemployment had risen every year since Hoover became President"
+  ],
+  "answer": "B",
+  "explanation": "Roosevelt's record in New York gave voters a positive reason to trust him. The other facts all explain why people had turned against Hoover and his party."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DD.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "'Hoover lost the election of 1932; Roosevelt did not win it.' How far do you agree with this view? Explain your answer.",
+  "marks": 6,
+  "model_answer": "There is much truth in this. Hoover was blamed for the Depression, and with about a quarter of workers unemployed almost any opponent had a good chance. He seemed uncaring because he opposed direct federal relief, and the treatment of the Bonus Army in July 1932 made this worse. However, Roosevelt also won support for himself. He travelled thousands of miles by train and spoke with optimism, while Hoover appeared gloomy. He had already helped the unemployed as Governor of New York, and he promised a 'new deal' and an end to Prohibition. I agree to a large extent, because the Depression made a Republican victory very unlikely, but Roosevelt's hopeful campaign helped to make his victory so large.",
+  "mark_scheme": "Agree, up to 3 marks: Hoover was blamed for the Depression or for high unemployment (1); he was seen as doing too little or opposing direct relief (1); the Bonus Army affair damaged him (1). Disagree, up to 2 marks: Roosevelt's energetic, optimistic campaign (1); his record in New York or his promises of action and of ending Prohibition (1). Judgement: a supported decision comparing the two (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.4.1",
+  "difficulty": "Standard",
+  "prompt": "A Model T Ford cost about \\$850 in 1908 but under \\$300 by the mid-1920s. How could Ford charge so little and still make large profits?",
+  "options": [
+   "The assembly line cut the labour needed for each car",
+   "The company lowered its workers' pay every year",
+   "The cars were built abroad where wages were lower",
+   "The government paid part of the price of each car"
+  ],
+  "answer": "A",
+  "explanation": "The moving assembly line cut the time taken to build each car, so huge numbers could be sold at a small profit each. In 1914 Ford had actually raised pay to \\$5 a day to keep workers."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.4.1",
+  "difficulty": "Intro",
+  "prompt": "The Fordney-McCumber Act of 1922 raised taxes on imports. An American shop sells both French and American gloves. What was the government hoping would happen?",
+  "options": [
+   "French gloves would cost less, so customers would spend more",
+   "American gloves would be taxed, so the government could repay France",
+   "French gloves would cost more, so customers would buy American",
+   "American gloves would cost less, so France would import them"
+  ],
+  "answer": "C",
+  "explanation": "A tariff raises the price of imported goods so that home-made goods are more attractive. The weakness in the policy was that other countries could do the same to American exports."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "HI-0470-DD.4.1",
+  "difficulty": "Standard",
+  "prompt": "In the 1920s a family in Ohio could take home a washing machine after paying only a small deposit. In the same decade many railway companies were losing passengers and freight.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how hire purchase worked.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain how hire purchase helped factories to expand.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why the railways did not share fully in the boom.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The buyer paid a deposit and took the goods home at once. The rest of the price was then paid in regular instalments, usually with interest.\n(b) People could buy expensive goods without saving up first, so demand increased. Factories could then produce on a larger scale and take on more workers.\n(c) More people were travelling by car or bus, and lorries were carrying goods that had once gone by rail. New roads made these rivals quicker and more convenient, so railways lost business.",
+  "mark_scheme": "(a) The buyer paid a deposit and received the goods at once (1); the rest was paid in instalments over time, usually with interest (1). (b) More people could afford goods without saving, so demand rose (1); factories could mass-produce more or employ more workers (1). (c) Cars, buses or lorries competed for passengers and freight (1); this took away income, helped by road building or the convenience of road transport (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.4.2",
+  "difficulty": "Intro",
+  "prompt": "By 1929 there was about one car for every five people in the United States. Why might a car manufacturer have been worried by this figure?",
+  "options": [
+   "Too few workers knew how to build cars on a large scale",
+   "Most people still preferred to travel by horse and cart",
+   "Too few roads had been built for cars to be useful",
+   "Most people who could afford a car already owned one"
+  ],
+  "answer": "D",
+  "explanation": "The market was becoming saturated, so sales were likely to slow down. The poorer families who did not have cars could not easily afford them, even on credit."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.4.2",
+  "difficulty": "ExamLevel",
+  "prompt": "During the 1920s the amount each American factory worker produced rose by around a third, but wages rose much more slowly. Why was this a danger to the economy?",
+  "options": [
+   "Employers could not make the profits needed to buy machines",
+   "Workers could not afford to buy all the goods being made",
+   "Workers had to be replaced by immigrants on higher wages",
+   "Factories could not produce enough goods for their customers"
+  ],
+  "answer": "B",
+  "explanation": "If output grows much faster than wages, goods pile up unsold. Employers' profits were in fact high, and much of the extra money went to the rich or into shares, not into everyday spending."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DD.4.2",
+  "difficulty": "Standard",
+  "prompt": "Explain how American tariffs and loans to Europe made the economy weaker by the late 1920s.",
+  "marks": 4,
+  "model_answer": "American tariffs made it hard for European countries to sell goods in the United States. They therefore earned fewer dollars with which to buy American exports or repay their war debts. Many countries also put their own tariffs on American goods, which made it harder for American firms to sell their surplus. Europe kept going partly by borrowing more from American banks, so trade would suffer if those loans stopped.",
+  "mark_scheme": "Tariffs reduced European sales to the United States (1); so Europe had fewer dollars to buy American goods or repay debts (1); other countries replied with tariffs, so American surpluses were harder to export (1); European trade depended on American loans, which could be stopped or recalled (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.4.3",
+  "difficulty": "ExamLevel",
+  "prompt": "The 1921 quota law based immigration on how many people from each country lived in the United States in 1910. In 1924 the base year was moved back to 1890. What was the purpose of the change?",
+  "options": [
+   "To cut arrivals from Britain and northern Europe",
+   "To make up for the soldiers lost in the First World War",
+   "To cut arrivals from southern and eastern Europe",
+   "To allow in more workers during a labour shortage"
+  ],
+  "answer": "C",
+  "explanation": "Large numbers of Italians, Poles and Russian Jews had arrived after 1890, so an earlier date gave their countries much smaller quotas. The quota was also cut from 3 per cent to 2 per cent."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.4.3",
+  "difficulty": "Standard",
+  "prompt": "The Ku Klux Klan had several million members in the mid-1920s but lost most of them within a few years. Which event did most to damage its claim to defend moral standards?",
+  "options": [
+   "A Klan leader in Indiana was convicted of murder",
+   "The President ordered the army to arrest its members",
+   "A Klan leader in Chicago was jailed for tax evasion",
+   "The Supreme Court ruled that the Klan was illegal"
+  ],
+  "answer": "A",
+  "explanation": "David Stephenson, the powerful Grand Dragon of Indiana, was convicted in 1925 after an attack on a young woman who died. It was the gangster Al Capone who was jailed for tax evasion."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DD.4.3",
+  "difficulty": "Standard",
+  "prompt": "Explain why there was a 'Red Scare' in the United States in 1919 and 1920.",
+  "marks": 4,
+  "model_answer": "The Bolsheviks had seized power in Russia in 1917, and many Americans feared that revolution would spread. In 1919 there were thousands of strikes, including one by the Boston police, and employers and newspapers blamed them on Communists. Anarchists also sent bombs to well-known people, and one exploded at the house of the Attorney General, Mitchell Palmer. Because many radicals were recent immigrants, existing prejudice against foreigners made the fear stronger.",
+  "mark_scheme": "Fear that the Russian Revolution of 1917 would spread (1); the wave of strikes in 1919 was blamed on Communists (1); bomb attacks by anarchists, such as the one on Palmer's house (1); radicals were linked with immigrants, so prejudice increased the fear (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.4.4",
+  "difficulty": "Standard",
+  "prompt": "On 24 October 1929, as prices tumbled, a group of leading bankers publicly bought large numbers of shares, some at more than the market price. What were they trying to do?",
+  "options": [
+   "Force the government to close the Stock Exchange",
+   "Restore confidence so that others would stop selling",
+   "Buy whole companies cheaply before prices recovered",
+   "Help small investors to pay for shares on the margin"
+  ],
+  "answer": "B",
+  "explanation": "The bankers hoped to show that shares were still worth owning. Prices steadied for a few days, but panic returned, and on 29 October about 16 million shares were sold."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.4.4",
+  "difficulty": "Standard",
+  "prompt": "In the early 1930s banks sometimes auctioned the farms of families who had fallen behind with loans. At some 'penny auctions' neighbours offered only a few cents and warned strangers not to bid. What was their aim?",
+  "options": [
+   "To show the government that farmland had become worthless",
+   "To buy the farm cheaply and sell it to a large company",
+   "To persuade the bank to open more branches in the area",
+   "To buy the farm cheaply and return it to its owner"
+  ],
+  "answer": "D",
+  "explanation": "Neighbours used low bids to protect a family from losing its farm. It shows how the Depression drove normally law-abiding people to act together against the banks."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "HI-0470-DD.4.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Between 1929 and 1932 the value of shares on Wall Street fell by more than four-fifths, and the output of American industry almost halved.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe two financial effects of the Crash.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why the fall in industrial output caused hardship even for workers who kept their jobs.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why the effects of the Crash were also felt by the middle classes.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Many investors were bankrupted because their shares were almost worthless. Banks failed because loans were not repaid.\n(b) Employers with fewer orders cut wages or put people on short-time working, so families had less to live on. Workers could not easily protest, because there were so many unemployed people ready to replace them.\n(c) Many middle-class people had savings in banks that closed or had invested in shares. Some, such as office workers and small business owners, lost their jobs or firms and could no longer pay their mortgages.",
+  "mark_scheme": "(a) Investors were ruined or shares became almost worthless (1); banks failed, savings were lost or credit became hard to obtain (1). (b) Wages or hours were cut (1); workers feared dismissal and could not bargain, as so many were unemployed (1). (c) They lost savings or investments (1); they lost professional jobs, businesses or homes bought with mortgages (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.4.5",
+  "difficulty": "Standard",
+  "prompt": "In 1930 Hoover signed the Hawley-Smoot Act, which raised tariffs on imported goods. Why did many economists believe that it made the Depression worse?",
+  "options": [
+   "Other countries raised tariffs, so American exports fell",
+   "It forced American banks to cancel every European debt",
+   "Foreign goods became cheaper, so American firms closed",
+   "It took away the money set aside for unemployment pay"
+  ],
+  "answer": "A",
+  "explanation": "Hoover hoped to protect American jobs, but other countries replied with tariffs of their own and world trade shrank. There was no national unemployment pay at this time."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.4.5",
+  "difficulty": "ExamLevel",
+  "prompt": "In 1932 Hoover set up the Reconstruction Finance Corporation, which lent large sums to banks, railways and insurance companies. What was the main criticism made by his opponents?",
+  "options": [
+   "It helped foreign firms more than American companies",
+   "It handed control of private industry to trade unions",
+   "It helped large businesses more than hungry families",
+   "It paid workers more than they had earned in the boom"
+  ],
+  "answer": "C",
+  "explanation": "Hoover believed that saving large firms would protect jobs, but critics said that little of the money reached ordinary people. He still opposed direct federal payments to the unemployed."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DD.4.5",
+  "difficulty": "ExamLevel",
+  "prompt": "'President Hoover did nothing to deal with the Depression.' How far is this a fair judgement? Explain your answer.",
+  "marks": 6,
+  "model_answer": "The statement reflects how many people felt. Hoover believed in 'rugged individualism' and thought that charities and local government, not Washington, should support the unemployed. He kept saying that recovery was near, and he sent troops against the Bonus Army when it asked for help. However, it is not true that he did nothing. He cut taxes, asked employers not to reduce wages and spent federal money on public works such as the Hoover Dam. In 1932 he set up the Reconstruction Finance Corporation to lend to banks and businesses. The judgement is therefore unfair as it stands. He acted more than people remember, but his measures were too small and came too late to stop unemployment rising.",
+  "mark_scheme": "Fair, up to 2 marks: he opposed direct federal relief because of his belief in self-reliance (1); he appeared complacent or uncaring, for example over the Bonus Army (1). Unfair, up to 3 marks: he cut taxes or urged employers to maintain wages (1); he funded public works such as the Hoover Dam (1); he created the Reconstruction Finance Corporation or supported farm prices (1). Judgement: a supported decision, such as that he acted but did too little (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.4.6",
+  "difficulty": "Standard",
+  "prompt": "During the 1932 campaign Hoover argued against paying federal relief directly to the unemployed. Which argument fits his beliefs best?",
+  "options": [
+   "Unemployment could be ended only by nationalising industry",
+   "Government payments would be too small to be of any use",
+   "Government payments would weaken people's self-reliance",
+   "Unemployment was caused by workers' own lack of effort"
+  ],
+  "answer": "C",
+  "explanation": "Hoover believed that American success rested on individuals looking after themselves, with help from charity and local communities if necessary. He strongly opposed state control of industry."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.4.6",
+  "difficulty": "ExamLevel",
+  "prompt": "The programmes of Hoover and Roosevelt in 1932 were not different in every way. On which point did the two candidates broadly agree?",
+  "options": [
+   "The federal budget ought to be balanced",
+   "The Prohibition amendment ought to stay unchanged",
+   "The federal government ought to feed the unemployed",
+   "The high tariff policy of 1930 had been a success"
+  ],
+  "answer": "A",
+  "explanation": "Roosevelt criticised Hoover for overspending and promised to balance the budget, which surprises people who know what came later. He attacked Hoover over relief and tariffs, and called for the end of Prohibition."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DD.4.6",
+  "difficulty": "Standard",
+  "prompt": "Compare what Hoover and Roosevelt offered American voters in the presidential election of 1932.",
+  "marks": 4,
+  "model_answer": "Hoover asked voters to trust the policies he had begun and claimed that the worst was over. He warned that too much federal action would damage freedom and self-reliance. Roosevelt promised a 'new deal', with government action to help the unemployed and farmers. His plans were often vague, but he sounded confident and willing to experiment, and he promised to repeal Prohibition.",
+  "mark_scheme": "Hoover offered to continue existing policies or claimed that recovery was coming (1); he opposed greater federal intervention (1); Roosevelt promised a 'new deal' with active government help for groups such as the unemployed or farmers (1); a further point of comparison, such as Roosevelt's optimism, his vagueness or his promise to end Prohibition (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.4.7",
+  "difficulty": "Standard",
+  "prompt": "In March 1933 worried Americans were withdrawing their savings. Within days of the 'bank holiday' many were paying money back in. Which action by Roosevelt best explains the change?",
+  "options": [
+   "He replaced all private banks with a single bank run by the state",
+   "He promised that share prices would return to their 1929 level",
+   "He made it a crime for families to keep any cash in their homes",
+   "He allowed only sound banks to reopen and explained this by radio"
+  ],
+  "answer": "D",
+  "explanation": "Banks were closed and inspected, and those judged sound were allowed to reopen. In his first 'fireside chat', on 12 March, Roosevelt told listeners that their money was safer in a bank than under the mattress."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.4.7",
+  "difficulty": "Intro",
+  "prompt": "Which of these New Deal measures was introduced after the 'Hundred Days' of 1933?",
+  "options": [
+   "The Tennessee Valley Authority",
+   "The Social Security Act",
+   "The Civilian Conservation Corps",
+   "The Agricultural Adjustment Act"
+  ],
+  "answer": "B",
+  "explanation": "The Social Security Act was passed in 1935 as part of what is often called the Second New Deal. The other three were all set up between March and June 1933."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DD.4.7",
+  "difficulty": "Standard",
+  "prompt": "Explain why Roosevelt was able to get so many new laws passed during the Hundred Days of 1933.",
+  "marks": 4,
+  "model_answer": "The country was in crisis, with banks closing and about a quarter of workers unemployed, so there was strong demand for quick action. Roosevelt had won a large victory in 1932, which gave him the authority to act. The Democrats also controlled both houses of Congress, so his bills met little resistance. He had gathered a group of expert advisers, known as the Brain Trust, who helped to prepare plans before he took office.",
+  "mark_scheme": "The scale of the crisis made people and politicians willing to accept action (1); his large election victory gave him a mandate (1); the Democrats had majorities in both houses of Congress (1); he had plans or expert advisers ready, or won public support through radio talks (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.4.8",
+  "difficulty": "Intro",
+  "prompt": "In 1936 an unemployed actor in New York is paid by the government to perform in free plays. Which New Deal agency is most likely to be paying the wages?",
+  "options": [
+   "The Agricultural Adjustment Administration",
+   "The Civilian Conservation Corps",
+   "The Home Owners' Loan Corporation",
+   "The Works Progress Administration"
+  ],
+  "answer": "D",
+  "explanation": "The WPA, set up in 1935, created many kinds of work, including projects for actors, writers and artists. The CCC gave young men conservation work, the AAA dealt with farming and the HOLC with mortgages."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.4.8",
+  "difficulty": "ExamLevel",
+  "prompt": "The Agricultural Adjustment Administration paid landowners to grow less cotton, and cotton prices rose. Which group in the South was most likely to be worse off as a result?",
+  "options": [
+   "Sharecroppers whose labour was no longer needed",
+   "Shopkeepers who sold goods to large landowners",
+   "Landowners who agreed to plough up their crops",
+   "Bankers who had lent money to large landowners"
+  ],
+  "answer": "A",
+  "explanation": "With fewer fields planted, many landowners evicted sharecroppers, a large number of them Black, and often kept the payments. The policy helped farm owners but could harm the poorest farm workers."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DD.4.8",
+  "difficulty": "Standard",
+  "prompt": "Explain how the Tennessee Valley Authority changed life in one of the poorest regions of the United States.",
+  "marks": 4,
+  "model_answer": "The TVA built a series of dams across a region covering parts of seven states. These controlled the floods that had damaged farms and washed away soil. The dams also produced cheap electricity, which reached many farms and homes for the first time and attracted industry. Building work gave jobs to thousands of people, and experts taught farmers how to look after their soil. Some families, however, had to leave land that was flooded by the new lakes.",
+  "mark_scheme": "One mark for each explained change, up to 4: dams controlled flooding or improved river transport (1); cheap electricity reached homes, farms or factories (1); construction or new industry created jobs (1); farming improved through soil conservation, tree planting or advice (1); some families were forced to move from land that was to be flooded (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.4.9",
+  "difficulty": "Standard",
+  "prompt": "Senator Huey Long of Louisiana supported Roosevelt in 1932 but soon became a critic. What was his main complaint about the New Deal?",
+  "options": [
+   "It gave too much help to people who were able to work",
+   "It allowed the Supreme Court to have too little influence",
+   "It did too little to take wealth from the rich and share it",
+   "It cost too much and would lead to higher income taxes"
+  ],
+  "answer": "C",
+  "explanation": "Long's 'Share Our Wealth' plan would have limited large fortunes and given every family a basic sum. Complaints about cost, high taxes and helping the idle came from the rich and from Republicans."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.4.9",
+  "difficulty": "ExamLevel",
+  "prompt": "In 1937 Roosevelt asked Congress for power to appoint up to six extra judges to the Supreme Court. Why did even some Democrats oppose him?",
+  "options": [
+   "They believed the Court had supported every New Deal law",
+   "They feared he was upsetting the balance of the Constitution",
+   "They believed the public should elect Supreme Court judges",
+   "They feared he would appoint judges who opposed the New Deal"
+  ],
+  "answer": "B",
+  "explanation": "The Court had struck down key measures such as the National Industrial Recovery Act, and Roosevelt wanted to add judges who agreed with him. Many saw this as a threat to the Court's independence, and the plan failed."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DD.4.9",
+  "difficulty": "Standard",
+  "prompt": "Explain why the New Deal was attacked both by wealthy business owners and by radical critics.",
+  "marks": 4,
+  "model_answer": "Business owners disliked government interference. They objected to rules on wages and hours, and to the Wagner Act of 1935, which protected the right to join a union. Many wealthy people also resented paying higher taxes to fund relief, and some compared Roosevelt to a dictator. Radicals attacked from the opposite side. Huey Long said that the New Deal left too much money in the hands of the rich, while Francis Townsend demanded generous pensions for the elderly because he felt existing help was not enough.",
+  "mark_scheme": "Businesses disliked regulation or the encouragement given to trade unions (1); the rich objected to higher taxes or to the cost of relief, or feared socialism or dictatorship (1); radicals thought it did too little for the poor (1); example of a radical critic and demand, such as Long's sharing of wealth or Townsend's pensions (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.4.10",
+  "difficulty": "ExamLevel",
+  "prompt": "American unemployment fell from about 25 per cent in 1933 to about 14 per cent in 1937. After Roosevelt cut government spending, it rose to about 19 per cent in 1938. What does this suggest about the New Deal?",
+  "options": [
+   "Recovery had been completed before spending was cut",
+   "Recovery still depended heavily on federal spending",
+   "Government spending had made no difference to the number of jobs",
+   "Government spending had been the cause of unemployment"
+  ],
+  "answer": "B",
+  "explanation": "The rise in unemployment when spending was cut suggests that private business was not yet strong enough to provide the jobs. At 14 per cent, unemployment in 1937 was still far above the level of the 1920s."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DD.4.10",
+  "difficulty": "Intro",
+  "prompt": "When the Social Security Act of 1935 began to provide old-age pensions, which workers were left out at first, limiting the help given to many Black Americans?",
+  "options": [
+   "Farm labourers and domestic servants",
+   "Coal miners and textile workers",
+   "Car workers and steel workers",
+   "Shop assistants and typists"
+  ],
+  "answer": "A",
+  "explanation": "Farm and domestic work were excluded, and these were the jobs that a large share of Black workers held, especially in the South. Workers in industry and commerce were covered."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DD.4.10",
+  "difficulty": "ExamLevel",
+  "prompt": "How successful was the New Deal in dealing with unemployment? Explain your answer.",
+  "marks": 6,
+  "model_answer": "The New Deal had real successes. The Civilian Conservation Corps gave work to more than two million young men, and the Works Progress Administration employed millions more on roads, schools and other projects. Unemployment fell from about 25 per cent in 1933 to about 14 per cent in 1937. However, many of these jobs were temporary and low-paid. When Roosevelt reduced spending in 1937, unemployment rose again, and there were still several million out of work in 1940. It was the demand for weapons in the Second World War that finally brought full employment. Overall it was a partial success, because it gave millions of people work and hope but did not cure the problem.",
+  "mark_scheme": "Successful, up to 3 marks: agencies such as the CCC created jobs (1); the WPA or PWA provided large-scale public works (1); unemployment fell substantially between 1933 and 1937 (1). Not successful, up to 2 marks: jobs were temporary or depended on federal money, as the rise of 1937-38 showed (1); full employment came only with war production (1). Judgement: a supported decision on the degree of success (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.1.1",
+  "difficulty": "Intro",
+  "prompt": "Which of these countries was not under German occupation at the end of 1940?",
+  "options": [
+   "Norway",
+   "Belgium",
+   "Greece",
+   "Denmark"
+  ],
+  "answer": "C",
+  "explanation": "Germany invaded Greece in April 1941, after an Italian attack had failed. Denmark and Norway were invaded in April 1940 and Belgium in May 1940."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Sweden stayed neutral throughout the war, but in 1940 it sold large amounts of iron ore to Germany and let some German troops travel on its railways. What does this suggest about German power in Europe in 1940?",
+  "options": [
+   "Germany had to rely on its allies to occupy Scandinavia",
+   "Germany was too weak to defeat the countries around it",
+   "Germany could trade only with countries that it occupied",
+   "Germany could benefit from countries it had not conquered"
+  ],
+  "answer": "D",
+  "explanation": "With Norway and Denmark in German hands, Sweden had little choice but to co-operate. Control in 1940 could mean influence and trade as well as occupation."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DE.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "'By the end of 1940 Hitler was the master of Europe.' How far do you agree? Explain your answer.",
+  "marks": 6,
+  "model_answer": "In many ways this was true. Germany had conquered western Poland, Denmark, Norway, the Netherlands, Belgium and Luxembourg, and had defeated France in six weeks. It occupied northern and western France, while the Vichy government co-operated with it. Italy was an ally, and Hungary and Romania joined the Axis in November 1940. However, Britain was undefeated. The Luftwaffe had failed to win control of the air, and the Royal Navy still blockaded Germany. In the east the Soviet Union was a huge independent power that had taken eastern Poland and the Baltic states. I agree only partly. Hitler dominated western and central Europe, but he could not feel secure while Britain fought on and the Soviet Union remained strong.",
+  "mark_scheme": "Agree, up to 3 marks: conquest of named countries in western or northern Europe (1); defeat of France and co-operation of Vichy (1); allies or friendly states such as Italy, Hungary or Romania (1). Disagree, up to 2 marks: Britain was undefeated in the air or at sea (1); the Soviet Union was independent, or there were neutral states such as Spain and Sweden (1). Judgement: a supported decision on the extent of control (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.1.2",
+  "difficulty": "Intro",
+  "prompt": "During the Battle of Britain an RAF pilot and a German pilot both parachute safely from damaged aircraft over Kent. Why did such events favour Britain?",
+  "options": [
+   "The RAF could repair any German aircraft that had crashed",
+   "The RAF pilot could rest, but the German had to fly home again",
+   "The RAF had many more trained pilots than the Luftwaffe did",
+   "The RAF pilot could fight again, but the German was captured"
+  ],
+  "answer": "D",
+  "explanation": "Fighting over its own land meant that the RAF could recover many of its pilots, who were in short supply. Every German airman who came down in Britain was lost to the Luftwaffe."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Some historians argue that Germany could not have invaded Britain in 1940 even if the Luftwaffe had won the Battle of Britain. Which fact supports this argument best?",
+  "options": [
+   "The Royal Navy was much stronger than the German navy",
+   "The Luftwaffe had more aircraft than the RAF in July 1940",
+   "The British army had left most of its heavy guns in France",
+   "The Germans had collected barges in the Channel ports"
+  ],
+  "answer": "A",
+  "explanation": "German invasion barges would have been slow and hard to protect from British warships, especially after German naval losses off Norway. The loss of heavy guns in France made Britain easier to invade, not harder."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DE.1.2",
+  "difficulty": "Standard",
+  "prompt": "Explain how British preparation and German mistakes both helped the RAF to survive the summer of 1940.",
+  "marks": 4,
+  "model_answer": "Britain had built a chain of radar stations that detected enemy aircraft early. Reports went to control rooms, which sent fighters to the right place without wasting fuel on patrols. British factories were also producing fighters faster than German ones. The Germans helped by not continuing their attacks on radar stations. In September they switched from bombing airfields to bombing London, which gave Fighter Command time to repair its bases.",
+  "mark_scheme": "Radar gave early warning of raids (1); a control system or strong fighter production let the RAF use or replace aircraft effectively (1); the Germans failed to keep attacking radar stations, or used fighters with too little fuel for long combat (1); switching attacks from airfields to London gave the RAF time to recover (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.1.3",
+  "difficulty": "Intro",
+  "prompt": "Hitler had written of winning 'Lebensraum' in the east. What did he plan to do with conquered Soviet land?",
+  "options": [
+   "Return it to the family of the last Russian Tsar",
+   "Divide it equally between Germany and Japan",
+   "Settle Germans on it and use its food and resources",
+   "Turn it into a neutral zone between two empires"
+  ],
+  "answer": "C",
+  "explanation": "Lebensraum means 'living space'. Hitler regarded the Slav peoples as inferior and planned to remove, enslave or kill many of them so that Germans could take the land."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "The Red Army took more than three months to defeat Finland in the winter of 1939-40 and suffered very heavy losses. How did this influence Hitler's decision of 1941?",
+  "options": [
+   "It persuaded him that Finland was a serious threat",
+   "It convinced him that a quick victory was possible",
+   "It persuaded him that Stalin was about to surrender",
+   "It convinced him to wait until his army was larger"
+  ],
+  "answer": "B",
+  "explanation": "The poor Soviet performance, following the purge of army officers, made Hitler believe that the USSR would collapse in a short campaign. He therefore attacked before the Red Army could recover."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DE.1.3",
+  "difficulty": "Standard",
+  "prompt": "Germany and the Soviet Union had signed a non-aggression pact in August 1939. Explain why Hitler broke it by invading in June 1941.",
+  "marks": 4,
+  "model_answer": "Hitler had always hated Communism and saw the pact only as a way to avoid a war on two fronts while he dealt with Poland and the west. He wanted Lebensraum in the east for German settlers. The Soviet Union also had grain in Ukraine and oil in the Caucasus, which would let Germany fight a long war without depending on supplies from Stalin. He believed that defeating the USSR would also make Britain give up, because it would lose its last possible ally in Europe.",
+  "mark_scheme": "The pact was only a temporary convenience, as Hitler hated Communism (1); he wanted Lebensraum (1); he wanted resources such as Ukrainian grain or Caucasus oil (1); he thought the USSR was weak, or that its defeat would force Britain to make peace (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.1.4",
+  "difficulty": "Standard",
+  "prompt": "Which change after the Battle of Stalingrad best explains why it is called a turning point?",
+  "options": [
+   "The Germans were mostly on the defensive in the east",
+   "The Soviets stopped needing supplies from the Allies",
+   "The Germans no longer had any allies left in Europe",
+   "The Soviets were able to leave the war on good terms"
+  ],
+  "answer": "A",
+  "explanation": "Until late 1942 Germany had usually chosen where to attack. After Stalingrad it was generally being pushed back, apart from limited offensives. Italy and others were still its allies, and Allied supplies to the USSR continued."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Which fact would be most useful to a historian arguing that Stalingrad did not decide the war in the east on its own?",
+  "options": [
+   "Germany lost an entire army when Stalingrad surrendered",
+   "Soviet factories were producing more tanks than German factories",
+   "Germany was able to launch a large attack at Kursk in July 1943",
+   "Hitler had wanted the city partly because it bore Stalin's name"
+  ],
+  "answer": "C",
+  "explanation": "The attack at Kursk shows that the German army still had the strength to take the offensive five months later. Its defeat there meant that the Soviets kept the advantage for the rest of the war."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DE.1.4",
+  "difficulty": "Standard",
+  "prompt": "Explain why the German defeat at Stalingrad mattered to people far beyond the city itself.",
+  "marks": 4,
+  "model_answer": "For the Soviet people it proved that the German army could be beaten, and it raised morale after eighteen months of retreat. In Germany three days of mourning were declared, and many people began to doubt that the war could be won. The defeat ended Hitler's hope of taking the oil of the Caucasus, because German forces there had to withdraw. It also encouraged Germany's allies, such as Romania and Hungary, to look for ways out of the war.",
+  "mark_scheme": "It raised Soviet morale or showed Germany could be defeated (1); it damaged German morale or belief in Hitler (1); Germany failed to secure the oil of the Caucasus and had to retreat (1); it weakened the loyalty of Germany's allies or encouraged the Allies and resistance movements (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.2.1",
+  "difficulty": "Standard",
+  "prompt": "In September 1940 Japan signed the Tripartite Pact with Germany and Italy. What warning did the pact give to the United States?",
+  "options": [
+   "Leaving the Philippines was the only way to avoid a war",
+   "Refusing to join would end its right to use the Panama Canal",
+   "Trading with Britain would lead to an immediate invasion",
+   "Attacking one of the three could mean war with all of them"
+  ],
+  "answer": "D",
+  "explanation": "The three powers promised to help one another if attacked by a country not already in the war, which clearly meant the United States. Americans now saw Japan as linked with Nazi Germany, so relations became worse."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "In July 1941 Roosevelt froze Japanese assets, and this soon stopped oil sales to Japan. Japan bought most of its oil from the United States. Why did this measure make war more likely, although it was meant to stop Japanese expansion?",
+  "options": [
+   "Japan now had no reason to continue its war against China",
+   "Japan had to retreat or seize oil before its stocks ran out",
+   "The United States now needed Japanese oil for its own navy",
+   "The United States had promised to attack if oil sales stopped"
+  ],
+  "answer": "B",
+  "explanation": "Without imports, Japan's stocks would last only a limited time. Its leaders would not accept withdrawal from China, so taking the oil of the Dutch East Indies became urgent, even if it meant war."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DE.2.1",
+  "difficulty": "Standard",
+  "prompt": "Explain how Japan's actions in China and Indochina between 1937 and 1941 damaged its relationship with the United States.",
+  "marks": 4,
+  "model_answer": "Japan began a full-scale war with China in 1937, and reports of atrocities such as those at Nanjing shocked Americans. The United States also wanted to go on trading in China, so Japanese control threatened its interests. It responded with loans to China and limits on the sale of materials such as scrap iron to Japan. When Japanese troops moved into southern Indochina in July 1941 they threatened the Philippines and the oil of the East Indies, and Roosevelt's response cut off Japan's oil.",
+  "mark_scheme": "Invasion of China from 1937 or atrocities there turned American opinion against Japan (1); Japanese control threatened American trade or interests in Asia (1); the USA supported China or limited exports to Japan (1); the move into Indochina threatened the region and led to the freezing of assets or an oil embargo (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.2.2",
+  "difficulty": "Standard",
+  "prompt": "Eight American battleships were hit at Pearl Harbor, but six of them later returned to service. Which feature of the attack made this possible?",
+  "options": [
+   "The ships sank in shallow water and could be raised",
+   "The ships had been empty of fuel and ammunition",
+   "The Japanese pilots used only light machine guns",
+   "The Japanese pilots attacked the ships far out at sea"
+  ],
+  "answer": "A",
+  "explanation": "The harbour was shallow, so most of the damaged ships could be recovered and repaired. Only the Arizona and the Oklahoma never returned to service."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "The Japanese aircraft did not destroy the oil tanks and repair yards at Pearl Harbor. Why did this turn out to be a serious mistake?",
+  "options": [
+   "The oil could be sent to Britain for the RAF to use",
+   "The base could be used to bomb Tokyo the next day",
+   "The base could go on supporting the American fleet",
+   "The oil could be sold to pay for new battleships"
+  ],
+  "answer": "C",
+  "explanation": "If the fuel and yards had been lost, the Pacific Fleet might have had to work from California, thousands of kilometres further away. In fact Hawaii was too far from Tokyo for bombers of the time to reach it."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DE.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "'The attack on Pearl Harbor was a great success for Japan.' How far do you agree? Explain your answer.",
+  "marks": 6,
+  "model_answer": "In the short term the attack was a success. It took the Americans by surprise, sank or damaged eight battleships and destroyed more than 180 aircraft, for the loss of only 29 Japanese planes. With the Pacific Fleet crippled, Japan could conquer much of South-East Asia without American interference. However, the American aircraft carriers were at sea and escaped, and they became the most important ships of the Pacific war. The fuel stores and repair yards were also left standing. Above all, the attack united the American people, and Congress declared war the next day. I think it was a tactical success but a strategic failure, because it brought Japan into a war with a country whose industry it could not match.",
+  "mark_scheme": "Agree, up to 2 marks: surprise was achieved and battleships and aircraft were lost at small cost to Japan (1); Japan was free to advance in South-East Asia (1). Disagree, up to 3 marks: the aircraft carriers were not in port (1); fuel stores, repair yards or most of the damaged ships survived (1); it united Americans in support of a war that Japan could not win (1). Judgement: a supported decision, such as short-term success against long-term failure (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.2.3",
+  "difficulty": "Intro",
+  "prompt": "By the end of 1941 Japan was attacking the colonies of Britain, the Netherlands and the United States. How did the war in Europe help the Japanese?",
+  "options": [
+   "Britain and the Netherlands had agreed to give up their colonies",
+   "Britain and the Netherlands could not spare strong forces for Asia",
+   "Germany had already captured the main ports of South-East Asia",
+   "Germany had sent its best divisions to fight beside the Japanese"
+  ],
+  "answer": "B",
+  "explanation": "The Netherlands had been occupied since May 1940, and Britain was fighting Germany and Italy in the Atlantic and North Africa. Germany gave Japan no significant help on the ground."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.2.3",
+  "difficulty": "Standard",
+  "prompt": "On 8 December 1941, hours after news of Pearl Harbor arrived, Japanese aircraft destroyed many American planes on the ground in the Philippines. What advantage did Japan gain?",
+  "options": [
+   "Its government could persuade the Americans to stay neutral",
+   "Its pilots could use the American planes in later attacks",
+   "Its navy no longer needed aircraft carriers in the Pacific",
+   "Its troops could land with little danger from the air"
+  ],
+  "answer": "D",
+  "explanation": "Control of the air protected Japanese ships and soldiers and left the defenders exposed. The same advantage helped Japan in Malaya and the Dutch East Indies."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DE.2.3",
+  "difficulty": "Standard",
+  "prompt": "Explain why Japanese forces were able to conquer so much territory in the first six months of the Pacific war.",
+  "marks": 4,
+  "model_answer": "The Japanese attacked several places at almost the same time, so their enemies were surprised and could not support one another. Many of their soldiers and pilots already had experience from the war in China. They controlled the sea and air after the American fleet had been damaged at Pearl Harbor. The colonial powers had weak garrisons with old equipment, because Britain was busy in Europe and the Netherlands was occupied by Germany.",
+  "mark_scheme": "Surprise or carefully planned attacks in several places at once (1); experienced or well-trained forces (1); control of the air or sea, including the damage to the American fleet (1); the colonial powers were weak, unprepared or occupied with the war in Europe (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.2.4",
+  "difficulty": "Standard",
+  "prompt": "At Midway in June 1942 Japan lost four aircraft carriers and the United States lost one. Why was this difference so important for the rest of the war?",
+  "options": [
+   "The United States could now invade Japan within a few weeks",
+   "The United States had no factories able to build new carriers",
+   "Japan could not replace carriers as fast as the United States",
+   "Japan had no other warships left to defend its new empire"
+  ],
+  "answer": "C",
+  "explanation": "American shipyards built many more carriers during the war than Japan could, so Japan never made up its losses. It still had other warships, and the war lasted for three more years."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Before June 1942 Japan had usually decided where the next battle in the Pacific would be fought. Which event best shows that this had changed after Midway?",
+  "options": [
+   "American bombers raided Tokyo in April 1942",
+   "American troops landed on Guadalcanal in August 1942",
+   "Japanese troops captured Singapore in February 1942",
+   "Japanese aircraft attacked Darwin in February 1942"
+  ],
+  "answer": "B",
+  "explanation": "The landing on Guadalcanal was the first major American offensive on land against Japan, made possible by the losses at Midway. The other three events took place before the battle."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DE.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "'The Battle of Midway was the turning point of the war in the Pacific.' How far do you agree? Explain your answer.",
+  "marks": 6,
+  "model_answer": "Midway was very important. Japan lost four of the aircraft carriers that had attacked Pearl Harbor, together with many skilled mechanics and aircrew. This ended its run of victories, and it could no longer threaten Hawaii. Two months later the United States was able to go on the attack at Guadalcanal. However, Midway did not win the war by itself. The Battle of the Coral Sea in May 1942 had already checked the Japanese advance towards Australia. The long fight for Guadalcanal also cost Japan ships, aircraft and men it could not replace. In the longer term American industry would probably have outbuilt Japan anyway. I agree that Midway was the most important single turning point, because it ended Japan's advantage at sea, but it needed later victories to complete the change.",
+  "mark_scheme": "Agree, up to 3 marks: Japan lost four carriers (1); it lost experienced crews or the ability to go on the offensive (1); the USA could begin to attack, for example at Guadalcanal (1). Disagree, up to 2 marks: other battles such as the Coral Sea or Guadalcanal were also important (1); American industrial strength was decisive in the long term (1). Judgement: a supported decision on the importance of Midway (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.3.1",
+  "difficulty": "Standard",
+  "prompt": "Bombing killed around 60,000 civilians in Britain during the whole war, but several hundred thousand in Germany. Which reason best explains the difference?",
+  "options": [
+   "Allied raids of 1943-45 used far more and heavier bombers",
+   "German cities had no air-raid shelters or anti-aircraft guns",
+   "British people had all been moved out of the large cities",
+   "The Luftwaffe attacked only ports and airfields in Britain"
+  ],
+  "answer": "A",
+  "explanation": "The Allies could send hundreds of four-engined bombers in a single night, while the Luftwaffe used smaller aircraft. Germany did have shelters and strong defences, and London was bombed heavily."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "After the raids on Hamburg in July 1943, about 900,000 people left the city. What problem did this create for the German government?",
+  "options": [
+   "Persuading other cities to accept workers with no useful skills",
+   "Finding enough soldiers to stop workers from crossing into Denmark",
+   "Persuading the Allies to accept a peace treaty before the winter",
+   "Finding food and housing for refugees who spread news of the raids"
+  ],
+  "answer": "D",
+  "explanation": "The refugees had to be housed and fed in other areas, and their stories of the firestorm alarmed people who had been told that Germany was safe. Hamburg's workers included many skilled people whom industry needed."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DE.3.1",
+  "difficulty": "Standard",
+  "prompt": "Compare the effects of bombing on civilians in Britain in 1940-41 and in Germany in 1943-45.",
+  "marks": 4,
+  "model_answer": "In both countries people lost their homes, spent nights in shelters and saw children sent away to safer areas. In both, factory workers often returned to work soon after raids. The scale was different, however. About 43,000 people died in the Blitz, while around 40,000 may have died in the attacks on Hamburg alone in July 1943. British raids became much lighter after May 1941, but German cities were bombed more and more heavily until the end of the war, and many city centres were almost completely destroyed.",
+  "mark_scheme": "Similarity: homes destroyed or lives disrupted by nights in shelters (1); similarity: evacuation, or work continuing in spite of raids (1); difference: far more deaths or destruction in Germany, with an example such as Hamburg or Dresden (1); difference: the heavy raids on Britain ended in May 1941, while those on Germany grew until 1945 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.3.2",
+  "difficulty": "Intro",
+  "prompt": "Japan called its empire the 'Greater East Asia Co-Prosperity Sphere'. Why did many people in occupied countries come to see this name as false?",
+  "options": [
+   "They were forbidden to have any contact with Japanese people",
+   "They were made to pay for American goods at high prices",
+   "Their food, raw materials and labour were taken for Japan",
+   "Their countries were handed back to the European powers"
+  ],
+  "answer": "C",
+  "explanation": "Japan promised that Asians would share prosperity after being freed from Western rule. In practice occupied lands were used to supply the Japanese war effort, which led to shortages and forced labour."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DE.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "From 1940 the Japanese government pressed Koreans to take Japanese-style names, and Korean was largely removed from schools. What was the aim of these measures?",
+  "options": [
+   "To weaken Korean identity and make people loyal to Japan",
+   "To help Koreans to find work in the United States and China",
+   "To prepare Korea for full independence when the war ended",
+   "To stop Korean workers from being sent to factories in Japan"
+  ],
+  "answer": "A",
+  "explanation": "Japan had ruled Korea since 1910 and wanted to absorb its people into the empire. Many Koreans were in fact sent to work in Japanese mines and factories during the war."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DE.3.2",
+  "difficulty": "Standard",
+  "prompt": "In 1942 some Indonesians and Burmese welcomed Japanese troops. Explain why this support had faded by 1945.",
+  "marks": 4,
+  "model_answer": "At first some people hoped that Japan would free them from Dutch or British rule. They soon found that the Japanese kept real power and punished anyone who disobeyed, often through the feared military police, the Kempeitai. Large numbers of people were made to work on projects such as the Burma-Thailand railway, where many died. Rice and other goods were taken for the army, so there were shortages, rising prices and hunger.",
+  "mark_scheme": "Early hopes of freedom from colonial rule were disappointed because Japan kept control (1); harsh treatment or fear of the Kempeitai (1); forced labour, with many deaths, for example on the Burma-Thailand railway (1); seizure of food or resources caused shortages, inflation or famine (1)."
+ }
+]

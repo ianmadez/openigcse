@@ -1,0 +1,1571 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-4.1.1",
+  "difficulty": "Intro",
+  "prompt": "A pure substance from a food sample contains only the elements carbon, hydrogen, oxygen and nitrogen. What could the substance be?",
+  "options": [
+   "Glucose",
+   "Protein",
+   "Vegetable oil",
+   "Cellulose"
+  ],
+  "answer": "B",
+  "explanation": "Proteins contain nitrogen as well as carbon, hydrogen and oxygen. Oils and carbohydrates such as cellulose and glucose contain only carbon, hydrogen and oxygen."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-4.1.1",
+  "difficulty": "Standard",
+  "prompt": "Single-celled algae are grown in water that contains no source of nitrogen. They have plenty of light, water and carbon dioxide. Which substances can they still make?",
+  "options": [
+   "Starch and oils, but not proteins",
+   "Oils and proteins, but not starch",
+   "Starch and proteins, but not oils",
+   "Proteins, but not starch or oils"
+  ],
+  "answer": "A",
+  "explanation": "Starch and oils contain only carbon, hydrogen and oxygen, which come from carbon dioxide and water. Proteins also contain nitrogen, so they cannot be made."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-4.1.1",
+  "difficulty": "Standard",
+  "prompt": "Unlabelled tubes contain pure samples of corn starch, olive oil and the protein gelatine. A machine lists the chemical elements in each sample. Explain which sample can be identified from the list of elements alone, and why the other two cannot be told apart in this way.",
+  "marks": 3,
+  "model_answer": "The gelatine can be identified, because it is the only sample that contains nitrogen. Starch is a carbohydrate and olive oil is a fat, and both contain only carbon, hydrogen and oxygen, so their lists of elements are the same.",
+  "mark_scheme": "gelatine can be identified (1); it is the only one containing nitrogen (1); starch and oil both contain only carbon, hydrogen and oxygen (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-4.1.2",
+  "difficulty": "Standard",
+  "prompt": "Which three large molecules are all made from the same type of small molecule?",
+  "options": [
+   "Starch, glycogen and cellulose",
+   "Glycogen, cellulose and fat",
+   "Cellulose, protein and oil",
+   "Starch, glycogen and protein"
+  ],
+  "answer": "A",
+  "explanation": "Starch, glycogen and cellulose are all made by joining glucose molecules. Proteins are made from amino acids, and fats and oils from fatty acids and glycerol."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-4.1.2",
+  "difficulty": "Intro",
+  "prompt": "A large molecule from a sunflower seed is broken down completely. The only products are fatty acids and glycerol. What was the large molecule?",
+  "options": [
+   "Protein",
+   "Cellulose",
+   "Oil",
+   "Starch"
+  ],
+  "answer": "C",
+  "explanation": "Fats and oils are made from fatty acids and glycerol. Starch and cellulose would give glucose, and protein would give amino acids."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-4.1.2",
+  "difficulty": "Standard",
+  "prompt": "A silkworm makes silk, which is a protein. An avocado tree makes oil in its fruit. A wheat plant makes cellulose in its stem. State the smaller molecules from which each of these large molecules is made.",
+  "marks": 4,
+  "model_answer": "Silk is made from amino acids. The oil is made from fatty acids and glycerol. Cellulose is made from glucose.",
+  "mark_scheme": "silk protein: amino acids (1); oil: fatty acids (1) and glycerol (1); cellulose: glucose (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-4.1.3",
+  "difficulty": "Standard",
+  "prompt": "A soup is tested. Iodine solution turns blue-black, Benedict's solution stays blue after heating, and biuret solution turns purple. What does the soup contain?",
+  "options": [
+   "Starch and protein, but no reducing sugar",
+   "Protein and reducing sugar, but no starch",
+   "Starch and reducing sugar, but no protein",
+   "Protein, but no starch or reducing sugar"
+  ],
+  "answer": "A",
+  "explanation": "Blue-black with iodine shows starch and purple with biuret shows protein. Benedict's solution is blue at the start, so staying blue means there is no reducing sugar."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-4.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Juice is added drop by drop to 1 cm³ of DCPIP solution until the blue colour disappears. The number of drops needed is 14 for lime, 8 for orange, 3 for fresh guava and 11 for boiled guava. Which juice contains the highest concentration of vitamin C?",
+  "options": [
+   "Boiled guava",
+   "Orange",
+   "Fresh guava",
+   "Lime"
+  ],
+  "answer": "C",
+  "explanation": "Vitamin C removes the blue colour of DCPIP. The fewer drops needed, the more vitamin C there is in each drop. Choosing the juice with the most drops reads the result the wrong way round."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-4.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A scientist has a sample of dried coconut powder and wants to find out whether it contains reducing sugar and fat.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how to test the powder for reducing sugar. Include the result that shows reducing sugar is present.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Describe how to test the powder for fat. Include the result that shows fat is present.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) Dissolve some powder in water and add Benedict's solution. Heat the mixture in a hot water bath. If reducing sugar is present, the colour changes from blue to green, yellow, orange or brick red.\n(b) Shake some powder with ethanol so that any fat dissolves. Pour the ethanol into a tube of clean water. If fat is present, a cloudy white emulsion forms.",
+  "mark_scheme": "(a) mix a solution of the powder with Benedict's solution (1); heat in a hot water bath (1); blue changes to green, yellow, orange or red (1)\n(b) shake the powder with ethanol (1); pour the ethanol into water (1); a cloudy white emulsion forms (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-4.1.4",
+  "difficulty": "Standard",
+  "prompt": "Part of one strand of a DNA molecule has the bases A T T G C C A G. What are the bases on the matching part of the other strand, in the same order?",
+  "options": [
+   "G C C A T T G A",
+   "T A A C G G T C",
+   "U A A C G G U C",
+   "A T T G C C A G"
+  ],
+  "answer": "B",
+  "explanation": "A always pairs with T, and C always pairs with G. The second strand is not a copy of the first. Its bases pair with those of the first strand. The bases in DNA are only A, T, C and G."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-4.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "In the DNA of an organism, 30% of the bases are A. What percentage of the bases are C?",
+  "options": [
+   "20%",
+   "30%",
+   "40%",
+   "70%"
+  ],
+  "answer": "A",
+  "explanation": "A pairs with T, so T is also 30%. This leaves 100 − 60 = 40% for C and G together. C pairs with G, so each is 20%."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-4.1.4",
+  "difficulty": "Standard",
+  "prompt": "A museum is building a large model of a DNA molecule for visitors to walk through. Describe the features that the model should show.",
+  "marks": 4,
+  "model_answer": "The model should have two long strands coiled around each other to form a double helix. Each strand should carry a row of bases. Bonds between pairs of bases should join the two strands together. A should always be paired with T, and C with G.",
+  "mark_scheme": "two strands coiled together to form a double helix (1); each strand contains bases (1); bonds between pairs of bases hold the strands together (1); A pairs with T and C pairs with G (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-5.1.1",
+  "difficulty": "Intro",
+  "prompt": "A student adds 2.0 g of a solid catalyst to hydrogen peroxide solution, which breaks down quickly. When the reaction has finished, the solid is filtered off, washed and dried. What mass of the solid would be expected?",
+  "options": [
+   "0.0 g",
+   "1.0 g",
+   "2.0 g",
+   "4.0 g"
+  ],
+  "answer": "C",
+  "explanation": "A catalyst is not changed or used up by the reaction, so all of it can be recovered."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-5.1.1",
+  "difficulty": "Standard",
+  "prompt": "A student thinks that a grey powder is a catalyst for a reaction. Which result would support this idea?",
+  "options": [
+   "The reaction takes the same time, and the powder is unchanged",
+   "The reaction is faster, and the powder has gone at the end",
+   "The reaction is slower, and the powder is unchanged at the end",
+   "The reaction is faster, and the powder is unchanged at the end"
+  ],
+  "answer": "D",
+  "explanation": "A catalyst must do two things: increase the rate of the reaction and remain unchanged. If the powder disappears it may have been a reactant."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-5.1.1",
+  "difficulty": "Standard",
+  "prompt": "A factory passes gases over a sheet of platinum gauze to make them react. Without the platinum the reaction is very slow. The same gauze has been used for months and is still platinum. Explain why platinum is described as a catalyst and why the factory does not need to keep adding more.",
+  "marks": 3,
+  "model_answer": "Platinum is a catalyst because it increases the rate of the reaction and is not changed by the reaction. Because the platinum is not used up, the same gauze can be used again and again.",
+  "mark_scheme": "increases the rate of the reaction (1); is not changed by the reaction (1); is not used up, so can be used again and again (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-5.1.2",
+  "difficulty": "Intro",
+  "prompt": "A cell is making a new enzyme. Which small molecules does it join together?",
+  "options": [
+   "Glucose molecules",
+   "Amino acids",
+   "Fatty acids",
+   "Glycerol molecules"
+  ],
+  "answer": "B",
+  "explanation": "Enzymes are proteins, and proteins are made from amino acids."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-5.1.2",
+  "difficulty": "Standard",
+  "prompt": "Which statement about the enzymes in the human body is correct?",
+  "options": [
+   "They are living cells that carry out reactions in body fluids",
+   "They are involved only in the reactions that break down food in the gut",
+   "They are carbohydrates that supply the energy for reactions",
+   "They are involved in reactions that build up and break down molecules"
+  ],
+  "answer": "D",
+  "explanation": "Enzymes catalyse all metabolic reactions, including those that build large molecules as well as those that break them down. They are proteins, not cells or carbohydrates."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-5.1.2",
+  "difficulty": "Standard",
+  "prompt": "A student writes, 'Enzymes are living things in the stomach that are used up when they digest food.' Identify three mistakes in this statement and correct each one.",
+  "marks": 3,
+  "model_answer": "Enzymes are not living things; they are proteins. They are not found only in the stomach, because they are involved in all metabolic reactions, in every living cell. They are not used up, because they are catalysts and are unchanged by the reactions.",
+  "mark_scheme": "enzymes are proteins, not living things (1); they are involved in all metabolic reactions or found in all cells, not only in the stomach (1); they are catalysts, so are not used up or changed (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-5.1.3",
+  "difficulty": "Standard",
+  "prompt": "The human body is at about 37 °C. Why could a human cell not stay alive at this temperature without enzymes?",
+  "options": [
+   "Its temperature would rise until the cell burst",
+   "Its reactions would be too slow to sustain life",
+   "Its reactions would release no waste products",
+   "Its water would no longer be a liquid"
+  ],
+  "answer": "B",
+  "explanation": "Most reactions in cells would be extremely slow at body temperature. Enzymes increase their rate enough to keep the cell alive."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-5.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Cyanide stops the action of an enzyme needed for aerobic respiration. A person who swallows it can die within minutes. What is the best explanation?",
+  "options": [
+   "Proteins are made too quickly for the cells to use them",
+   "Glucose is broken down so quickly that the cells overheat",
+   "Oxygen is used so quickly that the cells have none left",
+   "Energy is released too slowly to keep the cells alive"
+  ],
+  "answer": "D",
+  "explanation": "Without its enzyme the reaction becomes far too slow, so very little energy is released. Cells such as those in the heart and brain need energy all the time."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-5.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A few babies are born without a working enzyme that changes one amino acid, substance P, into a useful substance, Q. Substance P then collects in the blood and can damage the brain. Explain what this shows about the importance of enzymes.",
+  "marks": 3,
+  "model_answer": "Without the enzyme, the reaction that changes P into Q is much too slow. P is not removed as fast as it arrives from food, so it builds up to a harmful level. The body also makes too little of the useful substance Q. This shows that enzymes are needed to make reactions fast enough to sustain life.",
+  "mark_scheme": "without the enzyme the reaction is too slow (1); P is not removed fast enough and builds up to a harmful level, or too little Q is made (1); enzymes make reactions happen at a rate that is fast enough to sustain life (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-5.1.4",
+  "difficulty": "Intro",
+  "prompt": "What must be true of a substrate if an enzyme is to act on it?",
+  "options": [
+   "Its shape is identical to the active site",
+   "It is made from the same amino acids as the enzyme",
+   "It is as large as the whole enzyme molecule",
+   "Its shape is complementary to the active site"
+  ],
+  "answer": "D",
+  "explanation": "The substrate and active site fit together because their shapes are complementary, like a key and a lock. Two identical shapes would not fit into each other."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-5.1.4",
+  "difficulty": "Standard",
+  "prompt": "The enzyme lactase has just split a molecule of lactose into two smaller sugars. What happens next?",
+  "options": [
+   "The products stay, and become part of the enzyme",
+   "The products leave, and the active site is destroyed",
+   "The products leave, and the active site can be used again",
+   "The products stay, and a new active site is formed"
+  ],
+  "answer": "C",
+  "explanation": "The products no longer fit the active site, so they leave it. The enzyme is unchanged and can act on another molecule of lactose."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-5.1.4",
+  "difficulty": "Standard",
+  "prompt": "Honey bees make an enzyme called sucrase. It breaks down sucrose from nectar into glucose and fructose. Describe how sucrase does this.",
+  "marks": 4,
+  "model_answer": "Sucrase has an active site with a shape that is complementary to the shape of a sucrose molecule. The sucrose fits into the active site, where it is broken down. The products, glucose and fructose, then leave the active site. The enzyme is unchanged, so it can act on more sucrose.",
+  "mark_scheme": "active site is complementary in shape to sucrose (1); sucrose, the substrate, fits into the active site (1); sucrose is broken down to the products glucose and fructose (1); products leave and the enzyme is unchanged or can be used again (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-5.1.6",
+  "difficulty": "Standard",
+  "prompt": "Which sequence describes an enzyme-controlled reaction?",
+  "options": [
+   "Substrate enters active site, complex forms, products are released",
+   "Complex forms, substrate enters active site, products are released",
+   "Products enter active site, complex forms, substrate is released",
+   "Substrate enters active site, products are released, complex forms"
+  ],
+  "answer": "A",
+  "explanation": "The substrate must bind to the active site first, which forms the enzyme-substrate complex. The reaction then takes place and the products leave."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-5.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "The amount of enzyme in a tube is kept constant while more and more substrate is added. The rate of reaction rises at first and then stays the same. Why does it stop rising?",
+  "options": [
+   "All the active sites are occupied by substrate",
+   "There are no substrate molecules left to react",
+   "All the enzyme molecules have been used up",
+   "The substrate has changed the shape of the enzyme"
+  ],
+  "answer": "A",
+  "explanation": "When every active site is part of an enzyme-substrate complex, extra substrate has to wait. The enzyme is never used up, and there is still plenty of substrate."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-5.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A weedkiller has molecules that are almost the same shape as the substrate of an important plant enzyme. The weedkiller enters the active site and stays there without reacting. Explain how the weedkiller stops the enzyme from making its product.",
+  "marks": 4,
+  "model_answer": "The weedkiller molecule has a shape that fits the active site of the enzyme. While it is there, the active site is blocked and the substrate cannot enter. No enzyme-substrate complexes can form at the blocked enzymes, so the substrate is not converted to product.",
+  "mark_scheme": "the weedkiller fits the active site because it has a similar shape to the substrate (1); it blocks the active site, so the substrate cannot enter (1); fewer or no enzyme-substrate complexes form (1); so substrate is not converted to product (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-5.1.7",
+  "difficulty": "Standard",
+  "prompt": "A washing powder contains the enzyme protease. It removes blood stains from a shirt but does not remove butter stains. Why?",
+  "options": [
+   "Protein molecules can react without any enzyme",
+   "Fat molecules destroy the active site of protease",
+   "Protein molecules are smaller than fat molecules",
+   "Fat molecules do not fit the active site of protease"
+  ],
+  "answer": "D",
+  "explanation": "Each enzyme acts only on a substrate with a shape complementary to its active site. The proteins in blood fit the active site of protease, but the fat in butter does not."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-5.1.7",
+  "difficulty": "ExamLevel",
+  "prompt": "A mutation changes a few amino acids in an enzyme. The enzyme is still made in normal amounts, but it no longer acts on its substrate. What is the most likely reason?",
+  "options": [
+   "The substrate has changed its shape to match",
+   "The enzyme has changed from a protein to a fat",
+   "The enzyme no longer has any kinetic energy",
+   "The active site no longer has a complementary shape"
+  ],
+  "answer": "D",
+  "explanation": "A change in the amino acids can change the shape of the active site. If the substrate no longer fits, no enzyme-substrate complex can form. It is the enzyme that has changed, not the substrate."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-5.1.7",
+  "difficulty": "ExamLevel",
+  "prompt": "Urease, an enzyme from soya beans, breaks down urea. Thiourea is a very similar molecule, but one of its atoms is different, and urease does not break it down. Explain these observations.",
+  "marks": 3,
+  "model_answer": "The active site of urease has a specific shape. Urea has a shape that is complementary to this active site, so it fits and an enzyme-substrate complex forms. The different atom gives thiourea a slightly different shape, so it does not fit the active site well enough to react. This shows that urease is specific to urea.",
+  "mark_scheme": "the active site of urease has a specific shape that is complementary to urea (1); urea fits, so an enzyme-substrate complex forms (1); thiourea has a different shape, so it does not fit the active site and is not broken down (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-5.1.8",
+  "difficulty": "Standard",
+  "prompt": "An enzyme works more quickly at 30 °C than at 15 °C. Which explanation is correct?",
+  "options": [
+   "Molecules have less kinetic energy, so effective collisions are more frequent",
+   "Active sites increase in number, so more substrate can react",
+   "Molecules have more kinetic energy, so effective collisions are more frequent",
+   "Active sites change shape, so the substrate fits them more tightly"
+  ],
+  "answer": "C",
+  "explanation": "At the higher temperature molecules move faster, so substrate molecules enter active sites more often. The number of active sites does not depend on temperature."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-5.1.8",
+  "difficulty": "ExamLevel",
+  "prompt": "An enzyme has an optimum temperature of 40 °C. A sample is heated to 85 °C for ten minutes, cooled to 40 °C and mixed with its substrate. What is the rate of reaction?",
+  "options": [
+   "Zero, because the active sites have lost their shape",
+   "Very high, because the enzyme is at its optimum",
+   "Very high, because heating gave it extra energy",
+   "Low at first, then high as the enzyme recovers"
+  ],
+  "answer": "A",
+  "explanation": "The enzyme was denatured at 85 °C. The change in the shape of its active site is permanent, so cooling it to its optimum does not make it work again."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-5.1.8",
+  "difficulty": "ExamLevel",
+  "prompt": "The rate of an enzyme-controlled reaction was measured at five temperatures.\n10 °C: 4 units\n25 °C: 11 units\n40 °C: 22 units\n55 °C: 5 units\n70 °C: 0 units",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain the change in the rate between 10 °C and 40 °C.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Explain the change in the rate between 40 °C and 70 °C.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) As the temperature rises, enzyme and substrate molecules gain kinetic energy and move faster. They collide more often and with more energy, so there are more effective collisions and more enzyme-substrate complexes form each second.\n(b) Above the optimum the enzyme molecules begin to denature. The shape of the active site changes, so the substrate no longer fits. At 70 °C all of the enzyme has been denatured, so the rate is zero.",
+  "mark_scheme": "(a) molecules gain kinetic energy or move faster (1); collisions between enzyme and substrate are more frequent (1); more of the collisions are effective, or more enzyme-substrate complexes form each second (1)\n(b) the enzyme is denatured (1); the shape of the active site changes (1); the substrate no longer fits or is no longer complementary (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-5.1.5",
+  "difficulty": "Standard",
+  "prompt": "Amylase is mixed with starch at four pH values. The time taken for all the starch to be digested is 12 minutes at pH 4, 5 minutes at pH 6, 2 minutes at pH 7 and 9 minutes at pH 9. Which of these pH values is closest to the optimum?",
+  "options": [
+   "4",
+   "6",
+   "7",
+   "9"
+  ],
+  "answer": "C",
+  "explanation": "The optimum pH gives the fastest reaction, which is the one that takes the shortest time. The longest time shows the slowest reaction."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-5.1.5",
+  "difficulty": "Standard",
+  "prompt": "In an investigation into temperature, tubes of enzyme and tubes of substrate are kept separately in the same water bath for five minutes before they are mixed. Why?",
+  "options": [
+   "So that both are at the test temperature when the reaction starts",
+   "So that the reaction is complete before they are mixed",
+   "So that both are at the same pH when the reaction starts",
+   "So that the enzyme is denatured before the reaction starts"
+  ],
+  "answer": "A",
+  "explanation": "If cold solutions were mixed first, part of the reaction would take place while they were still warming up, so the result would not be for the chosen temperature."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-5.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "The enzyme trypsin digests the protein in milk powder solution, so the cloudy solution becomes clear. A student records the time taken at different temperatures.\n20 °C: 180 s\n30 °C: 90 s\n40 °C: 45 s\n50 °C: 75 s\n60 °C: still cloudy after 600 s",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State which of the temperatures tested is closest to the optimum, and give a reason.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain the result at 60 °C.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Describe how the student could find the optimum temperature more accurately.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) 40 °C, because the milk cleared in the shortest time, so the reaction was fastest.\n(b) At 60 °C the trypsin was denatured, so it could not digest the protein and the milk stayed cloudy.\n(c) Repeat the investigation using smaller steps of temperature between 30 °C and 50 °C, for example every 2 °C.",
+  "mark_scheme": "(a) 40 °C (1); shortest time, so fastest reaction (1)\n(b) trypsin was denatured (1); so it could not digest the protein (1)\n(c) test more temperatures at smaller intervals between 30 °C and 50 °C (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-5.1.9",
+  "difficulty": "Standard",
+  "prompt": "Pepsin digests protein in the stomach at pH 2. When food leaves the stomach it is mixed with alkaline fluid at about pH 8, and pepsin stops working. Why?",
+  "options": [
+   "The pepsin molecules are digested by the protein in food",
+   "The pepsin molecules have less kinetic energy at pH 8",
+   "The active site changes shape, so protein no longer fits",
+   "The active site is blocked by molecules of digested protein"
+  ],
+  "answer": "C",
+  "explanation": "A pH far from the optimum changes the shape of the active site and denatures the enzyme. Kinetic energy depends on temperature, not on pH."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-5.1.9",
+  "difficulty": "ExamLevel",
+  "prompt": "An enzyme is most active at pH 7.0. At pH 6.4 it still works, but at about half the rate. Which explanation fits these results?",
+  "options": [
+   "The active site has altered fully, so substrate cannot fit at all",
+   "The enzyme has less kinetic energy, so there are fewer collisions",
+   "The active site has altered slightly, so substrate fits less well",
+   "The substrate has more kinetic energy, so it cannot bind to the enzyme"
+  ],
+  "answer": "C",
+  "explanation": "A small change in pH can alter the shape of the active site a little, so fewer enzyme-substrate complexes form. If the enzyme were completely denatured, the rate would be zero."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-5.1.9",
+  "difficulty": "ExamLevel",
+  "prompt": "Cut apples turn brown because of a reaction controlled by an enzyme in the apple cells, which works best at about pH 6. A cook covers apple slices with lemon juice, which has a pH of about 2. Explain why the slices stay pale.",
+  "marks": 3,
+  "model_answer": "pH 2 is far from the optimum pH of the enzyme. At this pH the shape of the active site changes and the enzyme is denatured. The substrate no longer fits the active site, so the browning reaction does not take place, or is very slow.",
+  "mark_scheme": "pH 2 is far from the optimum pH (1); the shape of the active site changes, or the enzyme is denatured (1); the substrate no longer fits or is no longer complementary, so the browning reaction slows or stops (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-6.1.1",
+  "difficulty": "Intro",
+  "prompt": "What is the part played by light in photosynthesis?",
+  "options": [
+   "It provides energy to make carbohydrates",
+   "It is a product released with the oxygen",
+   "It provides the carbon in carbohydrates",
+   "It is a raw material for making carbohydrates"
+  ],
+  "answer": "A",
+  "explanation": "Light is the source of energy for photosynthesis. The raw materials are carbon dioxide and water, and the carbon in carbohydrates comes from carbon dioxide."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-6.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A willow tree was grown in a pot for five years. Its mass increased by 74 kg, but the dry soil lost less than 0.1 kg. The tree was given only water. Where did most of the new dry material in the tree come from?",
+  "options": [
+   "Carbon dioxide and water",
+   "Mineral ions and water",
+   "Oxygen and carbon dioxide",
+   "Mineral ions and light"
+  ],
+  "answer": "A",
+  "explanation": "Plants make carbohydrates from carbon dioxide and water. The very small loss of mass from the soil shows that minerals supply only a tiny part of the new material, and light is energy, not matter."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-6.1.1",
+  "difficulty": "Standard",
+  "prompt": "A gardener says, 'My tomato plants get all their food from the compost.' Explain why this is wrong, and describe how the plants really obtain their carbohydrates.",
+  "marks": 3,
+  "model_answer": "Plants make their own carbohydrates by photosynthesis. They use carbon dioxide from the air and water from the compost as raw materials, and energy from light to combine them. The compost supplies water and mineral ions, but not carbohydrates.",
+  "mark_scheme": "plants make their own carbohydrates by photosynthesis (1); from carbon dioxide and water as raw materials (1); using energy from light (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-6.1.10",
+  "difficulty": "Standard",
+  "prompt": "How many molecules of carbon dioxide does a plant need to make three molecules of glucose?",
+  "options": [
+   "3",
+   "6",
+   "18",
+   "36"
+  ],
+  "answer": "C",
+  "explanation": "The balanced equation shows that 6 molecules of carbon dioxide are used for each molecule of glucose, and 3 × 6 = 18."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-6.1.10",
+  "difficulty": "Standard",
+  "prompt": "Which is the balanced chemical equation for photosynthesis?",
+  "options": [
+   "$\\mathrm{CO_2} + \\mathrm{H_2O} \\rightarrow \\mathrm{C_6H_{12}O_6} + \\mathrm{O_2}$",
+   "$6\\mathrm{CO_2} + 6\\mathrm{H_2O} \\rightarrow \\mathrm{C_6H_{12}O_6} + 6\\mathrm{O_2}$",
+   "$6\\mathrm{CO_2} + 6\\mathrm{H_2O} \\rightarrow \\mathrm{C_6H_{12}O_6} + 3\\mathrm{O_2}$",
+   "$\\mathrm{C_6H_{12}O_6} + 6\\mathrm{O_2} \\rightarrow 6\\mathrm{CO_2} + 6\\mathrm{H_2O}$"
+  ],
+  "answer": "B",
+  "explanation": "There must be 6 carbon, 12 hydrogen and 18 oxygen atoms on each side. The equation with glucose and oxygen on the left is the one for aerobic respiration."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-6.1.10",
+  "difficulty": "ExamLevel",
+  "prompt": "A student writes this equation for photosynthesis:\n$\\mathrm{CO_2} + \\mathrm{H_2O} \\rightarrow \\mathrm{C_6H_{12}O_6} + \\mathrm{O_2}$",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Use the number of carbon atoms and the number of hydrogen atoms to show that the equation is not balanced.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Write the balanced equation.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) There is 1 carbon atom on the left but 6 on the right. There are 2 hydrogen atoms on the left but 12 on the right.\n(b) $6\\mathrm{CO_2} + 6\\mathrm{H_2O} \\rightarrow \\mathrm{C_6H_{12}O_6} + 6\\mathrm{O_2}$",
+  "mark_scheme": "(a) carbon: 1 on the left, 6 on the right (1); hydrogen: 2 on the left, 12 on the right (1)\n(b) 6 in front of both carbon dioxide and water (1); 6 in front of oxygen, with one glucose (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-6.1.2",
+  "difficulty": "Standard",
+  "prompt": "Moss is sealed in a glass jar and placed in bright light for several hours. How do the amounts of gas in the jar change?",
+  "options": [
+   "Carbon dioxide and oxygen both decrease",
+   "Carbon dioxide decreases and oxygen increases",
+   "Carbon dioxide and oxygen both increase",
+   "Carbon dioxide increases and oxygen decreases"
+  ],
+  "answer": "B",
+  "explanation": "In bright light the moss photosynthesises faster than it respires. Carbon dioxide is a reactant, so it is used up, and oxygen is a product, so it is released."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-6.1.2",
+  "difficulty": "Standard",
+  "prompt": "In the word equation for photosynthesis, 'light' and 'chlorophyll' are often written above the arrow. Why are they not written with the reactants?",
+  "options": [
+   "They are products that remain in the leaf when oxygen leaves",
+   "They are needed, but are not raw materials that become part of the products",
+   "They are raw materials, but there is not enough space on the left",
+   "They are needed, but only after the glucose has been produced"
+  ],
+  "answer": "B",
+  "explanation": "Carbon dioxide and water are the substances that are turned into glucose and oxygen. Light supplies energy and chlorophyll absorbs it, so they are conditions for the reaction."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-6.1.2",
+  "difficulty": "Standard",
+  "prompt": "A student writes: 'carbon dioxide + light + chlorophyll → glucose + water'. Identify three mistakes in this word equation and write the correct version.",
+  "marks": 4,
+  "model_answer": "Light and chlorophyll are not reactants; they are conditions needed for the reaction. Water is a reactant, not a product. Oxygen is missing from the products. The correct equation is: carbon dioxide + water → glucose + oxygen, in the presence of light and chlorophyll.",
+  "mark_scheme": "light and chlorophyll are conditions, not reactants (1); water is a reactant, not a product (1); oxygen is missing from the products (1); carbon dioxide + water → glucose + oxygen (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-6.1.3",
+  "difficulty": "Intro",
+  "prompt": "Which of these cells from a bean plant would contain no chlorophyll?",
+  "options": [
+   "A guard cell",
+   "A palisade mesophyll cell",
+   "A root hair cell",
+   "A spongy mesophyll cell"
+  ],
+  "answer": "C",
+  "explanation": "Chlorophyll is found in chloroplasts. Root hair cells grow underground, where there is no light, and have no chloroplasts. The other three are green cells in the leaf."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-6.1.3",
+  "difficulty": "Intro",
+  "prompt": "A living cell from pondweed is viewed through a light microscope. Where in the cell is the green colour seen?",
+  "options": [
+   "Only in the sap of the vacuole",
+   "Only in small discs in the cytoplasm",
+   "Evenly throughout the cell wall",
+   "Evenly throughout the cytoplasm"
+  ],
+  "answer": "B",
+  "explanation": "The green pigment, chlorophyll, is held inside chloroplasts, which look like small green discs. The rest of the cell is almost colourless."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-6.1.3",
+  "difficulty": "Standard",
+  "prompt": "A potato left on a sunny windowsill slowly turns green under its skin. Name the pigment that has formed, state where in the cells it is found, and suggest how it could be useful to the potato.",
+  "marks": 3,
+  "model_answer": "The pigment is chlorophyll. It is found in chloroplasts in the potato cells. It allows the potato to absorb light and make carbohydrates by photosynthesis.",
+  "mark_scheme": "chlorophyll (1); in the chloroplasts (1); absorbs light for photosynthesis, or allows carbohydrates to be made (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-6.1.4",
+  "difficulty": "Intro",
+  "prompt": "Which energy transfer is carried out by chlorophyll?",
+  "options": [
+   "From energy in chemicals to light",
+   "From heat to energy in chemicals",
+   "From light to energy in chemicals",
+   "From light to energy of movement"
+  ],
+  "answer": "C",
+  "explanation": "Chlorophyll absorbs light and transfers its energy into energy in chemicals, which is used for the synthesis of carbohydrates."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-6.1.4",
+  "difficulty": "Standard",
+  "prompt": "Some maize seeds grow into completely white seedlings with no chlorophyll. They grow for about two weeks and then die, even in good soil and bright light. Why do they die?",
+  "options": [
+   "They cannot release energy from carbohydrates by respiration",
+   "They cannot transfer energy from light to make carbohydrates",
+   "They cannot take in carbon dioxide through their leaves",
+   "They cannot absorb water from the soil through their roots"
+  ],
+  "answer": "B",
+  "explanation": "The seedlings live on the food stored in the seed. When this runs out, they have no chlorophyll to transfer light energy for photosynthesis. Until then they respire normally."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-6.1.4",
+  "difficulty": "Standard",
+  "prompt": "A solar panel transfers energy from light into electrical energy. Compare this with the role of chlorophyll in a leaf.",
+  "marks": 3,
+  "model_answer": "Both the solar panel and chlorophyll absorb light and transfer its energy into another form. Chlorophyll does not produce electrical energy. It transfers the energy from light into energy in chemicals, which the plant uses to make carbohydrates.",
+  "mark_scheme": "both absorb light and transfer its energy (1); chlorophyll transfers it into energy in chemicals, not electrical energy (1); this is used for the synthesis of carbohydrates such as glucose (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-6.1.5",
+  "difficulty": "Standard",
+  "prompt": "Aphids feed by pushing a fine tube into the phloem of a rose stem. Which carbohydrate do they mainly take in?",
+  "options": [
+   "Sucrose",
+   "Glycogen",
+   "Cellulose",
+   "Starch"
+  ],
+  "answer": "A",
+  "explanation": "Carbohydrates are transported in the phloem as sucrose. Starch is stored in cells, cellulose is part of cell walls, and glycogen is not made by plants."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-6.1.5",
+  "difficulty": "Standard",
+  "prompt": "A mutant sage plant makes flowers with normal colour, scent and pollen, but no nectar. What is the most likely effect?",
+  "options": [
+   "Less sugar moves in the phloem, so the leaves die",
+   "Fewer insects visit, so fewer flowers are pollinated",
+   "Less starch is stored, so the roots become smaller",
+   "Fewer cell walls form, so the stems are weaker"
+  ],
+  "answer": "B",
+  "explanation": "Nectar is a sugary liquid that attracts insects, which carry pollen from flower to flower. The other uses of carbohydrate do not depend on nectar."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-6.1.5",
+  "difficulty": "Standard",
+  "prompt": "The leaves of a cassava plant make glucose by photosynthesis. Outline how the plant uses this glucose to build new cells, to supply its roots, to store energy in its roots and to stay alive at night.",
+  "marks": 4,
+  "model_answer": "Some glucose is made into cellulose, which is used to build the cell walls of new cells. Some is changed to sucrose, which is transported to the roots in the phloem. In the roots it is stored as starch. Glucose is also used in respiration, which provides energy for the plant's cells all the time, including at night.",
+  "mark_scheme": "glucose is made into cellulose for cell walls (1); converted to sucrose for transport in the phloem (1); stored as starch in the roots (1); used in respiration to provide energy (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-6.1.6",
+  "difficulty": "Standard",
+  "prompt": "The older leaves of a grapevine turn yellow between the veins. Tests show that the soil has plenty of nitrate ions. Which ions is the vine most likely to lack, and why does this affect the leaves?",
+  "options": [
+   "Magnesium, because it is needed to make amino acids",
+   "Calcium, because it is needed to make amino acids",
+   "Calcium, because it is needed to make chlorophyll",
+   "Magnesium, because it is needed to make chlorophyll"
+  ],
+  "answer": "D",
+  "explanation": "Magnesium ions are needed for making chlorophyll, the green pigment, so leaves without enough magnesium turn yellow. Amino acids are made using nitrate ions, which are plentiful in this soil."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-6.1.6",
+  "difficulty": "Standard",
+  "prompt": "Heavy rain washes most of the nitrate ions out of a field. The wheat that is growing there remains short, with thin stems. What is the best explanation?",
+  "options": [
+   "Less glucose is absorbed, so there is less energy for growth",
+   "Fewer amino acids are made, so there is less protein for growth",
+   "Less starch is absorbed, so there is less cellulose for growth",
+   "Fewer amino acids are made, so there is less water for growth"
+  ],
+  "answer": "B",
+  "explanation": "Nitrate ions are needed for making amino acids, which are joined to form the proteins used in growth. Plants make their own glucose and starch and do not absorb them from soil."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-6.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Duckweed is a tiny floating plant. Ten plants are placed in each of three solutions and counted after 14 days.\nComplete mineral solution: 84 plants, all green\nNo nitrate: 22 plants\nNo magnesium: 37 plants, all yellow",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain the result in the solution without nitrate.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain the colour and the smaller number of plants in the solution without magnesium.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "State why one group was grown in the complete mineral solution.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Nitrate ions are needed to make amino acids. Without them the duckweed cannot make enough protein to grow and produce new plants.\n(b) Magnesium ions are needed to make chlorophyll, so the plants are yellow and not green. With little chlorophyll they absorb less light, so there is less photosynthesis and less carbohydrate for growth.\n(c) It is a control, so that growth in the other solutions can be compared with growth when no mineral ion is missing.",
+  "mark_scheme": "(a) nitrate ions are needed to make amino acids (1); so less protein is made for growth (1)\n(b) magnesium ions are needed to make chlorophyll (1); less chlorophyll means less light absorbed or less photosynthesis (1); so less carbohydrate for growth (1)\n(c) control, or for comparison with plants that lack no ions (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-6.1.7",
+  "difficulty": "Standard",
+  "prompt": "A potted plant is kept in a dark cupboard for 48 hours before an investigation into photosynthesis. Why?",
+  "options": [
+   "So that any starch found later was made during the investigation",
+   "So that the leaves can store enough starch for the investigation",
+   "So that the plant stops respiring before the investigation starts",
+   "So that the leaves lose their chlorophyll before they are tested"
+  ],
+  "answer": "A",
+  "explanation": "In the dark the plant uses up the starch in its leaves. Any starch detected afterwards must have been made under the conditions being tested."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-6.1.7",
+  "difficulty": "ExamLevel",
+  "prompt": "To test whether carbon dioxide is needed, a leaf still attached to its plant is sealed in a flask with sodium hydroxide solution, which absorbs carbon dioxide. The plant is left in light. What is the best control?",
+  "options": [
+   "A similar leaf in a flask with water in place of sodium hydroxide",
+   "A similar leaf in a flask with twice as much sodium hydroxide",
+   "A similar leaf in a flask with sodium hydroxide, left in the dark",
+   "A white leaf in a flask with water in place of sodium hydroxide"
+  ],
+  "answer": "A",
+  "explanation": "The control should differ only in the factor being tested. Water does not absorb carbon dioxide, so this leaf has carbon dioxide while light, chlorophyll and the flask are the same."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-6.1.7",
+  "difficulty": "ExamLevel",
+  "prompt": "A geranium has leaves that are green in the centre and white at the edge. The plant is destarched. Half of one leaf is then covered on both sides with black card, and the plant is left in bright light for a day. The whole leaf is tested with iodine solution.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Predict the colour of the iodine solution on each of these four areas: uncovered green, uncovered white, covered green, covered white.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "State which two areas should be compared to show that chlorophyll is needed, and explain your choice.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The uncovered green area turns blue-black. The uncovered white, covered green and covered white areas all stay orange-brown.\n(b) The uncovered green and uncovered white areas should be compared. Both received light and carbon dioxide, and the only difference between them is that the green area contains chlorophyll.",
+  "mark_scheme": "(a) uncovered green: blue-black (1); uncovered white: orange-brown (1); covered green: orange-brown (1); covered white: orange-brown (1)\n(b) uncovered green with uncovered white (1); the only difference between them is chlorophyll, as both had light (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-6.1.8",
+  "difficulty": "Standard",
+  "prompt": "A lamp is moved closer to a tube of pondweed to increase the light intensity. A glass tank of cold water stands between the lamp and the pondweed. What is the tank for?",
+  "options": [
+   "To keep the temperature of the pondweed constant",
+   "To keep the light intensity constant",
+   "To make the light from the lamp brighter",
+   "To supply carbon dioxide to the pondweed"
+  ],
+  "answer": "A",
+  "explanation": "A lamp gives out heat as well as light. The tank absorbs the heat, so that temperature, which also affects the rate, does not change when the lamp is moved."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-6.1.8",
+  "difficulty": "Standard",
+  "prompt": "The number of bubbles released by pondweed each minute is 6 with 0.02% carbon dioxide, 12 with 0.04%, 20 with 0.08% and 20 with 0.12%. How does carbon dioxide affect the rate of photosynthesis?",
+  "options": [
+   "The rate increases and then stays constant",
+   "The rate increases by equal amounts throughout",
+   "The rate stays constant and then increases",
+   "The rate increases and then decreases"
+  ],
+  "answer": "A",
+  "explanation": "The number of bubbles rises from 6 to 20 as the carbon dioxide increases to 0.08%. There is no further change between 0.08% and 0.12%."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-6.1.8",
+  "difficulty": "ExamLevel",
+  "prompt": "The oxygen released by a piece of Cabomba, a water plant, is collected for 10 minutes at each of five temperatures.\n10 °C: 1.2 cm³\n20 °C: 2.6 cm³\n30 °C: 4.1 cm³\n40 °C: 3.0 cm³\n50 °C: 0.2 cm³",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the effect of temperature on the rate of photosynthesis. Use figures in your answer.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the rate of photosynthesis at 30 °C in cm³ of oxygen per minute.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "State two factors that must be kept the same at every temperature.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The rate increases with temperature from 10 °C to 30 °C, when the volume of oxygen rises from 1.2 cm³ to a maximum of 4.1 cm³. Above 30 °C the rate decreases, to only 0.2 cm³ in 10 minutes at 50 °C.\n(b) 4.1 ÷ 10 = 0.41 cm³ per minute\n(c) The light intensity and the concentration of carbon dioxide in the water.",
+  "mark_scheme": "(a) rate increases from 10 °C to 30 °C (1); rate decreases above 30 °C (1); correct use of figures with units (1)\n(b) 0.41 cm³ per minute (1)\n(c) any two from: light intensity; carbon dioxide concentration; the same piece or mass of plant (1) each"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-6.1.9",
+  "difficulty": "Standard",
+  "prompt": "A water plant is sealed in a tube of red hydrogencarbonate indicator. The tube is wrapped in foil, and after some hours the indicator is yellow. What has happened?",
+  "options": [
+   "The plant absorbed oxygen for photosynthesis",
+   "The plant absorbed carbon dioxide for photosynthesis",
+   "The plant released oxygen by photosynthesis",
+   "The plant released carbon dioxide by respiration"
+  ],
+  "answer": "D",
+  "explanation": "Foil keeps out the light, so there is no photosynthesis, but respiration continues. The carbon dioxide released turns the indicator from red to yellow."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-6.1.9",
+  "difficulty": "ExamLevel",
+  "prompt": "A water plant in red hydrogencarbonate indicator is kept in very dim light for several hours. The indicator is still red. What does this show about the plant?",
+  "options": [
+   "It photosynthesises and respires at the same rate",
+   "It photosynthesises faster than it respires",
+   "It photosynthesises, but does not respire at all",
+   "It respires, but does not photosynthesise at all"
+  ],
+  "answer": "A",
+  "explanation": "No change in colour means no overall change in carbon dioxide. The carbon dioxide used in photosynthesis is equal to the amount released by respiration. Living cells respire all the time."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-6.1.9",
+  "difficulty": "Standard",
+  "prompt": "Three sealed tubes contain red hydrogencarbonate indicator in balance with the air.\nTube 1: Elodea, a water plant, in bright light\nTube 2: Elodea in darkness\nTube 3: no plant, in bright light\nThe tubes are left for three hours.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Predict and explain the colour of the indicator in tube 1.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Predict and explain the colour of the indicator in tube 2.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why tube 3 is included.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) It turns purple. In bright light the plant photosynthesises faster than it respires, so the concentration of carbon dioxide in the water falls.\n(b) It turns yellow. In the dark the plant respires but cannot photosynthesise, so the concentration of carbon dioxide rises.\n(c) It is a control. If the indicator stays red, the colour changes in the other tubes must be caused by the plant and not by the light.",
+  "mark_scheme": "(a) purple (1); photosynthesis removes carbon dioxide faster than respiration releases it (1)\n(b) yellow (1); respiration releases carbon dioxide and there is no photosynthesis (1)\n(c) control, to show that the changes are caused by the plant (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-6.1.11",
+  "difficulty": "Standard",
+  "prompt": "At midday in summer, melon plants in a closed glasshouse are in bright sunlight at 28 °C. The carbon dioxide concentration has fallen to 0.02%. Which factor is most likely to be limiting photosynthesis?",
+  "options": [
+   "Light intensity",
+   "Carbon dioxide concentration",
+   "Oxygen concentration",
+   "Temperature"
+  ],
+  "answer": "B",
+  "explanation": "There is plenty of light and the temperature is suitable, but the plants have used up much of the carbon dioxide in the closed glasshouse. Oxygen is a product, so it is not a raw material in short supply."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-6.1.11",
+  "difficulty": "ExamLevel",
+  "prompt": "A plant is kept at 15 °C with 0.04% carbon dioxide. Doubling the light intensity does not change its rate of photosynthesis. Raising the temperature to 25 °C, with the original light, increases the rate. What was the limiting factor at 15 °C?",
+  "options": [
+   "Water supply",
+   "Temperature",
+   "Light intensity",
+   "Carbon dioxide concentration"
+  ],
+  "answer": "B",
+  "explanation": "A limiting factor is the one in shortest supply, so increasing it raises the rate. Only the change in temperature had this effect. Extra light made no difference, so light was not limiting."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-6.1.11",
+  "difficulty": "ExamLevel",
+  "prompt": "A grower tests the effect of adding carbon dioxide to a heated glasshouse of cucumbers in December. The temperature is kept at 22 °C all day.\n08:00, dim light: the rate of photosynthesis is 3 units with 0.04% carbon dioxide and 3 units with 0.10%.\n12:00, bright light: the rate is 14 units with 0.04% carbon dioxide and 23 units with 0.10%.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Identify the limiting factor at 08:00 and explain how the results show this.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Identify the limiting factor at 12:00 with 0.04% carbon dioxide and explain how the results show this.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Carbon dioxide costs money. Advise the grower when to add it, giving a reason.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Light intensity is the limiting factor. Extra carbon dioxide did not increase the rate, and the temperature is suitable, but the light is dim.\n(b) Carbon dioxide concentration is the limiting factor, because raising it from 0.04% to 0.10% increased the rate from 14 to 23 units.\n(c) The grower should add it only when the light is bright, such as around midday. In dim light it does not increase photosynthesis, so the money would be wasted.",
+  "mark_scheme": "(a) light intensity (1); extra carbon dioxide made no difference while the light was dim (1)\n(b) carbon dioxide concentration (1); increasing it raised the rate from 14 to 23 units (1)\n(c) add it only in bright light, as it does not increase the rate in dim light (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-6.2.1",
+  "difficulty": "Intro",
+  "prompt": "Most leaves are thin. How does this help photosynthesis?",
+  "options": [
+   "Carbon dioxide is stored in the leaf until there is enough light",
+   "Water is kept in the leaf because there is less space for it",
+   "Water is made more quickly because the cells are close together",
+   "Carbon dioxide has only a short distance to diffuse to the cells"
+  ],
+  "answer": "D",
+  "explanation": "Gases move through the leaf by diffusion, which is faster over a short distance. A thin leaf also lets light reach most of its cells."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-6.2.1",
+  "difficulty": "Standard",
+  "prompt": "Four leaves from different plants are measured. Which leaf is best adapted for photosynthesis?",
+  "options": [
+   "Area 15 cm², thickness 0.9 mm",
+   "Area 40 cm², thickness 0.9 mm",
+   "Area 15 cm², thickness 0.2 mm",
+   "Area 40 cm², thickness 0.2 mm"
+  ],
+  "answer": "D",
+  "explanation": "A large surface area absorbs more light and carbon dioxide, and a thin leaf gives a short distance for diffusion. The best leaf has both features."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-6.2.1",
+  "difficulty": "Standard",
+  "prompt": "A banana leaf can be more than 2 m long and 0.5 m wide, but it is less than 1 mm thick. Explain how its size and its thickness are both adaptations for photosynthesis.",
+  "marks": 4,
+  "model_answer": "The leaf has a large surface area, so it can absorb a lot of light. The large surface also allows more carbon dioxide to diffuse into the leaf. Because the leaf is thin, carbon dioxide has only a short distance to diffuse to the photosynthesising cells, and light can pass through to reach most of them.",
+  "mark_scheme": "large surface area absorbs more light (1); large surface area allows more carbon dioxide to diffuse in (1); thin, so there is a short diffusion distance for carbon dioxide (1); thin, so light can reach most of the cells (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-6.2.2",
+  "difficulty": "Intro",
+  "prompt": "In a section of a leaf from a lime tree, tall cells packed with chloroplasts stand side by side in a row just below the upper epidermis. Which layer is this?",
+  "options": [
+   "Lower epidermis",
+   "Palisade mesophyll",
+   "Spongy mesophyll",
+   "Cuticle"
+  ],
+  "answer": "B",
+  "explanation": "Palisade cells are tall, closely packed and near the top of the leaf. Spongy mesophyll cells are rounder, lie lower down and have large air spaces between them."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-6.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A section across a leaf cuts through a vein. In the upper part of the vein are wide, empty tubes with thick walls. In the lower part are smaller, thin-walled cells. Which tissues are they?",
+  "options": [
+   "Upper part xylem, lower part phloem",
+   "Upper part phloem, lower part xylem",
+   "Upper part xylem, lower part spongy mesophyll",
+   "Upper part palisade mesophyll, lower part phloem"
+  ],
+  "answer": "A",
+  "explanation": "Xylem vessels are wide, empty and thick-walled, and in a leaf they lie on the upper side of the vascular bundle. Phloem lies below the xylem."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-6.2.2",
+  "difficulty": "Standard",
+  "prompt": "A student looks at a section of a leaf through a microscope, starting at the top, and writes these notes.\n1. A thin, clear layer that is not made of cells.\n2. A single layer of flat cells with no chloroplasts.\n3. Rounded green cells, loosely arranged.\n4. Large gaps between the cells in note 3.\n5. Two curved green cells, one on each side of a small hole in the bottom layer.\nIdentify the structure described in each note.",
+  "marks": 5,
+  "model_answer": "1 is the cuticle. 2 is the upper epidermis. 3 is the spongy mesophyll. 4 is the air spaces. 5 is a pair of guard cells around a stoma.",
+  "mark_scheme": "1: cuticle (1); 2: upper epidermis (1); 3: spongy mesophyll (1); 4: air spaces (1); 5: guard cells, around a stoma (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-6.2.3",
+  "difficulty": "Standard",
+  "prompt": "The cells of the upper epidermis are transparent and contain no chloroplasts. How does this help the leaf to photosynthesise?",
+  "options": [
+   "Light passes through them to the palisade cells",
+   "Light is absorbed by them and turned into sugar",
+   "Carbon dioxide is stored in them for the palisade cells",
+   "Water vapour passes through them to the air outside"
+  ],
+  "answer": "A",
+  "explanation": "Most photosynthesis takes place in the palisade cells just below. A clear upper epidermis lets as much light as possible reach them."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-6.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A disease blocks the phloem in the veins of a cotton leaf, but the xylem still works. What is the first problem that this causes?",
+  "options": [
+   "Sucrose made in the leaf cannot be carried away",
+   "Water from the roots cannot reach the leaf cells",
+   "Carbon dioxide from the air cannot enter the leaf",
+   "Light from the sun cannot reach the palisade cells"
+  ],
+  "answer": "A",
+  "explanation": "Phloem carries sucrose away from the leaf to the rest of the plant. Water arrives in the xylem, and carbon dioxide enters through the stomata."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-6.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "The internal structure of an oak leaf is adapted for photosynthesis. Explain how each of these parts helps.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "The palisade mesophyll.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "The stomata and the air spaces.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "The vascular bundles.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Palisade cells contain many chloroplasts, so they absorb a lot of light. They are near the upper surface of the leaf, where the light is brightest.\n(b) Open stomata let carbon dioxide diffuse into the leaf from the air. The air spaces let it diffuse quickly to the mesophyll cells.\n(c) The xylem brings water, which is a raw material for photosynthesis. The phloem carries away the sucrose made from the products.",
+  "mark_scheme": "(a) many chloroplasts to absorb light (1); near the upper surface, or closely packed, so they receive the most light (1)\n(b) stomata let carbon dioxide diffuse into the leaf (1); air spaces let carbon dioxide diffuse quickly between the cells to the mesophyll (1)\n(c) xylem brings water for photosynthesis (1); phloem carries sucrose away from the leaf (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.1.1",
+  "difficulty": "Intro",
+  "prompt": "What is meant by a balanced diet?",
+  "options": [
+   "All the nutrients needed, in equal amounts",
+   "All the energy needed, from carbohydrates only",
+   "All the vitamins needed, with no fat at all",
+   "All the nutrients needed, in the correct proportions"
+  ],
+  "answer": "D",
+  "explanation": "A balanced diet provides every type of nutrient, with enough energy, in the right proportions for that person. Equal amounts would be wrong: the body needs far more carbohydrate than vitamin C, for example."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.1.1",
+  "difficulty": "Standard",
+  "prompt": "A 16-year-old rugby player and his 75-year-old grandfather eat very different amounts of food, but a dietitian says that both have a balanced diet. How can this be true?",
+  "options": [
+   "Active people need only carbohydrate in their diet",
+   "Their needs are the same, but their tastes differ",
+   "Older people do not need protein in their diet",
+   "Their needs differ with age and activity"
+  ],
+  "answer": "D",
+  "explanation": "The right amounts depend on factors such as age, activity and body size. A growing, active teenager needs more energy and more protein, but everybody needs some of every nutrient."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-7.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "For several months a student eats only maize porridge, white bread, sugar and tea. He eats enough to feel full. Explain why this is not a balanced diet, and suggest two foods that he should add, giving a reason for each one.",
+  "marks": 4,
+  "model_answer": "A balanced diet contains all the nutrients in the correct proportions. This diet is mostly carbohydrate and contains too little of other nutrients, such as protein, vitamins and mineral ions. He should add beans, which provide protein for growth and repair, and oranges, which provide vitamin C to prevent scurvy.",
+  "mark_scheme": "a balanced diet has all the nutrients in the correct proportions (1); this diet is mostly carbohydrate, or lacks a named nutrient such as protein or vitamin C (1); one suitable food with a reason, such as beans, eggs or fish for protein (1); second suitable food with a different reason, such as fruit or vegetables for vitamin C or fibre (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.1.2",
+  "difficulty": "Standard",
+  "prompt": "A blood test shows that a teenager has too little haemoglobin because of a poor diet. Which food would help the most?",
+  "options": [
+   "Butter",
+   "White rice",
+   "Lentils",
+   "Oranges"
+  ],
+  "answer": "C",
+  "explanation": "Iron is needed to make haemoglobin, and lentils are a good source of iron. Oranges are rich in vitamin C, rice supplies mainly starch and butter supplies mainly fat."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.1.2",
+  "difficulty": "Standard",
+  "prompt": "Fibre is not digested or absorbed by the human body. Why is it still an important part of the diet?",
+  "options": [
+   "It supplies the amino acids needed to repair the gut",
+   "It coats the teeth and protects them from acid",
+   "It adds bulk, which helps food to move along the gut",
+   "It supplies energy when all the glucose is used up"
+  ],
+  "answer": "C",
+  "explanation": "Fibre gives the muscles of the gut something to push against, which helps to prevent constipation. As it is not absorbed, it cannot supply energy or amino acids."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-7.1.2",
+  "difficulty": "Standard",
+  "prompt": "A girl's breakfast is a boiled egg, a slice of wholemeal toast with butter, a glass of milk and an orange.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Name one item that is a good source of protein, and state why she needs protein.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Name the item that is the best source of calcium, and state why she needs calcium.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "The toast contains starch and the butter contains fat. State one use of each of these nutrients in her body.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The egg is a good source of protein, which she needs for growth and repair of tissues.\n(b) The milk is the best source of calcium, which she needs for strong bones and teeth.\n(c) Starch is a source of energy. Fat is an energy store and also insulates the body.",
+  "mark_scheme": "(a) egg or milk (1); growth or repair of tissues, or making enzymes (1)\n(b) milk (1); strong bones and teeth, or blood clotting (1)\n(c) starch: provides energy (1); fat: energy store, insulation, protection of organs or making cell membranes (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.1.3",
+  "difficulty": "Intro",
+  "prompt": "In the 1700s, many sailors developed scurvy on long voyages when they ate only dry biscuits and salted meat. What was missing from their diet?",
+  "options": [
+   "Vitamin D",
+   "Calcium",
+   "Iron",
+   "Vitamin C"
+  ],
+  "answer": "D",
+  "explanation": "Scurvy is caused by a lack of vitamin C, which is found in fresh fruit and vegetables. A lack of vitamin D causes rickets."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.1.3",
+  "difficulty": "Standard",
+  "prompt": "A two-year-old child has rickets. Which change is most likely to help?",
+  "options": [
+   "More citrus fruit and more time asleep",
+   "More brown bread and more exercise indoors",
+   "More oily fish and more time in sunlight",
+   "More lean meat and more time indoors"
+  ],
+  "answer": "C",
+  "explanation": "Rickets is caused by a lack of vitamin D. Oily fish contains vitamin D, and the skin makes it in sunlight. Citrus fruit would help a person with scurvy."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-7.1.3",
+  "difficulty": "Standard",
+  "prompt": "Two patients have diseases caused by a poor diet. Patient 1 has bleeding gums and cuts that heal slowly. Patient 2 is three years old and has soft leg bones that are starting to bend. Name each disease and state its cause.",
+  "marks": 4,
+  "model_answer": "Patient 1 has scurvy, which is caused by a lack of vitamin C. Patient 2 has rickets, which is caused by a lack of vitamin D.",
+  "mark_scheme": "patient 1: scurvy (1); lack of vitamin C (1); patient 2: rickets (1); lack of vitamin D, accept lack of calcium (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.2.1",
+  "difficulty": "Intro",
+  "prompt": "On a model of the human body, a small green sac is tucked under the liver. It is joined by a tube to the first part of the small intestine. Which organ is it?",
+  "options": [
+   "Pancreas",
+   "Salivary gland",
+   "Gall bladder",
+   "Stomach"
+  ],
+  "answer": "C",
+  "explanation": "The gall bladder is a small sac under the liver, and a duct joins it to the duodenum. The pancreas is long, pale and lies below the stomach."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.2.1",
+  "difficulty": "Standard",
+  "prompt": "In a scan of the abdomen, a wide tube starts at the end of the ileum. It goes up the right side of the body, across, and down the left side. Which part of the digestive system is it?",
+  "options": [
+   "Colon",
+   "Duodenum",
+   "Oesophagus",
+   "Rectum"
+  ],
+  "answer": "A",
+  "explanation": "The colon is the wide part of the large intestine that frames the small intestine. The duodenum is the first part of the small intestine, and the rectum is the short part just before the anus."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-7.2.1",
+  "difficulty": "Standard",
+  "prompt": "A patient swallows a capsule that contains a tiny camera. It takes pictures all the way from the mouth to the anus.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "List, in order, the six parts of the alimentary canal that the capsule passes through between the mouth and the anus.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Name three organs of the digestive system that the capsule does not pass through.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) Oesophagus, stomach, duodenum, ileum, colon, rectum.\n(b) The liver, the pancreas and the gall bladder.",
+  "mark_scheme": "(a) oesophagus then stomach (1); duodenum then ileum (1); colon then rectum (1)\n(b) any three from: liver, pancreas, gall bladder, salivary glands (1) each"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.2.2",
+  "difficulty": "Standard",
+  "prompt": "Which of these is an example of assimilation?",
+  "options": [
+   "A muscle cell uses amino acids to build new protein",
+   "Amino acids pass from the ileum into the blood",
+   "Undigested food leaves the body through the anus",
+   "Protein is broken down to amino acids in the gut"
+  ],
+  "answer": "A",
+  "explanation": "Assimilation is the uptake and use of nutrients by cells. Passing from the ileum into the blood is absorption, breaking down protein is digestion, and removing undigested food is egestion."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.2.2",
+  "difficulty": "Standard",
+  "prompt": "A woman has her gall bladder removed. Her liver is healthy. What is the direct effect of the operation?",
+  "options": [
+   "Bile is no longer stored between meals",
+   "Fat is no longer broken down by lipase",
+   "Bile is no longer made by her body",
+   "Food is no longer moved along her gut"
+  ],
+  "answer": "A",
+  "explanation": "The liver makes bile and the gall bladder stores it. After the operation, bile is still made and passes to the duodenum, but it is not stored first."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-7.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A man eats a bowl of rice, which contains starch and some fibre. Outline what happens to the rice from ingestion to egestion. Include the processes of digestion, absorption and assimilation.",
+  "marks": 5,
+  "model_answer": "Ingestion takes place when the rice is taken into the mouth. Digestion of the starch begins in the mouth and is completed in the small intestine, where it is broken down to glucose. In absorption, glucose moves from the small intestine into the blood. In assimilation, body cells take up the glucose and use it, for example in respiration. The fibre is not digested, and it is removed from the body through the anus as faeces. This is egestion.",
+  "mark_scheme": "ingestion: rice is taken into the mouth (1); digestion: starch is broken down to glucose or simple sugars in the mouth and small intestine (1); absorption: glucose moves from the small intestine into the blood (1); assimilation: cells take up and use glucose (1); egestion: undigested fibre leaves through the anus as faeces (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.3.1",
+  "difficulty": "Intro",
+  "prompt": "Which of these is an example of physical digestion?",
+  "options": [
+   "Meat being churned into smaller lumps in the stomach",
+   "Starch in bread being changed to maltose",
+   "Meat protein being split into amino acids",
+   "Fat in cheese being changed to fatty acids"
+  ],
+  "answer": "A",
+  "explanation": "In physical digestion food is broken into smaller pieces, but its molecules do not change. In the other three, one type of molecule is changed into another."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.3.1",
+  "difficulty": "Standard",
+  "prompt": "Bile breaks large drops of fat into many tiny droplets. The droplets still contain the same fat molecules. Which type of digestion is this?",
+  "options": [
+   "Physical, because the fat molecules are absorbed",
+   "Chemical, because the fat molecules are made smaller",
+   "Physical, because the fat molecules are unchanged",
+   "Chemical, because the fat drops are made smaller"
+  ],
+  "answer": "C",
+  "explanation": "The drops become smaller but the molecules stay the same, so there is no chemical change. Chemical digestion of fat, by the enzyme lipase, would produce fatty acids and glycerol."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-7.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A student crushes a cracker that contains starch but no sugar. She puts half of the crumbs in water in dish 1. She puts the other half in water with amylase in dish 2. After 15 minutes she tests both dishes for reducing sugar. Only dish 2 gives a positive result.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain what the result for dish 1 shows about the effect of crushing the cracker.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain how the process in dish 2 is different.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Crushing made the pieces smaller, but no sugar was formed, so the starch molecules were not changed. Crushing is like physical digestion.\n(b) In dish 2 the enzyme amylase broke down the starch molecules into smaller molecules of reducing sugar. This is a chemical change, so it is chemical digestion.",
+  "mark_scheme": "(a) crushing gives smaller pieces (1); no sugar formed, so there is no chemical change to the starch molecules, as in physical digestion (1)\n(b) starch molecules are broken down into sugar by the enzyme (1); this is a chemical change, or chemical digestion (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.3.2",
+  "difficulty": "Intro",
+  "prompt": "How does chewing a piece of chicken help the enzymes that digest it later?",
+  "options": [
+   "It gives the chicken a smaller surface area",
+   "It makes more enzymes in the chicken",
+   "It gives the chicken a larger surface area",
+   "It changes the protein into amino acids"
+  ],
+  "answer": "C",
+  "explanation": "Many small pieces have a larger total surface area than one large piece, so enzymes can reach more of the food at once. Chewing does not change the protein molecules."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A cube of cheese with sides of 2 cm is cut into eight cubes with sides of 1 cm. What happens to the total surface area on which enzymes can act?",
+  "options": [
+   "It becomes eight times as large",
+   "It doubles",
+   "It halves",
+   "It stays the same"
+  ],
+  "answer": "B",
+  "explanation": "The large cube has an area of 6 × 4 = 24 cm². The eight small cubes have an area of 8 × 6 = 48 cm², which is twice as much. The volume of cheese does not change."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-7.3.2",
+  "difficulty": "Standard",
+  "prompt": "Equal masses of cooked fish are placed in the same volume of protease solution. The time for the solid fish to disappear is recorded.\nOne large cube: 60 minutes\nEight small cubes: 31 minutes\nFinely chopped: 9 minutes",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe and explain the results.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "State which action in the human mouth is represented by chopping the fish.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The smaller the pieces, the faster the fish is digested. Smaller pieces have a larger total surface area, so more protease molecules can act on the protein at the same time.\n(b) Chewing with the teeth.",
+  "mark_scheme": "(a) smaller pieces are digested faster (1); smaller pieces have a larger total surface area (1); so enzymes can act on more of the food at once (1)\n(b) chewing or mastication, or physical digestion by teeth (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.3.3",
+  "difficulty": "Intro",
+  "prompt": "A tooth just behind the incisors has a single root and a crown with one sharp point. Which type of tooth is it?",
+  "options": [
+   "Molar",
+   "Canine",
+   "Premolar",
+   "Incisor"
+  ],
+  "answer": "B",
+  "explanation": "Canines are pointed. Incisors have a straight, chisel-shaped edge, and premolars and molars have broad tops with several cusps."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.3.3",
+  "difficulty": "Standard",
+  "prompt": "A dentist describes a tooth: 'The biting surface is broad, with two cusps, and the tooth lies directly behind the canine.' Which type of tooth is it?",
+  "options": [
+   "Molar",
+   "Premolar",
+   "Canine",
+   "Incisor"
+  ],
+  "answer": "B",
+  "explanation": "Premolars lie behind the canine and usually have two cusps. Molars are further back, larger, and usually have four or five cusps."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-7.3.3",
+  "difficulty": "Standard",
+  "prompt": "An archaeologist finds the lower jaw of an adult human with all its teeth. She numbers the teeth on the left side from 1, at the front, to 8, at the back.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Identify the types of tooth at positions 1 and 2, position 3, positions 4 and 5, and positions 6, 7 and 8.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Describe one feature of the crown that would help her to tell tooth 5 from tooth 6.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Teeth 1 and 2 are incisors. Tooth 3 is a canine. Teeth 4 and 5 are premolars. Teeth 6, 7 and 8 are molars.\n(b) Tooth 6 has a larger crown with four or five cusps, but tooth 5 is smaller and usually has only two.",
+  "mark_scheme": "(a) 1 and 2: incisors (1); 3: canine (1); 4 and 5: premolars (1); 6, 7 and 8: molars (1)\n(b) the molar has a larger crown or more cusps than the premolar (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.3.4",
+  "difficulty": "Standard",
+  "prompt": "Decay starts on the biting surface of a molar and spreads straight towards the centre of the tooth. In which order does it reach the parts of the tooth?",
+  "options": [
+   "Dentine, enamel, pulp",
+   "Enamel, dentine, pulp",
+   "Cement, dentine, enamel",
+   "Enamel, pulp, dentine"
+  ],
+  "answer": "B",
+  "explanation": "The crown is covered by hard enamel. Dentine lies under the enamel, and the soft pulp is in the centre. Cement covers the root, not the biting surface."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.3.4",
+  "difficulty": "Standard",
+  "prompt": "A person feels pain when decay has reached the centre of a tooth. Which structure in the centre of the tooth allows this pain to be felt?",
+  "options": [
+   "Cement",
+   "Nerve",
+   "Enamel",
+   "Blood vessel"
+  ],
+  "answer": "B",
+  "explanation": "The pulp in the centre of a tooth contains nerves, which carry the impulses that are felt as pain. The blood vessels in the pulp supply the living tissue with substances such as oxygen."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-7.3.4",
+  "difficulty": "Standard",
+  "prompt": "A dental student is making a large model of a tooth in its natural position. Describe the structure of the tooth from the outside of the crown to the centre, and how the root is held in place.",
+  "marks": 5,
+  "model_answer": "The outside of the crown is a layer of hard enamel. Under the enamel is a layer of dentine. In the centre is the soft pulp, which contains nerves and blood vessels. The root is covered with cement, which helps to fix it in the jaw. The root is embedded in the bone of the jaw and surrounded by gum.",
+  "mark_scheme": "enamel on the outside of the crown (1); dentine beneath the enamel (1); pulp in the centre (1); pulp contains nerves and blood vessels (1); root is covered by cement and embedded in jaw bone or gum (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.3.5",
+  "difficulty": "Standard",
+  "prompt": "A child takes a bite from a raw carrot and chews it before swallowing. Which teeth do most of the work at each stage?",
+  "options": [
+   "Premolars to bite, then canines to grind",
+   "Canines to grind, then incisors to bite",
+   "Molars to bite, then incisors to grind",
+   "Incisors to bite, then molars to grind"
+  ],
+  "answer": "D",
+  "explanation": "Incisors at the front have sharp edges for biting off pieces. The broad molars at the back crush and grind the pieces before they are swallowed."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.3.5",
+  "difficulty": "Standard",
+  "prompt": "A person has lost all of their molars and premolars but still has the other teeth. Which task would be the most difficult?",
+  "options": [
+   "Gripping a piece of dried fish",
+   "Grinding nuts into small pieces",
+   "Cutting through a lettuce leaf",
+   "Biting the end off a banana"
+  ],
+  "answer": "B",
+  "explanation": "Premolars and molars have broad surfaces for crushing and grinding. Incisors can still bite and cut, and canines can still grip and tear."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-7.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A traveller eats a strip of tough, dried meat. Explain how the canines, the premolars and the molars each help, and how their action prepares the meat for chemical digestion.",
+  "marks": 4,
+  "model_answer": "The pointed canines grip the meat and tear pieces from the strip. The premolars have broad surfaces with cusps that crush and tear the pieces. The large molars grind the meat into very small pieces. Small pieces have a larger surface area, so enzymes can act on the meat more quickly.",
+  "mark_scheme": "canines grip or tear the meat (1); premolars crush, tear or grind it (1); molars grind or crush it into small pieces (1); small pieces have a larger surface area for enzymes to act on (1)"
+ }
+]

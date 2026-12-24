@@ -1,0 +1,1516 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.4.4",
+  "difficulty": "Standard",
+  "prompt": "Metal X is placed in four aqueous nitrates. A deposit of metal forms in iron(II) nitrate and in copper(II) nitrate. Nothing happens in magnesium nitrate or in zinc nitrate. What is X?",
+  "options": [
+   "Iron",
+   "Magnesium",
+   "Silver",
+   "Zinc"
+  ],
+  "answer": "D",
+  "explanation": "X displaces iron and copper, so it is more reactive than both. It does not displace magnesium, which is more reactive. Zinc fits, and a metal cannot displace itself from its own salt solution."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.4.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Magnesium, zinc, iron, copper and silver are each added to the aqueous nitrates of the other four metals. This gives 20 experiments. In how many of them does a displacement reaction take place?",
+  "options": [
+   "4",
+   "5",
+   "10",
+   "20"
+  ],
+  "answer": "C",
+  "explanation": "Each pair of metals is tested both ways round, and only the more reactive metal of the pair displaces the other. Magnesium gives 4 reactions, zinc 3, iron 2, copper 1 and silver 0, a total of 10."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-9.4.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Water draining from an old copper mine contains copper(II) ions, Cu²⁺. The mine owner recovers the copper by running the water over scrap iron.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe two changes that would be seen as the reaction takes place.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Write the ionic equation for the reaction. Iron forms Fe²⁺ ions.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Explain, in terms of the tendency to form positive ions, why scrap iron works but scrap silver would not.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) A pink-brown solid forms on the surface of the scrap iron, and the blue colour of the water fades.\n(b) Fe + Cu²⁺ → Fe²⁺ + Cu\n(c) Iron has a greater tendency to form positive ions than copper, so iron atoms lose electrons to the copper(II) ions. Silver has a smaller tendency to form positive ions than copper, so it cannot displace copper.",
+  "mark_scheme": "(a) pink-brown or red-brown solid forms on the iron (1); blue colour of the solution fades or turns pale green (1)\n(b) Fe + Cu²⁺ → Fe²⁺ + Cu (1)\n(c) iron forms positive ions more readily than copper (1); silver forms positive ions less readily than copper (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.4.1",
+  "difficulty": "Standard",
+  "prompt": "Which list is in order of reactivity, starting with the most reactive?",
+  "options": [
+   "Calcium, aluminium, carbon, iron, hydrogen",
+   "Calcium, aluminium, iron, carbon, hydrogen",
+   "Calcium, aluminium, carbon, hydrogen, iron",
+   "Calcium, carbon, aluminium, iron, hydrogen"
+  ],
+  "answer": "A",
+  "explanation": "Carbon lies below aluminium but above zinc and iron. Hydrogen lies below iron and above copper. The usual mistake is to put one of the two non-metals in the wrong place."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.4.1",
+  "difficulty": "Intro",
+  "prompt": "Which metals in the reactivity series lie between carbon and hydrogen?",
+  "options": [
+   "Aluminium and zinc",
+   "Magnesium and aluminium",
+   "Zinc and iron",
+   "Copper and silver"
+  ],
+  "answer": "C",
+  "explanation": "The middle of the series runs aluminium, carbon, zinc, iron, hydrogen, copper. Only zinc and iron are between the two non-metals."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-9.4.1",
+  "difficulty": "Standard",
+  "prompt": "A learner writes this reactivity series, with the most reactive first:\npotassium, calcium, sodium, magnesium, carbon, aluminium, zinc, iron, copper, hydrogen, silver, gold\nThree pairs of neighbouring elements are the wrong way round. Identify each pair and state the correct order.",
+  "marks": 3,
+  "model_answer": "Sodium should come before calcium. Aluminium should come before carbon. Hydrogen should come before copper.",
+  "mark_scheme": "sodium is above calcium (1); aluminium is above carbon (1); hydrogen is above copper (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.4.2",
+  "difficulty": "Standard",
+  "prompt": "A small piece of a metal is dropped into cold water. It sinks, bubbles steadily and the water turns cloudy white. No flame is seen. Which metal is it?",
+  "options": [
+   "Potassium",
+   "Calcium",
+   "Copper",
+   "Sodium"
+  ],
+  "answer": "B",
+  "explanation": "Calcium is denser than water, so it sinks, and the calcium hydroxide formed is only slightly soluble, so the water turns cloudy. Sodium and potassium float and move about on the surface. Copper does not react."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.4.2",
+  "difficulty": "Standard",
+  "prompt": "Magnesium ribbon is heated and steam is passed over it. The ribbon glows brightly. What are the products?",
+  "options": [
+   "Magnesium oxide and hydrogen",
+   "Magnesium hydroxide and oxygen",
+   "Magnesium carbonate and hydrogen",
+   "Magnesium hydride and oxygen"
+  ],
+  "answer": "A",
+  "explanation": "Magnesium takes the oxygen from the steam, which leaves hydrogen gas: Mg(s) + H₂O(g) → MgO(s) + H₂(g). White magnesium oxide forms. A hydroxide forms with cold water, but not with steam."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-9.4.2",
+  "difficulty": "Standard",
+  "prompt": "A teacher compares the reactions of metals by using pieces of the same size.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Potassium is dropped into cold water. Describe two observations and name the two products.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Strips of magnesium, iron and gold are placed in dilute hydrochloric acid. Describe how the three results differ and explain the differences in terms of the reactivity series.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) The potassium floats, melts into a ball and moves quickly across the surface. It fizzes and a lilac flame is seen. The products are potassium hydroxide and hydrogen.\n(b) Magnesium bubbles rapidly and iron bubbles slowly, but gold does not react. Magnesium and iron are above hydrogen in the reactivity series, so they displace hydrogen from the acid, and magnesium is higher than iron, so it is faster. Gold is below hydrogen, so it cannot react.",
+  "mark_scheme": "(a) any two observations from: floats, melts, moves quickly, fizzes, lilac flame, disappears (1) (1); potassium hydroxide (1); hydrogen (1)\n(b) magnesium bubbles faster than iron (1); gold has no reaction (1); magnesium is higher in the series than iron (1); gold is below hydrogen, but the other two are above it (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.4.5",
+  "difficulty": "Standard",
+  "prompt": "Aluminium foil is left in aqueous copper(II) chloride. At first nothing happens. After several minutes a brown solid appears and the mixture becomes hot. What explains the delay?",
+  "options": [
+   "Aluminium is less reactive than copper until it is warmed.",
+   "The oxide layer has to be broken through first.",
+   "The foil must first melt so that its ions can move.",
+   "Copper(II) ions must first be changed into copper(I) ions."
+  ],
+  "answer": "B",
+  "explanation": "Aluminium is well above copper in the reactivity series, but its surface is covered by an unreactive oxide layer. The displacement reaction starts only when the solution reaches the metal underneath."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.4.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Which property of aluminium oxide allows the aluminium window frames of a seaside hotel to last for years without being painted?",
+  "options": [
+   "It dissolves slowly in rain, which washes the metal clean.",
+   "It flakes off easily, which exposes fresh shiny metal.",
+   "It sticks firmly to the metal and does not let air through.",
+   "It is more reactive than aluminium, so it corrodes first."
+  ],
+  "answer": "C",
+  "explanation": "The thin oxide layer adheres to the surface and seals the metal from oxygen and water. Rust behaves differently: it flakes away and leaves fresh iron exposed."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-9.4.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Aluminium is above iron in the reactivity series. An iron gate and an aluminium gate are left unpainted outdoors for ten years. The iron gate is badly corroded but the aluminium gate looks almost unchanged. Explain these results.",
+  "marks": 4,
+  "model_answer": "Aluminium is reactive, so its surface reacts quickly with oxygen in the air to form a thin layer of aluminium oxide. This layer is unreactive and sticks firmly to the metal, so oxygen and water cannot reach the aluminium below. The rust on the iron flakes off, so fresh iron keeps being exposed and corrosion continues.",
+  "mark_scheme": "aluminium reacts with oxygen to form a layer of aluminium oxide (1); layer is unreactive or sticks firmly (1); it stops oxygen and water reaching the metal underneath (1); rust flakes off, so iron continues to corrode (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.4.3",
+  "difficulty": "Standard",
+  "prompt": "Four metals are tested.\nP reacts with cold water.\nQ does not react with dilute hydrochloric acid.\nR reacts with steam but not with cold water.\nS reacts slowly with dilute hydrochloric acid but not with steam.\nWhat is the order of reactivity, most reactive first?",
+  "options": [
+   "Q, S, R, P",
+   "R, P, S, Q",
+   "P, S, R, Q",
+   "P, R, S, Q"
+  ],
+  "answer": "D",
+  "explanation": "Only the most reactive metals react with cold water, so P is first. R reacts with steam but S needs an acid, so R is above S. Q does not even react with acid, so it is last."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.4.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Metal J displaces metals K and L from solutions of their salts but does not displace metal M. Metal L displaces metal K. Which metal is the least reactive?",
+  "options": [
+   "M",
+   "K",
+   "J",
+   "L"
+  ],
+  "answer": "B",
+  "explanation": "J is above K and L, and M is above J. L displaces K, so L is above K. The order is M, J, L, K. J, L and M each lie above at least one other metal, so only K can be last."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-9.4.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Equal amounts of four powdered metals are each added to 25 cm³ of aqueous copper(II) sulfate at 20 °C. The highest temperatures reached are:\nmetal A: 27 °C\nmetal B: 20 °C\nmetal C: 41 °C\nmetal D: 63 °C",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Deduce the order of reactivity of A, C, D and copper, most reactive first. Give a reason for your order.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "A student says that B must be less reactive than copper. Explain why this experiment does not prove it.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "State one other variable that must be kept the same to make the comparison fair.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The order is D, C, A, copper. The more reactive the metal, the larger the temperature rise. D rises by 43 °C, C by 21 °C and A by 7 °C, and all three displace copper, so copper is last.\n(b) There would also be no temperature change if B were copper itself.\n(c) The concentration of the aqueous copper(II) sulfate.",
+  "mark_scheme": "(a) D, C, A in this order (1); copper placed last because the other three displace it (1); larger temperature rise means a more reactive metal (1)\n(b) B could be copper itself, which also gives no reaction, or a more reactive metal protected by an oxide layer, such as aluminium (1)\n(c) concentration of the solution, or size of the powder particles, or type of container (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.5.1",
+  "difficulty": "Standard",
+  "prompt": "Steel trucks left in the very dry Atacama Desert in Chile hardly rust, even after 50 years in the open air. What is the reason?",
+  "options": [
+   "The heat of the desert decomposes the rust.",
+   "There is too little oxygen in desert air.",
+   "There is almost no water for the iron to react with.",
+   "Rusting needs salt, and there is none in a desert."
+  ],
+  "answer": "C",
+  "explanation": "Rusting needs both oxygen and water. Desert air contains the usual 21% oxygen, but there is very little water. Salt speeds up rusting but is not required."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.5.1",
+  "difficulty": "Intro",
+  "prompt": "What is the chemical name for rust?",
+  "options": [
+   "Anhydrous iron(II) oxide",
+   "Hydrated iron(II) carbonate",
+   "Iron(III) hydride",
+   "Hydrated iron(III) oxide"
+  ],
+  "answer": "D",
+  "explanation": "Iron reacts with oxygen and water to form hydrated iron(III) oxide. 'Hydrated' shows that water is part of the compound."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-9.5.1",
+  "difficulty": "Standard",
+  "prompt": "Three 5.0 g samples of clean iron wool are sealed in jars for two weeks and then weighed again.\nJar 1, dry air: 5.0 g\nJar 2, water with all the dissolved air removed: 5.0 g\nJar 3, water and air: 5.7 g after drying gently",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State the conclusion about the conditions needed for rusting, and explain how the results from the three jars support it.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why the mass in jar 3 increased.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Rusting needs both oxygen and water. The iron in jar 1 had oxygen without water and the iron in jar 2 had water without oxygen, and neither changed in mass. Only the iron in jar 3 had both, and its mass increased.\n(b) Oxygen and water combined with the iron to make rust.",
+  "mark_scheme": "(a) oxygen (air) and water are both needed (1); no mass change with only air (jar 1) or only water (jar 2) (1); mass increases only when both are present, in jar 3 (1)\n(b) oxygen and water have combined with the iron (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.5.2",
+  "difficulty": "Standard",
+  "prompt": "Which barrier method is most suitable for preventing the chain of a motorcycle from rusting?",
+  "options": [
+   "Covering it with grease",
+   "Wrapping it in cloth",
+   "Coating it with plastic",
+   "Painting it"
+  ],
+  "answer": "A",
+  "explanation": "Grease keeps out air and water and still allows the links to move. Paint and plastic would crack or rub off as the links bend, and cloth lets air and water through."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.5.2",
+  "difficulty": "Intro",
+  "prompt": "Which of these protects steel from rusting by using a barrier method?",
+  "options": [
+   "Bolting blocks of magnesium to a steel jetty",
+   "Painting the steel railings of a balcony",
+   "Wiring a zinc block to a steel water heater",
+   "Mixing chromium into molten steel"
+  ],
+  "answer": "B",
+  "explanation": "Paint covers the surface and separates the steel from air and water. Magnesium and zinc blocks give sacrificial protection, and adding chromium makes a stainless alloy."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-9.5.2",
+  "difficulty": "Standard",
+  "prompt": "State a different barrier method that is suitable for each of these steel objects: the hull of a cargo ship, the moving hinge of a farm gate, and the wire basket inside a dishwasher.",
+  "marks": 3,
+  "model_answer": "The hull can be painted, the hinge can be greased and the basket can be coated with plastic.",
+  "mark_scheme": "ship hull: painting (1); hinge: greasing or oiling (1); dishwasher basket: coating with plastic (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.5.4",
+  "difficulty": "Standard",
+  "prompt": "The zinc coating on a galvanised steel water tank is scratched so that a line of steel is exposed. Why does the steel still not rust?",
+  "options": [
+   "Zinc oxide removes the oxygen from the water.",
+   "Zinc atoms spread across the scratch and seal it.",
+   "The exposed steel forms its own protective oxide layer.",
+   "The zinc corrodes instead of the iron."
+  ],
+  "answer": "D",
+  "explanation": "Zinc is more reactive than iron, so it loses electrons and corrodes in place of the iron. This sacrificial protection continues even when the barrier has been broken."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.5.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Zinc protects galvanised steel in two ways. Which row of facts is correct?",
+  "options": [
+   "Undamaged coating: acts as a barrier. Scratched coating: sacrificial.",
+   "Undamaged coating: sacrificial only. Scratched coating: barrier only.",
+   "Undamaged coating: acts as a barrier. Scratched coating: no protection.",
+   "Undamaged coating: no protection. Scratched coating: sacrificial."
+  ],
+  "answer": "A",
+  "explanation": "An unbroken layer keeps oxygen and water away from the steel. Where the layer is broken the barrier fails, but zinc is more reactive than iron and corrodes in preference to it."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-9.5.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A farmer can buy painted steel roof sheets or galvanised steel roof sheets. Hailstones are likely to chip the surface of either type. Compare how well the two coatings protect the steel before and after they are chipped.",
+  "marks": 4,
+  "model_answer": "Before they are chipped, both coatings act as a barrier that keeps oxygen and water away from the steel. After the paint is chipped, oxygen and water reach the steel and it rusts. After the zinc is chipped, the steel is still protected because zinc is more reactive than iron and corrodes instead of it.",
+  "mark_scheme": "both coatings are barriers that keep out oxygen and water at first (1); chipped painted steel rusts (1); chipped galvanised steel is still protected (1); because zinc is more reactive than iron and corrodes sacrificially (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.5.3",
+  "difficulty": "Standard",
+  "prompt": "Rust appears on a painted car door only where a stone has chipped the paint. What does this show about how paint protects steel?",
+  "options": [
+   "Paint reacts with rust as soon as it forms.",
+   "Paint supplies electrons to the iron in the steel.",
+   "Paint stops air and water from touching the steel.",
+   "Paint makes the iron in the steel less reactive."
+  ],
+  "answer": "C",
+  "explanation": "The steel rusts only where it is exposed, so the paint works as a barrier. It does not change the iron or react with it."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.5.3",
+  "difficulty": "Standard",
+  "prompt": "Steel surgical needles are supplied in sealed packets that contain dry nitrogen and no other gas. How does this prevent rusting?",
+  "options": [
+   "Nitrogen forms an unreactive nitride layer on the steel.",
+   "The nitrogen cools the steel so that it cannot react.",
+   "Nitrogen neutralises the acids that cause rusting.",
+   "Oxygen and water are both kept away from the steel."
+  ],
+  "answer": "D",
+  "explanation": "Rusting needs oxygen and water. The packet contains neither, and the seal stops them getting in, so it does the same job as a layer of paint or grease."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-9.5.3",
+  "difficulty": "Standard",
+  "prompt": "A museum brushes a thin layer of oil onto an iron cannon. A visitor says, 'The oil works by turning the iron into a metal that cannot rust.' Explain why the visitor is wrong and describe how the oil protects the cannon.",
+  "marks": 3,
+  "model_answer": "The oil does not change the iron, which could still rust if it were exposed. The oil forms a barrier over the surface. It keeps oxygen and water from reaching the iron, and rusting needs both.",
+  "mark_scheme": "the iron itself is not changed (1); oil forms a layer or barrier over the surface (1); it stops oxygen and water reaching the iron (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.5.5",
+  "difficulty": "Standard",
+  "prompt": "Blocks of a metal are bolted to the steel legs of an oil platform to give sacrificial protection. Which metal and half-equation are correct?",
+  "options": [
+   "Magnesium: Mg → Mg²⁺ + 2e⁻",
+   "Copper: Cu → Cu²⁺ + 2e⁻",
+   "Copper: Cu²⁺ + 2e⁻ → Cu",
+   "Magnesium: Mg²⁺ + 2e⁻ → Mg"
+  ],
+  "answer": "A",
+  "explanation": "The block must be more reactive than iron, so that it loses electrons in place of the iron. Magnesium atoms are oxidised to Mg²⁺ ions. Copper is below iron and would not protect it."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.5.5",
+  "difficulty": "ExamLevel",
+  "prompt": "An iron pipe is joined to a zinc block in damp soil. Which statement explains why the iron does not rust?",
+  "options": [
+   "Zinc ions gain electrons from the iron and coat the pipe.",
+   "Iron atoms lose electrons to the zinc, which stays unchanged.",
+   "Zinc atoms lose electrons more readily than iron atoms do.",
+   "Zinc atoms accept electrons from the oxygen in the soil."
+  ],
+  "answer": "C",
+  "explanation": "Zinc is above iron in the reactivity series, so it forms positive ions more easily. The zinc is oxidised and the electrons it releases prevent iron atoms from losing theirs."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-9.5.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A plumber joins a new copper pipe directly to an old steel pipe under a wet floor. The steel corrodes quickly near the join. A second plumber suggests strapping a magnesium bar to the steel.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain, in terms of the reactivity series, why the copper does not protect the steel.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain, in terms of electron loss, how the magnesium bar protects the steel. Include a half-equation.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "State why the bar has to be checked every few years.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Copper is less reactive than iron, so iron loses electrons more readily than copper does. The iron corrodes and not the copper.\n(b) Magnesium is more reactive than iron, so its atoms lose electrons in preference to iron atoms: Mg → Mg²⁺ + 2e⁻. The iron atoms do not lose electrons, so they do not form ions and rust.\n(c) The magnesium is used up as it corrodes, so it must be replaced.",
+  "mark_scheme": "(a) copper is below iron in the reactivity series (1); so iron loses electrons or corrodes in preference to copper (1)\n(b) magnesium is more reactive than iron, so it loses electrons more readily (1); Mg → Mg²⁺ + 2e⁻ (1); iron atoms do not lose electrons or are not oxidised (1)\n(c) magnesium is used up or corrodes away and needs replacing (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.6.1",
+  "difficulty": "Standard",
+  "prompt": "Gold was used thousands of years before aluminium. Which statement explains this best?",
+  "options": [
+   "Aluminium is much rarer than gold in the Earth's crust.",
+   "Gold is found as the metal but aluminium is found in compounds.",
+   "Gold has a lower melting point than aluminium.",
+   "Gold compounds are reduced easily by carbon in a hot fire."
+  ],
+  "answer": "B",
+  "explanation": "Gold is at the bottom of the reactivity series, so it is found uncombined. Aluminium is reactive and has to be extracted from its compounds by electrolysis. It is far more abundant than gold."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.6.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Oxides of four metals are heated strongly with carbon. Metal is produced from only two of them. Which two oxides give a metal?",
+  "options": [
+   "Calcium oxide and magnesium oxide",
+   "Magnesium oxide and copper(II) oxide",
+   "Aluminium oxide and iron(III) oxide",
+   "Zinc oxide and copper(II) oxide"
+  ],
+  "answer": "D",
+  "explanation": "Carbon can remove oxygen only from metals that are below it in the reactivity series, such as zinc, iron and copper. Calcium, magnesium and aluminium are above carbon."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-9.6.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Aluminium is the most common metal in the Earth's crust, but it costs more to extract than iron. Explain this difference in terms of the reactivity series.",
+  "marks": 4,
+  "model_answer": "Aluminium is above carbon in the reactivity series, so its oxide cannot be reduced by heating with carbon. It is extracted by electrolysis, which uses large amounts of expensive electrical energy. Iron is below carbon, so its oxide can be reduced by carbon or carbon monoxide, which is cheaper.",
+  "mark_scheme": "aluminium is above carbon, so carbon cannot reduce its oxide (1); aluminium is extracted by electrolysis (1); electrolysis uses a lot of electricity, which is expensive (1); iron is below carbon, so it can be reduced by carbon or carbon monoxide (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.6.2",
+  "difficulty": "Standard",
+  "prompt": "A blast furnace is run by mistake without any limestone. What is the most direct result?",
+  "options": [
+   "Sandy impurities are not removed as slag.",
+   "The furnace cannot be heated by the hot air.",
+   "No iron(III) oxide can be reduced to iron.",
+   "No carbon dioxide can form from the coke."
+  ],
+  "answer": "A",
+  "explanation": "Limestone decomposes to calcium oxide, which reacts with silicon(IV) oxide to form slag. The heat, the carbon dioxide and the carbon monoxide still come from the coke, so reduction can still take place."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.6.2",
+  "difficulty": "Standard",
+  "prompt": "Which substance removes the oxygen from most of the iron(III) oxide in a blast furnace?",
+  "options": [
+   "Nitrogen",
+   "Carbon dioxide",
+   "Carbon monoxide",
+   "Calcium oxide"
+  ],
+  "answer": "C",
+  "explanation": "Carbon monoxide reduces the iron(III) oxide and becomes carbon dioxide. Carbon dioxide is formed first, but it must react with more coke before it can act as a reducing agent."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-9.6.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Hot air is blown into the base of a blast furnace that contains hematite, coke and limestone. Describe how the furnace is heated and the changes that carbon goes through, from coke to the gas that reduces the hematite, and describe how the molten iron is freed from silicon(IV) oxide.",
+  "marks": 6,
+  "model_answer": "The coke burns in the hot air to form carbon dioxide, and this reaction releases heat. The carbon dioxide then reacts with more hot coke and is reduced to carbon monoxide, which reduces the iron(III) oxide to iron. The limestone breaks down in the heat to form calcium oxide. The calcium oxide reacts with the silicon(IV) oxide to form slag, which floats on the molten iron and can be run off.",
+  "mark_scheme": "coke or carbon burns to form carbon dioxide (1); this releases heat (1); carbon dioxide reacts with more coke to form carbon monoxide (1); limestone decomposes to calcium oxide (1); calcium oxide reacts with silicon(IV) oxide to form slag (1); slag floats on the iron or is run off separately (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.6.4",
+  "difficulty": "Standard",
+  "prompt": "Which equation shows the formation of slag in the blast furnace?",
+  "options": [
+   "CaCO₃ + SiO₂ → CaSiO₃ + C",
+   "CaO + SiO₂ → CaSiO₃",
+   "C + CO₂ → 2CO",
+   "CaCO₃ → CaO + CO₂"
+  ],
+  "answer": "B",
+  "explanation": "Slag is calcium silicate, CaSiO₃. It forms when the basic calcium oxide reacts with silicon(IV) oxide. The decomposition of calcium carbonate happens earlier and makes the calcium oxide."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.6.4",
+  "difficulty": "ExamLevel",
+  "prompt": "In the blast furnace, 1 mole of Fe₂O₃ reacts with x moles of CO to form y moles of Fe and z moles of CO₂. What are the values of x, y and z?",
+  "options": [
+   "x = 3, y = 2, z = 3",
+   "x = 2, y = 2, z = 2",
+   "x = 3, y = 1, z = 3",
+   "x = 4, y = 2, z = 3"
+  ],
+  "answer": "A",
+  "explanation": "The balanced equation is Fe₂O₃ + 3CO → 2Fe + 3CO₂. Three oxygen atoms leave the oxide, and each one changes one CO molecule into CO₂."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-9.6.4",
+  "difficulty": "Standard",
+  "prompt": "Write the symbol equation for each of these reactions in the blast furnace.\n1. The reaction that provides most of the heat.\n2. The reaction that uses carbon dioxide to make the reducing agent.\n3. The thermal decomposition of limestone.\n4. The reduction of iron(III) oxide.",
+  "marks": 5,
+  "model_answer": "1. C + O₂ → CO₂\n2. C + CO₂ → 2CO\n3. CaCO₃ → CaO + CO₂\n4. Fe₂O₃ + 3CO → 2Fe + 3CO₂",
+  "mark_scheme": "C + O₂ → CO₂ (1); C + CO₂ → 2CO (1); CaCO₃ → CaO + CO₂ (1); Fe₂O₃ and CO as reactants with Fe and CO₂ as products (1); balancing 1, 3, 2, 3 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.6.5",
+  "difficulty": "Standard",
+  "prompt": "Why is aluminium oxide dissolved in molten cryolite before it is electrolysed?",
+  "options": [
+   "Cryolite reacts with the oxide to release aluminium.",
+   "Solid aluminium oxide already has ions that are free to move.",
+   "The mixture melts at a much lower temperature than the oxide.",
+   "Cryolite stops the graphite anodes from burning away."
+  ],
+  "answer": "C",
+  "explanation": "Aluminium oxide melts at over 2000 °C. The solution in cryolite is liquid at about 950 °C, so much less energy is needed. Cryolite also improves the conductivity."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.6.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Which half-equation shows the reaction at the anode when aluminium is extracted?",
+  "options": [
+   "O₂ + 4e⁻ → 2O²⁻",
+   "2O²⁻ → O₂ + 4e⁻",
+   "Al → Al³⁺ + 3e⁻",
+   "Al³⁺ + 3e⁻ → Al"
+  ],
+  "answer": "B",
+  "explanation": "Oxide ions are negative, so they move to the positive anode, where they lose electrons to form oxygen. Aluminium ions gain electrons at the cathode."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-9.6.5",
+  "difficulty": "ExamLevel",
+  "prompt": "An aluminium smelter in Iceland runs its electrolysis cells day and night. Each cell has a graphite lining as the cathode and large carbon blocks as the anodes.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write the ionic half-equation for the reaction at the cathode and state whether it is oxidation or reduction.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "The anode blocks become smaller and have to be replaced every few weeks. Explain why, and include an equation.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "State one effect on the running costs of the smelter if cryolite were not used. Give a reason.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Al³⁺ + 3e⁻ → Al. It is reduction because the aluminium ions gain electrons.\n(b) Oxygen forms at the anodes. At the high temperature in the cell it reacts with the carbon of the anodes, so they burn away: C + O₂ → CO₂.\n(c) The costs would rise, because the aluminium oxide would have to be melted at a much higher temperature, which needs more energy.",
+  "mark_scheme": "(a) Al³⁺ and e⁻ on the left with Al on the right (1); balanced with 3e⁻ (1); reduction (1)\n(b) oxygen is produced at the anode (1); it reacts with the hot carbon anode (1); C + O₂ → CO₂ (1)\n(c) energy costs would increase (1); much higher temperature needed to melt pure aluminium oxide (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.6.3",
+  "difficulty": "Intro",
+  "prompt": "A mining company in Guinea exports the main ore of aluminium. Which ore is it?",
+  "options": [
+   "Cryolite",
+   "Hematite",
+   "Limestone",
+   "Bauxite"
+  ],
+  "answer": "D",
+  "explanation": "Bauxite is the main ore of aluminium. Cryolite is used in the extraction, but it is not the ore. Hematite is an ore of iron."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-9.6.3",
+  "difficulty": "Standard",
+  "prompt": "Which pair gives a metal's main ore and the method used to extract the metal from it?",
+  "options": [
+   "Aluminium from hematite: heating with carbon",
+   "Aluminium from hematite: electrolysis",
+   "Aluminium from bauxite: electrolysis",
+   "Aluminium from bauxite: heating with carbon"
+  ],
+  "answer": "C",
+  "explanation": "Aluminium comes from bauxite and is extracted by electrolysis because it is too reactive to be obtained by heating its oxide with carbon. Hematite is the ore that is reduced in the blast furnace."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-9.6.3",
+  "difficulty": "Intro",
+  "prompt": "A label in a science museum reads, 'Aluminium is made by heating hematite with coke in a blast furnace.' Rewrite the label so that it states correctly the main ore of aluminium and the method of extraction.",
+  "marks": 2,
+  "model_answer": "Aluminium is made from its main ore, bauxite, by electrolysis.",
+  "mark_scheme": "bauxite (1); electrolysis (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.1.1",
+  "difficulty": "Standard",
+  "prompt": "A drop of colourless liquid turns blue cobalt(II) chloride paper pink. What does this show?",
+  "options": [
+   "The liquid is pure water.",
+   "The liquid is acidic.",
+   "The liquid contains cobalt(II) ions.",
+   "The liquid contains water."
+  ],
+  "answer": "D",
+  "explanation": "Anhydrous cobalt(II) chloride is blue and becomes pink when water is added. The test shows that water is present, but salt solution would give the same result, so it does not show that the water is pure."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.1.1",
+  "difficulty": "Intro",
+  "prompt": "Which colour change is seen when water is added to anhydrous copper(II) sulfate?",
+  "options": [
+   "White to blue",
+   "Pink to blue",
+   "Blue to pink",
+   "Blue to white"
+  ],
+  "answer": "A",
+  "explanation": "Anhydrous copper(II) sulfate is white and the hydrated form is blue. The change from blue to pink belongs to anhydrous cobalt(II) chloride."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-10.1.1",
+  "difficulty": "Standard",
+  "prompt": "A thin colourless film appears on the inside of a cold beaker held above the flame of a gas cooker. Describe how to use one named anhydrous compound to show that the film contains water. Include the colour before and after the test, and a precaution that must be taken with the anhydrous compound beforehand.",
+  "marks": 4,
+  "model_answer": "Scrape a little of the film onto some anhydrous copper(II) sulfate. It is white at the start and turns blue if water is present. The compound must be kept in a dry, sealed container before the test, so that it does not absorb water from the air.",
+  "mark_scheme": "anhydrous copper(II) sulfate or anhydrous cobalt(II) chloride added to the liquid (1); correct starting colour, white for copper(II) sulfate or blue for cobalt(II) chloride (1); correct final colour, blue or pink (1); keep it dry or sealed from the air before use (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.1.2",
+  "difficulty": "Standard",
+  "prompt": "Four colourless liquids are boiled at normal atmospheric pressure. Which boiling point is that of pure water?",
+  "options": [
+   "98 °C to 102 °C",
+   "100 °C exactly",
+   "101 °C exactly",
+   "102 °C to 105 °C"
+  ],
+  "answer": "B",
+  "explanation": "At normal atmospheric pressure pure water boils at a fixed temperature of 100 °C. Dissolved impurities raise the boiling point and make the liquid boil over a range."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.1.2",
+  "difficulty": "Standard",
+  "prompt": "A sample of water from a melted glacier begins to freeze at −2 °C. What does this suggest about the sample?",
+  "options": [
+   "It will boil below 100 °C.",
+   "It contains a dissolved impurity.",
+   "It is pure water with dissolved oxygen removed.",
+   "It is pure water that has been cooled quickly."
+  ],
+  "answer": "B",
+  "explanation": "Pure water freezes at exactly 0 °C. A dissolved impurity lowers the freezing point, and it also raises the boiling point above 100 °C."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-10.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A technician finds two unlabelled bottles. One contains pure water and the other contains a dilute solution of sodium chloride. Describe how measuring boiling points and melting points would identify the pure water. Give the results expected for each liquid.",
+  "marks": 4,
+  "model_answer": "Heat a sample of each liquid and record the temperature while it boils. Pure water boils at exactly 100 °C, but the salt solution boils above 100 °C. Freeze a sample of each and record the temperature as it melts. Pure water melts at exactly 0 °C, but the salt solution melts below 0 °C, over a range of temperatures.",
+  "mark_scheme": "pure water boils at 100 °C (1); solution boils above 100 °C (1); pure water melts at 0 °C (1); solution melts below 0 °C or over a range (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.1.3",
+  "difficulty": "Standard",
+  "prompt": "A student dissolves silver nitrate in tap water and the mixture turns slightly cloudy. With distilled water the solution stays clear. Why?",
+  "options": [
+   "Distilled water is slightly acidic, so it dissolves the solid faster.",
+   "Distilled water contains more dissolved minerals than tap water.",
+   "Tap water contains chloride ions, which form a precipitate.",
+   "Tap water is too cold for silver nitrate to dissolve in it."
+  ],
+  "answer": "C",
+  "explanation": "Tap water contains dissolved ions, including chloride, which reacts with silver ions to form insoluble silver chloride. Distilled water contains far fewer impurities, so there is nothing to react."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.1.3",
+  "difficulty": "Intro",
+  "prompt": "Why is distilled water chosen instead of tap water for making up solutions in a laboratory?",
+  "options": [
+   "It contains fewer chemical impurities.",
+   "It boils at a lower temperature.",
+   "It has a higher pH.",
+   "It has more dissolved oxygen."
+  ],
+  "answer": "A",
+  "explanation": "Distilling leaves the dissolved solids behind, so distilled water has fewer impurities that could take part in a reaction or change a result."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-10.1.3",
+  "difficulty": "Standard",
+  "prompt": "A group evaporates 50 cm³ of a salt solution to dryness to find the mass of dissolved salt. The solution was made with tap water by mistake. Explain how this affects the mass of solid found, and why distilled water would give a more accurate result.",
+  "marks": 3,
+  "model_answer": "The mass found is too high. Tap water contains dissolved compounds, which are left behind with the salt when the water evaporates. Distilled water contains fewer chemical impurities, so almost all of the solid left is the salt.",
+  "mark_scheme": "mass of solid is too high (1); dissolved impurities in tap water remain with the salt (1); distilled water contains fewer chemical impurities (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.1.4",
+  "difficulty": "Standard",
+  "prompt": "Water downstream of a wheat field contains more nitrates than water upstream. What is the most likely source of the extra nitrates?",
+  "options": [
+   "Detergents used on the wheat",
+   "Fertilisers spread on the field",
+   "Plastic bags blown from the farm",
+   "Oxygen dissolving from the air"
+  ],
+  "answer": "B",
+  "explanation": "Nitrates are soluble compounds found in fertilisers, so rain washes them into rivers. Detergents are a source of phosphates."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.1.4",
+  "difficulty": "Standard",
+  "prompt": "Phosphates are found in a lake. There are no farms nearby, but a town releases its waste water from washing clothes into the lake. What is the likely source of the phosphates?",
+  "options": [
+   "Decomposing plastics",
+   "Chlorine from tap water",
+   "Dissolved oxygen",
+   "Detergents"
+  ],
+  "answer": "D",
+  "explanation": "Phosphates in natural water come from fertilisers and detergents. Without farms, the detergents in the waste water from washing are the likely source."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-10.1.4",
+  "difficulty": "Standard",
+  "prompt": "A scientist samples a river that flows past a rock face containing metal ores, then through farmland, and then past a town with an old, leaking sewer. Suggest one substance, or type of substance, that could enter the river from each of these three places, and name one gas from the air that is dissolved in the water.",
+  "marks": 4,
+  "model_answer": "Metal compounds could dissolve from the rock. Nitrates from fertilisers could be washed off the farmland. Sewage carrying harmful microbes could leak in from the town. Oxygen from the air is dissolved in the water.",
+  "mark_scheme": "metal compounds from the rock (1); nitrates or phosphates from the farmland (1); sewage or harmful microbes from the town (1); oxygen, nitrogen or carbon dioxide (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.1.5",
+  "difficulty": "Standard",
+  "prompt": "Why is it useful for fish that a stream tumbles over rocks and mixes with the air?",
+  "options": [
+   "The water becomes pure, which fish need.",
+   "Mixing removes metal compounds from the water.",
+   "More nitrogen dissolves in the water for them to use.",
+   "More oxygen dissolves in the water for them to use."
+  ],
+  "answer": "D",
+  "explanation": "Aquatic life needs dissolved oxygen for respiration, and splashing helps oxygen from the air to dissolve. Pure water would not help fish, because it has no dissolved oxygen or minerals."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.1.5",
+  "difficulty": "Intro",
+  "prompt": "Bottled spring water contains calcium and magnesium compounds. Why can these be good for people who drink it?",
+  "options": [
+   "They provide minerals that the body needs.",
+   "They supply oxygen to the blood.",
+   "They kill the harmful microbes in the body.",
+   "They make the water boil at exactly 100 °C."
+  ],
+  "answer": "A",
+  "explanation": "Some metal compounds provide minerals that are essential for life. Calcium, for example, is needed for bones and teeth."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-10.1.5",
+  "difficulty": "Standard",
+  "prompt": "The owner of a fish tank wants to fill it with freshly boiled and cooled distilled water, because 'pure water must be best for living things'. State two substances found in natural water that would be missing, and explain why each one is beneficial.",
+  "marks": 4,
+  "model_answer": "Dissolved oxygen would be missing, and fish and other aquatic life need it for respiration. Metal compounds would also be missing, and some of these provide essential minerals for life.",
+  "mark_scheme": "dissolved oxygen (1); needed by aquatic life to respire (1); metal compounds (1); provide essential minerals (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.1.6",
+  "difficulty": "Standard",
+  "prompt": "A river contains lead compounds, dissolved oxygen, calcium compounds and sewage. Which two are potentially harmful to people who drink the water?",
+  "options": [
+   "Dissolved oxygen and sewage",
+   "Calcium compounds and dissolved oxygen",
+   "Lead compounds and sewage",
+   "Lead compounds and calcium compounds"
+  ],
+  "answer": "C",
+  "explanation": "Some metal compounds, such as those of lead, are toxic, and sewage contains harmful microbes that cause disease. Calcium compounds supply an essential mineral."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Many fish die in a pond a few weeks after fertiliser is washed into it. The water contains no toxic metals or plastics. What is the most likely cause of the deaths?",
+  "options": [
+   "Nitrates make the water strongly acidic.",
+   "The water has lost most of its dissolved oxygen.",
+   "Harmful microbes in the fertiliser infect the fish.",
+   "Phosphates make the water too salty for fish."
+  ],
+  "answer": "B",
+  "explanation": "Nitrates and phosphates from fertilisers lead to deoxygenation of the water. Aquatic life then does not have enough oxygen to survive."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-10.1.6",
+  "difficulty": "Standard",
+  "prompt": "After a storm, a coastal town reports three problems: sewage has overflowed onto a bathing beach, plastic packaging has been washed into the sea, and an old mine has released arsenic compounds into a stream. State one harmful effect of each.",
+  "marks": 3,
+  "model_answer": "Sewage contains harmful microbes, which can cause disease in people who swim there. Plastics harm aquatic life, for example when turtles swallow them. Arsenic compounds are toxic, so they can poison living things.",
+  "mark_scheme": "sewage contains microbes that cause disease (1); plastic harms aquatic life, for example by being swallowed or by trapping animals (1); arsenic compounds are toxic or poisonous (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.1.7",
+  "difficulty": "Standard",
+  "prompt": "Water at a treatment works is clear and free of microbes, but customers complain about its earthy smell. Which treatment should be improved?",
+  "options": [
+   "Use of carbon",
+   "Filtration through sand",
+   "Sedimentation in tanks",
+   "Chlorination"
+  ],
+  "answer": "A",
+  "explanation": "Carbon removes tastes and odours. Sedimentation and filtration remove solids, and chlorination kills microbes, but none of these is intended to remove a smell."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.1.7",
+  "difficulty": "Standard",
+  "prompt": "Why is water chlorinated after it has been filtered, even though it already looks clean?",
+  "options": [
+   "Chlorine takes away unpleasant tastes from the water.",
+   "Chlorine makes the last solids sink to the bottom.",
+   "Filtering leaves large solid pieces in the water.",
+   "Filtering does not remove all of the microbes."
+  ],
+  "answer": "D",
+  "explanation": "Microbes are small enough to pass through the filter, so clear water can still cause disease. Chlorine is added to kill them."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-10.1.7",
+  "difficulty": "Standard",
+  "prompt": "River water contains sand, fine mud, a substance with an unpleasant smell and harmful bacteria. Describe how a treatment works makes this water fit to drink, and state what each stage removes or destroys.",
+  "marks": 5,
+  "model_answer": "The water stands in a sedimentation tank, where heavy solids such as sand sink to the bottom. It is then filtered to remove the finer insoluble solids such as mud. Carbon is used to remove tastes and odours, including the unpleasant smell. Finally chlorine is added to kill the bacteria.",
+  "mark_scheme": "sedimentation, so that large or heavy solids settle (1); filtration (1) removes fine insoluble solids (1); carbon removes the smell or taste (1); chlorine kills the bacteria (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.2.1",
+  "difficulty": "Intro",
+  "prompt": "Which two compounds are both used as fertilisers?",
+  "options": [
+   "Copper(II) sulfate and zinc chloride",
+   "Calcium chloride and sodium chloride",
+   "Ammonium sulfate and potassium nitrate",
+   "Sodium hydroxide and ammonium chloride"
+  ],
+  "answer": "C",
+  "explanation": "Ammonium salts and nitrates are used as fertilisers because they supply nitrogen in a soluble form. Sodium hydroxide is a strong alkali that would harm the plants."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Which compound contains nitrogen in both of the forms commonly used in fertilisers, an ammonium ion and a nitrate ion?",
+  "options": [
+   "NH₄Cl",
+   "NH₄NO₃",
+   "KNO₃",
+   "(NH₄)₂SO₄"
+  ],
+  "answer": "B",
+  "explanation": "Ammonium nitrate contains NH₄⁺ and NO₃⁻ ions. The others contain only one of these ions, so they have nitrogen in one form."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-10.2.1",
+  "difficulty": "Standard",
+  "prompt": "A garden shop has bags labelled sodium chloride, ammonium phosphate, calcium carbonate and calcium nitrate. State which two of these compounds are used as nitrogen fertilisers, and give the reason for each choice.",
+  "marks": 3,
+  "model_answer": "Ammonium phosphate is used because it is an ammonium salt, and calcium nitrate is used because it is a nitrate. Both contain nitrogen.",
+  "mark_scheme": "ammonium phosphate and calcium nitrate chosen (1); ammonium phosphate is an ammonium salt (1); calcium nitrate is a nitrate (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.2.2",
+  "difficulty": "Standard",
+  "prompt": "A soil test shows plenty of nitrogen and potassium but very little phosphorus. Which compound would best improve plant growth without adding nitrogen or potassium?",
+  "options": [
+   "Potassium nitrate, KNO₃",
+   "Calcium phosphate, Ca₃(PO₄)₂",
+   "Ammonium nitrate, NH₄NO₃",
+   "Ammonium phosphate, (NH₄)₃PO₄"
+  ],
+  "answer": "B",
+  "explanation": "The soil needs phosphorus only. Calcium phosphate supplies phosphorus with calcium. Ammonium phosphate also supplies phosphorus, but it adds nitrogen that is not needed."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.2.2",
+  "difficulty": "Intro",
+  "prompt": "What do the letters NPK stand for on a bag of fertiliser?",
+  "options": [
+   "Nitrogen, phosphorus and potassium",
+   "Nitrogen, platinum and calcium",
+   "Nickel, phosphorus and krypton",
+   "Sodium, phosphorus and potassium"
+  ],
+  "answer": "A",
+  "explanation": "The letters are the chemical symbols of the three elements. K is the symbol for potassium and N is nitrogen. Sodium is Na."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-10.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A grower of tomatoes mixes ammonium phosphate, (NH₄)₃PO₄, with one other compound to make an NPK fertiliser.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State why the grower uses an NPK fertiliser.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why ammonium phosphate alone is not an NPK fertiliser.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "The grower can add potassium chloride or potassium nitrate. Suggest which gives the plants more of the elements they need. Give a reason.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) It provides nitrogen, phosphorus and potassium, which plants need for improved growth.\n(b) It contains nitrogen and phosphorus but no potassium.\n(c) Potassium nitrate, because it supplies nitrogen as well as potassium. Potassium chloride supplies only potassium out of the three elements.",
+  "mark_scheme": "(a) provides nitrogen, phosphorus and potassium (1); for improved plant growth or a better yield (1)\n(b) contains no potassium (1)\n(c) potassium nitrate (1); supplies nitrogen as well as potassium (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.3.1",
+  "difficulty": "Intro",
+  "prompt": "Which gas makes up approximately 78% of clean, dry air?",
+  "options": [
+   "Argon",
+   "Oxygen",
+   "Nitrogen",
+   "Carbon dioxide"
+  ],
+  "answer": "C",
+  "explanation": "Nitrogen is about 78% of clean, dry air and oxygen is about 21%. The rest is a mixture of noble gases and carbon dioxide."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.3.1",
+  "difficulty": "Standard",
+  "prompt": "A sealed 200 cm³ sample of clean, dry air is passed over hot copper until all the oxygen has been removed. What volume of gas remains, at the original temperature and pressure?",
+  "options": [
+   "42 cm³",
+   "100 cm³",
+   "156 cm³",
+   "158 cm³"
+  ],
+  "answer": "D",
+  "explanation": "Oxygen is 21% of the air, which is 42 cm³ of the 200 cm³. The volume left is 200 − 42 = 158 cm³. The value 156 cm³ counts only the nitrogen and forgets the noble gases and carbon dioxide."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "CH-0620-10.3.1",
+  "difficulty": "Standard",
+  "prompt": "A scuba diver's cylinder is filled with 1500 dm³ of clean, dry air, measured at r.t.p. Calculate the volume of oxygen and the volume of nitrogen in this air, and the volume of the remaining gases. State what the remaining gases are.",
+  "marks": 4,
+  "model_answer": "Volume of oxygen = 21/100 × 1500 = 315 dm³. Volume of nitrogen = 78/100 × 1500 = 1170 dm³. Volume of remaining gases = 1500 − 315 − 1170 = 15 dm³. The remaining gases are noble gases and carbon dioxide.",
+  "mark_scheme": "oxygen 315 dm³ (1); nitrogen 1170 dm³ (1); remainder 15 dm³ (1); noble gases and carbon dioxide (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.3.2",
+  "difficulty": "Standard",
+  "prompt": "Which pollutant is released in large amounts from both rice fields with rotting plants and herds of cattle?",
+  "options": [
+   "Carbon monoxide",
+   "Sulfur dioxide",
+   "Nitrogen dioxide",
+   "Methane"
+  ],
+  "answer": "D",
+  "explanation": "Methane comes from the decomposition of vegetation and from the waste gases of digestion in animals. Carbon monoxide comes from the incomplete combustion of fuels."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.3.2",
+  "difficulty": "Standard",
+  "prompt": "A boiler burns natural gas that has had all its sulfur compounds removed. The air supply is partly blocked. Which pollutant forms because of the blockage?",
+  "options": [
+   "Sulfur dioxide",
+   "Methane",
+   "Carbon monoxide",
+   "Chlorine"
+  ],
+  "answer": "C",
+  "explanation": "Too little oxygen causes incomplete combustion, which produces carbon monoxide and particulates of carbon. Sulfur dioxide cannot form because the fuel contains no sulfur."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-10.3.2",
+  "difficulty": "Standard",
+  "prompt": "Air is sampled beside a busy road next to a coal-fired power station. It contains particulates, oxides of nitrogen and sulfur dioxide. State the source of each of these pollutants.",
+  "marks": 3,
+  "model_answer": "Particulates come from the incomplete combustion of carbon-containing fuels. Oxides of nitrogen come from car engines. Sulfur dioxide comes from burning fossil fuels, such as coal, that contain sulfur compounds.",
+  "mark_scheme": "particulates: incomplete combustion of carbon-containing fuels (1); oxides of nitrogen: car engines, or the high temperature in the power station furnace (1); sulfur dioxide: combustion of fossil fuels containing sulfur compounds (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.3.7",
+  "difficulty": "Standard",
+  "prompt": "How does an increase in carbon dioxide in the atmosphere lead to global warming?",
+  "options": [
+   "It makes a hole in the atmosphere that lets in more heat.",
+   "It reduces the thermal energy that is lost to space.",
+   "It releases thermal energy as it dissolves in the oceans.",
+   "It increases the energy given out by the Sun."
+  ],
+  "answer": "B",
+  "explanation": "Carbon dioxide absorbs thermal energy given out by the Earth and emits some of it back, so less escapes to space. It has no effect on the energy that the Sun gives out."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.3.7",
+  "difficulty": "ExamLevel",
+  "prompt": "These steps describe how methane helps to warm the Earth.\n1. Methane emits thermal energy in all directions.\n2. The Earth's surface emits thermal energy.\n3. Some thermal energy returns to the surface.\n4. Methane absorbs thermal energy.\nWhat is the correct order?",
+  "options": [
+   "1, 4, 2, 3",
+   "2, 3, 4, 1",
+   "2, 4, 1, 3",
+   "4, 2, 3, 1"
+  ],
+  "answer": "C",
+  "explanation": "The warm surface emits thermal energy, methane absorbs it, and then methane emits it again in all directions. Some returns to the surface, so less energy is lost to space."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-10.3.7",
+  "difficulty": "ExamLevel",
+  "prompt": "The planet Venus has an atmosphere that is almost entirely carbon dioxide, and its surface is much hotter than would be expected from its distance from the Sun. Describe how carbon dioxide keeps the surface so hot.",
+  "marks": 4,
+  "model_answer": "The surface is heated by the Sun and emits thermal energy. Carbon dioxide in the atmosphere absorbs much of this thermal energy. It then emits the energy in all directions, so some of it goes back to the surface. This reduces the loss of thermal energy to space, so the surface stays hot.",
+  "mark_scheme": "surface emits or reflects thermal energy (1); carbon dioxide absorbs this thermal energy (1); it emits some of it back towards the surface (1); less thermal energy is lost to space (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.3.3",
+  "difficulty": "Standard",
+  "prompt": "Which pollutant causes acid rain, photochemical smog and respiratory problems?",
+  "options": [
+   "Oxides of nitrogen",
+   "Sulfur dioxide",
+   "Methane",
+   "Carbon monoxide"
+  ],
+  "answer": "A",
+  "explanation": "Oxides of nitrogen cause all three. Sulfur dioxide also causes acid rain, but photochemical smog is linked to oxides of nitrogen. Carbon monoxide is a toxic gas."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.3.3",
+  "difficulty": "Standard",
+  "prompt": "A family falls ill in a room with a faulty gas heater. No smell or smoke is noticed. Which pollutant is the likely cause, and why is it dangerous?",
+  "options": [
+   "Methane, because it leads to climate change",
+   "Carbon dioxide, because it leads to climate change",
+   "Particulates, because they form acid rain",
+   "Carbon monoxide, because it is a toxic gas"
+  ],
+  "answer": "D",
+  "explanation": "A faulty heater burns gas incompletely and gives carbon monoxide, which is toxic and has no colour or smell. The effect of carbon dioxide on climate would not make people ill in a room."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-10.3.3",
+  "difficulty": "Standard",
+  "prompt": "A city council plans to stop old diesel lorries from entering its centre. The lorries give out particulates, oxides of nitrogen and carbon dioxide. State one adverse effect of each of these pollutants. Use a different effect each time.",
+  "marks": 3,
+  "model_answer": "Particulates increase the risk of cancer. Oxides of nitrogen cause photochemical smog. Higher levels of carbon dioxide increase global warming, which leads to climate change.",
+  "mark_scheme": "particulates: increased risk of respiratory problems or cancer (1); oxides of nitrogen: acid rain, photochemical smog or respiratory problems, not repeating an effect already given (1); carbon dioxide: increased global warming, leading to climate change (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.3.4",
+  "difficulty": "Standard",
+  "prompt": "Waste gases from a power station are passed through a spray that contains calcium oxide. What does this achieve?",
+  "options": [
+   "Oxides of nitrogen are reduced, which prevents smog.",
+   "Sulfur dioxide is removed, which reduces acid rain.",
+   "Methane is absorbed, which reduces climate change.",
+   "Carbon monoxide is oxidised, which reduces climate change."
+  ],
+  "answer": "B",
+  "explanation": "This is flue gas desulfurisation. Sulfur dioxide is acidic and calcium oxide is basic, so they react and the sulfur dioxide does not reach the air."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Which change would reduce both the carbon dioxide and the sulfur dioxide released into the air?",
+  "options": [
+   "Reducing the number of cattle on farms",
+   "Fitting catalytic converters to petrol cars",
+   "Treating coal so that it contains less sulfur",
+   "Replacing a coal-fired power station with wind turbines"
+  ],
+  "answer": "D",
+  "explanation": "Wind turbines do not burn a fuel, so they release neither gas. Low-sulfur coal still produces carbon dioxide, a catalytic converter produces carbon dioxide, and fewer cattle means less methane."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-10.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "The government of an island wants to reduce both climate change and acid rain. At present its power station burns fuel oil that contains sulfur, and much of its forest has been cleared to raise cattle.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain how planting trees and keeping fewer cattle would each help to limit climate change.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "State and explain one way to reduce acid rain while the power station continues to run on fuel oil.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "The island could use hydrogen as a fuel for its buses. Explain why this helps to limit climate change.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Trees take in carbon dioxide for photosynthesis, so there is less of it in the air. Cattle give out methane from digestion, so fewer cattle means less methane. Both gases are greenhouse gases.\n(b) Use fuel oil with a low sulfur content, so that less sulfur dioxide forms when it burns.\n(c) Burning hydrogen forms only water, so no carbon dioxide is produced.",
+  "mark_scheme": "(a) trees remove carbon dioxide by photosynthesis (1); fewer cattle produce less methane (1); carbon dioxide and methane are greenhouse gases (1)\n(b) use low-sulfur fuel, or treat the flue gas with calcium oxide (1); so less sulfur dioxide is formed or released (1)\n(c) hydrogen burns to form water and no carbon dioxide (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.3.8",
+  "difficulty": "Standard",
+  "prompt": "Where do the elements in the nitrogen monoxide formed in a petrol engine come from?",
+  "options": [
+   "Nitrogen from the air and oxygen from the petrol",
+   "Nitrogen and oxygen from the petrol",
+   "Nitrogen and oxygen from the air",
+   "Nitrogen from the petrol and oxygen from the air"
+  ],
+  "answer": "C",
+  "explanation": "Air is drawn into the engine. At the very high temperature inside, its nitrogen and oxygen react together. Petrol is a mixture of hydrocarbons, so it is not the source of these elements."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.3.8",
+  "difficulty": "ExamLevel",
+  "prompt": "In a catalytic converter 2CO + 2NO → 2CO₂ + N₂. Which statement about this reaction is correct?",
+  "options": [
+   "Carbon monoxide removes oxygen from nitrogen monoxide.",
+   "Nitrogen monoxide is broken down into nitrogen dioxide.",
+   "Carbon monoxide is reduced and nitrogen monoxide is oxidised.",
+   "The products are less toxic because no carbon compound remains."
+  ],
+  "answer": "A",
+  "explanation": "Carbon monoxide gains oxygen and is oxidised to carbon dioxide. Nitrogen monoxide loses oxygen and is reduced to nitrogen. Carbon dioxide is still present in the exhaust gases."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-10.3.8",
+  "difficulty": "ExamLevel",
+  "prompt": "The exhaust of a car is tested with the catalytic converter removed and then with it fitted. Without the converter the gases contain nitrogen monoxide, NO, and carbon monoxide, CO. With it, both almost disappear.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain how nitrogen monoxide forms in the engine. Include a symbol equation.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Write the symbol equation for the reaction that removes both gases in the converter.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "State why the converter reduces acid rain but does not reduce the amount of carbon dioxide released.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Nitrogen and oxygen from the air react together because the temperature in the engine is very high: N₂ + O₂ → 2NO.\n(b) 2CO + 2NO → 2CO₂ + N₂\n(c) It removes oxides of nitrogen, which cause acid rain, but it makes carbon dioxide as a product.",
+  "mark_scheme": "(a) nitrogen and oxygen from the air react (1); at high temperature (1); N₂ + O₂ → 2NO (1)\n(b) correct formulae of reactants and products (1); balanced (1)\n(c) removes oxides of nitrogen, which cause acid rain (1); carbon dioxide is a product of the reaction (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.3.5",
+  "difficulty": "Standard",
+  "prompt": "Pondweed in a lamp-lit tank gives off bubbles of a gas. When the lamp is switched off the bubbles stop. What does the lamp provide?",
+  "options": [
+   "Carbon dioxide for photosynthesis",
+   "Heat to boil the water",
+   "Energy for photosynthesis",
+   "Chlorophyll for photosynthesis"
+  ],
+  "answer": "C",
+  "explanation": "Photosynthesis uses energy from light. Without the lamp the reaction between carbon dioxide and water stops, so no more oxygen forms. Chlorophyll is already in the plant."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.3.5",
+  "difficulty": "Standard",
+  "prompt": "Farmers of lettuce sometimes add an extra gas to the air in a closed greenhouse to increase the rate of photosynthesis. Which gas do they add?",
+  "options": [
+   "Oxygen",
+   "Hydrogen",
+   "Nitrogen",
+   "Carbon dioxide"
+  ],
+  "answer": "D",
+  "explanation": "Carbon dioxide is one of the two reactants in photosynthesis. Oxygen is a product, and nitrogen gas does not take part in the reaction."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-10.3.5",
+  "difficulty": "Standard",
+  "prompt": "White patches on the leaves of a variegated ivy contain no chlorophyll. After a day in bright light the green parts contain glucose made by photosynthesis, but the white patches have made none. Describe photosynthesis and use it to explain this result.",
+  "marks": 4,
+  "model_answer": "In photosynthesis carbon dioxide and water react to form glucose and oxygen. The reaction uses energy from light and needs chlorophyll. The white patches receive light, but they have no chlorophyll, so the reaction cannot take place there.",
+  "mark_scheme": "carbon dioxide and water react (1); glucose and oxygen form (1); energy from light is used (1); no chlorophyll in the white patches, so no photosynthesis there (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.3.9",
+  "difficulty": "Standard",
+  "prompt": "Which is the balanced equation for photosynthesis?",
+  "options": [
+   "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂",
+   "6CO₂ + 6H₂O → C₆H₁₂O₆ + 3O₂",
+   "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂",
+   "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O"
+  ],
+  "answer": "A",
+  "explanation": "There are 6 carbon, 12 hydrogen and 18 oxygen atoms on each side. The equation that starts with glucose is for the reverse change, which is respiration."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.3.9",
+  "difficulty": "ExamLevel",
+  "prompt": "How many moles of oxygen are produced when 0.50 mol of glucose is made by photosynthesis?",
+  "options": [
+   "0.50 mol",
+   "3.0 mol",
+   "6.0 mol",
+   "12 mol"
+  ],
+  "answer": "B",
+  "explanation": "In 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂, 1 mol of glucose forms with 6 mol of oxygen. So 0.50 mol of glucose forms with 0.50 × 6 = 3.0 mol of oxygen."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-10.3.9",
+  "difficulty": "Standard",
+  "prompt": "A learner writes this incomplete equation for photosynthesis: CO₂ and H₂O give C₆H₁₂O₆ and O₂, with no balancing numbers. Write the balanced symbol equation and show that the number of oxygen atoms is the same on both sides.",
+  "marks": 3,
+  "model_answer": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. On the left there are 12 + 6 = 18 oxygen atoms. On the right there are 6 + 12 = 18 oxygen atoms.",
+  "mark_scheme": "6CO₂ + 6H₂O on the left (1); C₆H₁₂O₆ + 6O₂ on the right (1); 18 oxygen atoms counted on each side (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.3.6",
+  "difficulty": "Intro",
+  "prompt": "Which word equation represents photosynthesis?",
+  "options": [
+   "Carbon dioxide + oxygen → glucose + water",
+   "Carbon dioxide + water → glucose + oxygen",
+   "Glucose + oxygen → carbon dioxide + water",
+   "Glucose + water → carbon dioxide + oxygen"
+  ],
+  "answer": "B",
+  "explanation": "Plants take in carbon dioxide and water and make glucose and oxygen. The equation that starts with glucose and oxygen describes respiration."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-10.3.6",
+  "difficulty": "Standard",
+  "prompt": "A spacecraft designer plans to grow algae in the cabin. Which change would photosynthesis by the algae make to the cabin air?",
+  "options": [
+   "More oxygen and more carbon dioxide",
+   "Less oxygen and more carbon dioxide",
+   "More oxygen and less carbon dioxide",
+   "Less oxygen and less carbon dioxide"
+  ],
+  "answer": "C",
+  "explanation": "The word equation shows that carbon dioxide is used up and oxygen is made. This would help the crew, who breathe in oxygen and breathe out carbon dioxide."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-10.3.6",
+  "difficulty": "Intro",
+  "prompt": "Sugar cane makes glucose in its leaves in sunlight. Write the word equation for this process, and state which product is released into the air.",
+  "marks": 3,
+  "model_answer": "Carbon dioxide and water react to give glucose and oxygen: carbon dioxide + water → glucose + oxygen. Oxygen is released into the air.",
+  "mark_scheme": "carbon dioxide + water as reactants (1); glucose + oxygen as products (1); oxygen is released (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.1.1",
+  "difficulty": "Standard",
+  "prompt": "The displayed formula of a molecule shows two carbon atoms joined by a single bond. One carbon atom is joined to three hydrogen atoms. The other is joined to two hydrogen atoms and to an oxygen atom, which is joined to a hydrogen atom. What is the molecular formula?",
+  "options": [
+   "C₂H₄O",
+   "C₂H₅O",
+   "C₂H₄O₂",
+   "C₂H₆O"
+  ],
+  "answer": "D",
+  "explanation": "Count every atom in the displayed formula: 2 carbon, 3 + 2 + 1 = 6 hydrogen and 1 oxygen. The common mistake is to miss the hydrogen of the –OH group. The compound is ethanol."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.1.1",
+  "difficulty": "Standard",
+  "prompt": "How many covalent bonds must be drawn in the displayed formula of propane, C₃H₈?",
+  "options": [
+   "8",
+   "10",
+   "11",
+   "12"
+  ],
+  "answer": "B",
+  "explanation": "There are 8 C–H bonds and 2 C–C bonds, so 10 bonds are drawn. Every bond must be shown, including the bonds to hydrogen."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A learner draws ethanoic acid as two carbon atoms joined by a single bond. The first carbon has three hydrogen atoms bonded to it. The second carbon has '–OH' and '–O' attached by single bonds. Identify the two reasons why this is not a correct displayed formula, and describe how the second carbon atom and the atoms joined to it should be drawn.",
+  "marks": 4,
+  "model_answer": "The O–H bond is not shown, but a displayed formula must show every bond. One oxygen has only a single bond to carbon, so the carbon forms three bonds instead of four. The second carbon should have a double bond to one oxygen atom, C=O, and a single bond to the other oxygen, which is joined to hydrogen by a drawn bond, C–O–H.",
+  "mark_scheme": "O–H bond has not been drawn (1); second oxygen should have a double bond, or carbon has only three bonds (1); C=O drawn on the second carbon (1); C–O–H drawn with both single bonds (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.1.2",
+  "difficulty": "Standard",
+  "prompt": "An alkane in candle wax has molecules that contain 25 carbon atoms. What is its formula?",
+  "options": [
+   "C₂₅H₅₂",
+   "C₂₅H₅₁",
+   "C₂₅H₂₅",
+   "C₂₅H₅₀"
+  ],
+  "answer": "A",
+  "explanation": "The general formula of alkanes is CₙH₂ₙ₊₂. With n = 25 there are 2 × 25 + 2 = 52 hydrogen atoms. The formula C₂₅H₅₀ fits the alkenes."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A carboxylic acid has the general formula CₙH₂ₙ₊₁COOH. Which molecular formula belongs to the acid with n = 3?",
+  "options": [
+   "C₃H₆O₂",
+   "C₄H₈O₂",
+   "C₃H₈O₂",
+   "C₄H₇O₂"
+  ],
+  "answer": "B",
+  "explanation": "With n = 3 the acid is C₃H₇COOH. The carbon and the hydrogen in –COOH must be counted as well, giving 4 carbon, 8 hydrogen and 2 oxygen atoms."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-11.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "The compounds P to S have these formulae:\nP: C₇H₁₆\nQ: C₇H₁₅OH\nR: C₇H₁₄, which decolourises aqueous bromine\nS: C₇H₁₅COOH",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Use the general formulae to identify the homologous series of each compound.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Write the general formula of the series that contains Q, and use it to give the formula of the alcohol with ten carbon atoms.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) P is an alkane, Q is an alcohol, R is an alkene and S is a carboxylic acid.\n(b) The general formula is CₙH₂ₙ₊₁OH. With n = 10 the alcohol is C₁₀H₂₁OH.",
+  "mark_scheme": "(a) P alkane (1); Q alcohol (1); R alkene (1); S carboxylic acid (1)\n(b) CₙH₂ₙ₊₁OH (1); C₁₀H₂₁OH (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.1.3",
+  "difficulty": "Intro",
+  "prompt": "What is a functional group?",
+  "options": [
+   "The number of carbon atoms in the longest chain of a molecule",
+   "A family of compounds that have the same molecular formula",
+   "The repeating part of a long polymer molecule",
+   "An atom or group of atoms that decides a compound's chemical properties"
+  ],
+  "answer": "D",
+  "explanation": "The functional group determines how the members of a homologous series react. The family itself is the homologous series, not the functional group."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.1.3",
+  "difficulty": "Standard",
+  "prompt": "Menthol, found in peppermint oil, contains the –OH group joined to a carbon atom and has no carbon–carbon double bonds. Which compound is it most likely to resemble in its chemical reactions?",
+  "options": [
+   "Ethanoic acid",
+   "Ethene",
+   "Ethanol",
+   "Ethane"
+  ],
+  "answer": "C",
+  "explanation": "The –OH group is the functional group of alcohols, so menthol should react like ethanol. Ethanoic acid contains an –OH as part of –COOH, which is a different functional group."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.1.3",
+  "difficulty": "Standard",
+  "prompt": "Lactic acid in sour milk has the structure CH₃CH(OH)COOH. Identify the two functional groups in this molecule, and explain why lactic acid fizzes with sodium carbonate even though ethanol does not.",
+  "marks": 4,
+  "model_answer": "The two functional groups are –OH and –COOH. Functional groups determine the chemical properties of a compound. Lactic acid contains –COOH, the group found in carboxylic acids, which react with carbonates. Ethanol has only the –OH group.",
+  "mark_scheme": "–OH group (1); –COOH group (1); functional groups determine chemical properties (1); –COOH reacts with carbonates and ethanol does not have it (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.1.7",
+  "difficulty": "Standard",
+  "prompt": "Which structural formula is an unambiguous description of propan-2-ol?",
+  "options": [
+   "C₃H₇OH",
+   "CH₃CH(OH)CH₃",
+   "C₃H₈O",
+   "CH₃CH₂CH₂OH"
+  ],
+  "answer": "B",
+  "explanation": "It shows that the –OH is on the middle carbon. C₃H₈O and C₃H₇OH fit both alcohols with three carbon atoms, and CH₃CH₂CH₂OH is propan-1-ol."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.1.7",
+  "difficulty": "ExamLevel",
+  "prompt": "What can be worked out from the structural formula CH₃COOCH₃ that cannot be worked out from the molecular formula C₃H₆O₂?",
+  "options": [
+   "That the compound is an ester",
+   "That the relative molecular mass is 74",
+   "How many oxygen atoms are in each molecule",
+   "That the compound contains three elements"
+  ],
+  "answer": "A",
+  "explanation": "The structural formula shows how the atoms are arranged, including the –COO– ester group. C₃H₆O₂ could also be propanoic acid, CH₃CH₂COOH. Numbers of atoms and the relative molecular mass come from either formula."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.1.7",
+  "difficulty": "ExamLevel",
+  "prompt": "Two bottles are both labelled C₂H₆O. One contains ethanol and the other contains a gas, methoxymethane, in which an oxygen atom lies between two carbon atoms. Explain why the labels are not good enough, and write the structural formula of each compound.",
+  "marks": 4,
+  "model_answer": "C₂H₆O gives only the number of each type of atom, so it fits both compounds. A structural formula shows without doubt how the atoms are arranged. Ethanol is CH₃CH₂OH and methoxymethane is CH₃OCH₃.",
+  "mark_scheme": "molecular formula shows only the numbers of atoms, or fits both compounds (1); structural formula shows how the atoms are arranged (1); CH₃CH₂OH (1); CH₃OCH₃ (1)"
+ }
+]

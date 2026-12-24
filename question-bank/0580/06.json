@@ -1,0 +1,1802 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.3.1",
+  "difficulty": "Standard",
+  "prompt": "A map has a scale of 1 : 50 000. A reservoir has an area of 6 cm² on the map. What is its real area?",
+  "options": [
+   "1.5 km²",
+   "3 km²",
+   "12 km²",
+   "30 km²"
+  ],
+  "answer": "A",
+  "explanation": "1 cm on the map is 50 000 cm, or 0.5 km. So 1 cm² on the map is $0.5^2 = 0.25$ km², and $6 \\times 0.25 = 1.5$ km². Multiplying the area by the length scale of 0.5 gives 3, which is the usual mistake."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.3.1",
+  "difficulty": "Intro",
+  "prompt": "A model aircraft is made to a scale of 1 : 72. Its wingspan is 45 cm. What is the wingspan of the real aircraft?",
+  "options": [
+   "1.6 m",
+   "3.24 m",
+   "32.4 m",
+   "324 m"
+  ],
+  "answer": "C",
+  "explanation": "$45 \\times 72 = 3240$ cm, and dividing by 100 gives 32.4 m. The other powers of ten come from converting centimetres to metres incorrectly."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E4.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "An architect draws a triangular courtyard $ABC$ to a scale of 1 : 500. On the drawing $AB = 8$ cm, $BC = 6$ cm and angle $ABC = 90^\\circ$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Find the real lengths of $AB$ and $BC$ in metres.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "A cable is laid in a straight line from $A$ to $C$. Find its real length.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "The courtyard is drawn again to a scale of 1 : 250. The architect says that the area of the new drawing will be twice the area of the first. Show that the architect is wrong.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) 1 cm represents 500 cm, or 5 m. $AB = 8 \\times 5 = 40$ m and $BC = 6 \\times 5 = 30$ m.\n(b) $AC = \\sqrt{40^2 + 30^2} = 50$ m.\n(c) On the first drawing the area is $\\frac{1}{2} \\times 8 \\times 6 = 24$ cm². At 1 : 250 every length is twice as long, so the sides are 16 cm and 12 cm and the area is $\\frac{1}{2} \\times 16 \\times 12 = 96$ cm². This is 4 times the first area, not twice.",
+  "mark_scheme": "(a) 1 cm represents 5 m (1); 40 m and 30 m (1). (b) 50 m (1). (c) Lengths on the new drawing are doubled, 16 cm and 12 cm (1); areas 24 cm² and 96 cm² found, or area factor $2^2$ (1); 4 times, so the architect is wrong (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.3.2",
+  "difficulty": "Intro",
+  "prompt": "The bearing of a windmill $W$ from a church $C$ is $215^\\circ$. What is the bearing of $C$ from $W$?",
+  "options": [
+   "$035^\\circ$",
+   "$145^\\circ$",
+   "$215^\\circ$",
+   "$325^\\circ$"
+  ],
+  "answer": "A",
+  "explanation": "The return bearing differs by $180^\\circ$, so it is $215 - 180 = 035^\\circ$. Subtracting 215 from 360 gives $145^\\circ$, which is not in the opposite direction."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "The bearing of $Q$ from $P$ is $050^\\circ$. The bearing of $R$ from $Q$ is $140^\\circ$. The distances $PQ$ and $QR$ are equal. What is the bearing of $R$ from $P$?",
+  "options": [
+   "$005^\\circ$",
+   "$045^\\circ$",
+   "$095^\\circ$",
+   "$275^\\circ$"
+  ],
+  "answer": "C",
+  "explanation": "The bearing of $P$ from $Q$ is $230^\\circ$, so angle $PQR = 230 - 140 = 90^\\circ$. As $PQ = QR$, angle $QPR = 45^\\circ$. $R$ is clockwise from the direction of $Q$, so the bearing is $50 + 45 = 095^\\circ$. Subtracting 45 gives $005^\\circ$, and $275^\\circ$ is the bearing of $P$ from $R$."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E4.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A fishing boat leaves harbour $H$ and sails 14 km on a bearing of $120^\\circ$ to $A$. It then sails 9 km on a bearing of $210^\\circ$ to $B$.\nCalculate the direct distance from $B$ to $H$, and the bearing the boat must follow to return directly to $H$.",
+  "marks": 5,
+  "model_answer": "The change in bearing is $210 - 120 = 90^\\circ$, so angle $HAB = 90^\\circ$.\n$HB = \\sqrt{14^2 + 9^2} = \\sqrt{277} = 16.6$ km.\n$\\tan(\\text{angle } AHB) = \\frac{9}{14}$, so angle $AHB = 32.7^\\circ$.\nThe bearing of $B$ from $H$ is $120 + 32.7 = 152.7^\\circ$.\nThe bearing of $H$ from $B$ is $152.7 + 180 = 332.7^\\circ$, which is $333^\\circ$ to the nearest degree.",
+  "mark_scheme": "Angle $HAB = 90^\\circ$ (1); 16.6 km (1); $\\tan^{-1}\\left(\\frac{9}{14}\\right)$ or $32.7^\\circ$ (1); bearing of $B$ from $H$ is $152.7^\\circ$ (1); $332.7^\\circ$ or $333^\\circ$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.4.1",
+  "difficulty": "Intro",
+  "prompt": "At the same time of day, a post 1.5 m tall has a shadow 2.1 m long and a tree has a shadow 14 m long. How tall is the tree?",
+  "options": [
+   "10 m",
+   "13.4 m",
+   "14.6 m",
+   "19.6 m"
+  ],
+  "answer": "A",
+  "explanation": "The triangles are similar, so $\\frac{\\text{height}}{14} = \\frac{1.5}{2.1}$ and the height is 10 m. Using the ratio upside down gives 19.6 m, and subtracting the difference of 0.6 m gives 13.4 m."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.4.1",
+  "difficulty": "Standard",
+  "prompt": "In triangle $ABC$, $D$ is on $AB$ and $E$ is on $AC$, with $DE$ parallel to $BC$. $AD = 4$ cm, $DB = 6$ cm and $DE = 5$ cm. What is the length of $BC$?",
+  "options": [
+   "7.5 cm",
+   "11 cm",
+   "12.5 cm",
+   "15 cm"
+  ],
+  "answer": "C",
+  "explanation": "Triangles $ADE$ and $ABC$ are similar with scale factor $\\frac{AB}{AD} = \\frac{10}{4} = 2.5$, so $BC = 5 \\times 2.5 = 12.5$ cm. Using $\\frac{DB}{AD} = 1.5$ gives 7.5 cm, but $DB$ is not a side of either triangle."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E4.4.1",
+  "difficulty": "ExamLevel",
+  "prompt": "$AB$ and $CD$ are parallel. The straight lines $AD$ and $BC$ cross at $X$, which lies between the parallel lines. $AB = 6$ cm, $CD = 15$ cm, $AD = 28$ cm and $BX = 7$ cm.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain why triangles $ABX$ and $DCX$ are similar.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the length of $CX$.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Calculate the length of $AX$.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Angle $AXB$ = angle $DXC$ because they are vertically opposite. Angle $BAX$ = angle $CDX$ because they are alternate angles. Two pairs of angles are equal, so the third pair is equal too, and the triangles are similar.\n(b) The scale factor is $\\frac{15}{6} = 2.5$. $CX$ matches $BX$, so $CX = 7 \\times 2.5 = 17.5$ cm.\n(c) $AX : XD = 6 : 15 = 2 : 5$. $AX = \\frac{2}{7} \\times 28 = 8$ cm.",
+  "mark_scheme": "(a) One pair of equal angles with a reason (1); second pair of equal angles with a reason, so the triangles are similar (1). (b) $\\frac{15}{6}$ (1); 17.5 cm (1). (c) $AX : XD = 2 : 5$ or an equation such as $\\frac{28 - x}{x} = 2.5$ (1); 8 cm (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.4.2",
+  "difficulty": "Standard",
+  "prompt": "Two bottles of olive oil are mathematically similar. Their heights are 12 cm and 18 cm. The smaller bottle holds 240 ml. How much does the larger bottle hold?",
+  "options": [
+   "360 ml",
+   "540 ml",
+   "810 ml",
+   "1215 ml"
+  ],
+  "answer": "C",
+  "explanation": "The length scale factor is $18 \\div 12 = 1.5$, so the volume scale factor is $1.5^3 = 3.375$ and $240 \\times 3.375 = 810$ ml. Using 1.5 gives 360 and using $1.5^2$ gives 540, which would be right only for lengths and areas."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.4.2",
+  "difficulty": "Standard",
+  "prompt": "Two similar kites have areas of 50 cm² and 98 cm². The longest side of the smaller kite is 15 cm. What is the longest side of the larger kite?",
+  "options": [
+   "18.8 cm",
+   "21 cm",
+   "29.4 cm",
+   "57.6 cm"
+  ],
+  "answer": "B",
+  "explanation": "The area scale factor is $\\frac{98}{50} = 1.96$, so the length scale factor is $\\sqrt{1.96} = 1.4$ and the side is $15 \\times 1.4 = 21$ cm. Multiplying by the area factor gives 29.4 cm."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E4.4.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Two solid bronze statues are mathematically similar. Their surface areas are in the ratio 9 : 25.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "The larger statue is 35 cm tall. Find the height of the smaller statue.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "The larger statue contains 1000 cm³ of bronze. Find the volume of the smaller statue.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Both statues are melted down and made into one new statue, similar to the others. Find the height of the new statue, correct to 3 significant figures.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The ratio of lengths is $\\sqrt{9} : \\sqrt{25} = 3 : 5$. The height is $35 \\times \\frac{3}{5} = 21$ cm.\n(b) The ratio of volumes is $3^3 : 5^3 = 27 : 125$. The volume is $1000 \\times \\frac{27}{125} = 216$ cm³.\n(c) The total volume is 1216 cm³. The scale factor from the larger statue is $\\sqrt[3]{\\frac{1216}{1000}} = 1.0674$. The height is $35 \\times 1.0674 = 37.4$ cm.",
+  "mark_scheme": "(a) Length ratio 3 : 5 (1); 21 cm (1). (b) $\\left(\\frac{3}{5}\\right)^3$ (1); 216 cm³ (1). (c) $\\sqrt[3]{\\frac{1216}{1000}}$ or equivalent (1); 37.4 cm (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.4.3",
+  "difficulty": "Standard",
+  "prompt": "Which information proves that two triangles are similar?",
+  "options": [
+   "One has sides 3 cm, 4 cm and 6 cm, and the other has sides 6 cm, 8 cm and 10 cm",
+   "Each triangle has an angle of $40^\\circ$ and a side of 6 cm",
+   "Both triangles are isosceles and have an angle of $40^\\circ$",
+   "One has angles of $40^\\circ$ and $75^\\circ$, and the other has angles of $65^\\circ$ and $75^\\circ$"
+  ],
+  "answer": "D",
+  "explanation": "The third angle of the first triangle is $180 - 40 - 75 = 65^\\circ$, so both triangles have angles $40^\\circ$, $65^\\circ$ and $75^\\circ$. An isosceles triangle with a $40^\\circ$ angle could have angles $40^\\circ$, $40^\\circ$, $100^\\circ$ or $40^\\circ$, $70^\\circ$, $70^\\circ$. For the last pair, $\\frac{6}{3} = \\frac{8}{4}$ but $\\frac{10}{6}$ is different."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.4.3",
+  "difficulty": "ExamLevel",
+  "prompt": "In triangle $ABC$, angle $BAC = 90^\\circ$. $D$ is the point on $BC$ for which $AD$ is perpendicular to $BC$. $BD = 4$ cm and $DC = 9$ cm. What is the length of $AD$?",
+  "options": [
+   "5 cm",
+   "6 cm",
+   "6.5 cm",
+   "36 cm"
+  ],
+  "answer": "B",
+  "explanation": "Triangles $BDA$ and $ADC$ have equal angles, so they are similar and $\\frac{BD}{AD} = \\frac{AD}{DC}$. This gives $AD^2 = 4 \\times 9 = 36$ and $AD = 6$ cm. Taking the mean of 4 and 9 gives 6.5."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E4.4.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A photograph measures 15 cm by 10 cm. It is mounted on a rectangular card so that there is a border 2.5 cm wide on all four sides.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Show that the card and the photograph are not similar.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "The card is trimmed along its two longer edges only, so that it is still 20 cm long and becomes similar to the photograph. The photograph stays central. Find the new width of the border along the longer edges.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) The card measures 20 cm by 15 cm. $\\frac{20}{15} = 1.33...$ for the longer sides and $\\frac{15}{10} = 1.5$ for the shorter sides. The scale factors are different, so the rectangles are not similar.\n(b) The scale factor must be $\\frac{20}{15} = \\frac{4}{3}$, so the card's width is $10 \\times \\frac{4}{3} = 13.33$ cm. The two borders share $13.33 - 10 = 3.33$ cm, so each is 1.67 cm wide.",
+  "mark_scheme": "(a) Card is 20 cm by 15 cm (1); compares two correct ratios (1); ratios are not equal, so not similar (1). (b) $10 \\times \\frac{4}{3}$ or 13.3 (1); $(13.33 - 10) \\div 2$ (1); 1.67 cm or $1\\frac{2}{3}$ cm (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.5.1",
+  "difficulty": "Standard",
+  "prompt": "Each interior angle of a regular polygon is $150^\\circ$. What is the order of rotational symmetry of the polygon?",
+  "options": [
+   "6",
+   "12",
+   "24",
+   "30"
+  ],
+  "answer": "B",
+  "explanation": "Each exterior angle is $30^\\circ$, so the polygon has $360 \\div 30 = 12$ sides. A regular polygon with 12 sides fits onto itself 12 times in a full turn. The 30 is the angle turned each time, not the order."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.5.1",
+  "difficulty": "Intro",
+  "prompt": "A wind turbine seen from the front has three identical blades, equally spaced. Each blade is curved in the same direction, like a hook. What symmetry does the set of blades have?",
+  "options": [
+   "Three lines of symmetry and rotational symmetry of order 1",
+   "Three lines of symmetry and rotational symmetry of order 3",
+   "No lines of symmetry and rotational symmetry of order 3",
+   "One line of symmetry and rotational symmetry of order 1"
+  ],
+  "answer": "C",
+  "explanation": "A turn of $120^\\circ$ moves each blade onto the next, so the order is 3. A reflection would make the blades curve the other way, so there are no lines of symmetry. Straight, symmetrical blades would have three lines."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E4.5.1",
+  "difficulty": "Standard",
+  "prompt": "Beads are placed at the vertices of a regular hexagon $ABCDEF$. All the beads are the same size. For each arrangement of colours, state the number of lines of symmetry and the order of rotational symmetry.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "The beads at $A$, $C$ and $E$ are red. The others are white.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "The beads at $A$ and $D$ are red. The others are white.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "The beads at $A$ and $B$ are red. The others are white.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) 3 lines of symmetry: the lines $AD$, $BE$ and $CF$. Rotational symmetry of order 3.\n(b) 2 lines of symmetry: the line $AD$ and the perpendicular bisector of $AD$. Rotational symmetry of order 2.\n(c) 1 line of symmetry: the perpendicular bisector of $AB$. Rotational symmetry of order 1.",
+  "mark_scheme": "(a) 3 lines (1); order 3 (1). (b) 2 lines (1); order 2 (1). (c) 1 line (1); order 1 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.5.2",
+  "difficulty": "Standard",
+  "prompt": "A prism 10 cm long has an equilateral triangle of side 4 cm as its cross-section. How many planes of symmetry does it have?",
+  "options": [
+   "1",
+   "3",
+   "4",
+   "6"
+  ],
+  "answer": "C",
+  "explanation": "Three planes run along the length of the prism, one through each line of symmetry of the triangle. One more plane cuts the prism in half across its length, parallel to the triangular ends. Counting only the lines of symmetry of the triangle gives 3."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.5.2",
+  "difficulty": "Intro",
+  "prompt": "A traffic cone is modelled as a cone with a circular base. How many planes of symmetry does this cone have?",
+  "options": [
+   "Two",
+   "One",
+   "An infinite number",
+   "Four"
+  ],
+  "answer": "C",
+  "explanation": "Any plane that contains the vertex and a diameter of the base cuts the cone into two mirror-image halves. A circle has an infinite number of diameters, so there is an infinite number of these planes."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E4.5.2",
+  "difficulty": "Standard",
+  "prompt": "Two solid cuboids are used as building blocks. Block $P$ measures 3 cm by 5 cm by 8 cm. Block $Q$ measures 3 cm by 3 cm by 8 cm.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State the number of planes of symmetry of block $P$ and of block $Q$.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "For each block, state the order of rotational symmetry about the axis that joins the centres of its two smallest faces.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "A pyramid has a square base of side 3 cm, with its vertex directly above the centre of the base. Explain why it has fewer planes of symmetry than block $Q$.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Block $P$ has 3 planes of symmetry, one parallel to each pair of opposite faces. Block $Q$ has 5: the same 3, and 2 more through the diagonals of the square ends.\n(b) The smallest faces of $P$ are 3 cm by 5 cm rectangles, so the order is 2. The smallest faces of $Q$ are squares, so the order is 4.\n(c) The pyramid has 4 planes of symmetry, all containing its vertex and the vertical axis. It has no plane parallel to its base, because its top and bottom are different, but block $Q$ has such a plane halfway along its length.",
+  "mark_scheme": "(a) $P$ has 3 (1); $Q$ has 5 (1). (b) $P$ has order 2 (1); $Q$ has order 4 (1). (c) Pyramid has 4 planes, or no horizontal plane of symmetry (1); because the two ends of the pyramid are different while the ends of $Q$ are the same (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.6.1",
+  "difficulty": "Standard",
+  "prompt": "The angles of a quadrilateral are $x^\\circ$, $2x^\\circ$, $(x + 30)^\\circ$ and $(3x - 20)^\\circ$. What is the size of the largest angle?",
+  "options": [
+   "$80^\\circ$",
+   "$100^\\circ$",
+   "$130^\\circ$",
+   "$150^\\circ$"
+  ],
+  "answer": "C",
+  "explanation": "The angles add up to $360^\\circ$, so $7x + 10 = 360$ and $x = 50$. The angles are $50^\\circ$, $100^\\circ$, $80^\\circ$ and $130^\\circ$. The value of $x$ is not the answer, and $3x$ without the $- 20$ gives $150^\\circ$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.6.1",
+  "difficulty": "Standard",
+  "prompt": "In triangle $PQR$, $PQ = PR$. Side $QR$ is extended to $S$, and angle $PRS = 124^\\circ$. What is angle $QPR$?",
+  "options": [
+   "$56^\\circ$",
+   "$62^\\circ$",
+   "$68^\\circ$",
+   "$112^\\circ$"
+  ],
+  "answer": "C",
+  "explanation": "Angle $PRQ = 180 - 124 = 56^\\circ$, using angles on a straight line. The base angles are equal, so angle $PQR = 56^\\circ$ and angle $QPR = 180 - 56 - 56 = 68^\\circ$. The $56^\\circ$ is a base angle, not the angle at $P$."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E4.6.1",
+  "difficulty": "ExamLevel",
+  "prompt": "The straight lines $AC$ and $BD$ cross at $E$. $AE = BE$. Angle $AEB = 74^\\circ$ and angle $ECD = 61^\\circ$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Find angle $EAB$. Give reasons.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Find angle $EDC$. Give reasons.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain how your angles show that $AB$ is not parallel to $DC$.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Triangle $AEB$ is isosceles, so its base angles are equal. The angles of a triangle add up to $180^\\circ$, so angle $EAB = (180 - 74) \\div 2 = 53^\\circ$.\n(b) Angle $CED = 74^\\circ$ because vertically opposite angles are equal. Angle $EDC = 180 - 74 - 61 = 45^\\circ$ because the angles of a triangle add up to $180^\\circ$.\n(c) If $AB$ were parallel to $DC$, angles $EAB$ and $ECD$ would be equal alternate angles. They are $53^\\circ$ and $61^\\circ$, so the lines are not parallel.",
+  "mark_scheme": "(a) $(180 - 74) \\div 2$ (1); $53^\\circ$ (1); angle sum of a triangle and base angles of an isosceles triangle (1). (b) Angle $CED = 74^\\circ$, vertically opposite (1); $45^\\circ$, angle sum of a triangle (1). (c) Alternate angles $EAB$ ($53^\\circ$) and $ECD$ ($61^\\circ$) are not equal (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.6.2",
+  "difficulty": "Standard",
+  "prompt": "Two alternate angles between a pair of parallel lines are $(3x + 10)^\\circ$ and $(5x - 36)^\\circ$. What is the size of each angle?",
+  "options": [
+   "$23^\\circ$",
+   "$79^\\circ$",
+   "$87.25^\\circ$",
+   "$101^\\circ$"
+  ],
+  "answer": "B",
+  "explanation": "Alternate angles are equal, so $3x + 10 = 5x - 36$, which gives $x = 23$ and an angle of $3 \\times 23 + 10 = 79^\\circ$. Stopping at 23 gives $x$ only, and treating the angles as adding up to $180^\\circ$ gives $87.25^\\circ$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.6.2",
+  "difficulty": "ExamLevel",
+  "prompt": "$AB$ and $CD$ are parallel, with $A$ and $C$ at the left-hand ends. $E$ is a point between the two lines and to the left of $B$ and $D$. Angle $ABE = 35^\\circ$ and angle $CDE = 48^\\circ$. What is the size of angle $BED$, which is less than $180^\\circ$?",
+  "options": [
+   "$13^\\circ$",
+   "$83^\\circ$",
+   "$97^\\circ$",
+   "$132^\\circ$"
+  ],
+  "answer": "B",
+  "explanation": "Draw a line through $E$ parallel to $AB$ and $CD$. It divides angle $BED$ into two parts. By alternate angles one part is $35^\\circ$ and the other is $48^\\circ$, so angle $BED = 83^\\circ$. Subtracting the two angles gives $13^\\circ$, and subtracting the total from $180^\\circ$ gives $97^\\circ$."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E4.6.2",
+  "difficulty": "ExamLevel",
+  "prompt": "$PQRS$ is a trapezium with $PQ$ parallel to $SR$. Angle $SPQ = 112^\\circ$, angle $PSQ = 31^\\circ$ and $QS = QR$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Find angle $PSR$. Give a reason.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Find angle $PQS$, giving a reason that uses the parallel lines.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Find angle $SQR$.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Angle $PSR = 180 - 112 = 68^\\circ$, because co-interior angles add up to $180^\\circ$.\n(b) Angle $QSR = 68 - 31 = 37^\\circ$. Angle $PQS = 37^\\circ$, because alternate angles are equal.\n(c) $QS = QR$, so angle $QRS$ = angle $QSR$ = $37^\\circ$. Angle $SQR = 180 - 37 - 37 = 106^\\circ$.",
+  "mark_scheme": "(a) $68^\\circ$ (1); co-interior angles sum to $180^\\circ$ (1). (b) Angle $QSR = 37^\\circ$ (1); $37^\\circ$, alternate angles are equal (1). (c) Angle $QRS = 37^\\circ$ (1); $106^\\circ$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.6.3",
+  "difficulty": "Standard",
+  "prompt": "Each interior angle of a regular polygon is 4 times the size of each exterior angle. How many sides does the polygon have?",
+  "options": [
+   "5",
+   "8",
+   "10",
+   "12"
+  ],
+  "answer": "C",
+  "explanation": "An interior and an exterior angle add up to $180^\\circ$, so the exterior angle is $180 \\div 5 = 36^\\circ$. The number of sides is $360 \\div 36 = 10$. Dividing 180 by 4 gives $45^\\circ$ and leads to 8 sides."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.6.3",
+  "difficulty": "Intro",
+  "prompt": "A pentagon has angles of $95^\\circ$, $130^\\circ$ and $110^\\circ$. The other two angles are equal. What is the size of each of these two angles?",
+  "options": [
+   "$12.5^\\circ$",
+   "$102.5^\\circ$",
+   "$192.5^\\circ$",
+   "$205^\\circ$"
+  ],
+  "answer": "B",
+  "explanation": "The angles of a pentagon add up to $3 \\times 180 = 540^\\circ$. The other two add up to $540 - 335 = 205^\\circ$, so each is $102.5^\\circ$. Using $360^\\circ$ for the sum gives $12.5^\\circ$."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E4.6.3",
+  "difficulty": "ExamLevel",
+  "prompt": "$ABCDEFGHI$ is a regular polygon with nine sides.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Show that each interior angle is $140^\\circ$.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Find angle $BCA$ and angle $ACD$.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "$ACDEFGHI$ is the polygon left when triangle $ABC$ is cut off. State the sum of its interior angles and use it to check your answer to part (b).",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Each exterior angle is $360 \\div 9 = 40^\\circ$, so each interior angle is $180 - 40 = 140^\\circ$.\n(b) $AB = BC$, so triangle $ABC$ is isosceles and angle $BCA = (180 - 140) \\div 2 = 20^\\circ$. Angle $ACD = 140 - 20 = 120^\\circ$.\n(c) It has 8 sides, so its angles add up to $6 \\times 180 = 1080^\\circ$. The angles at $A$ and $C$ are both $120^\\circ$ and the other six are $140^\\circ$. $2 \\times 120 + 6 \\times 140 = 240 + 840 = 1080^\\circ$, which agrees.",
+  "mark_scheme": "(a) $360 \\div 9 = 40$ or $7 \\times 180 = 1260$ (1); $180 - 40 = 140$ or $1260 \\div 9 = 140$ (1). (b) $20^\\circ$ (1); $120^\\circ$ (1). (c) $6 \\times 180 = 1080$ (1); $2 \\times 120 + 6 \\times 140 = 1080$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.7.1",
+  "difficulty": "Standard",
+  "prompt": "$A$, $B$, $C$ and $D$ are points in order on a circle with centre $O$. Angle $ABC = 104^\\circ$. What is the obtuse angle $AOC$?",
+  "options": [
+   "$76^\\circ$",
+   "$104^\\circ$",
+   "$152^\\circ$",
+   "$208^\\circ$"
+  ],
+  "answer": "C",
+  "explanation": "Opposite angles of a cyclic quadrilateral add up to $180^\\circ$, so angle $ADC = 76^\\circ$. The angle at the centre is twice the angle at the circumference on the same arc, so angle $AOC = 152^\\circ$. Doubling $104^\\circ$ gives $208^\\circ$, which is the reflex angle at $O$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.7.1",
+  "difficulty": "Standard",
+  "prompt": "$P$, $Q$ and $T$ are points on a circle and $TP = TQ$. The angle between the tangent at $T$ and the chord $TP$ is $58^\\circ$, and $Q$ is in the alternate segment. What is angle $PTQ$?",
+  "options": [
+   "$32^\\circ$",
+   "$58^\\circ$",
+   "$64^\\circ$",
+   "$122^\\circ$"
+  ],
+  "answer": "C",
+  "explanation": "By the alternate segment theorem, angle $TQP = 58^\\circ$. $TP = TQ$, so angle $TPQ = 58^\\circ$ as well, and angle $PTQ = 180 - 58 - 58 = 64^\\circ$. Subtracting 58 from 90 gives $32^\\circ$, which would need a radius, not a chord."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E4.7.1",
+  "difficulty": "ExamLevel",
+  "prompt": "$A$, $B$ and $C$ are points on a circle with centre $O$. $C$ is on the major arc $AB$. The tangent at $A$ meets $OB$ extended at $T$, and angle $ATO = 34^\\circ$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Find angle $AOT$. Give reasons.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Find angle $ACB$. Give a reason.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Find angle $BAT$ in two different ways, so that one checks the other.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Angle $OAT = 90^\\circ$ because a tangent is perpendicular to the radius. Angle $AOT = 180 - 90 - 34 = 56^\\circ$ because the angles of a triangle add up to $180^\\circ$.\n(b) Angle $ACB = 56 \\div 2 = 28^\\circ$, because the angle at the centre is twice the angle at the circumference.\n(c) By the alternate segment theorem, angle $BAT$ = angle $ACB$ = $28^\\circ$. Also, $OA = OB$, so angle $OAB = (180 - 56) \\div 2 = 62^\\circ$ and angle $BAT = 90 - 62 = 28^\\circ$.",
+  "mark_scheme": "(a) Angle $OAT = 90^\\circ$, angle between tangent and radius (1); $56^\\circ$ (1). (b) $28^\\circ$ (1); angle at the centre is twice the angle at the circumference (1). (c) $28^\\circ$ by the alternate segment theorem (1); $90 - 62 = 28^\\circ$ using isosceles triangle $OAB$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.8.1",
+  "difficulty": "Standard",
+  "prompt": "A chord of length 24 cm is drawn in a circle of radius 13 cm. How far is the chord from the centre of the circle?",
+  "options": [
+   "5 cm",
+   "6.5 cm",
+   "12 cm",
+   "17.7 cm"
+  ],
+  "answer": "A",
+  "explanation": "The perpendicular from the centre bisects the chord, so there is a right-angled triangle with hypotenuse 13 cm and one side 12 cm. The distance is $\\sqrt{13^2 - 12^2} = 5$ cm. Adding the squares gives 17.7 cm, which is longer than the radius."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.8.1",
+  "difficulty": "Standard",
+  "prompt": "$TA$ and $TB$ are tangents to a circle with centre $O$, touching it at $A$ and $B$. Angle $ATB = 48^\\circ$. What is angle $OAB$?",
+  "options": [
+   "$24^\\circ$",
+   "$42^\\circ$",
+   "$48^\\circ$",
+   "$66^\\circ$"
+  ],
+  "answer": "A",
+  "explanation": "The tangents are equal in length, so triangle $TAB$ is isosceles and angle $TAB = (180 - 48) \\div 2 = 66^\\circ$. The radius $OA$ is perpendicular to the tangent, so angle $OAB = 90 - 66 = 24^\\circ$. Stopping at angle $TAB$ gives $66^\\circ$."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E4.8.1",
+  "difficulty": "ExamLevel",
+  "prompt": "An archaeologist finds part of a circular dish. The straight line joining two points, $A$ and $B$, on its rim is 16 cm long. The midpoint of $AB$ is $M$, and the greatest distance from $AB$ to the rim, measured from $M$ at right angles to $AB$, is 4 cm.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain why the line through $M$ at right angles to $AB$ passes through the centre of the dish.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Show that the radius of the dish is 10 cm.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Another straight line, $PQ$, joins two points on the rim and is also 16 cm long. State its distance from the centre, with a reason.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The line is the perpendicular bisector of the chord $AB$, and the perpendicular bisector of a chord passes through the centre of the circle.\n(b) Let the radius be $r$ cm. The centre is $(r - 4)$ cm from $M$, and $AM = 8$ cm. By Pythagoras' theorem, $r^2 = (r - 4)^2 + 8^2$. So $r^2 = r^2 - 8r + 16 + 64$, $8r = 80$ and $r = 10$.\n(c) $OM = 10 - 4 = 6$ cm. $PQ$ is also 6 cm from the centre, because equal chords are equidistant from the centre.",
+  "mark_scheme": "(a) It is the perpendicular bisector of a chord, which passes through the centre (1). (b) Distance from the centre to $M$ is $r - 4$ (1); $r^2 = (r - 4)^2 + 8^2$ (1); expands and simplifies to $8r = 80$, $r = 10$ (1). (c) 6 cm (1); equal chords are equidistant from the centre (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E5.1.1",
+  "difficulty": "Intro",
+  "prompt": "The volume of a grain of pea gravel is 450 mm³. What is this volume in cm³?",
+  "options": [
+   "0.45 cm³",
+   "4.5 cm³",
+   "45 cm³",
+   "450 000 cm³"
+  ],
+  "answer": "A",
+  "explanation": "1 cm³ is a cube of side 10 mm, so 1 cm³ $= 10 \\times 10 \\times 10 = 1000$ mm³ and $450 \\div 1000 = 0.45$. Dividing by 10 or by 100 uses the conversion for length or for area."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E5.1.1",
+  "difficulty": "Standard",
+  "prompt": "A barrel contains 0.06 m³ of vinegar. How many 750 ml bottles can be filled from it?",
+  "options": [
+   "8",
+   "80",
+   "800",
+   "8000"
+  ],
+  "answer": "B",
+  "explanation": "1 m³ = 1000 litres, so 0.06 m³ is 60 litres, or 60 000 ml, and $60\\,000 \\div 750 = 80$. An answer of 8 comes from using 1 m³ = 100 litres."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E5.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Rain falls on a flat roof of area 85 m² until 14 mm of rain has fallen. All of it runs into a storage tank.\nThe tank has a capacity of 1.6 m³ and was already 35% full.\nShow that the tank overflows, and find how many litres of water are lost.",
+  "marks": 5,
+  "model_answer": "14 mm = 0.014 m.\nVolume of rain $= 85 \\times 0.014 = 1.19$ m³ $= 1190$ litres.\nThe capacity of the tank is 1600 litres, so it already contained $0.35 \\times 1600 = 560$ litres.\nTotal $= 560 + 1190 = 1750$ litres. This is more than 1600 litres, so the tank overflows.\nWater lost $= 1750 - 1600 = 150$ litres.",
+  "mark_scheme": "14 mm changed to 0.014 m, or units otherwise made consistent (1); 1.19 m³ (1); changes m³ to litres correctly (1); 560 litres or 0.56 m³ already in the tank (1); 150 litres (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E5.2.1",
+  "difficulty": "Intro",
+  "prompt": "A triangular sail has an area of 42 m² and a base of 12 m. What is its perpendicular height?",
+  "options": [
+   "3.5 m",
+   "7 m",
+   "14 m",
+   "30 m"
+  ],
+  "answer": "B",
+  "explanation": "$\\frac{1}{2} \\times 12 \\times h = 42$, so $6h = 42$ and $h = 7$ m. Dividing 42 by 12 gives 3.5, which forgets the $\\frac{1}{2}$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E5.2.1",
+  "difficulty": "Standard",
+  "prompt": "A parallelogram has sides of 14 cm and 10 cm. The perpendicular distance between its two 14 cm sides is 6 cm. What is the perpendicular distance between its two 10 cm sides?",
+  "options": [
+   "4.3 cm",
+   "6 cm",
+   "8.4 cm",
+   "10 cm"
+  ],
+  "answer": "C",
+  "explanation": "The area is $14 \\times 6 = 84$ cm². Using the other side as the base, $10 \\times h = 84$, so $h = 8.4$ cm. Matching the 6 cm height with the wrong side gives 4.3 cm."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E5.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A paddock is an isosceles trapezium. Its parallel sides are 50 m and 74 m long, and its other two sides are each 37 m long.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Show that the perpendicular distance between the parallel sides is 35 m.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the area of the paddock.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "The paddock is fenced all round with three rows of wire. Wire costs \\$0.45 per metre. Calculate the total cost of the wire.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The longer side is $74 - 50 = 24$ m longer, which is 12 m at each end. By Pythagoras' theorem, the distance is $\\sqrt{37^2 - 12^2} = \\sqrt{1225} = 35$ m.\n(b) Area $= \\frac{1}{2}(50 + 74) \\times 35 = 62 \\times 35 = 2170$ m².\n(c) Perimeter $= 50 + 74 + 37 + 37 = 198$ m. Length of wire $= 3 \\times 198 = 594$ m. Cost $= 594 \\times 0.45 = \\$267.30$.",
+  "mark_scheme": "(a) $(74 - 50) \\div 2 = 12$ (1); $\\sqrt{37^2 - 12^2} = 35$ (1). (b) $\\frac{1}{2}(50 + 74) \\times 35$ (1); 2170 m² (1). (c) $3 \\times 198$ or 594 (1); \\$267.30 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E5.3.1",
+  "difficulty": "Intro",
+  "prompt": "The circumference of a circle is $10\\pi$ cm. What is its area?",
+  "options": [
+   "$10\\pi$ cm²",
+   "$20\\pi$ cm²",
+   "$25\\pi$ cm²",
+   "$100\\pi$ cm²"
+  ],
+  "answer": "C",
+  "explanation": "$2\\pi r = 10\\pi$, so $r = 5$ cm and the area is $\\pi \\times 5^2 = 25\\pi$ cm². Taking 10 as the radius gives $100\\pi$, and using $2\\pi r$ twice does not give an area at all."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E5.3.1",
+  "difficulty": "Standard",
+  "prompt": "A circular flower bed has a radius of 5 m. A path 2 m wide surrounds it. What is the area of the path?",
+  "options": [
+   "12.6 m²",
+   "62.8 m²",
+   "75.4 m²",
+   "153.9 m²"
+  ],
+  "answer": "C",
+  "explanation": "The outer radius is 7 m, so the area of the path is $\\pi \\times 7^2 - \\pi \\times 5^2 = 24\\pi = 75.4$ m². Squaring the 2 m width gives 12.6, and 153.9 is the area of the bed and the path together."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E5.3.1",
+  "difficulty": "Standard",
+  "prompt": "A round table has a diameter of 1.4 m. A circular cloth is made for it that hangs down 25 cm all round the edge.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the area of the cloth.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Lace is sewn all round the edge of the cloth. It is sold only in whole metres and costs \\$2.75 per metre. Calculate the cost of the lace.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The radius of the cloth is $0.7 + 0.25 = 0.95$ m. Area $= \\pi \\times 0.95^2 = 2.84$ m².\n(b) Circumference $= \\pi \\times 1.9 = 5.97$ m, so 6 m of lace is needed. Cost $= 6 \\times 2.75 = \\$16.50$.",
+  "mark_scheme": "(a) Radius 0.95 m (1); $\\pi \\times 0.95^2$ (1); 2.84 m² (1). (b) $\\pi \\times 1.9$ or 5.97 (1); rounds up to 6 m and gives \\$16.50 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E5.3.2",
+  "difficulty": "Standard",
+  "prompt": "A sector of a circle of radius 10 cm has an area of $30\\pi$ cm². What is the angle of the sector?",
+  "options": [
+   "$54^\\circ$",
+   "$108^\\circ$",
+   "$120^\\circ$",
+   "$216^\\circ$"
+  ],
+  "answer": "B",
+  "explanation": "$\\frac{x}{360} \\times \\pi \\times 10^2 = 30\\pi$, so $x = \\frac{30 \\times 360}{100} = 108^\\circ$. Doubling this, or halving it, comes from mixing up the formulas for area and arc length."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E5.3.2",
+  "difficulty": "Standard",
+  "prompt": "A sector of a circle has radius 6 cm and angle $150^\\circ$. What is its perimeter?",
+  "options": [
+   "15.7 cm",
+   "21.7 cm",
+   "27.7 cm",
+   "47.1 cm"
+  ],
+  "answer": "C",
+  "explanation": "The arc is $\\frac{150}{360} \\times 2 \\times \\pi \\times 6 = 15.7$ cm. The perimeter also includes two radii, so it is $15.7 + 12 = 27.7$ cm. The arc alone is 15.7, and 47.1 is the area in cm²."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E5.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A windscreen wiper has an arm 60 cm long that turns through $110^\\circ$ about one end. The rubber blade covers only the part of the arm that is from 18 cm to 60 cm from this end.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the distance the tip of the wiper moves in one sweep.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the area of glass wiped in one sweep.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) Arc length $= \\frac{110}{360} \\times 2 \\times \\pi \\times 60 = 115$ cm.\n(b) The area is the difference between two sectors: $\\frac{110}{360} \\times \\pi \\times 60^2 - \\frac{110}{360} \\times \\pi \\times 18^2 = 3455.8 - 311.0 = 3140$ cm² to 3 significant figures.",
+  "mark_scheme": "(a) $\\frac{110}{360} \\times 2 \\times \\pi \\times 60$ (1); 115 cm (1). (b) $\\frac{110}{360} \\times \\pi \\times 60^2$ (1); subtracts $\\frac{110}{360} \\times \\pi \\times 18^2$ (1); 3140 cm² or 3145 cm² (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E5.4.1",
+  "difficulty": "Standard",
+  "prompt": "The surface area of a sphere is $4\\pi r^2$ and its volume is $\\frac{4}{3}\\pi r^3$. A sphere has a surface area of $144\\pi$ cm². What is its volume?",
+  "options": [
+   "$144\\pi$ cm³",
+   "$288\\pi$ cm³",
+   "$864\\pi$ cm³",
+   "$2304\\pi$ cm³"
+  ],
+  "answer": "B",
+  "explanation": "$4\\pi r^2 = 144\\pi$, so $r^2 = 36$ and $r = 6$. The volume is $\\frac{4}{3} \\times \\pi \\times 6^3 = 288\\pi$ cm³. Forgetting to divide by 4 gives $r = 12$ and $2304\\pi$, and leaving out the division by 3 gives $864\\pi$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E5.4.1",
+  "difficulty": "Standard",
+  "prompt": "The curved surface area of a cone is $\\pi rl$, where $l$ is the sloping length. A paper cone, open at the top, has radius 5 cm and vertical height 12 cm. What area of paper is needed, ignoring overlaps?",
+  "options": [
+   "$60\\pi$ cm²",
+   "$65\\pi$ cm²",
+   "$90\\pi$ cm²",
+   "$100\\pi$ cm²"
+  ],
+  "answer": "B",
+  "explanation": "By Pythagoras' theorem, $l = \\sqrt{5^2 + 12^2} = 13$ cm, so the area is $\\pi \\times 5 \\times 13 = 65\\pi$ cm². Using the vertical height gives $60\\pi$. Adding a circular base gives $90\\pi$, but the cone is open."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E5.4.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A candle is a pyramid with a square base of side 10 cm. Its vertex is 12 cm vertically above the centre of the base. The volume of a pyramid is $\\frac{1}{3} \\times \\text{base area} \\times \\text{height}$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "A block of wax measures 25 cm by 16 cm by 11 cm. Find the number of candles that can be made by melting the block, if no wax is wasted.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the total surface area of one candle.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) Volume of a candle $= \\frac{1}{3} \\times 10^2 \\times 12 = 400$ cm³. Volume of the block $= 25 \\times 16 \\times 11 = 4400$ cm³. Number of candles $= 4400 \\div 400 = 11$.\n(b) The centre of the base is 5 cm from the middle of each side, so the sloping height of each face is $\\sqrt{12^2 + 5^2} = 13$ cm. Each face has area $\\frac{1}{2} \\times 10 \\times 13 = 65$ cm². The total is $10^2 + 4 \\times 65 = 360$ cm².",
+  "mark_scheme": "(a) 400 cm³ (1); $25 \\times 16 \\times 11$ or 4400 (1); 11 (1). (b) $\\sqrt{12^2 + 5^2}$ or 13 (1); $4 \\times \\frac{1}{2} \\times 10 \\times 13$ (1); 360 cm² (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E5.5.1",
+  "difficulty": "Standard",
+  "prompt": "An ice rink is a rectangle 30 m by 14 m with a semicircle joined to each of its 14 m sides. What is the perimeter of the rink?",
+  "options": [
+   "82.0 m",
+   "104.0 m",
+   "132.0 m",
+   "148.0 m"
+  ],
+  "answer": "B",
+  "explanation": "The two semicircles make one circle of diameter 14 m, with circumference $14\\pi = 44.0$ m. The two 30 m sides add 60 m, giving 104.0 m. The 14 m sides are inside the rink, so including them gives 132.0, which is wrong."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E5.5.1",
+  "difficulty": "Standard",
+  "prompt": "A quarter circle of radius 4 cm is cut from each corner of a square metal plate of side 8 cm. What area of metal is left?",
+  "options": [
+   "13.7 cm²",
+   "38.9 cm²",
+   "50.3 cm²",
+   "51.4 cm²"
+  ],
+  "answer": "A",
+  "explanation": "Four quarter circles make one whole circle, so the area left is $8^2 - \\pi \\times 4^2 = 64 - 16\\pi = 13.7$ cm². Subtracting only one quarter circle gives 51.4, and 50.3 is the area removed."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E5.5.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A piece of stained glass is the minor segment cut from a circle of radius 12 cm by a chord. The radii to the ends of the chord make an angle of $90^\\circ$ at the centre.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the area of the glass.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "A strip of lead is fitted round the edge of the glass. Calculate the length of the strip.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) Area of sector $= \\frac{1}{4} \\times \\pi \\times 12^2 = 113.10$ cm². Area of triangle $= \\frac{1}{2} \\times 12 \\times 12 = 72$ cm². Area of segment $= 113.10 - 72 = 41.1$ cm².\n(b) Arc $= \\frac{1}{4} \\times 2 \\times \\pi \\times 12 = 18.85$ cm. Chord $= \\sqrt{12^2 + 12^2} = 16.97$ cm. Length $= 18.85 + 16.97 = 35.8$ cm.",
+  "mark_scheme": "(a) $\\frac{1}{4} \\times \\pi \\times 12^2$ (1); subtracts $\\frac{1}{2} \\times 12 \\times 12$ (1); 41.1 cm² (1). (b) $\\frac{1}{4} \\times 2 \\times \\pi \\times 12$ or 18.85 (1); $\\sqrt{12^2 + 12^2}$ or 16.97 (1); 35.8 cm (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E5.5.2",
+  "difficulty": "Standard",
+  "prompt": "The surface area of a sphere is $4\\pi r^2$. What is the total surface area of a solid hemisphere of radius 5 cm?",
+  "options": [
+   "$25\\pi$ cm²",
+   "$50\\pi$ cm²",
+   "$75\\pi$ cm²",
+   "$100\\pi$ cm²"
+  ],
+  "answer": "C",
+  "explanation": "The curved surface is half of a sphere, $2\\pi \\times 5^2 = 50\\pi$ cm². A solid hemisphere also has a flat circular face of area $25\\pi$ cm², so the total is $75\\pi$ cm²."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E5.5.2",
+  "difficulty": "ExamLevel",
+  "prompt": "The volume of a cone is $\\frac{1}{3}\\pi r^2h$. A solid cone has base radius 6 cm and height 12 cm. A smaller cone of height 4 cm is cut from its top by a plane parallel to the base. What volume remains?",
+  "options": [
+   "16.8 cm³",
+   "301.6 cm³",
+   "435.6 cm³",
+   "452.4 cm³"
+  ],
+  "answer": "C",
+  "explanation": "The small cone is similar to the whole cone with scale factor $\\frac{4}{12}$, so its radius is 2 cm and its volume is $\\frac{16}{3}\\pi$ cm³. The whole cone is $144\\pi$ cm³, leaving 435.6 cm³. Treating the solid as a cone of height 8 cm gives 301.6."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E5.5.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A medicine capsule is a cylinder of length 14 mm and radius 3 mm with a hemisphere of radius 3 mm at each end. For a sphere, volume $= \\frac{4}{3}\\pi r^3$ and surface area $= 4\\pi r^2$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the volume of the capsule.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "The outside of the capsule is coated with gelatin. Calculate the area that is coated.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) Cylinder: $\\pi \\times 3^2 \\times 14 = 126\\pi$. Two hemispheres make one sphere: $\\frac{4}{3} \\times \\pi \\times 3^3 = 36\\pi$. Total $= 162\\pi = 509$ mm³.\n(b) Curved surface of cylinder: $2 \\times \\pi \\times 3 \\times 14 = 84\\pi$. Two hemispheres: $4 \\times \\pi \\times 3^2 = 36\\pi$. Total $= 120\\pi = 377$ mm². The circular ends of the cylinder are inside the capsule, so they are not included.",
+  "mark_scheme": "(a) $\\pi \\times 3^2 \\times 14$ (1); $\\frac{4}{3} \\times \\pi \\times 3^3$ (1); 509 mm³ (1). (b) $2 \\times \\pi \\times 3 \\times 14$ (1); adds $4 \\times \\pi \\times 3^2$ with no flat circles (1); 377 mm² (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E6.1.1",
+  "difficulty": "Standard",
+  "prompt": "An isosceles triangle has sides of 13 cm, 13 cm and 10 cm. What is its height, measured from the 10 cm side?",
+  "options": [
+   "8.3 cm",
+   "12 cm",
+   "13.9 cm",
+   "16.4 cm"
+  ],
+  "answer": "B",
+  "explanation": "The height divides the 10 cm side into two halves of 5 cm, so the height is $\\sqrt{13^2 - 5^2} = 12$ cm. Using the whole 10 cm side gives $\\sqrt{69} = 8.3$, and adding the squares gives a height greater than the sloping side."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E6.1.1",
+  "difficulty": "Standard",
+  "prompt": "The width and height of a television screen are in the ratio 4 : 3. Its diagonal measures 50 inches. What is the width of the screen?",
+  "options": [
+   "28.6 inches",
+   "30 inches",
+   "37.5 inches",
+   "40 inches"
+  ],
+  "answer": "D",
+  "explanation": "If the sides are $4k$ and $3k$, the diagonal is $\\sqrt{16k^2 + 9k^2} = 5k$. So $5k = 50$, $k = 10$ and the width is 40 inches. The 30 inches is the height, and 28.6 comes from sharing the diagonal in the ratio 4 : 3."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E6.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A triangular flag has a right angle between two sides of length $x$ cm and $(x + 7)$ cm. The third side is 17 cm long.\nForm an equation in $x$ and solve it to find the perimeter of the flag.",
+  "marks": 5,
+  "model_answer": "By Pythagoras' theorem, $x^2 + (x + 7)^2 = 17^2$.\n$x^2 + x^2 + 14x + 49 = 289$, so $2x^2 + 14x - 240 = 0$ and $x^2 + 7x - 120 = 0$.\n$(x + 15)(x - 8) = 0$, so $x = -15$ or $x = 8$. A length cannot be negative, so $x = 8$.\nThe sides are 8 cm, 15 cm and 17 cm, and the perimeter is 40 cm.",
+  "mark_scheme": "$x^2 + (x + 7)^2 = 17^2$ (1); $x^2 + 7x - 120 = 0$ or a multiple of it (1); $(x + 15)(x - 8) = 0$ or correct use of the formula (1); $x = 8$, rejecting $-15$ (1); 40 cm (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E6.2.1",
+  "difficulty": "Intro",
+  "prompt": "In a right-angled triangle the hypotenuse is 11 cm. The side opposite angle $x$ is 7 cm. What is $x$, correct to 1 decimal place?",
+  "options": [
+   "$32.5^\\circ$",
+   "$39.5^\\circ$",
+   "$50.5^\\circ$",
+   "$57.5^\\circ$"
+  ],
+  "answer": "B",
+  "explanation": "The opposite side and the hypotenuse are known, so $\\sin x = \\frac{7}{11}$ and $x = 39.5^\\circ$. Using cosine gives $50.5^\\circ$, which is the other acute angle, and using tangent gives $32.5^\\circ$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E6.2.1",
+  "difficulty": "Standard",
+  "prompt": "In triangle $ABC$, angle $B = 90^\\circ$, angle $A = 35^\\circ$ and $AB = 8$ cm. What is the length of $AC$?",
+  "options": [
+   "4.59 cm",
+   "5.60 cm",
+   "6.55 cm",
+   "9.77 cm"
+  ],
+  "answer": "D",
+  "explanation": "$AB$ is adjacent to angle $A$ and $AC$ is the hypotenuse, so $\\cos 35^\\circ = \\frac{8}{AC}$ and $AC = \\frac{8}{\\cos 35^\\circ} = 9.77$ cm. Multiplying gives 6.55, but the hypotenuse must be longer than 8 cm."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E6.2.1",
+  "difficulty": "Standard",
+  "prompt": "A diagonal of a rectangular garden gate is braced with a steel rod 14 dm long. The rod makes an angle of $28^\\circ$ with the longer side of the gate. Calculate the perimeter of the gate in decimetres.",
+  "marks": 4,
+  "model_answer": "The rod is the hypotenuse of a right-angled triangle.\nLonger side $= 14 \\cos 28^\\circ = 12.36$ dm.\nShorter side $= 14 \\sin 28^\\circ = 6.57$ dm.\nPerimeter $= 2 \\times (12.36 + 6.57) = 37.9$ dm.",
+  "mark_scheme": "$14 \\cos 28^\\circ$ (1); $14 \\sin 28^\\circ$, or a correct use of Pythagoras (1); $2 \\times (\\text{length} + \\text{width})$ (1); 37.9 dm (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E6.2.2",
+  "difficulty": "Standard",
+  "prompt": "An isosceles triangle has two sides of 10 cm and a base of 12 cm. What is the size of each base angle?",
+  "options": [
+   "$31.0^\\circ$",
+   "$36.9^\\circ$",
+   "$53.1^\\circ$",
+   "$73.7^\\circ$"
+  ],
+  "answer": "C",
+  "explanation": "The height bisects the base, making a right-angled triangle with hypotenuse 10 cm and base 6 cm. So $\\cos x = \\frac{6}{10}$ and $x = 53.1^\\circ$. The angle between the two equal sides is $73.7^\\circ$, and $36.9^\\circ$ is half of that angle."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E6.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "In quadrilateral $ABCD$, angle $ABC = 90^\\circ$, angle $ACD = 90^\\circ$, $AB = 6$ cm, $BC = 8$ cm and angle $CAD = 40^\\circ$. What is the length of $CD$?",
+  "options": [
+   "6.43 cm",
+   "7.66 cm",
+   "8.39 cm",
+   "11.92 cm"
+  ],
+  "answer": "C",
+  "explanation": "By Pythagoras' theorem $AC = \\sqrt{6^2 + 8^2} = 10$ cm. In triangle $ACD$, $CD$ is opposite the $40^\\circ$ angle and $AC$ is adjacent, so $CD = 10 \\tan 40^\\circ = 8.39$ cm. Using sine treats $AC$ as the hypotenuse and gives 6.43."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E6.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A regular pentagon is marked out by placing five posts, equally spaced, on a circle of radius 3 m. Ropes are tied in straight lines from each post to the next.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the length of each side of the pentagon.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the area inside the ropes.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) The angle at the centre for each side is $360 \\div 5 = 72^\\circ$. Halving the isosceles triangle gives a right-angled triangle with hypotenuse 3 m and angle $36^\\circ$. Half a side is $3 \\sin 36^\\circ = 1.763$ m, so each side is 3.53 m.\n(b) The perpendicular distance from the centre to a side is $3 \\cos 36^\\circ = 2.427$ m. Area $= 5 \\times \\frac{1}{2} \\times 3.527 \\times 2.427 = 21.4$ m².",
+  "mark_scheme": "(a) $72^\\circ$ or $36^\\circ$ (1); $3 \\sin 36^\\circ$ (1); 3.53 m (1). (b) $3 \\cos 36^\\circ$ or 2.427 (1); $5 \\times \\frac{1}{2} \\times \\text{side} \\times \\text{height}$ (1); 21.4 m² (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E6.2.3",
+  "difficulty": "Intro",
+  "prompt": "$P$ is a point that is not on the straight line $l$. The perpendicular from $P$ meets $l$ at $N$, and $PN = 9$ cm. $Q$ is another point on $l$. Which could be the length of $PQ$?",
+  "options": [
+   "7.5 cm",
+   "8.2 cm",
+   "8.9 cm",
+   "9.4 cm"
+  ],
+  "answer": "D",
+  "explanation": "The perpendicular distance is the shortest distance from a point to a line. Any other point on the line is further away, so $PQ$ must be greater than 9 cm."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E6.2.3",
+  "difficulty": "Standard",
+  "prompt": "Triangle $ABC$ has $AB = 6$ cm, $BC = 8$ cm and angle $ABC = 90^\\circ$. What is the shortest distance from $B$ to the line $AC$?",
+  "options": [
+   "4.8 cm",
+   "5 cm",
+   "6 cm",
+   "7 cm"
+  ],
+  "answer": "A",
+  "explanation": "The shortest distance is the perpendicular distance, $h$. $AC = 10$ cm, and the area is both $\\frac{1}{2} \\times 6 \\times 8$ and $\\frac{1}{2} \\times 10 \\times h$, so $h = 4.8$ cm. The distance from $B$ to the midpoint of $AC$ is 5 cm, which is longer."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E6.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A hiker at $P$ can see a straight canal. $A$ is a bridge on the canal, 2.4 km from $P$. The angle between $PA$ and the canal is $35^\\circ$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the direction in which the hiker should walk to reach the canal by the shortest route, and give a reason.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the shortest distance.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "The hiker walks at 4.5 km/h. How many minutes sooner does the hiker reach the canal by the shortest route than by walking straight to the bridge?",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The hiker should walk at right angles to the canal, because the perpendicular distance from a point to a line is the shortest distance.\n(b) $2.4 \\sin 35^\\circ = 1.38$ km.\n(c) Shortest route: $1.3766 \\div 4.5 \\times 60 = 18.4$ minutes. To the bridge: $2.4 \\div 4.5 \\times 60 = 32$ minutes. The shortest route is $32 - 18.4 = 13.6$ minutes quicker.",
+  "mark_scheme": "(a) At right angles to the canal (1); perpendicular distance is the shortest (1). (b) $2.4 \\sin 35^\\circ$ (1); 1.38 km (1). (c) Finds one time correctly, 18.4 or 32 minutes (1); 13.6 minutes (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E6.2.4",
+  "difficulty": "Standard",
+  "prompt": "From the top of a vertical cliff 60 m high, the angle of depression of a buoy is $18^\\circ$. How far is the buoy from the foot of the cliff?",
+  "options": [
+   "19.5 m",
+   "63.1 m",
+   "184.7 m",
+   "194.2 m"
+  ],
+  "answer": "C",
+  "explanation": "The angle of depression is measured down from the horizontal, so the angle at the buoy is also $18^\\circ$. Then $\\tan 18^\\circ = \\frac{60}{d}$ and $d = 184.7$ m. Measuring the $18^\\circ$ from the cliff face gives 19.5 m, and 194.2 m is the straight-line distance from the top."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E6.2.4",
+  "difficulty": "Intro",
+  "prompt": "The angle of elevation of the top of a tower, $T$, from a point $G$ on level ground is $27^\\circ$. What is the angle of depression of $G$ from $T$?",
+  "options": [
+   "$27^\\circ$",
+   "$63^\\circ$",
+   "$117^\\circ$",
+   "$153^\\circ$"
+  ],
+  "answer": "A",
+  "explanation": "The horizontal through $T$ is parallel to the ground, so the angle of depression and the angle of elevation are alternate angles and are equal. The $63^\\circ$ is the angle between $TG$ and the vertical tower."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E6.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A drone hovers 90 m above a calm lake. Two canoes are on the lake, both due east of the point directly below the drone.\nThe angles of depression of the canoes from the drone are $52^\\circ$ and $33^\\circ$.\nCalculate the distance between the canoes. State which angle belongs to the nearer canoe.",
+  "marks": 4,
+  "model_answer": "The angle of depression is larger for a nearer object, so $52^\\circ$ belongs to the nearer canoe.\nHorizontal distance to the nearer canoe $= \\frac{90}{\\tan 52^\\circ} = 70.3$ m.\nHorizontal distance to the further canoe $= \\frac{90}{\\tan 33^\\circ} = 138.6$ m.\nDistance between the canoes $= 138.6 - 70.3 = 68.3$ m.",
+  "mark_scheme": "$52^\\circ$ is the nearer canoe (1); $\\frac{90}{\\tan 52^\\circ}$ or 70.3 (1); $\\frac{90}{\\tan 33^\\circ}$ or 138.6 (1); 68.3 m (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E6.3.1",
+  "difficulty": "Intro",
+  "prompt": "What is the exact value of $\\tan 30^\\circ$?",
+  "options": [
+   "$\\frac{1}{\\sqrt{3}}$",
+   "$\\frac{1}{2}$",
+   "$\\sqrt{3}$",
+   "$\\frac{\\sqrt{3}}{2}$"
+  ],
+  "answer": "A",
+  "explanation": "$\\tan 30^\\circ = \\frac{\\sin 30^\\circ}{\\cos 30^\\circ} = \\frac{1}{2} \\div \\frac{\\sqrt{3}}{2} = \\frac{1}{\\sqrt{3}}$. The value $\\sqrt{3}$ is $\\tan 60^\\circ$, and the other two are $\\sin 30^\\circ$ and $\\cos 30^\\circ$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E6.3.1",
+  "difficulty": "Standard",
+  "prompt": "What is the exact value of $\\sin 60^\\circ \\times \\cos 30^\\circ + \\tan 45^\\circ$?",
+  "options": [
+   "$\\sqrt{3} + 1$",
+   "$\\frac{3}{2}$",
+   "$\\frac{5}{4}$",
+   "$\\frac{7}{4}$"
+  ],
+  "answer": "D",
+  "explanation": "$\\sin 60^\\circ$ and $\\cos 30^\\circ$ are both $\\frac{\\sqrt{3}}{2}$, so their product is $\\frac{3}{4}$. $\\tan 45^\\circ = 1$, so the total is $\\frac{7}{4}$. Adding the first two values instead of multiplying gives $\\sqrt{3} + 1$."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E6.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Do not use a calculator. In triangle $PQR$, angle $PQR = 90^\\circ$, angle $QPR = 60^\\circ$ and $PQ = 5$ cm. $S$ is the point on $QR$ for which angle $QPS = 45^\\circ$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Find the exact length of $PR$ and of $QR$.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Find the exact length of $SR$.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) $\\cos 60^\\circ = \\frac{5}{PR} = \\frac{1}{2}$, so $PR = 10$ cm. $\\tan 60^\\circ = \\frac{QR}{5} = \\sqrt{3}$, so $QR = 5\\sqrt{3}$ cm.\n(b) $\\tan 45^\\circ = 1$, so $QS = 5$ cm. $SR = 5\\sqrt{3} - 5$ cm, or $5(\\sqrt{3} - 1)$ cm.",
+  "mark_scheme": "(a) $PR = 10$ cm (1); $\\tan 60^\\circ = \\sqrt{3}$ used, or a correct use of Pythagoras (1); $QR = 5\\sqrt{3}$ cm (1). (b) $QS = 5$ (1); $5\\sqrt{3} - 5$ cm (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E6.4.1",
+  "difficulty": "Intro",
+  "prompt": "Where does the graph of $y = \\cos x$ cross the $x$-axis for $0^\\circ \\leqslant x \\leqslant 360^\\circ$?",
+  "options": [
+   "At $x = 0^\\circ$, $x = 180^\\circ$ and $x = 360^\\circ$",
+   "At $x = 0^\\circ$ and $x = 360^\\circ$",
+   "At $x = 90^\\circ$ and $x = 270^\\circ$",
+   "At $x = 180^\\circ$ only"
+  ],
+  "answer": "C",
+  "explanation": "The cosine graph starts at $(0^\\circ, 1)$, falls through 0 at $90^\\circ$ to $-1$ at $180^\\circ$, and rises through 0 at $270^\\circ$ back to 1. The values $0^\\circ$, $180^\\circ$ and $360^\\circ$ are where the sine and tangent graphs cross the axis."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E6.4.1",
+  "difficulty": "Standard",
+  "prompt": "The graphs of $y = \\sin x$ and $y = \\cos x$ are drawn on the same axes for $0^\\circ \\leqslant x \\leqslant 360^\\circ$. How many times do they cross?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": "B",
+  "explanation": "They cross at $x = 45^\\circ$, where both are positive, and again at $x = 225^\\circ$, where both are negative. Between $90^\\circ$ and $180^\\circ$ sine is positive and cosine is negative, so they do not meet there, and the same applies with the signs reversed between $270^\\circ$ and $360^\\circ$."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E6.4.1",
+  "difficulty": "Standard",
+  "prompt": "This question is about the graphs of $y = \\sin x$ and $y = \\tan x$ for $0^\\circ \\leqslant x \\leqslant 360^\\circ$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Sketch the graph of $y = \\sin x$. State the coordinates of its maximum point, its minimum point and the points where it meets the $x$-axis.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Write down the equations of the asymptotes of $y = \\tan x$.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Use the shapes of the graphs to state how many solutions there are to $\\sin x = 1.2$ and to $\\tan x = 1.2$ in this range.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) A smooth wave that starts at $(0^\\circ, 0)$, rises to a maximum at $(90^\\circ, 1)$, passes through $(180^\\circ, 0)$, falls to a minimum at $(270^\\circ, -1)$ and ends at $(360^\\circ, 0)$.\n(b) $x = 90^\\circ$ and $x = 270^\\circ$.\n(c) $\\sin x$ is never greater than 1, so $\\sin x = 1.2$ has no solutions. $\\tan x$ takes every value once in each branch, and the line $y = 1.2$ meets two branches, so $\\tan x = 1.2$ has 2 solutions.",
+  "mark_scheme": "(a) Smooth wave of the correct shape (1); maximum $(90^\\circ, 1)$ and minimum $(270^\\circ, -1)$ (1); $(0^\\circ, 0)$, $(180^\\circ, 0)$ and $(360^\\circ, 0)$ (1). (b) $x = 90^\\circ$ and $x = 270^\\circ$ (1). (c) $\\sin x = 1.2$ has none (1); $\\tan x = 1.2$ has 2 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E6.4.2",
+  "difficulty": "Standard",
+  "prompt": "What are the solutions of $\\sin x = 0.6$ for $0^\\circ \\leqslant x \\leqslant 360^\\circ$?",
+  "options": [
+   "$x = 36.9^\\circ$ and $x = 143.1^\\circ$",
+   "$x = 36.9^\\circ$ and $x = 323.1^\\circ$",
+   "$x = 53.1^\\circ$ and $x = 126.9^\\circ$",
+   "$x = 36.9^\\circ$ and $x = 216.9^\\circ$"
+  ],
+  "answer": "A",
+  "explanation": "The calculator gives $36.9^\\circ$. The sine graph is symmetrical about $x = 90^\\circ$, so the other solution is $180 - 36.9 = 143.1^\\circ$. Subtracting from $360^\\circ$ works for cosine, and adding $180^\\circ$ works for tangent."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E6.4.2",
+  "difficulty": "Standard",
+  "prompt": "What are the solutions of $2\\cos x + 1 = 0$ for $0^\\circ \\leqslant x \\leqslant 360^\\circ$?",
+  "options": [
+   "$x = 120^\\circ$ and $x = 300^\\circ$",
+   "$x = 60^\\circ$ and $x = 120^\\circ$",
+   "$x = 120^\\circ$ and $x = 240^\\circ$",
+   "$x = 60^\\circ$ and $x = 300^\\circ$"
+  ],
+  "answer": "C",
+  "explanation": "$\\cos x = -\\frac{1}{2}$. Cosine is negative between $90^\\circ$ and $270^\\circ$, so the solutions are $120^\\circ$ and $360 - 120 = 240^\\circ$. The values $60^\\circ$ and $300^\\circ$ solve $\\cos x = \\frac{1}{2}$."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E6.4.2",
+  "difficulty": "ExamLevel",
+  "prompt": "All the solutions in this question are in the range $0^\\circ \\leqslant x \\leqslant 360^\\circ$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Solve $5\\tan x + 8 = 1$.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "One solution of $\\sin x = k$ is $x = 200^\\circ$. Without finding $k$, find the other solution.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) $5\\tan x = -7$, so $\\tan x = -1.4$. The calculator gives $-54.5^\\circ$, which is outside the range. Adding $180^\\circ$ and $360^\\circ$ gives $x = 125.5^\\circ$ and $x = 305.5^\\circ$.\n(b) The sine graph is negative between $180^\\circ$ and $360^\\circ$ and is symmetrical about $x = 270^\\circ$. $200^\\circ$ is $70^\\circ$ before $270^\\circ$, so the other solution is $270 + 70 = 340^\\circ$.",
+  "mark_scheme": "(a) $\\tan x = -1.4$ (1); one of $125.5^\\circ$ and $305.5^\\circ$ (1); the other, with no extra solutions (1). (b) Uses symmetry about $x = 270^\\circ$, or $540 - 200$ (1); $340^\\circ$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E6.5.1",
+  "difficulty": "Standard",
+  "prompt": "Two sides of a triangle are 7 cm and 9 cm, and the angle between them is $60^\\circ$. What is the length of the third side?",
+  "options": [
+   "1.41 cm",
+   "8.19 cm",
+   "11.4 cm",
+   "13.9 cm"
+  ],
+  "answer": "B",
+  "explanation": "By the cosine rule, $a^2 = 7^2 + 9^2 - 2 \\times 7 \\times 9 \\times \\cos 60^\\circ = 130 - 63 = 67$, so $a = 8.19$ cm. Working out $(130 - 126) \\times \\cos 60^\\circ$ gives 1.41, which breaks the order of operations."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E6.5.1",
+  "difficulty": "Standard",
+  "prompt": "In triangle $ABC$, angle $A = 40^\\circ$, angle $B = 75^\\circ$ and $BC = 12$ cm. What is the length of $AC$?",
+  "options": [
+   "7.99 cm",
+   "16.9 cm",
+   "18.0 cm",
+   "22.5 cm"
+  ],
+  "answer": "C",
+  "explanation": "$AC$ is opposite angle $B$ and $BC$ is opposite angle $A$, so $\\frac{AC}{\\sin 75^\\circ} = \\frac{12}{\\sin 40^\\circ}$ and $AC = 18.0$ cm. Using the ratio of the angles instead of their sines gives 22.5, and 16.9 is the length of $AB$."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E6.5.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Three navigation buoys form a triangle with sides of 45 m, 62 m and 80 m.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the largest angle of the triangle.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Use the sine rule to calculate the smallest angle.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "The inverse sine of 0.5599 could also lead to $145.9^\\circ$. Explain why this is not possible here.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The largest angle, $A$, is opposite the 80 m side. $\\cos A = \\frac{45^2 + 62^2 - 80^2}{2 \\times 45 \\times 62} = \\frac{-531}{5580} = -0.09516$, so $A = 95.5^\\circ$.\n(b) The smallest angle, $B$, is opposite the 45 m side. $\\sin B = \\frac{45 \\sin 95.46^\\circ}{80} = 0.5599$, so $B = 34.1^\\circ$ (or $34.0^\\circ$ if a rounded angle is used).\n(c) The triangle already has an angle of $95.5^\\circ$, and $95.5 + 145.9$ is more than $180^\\circ$.",
+  "mark_scheme": "(a) Identifies the angle opposite 80 m (1); $\\cos A = \\frac{45^2 + 62^2 - 80^2}{2 \\times 45 \\times 62}$ (1); $95.5^\\circ$ (1). (b) $\\frac{\\sin B}{45} = \\frac{\\sin 95.5^\\circ}{80}$ (1); $34.0^\\circ$ or $34.1^\\circ$ (1). (c) The angles would add up to more than $180^\\circ$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E6.5.2",
+  "difficulty": "Intro",
+  "prompt": "Two sides of a triangle are 9 cm and 14 cm, and the angle between them is $30^\\circ$. What is its area?",
+  "options": [
+   "31.5 cm²",
+   "54.6 cm²",
+   "63 cm²",
+   "126 cm²"
+  ],
+  "answer": "A",
+  "explanation": "Area $= \\frac{1}{2} \\times 9 \\times 14 \\times \\sin 30^\\circ = 63 \\times 0.5 = 31.5$ cm². Leaving out $\\sin 30^\\circ$ or the $\\frac{1}{2}$ gives 63, and using cosine gives 54.6."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E6.5.2",
+  "difficulty": "Standard",
+  "prompt": "A triangle has an area of 20 cm². Two of its sides are 8 cm and 10 cm, and the angle between them is obtuse. What is the size of this angle?",
+  "options": [
+   "$30^\\circ$",
+   "$120^\\circ$",
+   "$135^\\circ$",
+   "$150^\\circ$"
+  ],
+  "answer": "D",
+  "explanation": "$\\frac{1}{2} \\times 8 \\times 10 \\times \\sin C = 20$, so $\\sin C = 0.5$. The calculator gives $30^\\circ$, which is acute, so the obtuse angle is $180 - 30 = 150^\\circ$."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E6.5.2",
+  "difficulty": "ExamLevel",
+  "prompt": "In triangle $DEF$, $DE = x$ cm, $DF = 2x$ cm and angle $EDF = 60^\\circ$. The area of the triangle is $18\\sqrt{3}$ cm².\nWithout using a calculator, find the value of $x$ and the exact length of $EF$.",
+  "marks": 5,
+  "model_answer": "Area $= \\frac{1}{2} \\times x \\times 2x \\times \\sin 60^\\circ = x^2 \\times \\frac{\\sqrt{3}}{2}$.\nSo $\\frac{\\sqrt{3}}{2}x^2 = 18\\sqrt{3}$, $x^2 = 36$ and $x = 6$.\nThe sides are 6 cm and 12 cm. By the cosine rule, $EF^2 = 6^2 + 12^2 - 2 \\times 6 \\times 12 \\times \\frac{1}{2} = 180 - 72 = 108$.\n$EF = \\sqrt{108} = 6\\sqrt{3}$ cm.",
+  "mark_scheme": "$\\frac{1}{2} \\times x \\times 2x \\times \\sin 60^\\circ$ (1); uses $\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$ to reach $x^2 = 36$ (1); $x = 6$ (1); $6^2 + 12^2 - 2 \\times 6 \\times 12 \\times \\cos 60^\\circ$, or shows angle $DEF = 90^\\circ$ (1); $6\\sqrt{3}$ cm (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E6.6.1",
+  "difficulty": "Intro",
+  "prompt": "What is the length of the longest straight rod that fits inside a box measuring 3 cm by 4 cm by 12 cm, ignoring the thickness of the rod?",
+  "options": [
+   "5 cm",
+   "12.4 cm",
+   "13 cm",
+   "19 cm"
+  ],
+  "answer": "C",
+  "explanation": "The longest rod lies along the diagonal of the box, with length $\\sqrt{3^2 + 4^2 + 12^2} = \\sqrt{169} = 13$ cm. The diagonal of one face gives 5 cm or 12.4 cm, and adding the edges gives 19 cm."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E6.6.1",
+  "difficulty": "Standard",
+  "prompt": "A cuboid has a horizontal base measuring 8 cm by 6 cm and a height of 5 cm. What is the angle between a diagonal of the cuboid and the base?",
+  "options": [
+   "$26.6^\\circ$",
+   "$30.0^\\circ$",
+   "$32.0^\\circ$",
+   "$39.8^\\circ$"
+  ],
+  "answer": "A",
+  "explanation": "The angle is between the diagonal of the cuboid and the diagonal of the base below it. The base diagonal is $\\sqrt{8^2 + 6^2} = 10$ cm, so $\\tan x = \\frac{5}{10}$ and $x = 26.6^\\circ$. Using an edge of the base instead gives $32.0^\\circ$ or $39.8^\\circ$."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E6.6.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A pyramid $VABCD$ has a horizontal square base $ABCD$ of side 10 cm. $V$ is vertically above $O$, the centre of the base. $VA = VB = VC = VD = 13$ cm.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the length of $AO$.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the angle between $VA$ and the base.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "$M$ is the midpoint of $AB$. Calculate the angle between $VM$ and the base.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) $AC = \\sqrt{10^2 + 10^2} = 14.14$ cm, so $AO = 14.14 \\div 2 = 7.07$ cm.\n(b) The angle is $VAO$. $\\cos VAO = \\frac{7.071}{13}$, so angle $VAO = 57.0^\\circ$.\n(c) $VO = \\sqrt{13^2 - 50} = \\sqrt{119} = 10.91$ cm and $OM = 5$ cm. $\\tan VMO = \\frac{10.91}{5}$, so angle $VMO = 65.4^\\circ$.",
+  "mark_scheme": "(a) $\\sqrt{10^2 + 10^2}$ (1); 7.07 cm (1). (b) Identifies angle $VAO$ (1); $57.0^\\circ$ or $57.1^\\circ$ (1). (c) $VO = 10.9$, or $VM = 12$ (1); $\\tan^{-1}\\left(\\frac{10.91}{5}\\right)$ or $\\cos^{-1}\\left(\\frac{5}{12}\\right)$ (1); $65.4^\\circ$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E7.1.1",
+  "difficulty": "Standard",
+  "prompt": "Triangle $T$ has vertices $(1, 2)$, $(4, 2)$ and $(4, 3)$. Its image has vertices $(-2, 1)$, $(-2, 4)$ and $(-3, 4)$, in the same order. Which transformation maps $T$ onto its image?",
+  "options": [
+   "Rotation of $90^\\circ$ clockwise about $(0, 0)$",
+   "Rotation of $90^\\circ$ anticlockwise about $(0, 0)$",
+   "Reflection in the line $y = -x$",
+   "Reflection in the line $y = x$"
+  ],
+  "answer": "B",
+  "explanation": "Each point $(x, y)$ moves to $(-y, x)$, which is a rotation of $90^\\circ$ anticlockwise about the origin. A clockwise rotation would take $(1, 2)$ to $(2, -1)$, and reflection in $y = -x$ would take it to $(-2, -1)$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E7.1.1",
+  "difficulty": "Standard",
+  "prompt": "The point $(3, 2)$ is enlarged with scale factor $-2$ and centre $(1, 1)$. What are the coordinates of its image?",
+  "options": [
+   "$(-3, -1)$",
+   "$(5, 3)$",
+   "$(-6, -4)$",
+   "$(-1, 0)$"
+  ],
+  "answer": "A",
+  "explanation": "From the centre to the point is 2 right and 1 up. Multiplying by $-2$ gives 4 left and 2 down, and starting from $(1, 1)$ this reaches $(-3, -1)$. Ignoring the negative sign gives $(5, 3)$, and using the origin as the centre gives $(-6, -4)$."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E7.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Triangle $A$ has vertices $(2, 1)$, $(6, 1)$ and $(2, 3)$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Triangle $B$ has vertices $(0, 2)$, $(2, 2)$ and $(0, 3)$, in the same order. Describe fully the single transformation that maps $A$ onto $B$.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Triangle $C$ is the image of $A$ after a reflection in the line $x = -1$. Find the coordinates of the vertices of $C$.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "State one of the triangles $B$ and $C$ that is congruent to $A$, and give a reason.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) It is an enlargement with scale factor $\\frac{1}{2}$ and centre $(-2, 3)$. The side of length 4 becomes a side of length 2, and the lines joining matching vertices all pass through $(-2, 3)$.\n(b) Each point moves to the same distance on the other side of $x = -1$. $(2, 1)$ is 3 units to the right, so it moves to $(-4, 1)$. The others move to $(-8, 1)$ and $(-4, 3)$.\n(c) $C$ is congruent to $A$, because a reflection does not change lengths or angles.",
+  "mark_scheme": "(a) Enlargement (1); scale factor $\\frac{1}{2}$ (1); centre $(-2, 3)$ (1). (b) One vertex correct (1); $(-4, 1)$, $(-8, 1)$ and $(-4, 3)$ (1). (c) $C$, because reflection keeps all lengths the same (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E7.2.1",
+  "difficulty": "Intro",
+  "prompt": "$A$ is the point $(-3, 5)$ and $B$ is the point $(2, -1)$. Which vector describes the translation that maps $A$ onto $B$?",
+  "options": [
+   "$\\begin{pmatrix}-6\\\\5\\end{pmatrix}$",
+   "$\\begin{pmatrix}-1\\\\4\\end{pmatrix}$",
+   "$\\begin{pmatrix}5\\\\-6\\end{pmatrix}$",
+   "$\\begin{pmatrix}-5\\\\6\\end{pmatrix}$"
+  ],
+  "answer": "C",
+  "explanation": "Subtract the coordinates of $A$ from those of $B$: $2 - (-3) = 5$ and $-1 - 5 = -6$. The vector $\\begin{pmatrix}-5\\\\6\\end{pmatrix}$ maps $B$ onto $A$, and adding the coordinates gives $\\begin{pmatrix}-1\\\\4\\end{pmatrix}$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E7.2.1",
+  "difficulty": "Standard",
+  "prompt": "The translation $\\begin{pmatrix}4\\\\-7\\end{pmatrix}$ maps point $P$ onto $(1, -2)$. What are the coordinates of $P$?",
+  "options": [
+   "$(-3, -9)$",
+   "$(5, -9)$",
+   "$(3, -5)$",
+   "$(-3, 5)$"
+  ],
+  "answer": "D",
+  "explanation": "Undo the translation by subtracting the vector: $1 - 4 = -3$ and $-2 - (-7) = 5$. Adding the vector gives $(5, -9)$, which is the image of $(1, -2)$."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E7.2.1",
+  "difficulty": "Standard",
+  "prompt": "A robot arm moves a chip across a circuit board marked with coordinates. The first movement takes the chip from $(-2, 3)$ to $(4, 1)$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write down the column vector of this translation.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "The second movement is the translation $\\begin{pmatrix}-1\\\\5\\end{pmatrix}$. Find the final position of the chip.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Find the column vector of the single translation that would return the chip to its starting point.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) $\\begin{pmatrix}6\\\\-2\\end{pmatrix}$\n(b) $(4 - 1, 1 + 5) = (3, 6)$.\n(c) The two movements together are $\\begin{pmatrix}5\\\\3\\end{pmatrix}$, so the return movement is $\\begin{pmatrix}-5\\\\-3\\end{pmatrix}$. Check: $(3 - 5, 6 - 3) = (-2, 3)$.",
+  "mark_scheme": "(a) 6 as the top number (1); $-2$ as the bottom number (1). (b) $(3, 6)$ (1). (c) $\\begin{pmatrix}5\\\\3\\end{pmatrix}$ or $(-2 - 3, 3 - 6)$ (1); $\\begin{pmatrix}-5\\\\-3\\end{pmatrix}$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E7.2.2",
+  "difficulty": "Intro",
+  "prompt": "What is $\\begin{pmatrix}3\\\\-5\\end{pmatrix} - \\begin{pmatrix}-2\\\\4\\end{pmatrix}$?",
+  "options": [
+   "$\\begin{pmatrix}5\\\\-1\\end{pmatrix}$",
+   "$\\begin{pmatrix}5\\\\-9\\end{pmatrix}$",
+   "$\\begin{pmatrix}1\\\\-9\\end{pmatrix}$",
+   "$\\begin{pmatrix}1\\\\-1\\end{pmatrix}$"
+  ],
+  "answer": "B",
+  "explanation": "Subtract the top numbers and the bottom numbers: $3 - (-2) = 5$ and $-5 - 4 = -9$. Adding the vectors gives $\\begin{pmatrix}1\\\\-1\\end{pmatrix}$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E7.2.2",
+  "difficulty": "Standard",
+  "prompt": "$\\mathbf{a} = \\begin{pmatrix}p\\\\3\\end{pmatrix}$, $\\mathbf{b} = \\begin{pmatrix}4\\\\q\\end{pmatrix}$ and $\\mathbf{a} + \\mathbf{b} = \\begin{pmatrix}1\\\\-2\\end{pmatrix}$. What are the values of $p$ and $q$?",
+  "options": [
+   "$p = 5$ and $q = 1$",
+   "$p = -3$ and $q = -5$",
+   "$p = 3$ and $q = 5$",
+   "$p = -3$ and $q = 1$"
+  ],
+  "answer": "B",
+  "explanation": "The top numbers give $p + 4 = 1$, so $p = -3$. The bottom numbers give $3 + q = -2$, so $q = -5$. Adding instead of subtracting to solve the equations gives 5 and 1."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E7.2.2",
+  "difficulty": "Standard",
+  "prompt": "A whale is tracked by satellite. On Monday its displacement, in km, is $\\mathbf{u} = \\begin{pmatrix}12\\\\5\\end{pmatrix}$ and on Tuesday it is $\\mathbf{v} = \\begin{pmatrix}-4\\\\9\\end{pmatrix}$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Find $\\mathbf{u} + \\mathbf{v}$ and explain what it represents.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "On Wednesday the whale returns to where it was at the start of Monday. Find its displacement on Wednesday.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Find $\\mathbf{u} - \\mathbf{v}$, and state how $\\mathbf{v} - \\mathbf{u}$ is related to it.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) $\\mathbf{u} + \\mathbf{v} = \\begin{pmatrix}8\\\\14\\end{pmatrix}$. It is the displacement of the whale over the two days together, from its position at the start of Monday to its position at the end of Tuesday.\n(b) The three displacements add up to $\\begin{pmatrix}0\\\\0\\end{pmatrix}$, so the third is $\\begin{pmatrix}-8\\\\-14\\end{pmatrix}$.\n(c) $\\mathbf{u} - \\mathbf{v} = \\begin{pmatrix}16\\\\-4\\end{pmatrix}$. $\\mathbf{v} - \\mathbf{u} = \\begin{pmatrix}-16\\\\4\\end{pmatrix}$, which has the same magnitude but the opposite direction.",
+  "mark_scheme": "(a) $\\begin{pmatrix}8\\\\14\\end{pmatrix}$ (1); total displacement over the two days (1). (b) $\\begin{pmatrix}-8\\\\-14\\end{pmatrix}$ (1). (c) $\\begin{pmatrix}16\\\\-4\\end{pmatrix}$ (1); $\\mathbf{v} - \\mathbf{u}$ is the negative of it, or has equal length and opposite direction (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E7.2.3",
+  "difficulty": "Intro",
+  "prompt": "What is $-3\\begin{pmatrix}2\\\\-4\\end{pmatrix}$?",
+  "options": [
+   "$\\begin{pmatrix}-6\\\\12\\end{pmatrix}$",
+   "$\\begin{pmatrix}-6\\\\-12\\end{pmatrix}$",
+   "$\\begin{pmatrix}-6\\\\-4\\end{pmatrix}$",
+   "$\\begin{pmatrix}-1\\\\-7\\end{pmatrix}$"
+  ],
+  "answer": "A",
+  "explanation": "Multiply both numbers by $-3$: $-3 \\times 2 = -6$ and $-3 \\times -4 = 12$. Adding $-3$ to each number gives $\\begin{pmatrix}-1\\\\-7\\end{pmatrix}$, and multiplying only the top number leaves $-4$ unchanged."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E7.2.3",
+  "difficulty": "Standard",
+  "prompt": "Which vector is parallel to $\\begin{pmatrix}6\\\\-9\\end{pmatrix}$?",
+  "options": [
+   "$\\begin{pmatrix}-4\\\\6\\end{pmatrix}$",
+   "$\\begin{pmatrix}9\\\\-6\\end{pmatrix}$",
+   "$\\begin{pmatrix}4\\\\6\\end{pmatrix}$",
+   "$\\begin{pmatrix}3\\\\-6\\end{pmatrix}$"
+  ],
+  "answer": "A",
+  "explanation": "$\\begin{pmatrix}-4\\\\6\\end{pmatrix} = -\\frac{2}{3}\\begin{pmatrix}6\\\\-9\\end{pmatrix}$, so it is a multiple of the given vector and is parallel to it, in the opposite direction. Subtracting 3 from the top number and adding 3 to the bottom number does not give a multiple."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E7.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Work with column vectors.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "$\\mathbf{a} = \\begin{pmatrix}4\\\\-1\\end{pmatrix}$ and $\\mathbf{b} = \\begin{pmatrix}k\\\\2\\end{pmatrix}$. Given that $2\\mathbf{a} - 3\\mathbf{b} = \\begin{pmatrix}2\\\\-8\\end{pmatrix}$, find the value of $k$.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Find the values of $m$ and $n$ for which $m\\begin{pmatrix}2\\\\1\\end{pmatrix} + n\\begin{pmatrix}1\\\\-3\\end{pmatrix} = \\begin{pmatrix}1\\\\11\\end{pmatrix}$.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) $2\\mathbf{a} = \\begin{pmatrix}8\\\\-2\\end{pmatrix}$ and $3\\mathbf{b} = \\begin{pmatrix}3k\\\\6\\end{pmatrix}$. The top numbers give $8 - 3k = 2$, so $k = 2$. The bottom numbers agree: $-2 - 6 = -8$.\n(b) $2m + n = 1$ and $m - 3n = 11$. From the first, $n = 1 - 2m$. Then $m - 3 + 6m = 11$, so $7m = 14$, $m = 2$ and $n = -3$.",
+  "mark_scheme": "(a) $\\begin{pmatrix}8\\\\-2\\end{pmatrix}$ or $\\begin{pmatrix}3k\\\\6\\end{pmatrix}$ (1); $k = 2$ (1). (b) $2m + n = 1$ and $m - 3n = 11$ (1); correct method to eliminate one letter (1); $m = 2$ and $n = -3$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E7.3.1",
+  "difficulty": "Intro",
+  "prompt": "What is the magnitude of $\\begin{pmatrix}-8\\\\15\\end{pmatrix}$?",
+  "options": [
+   "7",
+   "12.7",
+   "17",
+   "23"
+  ],
+  "answer": "C",
+  "explanation": "The magnitude is $\\sqrt{(-8)^2 + 15^2} = \\sqrt{64 + 225} = \\sqrt{289} = 17$. Taking $(-8)^2$ as $-64$ gives $\\sqrt{161} = 12.7$, and adding 8 and 15 gives 23."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E7.3.1",
+  "difficulty": "Standard",
+  "prompt": "$\\mathbf{p} = \\begin{pmatrix}3\\\\-1\\end{pmatrix}$ and $\\mathbf{q} = \\begin{pmatrix}1\\\\2\\end{pmatrix}$. What is $|\\mathbf{p} + 2\\mathbf{q}|$?",
+  "options": [
+   "$\\sqrt{10} + 2\\sqrt{5}$",
+   "$8$",
+   "$\\sqrt{17}$",
+   "$\\sqrt{34}$"
+  ],
+  "answer": "D",
+  "explanation": "Add the vectors first: $\\mathbf{p} + 2\\mathbf{q} = \\begin{pmatrix}5\\\\3\\end{pmatrix}$, with magnitude $\\sqrt{25 + 9} = \\sqrt{34}$. Adding the separate magnitudes gives $\\sqrt{10} + 2\\sqrt{5}$, which is larger because the vectors are not in the same direction."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E7.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "In still air a drone would fly with velocity $\\begin{pmatrix}20\\\\21\\end{pmatrix}$ m/s. The wind has velocity $\\begin{pmatrix}-5\\\\-1\\end{pmatrix}$ m/s. The actual velocity of the drone is the sum of these two vectors.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the speed of the drone in still air.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the percentage by which the wind reduces the speed of the drone.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) Speed $= \\sqrt{20^2 + 21^2} = \\sqrt{841} = 29$ m/s.\n(b) Actual velocity $= \\begin{pmatrix}15\\\\20\\end{pmatrix}$ m/s. Speed $= \\sqrt{15^2 + 20^2} = 25$ m/s. Percentage decrease $= \\frac{29 - 25}{29} \\times 100 = 13.8\\%$.",
+  "mark_scheme": "(a) $\\sqrt{20^2 + 21^2}$ (1); 29 m/s (1). (b) $\\begin{pmatrix}15\\\\20\\end{pmatrix}$ (1); 25 (1); 13.8% (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E7.4.1",
+  "difficulty": "Intro",
+  "prompt": "$ABCD$ is a parallelogram. Which directed line segment represents the same vector as $\\overrightarrow{AB}$?",
+  "options": [
+   "$\\overrightarrow{BA}$",
+   "$\\overrightarrow{BC}$",
+   "$\\overrightarrow{CD}$",
+   "$\\overrightarrow{DC}$"
+  ],
+  "answer": "D",
+  "explanation": "Going round the parallelogram, side $DC$ is parallel to $AB$ and equal in length. From $D$ to $C$ is in the same direction as from $A$ to $B$, but from $C$ to $D$ is the opposite direction."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E7.4.1",
+  "difficulty": "Standard",
+  "prompt": "$A$ is $(1, 1)$ and $B$ is $(5, 4)$. An arrow is drawn to represent $-\\frac{1}{2}\\overrightarrow{AB}$. Where could it start and finish?",
+  "options": [
+   "From $(4, 1.5)$ to $(6, 3)$",
+   "From $(5, 4)$ to $(1, 1)$",
+   "From $(6, 3)$ to $(4, 1.5)$",
+   "From $(6, 3)$ to $(4, 4.5)$"
+  ],
+  "answer": "C",
+  "explanation": "$\\overrightarrow{AB} = \\begin{pmatrix}4\\\\3\\end{pmatrix}$, so $-\\frac{1}{2}\\overrightarrow{AB} = \\begin{pmatrix}-2\\\\-1.5\\end{pmatrix}$. The arrow goes 2 left and 1.5 down, and it can start anywhere. The same segment drawn from $(4, 1.5)$ to $(6, 3)$ points the wrong way."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E7.4.1",
+  "difficulty": "Standard",
+  "prompt": "$ABCDEF$ is a regular hexagon, lettered in order round its edge. Its centre is $O$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "List the three other directed line segments, joining labelled points, that represent the same vector as $\\overrightarrow{AB}$ and have the same length as a side of the hexagon.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Write $\\overrightarrow{AD}$ as a multiple of $\\overrightarrow{BC}$, giving a reason.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) $\\overrightarrow{FO}$, $\\overrightarrow{OC}$ and $\\overrightarrow{ED}$.\n(b) $\\overrightarrow{AD} = 2\\overrightarrow{BC}$. $AD$ passes through $O$ and is parallel to $BC$, and $AO$ and $OD$ are each equal in length to a side.",
+  "mark_scheme": "(a) One correct (1); second correct (1); all three correct with no extras: $\\overrightarrow{FO}$, $\\overrightarrow{OC}$ and $\\overrightarrow{ED}$ (1). (b) $\\overrightarrow{AD} = 2\\overrightarrow{BC}$ (1); $AD$ is parallel to $BC$ and twice as long (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E7.4.2",
+  "difficulty": "Intro",
+  "prompt": "The position vector of $P$ is $\\begin{pmatrix}2\\\\-5\\end{pmatrix}$ and the position vector of $Q$ is $\\begin{pmatrix}-1\\\\3\\end{pmatrix}$. What is $\\overrightarrow{PQ}$?",
+  "options": [
+   "$\\begin{pmatrix}1\\\\-2\\end{pmatrix}$",
+   "$\\begin{pmatrix}3\\\\-8\\end{pmatrix}$",
+   "$\\begin{pmatrix}-3\\\\-2\\end{pmatrix}$",
+   "$\\begin{pmatrix}-3\\\\8\\end{pmatrix}$"
+  ],
+  "answer": "D",
+  "explanation": "$\\overrightarrow{PQ} = \\overrightarrow{OQ} - \\overrightarrow{OP} = \\begin{pmatrix}-1\\\\3\\end{pmatrix} - \\begin{pmatrix}2\\\\-5\\end{pmatrix} = \\begin{pmatrix}-3\\\\8\\end{pmatrix}$. Subtracting the other way round gives $\\overrightarrow{QP}$, and adding the position vectors gives $\\begin{pmatrix}1\\\\-2\\end{pmatrix}$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E7.4.2",
+  "difficulty": "Standard",
+  "prompt": "The position vectors of $A$ and $B$ are $\\mathbf{a}$ and $\\mathbf{b}$. What is the position vector of the midpoint of $AB$?",
+  "options": [
+   "$\\mathbf{a} + \\frac{1}{2}\\mathbf{b}$",
+   "$\\frac{1}{2}(\\mathbf{a} - \\mathbf{b})$",
+   "$\\frac{1}{2}(\\mathbf{b} - \\mathbf{a})$",
+   "$\\frac{1}{2}(\\mathbf{a} + \\mathbf{b})$"
+  ],
+  "answer": "D",
+  "explanation": "Go from $O$ to $A$ and then half of $\\overrightarrow{AB}$: $\\mathbf{a} + \\frac{1}{2}(\\mathbf{b} - \\mathbf{a}) = \\frac{1}{2}(\\mathbf{a} + \\mathbf{b})$. The vector $\\frac{1}{2}(\\mathbf{b} - \\mathbf{a})$ is only the step from $A$ to the midpoint."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E7.4.2",
+  "difficulty": "ExamLevel",
+  "prompt": "The position vectors of $A$ and $B$, from the origin $O$, are $\\begin{pmatrix}1\\\\2\\end{pmatrix}$ and $\\begin{pmatrix}7\\\\-1\\end{pmatrix}$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "$R$ is the point on $AB$ for which $AR : RB = 2 : 1$. Find the position vector of $R$.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "$OABC$ is a parallelogram. Find the coordinates of $C$.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) $\\overrightarrow{AB} = \\begin{pmatrix}7\\\\-1\\end{pmatrix} - \\begin{pmatrix}1\\\\2\\end{pmatrix} = \\begin{pmatrix}6\\\\-3\\end{pmatrix}$. $\\overrightarrow{OR} = \\overrightarrow{OA} + \\frac{2}{3}\\overrightarrow{AB} = \\begin{pmatrix}1\\\\2\\end{pmatrix} + \\begin{pmatrix}4\\\\-2\\end{pmatrix} = \\begin{pmatrix}5\\\\0\\end{pmatrix}$.\n(b) $\\overrightarrow{OC} = \\overrightarrow{AB} = \\begin{pmatrix}6\\\\-3\\end{pmatrix}$, so $C$ is the point $(6, -3)$.",
+  "mark_scheme": "(a) $\\overrightarrow{AB} = \\begin{pmatrix}6\\\\-3\\end{pmatrix}$ (1); $\\overrightarrow{OA} + \\frac{2}{3}\\overrightarrow{AB}$ (1); $\\begin{pmatrix}5\\\\0\\end{pmatrix}$ (1). (b) $\\overrightarrow{OC} = \\overrightarrow{AB}$ (1); $(6, -3)$ (1)."
+ }
+]

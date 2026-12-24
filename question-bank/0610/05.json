@@ -1,0 +1,1419 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.15",
+  "difficulty": "Standard",
+  "prompt": "A nurse is injected with antibodies after an accident with a needle. A year later she meets the same pathogen, and her body responds as slowly as if it had never met it.\n\nWhy?",
+  "options": [
+   "The injected antibodies destroyed her lymphocytes.",
+   "No memory cells were produced after the injection.",
+   "No phagocytes were produced after the injection.",
+   "Her memory cells were used up during the year."
+  ],
+  "answer": "B",
+  "explanation": "Receiving ready-made antibodies gives passive immunity, in which memory cells are not produced. She never had any memory cells from the injection, so there were none to be used up."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.15",
+  "difficulty": "ExamLevel",
+  "prompt": "Two people are protected against tetanus today. Person 1 was vaccinated a month ago. Person 2 was injected with tetanus antibodies this morning.\n\nWhich of these, resulting from the treatment, is found in person 1 but not in person 2?",
+  "options": [
+   "antigens on body cells",
+   "memory cells for tetanus",
+   "phagocytes in the blood",
+   "antibodies to tetanus"
+  ],
+  "answer": "B",
+  "explanation": "Vaccination gives active immunity, in which memory cells are made. Injected antibodies give passive immunity, in which they are not. Antibodies to tetanus are present in both people."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-10.1.15",
+  "difficulty": "Standard",
+  "prompt": "A foal receives antibodies in its mother's first milk. A farmer thinks that the foal will therefore never need to be vaccinated against the same diseases.\n\nExplain why the farmer is wrong.",
+  "marks": 3,
+  "model_answer": "The foal has passive immunity, because it received antibodies made by its mother. Memory cells are not produced in passive immunity. When the antibodies have broken down, the foal will no longer be protected, so it needs a vaccine to make its own antibodies and memory cells.",
+  "mark_scheme": "the foal has passive immunity (1); memory cells are not produced (1); protection is lost when the antibodies break down, so vaccination is needed (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.16",
+  "difficulty": "Standard",
+  "prompt": "Cholera breaks out in a port. Health workers plot the homes of the patients and find that nearly all of them use the same well.\n\nWhat is the most likely explanation?",
+  "options": [
+   "The well water attracts mosquitoes that carry a parasite.",
+   "The well water lacks the ions needed for good health.",
+   "The well water contains bacteria from human faeces.",
+   "The well water contains a virus from human blood."
+  ],
+  "answer": "C",
+  "explanation": "Cholera is caused by a bacterium that is transmitted in contaminated water. The bacteria leave an infected person in faeces, which can leak into a water supply."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.16",
+  "difficulty": "Intro",
+  "prompt": "What type of organism causes cholera, and how is it usually transmitted?",
+  "options": [
+   "a bacterium, in contaminated water",
+   "a virus, by the bite of an insect",
+   "a bacterium, in droplets in the air",
+   "a virus, in contaminated water"
+  ],
+  "answer": "A",
+  "explanation": "The pathogen is a bacterium that people take in when they swallow contaminated water. It is not a virus and is not normally spread through the air."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-10.1.16",
+  "difficulty": "Standard",
+  "prompt": "A flood washes sewage into the river that supplies a town. Two weeks later, several people have cholera. The council tells everyone to boil drinking water.\n\nName the type of pathogen that causes cholera, describe how it reached these people, and explain how boiling the water helps.",
+  "marks": 4,
+  "model_answer": "Cholera is caused by a bacterium. Sewage contained bacteria from the faeces of infected people, and the flood carried them into the river. People then swallowed the bacteria in their drinking water. Boiling kills the bacteria, so the water no longer passes on the disease.",
+  "mark_scheme": "bacterium (1); sewage or faeces contaminated the water with the bacteria (1); people swallowed the bacteria in drinking water (1); boiling kills the bacteria (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.17",
+  "difficulty": "ExamLevel",
+  "prompt": "The cholera toxin makes cells lining the small intestine release chloride ions into the gut.\n\nWhy does water then move into the gut?",
+  "options": [
+   "The water potential of the gut contents is lowered.",
+   "The toxin carries water molecules out of the blood.",
+   "The gut wall pumps water by active transport.",
+   "The water potential of the gut contents is raised."
+  ],
+  "answer": "A",
+  "explanation": "Extra chloride ions make the gut contents more concentrated, so their water potential is lower than that of the blood and cells. Water moves into the gut by osmosis, which is not active transport."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-10.1.17",
+  "difficulty": "Standard",
+  "prompt": "A patient with cholera is losing up to 15 dm³ of watery diarrhoea a day.\n\nWhat should a drink contain to replace directly what the blood has lost?",
+  "options": [
+   "water and ions",
+   "water and fibre",
+   "water and antibodies",
+   "water and toxins"
+  ],
+  "answer": "A",
+  "explanation": "Water moves into the gut by osmosis and ions are lost from the blood as well, so both must be replaced. Sugar is usually included too, because it helps the gut to absorb the ions and water."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-10.1.17",
+  "difficulty": "ExamLevel",
+  "prompt": "Explain how infection with the cholera bacterium leads to diarrhoea and to dehydration of the body.",
+  "marks": 5,
+  "model_answer": "The bacteria in the small intestine produce a toxin. This causes the secretion of chloride ions into the small intestine, which lowers the water potential of its contents. Water moves into the gut by osmosis from the cells and the blood. The large volume of liquid in the gut leaves the body as watery diarrhoea. The body loses water faster than it can be replaced, so it becomes dehydrated.",
+  "mark_scheme": "bacterium produces a toxin (1); chloride ions are secreted into the small intestine (1); water moves into the gut by osmosis (1); large volume of water in the gut causes watery diarrhoea (1); loss of water from the blood and tissues causes dehydration (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-11.1.1",
+  "difficulty": "Standard",
+  "prompt": "In the disease emphysema, the walls between alveoli break down, leaving fewer, larger air spaces.\n\nWhich feature of the gas exchange surface is reduced most directly?",
+  "options": [
+   "its large surface area",
+   "its ventilation with fresh air",
+   "its thickness for diffusion",
+   "its supply of mucus"
+  ],
+  "answer": "A",
+  "explanation": "Many small alveoli have a far larger total surface area than a few large spaces. With less surface, less oxygen can diffuse into the blood in a given time."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-11.1.1",
+  "difficulty": "Standard",
+  "prompt": "A good blood supply is a feature of the gas exchange surface in the lungs.\n\nHow does it help oxygen to enter the blood quickly?",
+  "options": [
+   "It carries oxygen away, so a concentration gradient is kept.",
+   "It brings oxygen to the lungs, so the alveoli stay full of it.",
+   "It keeps the surface moist, so the walls do not become thin.",
+   "It pushes air into the alveoli, so they are well ventilated."
+  ],
+  "answer": "A",
+  "explanation": "Blood arriving at the alveoli has little oxygen, and flowing blood removes oxygen as soon as it enters. The concentration in the blood stays lower than in the air, so diffusion continues quickly."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-11.1.1",
+  "difficulty": "Standard",
+  "prompt": "An engineer is designing an artificial lung in which oxygen diffuses from air into a patient's blood through a sheet of material.\n\nDescribe four features of the gas exchange surface in human lungs that the engineer should copy.",
+  "marks": 4,
+  "model_answer": "The surface should have a large area, so that much oxygen can diffuse at once. It should be very thin, so that oxygen has only a short distance to diffuse. Blood should flow past it all the time, as in the good blood supply of the lungs. Fresh air should be supplied to the other side, as in good ventilation.",
+  "mark_scheme": "large surface area (1); thin surface (1); good blood supply (1); good ventilation with air (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-11.1.6",
+  "difficulty": "Standard",
+  "prompt": "A section through the chest wall of a pig shows two layers of muscle between neighbouring ribs. One layer is nearer the skin and the other is nearer the lungs.\n\nWhat is the layer nearer the lungs?",
+  "options": [
+   "muscle of the diaphragm",
+   "internal intercostal muscle",
+   "muscle of the bronchi wall",
+   "external intercostal muscle"
+  ],
+  "answer": "B",
+  "explanation": "Both layers lie between the ribs. The internal layer is on the inner side, nearer the lungs, and the external layer is on the outer side, nearer the skin. The diaphragm is a sheet below the lungs."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-11.1.6",
+  "difficulty": "Intro",
+  "prompt": "A needle is pushed from the skin of the chest, between two ribs, into the space around a lung.\n\nWhich two muscles does it pass through, in order?",
+  "options": [
+   "diaphragm, then internal intercostal",
+   "internal intercostal, then external intercostal",
+   "external intercostal, then diaphragm",
+   "external intercostal, then internal intercostal"
+  ],
+  "answer": "D",
+  "explanation": "External means outside, so the external intercostal muscle is reached first. The internal intercostal muscle lies beneath it, closer to the lung."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-11.1.6",
+  "difficulty": "Standard",
+  "prompt": "A learner is labelling a side view of a chest in which part of the outer layer of muscle has been cut away to show the layer beneath it.\n\nState where both sets of intercostal muscles are found, and describe how the learner can decide which is the external set and which is the internal set.",
+  "marks": 3,
+  "model_answer": "Both sets are found between the ribs. The external intercostal muscles are the outer layer, nearer the skin, so they are the ones that have been partly cut away. The internal intercostal muscles are the layer beneath, nearer the lungs.",
+  "mark_scheme": "both are between the ribs (1); external intercostal muscles are the outer layer, nearer the skin (1); internal intercostal muscles are the inner layer, nearer the lungs (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-11.1.2",
+  "difficulty": "Standard",
+  "prompt": "A small bead is breathed in by a toddler. It passes the trachea and becomes stuck in the airway that leads to the whole of the right lung.\n\nWhere is the bead?",
+  "options": [
+   "in a bronchiole",
+   "in an alveolus",
+   "in a bronchus",
+   "in the larynx"
+  ],
+  "answer": "C",
+  "explanation": "The trachea divides into two bronchi, one to each lung. Bronchioles are the much narrower branches inside the lung, and the larynx is at the top of the trachea."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-11.1.2",
+  "difficulty": "Intro",
+  "prompt": "A drawing of the breathing system has a curved sheet of muscle labelled below the lungs, separating the chest from the abdomen.\n\nWhat is this structure?",
+  "options": [
+   "rib",
+   "intercostal muscle",
+   "larynx",
+   "diaphragm"
+  ],
+  "answer": "D",
+  "explanation": "The diaphragm is the sheet of muscle that forms the floor of the chest. The intercostal muscles are between the ribs, and the larynx is at the top of the trachea."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-11.1.2",
+  "difficulty": "Standard",
+  "prompt": "An oxygen molecule is breathed in through the nose of a singer and enters the blood in a lung.\n\nName, in order, the parts of the breathing system that it passes through after it leaves the throat. Name the type of blood vessel that it enters.",
+  "marks": 5,
+  "model_answer": "It passes through the larynx, then the trachea, a bronchus, bronchioles and an alveolus. It then enters the blood in a capillary around the alveolus.",
+  "mark_scheme": "larynx, then trachea (1); then bronchus (1); then bronchiole (1); then alveolus (1); capillary (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-11.1.7",
+  "difficulty": "Standard",
+  "prompt": "In a rare condition, the cartilage in the trachea of a newborn baby is too soft.\n\nWhen is the baby's trachea most likely to become narrower?",
+  "options": [
+   "when the air pressure inside it falls",
+   "when mucus is moved up along its wall",
+   "when the air pressure inside it rises",
+   "when oxygen diffuses through its wall"
+  ],
+  "answer": "A",
+  "explanation": "Cartilage holds the trachea open. As the baby breathes in, the pressure inside the trachea falls, and soft cartilage cannot stop the walls being pushed inwards. Gas exchange does not take place through the wall of the trachea."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-11.1.7",
+  "difficulty": "Intro",
+  "prompt": "What is the function of the cartilage in the trachea?",
+  "options": [
+   "to keep the airway open",
+   "to trap dust and pathogens",
+   "to move mucus to the throat",
+   "to allow gas exchange with blood"
+  ],
+  "answer": "A",
+  "explanation": "Cartilage is firm and supports the trachea so that it does not collapse. Mucus traps particles, and cilia move the mucus."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-11.1.7",
+  "difficulty": "Standard",
+  "prompt": "The hose of a vacuum cleaner has stiff rings along its length, but it can still bend.\n\nExplain how this hose is a useful model for the trachea and the cartilage in its wall.",
+  "marks": 3,
+  "model_answer": "The rings in the hose stand for the cartilage in the trachea. When a vacuum cleaner is on, the pressure in the hose is low, and the rings stop it from being squashed flat. In the same way, cartilage prevents the trachea from collapsing when the pressure inside it falls during breathing in, so air can flow freely to the lungs.",
+  "mark_scheme": "rings represent cartilage (1); cartilage prevents the trachea collapsing when pressure inside is low, or during breathing in (1); so the airway stays open for air to flow (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-11.1.8",
+  "difficulty": "Standard",
+  "prompt": "Which changes take place when a person breathes in?",
+  "options": [
+   "The diaphragm relaxes and the pressure in the thorax rises.",
+   "The diaphragm contracts and the pressure in the thorax falls.",
+   "The diaphragm contracts and the pressure in the thorax rises.",
+   "The diaphragm relaxes and the pressure in the thorax falls."
+  ],
+  "answer": "B",
+  "explanation": "When the diaphragm contracts it flattens, so the volume of the thorax increases and the pressure inside falls below that of the air outside. Air then flows in. A larger volume gives a lower pressure, not a higher one."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-11.1.8",
+  "difficulty": "ExamLevel",
+  "prompt": "A trumpet player blows out hard to hold a loud note.\n\nWhich muscles contract to force the air out?",
+  "options": [
+   "internal intercostal muscles and diaphragm",
+   "internal intercostal muscles",
+   "external intercostal muscles",
+   "external intercostal muscles and diaphragm"
+  ],
+  "answer": "B",
+  "explanation": "The internal intercostal muscles pull the ribs down and in, which reduces the volume of the thorax and raises the pressure. The diaphragm and the external intercostal muscles contract during breathing in and relax during breathing out."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-11.1.8",
+  "difficulty": "ExamLevel",
+  "prompt": "Explain how the muscles of the thorax cause air to enter the lungs when a diver takes a deep breath before going under water.",
+  "marks": 5,
+  "model_answer": "The external intercostal muscles contract and the internal intercostal muscles relax, which pulls the ribs upwards and outwards. The muscles of the diaphragm contract, so it moves down and becomes flatter. These changes increase the volume of the thorax, so the pressure inside it falls below the pressure of the air outside. Air therefore flows into the lungs.",
+  "mark_scheme": "external intercostal muscles contract (1); ribs move up and out (1); diaphragm contracts and flattens (1); volume of the thorax increases (1); pressure in the thorax falls below atmospheric pressure, so air enters (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-11.1.9",
+  "difficulty": "Standard",
+  "prompt": "Why does expired air contain a higher percentage of carbon dioxide than inspired air?",
+  "options": [
+   "It is made in photosynthesis and diffuses from the blood into alveoli.",
+   "It is made in the alveoli when oxygen reacts with nitrogen.",
+   "It is made in respiration and diffuses from the blood into alveoli.",
+   "It is breathed in from the air and concentrated by the bronchi."
+  ],
+  "answer": "C",
+  "explanation": "Body cells release carbon dioxide in respiration. The blood carries it to the lungs, where it diffuses into the alveoli and is breathed out. It is not made in the alveolar air."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-11.1.9",
+  "difficulty": "ExamLevel",
+  "prompt": "On a cold, dry day in the mountains, a climber's breath contains much more water vapour than the air breathed in.\n\nWhere does most of the extra water vapour come from?",
+  "options": [
+   "moist surfaces lining the breathing system",
+   "water formed by breaking down oxygen",
+   "condensation of water from the cold air",
+   "rainwater held in the hairs of the nose"
+  ],
+  "answer": "A",
+  "explanation": "Water evaporates from the moist, warm linings of the alveoli and airways into the air in the lungs. Condensation, seen as a cloud, happens only after the breath has left the body."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-11.1.9",
+  "difficulty": "ExamLevel",
+  "prompt": "Inspired air contains about 21% oxygen, 0.04% carbon dioxide and 78% nitrogen. Expired air contains about 16% oxygen, 4% carbon dioxide and 78% nitrogen.\n\nExplain why the percentages of oxygen and carbon dioxide differ but the percentage of nitrogen stays about the same.",
+  "marks": 5,
+  "model_answer": "Oxygen diffuses from the alveoli into the blood and is used by cells in aerobic respiration, so less is breathed out. Carbon dioxide is produced by respiration in cells. It is carried to the lungs in the blood and diffuses into the alveoli, so more is breathed out. Nitrogen gas is not used or made by human cells, so its percentage hardly changes.",
+  "mark_scheme": "oxygen diffuses from the alveoli into the blood (1); oxygen is used in aerobic respiration (1); carbon dioxide is produced in respiration (1); carbon dioxide diffuses from the blood into the alveoli (1); nitrogen is not used or produced by body cells (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-11.1.3",
+  "difficulty": "Standard",
+  "prompt": "A learner breathes in and out through a tube connected to two flasks of limewater. Inspired air bubbles through flask 1 and expired air bubbles through flask 2.\n\nWhat is seen after one minute?",
+  "options": [
+   "Flask 1 and flask 2 are equally cloudy.",
+   "Flask 2 is cloudy and flask 1 is still clear.",
+   "Flask 2 is colourless and flask 1 has turned blue.",
+   "Flask 1 is cloudy and flask 2 is still clear."
+  ],
+  "answer": "B",
+  "explanation": "Carbon dioxide turns limewater cloudy. Expired air contains about 100 times as much of it as inspired air, so flask 2 changes first. Flask 1 would become cloudy only after a very long time."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-11.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Learners compare inspired and expired air by pumping each through limewater until it turns cloudy. They pump 50 cm³ at a time.\n\nWhich step is needed to make the comparison fair?",
+  "options": [
+   "using fresh limewater only for the expired air test",
+   "using warmer limewater for the expired air test",
+   "using the same volume of limewater in each test",
+   "using a larger flask for the inspired air test"
+  ],
+  "answer": "C",
+  "explanation": "The volume and concentration of the limewater affect how much carbon dioxide is needed to turn it cloudy, so they must be the same in both tests. Changing any other condition for only one sample would make the comparison unfair."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-11.1.3",
+  "difficulty": "Standard",
+  "prompt": "You have two test-tubes of limewater, a drinking straw, a stopwatch and a hand pump that blows room air.\n\nDescribe how you would use these to show that expired air contains more carbon dioxide than inspired air. Include one safety precaution and the results you expect.",
+  "marks": 5,
+  "model_answer": "Put the same volume of limewater in each tube. Use the pump to bubble room air, which is the same as inspired air, through the first tube, and time how long it takes to go cloudy. Blow gently through the straw into the second tube at about the same rate, and time this too. Be careful not to suck limewater into the mouth. The tube with expired air should turn cloudy much sooner, because it contains more carbon dioxide.",
+  "mark_scheme": "same volume of limewater in each tube (1); bubble room air through one tube and expired air through the other (1); time how long each takes to turn cloudy or milky (1); do not suck up the limewater, or wear eye protection (1); expired air turns the limewater cloudy sooner (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-11.1.4",
+  "difficulty": "Intro",
+  "prompt": "How does expired air differ from inspired air?",
+  "options": [
+   "less oxygen, more carbon dioxide, more water vapour",
+   "less oxygen, more carbon dioxide, less water vapour",
+   "no oxygen, more carbon dioxide, more water vapour",
+   "more oxygen, less carbon dioxide, more water vapour"
+  ],
+  "answer": "A",
+  "explanation": "Some oxygen is removed in the lungs, while carbon dioxide and water vapour are added. Expired air still contains about 16% oxygen, so it is wrong to say that it has none."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-11.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Inspired air contains 21% oxygen and expired air contains 16% oxygen. A person breathes in 500 cm³ of air and breathes out the same volume.\n\nWhat volume of oxygen was removed from the air in this breath?",
+  "options": [
+   "5 cm³",
+   "25 cm³",
+   "80 cm³",
+   "105 cm³"
+  ],
+  "answer": "B",
+  "explanation": "The breath in contains 0.21 × 500 = 105 cm³ of oxygen and the breath out contains 0.16 × 500 = 80 cm³. The difference is 25 cm³. The value 5 is the difference in percentage and not a volume."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-11.1.4",
+  "difficulty": "Standard",
+  "prompt": "Samples of air were taken as a person breathed in and as they breathed out. The two samples were not labelled.\n\nSample 1: 16% oxygen, 4% carbon dioxide, saturated with water vapour.\nSample 2: 21% oxygen, 0.04% carbon dioxide, little water vapour.\n\nIdentify the expired air and describe three differences that support your answer.",
+  "marks": 4,
+  "model_answer": "Sample 1 is the expired air. It has a lower percentage of oxygen than sample 2, 16% compared with 21%. It has a much higher percentage of carbon dioxide, 4% compared with 0.04%. It also contains more water vapour.",
+  "mark_scheme": "sample 1 is expired air (1); less oxygen in expired air (1); more carbon dioxide in expired air (1); more water vapour in expired air (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-11.1.10",
+  "difficulty": "Standard",
+  "prompt": "What makes the brain increase the rate and depth of breathing during a fast game of squash?",
+  "options": [
+   "a fall in carbon dioxide concentration in the blood",
+   "a fall in glucose concentration in the blood",
+   "a rise in oxygen concentration in the blood",
+   "a rise in carbon dioxide concentration in the blood"
+  ],
+  "answer": "D",
+  "explanation": "Muscles respire faster and release more carbon dioxide into the blood. The brain detects this rise and sends impulses to the breathing muscles."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-11.1.10",
+  "difficulty": "ExamLevel",
+  "prompt": "A volunteer sits still and breathes air that contains 5% carbon dioxide and the normal 21% oxygen.\n\nWhat happens to the volunteer's breathing, and why?",
+  "options": [
+   "It stays the same, as there is plenty of oxygen in the air.",
+   "It becomes faster and deeper as blood carbon dioxide rises.",
+   "It becomes slower and shallower as blood carbon dioxide rises.",
+   "It stays the same, as the volunteer's muscles are at rest."
+  ],
+  "answer": "B",
+  "explanation": "The extra carbon dioxide raises the concentration in the blood, which the brain detects. Breathing speeds up and deepens even without exercise and with normal oxygen, so carbon dioxide is the signal."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-11.1.10",
+  "difficulty": "ExamLevel",
+  "prompt": "A dancer's breathing changes from 14 shallow breaths to 36 deep breaths per minute during a fast routine.\n\nExplain how the dancer's body brings about this change and why it is useful.",
+  "marks": 5,
+  "model_answer": "The dancer's muscles contract more, so they respire faster and produce more carbon dioxide. The concentration of carbon dioxide in the blood rises, and this is detected by the brain. The brain causes the breathing muscles to work faster and more strongly, so the rate and depth of breathing increase. This removes carbon dioxide faster and brings in more oxygen for aerobic respiration in the muscles.",
+  "mark_scheme": "faster respiration in muscles produces more carbon dioxide (1); carbon dioxide concentration in the blood increases (1); this is detected by the brain (1); brain increases the rate and depth of breathing (1); more carbon dioxide is removed or more oxygen is taken in (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-11.1.5",
+  "difficulty": "Standard",
+  "prompt": "At rest a learner takes 15 breaths per minute with a mean volume of 0.5 dm³. After running, the learner takes 32 breaths per minute with a mean volume of 1.5 dm³.\n\nBy how much has the volume of air breathed per minute increased?",
+  "options": [
+   "17.0 dm³",
+   "25.5 dm³",
+   "40.5 dm³",
+   "48.0 dm³"
+  ],
+  "answer": "C",
+  "explanation": "At rest the volume is 15 × 0.5 = 7.5 dm³ per minute. After running it is 32 × 1.5 = 48.0 dm³ per minute. The increase is 48.0 − 7.5 = 40.5 dm³. The value 48.0 is the new total and not the increase."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-11.1.5",
+  "difficulty": "Standard",
+  "prompt": "A learner wants to find out how the length of time spent skipping affects the rate of breathing.\n\nWhat should be measured, and when?",
+  "options": [
+   "breaths in one minute, as soon as the skipping stops",
+   "breaths in one minute, ten minutes after skipping stops",
+   "number of skips in one minute, while skipping",
+   "volume of one breath, before the skipping starts"
+  ],
+  "answer": "A",
+  "explanation": "The rate of breathing is the number of breaths per minute. It falls back quickly after exercise, so it must be counted immediately. The volume of a breath would show depth, not rate."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-11.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A learner counted breaths and measured the mean volume of each breath at rest and straight after stepping on and off a box for three minutes at two speeds.\n\nRest: 14 breaths per minute, 0.5 dm³ per breath.\nSlow stepping: 20 breaths per minute, 0.9 dm³ per breath.\nFast stepping: 30 breaths per minute, 1.4 dm³ per breath.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the effect of the activity on the rate and depth of breathing.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the total volume of air breathed in during one minute after fast stepping.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "State one variable, other than the time spent stepping, that should be kept constant, and explain why.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Both the rate and the depth of breathing increase with activity, and they increase more when the stepping is faster. The rate rises from 14 to 30 breaths per minute, and the depth rises from 0.5 to 1.4 dm³.\n(b) 30 × 1.4 = 42 dm³\n(c) The height of the box should stay the same, because a higher box would need more work by the muscles and so would change breathing as well.",
+  "mark_scheme": "(a) rate of breathing increases with activity (1); depth of breathing increases with activity (1); greater effect at the faster speed, or correct figures compared (1). (b) 30 × 1.4 (1); 42 dm³ (1). (c) named variable, such as height of the box, the person used or rest period before each test (1); it would also affect breathing, so the effect of speed could not be seen clearly (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-11.1.11",
+  "difficulty": "Standard",
+  "prompt": "Tobacco smoke stops the cilia in the trachea from beating.\n\nWhat happens as a direct result?",
+  "options": [
+   "Particles are digested by enzymes from the ciliated cells.",
+   "Mucus containing trapped particles collects in the airways.",
+   "Particles are carried up to the throat faster than normal.",
+   "Mucus is no longer made, so particles dry out the airways."
+  ],
+  "answer": "B",
+  "explanation": "Ciliated cells normally sweep mucus and trapped particles up to the throat. If the cilia stop, the mucus stays in the airways. Goblet cells continue to make mucus, so it builds up."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-11.1.11",
+  "difficulty": "Intro",
+  "prompt": "Which cells make the mucus that lines the trachea?",
+  "options": [
+   "red blood cells",
+   "goblet cells",
+   "ciliated cells",
+   "phagocytes"
+  ],
+  "answer": "B",
+  "explanation": "Goblet cells make and release mucus, which traps pathogens and particles. The ciliated cells next to them move the mucus and do not make it."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-11.1.11",
+  "difficulty": "Standard",
+  "prompt": "A carpenter breathes in fine wood dust while sanding a table.\n\nExplain how cells lining the trachea and bronchi stop most of this dust from reaching the alveoli.",
+  "marks": 4,
+  "model_answer": "Goblet cells in the lining produce sticky mucus, which traps the wood dust and any pathogens. Ciliated cells have tiny hair-like cilia that beat and move the mucus upwards, away from the lungs, to the throat. There it is swallowed or coughed out.",
+  "mark_scheme": "goblet cells produce mucus (1); mucus traps dust or particles (1); cilia beat to move the mucus (1); up to the throat, away from the lungs, where it is swallowed (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-12.1.1",
+  "difficulty": "Standard",
+  "prompt": "A cactus root takes in nitrate ions from soil that contains fewer nitrate ions than the root cells do.\n\nFor which process do the root cells need energy here?",
+  "options": [
+   "active transport",
+   "transpiration",
+   "diffusion",
+   "osmosis"
+  ],
+  "answer": "A",
+  "explanation": "The ions are moved from a lower to a higher concentration, against the gradient, which is active transport and needs energy from respiration. Diffusion and osmosis go down a gradient and need no energy from the cell."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-12.1.1",
+  "difficulty": "Standard",
+  "prompt": "A shrew and a lizard of the same mass rest in a room at 10 °C. The shrew respires much faster than the lizard.\n\nWhich use of energy best explains the difference?",
+  "options": [
+   "passing nerve impulses to the brain",
+   "building proteins from amino acids",
+   "maintaining a constant body temperature",
+   "dividing cells to replace old ones"
+  ],
+  "answer": "C",
+  "explanation": "The shrew is a mammal and releases energy to keep its body warm in a cold room. A lizard does not keep a constant body temperature in this way. Both animals use energy for the other processes."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-12.1.1",
+  "difficulty": "Intro",
+  "prompt": "A seven-year-old child is asleep in a warm bed.\n\nState four ways in which the child's body is using energy.",
+  "marks": 4,
+  "model_answer": "The child uses energy for contraction of the heart and breathing muscles, for the growth of the body, for making proteins from amino acids, and for passing nerve impulses.",
+  "mark_scheme": "any four from: muscle contraction, for example in the heart or for breathing (1); growth (1); protein synthesis (1); cell division (1); passage of nerve impulses (1); active transport (1); maintaining a constant body temperature (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-12.1.2",
+  "difficulty": "Standard",
+  "prompt": "Yeast and glucose solution are kept in four flasks at 10, 25, 40 and 70 °C. After ten minutes, the flask at 70 °C has given off almost no gas.\n\nWhy?",
+  "options": [
+   "The enzymes for respiration in the yeast were denatured.",
+   "The glucose was all used up before the timing was started.",
+   "The enzymes for respiration in the yeast had no kinetic energy.",
+   "The yeast respired without producing any carbon dioxide."
+  ],
+  "answer": "A",
+  "explanation": "At 70 °C the enzymes that control respiration lose their shape and stop working. Too little kinetic energy is a reason for slow respiration at low temperatures, not at high ones."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-12.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Yeast in glucose solution gives off 6 cm³ of carbon dioxide in 5 minutes at 20 °C. At 30 °C it gives off 39 cm³ in 15 minutes.\n\nHow many times faster is the rate at 30 °C than at 20 °C?",
+  "options": [
+   "1.5 times",
+   "2.2 times",
+   "3.0 times",
+   "6.5 times"
+  ],
+  "answer": "B",
+  "explanation": "At 20 °C the rate is 6 ÷ 5 = 1.2 cm³ per minute. At 30 °C it is 39 ÷ 15 = 2.6 cm³ per minute, and 2.6 ÷ 1.2 = 2.2. Comparing the volumes 39 and 6 directly gives 6.5, which ignores the different times."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-12.1.2",
+  "difficulty": "Standard",
+  "prompt": "A baker wants to know the temperature at which yeast respires fastest. You have yeast, glucose solution, boiling tubes with delivery tubes, water-baths and a gas syringe.\n\nDescribe an investigation to find out.",
+  "marks": 5,
+  "model_answer": "Mix the same mass of yeast with the same volume and concentration of glucose solution in a boiling tube. Place it in a water-bath at 20 °C for five minutes so that it reaches this temperature. Collect the carbon dioxide in the gas syringe for a fixed time, such as ten minutes, and record the volume. Repeat at 30, 40, 50 and 60 °C. Do each test three times and calculate the mean. The temperature that gives the largest volume of gas is the one at which yeast respires fastest.",
+  "mark_scheme": "same mass of yeast and same volume or concentration of glucose each time (1); use water-baths at five or more temperatures, or a stated suitable range (1); leave the mixture to reach the temperature before measuring (1); measure the volume of carbon dioxide in a fixed time (1); repeat at each temperature and calculate a mean (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-12.2.1",
+  "difficulty": "Intro",
+  "prompt": "Which statement describes aerobic respiration?",
+  "options": [
+   "chemical reactions in cells that use oxygen to release energy",
+   "movements of the chest that bring oxygen into the lungs",
+   "chemical reactions in cells that use energy to release oxygen",
+   "chemical reactions in cells that use light to make glucose"
+  ],
+  "answer": "A",
+  "explanation": "Aerobic respiration is a set of chemical reactions in cells that use oxygen to break down nutrient molecules and release energy. Moving air into the lungs is breathing."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-12.2.1",
+  "difficulty": "Standard",
+  "prompt": "Germinating beans in a sealed jar use up the oxygen in the jar and become warmer. Boiled beans in the same type of jar show no change.\n\nWhat does the comparison show?",
+  "options": [
+   "Living cells use oxygen to release energy from nutrients.",
+   "Boiled cells use oxygen more slowly than living cells.",
+   "Boiled cells release energy from nutrients without oxygen.",
+   "Living cells use heat from the air to make oxygen."
+  ],
+  "answer": "A",
+  "explanation": "Only the living beans respire. They use oxygen to break down nutrients, and some of the energy released warms the jar. The boiled beans are dead, so they do not respire at all."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-12.2.1",
+  "difficulty": "Standard",
+  "prompt": "A learner writes: \"Aerobic respiration is breathing in oxygen and breathing out carbon dioxide.\"\n\nExplain what is wrong with this statement and give a correct description of aerobic respiration.",
+  "marks": 4,
+  "model_answer": "The statement describes breathing and gas exchange, not respiration. Aerobic respiration is the chemical reactions that take place in cells. These use oxygen to break down nutrient molecules such as glucose, and they release energy.",
+  "mark_scheme": "the learner has described breathing or gas exchange (1); chemical reactions in cells (1); use oxygen to break down nutrient molecules or glucose (1); energy is released (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-12.2.2",
+  "difficulty": "Standard",
+  "prompt": "Which two substances are used up in aerobic respiration in a salmon's muscle?",
+  "options": [
+   "glucose and carbon dioxide",
+   "oxygen and water",
+   "carbon dioxide and water",
+   "glucose and oxygen"
+  ],
+  "answer": "D",
+  "explanation": "The word equation is glucose + oxygen → carbon dioxide + water. Glucose and oxygen are on the left because they react. Carbon dioxide and water are the products. The reverse is true in photosynthesis."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-12.2.2",
+  "difficulty": "Standard",
+  "prompt": "A desert mouse almost never drinks. It gets much of the water that it needs from a chemical reaction in its cells.\n\nWhich reaction supplies this water?",
+  "options": [
+   "carbon dioxide + water → glucose + oxygen",
+   "glucose + water → carbon dioxide + oxygen",
+   "glucose + oxygen → carbon dioxide + water",
+   "glucose → alcohol + carbon dioxide"
+  ],
+  "answer": "C",
+  "explanation": "Water is a product of aerobic respiration, along with carbon dioxide. The second equation represents photosynthesis, which uses water and does not take place in animals."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-12.2.2",
+  "difficulty": "Intro",
+  "prompt": "Write the word equation for aerobic respiration. Underneath it, state which of the substances in your equation blood carries from the lungs to the muscles.",
+  "marks": 3,
+  "model_answer": "glucose + oxygen → carbon dioxide + water\n\nBlood carries oxygen from the lungs to the muscles.",
+  "mark_scheme": "glucose + oxygen on the left (1); carbon dioxide + water on the right (1); oxygen is carried from the lungs to the muscles (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-12.2.3",
+  "difficulty": "Standard",
+  "prompt": "Which is the balanced chemical equation for aerobic respiration?",
+  "options": [
+   "$\\mathrm{C_6H_{12}O_6} + \\mathrm{O_2} \\rightarrow  \\mathrm{CO_2} + \\mathrm{H_2O}$",
+   "$\\mathrm{C_6H_{12}O_6} + 6\\mathrm{O_2} \\rightarrow  6\\mathrm{CO_2} + 6\\mathrm{H_2O}$",
+   "$\\mathrm{C_6H_{12}O_6} + 6\\mathrm{O_2} \\rightarrow  6\\mathrm{CO_2} + 12\\mathrm{H_2O}$",
+   "$6\\mathrm{CO_2} + 6\\mathrm{H_2O} \\rightarrow  \\mathrm{C_6H_{12}O_6} + 6\\mathrm{O_2}$"
+  ],
+  "answer": "B",
+  "explanation": "One molecule of glucose reacts with six molecules of oxygen to give six molecules of carbon dioxide and six of water. This has 6 carbon, 12 hydrogen and 18 oxygen atoms on each side. The reverse reaction represents photosynthesis."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-12.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A cell uses 30 molecules of oxygen in aerobic respiration.\n\nHow many molecules of glucose are broken down and how many molecules of carbon dioxide are formed?",
+  "options": [
+   "5 of glucose and 5 of carbon dioxide",
+   "5 of glucose and 30 of carbon dioxide",
+   "30 of glucose and 30 of carbon dioxide",
+   "30 of glucose and 180 of carbon dioxide"
+  ],
+  "answer": "B",
+  "explanation": "Each glucose molecule reacts with 6 oxygen molecules and forms 6 carbon dioxide molecules. So 30 oxygen molecules react with 30 ÷ 6 = 5 glucose molecules and form 5 × 6 = 30 carbon dioxide molecules."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-12.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A learner writes this equation for aerobic respiration:\n\n$\\mathrm{C_6H_{12}O_6} + 3\\mathrm{O_2} \\rightarrow  6\\mathrm{CO_2} + 6\\mathrm{H_2O}$\n\nShow, by counting oxygen atoms, that the equation is not balanced. Then write the correct equation.",
+  "marks": 4,
+  "model_answer": "On the left there are 6 oxygen atoms in glucose and 3 × 2 = 6 in the oxygen molecules, which makes 12. On the right there are 6 × 2 = 12 in carbon dioxide and 6 in water, which makes 18. The numbers are different, so the equation is not balanced.\n\n$\\mathrm{C_6H_{12}O_6} + 6\\mathrm{O_2} \\rightarrow  6\\mathrm{CO_2} + 6\\mathrm{H_2O}$",
+  "mark_scheme": "12 oxygen atoms on the left (1); 18 oxygen atoms on the right (1); correct formulae for all four substances in the final equation (1); balanced with 6 in front of oxygen, carbon dioxide and water (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-12.3.1",
+  "difficulty": "Standard",
+  "prompt": "Yeast is mixed with boiled, cooled glucose solution, and a layer of oil is poured on top to keep air out. The yeast still releases energy.\n\nWhat does this show?",
+  "options": [
+   "Yeast can break down glucose without using oxygen.",
+   "Yeast can release energy without using any nutrients.",
+   "Yeast can use the oil instead of oxygen to respire.",
+   "Yeast can make its own oxygen from the glucose."
+  ],
+  "answer": "A",
+  "explanation": "Boiling removes dissolved oxygen, and the oil stops more from entering. Energy must therefore have been released by anaerobic respiration, which breaks down nutrient molecules without oxygen."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-12.3.1",
+  "difficulty": "Intro",
+  "prompt": "Which feature do aerobic and anaerobic respiration share?",
+  "options": [
+   "Lactic acid is formed as the only product.",
+   "Oxygen is used to break down glucose.",
+   "Water is formed as one of the products.",
+   "Energy is released from nutrient molecules."
+  ],
+  "answer": "D",
+  "explanation": "Both are chemical reactions in cells that break down nutrient molecules to release energy. Only aerobic respiration uses oxygen and produces water, and lactic acid is formed only in some anaerobic respiration."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-12.3.1",
+  "difficulty": "Standard",
+  "prompt": "Some bacteria live deep in the mud of a mangrove swamp, where there is no oxygen. They still have energy for movement and growth.\n\nDescribe the process that provides this energy.",
+  "marks": 3,
+  "model_answer": "The bacteria carry out anaerobic respiration. This is the chemical reactions in their cells that break down nutrient molecules, such as glucose, to release energy without using oxygen.",
+  "mark_scheme": "anaerobic respiration (1); chemical reactions in cells that break down nutrient molecules to release energy (1); without using oxygen (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-12.3.2",
+  "difficulty": "Standard",
+  "prompt": "Yeast cells grow and divide much faster when air is bubbled through their glucose solution than when it is not.\n\nWhy?",
+  "options": [
+   "They make alcohol, which gives them energy for growth.",
+   "They release much more energy from each glucose molecule.",
+   "They use much more glucose to release the same energy.",
+   "They no longer need glucose, as air contains energy."
+  ],
+  "answer": "B",
+  "explanation": "With oxygen, yeast respires aerobically, which releases much more energy per glucose molecule than anaerobic respiration. This energy is available for growth and cell division. Oxygen itself is not a source of energy."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-12.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Aerobic respiration releases about 2900 units of energy from a certain mass of glucose. Anaerobic respiration in muscle releases about 150 units from the same mass.\n\nAbout how many times more glucose must a muscle use anaerobically to release as much energy as it does aerobically?",
+  "options": [
+   "5 times",
+   "19 times",
+   "2750 times",
+   "3050 times"
+  ],
+  "answer": "B",
+  "explanation": "2900 ÷ 150 is about 19, so about 19 times as much glucose is needed. Subtracting gives 2750, which is the difference in energy, not the number of times. Dividing 150 by 2900 gives about 5%, which is anaerobic energy as a percentage of aerobic."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-12.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A sprinter's leg muscles use glucose very quickly in a 200 m race, when much of the respiration is anaerobic. They use glucose far more slowly in a gentle jog, when respiration is aerobic.\n\nExplain how the type of respiration contributes to this difference.",
+  "marks": 3,
+  "model_answer": "Anaerobic respiration releases much less energy per glucose molecule than aerobic respiration. During the sprint, the muscles must therefore break down many more glucose molecules to release the energy they need. In the jog, each glucose molecule releases much more energy, so fewer molecules are used. Less energy is needed for jogging as well.",
+  "mark_scheme": "anaerobic respiration releases much less energy per glucose molecule than aerobic (1); more glucose molecules must be broken down to release the energy needed in the sprint (1); in the jog fewer glucose molecules are needed, as each releases more energy (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-12.3.3",
+  "difficulty": "Standard",
+  "prompt": "A sealed bottle of fruit juice contaminated with yeast swells after a few weeks. When it is opened, the juice smells of alcohol.\n\nWhy did the bottle swell?",
+  "options": [
+   "Yeast produced lactic acid from sugar in the juice.",
+   "Yeast produced water vapour from alcohol in the juice.",
+   "Yeast produced carbon dioxide from sugar in the juice.",
+   "Yeast produced oxygen from sugar in the juice."
+  ],
+  "answer": "C",
+  "explanation": "In anaerobic respiration, yeast converts glucose to alcohol and carbon dioxide. The carbon dioxide gas raised the pressure in the sealed bottle. Lactic acid is made by muscles and is not a gas."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-12.3.3",
+  "difficulty": "Intro",
+  "prompt": "What are the products of anaerobic respiration in yeast?",
+  "options": [
+   "lactic acid and carbon dioxide",
+   "carbon dioxide and water",
+   "alcohol and carbon dioxide",
+   "alcohol and water"
+  ],
+  "answer": "C",
+  "explanation": "The word equation is glucose → alcohol + carbon dioxide. Carbon dioxide and water are the products when yeast respires aerobically."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-12.3.3",
+  "difficulty": "Standard",
+  "prompt": "Bread dough containing yeast and sugar is left in a warm place. Little oxygen reaches the middle of the dough, but the dough rises.\n\nWrite the word equation for the respiration in the middle of the dough and use it to explain why the dough rises.",
+  "marks": 3,
+  "model_answer": "glucose → alcohol + carbon dioxide\n\nThe carbon dioxide is a gas. Bubbles of it are trapped in the dough and make it expand, so the dough rises.",
+  "mark_scheme": "glucose on the left only (1); alcohol + carbon dioxide on the right (1); bubbles of carbon dioxide gas are trapped and make the dough expand (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-12.3.5",
+  "difficulty": "Standard",
+  "prompt": "Which is the balanced chemical equation for anaerobic respiration in yeast?",
+  "options": [
+   "$\\mathrm{C_6H_{12}O_6} \\rightarrow  2\\mathrm{C_2H_5OH} + 6\\mathrm{CO_2}$",
+   "$\\mathrm{C_6H_{12}O_6} \\rightarrow  2\\mathrm{C_2H_5OH} + 2\\mathrm{CO_2}$",
+   "$\\mathrm{C_6H_{12}O_6} \\rightarrow  \\mathrm{C_2H_5OH} + \\mathrm{CO_2}$",
+   "$\\mathrm{C_6H_{12}O_6} + 2\\mathrm{O_2} \\rightarrow  2\\mathrm{C_2H_5OH} + 2\\mathrm{CO_2}$"
+  ],
+  "answer": "B",
+  "explanation": "One glucose molecule gives two molecules of alcohol and two of carbon dioxide, with 6 carbon, 12 hydrogen and 6 oxygen atoms on each side. Oxygen is not on the left because the reaction is anaerobic."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-12.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Yeast respires anaerobically in a glucose solution until 12 molecules of glucose have been broken down.\n\nHow many molecules of carbon dioxide are formed?",
+  "options": [
+   "6",
+   "12",
+   "24",
+   "72"
+  ],
+  "answer": "C",
+  "explanation": "Each glucose molecule gives 2 molecules of carbon dioxide, so 12 × 2 = 24. The value 72 would be correct for aerobic respiration, in which each glucose molecule gives 6."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-12.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Yeast can respire aerobically or anaerobically. A scientist finds that a yeast culture is producing carbon dioxide but not using any oxygen.\n\nWrite the balanced chemical equation for the respiration taking place. State how many carbon atoms from each glucose molecule end up in alcohol.",
+  "marks": 3,
+  "model_answer": "$\\mathrm{C_6H_{12}O_6} \\rightarrow  2\\mathrm{C_2H_5OH} + 2\\mathrm{CO_2}$\n\nFour of the six carbon atoms end up in alcohol, because each of the two alcohol molecules contains two carbon atoms.",
+  "mark_scheme": "correct formulae for glucose, alcohol and carbon dioxide, with no oxygen on the left (1); balanced with 2 in front of alcohol and carbon dioxide (1); 4 carbon atoms (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-12.3.4",
+  "difficulty": "Intro",
+  "prompt": "What is the word equation for anaerobic respiration in human muscles?",
+  "options": [
+   "glucose → alcohol + carbon dioxide",
+   "glucose + oxygen → lactic acid",
+   "glucose → lactic acid",
+   "glucose → lactic acid + carbon dioxide"
+  ],
+  "answer": "C",
+  "explanation": "In muscles during vigorous exercise, glucose is converted to lactic acid only. No carbon dioxide is made in this reaction, unlike in yeast, and no oxygen is used."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-12.3.4",
+  "difficulty": "Standard",
+  "prompt": "During a hard climb, a mountain biker's leg muscles take in more glucose than usual, and lactic acid leaves them in the blood.\n\nWhat explains the lactic acid?",
+  "options": [
+   "Some carbon dioxide is turned into lactic acid in the lungs.",
+   "Some glucose is turned into alcohol, then lactic acid.",
+   "Some oxygen reacts with lactic acid to make glucose.",
+   "Some respiration takes place without enough oxygen."
+  ],
+  "answer": "D",
+  "explanation": "In vigorous exercise, oxygen cannot reach the muscles fast enough for all the energy needed, so some glucose is broken down anaerobically to lactic acid. Human muscles do not produce alcohol."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-12.3.4",
+  "difficulty": "Standard",
+  "prompt": "A learner compares anaerobic respiration in yeast with anaerobic respiration in the muscles of a galloping horse.\n\nWrite the word equation for the reaction in the horse's muscles, and state one similarity and one difference between the two processes.",
+  "marks": 3,
+  "model_answer": "glucose → lactic acid\n\nIn both processes, glucose is broken down without oxygen. The products differ, because yeast makes alcohol and carbon dioxide, but muscle makes lactic acid.",
+  "mark_scheme": "glucose → lactic acid (1); similarity: both break down glucose or release energy without oxygen (1); difference: yeast produces alcohol and carbon dioxide, but muscle produces lactic acid (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-12.3.6",
+  "difficulty": "Standard",
+  "prompt": "What causes an oxygen debt after a person has sprinted for a bus?",
+  "options": [
+   "Oxygen has built up in the muscles and blood.",
+   "Lactic acid has been used up in the muscles.",
+   "Carbon dioxide has been used up in the muscles.",
+   "Lactic acid has built up in the muscles and blood."
+  ],
+  "answer": "D",
+  "explanation": "Vigorous exercise makes muscles respire anaerobically, so lactic acid builds up in muscles and blood. The oxygen needed afterwards to deal with it is the oxygen debt."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-12.3.6",
+  "difficulty": "ExamLevel",
+  "prompt": "The lactic acid concentration in a runner's blood was 1 unit at rest, 2 units after a slow 3 km run and 14 units after a fast 800 m run.\n\nWhich conclusion is best supported?",
+  "options": [
+   "The fast run used no oxygen, as much lactic acid was made.",
+   "The fast run caused a larger oxygen debt than the slow run.",
+   "The slow run caused a larger oxygen debt than the fast run.",
+   "The slow run used no oxygen, as little lactic acid was made."
+  ],
+  "answer": "B",
+  "explanation": "More lactic acid means that more anaerobic respiration took place and more oxygen is needed afterwards. Aerobic respiration also continues during a fast run, so it is wrong to say that no oxygen was used."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-12.3.6",
+  "difficulty": "Standard",
+  "prompt": "A swimmer finishes a 100 m race and hangs on to the side of the pool, still breathing hard although the exercise has stopped.\n\nExplain how the race led to an oxygen debt.",
+  "marks": 3,
+  "model_answer": "During the race the muscles needed energy faster than oxygen could be supplied for aerobic respiration alone. They also respired anaerobically, which produced lactic acid. Lactic acid built up in the muscles and blood. Extra oxygen is needed after the race to remove it, and this is the oxygen debt.",
+  "mark_scheme": "not enough oxygen reached the muscles, so they respired anaerobically (1); lactic acid was produced (1); lactic acid built up in the muscles and blood, so extra oxygen is needed after exercise (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-12.3.7",
+  "difficulty": "Standard",
+  "prompt": "Why does the heart continue to beat fast for several minutes after vigorous exercise?",
+  "options": [
+   "to transport lactic acid from the muscles to the liver",
+   "to transport lactic acid from the liver to the muscles",
+   "to transport lactic acid from the muscles to the kidneys",
+   "to transport lactic acid from the lungs to the liver"
+  ],
+  "answer": "A",
+  "explanation": "Lactic acid made in the muscles is carried in the blood to the liver, where it is broken down by aerobic respiration. A fast heart rate speeds up this transport."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-12.3.7",
+  "difficulty": "Standard",
+  "prompt": "What happens to lactic acid in the liver while an oxygen debt is being removed?",
+  "options": [
+   "It is changed into urea and then excreted.",
+   "It is changed into alcohol and then excreted.",
+   "It is broken down by anaerobic respiration.",
+   "It is broken down by aerobic respiration."
+  ],
+  "answer": "D",
+  "explanation": "The liver uses oxygen to respire the lactic acid aerobically. This is why breathing stays fast and deep after exercise. Urea is formed from amino acids, not from lactic acid."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-12.3.7",
+  "difficulty": "ExamLevel",
+  "prompt": "A footballer ran a series of sprints and then stopped. The lactic acid concentration in the blood was measured afterwards, in arbitrary units.\n\n0 minutes after stopping: 12\n10 minutes: 7\n20 minutes: 4\n40 minutes: 1",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the mean rate at which the lactic acid concentration fell between 0 and 20 minutes.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain how the footballer's body removes the lactic acid during this time. Refer to the heart, breathing and the liver.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) (12 − 4) ÷ 20 = 0.4 units per minute\n(b) The heart rate stays high, so blood carries lactic acid quickly from the muscles to the liver. Breathing stays faster and deeper than at rest, which supplies extra oxygen. In the liver, the lactic acid is broken down by aerobic respiration using this oxygen.",
+  "mark_scheme": "(a) 12 − 4 = 8, divided by 20 (1); 0.4 units per minute (1). (b) heart rate remains fast to transport lactic acid in the blood (1); from the muscles to the liver (1); breathing remains fast and deep to supply oxygen (1); lactic acid is respired aerobically in the liver (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-13.1.1",
+  "difficulty": "Intro",
+  "prompt": "Which waste product of respiration is excreted through the lungs?",
+  "options": [
+   "carbon dioxide",
+   "oxygen",
+   "lactic acid",
+   "urea"
+  ],
+  "answer": "A",
+  "explanation": "Carbon dioxide made in respiration diffuses from the blood into the alveoli and is breathed out. Urea is excreted by the kidneys, and oxygen is not a waste product of respiration."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-13.1.1",
+  "difficulty": "Standard",
+  "prompt": "Breathing out removes carbon dioxide, and passing faeces removes undigested food.\n\nWhy is only the first of these called excretion?",
+  "options": [
+   "Carbon dioxide is a waste product of reactions in cells.",
+   "Carbon dioxide leaves the body more often than faeces do.",
+   "Carbon dioxide leaves the body as a gas, not as a solid.",
+   "Carbon dioxide is present in the air that is breathed in."
+  ],
+  "answer": "A",
+  "explanation": "Excretion is the removal of waste products of metabolism and substances in excess. Carbon dioxide comes from respiration in cells. Undigested food was never part of the reactions in cells, so removing it is egestion."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-13.1.1",
+  "difficulty": "Standard",
+  "prompt": "Describe how carbon dioxide made in the leg muscles of a hiker is excreted from the body.",
+  "marks": 3,
+  "model_answer": "The carbon dioxide is produced by respiration in the muscle cells and diffuses into the blood. The blood carries it to the lungs. There it diffuses into the alveoli and is breathed out.",
+  "mark_scheme": "passes into the blood and is carried to the lungs (1); diffuses from the blood into the alveoli (1); is breathed out in expired air (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-13.1.2",
+  "difficulty": "Standard",
+  "prompt": "A person's kidneys stop working. Which substances build up in the blood over the next two days?",
+  "options": [
+   "oxygen, water and urea",
+   "glucose, starch and urea",
+   "urea, faeces and ions",
+   "urea, water and ions"
+  ],
+  "answer": "D",
+  "explanation": "The kidneys excrete urea and excess water and ions, so these remain in the blood when the kidneys fail. Faeces are never in the blood, and starch is not absorbed into it."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-13.1.2",
+  "difficulty": "Standard",
+  "prompt": "On a cool day a person drinks 2 dm³ of water in an hour. Soon afterwards, a large volume of pale urine is produced.\n\nWhy?",
+  "options": [
+   "The bladder absorbs the excess water.",
+   "The kidneys excrete the excess glucose.",
+   "The kidneys excrete the excess water.",
+   "The liver turns the excess water into urea."
+  ],
+  "answer": "C",
+  "explanation": "The kidneys remove water that the body does not need, along with urea and excess ions. The urine is pale because the urea is dissolved in a large volume of water."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-13.1.2",
+  "difficulty": "Intro",
+  "prompt": "A person eats a salty meal that is also high in protein and then drinks several glasses of water.\n\nState three substances that the kidneys will excrete in larger amounts than usual.",
+  "marks": 3,
+  "model_answer": "The kidneys will excrete more urea, more ions such as sodium ions, and more water.",
+  "mark_scheme": "urea (1); ions, or salt (1); water (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-13.1.3",
+  "difficulty": "Standard",
+  "prompt": "A stone made in the kidney becomes stuck in the narrow tube that leads from that kidney to the bladder.\n\nWhere is the stone?",
+  "options": [
+   "in the renal artery",
+   "in a ureter",
+   "in the urethra",
+   "in the renal vein"
+  ],
+  "answer": "B",
+  "explanation": "Each kidney is joined to the bladder by a ureter. The urethra has a similar name, but it leads from the bladder to the outside of the body."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-13.1.3",
+  "difficulty": "Standard",
+  "prompt": "A drawing of the urinary system has four labels. P points to two bean-shaped organs, Q to two long tubes leading down from them, R to a muscular bag and S to a single tube leading out of the body.\n\nWhat are Q and S?",
+  "options": [
+   "Q is the urethra and S is a ureter",
+   "Q is a renal vein and S is the urethra",
+   "Q is a ureter and S is the bladder",
+   "Q is a ureter and S is the urethra"
+  ],
+  "answer": "D",
+  "explanation": "The two ureters carry urine from the kidneys, P, to the bladder, R. The single urethra carries urine out of the body."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-13.1.3",
+  "difficulty": "Intro",
+  "prompt": "Name the four organs or tubes through which urine passes, in order, from where it is made to where it leaves the body.",
+  "marks": 4,
+  "model_answer": "Urine is made in the kidney. It passes down the ureter to the bladder, and leaves the body through the urethra.",
+  "mark_scheme": "kidney (1); ureter (1); bladder (1); urethra (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-13.1.4",
+  "difficulty": "Standard",
+  "prompt": "A lamb's kidney is cut in half lengthways. There is a brown outer layer and, inside it, a darker region made of several cone-shaped parts.\n\nWhat are the two regions?",
+  "options": [
+   "cortex outside, medulla inside",
+   "glomerulus outside, medulla inside",
+   "cortex outside, ureter inside",
+   "medulla outside, cortex inside"
+  ],
+  "answer": "A",
+  "explanation": "The outer layer of the kidney is the cortex and the inner region is the medulla. The ureter is the tube that leaves the kidney, and a glomerulus is far too small to form a whole layer."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-13.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A thin sample is taken from a kidney with a needle and viewed under a microscope. Many tiny round knots of capillaries are visible in it.\n\nWhich region of the kidney did the sample come from?",
+  "options": [
+   "the renal vein",
+   "the ureter",
+   "the cortex",
+   "the medulla"
+  ],
+  "answer": "C",
+  "explanation": "The knots of capillaries are glomeruli, and these are found in the cortex, the outer region of the kidney. The medulla contains parts of the tubules and collecting ducts but no glomeruli."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-13.1.4",
+  "difficulty": "Standard",
+  "prompt": "Describe how you would identify the cortex, the medulla and the ureter in a kidney that has been cut in half lengthways.",
+  "marks": 3,
+  "model_answer": "The cortex is the outer layer, just beneath the surface of the kidney. The medulla is the region inside the cortex and is made of several cone-shaped parts. The ureter is the tube that leaves the middle of the inner, curved side of the kidney.",
+  "mark_scheme": "cortex is the outer region (1); medulla is the inner region, or is made of cone-shaped parts (1); ureter is the tube leaving the kidney (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-13.1.5",
+  "difficulty": "Standard",
+  "prompt": "The liquid filtered from the blood at a glomerulus contains glucose, but the urine of a healthy person contains none.\n\nWhat happens to the glucose?",
+  "options": [
+   "Some of it is reabsorbed and the rest is stored in the bladder.",
+   "All of it is broken down to urea inside the nephron.",
+   "All of it is reabsorbed from the nephron into the blood.",
+   "Some of it is reabsorbed and the rest is turned into water."
+  ],
+  "answer": "C",
+  "explanation": "Glucose is useful, and the nephron returns all of it to the blood. Only some of the ions and most of the water are reabsorbed, and the urea that remains passes out in the urine."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-13.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A person's glomeruli filter 180 dm³ of water from the blood in a day. The person produces 1.8 dm³ of urine in the same day.\n\nWhat percentage of the filtered water is reabsorbed? Assume that the urine is all water.",
+  "options": [
+   "1%",
+   "10%",
+   "90%",
+   "99%"
+  ],
+  "answer": "D",
+  "explanation": "The water reabsorbed is 180 − 1.8 = 178.2 dm³, and 178.2 ÷ 180 × 100 = 99%. The value 1% is the percentage that is lost in the urine."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-13.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "The concentrations of three substances were measured in samples from a healthy person, in g per dm³.\n\nGlucose: blood plasma 1.0, liquid filtered into the nephron 1.0, urine 0.\nUrea: blood plasma 0.3, liquid filtered into the nephron 0.3, urine 20.\nProtein: blood plasma 75, liquid filtered into the nephron 0, urine 0.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Name the structure where the blood is filtered.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Explain the results for protein.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why the concentration of urea is so much higher in urine than in the filtered liquid, although no urea is added.",
+    "marks": 2
+   },
+   {
+    "label": "d",
+    "prompt": "Explain the result for glucose in urine.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The glomerulus.\n(b) Protein is in the plasma but not in the filtered liquid, because protein molecules are too large to pass out of the blood at the glomerulus. None enters the nephron, so none is in the urine.\n(c) Most of the water in the filtered liquid is reabsorbed from the nephron into the blood. Much of the urea stays in the nephron, so it is dissolved in a much smaller volume of water and its concentration rises.\n(d) All of the glucose is reabsorbed from the nephron back into the blood.",
+  "mark_scheme": "(a) glomerulus (1). (b) protein molecules are too large to be filtered (1); so none enters the nephron or the urine (1). (c) most of the water is reabsorbed into the blood (1); urea is left in a smaller volume of water (1). (d) all glucose is reabsorbed into the blood (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-13.1.6",
+  "difficulty": "Standard",
+  "prompt": "Amino acids from a lentil curry reach the liver in the blood. Some of them are assimilated there.\n\nWhat does this mean?",
+  "options": [
+   "They are released into the small intestine.",
+   "They are broken down to form urea.",
+   "They are used to build proteins.",
+   "They are stored as glycogen granules."
+  ],
+  "answer": "C",
+  "explanation": "Assimilation is the use of absorbed nutrients to become part of the body. The liver converts amino acids into proteins, such as those found in the plasma. Making urea is a way of removing excess amino acids."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-13.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A person with severe liver disease eats enough protein, but the concentration of the protein fibrinogen in the blood is very low.\n\nWhy is it low?",
+  "options": [
+   "The kidneys change amino acids into other proteins.",
+   "The liver converts fewer proteins to amino acids.",
+   "The small intestine absorbs no amino acids at all.",
+   "The liver converts fewer amino acids to proteins."
+  ],
+  "answer": "D",
+  "explanation": "The liver uses amino acids to make proteins, including fibrinogen for the plasma. A damaged liver makes less. Breaking down protein to amino acids is digestion, which takes place in the stomach and small intestine."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-13.1.6",
+  "difficulty": "Standard",
+  "prompt": "A footballer eats a portion of tofu, which is rich in protein. After digestion, the amino acids travel to the liver.\n\nDescribe the role of the liver in the assimilation of these amino acids, and give one example of the type of substance made.",
+  "marks": 3,
+  "model_answer": "The liver takes in amino acids from the blood and joins them together to make proteins that the body needs. An example is fibrinogen, a protein found in blood plasma.",
+  "mark_scheme": "liver takes in amino acids or receives them in the blood (1); converts them to proteins (1); named example, such as fibrinogen or another plasma protein (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-13.1.7",
+  "difficulty": "Intro",
+  "prompt": "Where in the body is urea formed, and from what?",
+  "options": [
+   "in the kidneys, from excess glucose",
+   "in the liver, from excess glucose",
+   "in the kidneys, from excess amino acids",
+   "in the liver, from excess amino acids"
+  ],
+  "answer": "D",
+  "explanation": "Urea is made in the liver from amino acids that the body does not need. The kidneys remove urea from the blood, but they do not make it."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-13.1.7",
+  "difficulty": "Standard",
+  "prompt": "The mass of urea excreted per day was measured in one person who ate four different diets with the same energy content.\n\nOn which diet was most urea excreted?",
+  "options": [
+   "one high in fruit and sugar",
+   "one high in rice and pasta",
+   "one high in fish and eggs",
+   "one high in butter and oil"
+  ],
+  "answer": "C",
+  "explanation": "Fish and eggs are rich in protein, which is digested to amino acids. The body cannot store excess amino acids, so the liver forms urea from them. Carbohydrates and fats do not contain nitrogen and do not give urea."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-13.1.7",
+  "difficulty": "Standard",
+  "prompt": "Blood entering a healthy liver contains less urea than blood leaving it. The opposite is true for a kidney.\n\nExplain these two observations.",
+  "marks": 3,
+  "model_answer": "The liver forms urea from excess amino acids and releases it into the blood, so the blood leaving the liver contains more urea. The kidneys remove urea from the blood and excrete it in urine, so the blood leaving a kidney contains less.",
+  "mark_scheme": "urea is formed in the liver (1); from excess amino acids (1); kidneys remove urea from the blood or excrete it in urine (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-13.1.8",
+  "difficulty": "Standard",
+  "prompt": "Which part of an amino acid is removed in deamination?",
+  "options": [
+   "the part that contains glucose",
+   "the part that contains only carbon",
+   "the part that contains nitrogen",
+   "the part that contains glycerol"
+  ],
+  "answer": "C",
+  "explanation": "Deamination removes the nitrogen-containing part, which is then used to form urea. Amino acids do not contain glucose or glycerol."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-13.1.8",
+  "difficulty": "ExamLevel",
+  "prompt": "A scientist feeds a rat extra amino acids in which the nitrogen atoms are labelled so that they can be traced.\n\nIn which substance in the urine will most of the labelled nitrogen be found?",
+  "options": [
+   "urea",
+   "carbon dioxide",
+   "fatty acids",
+   "glucose"
+  ],
+  "answer": "A",
+  "explanation": "The body cannot store excess amino acids. In deamination, their nitrogen-containing part is removed to form urea, which is excreted in urine. The other three substances contain no nitrogen."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-13.1.8",
+  "difficulty": "ExamLevel",
+  "prompt": "A bodybuilder eats much more protein than the body can use for growth and repair. The bodybuilder believes that all of the extra protein is stored as muscle.\n\nExplain what really happens to the excess amino acids. Use the term deamination.",
+  "marks": 4,
+  "model_answer": "The body cannot store excess amino acids. They are taken to the liver, where they are deaminated. This means that the nitrogen-containing part of each amino acid is removed, and it is used to form urea. The urea travels in the blood to the kidneys and is excreted. The rest of the molecule can be respired to release energy or converted to other substances such as fat.",
+  "mark_scheme": "excess amino acids cannot be stored (1); deamination takes place in the liver (1); nitrogen-containing part of the amino acid is removed (1); urea is formed (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-13.1.9",
+  "difficulty": "Standard",
+  "prompt": "Why must urea be removed from the body all the time?",
+  "options": [
+   "It is toxic if its concentration becomes high.",
+   "It is an enzyme that digests body proteins.",
+   "It is needed by plants more than by animals.",
+   "It is too large to be carried in blood plasma."
+  ],
+  "answer": "A",
+  "explanation": "Urea is toxic, so it damages cells if it builds up. It is a small, soluble molecule that is easily carried in plasma, and it is not an enzyme."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-13.1.9",
+  "difficulty": "ExamLevel",
+  "prompt": "A patient whose kidneys have failed is told to eat less protein between treatments that clean the blood.\n\nHow does this advice help?",
+  "options": [
+   "Less urea forms, so it takes longer to reach a toxic level.",
+   "Less glucose forms, so the blood does not become toxic.",
+   "Less urea forms, so the kidneys begin to repair themselves.",
+   "More urea forms, so it is broken down before it is toxic."
+  ],
+  "answer": "A",
+  "explanation": "Urea is made from excess amino acids, which come from protein. With less protein in the diet, urea builds up more slowly in the blood, so harmful concentrations are avoided for longer."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-13.1.9",
+  "difficulty": "Standard",
+  "prompt": "A cat has a blocked urethra and cannot pass urine. If it is not treated within a few days, it may die.\n\nExplain how the lack of excretion of urea contributes to this danger.",
+  "marks": 3,
+  "model_answer": "The cat's liver continues to make urea from excess amino acids. Because the cat cannot pass urine, the urea is not removed and its concentration in the blood rises. Urea is toxic at high concentrations, so it harms cells and organs and can cause death.",
+  "mark_scheme": "urea continues to be made (1); concentration of urea in the blood or body increases because it is not removed (1); urea is toxic, so cells or organs are damaged (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.1.1",
+  "difficulty": "Intro",
+  "prompt": "What travels along a neurone when a person feels a cold window?",
+  "options": [
+   "an electrical impulse",
+   "a hormone in solution",
+   "a wave of heat energy",
+   "a flow of blood cells"
+  ],
+  "answer": "A",
+  "explanation": "Information passes along neurones as electrical impulses. Hormones are chemicals that are carried by the blood, and cold is not carried along the neurone as heat."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "An impulse travels 0.9 m from a finger to the spinal cord along a neurone. It moves at 60 m/s.\n\nHow long does this take?",
+  "options": [
+   "0.015 s",
+   "0.067 s",
+   "0.54 s",
+   "54 s"
+  ],
+  "answer": "A",
+  "explanation": "Time is distance divided by speed: 0.9 ÷ 60 = 0.015 s. Electrical impulses are very fast. Multiplying 0.9 by 60 gives 54, which cannot be right for a signal that is felt almost at once."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-14.1.1",
+  "difficulty": "Standard",
+  "prompt": "A dentist injects a substance that stops electrical impulses in the neurones from one tooth. The patient is awake but feels no pain from the tooth.\n\nExplain why.",
+  "marks": 2,
+  "model_answer": "Information from the tooth normally travels along neurones as electrical impulses. The substance stops the impulses, so they do not reach the brain. The patient is therefore not aware of any pain from the tooth.",
+  "mark_scheme": "information travels along neurones as electrical impulses (1); impulses do not reach the brain, so no pain is felt (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.1.2",
+  "difficulty": "Standard",
+  "prompt": "A person falls from a ladder and damages a nerve in the forearm. The brain and spinal cord are not harmed.\n\nWhich part of the nervous system is damaged?",
+  "options": [
+   "the peripheral and central nervous systems",
+   "the peripheral nervous system only",
+   "the spinal part of the central nervous system",
+   "the central nervous system only"
+  ],
+  "answer": "B",
+  "explanation": "The peripheral nervous system consists of the nerves outside the brain and spinal cord, including those in the arm. The central nervous system is made up of the brain and the spinal cord."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.1.2",
+  "difficulty": "Intro",
+  "prompt": "Which structures make up the central nervous system of a mammal?",
+  "options": [
+   "the brain and the spinal cord",
+   "the spinal cord and the nerves of the limbs",
+   "the brain and the backbone",
+   "the brain and the nerves of the head"
+  ],
+  "answer": "A",
+  "explanation": "The central nervous system is the brain and the spinal cord. All the nerves outside these belong to the peripheral nervous system. The backbone protects the spinal cord, but it is bone and not nervous tissue."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-14.1.2",
+  "difficulty": "Standard",
+  "prompt": "A road network has one main control centre, with roads leading out from it to every district. A learner uses this as a model of the mammalian nervous system.\n\nDescribe the two parts of the mammalian nervous system and state which part of the model stands for each.",
+  "marks": 4,
+  "model_answer": "The central nervous system consists of the brain and the spinal cord, and it is represented by the control centre. The peripheral nervous system consists of the nerves outside the brain and spinal cord, and it is represented by the roads leading to the districts.",
+  "mark_scheme": "central nervous system is the brain and spinal cord (1); peripheral nervous system is the nerves outside the brain and spinal cord (1); control centre stands for the CNS (1); roads stand for the PNS (1)"
+ }
+]

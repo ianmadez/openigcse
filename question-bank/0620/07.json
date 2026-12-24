@@ -1,0 +1,1007 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.8.8",
+  "difficulty": "Standard",
+  "prompt": "A polyester has the repeat unit –CO–(CH₂)₂–CO–O–(CH₂)₄–O–. Which two monomers form it?",
+  "options": [
+   "HOOC(CH₂)₂COOH and H₂N(CH₂)₄NH₂",
+   "HO(CH₂)₂OH and H₂N(CH₂)₄NH₂",
+   "HOOC(CH₂)₄COOH and HO(CH₂)₂OH",
+   "HOOC(CH₂)₂COOH and HO(CH₂)₄OH"
+  ],
+  "answer": "D",
+  "explanation": "Splitting the chain at the ester linkage gives a dicarboxylic acid with (CH₂)₂ between its –COOH groups and a diol with (CH₂)₄ between its –OH groups. A diamine would give a polyamide."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.8.8",
+  "difficulty": "ExamLevel",
+  "prompt": "The monomers HOOC–X–COOH and H₂N–Y–NH₂ form a polyamide, where X and Y are hydrocarbon groups. What is the repeat unit?",
+  "options": [
+   "–CO–X–CO–NH–Y–NH–",
+   "–CO–X–CO–O–Y–O–",
+   "–O–X–O–CO–Y–CO–",
+   "–CO–X–NH–CO–Y–NH–"
+  ],
+  "answer": "A",
+  "explanation": "The acid loses –OH from each end and the diamine loses H from each end, so the two CO groups stay on either side of X and the two NH groups on either side of Y. An –O– in the linkage would make it a polyester."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-11.8.8",
+  "difficulty": "ExamLevel",
+  "prompt": "A company makes a new fibre from these two monomers:\nHOOC–C₆H₄–COOH and H₂N–C₆H₄–NH₂",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Name the type of condensation polymer that forms and the linkage it contains.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Write the repeat unit of the polymer.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "The company wants a polyester with the same dicarboxylic acid. Give the formula of a suitable second monomer that contains two carbon atoms.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The polymer is a polyamide, and it contains amide linkages.\n(b) –CO–C₆H₄–CO–NH–C₆H₄–NH–\n(c) HOCH₂CH₂OH",
+  "mark_scheme": "(a) polyamide (1); amide linkage (1)\n(b) –CO–C₆H₄–CO– unit (1); joined to –NH–C₆H₄–NH– by an amide linkage, with bonds at both ends (1)\n(c) HOCH₂CH₂OH, or any correct diol with two carbon atoms (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.8.9",
+  "difficulty": "Standard",
+  "prompt": "Which statement is correct for condensation polymerisation but not for addition polymerisation?",
+  "options": [
+   "It joins many small molecules together.",
+   "It forms a small molecule such as water.",
+   "It makes molecules with long chains.",
+   "It uses monomers that contain C=C bonds."
+  ],
+  "answer": "B",
+  "explanation": "In condensation polymerisation a small molecule is released each time a linkage forms. Addition polymerisation gives the polymer as the only product and uses monomers with C=C bonds."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.8.9",
+  "difficulty": "ExamLevel",
+  "prompt": "In a laboratory 100 g of monomer P is completely changed into 100 g of polymer. In another experiment 100 g of a mixture of monomers Q and R is completely changed into 87 g of polymer. Which conclusion is correct?",
+  "options": [
+   "All three monomers undergo condensation.",
+   "All three monomers undergo addition.",
+   "P undergoes addition; Q and R undergo condensation.",
+   "P undergoes condensation; Q and R undergo addition."
+  ],
+  "answer": "C",
+  "explanation": "The mass of the polymer from P equals the mass of the monomer, so nothing else was formed. The other 13 g from Q and R was lost as small molecules, which happens in condensation polymerisation."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.8.9",
+  "difficulty": "Standard",
+  "prompt": "Poly(propene) is made from one monomer and nylon is made from two. Describe three differences between addition polymerisation and condensation polymerisation, using these polymers as examples where they help.",
+  "marks": 3,
+  "model_answer": "Addition polymerisation forms the polymer only, but condensation polymerisation also forms small molecules such as water. In addition the monomers contain a C=C bond, as propene does. In condensation the monomers have functional groups at both ends, such as –COOH and –NH₂ in the monomers of nylon. Addition usually uses one type of monomer, but condensation often uses two.",
+  "mark_scheme": "any three from: addition forms only the polymer but condensation also forms a small molecule such as water; addition monomers have C=C but condensation monomers have a reactive group at each end; addition usually uses one monomer but condensation often uses two; addition gives a chain of carbon atoms but condensation gives amide or ester linkages (1) each"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.8.10",
+  "difficulty": "Standard",
+  "prompt": "Which linkage joins the units in a PET drinks bottle?",
+  "options": [
+   "–NH–NH–",
+   "–CO–O–",
+   "–CO–NH–",
+   "–CH₂–CH₂–"
+  ],
+  "answer": "B",
+  "explanation": "PET is a polyester, so its units are joined by ester linkages. The –CO–NH– linkage is the amide linkage found in nylon."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.8.10",
+  "difficulty": "Standard",
+  "prompt": "The structure of nylon is drawn with boxes for the hydrocarbon parts. Which sequence shows part of a nylon chain correctly?",
+  "options": [
+   "box–CO–NH–box–NH–CO–box",
+   "box–CO–CO–box–NH–NH–box",
+   "box–CH₂–CH₂–box–CH₂–CH₂–box",
+   "box–CO–O–box–O–CO–box"
+  ],
+  "answer": "A",
+  "explanation": "Each linkage in nylon is an amide linkage, –CO–NH–. The sequence with –CO–O– is the polyester PET."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.8.10",
+  "difficulty": "ExamLevel",
+  "prompt": "A learner draws one linkage of nylon and one linkage of PET, using boxes for the carbon chains. Describe what must be drawn between the boxes for each polymer. Include every atom and every bond. State the type of condensation polymer in each case.",
+  "marks": 6,
+  "model_answer": "For nylon, a carbon atom has a double bond to an oxygen atom and a single bond to a nitrogen atom, and the nitrogen has a single bond to a hydrogen atom. Nylon is a polyamide. For PET, a carbon atom has a double bond to one oxygen atom and a single bond to a second oxygen atom, which is joined to the next box. PET is a polyester.",
+  "mark_scheme": "nylon: C=O (1); nylon: C–N single bond with H on the nitrogen (1); polyamide (1); PET: C=O (1); PET: C–O single bond with the oxygen joined to the next box (1); polyester (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.8.3",
+  "difficulty": "Intro",
+  "prompt": "What are plastics made from?",
+  "options": [
+   "Salts",
+   "Alloys",
+   "Ionic lattices",
+   "Polymers"
+  ],
+  "answer": "D",
+  "explanation": "Plastics are made from polymers, which are large molecules built up from many monomers."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.8.3",
+  "difficulty": "Standard",
+  "prompt": "A recycling firm identifies four waste materials. Which one is a plastic?",
+  "options": [
+   "Glass jars",
+   "Aluminium drink cans",
+   "Poly(propene) food tubs",
+   "Steel paint tins"
+  ],
+  "answer": "C",
+  "explanation": "Poly(propene) is a polymer, and plastics are made from polymers. Aluminium and steel are metallic materials and glass is not made from a polymer."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.8.3",
+  "difficulty": "Standard",
+  "prompt": "A toy maker says, 'Our bricks are plastic, so they contain no large molecules.' Explain why this statement is wrong.",
+  "marks": 2,
+  "model_answer": "Plastics are made from polymers. Polymers are large molecules built up from many monomers, so the bricks do contain large molecules.",
+  "mark_scheme": "plastics are made from polymers (1); polymers are large molecules made from many monomers (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.8.11",
+  "difficulty": "Standard",
+  "prompt": "What happens when PET is chemically recycled?",
+  "options": [
+   "It is melted and moulded without any chemical change.",
+   "It is converted into monomers that are polymerised again.",
+   "It is burned to release energy and carbon dioxide.",
+   "It is cracked to make short alkanes for petrol."
+  ],
+  "answer": "B",
+  "explanation": "PET can be converted back into its monomers, and these can be re-polymerised to make new PET. Melting and moulding does not change the polymer molecules."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.8.11",
+  "difficulty": "ExamLevel",
+  "prompt": "PET is made from a dicarboxylic acid and a diol, with water as the other product. Which substance must react with PET to turn it back into these two monomers?",
+  "options": [
+   "Oxygen",
+   "Bromine",
+   "Hydrogen",
+   "Water"
+  ],
+  "answer": "D",
+  "explanation": "Making PET releases water, so breaking the ester linkages back into the acid and the diol needs water. Oxygen would burn the polymer to other compounds."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.8.11",
+  "difficulty": "Standard",
+  "prompt": "A drinks company collects used PET bottles, some dyed green and some clear. It wants to make new clear bottles that are as good as those made from fresh raw materials. Describe how this can be done chemically, and state one benefit.",
+  "marks": 3,
+  "model_answer": "The PET is converted back into its monomers. The monomers can be purified, which removes the dye, and then re-polymerised to form new PET. This reduces the amount of plastic waste and saves raw materials from petroleum.",
+  "mark_scheme": "PET converted back into its monomers (1); monomers re-polymerised to make new PET (1); less plastic waste or less petroleum used (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.8.4",
+  "difficulty": "Standard",
+  "prompt": "Poly(ethene) is chemically unreactive and is not broken down by microbes. What problem does this cause when bags made from it are thrown away?",
+  "options": [
+   "They remain in the ground for many years.",
+   "They dissolve in rain and pollute rivers.",
+   "They melt in sunlight and stick to soil.",
+   "They react with metals in the soil."
+  ],
+  "answer": "A",
+  "explanation": "Because poly(ethene) is unreactive and non-biodegradable, it stays unchanged in landfill for a very long time. The same property makes it useful as packaging."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.8.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A plastic is tested. It does not decay after ten years in soil, it does not react with acids, and it gives off a toxic gas when burned. Which method of disposal would avoid all the problems linked to these results?",
+  "options": [
+   "Burning it to generate electricity",
+   "Burying it in a landfill site",
+   "Recycling it into new products",
+   "Soaking it in an acidic solution"
+  ],
+  "answer": "C",
+  "explanation": "Recycling avoids both burning and burying. Burning forms a toxic gas, buried plastic takes up space because it does not decay, and acids have no effect on it."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.8.4",
+  "difficulty": "Standard",
+  "prompt": "A fruit farm needs to get rid of thousands of old plastic crates. Describe how two properties of plastics are linked to problems with their disposal.",
+  "marks": 4,
+  "model_answer": "Plastics are not broken down by microbes, so crates buried in a landfill site stay there for many years and take up space. Plastics can burn, but some give off toxic gases when they do, so burning them pollutes the air.",
+  "mark_scheme": "any two properties (1) each, with a linked problem (1) each: non-biodegradable or unreactive, so they remain in landfill or the environment for many years; burn to form toxic gases, so burning them pollutes the air or harms people; low density, so they float or blow away and collect in rivers and oceans, where they harm wildlife"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.8.5",
+  "difficulty": "Standard",
+  "prompt": "Which problem is most directly caused by burning plastics such as poly(chloroethene), PVC?",
+  "options": [
+   "Fish and turtles swallow the pieces.",
+   "Toxic gases enter the air.",
+   "More microbes grow in the soil.",
+   "Landfill sites fill up more quickly."
+  ],
+  "answer": "B",
+  "explanation": "Some plastics release toxic gases when they are burned. PVC, for example, can give hydrogen chloride. Filling of landfill sites and harm to sea animals come from plastics that are not burned."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.8.5",
+  "difficulty": "Standard",
+  "prompt": "Fishing nets made from nylon are lost at sea. Why do they continue to harm sea animals for many years?",
+  "options": [
+   "Nylon removes the dissolved oxygen from the sea.",
+   "Nylon reacts with salt water to form acids.",
+   "Nylon does not decompose, so nets trap animals.",
+   "Nylon dissolves slowly and poisons the water."
+  ],
+  "answer": "C",
+  "explanation": "Plastics are not broken down in the sea, so they accumulate. Animals become trapped in the nets or swallow pieces of them."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.8.5",
+  "difficulty": "Standard",
+  "prompt": "A small island throws away 900 tonnes of plastic each year. Its council is considering three choices: bury it, burn it in the open, or allow it to wash into the sea. Describe one environmental challenge caused by each choice.",
+  "marks": 3,
+  "model_answer": "Buried plastic does not decompose, so the landfill site fills up and more land is needed. Burning plastic can release toxic gases into the air. Plastic in the sea accumulates and harms sea animals that swallow it or become trapped in it.",
+  "mark_scheme": "landfill: does not decompose, so takes up land for a long time (1); burning: forms toxic gases (1); ocean: accumulates and harms aquatic life (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.8.12",
+  "difficulty": "Standard",
+  "prompt": "Which statement describes proteins correctly?",
+  "options": [
+   "Synthetic polyamides made from diols",
+   "Natural polyamides made from sugars",
+   "Natural polyesters made from amino acids",
+   "Natural polyamides made from amino acids"
+  ],
+  "answer": "D",
+  "explanation": "Proteins are natural polymers with amide linkages, so they are polyamides. Their monomers are amino acids. Starch is the natural polymer made from a sugar."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.8.12",
+  "difficulty": "ExamLevel",
+  "prompt": "The amino acid serine has the structure H₂NCH(CH₂OH)COOH. What is the side-chain, R, in serine?",
+  "options": [
+   "–CH₂OH",
+   "–NH₂",
+   "–COOH",
+   "–H"
+  ],
+  "answer": "A",
+  "explanation": "All these amino acids have an –NH₂ group, a –COOH group and an H atom on the central carbon. The fourth group is the side-chain R, which is –CH₂OH in serine."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-11.8.12",
+  "difficulty": "ExamLevel",
+  "prompt": "Two amino acids found in silk are glycine, H₂NCH₂COOH, and alanine, H₂NCH(CH₃)COOH.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Name the two functional groups that both molecules contain, or give their formulae.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "State the side-chain, R, in each amino acid.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why silk, a protein, is described as a natural polyamide.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Both contain an amine group, –NH₂, and a carboxylic acid group, –COOH.\n(b) R is –H in glycine and –CH₃ in alanine.\n(c) Silk is made by a living organism. Its amino acid units are joined by amide linkages, –CO–NH–, formed when the monomers react.",
+  "mark_scheme": "(a) –NH₂ or amine group (1); –COOH or carboxylic acid group (1)\n(b) glycine: H (1); alanine: CH₃ (1)\n(c) made by a living thing (1); units joined by amide linkages (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.8.13",
+  "difficulty": "Standard",
+  "prompt": "Which group of atoms links the amino acid units in a protein chain?",
+  "options": [
+   "–CH₂–O–",
+   "–CO–NH–",
+   "–NH–NH–",
+   "–CO–O–"
+  ],
+  "answer": "B",
+  "explanation": "The –COOH group of one amino acid reacts with the –NH₂ group of the next, and the amide linkage –CO–NH– forms. The –CO–O– linkage belongs to polyesters."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-11.8.13",
+  "difficulty": "ExamLevel",
+  "prompt": "How does the structure of a protein differ from the structure of nylon?",
+  "options": [
+   "Protein has no nitrogen atoms, but nylon has them in every linkage.",
+   "Protein is an addition polymer, but nylon is a condensation polymer.",
+   "Protein has units with different side-chains, but nylon repeats regularly.",
+   "Protein has ester linkages, but nylon has amide linkages."
+  ],
+  "answer": "C",
+  "explanation": "Both polymers have amide linkages and form by condensation. A protein is built from many different amino acids, so its side-chains vary along the chain. Nylon has the same repeat unit throughout."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-11.8.13",
+  "difficulty": "ExamLevel",
+  "prompt": "Three amino acid units in a protein are represented by boxes. Describe how to draw this part of the chain, showing all the atoms and bonds in the linkages, and state how many molecules of water form when three separate amino acid molecules join in this way.",
+  "marks": 4,
+  "model_answer": "Draw three boxes in a row, with a linkage between each box and the next. In each linkage a carbon atom has a double bond to an oxygen atom and a single bond to a nitrogen atom. The nitrogen atom has a single bond to a hydrogen atom. There are two linkages, so two molecules of water form.",
+  "mark_scheme": "C=O shown in the linkage (1); C–N single bond between the C=O and the nitrogen (1); N–H bond shown (1); 2 molecules of water (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.1.1",
+  "difficulty": "Standard",
+  "prompt": "Which piece of apparatus is most suitable for measuring exactly 25.0 cm³ of an acid?",
+  "options": [
+   "Balance",
+   "Measuring cylinder",
+   "Gas syringe",
+   "Volumetric pipette"
+  ],
+  "answer": "D",
+  "explanation": "A volumetric pipette is made to deliver one fixed volume with high accuracy. A measuring cylinder is less accurate, and a gas syringe is for gases."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.1.1",
+  "difficulty": "Intro",
+  "prompt": "A student wants to follow the volume of carbon dioxide given off by a reaction every 10 seconds. Which two pieces of apparatus are needed for these measurements?",
+  "options": [
+   "Gas syringe and stop-watch",
+   "Volumetric pipette and stop-watch",
+   "Burette and balance",
+   "Balance and thermometer"
+  ],
+  "answer": "A",
+  "explanation": "A gas syringe measures the volume of the gas and a stop-watch measures the time. A pipette and a burette are used to measure volumes of liquids."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-12.1.1",
+  "difficulty": "Standard",
+  "prompt": "A student investigates the energy released when zinc powder is added to an acid. Name the most suitable apparatus to measure the mass of the zinc, about 50 cm³ of the acid, the temperature and the time.",
+  "marks": 4,
+  "model_answer": "Use a balance for the mass of the zinc, a measuring cylinder for the acid, a thermometer for the temperature and a stop-watch for the time.",
+  "mark_scheme": "balance (1); measuring cylinder (1); thermometer (1); stop-watch (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.1.2",
+  "difficulty": "Standard",
+  "prompt": "A gas is collected over water in an upturned measuring cylinder. For which gas is this method least suitable?",
+  "options": [
+   "Methane",
+   "Hydrogen",
+   "Oxygen",
+   "Ammonia"
+  ],
+  "answer": "D",
+  "explanation": "Ammonia is very soluble in water, so most of it would dissolve and the measured volume would be far too small. The other three are almost insoluble."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.1.2",
+  "difficulty": "Standard",
+  "prompt": "Two students measure how the temperature changes when a solid dissolves. One uses a glass beaker and the other uses a polystyrene cup with a lid. What is the advantage of the cup with a lid?",
+  "options": [
+   "It makes the solid dissolve more slowly.",
+   "It reduces the transfer of thermal energy to the air.",
+   "It measures the volume more accurately.",
+   "It stops the solid from reacting with the glass."
+  ],
+  "answer": "B",
+  "explanation": "Polystyrene is a good insulator and a lid reduces heat transfer to or from the surroundings, so the temperature change that is measured is closer to the true value."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-12.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A student uses a measuring cylinder to add acid to 25 cm³ of an alkali, 5 cm³ at a time, to find the volume of acid that neutralises it. Another student suggests using a burette. Give two advantages of the burette, and one advantage of the measuring cylinder.",
+  "marks": 3,
+  "model_answer": "A burette can be read to the nearest 0.05 cm³, so the volume is more accurate. It also has a tap that lets the acid be added drop by drop near the end-point. A measuring cylinder is quicker and easier to use.",
+  "mark_scheme": "burette is more accurate or has smaller scale divisions (1); burette allows drop by drop or controlled addition (1); measuring cylinder is quicker, simpler or cheaper (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.1.3",
+  "difficulty": "Standard",
+  "prompt": "Iodine is dissolved in ethanol to make an antiseptic. Which description is correct?",
+  "options": [
+   "Ethanol is the solvent and iodine is the solute.",
+   "Ethanol is the solute and iodine is the solvent.",
+   "Ethanol is the solution and iodine is the residue.",
+   "Ethanol is the filtrate and iodine is the solute."
+  ],
+  "answer": "A",
+  "explanation": "The solute is the substance that is dissolved, here iodine, and the solvent is the substance that dissolves it, here ethanol. The mixture formed is the solution."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "At 20 °C the maximum mass of potassium nitrate that dissolves in 100 g of water is 32 g. A student stirs 20 g of potassium nitrate into 50 g of water at 20 °C until no more dissolves, then filters the mixture. What is obtained?",
+  "options": [
+   "A saturated filtrate and no residue",
+   "A filtrate that is not saturated and 4 g of residue",
+   "A saturated filtrate and 4 g of residue",
+   "A filtrate that is not saturated and no residue"
+  ],
+  "answer": "C",
+  "explanation": "In 50 g of water the maximum that dissolves is 16 g, so 20 − 16 = 4 g stays in the filter paper as the residue. The solution that passes through holds the maximum mass of solute, so it is saturated."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-12.1.3",
+  "difficulty": "Standard",
+  "prompt": "Crushed rock salt, which contains sand, is stirred with water and filtered. The clear liquid that passes through the filter paper is left to evaporate, and white crystals remain in the dish. Use the terms solvent, solute, filtrate and residue to describe the substances in this experiment. Name a residue from each of the two stages.",
+  "marks": 5,
+  "model_answer": "Water is the solvent. Salt is the solute because it dissolves in the water. The salt solution that passes through the filter paper is the filtrate. The sand left in the filter paper is the residue from filtration, and the salt crystals left in the dish are the residue from evaporation.",
+  "mark_scheme": "water is the solvent (1); salt is the solute (1); salt solution is the filtrate (1); sand is the residue from filtration (1); salt crystals are the residue from evaporation (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.2.1",
+  "difficulty": "Standard",
+  "prompt": "In a titration, 25.0 cm³ of aqueous sodium hydroxide is neutralised by hydrochloric acid of unknown volume. Which apparatus is used for each solution?",
+  "options": [
+   "Alkali: burette. Acid: measuring cylinder.",
+   "Alkali: volumetric pipette. Acid: gas syringe.",
+   "Alkali: measuring cylinder. Acid: volumetric pipette.",
+   "Alkali: volumetric pipette. Acid: burette."
+  ],
+  "answer": "D",
+  "explanation": "The volumetric pipette delivers the fixed 25.0 cm³ and the burette measures the volume added until the end-point. A measuring cylinder is not accurate enough."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.2.1",
+  "difficulty": "Standard",
+  "prompt": "A student records these burette readings, start then finish, for four titrations.\n1: 0.00 and 24.90 cm³\n2: 0.50 and 24.60 cm³\n3: 1.20 and 25.40 cm³\n4: 2.00 and 26.10 cm³\nThe first was a rough titration. What is the mean volume used in titrations 2, 3 and 4?",
+  "options": [
+   "24.13 cm³",
+   "24.33 cm³",
+   "24.90 cm³",
+   "25.37 cm³"
+  ],
+  "answer": "A",
+  "explanation": "The volumes are 24.10, 24.20 and 24.10 cm³, and their mean is 72.40 ÷ 3 = 24.13 cm³. The value 24.33 cm³ includes the rough titration, and 25.37 cm³ is the mean of the final readings."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-12.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A laboratory must find the volume of dilute sulfuric acid that neutralises 25.0 cm³ of the aqueous potassium hydroxide used in a soap factory. Describe how to carry out the titration so that the result is accurate.",
+  "marks": 6,
+  "model_answer": "Use a volumetric pipette to put 25.0 cm³ of the alkali into a conical flask. Add a few drops of a suitable indicator, such as methyl orange. Fill a burette with the acid and record the starting reading. Add the acid while swirling the flask, and add it drop by drop near the end-point. Stop when the indicator changes colour and record the final reading. Repeat until the results are close together and calculate the mean.",
+  "mark_scheme": "volumetric pipette for 25.0 cm³ of alkali (1); suitable indicator added (1); acid in the burette with the starting volume read (1); acid added slowly or drop by drop near the end, with swirling (1); stop at the colour change and read the final volume (1); repeat until results are close (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.2.2",
+  "difficulty": "Standard",
+  "prompt": "Aqueous ammonia in a flask is titrated with dilute hydrochloric acid from a burette. The indicator is methyl orange. What colour change shows the end-point?",
+  "options": [
+   "Yellow to orange",
+   "Red to yellow",
+   "Yellow to blue",
+   "Orange to yellow"
+  ],
+  "answer": "A",
+  "explanation": "Methyl orange is yellow in alkali and red in acid. It looks orange at the end-point, when the acid has just neutralised the alkali. If it turns red, too much acid has been added."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.2.2",
+  "difficulty": "Standard",
+  "prompt": "Aqueous sodium hydroxide is added from a burette to vinegar that contains thymolphthalein. When should the student stop?",
+  "options": [
+   "When the blue colour first disappears",
+   "When one drop gives a blue colour that remains",
+   "When the solution changes from red to yellow",
+   "When the mixture stops giving off bubbles"
+  ],
+  "answer": "B",
+  "explanation": "Thymolphthalein is colourless in acid and blue in alkali. The end-point is reached when a single drop causes a permanent change. A blue colour that fades on swirling means acid is still present."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-12.2.2",
+  "difficulty": "Standard",
+  "prompt": "A student titrating an acid into an alkali swirls the flask and sees the methyl orange turn from yellow to red after a large splash of acid. Explain why the volume recorded will be wrong, and describe how the student should identify the end-point correctly in the next titration.",
+  "marks": 4,
+  "model_answer": "The student has gone past the end-point, because red shows that the acid is in excess, so the volume recorded is too large. In the next titration the student should add the acid drop by drop near the end-point, swirl after each drop, and stop when a single drop makes the indicator turn from yellow to orange.",
+  "mark_scheme": "red shows excess acid or that the end-point has been passed (1); volume recorded is too large (1); add acid drop by drop with swirling near the end-point (1); stop at the first permanent change from yellow to orange (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.3.3",
+  "difficulty": "Standard",
+  "prompt": "A mixture of amino acids is colourless. After paper chromatography the dry paper looks blank. What should the student do next to find the separate substances?",
+  "options": [
+   "Weigh the paper to find its mass",
+   "Heat the paper until it turns black",
+   "Spray the paper with a locating agent",
+   "Dip the paper into the solvent again"
+  ],
+  "answer": "C",
+  "explanation": "A locating agent reacts with the colourless substances to form coloured spots that can be seen. Running the solvent again would move the substances but would not make them visible."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Why must a locating agent be used after the solvent has finished rising and not mixed with the sample at the start?",
+  "options": [
+   "It would dissolve the chromatography paper.",
+   "It evaporates before the solvent starts to rise.",
+   "It changes the substances, so they would no longer move in the same way.",
+   "It would make the solvent front impossible to see."
+  ],
+  "answer": "C",
+  "explanation": "The locating agent reacts with the substances to make coloured products. If it were added first, the products would be separated and not the original substances."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-12.3.3",
+  "difficulty": "Standard",
+  "prompt": "A laboratory tests a sports drink for colourless sweeteners by paper chromatography. Describe how the sweeteners are separated and how their positions on the paper are found.",
+  "marks": 5,
+  "model_answer": "Put a small spot of the drink on a pencil line near the bottom of the paper. Stand the paper in a suitable solvent, with the line above the surface of the solvent. As the solvent rises, it carries the sweeteners different distances. Take the paper out and dry it. Spray it with a locating agent to make coloured spots show where the sweeteners are.",
+  "mark_scheme": "spot of the drink on a pencil baseline (1); paper stood in a suitable solvent with the line above the solvent (1); sweeteners travel different distances (1); paper removed and dried (1); locating agent applied to make the spots visible (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.3.1",
+  "difficulty": "Standard",
+  "prompt": "A student sets up a chromatogram of a food colouring. The baseline is drawn in ink and is below the surface of the solvent. What are the two faults?",
+  "options": [
+   "The ink reacts with the food colouring, and the paper stays dry.",
+   "The ink cannot be seen, and the solvent evaporates too soon.",
+   "The ink stops the solvent rising, and the paper dissolves.",
+   "The ink may dissolve and move, and the sample may wash into the solvent."
+  ],
+  "answer": "D",
+  "explanation": "Ink contains dyes that can run up the paper and confuse the result, so pencil is used. If the spot is under the solvent, it dissolves into the liquid in the beaker and does not rise up the paper."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.3.1",
+  "difficulty": "Standard",
+  "prompt": "Why do the dyes in a mixture move different distances on chromatography paper?",
+  "options": [
+   "They have different solubilities in the solvent.",
+   "They have different densities in air.",
+   "They have different melting points.",
+   "They react with the solvent at different rates."
+  ],
+  "answer": "A",
+  "explanation": "A dye that is more soluble in the solvent, and less strongly attracted to the paper, travels further. Chromatography is a physical separation, so the dyes do not react with the solvent."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-12.3.1",
+  "difficulty": "Standard",
+  "prompt": "The dye in a green felt-tip pen does not dissolve in water, but it does dissolve in ethanol. Describe how paper chromatography can be used to show that the green dye is a mixture of a blue dye and a yellow dye.",
+  "marks": 4,
+  "model_answer": "Draw a pencil line near the bottom of a piece of chromatography paper and put a small spot of the green dye on it. Stand the paper in ethanol, with the ethanol below the pencil line. Let the ethanol rise until it is near the top. The green spot separates into a blue spot and a yellow spot at different heights.",
+  "mark_scheme": "small spot on a pencil line (1); ethanol chosen as the solvent because it dissolves the dye (1); solvent level below the line and allowed to rise (1); separate blue and yellow spots seen at different heights (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.3.4",
+  "difficulty": "Standard",
+  "prompt": "A spot moves 4.2 cm from the baseline while the solvent moves 12.0 cm. What is the $R_f$ value of the substance?",
+  "options": [
+   "0.35",
+   "0.54",
+   "2.86",
+   "7.8"
+  ],
+  "answer": "A",
+  "explanation": "$R_f$ is the distance travelled by the substance divided by the distance travelled by the solvent: 4.2 ÷ 12.0 = 0.35. The value 2.86 comes from dividing the wrong way round, and an $R_f$ value cannot be more than 1."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "On a chromatogram the baseline is 1.5 cm from the bottom of the paper and the solvent front is 11.5 cm from the bottom. A dye has an $R_f$ value of 0.60. How far from the bottom of the paper is its spot?",
+  "options": [
+   "6.0 cm",
+   "6.9 cm",
+   "7.5 cm",
+   "8.4 cm"
+  ],
+  "answer": "C",
+  "explanation": "The solvent travels 11.5 − 1.5 = 10.0 cm, so the dye travels 0.60 × 10.0 = 6.0 cm from the baseline. Its distance from the bottom of the paper is 6.0 + 1.5 = 7.5 cm."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "CH-0620-12.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A forensic scientist runs a chromatogram of the ink from a forged cheque. The solvent front moves 9.0 cm from the baseline, and the ink gives two spots at 2.7 cm and 6.3 cm from the baseline. State the equation for $R_f$ and calculate the $R_f$ value of each spot. A known dye has an $R_f$ value of 0.70 in the same solvent. Deduce whether the ink could contain this dye.",
+  "marks": 4,
+  "model_answer": "$R_f$ = distance travelled by substance ÷ distance travelled by solvent. For the first spot, 2.7 ÷ 9.0 = 0.30. For the second spot, 6.3 ÷ 9.0 = 0.70. The second value matches the known dye, so the ink could contain it.",
+  "mark_scheme": "distance travelled by substance ÷ distance travelled by solvent (1); 0.30 (1); 0.70 (1); second spot matches, so the ink could contain the dye (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.3.2",
+  "difficulty": "Standard",
+  "prompt": "A chromatogram is made of an unknown dye and of three known dyes, in the same solvent.\nUnknown: spots at 3 cm and 7 cm\nRed dye: one spot at 3 cm\nBlue dye: one spot at 5 cm\nYellow dye: one spot at 7 cm\nWhat does the unknown dye contain?",
+  "options": [
+   "Red and blue dyes",
+   "Red and yellow dyes",
+   "Blue and yellow dyes",
+   "Red dye only"
+  ],
+  "answer": "B",
+  "explanation": "Spots that have moved the same distance in the same solvent match. The spots of the unknown at 3 cm and 7 cm match the red and yellow dyes, and there is no spot at 5 cm."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.3.2",
+  "difficulty": "Intro",
+  "prompt": "How does a chromatogram show that a coloured substance is pure?",
+  "options": [
+   "Its spot moves as far as the solvent.",
+   "It gives only one spot.",
+   "Its spot does not leave the baseline.",
+   "It gives several spots of one colour."
+  ],
+  "answer": "B",
+  "explanation": "A pure substance contains only one component, so it gives a single spot. An impure substance separates into two or more spots."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-12.3.2",
+  "difficulty": "Standard",
+  "prompt": "A sweet company tests a new green colouring, G, against three permitted dyes. All are run on the same paper.\nG: spots at 2.0 cm, 4.5 cm and 6.1 cm\nDye P: one spot at 4.5 cm\nDye Q: spots at 2.0 cm and 5.2 cm\nDye R: one spot at 6.1 cm",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State which of the permitted dyes are pure. Give a reason.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Identify the permitted dyes that are present in G. Explain why dye Q is not present.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Suggest whether G should be used in sweets. Give a reason.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) P and R are pure, because each gives only one spot.\n(b) P and R are present, because G has spots that match them. Q is not present, because Q also has a spot at 5.2 cm and G has no spot there.\n(c) G should not be used yet, because its spot at 2.0 cm does not come from any of the permitted dyes that it contains, so it has an unidentified substance.",
+  "mark_scheme": "(a) P and R (1); each gives only one spot (1)\n(b) P present (1); R present (1); G has no spot at 5.2 cm, so Q is absent (1)\n(c) no, because it contains an unidentified substance that gives the spot at 2.0 cm (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.4.1",
+  "difficulty": "Standard",
+  "prompt": "Why is a hot solution left to cool slowly when copper(II) sulfate crystals are being made?",
+  "options": [
+   "The solid is less soluble in cold water, so crystals form.",
+   "The solid reacts with water as the temperature falls.",
+   "Crystals form because the water changes into a solid.",
+   "The solid melts and then sets as the liquid cools."
+  ],
+  "answer": "A",
+  "explanation": "A hot saturated solution holds more dissolved solid than a cold one. As it cools the extra solid comes out of solution as crystals."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.4.1",
+  "difficulty": "Standard",
+  "prompt": "In simple distillation of sea water, what is the purpose of the condenser?",
+  "options": [
+   "To heat the sea water until it boils",
+   "To measure the boiling point of the water",
+   "To filter out the salt from the steam",
+   "To cool the steam so that it becomes liquid"
+  ],
+  "answer": "D",
+  "explanation": "The water boils and leaves the dissolved salt behind. Cold water flowing around the condenser tube cools the steam, which condenses to pure water."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-12.4.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A mixture of ethanol, boiling point 78 °C, and water, boiling point 100 °C, is separated by fractional distillation. Describe how the method works and explain why the fractionating column gives a better separation than simple distillation.",
+  "marks": 5,
+  "model_answer": "The mixture is heated, and ethanol, which has the lower boiling point, forms most of the vapour. The vapour rises up the fractionating column. Water vapour condenses on the cooler surfaces of the column and runs back into the flask. Ethanol vapour reaches the top at about 78 °C, passes into the condenser and is collected as a liquid. In simple distillation there is no column to return the water vapour, and because the boiling points are close the distillate would contain much more water.",
+  "mark_scheme": "mixture is heated and ethanol has the lower boiling point, so it is distilled first (1); water vapour condenses in the column and returns to the flask (1); temperature at the top stays near 78 °C while ethanol distils (1); ethanol vapour is cooled in the condenser and collected (1); without the column more water would pass over because the boiling points are close (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.4.2",
+  "difficulty": "Standard",
+  "prompt": "Calcium sulfate is almost insoluble in water, and sodium nitrate is very soluble. Which sequence gives pure, dry sodium nitrate from a mixture of the two solids?",
+  "options": [
+   "Heat the solids, filter, cool the filtrate",
+   "Add water, distil, collect the distillate",
+   "Add water, filter, crystallise the filtrate",
+   "Add water, filter, dry the residue"
+  ],
+  "answer": "C",
+  "explanation": "Sodium nitrate dissolves and passes through the filter paper, and crystals form from the filtrate. The residue is calcium sulfate, and a distillate would be water."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.4.2",
+  "difficulty": "Standard",
+  "prompt": "Propanone boils at 56 °C and butan-1-ol boils at 118 °C. They mix completely, and both are needed. Which method should be used to separate them?",
+  "options": [
+   "Paper chromatography",
+   "Fractional distillation",
+   "Crystallisation",
+   "Filtration"
+  ],
+  "answer": "B",
+  "explanation": "The liquids mix completely and have different boiling points, so fractional distillation separates them. Filtration removes an insoluble solid from a liquid, and crystallisation gives a solid from a solution."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-12.4.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A mixture contains three solids.\nNaphthalene: insoluble in water, soluble in hexane\nPotassium chloride: soluble in water, insoluble in hexane\nChalk: insoluble in water and in hexane\nHexane boils at 69 °C and is flammable.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how to obtain solid potassium chloride from the mixture.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "The residue from this stage is dried. Suggest how chalk and solid naphthalene can be separated from each other.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "State one safety precaution needed with hexane.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Add water and stir so that the potassium chloride dissolves. Filter to remove the naphthalene and the chalk. Heat the filtrate to evaporate some of the water and leave it to crystallise.\n(b) Add hexane to dissolve the naphthalene, then filter. The chalk stays in the filter paper. Leave the hexane to evaporate from the filtrate to give solid naphthalene.\n(c) Keep it away from naked flames.",
+  "mark_scheme": "(a) add water to dissolve the potassium chloride (1); filter (1); evaporate or crystallise the filtrate (1)\n(b) add hexane to dissolve the naphthalene (1); filter to collect the chalk (1); evaporate the hexane to leave the naphthalene (1)\n(c) keep away from flames, or use a fume cupboard or warm water bath (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.4.3",
+  "difficulty": "Standard",
+  "prompt": "The melting point of pure aspirin is 136 °C. A sample made by a student melts from 128 °C to 133 °C. What does this show?",
+  "options": [
+   "The sample is impure.",
+   "The sample contains no aspirin.",
+   "The sample is a solution of aspirin.",
+   "The sample is pure aspirin."
+  ],
+  "answer": "A",
+  "explanation": "An impurity lowers the melting point and makes the solid melt over a range of temperatures. Pure aspirin would melt sharply at 136 °C."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.4.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Four pure substances have these melting and boiling points.\nW: −114 °C and 78 °C\nX: 17 °C and 118 °C\nY: 80 °C and 218 °C\nZ: −95 °C and 56 °C\nAn unknown pure liquid at 25 °C freezes when it is cooled to 10 °C. Which substance is it?",
+  "options": [
+   "W",
+   "Z",
+   "X",
+   "Y"
+  ],
+  "answer": "C",
+  "explanation": "X is a liquid between 17 °C and 118 °C, so it is a liquid at 25 °C and a solid at 10 °C. Y is a solid at 25 °C, and W and Z are still liquids at 10 °C."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-12.4.3",
+  "difficulty": "Standard",
+  "prompt": "A customs officer has a white powder that is thought to be either pure benzoic acid, melting point 122 °C, or pure urea, melting point 133 °C. The powder melts sharply at 133 °C. Explain what can be concluded about the identity and the purity of the powder, and state what would be seen if the powder were urea containing a small amount of an impurity.",
+  "marks": 3,
+  "model_answer": "The powder is urea, because its melting point matches the value for urea. It is pure, because it melts sharply at one temperature. Impure urea would melt below 133 °C and over a range of temperatures.",
+  "mark_scheme": "urea, because the melting point matches (1); pure, because it melts sharply or at a fixed temperature (1); impure urea would melt lower than 133 °C or over a range (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.5.1",
+  "difficulty": "Standard",
+  "prompt": "Dilute nitric acid and then aqueous silver nitrate are added to a solution. A cream precipitate forms. Which anion is present?",
+  "options": [
+   "Sulfate",
+   "Iodide",
+   "Chloride",
+   "Bromide"
+  ],
+  "answer": "D",
+  "explanation": "Silver bromide is cream, silver chloride is white and silver iodide is yellow. Sulfate ions are tested with aqueous barium nitrate."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.5.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A solution is warmed with aluminium foil and aqueous sodium hydroxide, and the gas given off turns damp red litmus paper blue. No gas was given off when the solution was warmed with aqueous sodium hydroxide alone. Which ion is present?",
+  "options": [
+   "Nitrate",
+   "Sulfite",
+   "Carbonate",
+   "Ammonium"
+  ],
+  "answer": "A",
+  "explanation": "Aluminium in alkali reduces nitrate ions to ammonia, which turns damp red litmus paper blue. Ammonium ions would have given ammonia without the aluminium foil."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-12.5.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Three bottles in a school store have lost their labels. They contain aqueous sodium carbonate, aqueous sodium sulfate and aqueous sodium sulfite.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe a test and its result that shows which bottle contains sulfate ions.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Describe a test and its result for sulfite ions.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Describe how to confirm that the remaining bottle contains carbonate ions.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) Acidify a sample with dilute nitric acid and add aqueous barium nitrate. A white precipitate forms if sulfate ions are present.\n(b) Add acidified aqueous potassium manganate(VII). It turns from purple to colourless.\n(c) Add dilute acid, which makes the solution fizz. Bubble the gas through limewater, which turns milky because the gas is carbon dioxide.",
+  "mark_scheme": "(a) acidify with dilute nitric acid and add aqueous barium nitrate, or use dilute hydrochloric acid and aqueous barium chloride (1); white precipitate (1)\n(b) add acidified aqueous potassium manganate(VII) (1); purple to colourless (1)\n(c) add dilute acid (1); bubble the gas through limewater (1); limewater turns milky (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.5.2",
+  "difficulty": "Standard",
+  "prompt": "Aqueous sodium hydroxide is added to a solution. A white precipitate forms, and it dissolves in excess. A second sample gives a white precipitate with aqueous ammonia that does not dissolve in excess. Which ion is present?",
+  "options": [
+   "Iron(II), Fe²⁺",
+   "Calcium, Ca²⁺",
+   "Zinc, Zn²⁺",
+   "Aluminium, Al³⁺"
+  ],
+  "answer": "D",
+  "explanation": "Aluminium and zinc hydroxides both dissolve in excess sodium hydroxide. Only zinc hydroxide also dissolves in excess aqueous ammonia, so this ion is aluminium."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.5.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A few drops of aqueous ammonia are added to a solution and a light blue precipitate forms. When excess aqueous ammonia is added, the precipitate dissolves to give a dark blue solution. Which ion is present?",
+  "options": [
+   "Iron(III), Fe³⁺",
+   "Copper(II), Cu²⁺",
+   "Iron(II), Fe²⁺",
+   "Chromium(III), Cr³⁺"
+  ],
+  "answer": "B",
+  "explanation": "Only copper(II) ions give a light blue precipitate that dissolves in excess aqueous ammonia to give a dark blue solution. Chromium(III) and iron(II) give green precipitates and iron(III) gives a red-brown one."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-12.5.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Two solutions both give a green precipitate with a few drops of aqueous sodium hydroxide. One contains iron(II) ions and the other contains chromium(III) ions. A third solution gives no precipitate, but contains ammonium ions. Describe how aqueous sodium hydroxide can be used to tell which solution is which.",
+  "marks": 5,
+  "model_answer": "Add excess aqueous sodium hydroxide to the two solutions with green precipitates. The chromium(III) precipitate dissolves to give a green solution. The iron(II) precipitate does not dissolve, and it turns brown near the surface on standing. Warm the third solution with aqueous sodium hydroxide. Ammonia is given off, and it turns damp red litmus paper blue.",
+  "mark_scheme": "add excess sodium hydroxide (1); chromium(III) precipitate dissolves (1); iron(II) precipitate does not dissolve, or turns brown near the surface on standing (1); warm the third solution with sodium hydroxide (1); gas or ammonia turns damp red litmus blue (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.5.3",
+  "difficulty": "Standard",
+  "prompt": "A gas is bubbled through acidified aqueous potassium manganate(VII), which turns from purple to colourless. Which gas is it?",
+  "options": [
+   "Carbon dioxide",
+   "Oxygen",
+   "Sulfur dioxide",
+   "Ammonia"
+  ],
+  "answer": "C",
+  "explanation": "Sulfur dioxide reduces the manganate(VII) ions, so the purple colour disappears. Carbon dioxide is tested with limewater and oxygen with a glowing splint."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.5.3",
+  "difficulty": "Standard",
+  "prompt": "A gas turns damp blue litmus paper red and then bleaches it white. Which gas is it?",
+  "options": [
+   "Chlorine",
+   "Sulfur dioxide",
+   "Hydrogen",
+   "Ammonia"
+  ],
+  "answer": "A",
+  "explanation": "Chlorine bleaches damp litmus paper. It may turn blue litmus red first because it forms acids with the water on the paper. Sulfur dioxide would turn it red, but the test for sulfur dioxide uses potassium manganate(VII)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-12.5.3",
+  "difficulty": "Standard",
+  "prompt": "Four gas jars contain hydrogen, oxygen, carbon dioxide and ammonia. Describe a different test for each gas, and give the result.",
+  "marks": 4,
+  "model_answer": "Put a lighted splint into the jar of hydrogen, and it burns with a squeaky pop. Put a glowing splint into the oxygen, and it relights. Shake limewater with the carbon dioxide, and it turns milky. Hold damp red litmus paper in the ammonia, and it turns blue.",
+  "mark_scheme": "hydrogen: lighted splint gives a pop (1); oxygen: glowing splint relights (1); carbon dioxide: limewater turns milky (1); ammonia: damp red litmus paper turns blue (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.5.4",
+  "difficulty": "Standard",
+  "prompt": "A firework contains a barium compound. Which colour does barium give in a flame test?",
+  "options": [
+   "Yellow",
+   "Light green",
+   "Lilac",
+   "Orange-red"
+  ],
+  "answer": "B",
+  "explanation": "Barium ions give a light green flame. Lilac is potassium, orange-red is calcium and yellow is sodium."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-12.5.4",
+  "difficulty": "Standard",
+  "prompt": "Salt P gives a lilac flame and salt Q gives a red flame. Which metal ions do they contain?",
+  "options": [
+   "P: lithium. Q: potassium.",
+   "P: potassium. Q: sodium.",
+   "P: potassium. Q: lithium.",
+   "P: calcium. Q: lithium."
+  ],
+  "answer": "C",
+  "explanation": "Potassium ions give a lilac flame and lithium ions give a red flame. Sodium ions give a yellow flame and calcium ions give an orange-red flame."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-12.5.4",
+  "difficulty": "Standard",
+  "prompt": "A student has two white solids, sodium chloride and calcium chloride, and a solution of copper(II) chloride. Describe how to carry out a flame test, and state the flame colour given by each compound.",
+  "marks": 6,
+  "model_answer": "Clean a platinum or nichrome wire with concentrated hydrochloric acid, and heat it until it gives the flame no colour. Dip the wire into a sample of the compound. Hold it in the edge of a blue Bunsen flame and note the colour. Sodium chloride gives a yellow flame, calcium chloride gives an orange-red flame and copper(II) chloride gives a blue-green flame.",
+  "mark_scheme": "clean wire, or splint soaked in the solution (1); sample on the wire (1); held in a blue, non-luminous Bunsen flame (1); sodium: yellow (1); calcium: orange-red (1); copper(II): blue-green (1)"
+ }
+]

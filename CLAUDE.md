@@ -17,6 +17,7 @@ Read on demand, not all up front:
 - [docs/lesson-notes-status.md](docs/lesson-notes-status.md): how far ahead lesson notes reach. **Whenever Ian asks about
   notes, first run `OPENIGCSE_TARGET=production pnpm notes:horizon`** and answer from the fresh table; keep every subject
   two weeks ahead. Writing rules: [notes](docs/lesson-notes-writing.md), [questions](docs/question-bank-writing.md).
+  Unfinished question batches: [docs/question-bank-status.md](docs/question-bank-status.md).
 - [docs/progress.md](docs/progress.md): honest gaps. [docs/working-practices.md](docs/working-practices.md): fetching rules.
 - [README.md](README.md): product tour.
 

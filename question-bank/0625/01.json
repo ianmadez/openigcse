@@ -1,0 +1,1437 @@
+[
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-1.1.2",
+  "difficulty": "Intro",
+  "prompt": "A learner uses a wall clock with a second hand to time how long a candle burns. The clock reads 09:47:20 when the candle is lit and 10:13:05 when it goes out.\n\nCalculate the burning time in seconds, and explain why a clock that reads only to the nearest second is good enough here.",
+  "marks": 3,
+  "model_answer": "From 09:47:20 to 10:13:05 is 25 minutes 45 seconds. In seconds this is 25 × 60 + 45 = 1545 s. An error of about 1 s is tiny compared with 1545 s, so a more precise timer would make almost no difference to the result.",
+  "mark_scheme": "finds the interval as 25 min 45 s (1); converts to 1545 s (1); an uncertainty of about 1 s is very small compared with the total time (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-1.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A steel ball falls 0.80 m from rest onto a metal plate. The fall takes about 0.4 s. The ball can be held by an electromagnet, and an electronic timer that reads to 0.01 s is available.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how the electromagnet, the metal plate and the electronic timer can be used to measure the time of fall.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why this method is better than using a hand-held stopwatch for this fall.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Connect the timer so that it starts at the instant the electromagnet is switched off and the ball is released. Connect the metal plate so that the ball stops the timer when it hits the plate. Read the time, reset the timer to zero, then repeat several times and find the average.\n(b) A person starting and stopping a stopwatch has a reaction time of about 0.2 s to 0.3 s. That is a large part of a time of only 0.4 s, whereas the electronic timer is started and stopped automatically, so there is no reaction time error.",
+  "mark_scheme": "(a) timer starts when the electromagnet is switched off or the ball is released (1); timer stops when the ball hits the plate (1); timer is reset and the measurement repeated to find an average (1). (b) hand timing includes a human reaction time (1); reaction time is a large fraction of 0.4 s, and automatic timing removes it (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.1.3",
+  "difficulty": "Standard",
+  "prompt": "Describe how to find an accurate value for the diameter of thin copper wire using only a long piece of the wire, a pencil and a ruler marked in millimetres.",
+  "marks": 4,
+  "model_answer": "Wind the wire around the pencil so that there are many turns, for example 40, side by side. Make sure the turns touch each other, with no gaps and no overlapping. Measure the total length of the coil along the pencil with the ruler. Divide this length by the number of turns to get the average diameter of the wire.",
+  "mark_scheme": "wind many turns, at least 10, around the pencil (1); turns are close together with no gaps or overlaps (1); measure the total width of the turns with the ruler (1); divide by the number of turns (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-1.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A learner wants the period of a pendulum. She releases the bob, starts a stopwatch and says \"one\" at the same moment. Each time the bob returns to its starting side she counts the next number. She stops the stopwatch as she says \"twenty\". It reads 26.6 s, and she calculates a period of 1.33 s.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain the mistake in her counting.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the correct period.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Another learner counts 5 oscillations correctly. Explain why the first learner's method, with the counting put right, gives a more accurate period.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) She said \"one\" when no oscillation had been completed, so only 19 oscillations had taken place when she said \"twenty\".\n(b) Period = 26.6 ÷ 19 = 1.40 s.\n(c) The error from starting and stopping the stopwatch is about the same size however many oscillations are timed. When it is shared between about 20 oscillations instead of 5, the error in one period is smaller.",
+  "mark_scheme": "(a) only 19 complete oscillations were timed, because counting should start at zero (1). (b) divides 26.6 by 19 (1); 1.40 s (1). (c) the reaction time error in the total time is about the same in both methods (1); dividing by more oscillations makes the error in one period smaller (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.1.4",
+  "difficulty": "Standard",
+  "prompt": "A lifeboat crew receives this radio message: \"The missing dinghy was last seen at noon. It is drifting at 2 m/s. The water temperature is 12 °C.\"\n\nThe crew needs one more piece of information about the drift, but nothing more about the temperature. Explain why, using the terms scalar and vector.",
+  "marks": 3,
+  "model_answer": "Temperature is a scalar, so its size, 12 °C, is a complete description. To find where the dinghy has gone the crew needs its velocity, which is a vector. A vector has direction as well as magnitude, so they must also be told which way the dinghy is drifting.",
+  "mark_scheme": "temperature is a scalar and is fully described by its size (1); velocity is a vector, having magnitude and direction (1); the crew needs the direction of the drift (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Two bags of cement, each of mass 8 kg, are placed together. Two tugs each pull a barge with a force of 8 kN.\n\nA learner says: \"The total mass is 16 kg and the total force is 16 kN. You just add.\" Discuss whether the learner is right about each quantity.",
+  "marks": 4,
+  "model_answer": "The learner is right about the mass. Mass is a scalar, so it has no direction and the two values always add to give 16 kg. The learner may be wrong about the force. Force is a vector, so the resultant depends on the directions of the two pulls. It is 16 kN only if both tugs pull in the same direction. If they pull in opposite directions the resultant is zero, and at any other angle it lies between zero and 16 kN.",
+  "mark_scheme": "mass is a scalar, so 16 kg is always correct (1); force is a vector, so direction must be taken into account (1); 16 kN is correct only if the pulls are in the same direction (1); gives another case, for example zero resultant for opposite pulls or less than 16 kN at an angle (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.1.5",
+  "difficulty": "Standard",
+  "prompt": "A sports watch stores this information at the end of a run:\n\ndistance 5.2 km\ntime 31 minutes\naverage speed 2.8 m/s\nvelocity at the finish 4.1 m/s towards the north-east\nskin temperature 34 °C\nenergy transferred 1400 kJ\n\nIdentify the one quantity that is not a scalar and explain how you can tell. State what all the others have in common.",
+  "marks": 3,
+  "model_answer": "The velocity at the finish is not a scalar. It is given with a direction, north-east, as well as a size, so it is a vector. Distance, time, speed, temperature and energy are all scalars: each has magnitude only.",
+  "mark_scheme": "velocity identified (1); it has a direction as well as a size (1); the others have magnitude only (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.1.5",
+  "difficulty": "Standard",
+  "prompt": "The temperature in Yakutsk falls from 5 °C to −41 °C. A learner says: \"Temperature must be a vector, because it can be negative and it can go down.\"\n\nExplain why the learner is wrong.",
+  "marks": 2,
+  "model_answer": "The minus sign only means that the temperature is below the zero of the Celsius scale. It does not point in any direction in space. \"Going down\" means the value gets smaller, so temperature has size only and is a scalar.",
+  "mark_scheme": "the negative sign means below the zero of the scale, not a direction in space (1); temperature has magnitude only, so it is a scalar (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.1.6",
+  "difficulty": "Standard",
+  "prompt": "A crane raises a 600 kg steel beam vertically at a steady 0.50 m/s. These quantities describe the beam:\n\nmass 600 kg\nweight 5880 N\nmomentum 300 kg m/s\nkinetic energy 75 J\n\nIdentify the two vectors and state the direction of each.",
+  "marks": 4,
+  "model_answer": "The weight is a vector and acts vertically downwards. The momentum is also a vector. It has the same direction as the velocity, so it is vertically upwards.",
+  "mark_scheme": "weight is a vector (1); weight acts downwards (1); momentum is a vector (1); momentum is upwards, in the direction of motion (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A small metal sphere has a positive charge. Point P is 5 cm to the left of the sphere and point Q is 5 cm to the right of it. The electric field strength has a size of 2000 N/C at each point.\n\nA learner says that the electric field strengths at P and Q are identical. Evaluate this statement.",
+  "marks": 3,
+  "model_answer": "The learner is right that the sizes are equal, but electric field strength is a vector, so direction matters too. The field points away from a positive charge. At P it points to the left and at Q it points to the right, so the two field strengths are not identical.",
+  "mark_scheme": "electric field strength is a vector (1); the magnitudes are the same (1); the directions are opposite, left at P and right at Q, so they are not identical (1)"
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-1.1.7",
+  "difficulty": "Standard",
+  "prompt": "A kayaker paddles due north at 1.5 m/s relative to the water. The river flows due east at 0.80 m/s.\n\nCalculate the size of the kayak's resultant velocity and its direction measured from north.",
+  "marks": 4,
+  "model_answer": "The two velocities are at right angles, so $v = \\sqrt{1.5^2 + 0.80^2} = \\sqrt{2.89} = 1.7$ m/s.\nFor the direction, $\\tan\\theta = \\frac{0.80}{1.5} = 0.533$, so $\\theta = 28°$. The kayak moves at 1.7 m/s in a direction 28° east of north.",
+  "mark_scheme": "uses Pythagoras with 1.5 and 0.80 (1); 1.7 m/s (1); uses tan θ = 0.80 ÷ 1.5 or an equivalent ratio (1); 28° east of north (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.1.7",
+  "difficulty": "ExamLevel",
+  "prompt": "Two ropes are tied to a tree stump. One pulls with a force of 320 N due east and the other with a force of 240 N due north.\n\nDescribe how to find the resultant force by scale drawing. Include a suitable scale, the lengths of the lines you would draw, and the size and direction of the resultant.",
+  "marks": 5,
+  "model_answer": "Choose a scale such as 1 cm to 40 N. Draw a line 8.0 cm long to the east for the 320 N force. From the same point draw a line 6.0 cm long at right angles to it, to the north, for the 240 N force. Complete the rectangle and draw the diagonal from the starting point. The diagonal is 10 cm long, so the resultant is 10 × 40 = 400 N. A protractor gives its direction as 37° north of east.",
+  "mark_scheme": "suitable scale stated (1); two lines at right angles with lengths correct for the scale (1); completes the rectangle, or draws the arrows head to tail, and draws the diagonal or closing side (1); resultant 400 N, accept 390 N to 410 N (1); direction about 37° north of east, accept 35° to 39° (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-1.2.1",
+  "difficulty": "Standard",
+  "prompt": "A moving walkway in an airport is 78 m long and normally runs at 0.65 m/s.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Define speed.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate how long a passenger who stands still on the walkway takes to travel its full length.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "At night the walkway is slowed to 0.52 m/s. Calculate how much longer the same journey takes.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Speed is the distance travelled per unit time.\n(b) t = s ÷ v = 78 ÷ 0.65 = 120 s.\n(c) At night t = 78 ÷ 0.52 = 150 s, so the journey takes 150 − 120 = 30 s longer.",
+  "mark_scheme": "(a) distance travelled per unit time (1). (b) t = s ÷ v or 78 ÷ 0.65 (1); 120 s (1). (c) 78 ÷ 0.52 = 150 s (1); 30 s longer (1)"
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-1.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A track-inspection train travels at 306 km/h. A camera under the train photographs the rail every 0.020 s.\n\nCalculate the distance the train travels between one photograph and the next.",
+  "marks": 3,
+  "model_answer": "Speed in m/s = 306 × 1000 ÷ 3600 = 85 m/s. Distance = speed × time = 85 × 0.020 = 1.7 m.",
+  "mark_scheme": "converts 306 km/h to 85 m/s (1); uses distance = speed × time (1); 1.7 m (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.2.2",
+  "difficulty": "Standard",
+  "prompt": "A cyclist rides laps of an oval velodrome. The speedometer reads 14 m/s all the time.\n\nExplain why the cyclist's speed is constant but the velocity is not.",
+  "marks": 3,
+  "model_answer": "Speed is only how fast the cyclist moves, and that stays at 14 m/s. Velocity is speed in a given direction. On the bends the direction of travel keeps changing, so the velocity changes even though the speed does not.",
+  "mark_scheme": "speed has no direction and stays at 14 m/s (1); velocity is speed in a given direction (1); the direction changes on the bends, so the velocity changes (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.2.2",
+  "difficulty": "Standard",
+  "prompt": "A sensor on a lift records its velocity, taking upwards as positive. At one moment it records +2.0 m/s. Ten seconds later it records −2.0 m/s.\n\nCompare the speed, the velocity and the direction of motion of the lift at these two moments.",
+  "marks": 3,
+  "model_answer": "The speed is the same at both moments, 2.0 m/s. The lift is moving up at the first moment and down at the second. Because velocity includes direction, the two velocities are different.",
+  "mark_scheme": "speed is 2.0 m/s both times (1); moving up at first and down later (1); velocities are different because the directions are different (1)"
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-1.2.9",
+  "difficulty": "Intro",
+  "prompt": "Define acceleration. Then calculate the acceleration of an electric scooter whose velocity increases from 1.5 m/s to 6.3 m/s in 3.2 s along a straight path.",
+  "marks": 3,
+  "model_answer": "Acceleration is the change in velocity per unit time. $a = \\frac{\\Delta v}{\\Delta t} = \\frac{6.3 - 1.5}{3.2} = \\frac{4.8}{3.2} = 1.5$ m/s².",
+  "mark_scheme": "change in velocity per unit time (1); change in velocity 4.8 m/s divided by 3.2 s (1); 1.5 m/s² (1)"
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-1.2.9",
+  "difficulty": "ExamLevel",
+  "prompt": "An airliner starts from rest and must reach 78 m/s to take off. Lightly loaded, it accelerates at 2.4 m/s². Fully loaded, it accelerates at only 2.0 m/s².\n\nAssuming each acceleration is constant, calculate how much longer the fully loaded airliner needs to reach take-off speed.",
+  "marks": 4,
+  "model_answer": "Rearranging a = Δv ÷ Δt gives Δt = Δv ÷ a. Lightly loaded: 78 ÷ 2.4 = 32.5 s. Fully loaded: 78 ÷ 2.0 = 39 s. The difference is 39 − 32.5 = 6.5 s.",
+  "mark_scheme": "uses time = change in velocity ÷ acceleration (1); 32.5 s (1); 39 s (1); 6.5 s (1)"
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-1.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A coach travels 120 km in 1.5 hours, stops at a service station for 0.50 hours, then travels another 90 km in 1.0 hour.\n\nA passenger works out speeds of 80 km/h and 90 km/h for the two moving parts, and says the average speed for the journey is 85 km/h. Calculate the correct average speed and give two reasons why the passenger's method is wrong.",
+  "marks": 4,
+  "model_answer": "Total distance = 120 + 90 = 210 km. Total time = 1.5 + 0.50 + 1.0 = 3.0 h. Average speed = 210 ÷ 3.0 = 70 km/h. The passenger left out the time spent stopped. The passenger also took a simple mean of two speeds, which is not correct because the coach spent different times at each speed.",
+  "mark_scheme": "divides total distance 210 km by total time 3.0 h (1); 70 km/h (1); the stop must be included in the total time (1); speeds cannot simply be averaged when the times at each speed are different (1)"
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-1.2.3",
+  "difficulty": "Standard",
+  "prompt": "A swimmer completes 400 m in 5 minutes 20 seconds. To qualify for a final she must average 1.28 m/s over 400 m.\n\nCalculate her average speed for this swim and the number of seconds she must take off her time to qualify.",
+  "marks": 4,
+  "model_answer": "Her time is 5 × 60 + 20 = 320 s, so her average speed is 400 ÷ 320 = 1.25 m/s. To average 1.28 m/s she must take 400 ÷ 1.28 = 312.5 s. She must save 320 − 312.5 = 7.5 s.",
+  "mark_scheme": "converts the time to 320 s (1); 1.25 m/s (1); needed time 400 ÷ 1.28 = 312.5 s (1); 7.5 s (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.2.4",
+  "difficulty": "Standard",
+  "prompt": "A cable car leaves the bottom station and travels 900 m to the top at constant speed in 300 s. It waits at the top for 100 s, then returns at constant speed to the bottom in 150 s.\n\nOn paper, sketch a graph of distance from the bottom station against time. Then describe your graph in words, giving the coordinates of the points where its shape changes.",
+  "marks": 4,
+  "model_answer": "Time goes on the horizontal axis and distance from the bottom station on the vertical axis. A straight line slopes up from (0 s, 0 m) to (300 s, 900 m). A horizontal line then runs to (400 s, 900 m). Finally a straight line slopes down to (550 s, 0 m). This last line is twice as steep as the first because the return takes half the time.",
+  "mark_scheme": "straight line rising from the origin to (300 s, 900 m) (1); horizontal line from 300 s to 400 s at 900 m (1); straight line falling to reach zero distance at 550 s (1); return line is steeper than the outward line (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-1.2.4",
+  "difficulty": "Standard",
+  "prompt": "The speed of a tram is recorded every 5 s, starting at time zero.\n\nTime in s: 0, 5, 10, 15, 20, 25, 30, 35\nSpeed in m/s: 0, 4, 8, 12, 12, 12, 6, 0",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Plot a speed–time graph on graph paper. State which quantity goes on each axis and how the points should be joined.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Use the graph to describe the motion of the tram during the 35 s.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Use the graph to find the speed of the tram at 7.5 s.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Time goes on the horizontal axis and speed on the vertical axis, each with its unit. The points lie on three straight sections, so they are joined with ruled straight lines.\n(b) From 0 to 15 s the tram speeds up steadily from rest to 12 m/s. From 15 s to 25 s it moves at a constant 12 m/s. From 25 s to 35 s it slows down steadily until it stops.\n(c) At 7.5 s the line is halfway between 4 m/s and 8 m/s, so the speed is 6 m/s.",
+  "mark_scheme": "(a) time on the horizontal axis and speed on the vertical axis (1); points joined with ruled straight lines (1). (b) accelerates from rest to 12 m/s in the first 15 s (1); constant speed of 12 m/s from 15 s to 25 s (1); decelerates to rest between 25 s and 35 s (1). (c) 6 m/s (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.2.5",
+  "difficulty": "Standard",
+  "prompt": "A skateboarder's distance from a starting line is measured at 1-second intervals: 0 m, 4 m, 7 m, 9 m, 10 m.\n\nWhat is the skateboarder doing during this time?",
+  "options": [
+   "Moving with constant speed",
+   "Accelerating",
+   "Decelerating",
+   "Staying at rest"
+  ],
+  "answer": "C",
+  "explanation": "The distances covered in each second are 4 m, 3 m, 2 m and 1 m. Less ground is covered each second, so the speed is falling. The total distance still rises, which can be mistaken for speeding up."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.2.5",
+  "difficulty": "ExamLevel",
+  "prompt": "The distance–time graph for a robot vacuum cleaner is a horizontal line between 20 s and 35 s, at a distance of 4 m.\n\nWhat does its speed–time graph look like between 20 s and 35 s?",
+  "options": [
+   "A line along the time axis, at zero speed",
+   "A horizontal line above the time axis",
+   "A straight line sloping down to the time axis",
+   "A straight line sloping up from the time axis"
+  ],
+  "answer": "A",
+  "explanation": "A constant distance means the robot is at rest, so its speed is zero for the whole 15 s. Copying the same shape across, as a horizontal line above the axis, would describe a constant speed instead."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.2.5",
+  "difficulty": "Standard",
+  "prompt": "The distance–time graph for a delivery scooter has three sections. In section P the line curves upwards and gets steeper. In section Q it is straight and slopes upwards. In section R it curves and gets less steep until it is horizontal.\n\nState the motion of the scooter in each section, and explain how the steepness of the line tells you this.",
+  "marks": 4,
+  "model_answer": "The gradient of a distance–time graph is the speed. In P the line gets steeper, so the scooter is accelerating. In Q the steepness does not change, so it moves with constant speed. In R the line gets less steep, so the scooter is decelerating, and it is at rest when the line becomes horizontal.",
+  "mark_scheme": "steepness or gradient represents speed (1); P accelerating (1); Q constant speed (1); R decelerating until at rest (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.2.10",
+  "difficulty": "Standard",
+  "prompt": "The speeds of four go-karts are recorded at 1-second intervals. Which set of readings is for a go-kart with a constant acceleration that is not zero?",
+  "options": [
+   "0, 5, 9, 12 m/s",
+   "2, 4, 8, 16 m/s",
+   "2, 5, 8, 11 m/s",
+   "6, 6, 6, 6 m/s"
+  ],
+  "answer": "C",
+  "explanation": "Constant acceleration means the speed changes by the same amount each second, here 3 m/s. Doubling each second gives a growing acceleration, and an unchanging speed means the acceleration is zero."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.2.10",
+  "difficulty": "Standard",
+  "prompt": "The speed–time graph of a sailing yacht leaving harbour is a curve that keeps rising but becomes less and less steep.\n\nWhich statement describes the yacht?",
+  "options": [
+   "It is slowing down",
+   "It is speeding up with increasing acceleration",
+   "It is speeding up with constant acceleration",
+   "It is speeding up with decreasing acceleration"
+  ],
+  "answer": "D",
+  "explanation": "The line still rises, so the speed is increasing. The gradient is the acceleration, and it is getting smaller. A falling gradient is often misread as a falling speed."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.2.10",
+  "difficulty": "ExamLevel",
+  "prompt": "The speed of an express train is recorded every 10 s as it leaves a station.\n\nTime in s: 0, 10, 20, 30, 40, 50\nSpeed in m/s: 0, 8, 16, 24, 29, 31\n\nUse the data to determine when the acceleration is constant and when it is changing. Describe the shape of the speed–time graph for each stage.",
+  "marks": 4,
+  "model_answer": "From 0 to 30 s the speed rises by 8 m/s in every 10 s, so the acceleration is constant. The graph is a straight sloping line. After 30 s the speed rises by 5 m/s and then by only 2 m/s in 10 s, so the acceleration is decreasing. The graph is a curve that still rises but gets less steep.",
+  "mark_scheme": "constant acceleration from 0 to 30 s because the speed rises by equal amounts, 8 m/s, in equal times (1); straight sloping line for this stage (1); acceleration decreases after 30 s because the increases are only 5 m/s and 2 m/s (1); curve of decreasing gradient for this stage (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.2.6",
+  "difficulty": "Standard",
+  "prompt": "Part of the distance–time graph for a canal boat is a straight line from the point (10 s, 25 m) to the point (30 s, 85 m).\n\nWhat is the speed of the boat during this section?",
+  "options": [
+   "0.33 m/s",
+   "2.8 m/s",
+   "3.0 m/s",
+   "4.3 m/s"
+  ],
+  "answer": "C",
+  "explanation": "The gradient is the change in distance divided by the change in time: (85 − 25) ÷ (30 − 10) = 60 ÷ 20 = 3.0 m/s. Dividing the end values, 85 ÷ 30, gives 2.8 m/s and is wrong because the section does not start at the origin."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.2.6",
+  "difficulty": "ExamLevel",
+  "prompt": "An ambulance has a distance–time graph with distance in kilometres and time in minutes. The graph is a straight line from (0, 0) to (25, 15).\n\nWhat is the speed of the ambulance in m/s?",
+  "options": [
+   "0.60 m/s",
+   "10 m/s",
+   "36 m/s",
+   "600 m/s"
+  ],
+  "answer": "B",
+  "explanation": "The distance is 15 000 m and the time is 25 × 60 = 1500 s, so the gradient is 15 000 ÷ 1500 = 10 m/s. The value 0.60 is in kilometres per minute and 36 is in kilometres per hour."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-1.2.6",
+  "difficulty": "Standard",
+  "prompt": "The distance–time graph of a trail runner is made of straight lines joining these points:\n\nA (0 s, 0 m)\nB (400 s, 1600 m)\nC (500 s, 1600 m)\nD (900 s, 2800 m)\n\nCalculate the runner's speed in sections AB and CD. State what happens in section BC.",
+  "marks": 4,
+  "model_answer": "Speed is the gradient of the line. In AB the speed is 1600 ÷ 400 = 4.0 m/s. In CD the speed is (2800 − 1600) ÷ (900 − 500) = 1200 ÷ 400 = 3.0 m/s. In BC the distance does not change, so the runner is at rest for 100 s.",
+  "mark_scheme": "AB: 4.0 m/s (1); CD: uses change in distance 1200 m and change in time 400 s (1); 3.0 m/s (1); at rest in BC (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.2.11",
+  "difficulty": "Standard",
+  "prompt": "The speed–time graph of a motorcycle is a straight line from (2.0 s, 6.0 m/s) to (8.0 s, 21 m/s).\n\nWhat is the acceleration of the motorcycle?",
+  "options": [
+   "0.40 m/s²",
+   "2.5 m/s²",
+   "2.6 m/s²",
+   "3.5 m/s²"
+  ],
+  "answer": "B",
+  "explanation": "Acceleration is the gradient: (21 − 6.0) ÷ (8.0 − 2.0) = 15 ÷ 6.0 = 2.5 m/s². Dividing the end values, 21 ÷ 8.0, gives 2.6 m/s² and ignores the starting point of the line."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.2.11",
+  "difficulty": "ExamLevel",
+  "prompt": "One section of the speed–time graph of an underground train is a straight line with a gradient of 0.50 m/s². The section lasts 12 s and begins at a speed of 4.0 m/s.\n\nWhat is the speed at the end of the section?",
+  "options": [
+   "6.0 m/s",
+   "10 m/s",
+   "24 m/s",
+   "28 m/s"
+  ],
+  "answer": "B",
+  "explanation": "The gradient is the acceleration, so the speed changes by 0.50 × 12 = 6.0 m/s. Adding the starting speed gives 10 m/s. Stopping at 6.0 m/s leaves out the speed the train already had."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-1.2.11",
+  "difficulty": "Standard",
+  "prompt": "The speed–time graph of a dog sled is made of two straight lines. The first joins (0 s, 0 m/s) to (4.0 s, 6.0 m/s). The second joins (4.0 s, 6.0 m/s) to (9.0 s, 8.5 m/s).\n\nCalculate the acceleration in each stage, and state how the graph lets you see which is larger without a calculation.",
+  "marks": 4,
+  "model_answer": "First stage: 6.0 ÷ 4.0 = 1.5 m/s². Second stage: (8.5 − 6.0) ÷ (9.0 − 4.0) = 2.5 ÷ 5.0 = 0.50 m/s². The first line is steeper, and a steeper speed–time line means a larger acceleration.",
+  "mark_scheme": "1.5 m/s² (1); uses change in speed 2.5 m/s and change in time 5.0 s for the second stage (1); 0.50 m/s² (1); the steeper line has the larger acceleration (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.2.7",
+  "difficulty": "Standard",
+  "prompt": "A horse accelerates uniformly from rest to 8.0 m/s in 5.0 s, then gallops at 8.0 m/s for another 10 s.\n\nHow far does it travel in the 15 s?",
+  "options": [
+   "60 m",
+   "80 m",
+   "100 m",
+   "120 m"
+  ],
+  "answer": "C",
+  "explanation": "The area is a triangle plus a rectangle: ½ × 5.0 × 8.0 + 10 × 8.0 = 20 + 80 = 100 m. Using 8.0 × 15 = 120 m treats the horse as if it had been at full speed from the start."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.2.7",
+  "difficulty": "ExamLevel",
+  "prompt": "The speed of a patrol boat increases uniformly from 4.0 m/s to 10 m/s in 6.0 s.\n\nHow far does the boat travel in this time?",
+  "options": [
+   "18 m",
+   "30 m",
+   "42 m",
+   "60 m"
+  ],
+  "answer": "C",
+  "explanation": "The area under the line is a rectangle, 4.0 × 6.0 = 24 m, plus a triangle, ½ × 6.0 × 6.0 = 18 m, giving 42 m. Using ½ × 6.0 × 10 = 30 m would be right only if the boat had started from rest."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-1.2.7",
+  "difficulty": "ExamLevel",
+  "prompt": "A monorail train accelerates uniformly from rest to 20 m/s in 40 s. It then travels at 20 m/s before slowing uniformly to rest in the final 30 s. The whole journey takes 130 s.\n\nCalculate the distance between the two stations by finding the area under the speed–time graph.",
+  "marks": 4,
+  "model_answer": "The time at constant speed is 130 − 40 − 30 = 60 s. Area while speeding up = ½ × 40 × 20 = 400 m. Area at constant speed = 60 × 20 = 1200 m. Area while slowing down = ½ × 30 × 20 = 300 m. Total distance = 400 + 1200 + 300 = 1900 m.",
+  "mark_scheme": "60 s at constant speed (1); a triangle area found correctly, 400 m or 300 m (1); rectangle area 1200 m (1); total 1900 m (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.2.12",
+  "difficulty": "Standard",
+  "prompt": "A lorry travelling along a straight road slows uniformly from 22 m/s to 10 m/s in 4.0 s.\n\nWhat is its acceleration?",
+  "options": [
+   "$-8.0$ m/s²",
+   "$-3.0$ m/s²",
+   "$3.0$ m/s²",
+   "$8.0$ m/s²"
+  ],
+  "answer": "B",
+  "explanation": "Acceleration = (final velocity − initial velocity) ÷ time = (10 − 22) ÷ 4.0 = −3.0 m/s². The minus sign is needed because the velocity is decreasing."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.2.12",
+  "difficulty": "Standard",
+  "prompt": "A ferry has an acceleration of −0.80 m/s². How long does it take to slow from 9.0 m/s to 5.0 m/s?",
+  "options": [
+   "3.2 s",
+   "5.0 s",
+   "11 s",
+   "18 s"
+  ],
+  "answer": "B",
+  "explanation": "The change in velocity is 5.0 − 9.0 = −4.0 m/s, so the time is −4.0 ÷ −0.80 = 5.0 s. Using 9.0 m/s as the change, which gives 11 s, would be the time to stop completely."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-1.2.12",
+  "difficulty": "ExamLevel",
+  "prompt": "A bobsleigh crosses the finish line at 32 m/s. The brakes then give it a constant acceleration of −4.5 m/s².",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State what the minus sign tells you about the motion.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the speed of the bobsleigh 3.0 s after it crosses the finish line.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Calculate the total time the bobsleigh takes to stop after crossing the finish line.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The acceleration is in the opposite direction to the motion, so the bobsleigh is slowing down.\n(b) Change in velocity = −4.5 × 3.0 = −13.5 m/s. Speed = 32 − 13.5 = 18.5 m/s.\n(c) To stop, the change in velocity is −32 m/s. Time = −32 ÷ −4.5 = 7.1 s.",
+  "mark_scheme": "(a) it is decelerating, or its velocity is decreasing (1). (b) change in velocity of 13.5 m/s (1); 18.5 m/s (1). (c) uses 32 ÷ 4.5 (1); 7.1 s (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.2.8",
+  "difficulty": "Intro",
+  "prompt": "Near the surface of the Earth, the acceleration of free fall is about 9.8 m/s². What does this mean for a falling stone when air resistance is negligible?",
+  "options": [
+   "It falls 9.8 m in every second",
+   "It falls at a steady speed of 9.8 m/s",
+   "Its speed rises by 9.8 m/s in each second",
+   "Its acceleration rises by 9.8 m/s² in each second"
+  ],
+  "answer": "C",
+  "explanation": "Acceleration is the change in velocity per unit time, so the stone gains 9.8 m/s of speed every second. The distance fallen in each second gets larger because the stone is getting faster."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.2.8",
+  "difficulty": "Standard",
+  "prompt": "A coconut has three times the mass of an apple. Both fall from the same tree, and air resistance is negligible.\n\nWhat are their accelerations?",
+  "options": [
+   "Apple 3.3 m/s², coconut 9.8 m/s²",
+   "Apple 9.8 m/s², coconut 9.8 m/s²",
+   "Apple 9.8 m/s², coconut 29 m/s²",
+   "Apple 29 m/s², coconut 9.8 m/s²"
+  ],
+  "answer": "B",
+  "explanation": "The acceleration of free fall near the Earth's surface is about 9.8 m/s² for every object, whatever its mass. It is a common mistake to think that a heavier object must accelerate more."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.2.8",
+  "difficulty": "Standard",
+  "prompt": "A climber drops a metal bolt from rest. A motion sensor records its speed.\n\nTime in s: 0.20, 0.40, 0.60\nSpeed in m/s: 1.95, 3.90, 5.90\n\nShow that these results agree with the accepted acceleration of free fall near the surface of the Earth.",
+  "marks": 3,
+  "model_answer": "The accepted value is about 9.8 m/s² and it is constant. From the data, 1.95 ÷ 0.20 = 9.75 m/s², 3.90 ÷ 0.40 = 9.75 m/s² and 5.90 ÷ 0.60 = 9.83 m/s². The three values are almost the same and all are close to 9.8 m/s², so the results agree.",
+  "mark_scheme": "states the accepted value, about 9.8 m/s² (1); calculates at least two accelerations correctly from speed ÷ time (1); values are nearly equal and close to 9.8 m/s², so the acceleration is constant and agrees (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.2.13",
+  "difficulty": "Standard",
+  "prompt": "A feather and a steel nut are released together inside a tall tube from which all the air has been removed.\n\nWhich describes their motion?",
+  "options": [
+   "They fall together at the same constant speed",
+   "They fall together with the same acceleration",
+   "The nut falls with a greater acceleration",
+   "The feather quickly reaches a terminal velocity"
+  ],
+  "answer": "B",
+  "explanation": "With no air there is no air resistance, so both have the acceleration of free fall and stay level. They keep speeding up all the way down, because nothing balances their weight."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.2.13",
+  "difficulty": "Standard",
+  "prompt": "A glass bead is released from rest in a tall jar of thick syrup and falls until it reaches terminal velocity.\n\nWhat happens to the size of its acceleration as it falls?",
+  "options": [
+   "It stays at 9.8 m/s² throughout",
+   "It increases until the bead reaches terminal velocity",
+   "It decreases from its largest value to zero",
+   "It is zero throughout the fall"
+  ],
+  "answer": "C",
+  "explanation": "Resistance from the syrup grows as the bead gets faster, so the resultant force and the acceleration become smaller. At terminal velocity the forces balance and the acceleration is zero."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.2.13",
+  "difficulty": "ExamLevel",
+  "prompt": "An aid crate is falling at terminal velocity when its parachute opens. The air is still.\n\nDescribe and explain the motion of the crate from just before the parachute opens until just before it lands. Refer to the forces acting on it.",
+  "marks": 6,
+  "model_answer": "Before the parachute opens, the air resistance on the crate is equal to its weight, so there is no resultant force and it falls at constant speed. When the parachute opens, the air resistance becomes much larger than the weight. The resultant force is now upwards, so the crate decelerates while still moving down. As its speed falls, the air resistance falls too. Eventually the air resistance equals the weight again, and the crate falls at a new terminal velocity that is lower than the first.",
+  "mark_scheme": "before opening, air resistance equals weight, so speed is constant (1); opening the parachute increases air resistance (1); resultant force is upwards, so the crate decelerates while still falling (1); air resistance decreases as speed decreases (1); air resistance becomes equal to weight again (1); new, lower terminal velocity (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.3.1",
+  "difficulty": "Intro",
+  "prompt": "Which action changes the mass of a loaf of bread?",
+  "options": [
+   "Squeezing it into a smaller shape",
+   "Cutting off a slice and removing it",
+   "Carrying it to the top of a mountain",
+   "Dropping it so that it accelerates"
+  ],
+  "answer": "B",
+  "explanation": "Mass measures the quantity of matter in an object. Only removing a slice takes matter away. Squeezing changes the volume, not the amount of matter."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.3.1",
+  "difficulty": "Standard",
+  "prompt": "A bag of tools has a mass of 12 kg on Earth. It is taken to the International Space Station, where it floats freely in the cabin.\n\nWhat is the mass of the bag, measured by an astronaut beside it?",
+  "options": [
+   "0 kg",
+   "1.2 kg",
+   "12 kg",
+   "118 kg"
+  ],
+  "answer": "C",
+  "explanation": "The bag still contains the same quantity of matter, so its mass is still 12 kg. Floating does not mean that matter has disappeared. The figure 118 comes from calculating the weight on Earth in newtons."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.3.1",
+  "difficulty": "Standard",
+  "prompt": "An empty steel diving cylinder has a mass of 11.0 kg. After air is pumped in, its mass is 13.6 kg.\n\nExplain what the increase in mass shows, and predict the mass of the cylinder when half of the air has been used.",
+  "marks": 3,
+  "model_answer": "Mass is a measure of the quantity of matter in an object. The increase of 2.6 kg is the mass of the air that was pumped in, which shows that a gas is matter and has mass. When half the air has gone, 1.3 kg of it is left, so the mass is 11.0 + 1.3 = 12.3 kg.",
+  "mark_scheme": "mass is a measure of the quantity of matter (1); the extra 2.6 kg is the matter in the added air (1); 12.3 kg (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.3.2",
+  "difficulty": "Intro",
+  "prompt": "What is the weight of a parked scooter?",
+  "options": [
+   "The amount of matter in the scooter",
+   "The gravitational force on the scooter",
+   "The upward push of the ground on the scooter",
+   "The downward push of the air on the scooter"
+  ],
+  "answer": "B",
+  "explanation": "Weight is the gravitational force on an object that has mass. The amount of matter is its mass, and the upward push of the ground is a different force that supports the scooter."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.3.2",
+  "difficulty": "Standard",
+  "prompt": "A netball is thrown vertically upwards and then caught. In which direction does its weight act while it is in the air?",
+  "options": [
+   "Upwards while rising and downwards while falling",
+   "Downwards while falling, and it is zero while rising",
+   "Downwards, except at the highest point where it is zero",
+   "Downwards at every point of the flight"
+  ],
+  "answer": "D",
+  "explanation": "Weight is the gravitational force on the ball. It acts towards the Earth all the time, whichever way the ball is moving, and it does not vanish at the highest point."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A helium balloon rises when it is let go. A learner says: \"The balloon goes up, so it cannot have any weight.\"\n\nExplain why the learner is wrong, and why the balloon can still rise.",
+  "marks": 3,
+  "model_answer": "The rubber and the helium both have mass. Weight is the gravitational force on an object that has mass, so the balloon has a weight, acting downwards. It rises because the air exerts an upward force on it that is greater than its weight.",
+  "mark_scheme": "the balloon and the helium have mass (1); weight is the gravitational force on a mass, so the balloon has weight (1); it rises because an upward force from the air is greater than the weight (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.3.5",
+  "difficulty": "Standard",
+  "prompt": "A space probe passes through a point between the Earth and the Moon where the resultant gravitational field strength is zero.\n\nWhat are the mass and the weight of the probe at this point, compared with their values on Earth?",
+  "options": [
+   "Mass the same, weight zero",
+   "Mass zero, weight the same",
+   "Mass zero, weight zero",
+   "Mass the same, weight the same"
+  ],
+  "answer": "A",
+  "explanation": "Weight is the effect of a gravitational field on a mass. With no resultant field there is no weight, but the probe still contains the same matter, so its mass is unchanged."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Rock P weighs 60 N on a planet where the gravitational field strength is 12 N/kg. Rock Q weighs 60 N on a moon where it is 4.0 N/kg.\n\nHow do the masses of the rocks compare?",
+  "options": [
+   "The mass of Q is one third of the mass of P",
+   "The mass of Q is equal to the mass of P",
+   "The mass of Q is three times the mass of P",
+   "The mass of Q is eight times the mass of P"
+  ],
+  "answer": "C",
+  "explanation": "The mass is weight ÷ field strength: 60 ÷ 12 = 5.0 kg for P and 60 ÷ 4.0 = 15 kg for Q. The weaker field needs a larger mass to produce the same weight. Equal weights mean equal masses only in the same field."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.3.5",
+  "difficulty": "Standard",
+  "prompt": "A geologist's hammer has a mass of 2.5 kg. Its weight is 24.5 N on Earth and 4.0 N on the Moon.\n\nUse the idea of a gravitational field to explain why the weights are different, and calculate the gravitational field strength on the Moon.",
+  "marks": 4,
+  "model_answer": "Weight is the effect of a gravitational field on a mass. The mass of the hammer is 2.5 kg in both places, but the gravitational field on the Moon is weaker than the field on Earth, so the force on the hammer is smaller there. On the Moon, g = W ÷ m = 4.0 ÷ 2.5 = 1.6 N/kg.",
+  "mark_scheme": "weight is the force on a mass in a gravitational field (1); the mass is the same but the field on the Moon is weaker (1); uses 4.0 ÷ 2.5 (1); 1.6 N/kg (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.3.3",
+  "difficulty": "Standard",
+  "prompt": "A sack of maize meal has a weight of 441 N on Earth. What is its mass?",
+  "options": [
+   "45 kg",
+   "431 kg",
+   "441 kg",
+   "4320 kg"
+  ],
+  "answer": "A",
+  "explanation": "m = W ÷ g = 441 ÷ 9.8 = 45 kg. Multiplying by 9.8 gives 4320, which uses the equation the wrong way round."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "An astronaut on Mars drops a spanner and finds that it accelerates at 3.7 m/s². What is the weight on Mars of a battery of mass 5.0 kg?",
+  "options": [
+   "1.4 N",
+   "8.7 N",
+   "18.5 N",
+   "49 N"
+  ],
+  "answer": "C",
+  "explanation": "The acceleration of free fall is equivalent to the gravitational field strength, so g on Mars is 3.7 N/kg and W = 5.0 × 3.7 = 18.5 N. The value 49 N is the weight on Earth."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-1.3.3",
+  "difficulty": "Standard",
+  "prompt": "A lander on Titan, a moon of Saturn, hangs two masses in turn from a newton meter. A 2.0 kg mass has a weight of 2.70 N and a 5.0 kg mass has a weight of 6.75 N.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Define gravitational field strength.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Use both sets of readings to show that the gravitational field strength at this place is 1.35 N/kg.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "State the acceleration of a stone falling freely at this place.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Gravitational field strength is the force per unit mass.\n(b) g = W ÷ m. For the first mass, 2.70 ÷ 2.0 = 1.35 N/kg. For the second, 6.75 ÷ 5.0 = 1.35 N/kg.\n(c) 1.35 m/s², because gravitational field strength is equivalent to the acceleration of free fall.",
+  "mark_scheme": "(a) force per unit mass (1). (b) 2.70 ÷ 2.0 = 1.35 (1); 6.75 ÷ 5.0 = 1.35 (1). (c) 1.35 m/s² (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "On Earth, a bag of rice on one pan of an equal-arm balance is exactly balanced by a 3.0 kg standard mass on the other pan. The whole arrangement is taken to the Moon, where gravity is weaker.\n\nWhat happens to the balance?",
+  "options": [
+   "It stays level",
+   "It tips towards the rice",
+   "It tips towards the standard mass",
+   "It balances only with a 0.5 kg mass instead"
+  ],
+  "answer": "A",
+  "explanation": "The weight of the rice and the weight of the standard mass fall in the same proportion, so they are still equal. The balance compares masses and gives the same result wherever there is gravity."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.3.4",
+  "difficulty": "Standard",
+  "prompt": "An orange and a 50 g mass on one pan of an equal-arm balance are exactly balanced by a 200 g mass and a 20 g mass on the other pan.\n\nWhat is the mass of the orange?",
+  "options": [
+   "150 g",
+   "170 g",
+   "220 g",
+   "270 g"
+  ],
+  "answer": "B",
+  "explanation": "The masses on the two pans are equal, so the orange has a mass of 200 + 20 − 50 = 170 g. Adding the 50 g instead of subtracting it gives 270 g."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.3.4",
+  "difficulty": "Standard",
+  "prompt": "You are given two sealed parcels, a balance with two equal arms and pans, and a box of standard masses.\n\nDescribe how to find out which parcel is heavier, and then how to find the mass of the heavier parcel.",
+  "marks": 4,
+  "model_answer": "Put one parcel on each pan. The pan that goes down holds the parcel with the greater weight, so it also has the greater mass. Take off the lighter parcel and add standard masses to the empty pan until the beam is level. The mass of the heavier parcel is equal to the total of the standard masses.",
+  "mark_scheme": "place one parcel on each pan (1); the pan that goes down holds the heavier parcel (1); replace the lighter parcel with standard masses until the beam is level (1); mass of the parcel equals the total of the standard masses (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.4.1",
+  "difficulty": "Intro",
+  "prompt": "A bottle holds 500 cm³ of sunflower oil. The mass of the oil is 460 g. What is the density of the oil?",
+  "options": [
+   "0.92 g/cm³",
+   "1.09 g/cm³",
+   "40 g/cm³",
+   "960 g/cm³"
+  ],
+  "answer": "A",
+  "explanation": "Density = mass ÷ volume = 460 ÷ 500 = 0.92 g/cm³. Dividing the volume by the mass gives 1.09, which is the wrong way up."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.4.1",
+  "difficulty": "Standard",
+  "prompt": "A granite worktop is 3.0 m long, 0.60 m wide and 0.030 m thick. The density of granite is 2700 kg/m³.\n\nWhat is the mass of the worktop?",
+  "options": [
+   "14.6 kg",
+   "146 kg",
+   "1460 kg",
+   "4860 kg"
+  ],
+  "answer": "B",
+  "explanation": "The volume is 3.0 × 0.60 × 0.030 = 0.054 m³, so the mass is 2700 × 0.054 = 146 kg. Leaving out the thickness gives 4860 kg."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-1.4.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A bracelet is sold as pure gold. Its mass is 57.9 g and its volume is 3.9 cm³. The density of pure gold is 19.3 g/cm³.\n\nDefine density. Use a calculation to decide whether the bracelet is pure gold, and calculate the volume that a pure gold bracelet of the same mass would have.",
+  "marks": 4,
+  "model_answer": "Density is mass per unit volume. The density of the bracelet is 57.9 ÷ 3.9 = 14.8 g/cm³. This is well below 19.3 g/cm³, so the bracelet is not pure gold. A pure gold bracelet of the same mass would have a volume of 57.9 ÷ 19.3 = 3.0 cm³.",
+  "mark_scheme": "mass per unit volume (1); 14.8 g/cm³ (1); this is not 19.3 g/cm³, so it is not pure gold (1); 3.0 cm³ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.4.2",
+  "difficulty": "Standard",
+  "prompt": "An empty measuring cylinder has a mass of 84.0 g. With 60.0 cm³ of glycerol in it, the total mass is 159.6 g.\n\nWhat is the density of the glycerol?",
+  "options": [
+   "0.79 g/cm³",
+   "1.26 g/cm³",
+   "1.40 g/cm³",
+   "2.66 g/cm³"
+  ],
+  "answer": "B",
+  "explanation": "The mass of the liquid alone is 159.6 − 84.0 = 75.6 g, and 75.6 ÷ 60.0 = 1.26 g/cm³. Forgetting to subtract the mass of the cylinder gives 2.66 g/cm³."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.4.2",
+  "difficulty": "ExamLevel",
+  "prompt": "The volume of a rough pebble is found by lowering it into water in a measuring cylinder. Several air bubbles stay stuck to the pebble under the water.\n\nHow does this affect the results?",
+  "options": [
+   "Measured volume too large, calculated density too large",
+   "Measured volume too large, calculated density too small",
+   "Measured volume too small, calculated density too large",
+   "Measured volume too small, calculated density too small"
+  ],
+  "answer": "B",
+  "explanation": "The bubbles push extra water aside, so the volume reading is too large. Density is mass divided by volume, so dividing by too large a volume gives a density that is too small."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-1.4.2",
+  "difficulty": "Standard",
+  "prompt": "A learner wants to find the density of the metal in an old door key.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how to measure the mass and the volume of the key, using a balance, a measuring cylinder, water and thin thread.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "The mass of the key is 25.5 g. The water level rises from 40.0 cm³ to 43.0 cm³. Calculate the density of the metal.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Measure the mass of the dry key on the balance. Pour enough water into the measuring cylinder to cover the key and read the level at the bottom of the meniscus with your eye at the same height. Lower the key on the thread until it is completely under the water and read the new level. The volume of the key is the second reading minus the first.\n(b) Volume = 43.0 − 40.0 = 3.0 cm³. Density = 25.5 ÷ 3.0 = 8.5 g/cm³.",
+  "mark_scheme": "(a) mass measured on the balance (1); first water level read (1); key fully submerged and new level read (1); volume is the difference between the readings (1). (b) volume 3.0 cm³ (1); 8.5 g/cm³ (1)"
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-1.4.2",
+  "difficulty": "Intro",
+  "prompt": "A new bar of soap is a rectangular block. It measures 8.0 cm by 5.0 cm by 2.5 cm, and a balance shows that its mass is 112 g.\n\nCalculate the density of the soap. State the instrument used to measure the sides.",
+  "marks": 3,
+  "model_answer": "The sides are measured with a ruler. The volume is 8.0 × 5.0 × 2.5 = 100 cm³. Density = mass ÷ volume = 112 ÷ 100 = 1.12 g/cm³.",
+  "mark_scheme": "ruler, or calipers (1); volume 100 cm³ (1); 1.12 g/cm³ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.4.3",
+  "difficulty": "Standard",
+  "prompt": "A solid plastic block has a mass of 255 g and a volume of 300 cm³. It is placed in four liquids in turn, and it sinks in only one of them.\n\nIn which liquid does the block sink?",
+  "options": [
+   "Brine, density 1.20 g/cm³",
+   "Water, density 1.00 g/cm³",
+   "Olive oil, density 0.92 g/cm³",
+   "Ethanol, density 0.79 g/cm³"
+  ],
+  "answer": "D",
+  "explanation": "The density of the block is 255 ÷ 300 = 0.85 g/cm³. An object sinks in a liquid that is less dense than itself, and only ethanol is less dense than 0.85 g/cm³."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.4.3",
+  "difficulty": "Standard",
+  "prompt": "A solid cork mat floats on water. It is cut into one large piece and one small piece, and both are put back in the water.\n\nWhat happens?",
+  "options": [
+   "Both pieces float",
+   "Both pieces sink",
+   "Only the small piece floats",
+   "Only the large piece floats"
+  ],
+  "answer": "A",
+  "explanation": "Cutting the mat changes the mass and volume of each piece but not the density of the cork. The density is still less than that of water, so both pieces float. Size does not decide it."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-1.4.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A sealed ocean sensor has a mass of 5.40 kg and a volume of 0.00500 m³. The density of the seawater is 1030 kg/m³.\n\nShow that the sensor sinks. Then calculate how much mass must be removed from inside the sensor, without changing its volume, to make its density equal to that of the seawater.",
+  "marks": 4,
+  "model_answer": "The density of the sensor is 5.40 ÷ 0.00500 = 1080 kg/m³. This is greater than 1030 kg/m³, so the sensor sinks. To have the same density as the seawater its mass must be 1030 × 0.00500 = 5.15 kg. The mass to remove is 5.40 − 5.15 = 0.25 kg.",
+  "mark_scheme": "density of the sensor 1080 kg/m³ (1); greater than the density of the seawater, so it sinks (1); mass needed 5.15 kg (1); 0.25 kg (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.4.4",
+  "difficulty": "Intro",
+  "prompt": "Three liquids that do not mix are poured into a tall jar and left to settle. Their densities are X 1.3 g/cm³, Y 0.8 g/cm³ and Z 1.1 g/cm³.\n\nWhat is the order of the layers from top to bottom?",
+  "options": [
+   "X, Z, Y",
+   "Y, X, Z",
+   "Y, Z, X",
+   "Z, Y, X"
+  ],
+  "answer": "C",
+  "explanation": "A less dense liquid floats on a denser one, so the densities must increase downwards: 0.8, 1.1, 1.3. Listing the densest first gives the order upside down."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.4.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A jar contains 120 cm³ of liquid M, which has a mass of 96 g. Then 50 cm³ of liquid L, with a mass of 44 g, is added. The liquids do not mix.\n\nWhere does L settle, and why?",
+  "options": [
+   "Above M, because L has the smaller mass",
+   "Above M, because L has the smaller volume",
+   "Below M, because L has the greater density",
+   "Below M, because L was added after M"
+  ],
+  "answer": "C",
+  "explanation": "The density of L is 44 ÷ 50 = 0.88 g/cm³ and the density of M is 96 ÷ 120 = 0.80 g/cm³. L is denser, so it sinks below M even though there is less of it."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.4.4",
+  "difficulty": "ExamLevel",
+  "prompt": "An oil that does not mix with water has a density of 1010 kg/m³. It leaks into a river, where the water has a density of 1000 kg/m³. The river carries some of the oil out to sea, where the water has a density of 1025 kg/m³.\n\nPredict where the oil is found in the river and in the sea, explain each prediction, and suggest why the leak is harder to notice in the river.",
+  "marks": 4,
+  "model_answer": "In the river the oil is denser than the water, 1010 compared with 1000 kg/m³, so it sinks to the river bed. In the sea the oil is less dense than the water, 1010 compared with 1025 kg/m³, so it floats on the surface. The leak is harder to notice in the river because the oil is hidden at the bottom instead of forming a layer on top.",
+  "mark_scheme": "sinks in the river (1); floats in the sea (1); both explained by comparing the density of the oil with the density of the water (1); in the river the oil is under the water, not on the surface (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.1.9",
+  "difficulty": "Standard",
+  "prompt": "A spring is 12.0 cm long when unloaded and 17.0 cm long when a load of 8.0 N hangs from it. The limit of proportionality is not passed.\n\nWhat is the spring constant?",
+  "options": [
+   "0.47 N/cm",
+   "0.63 N/cm",
+   "1.6 N/cm",
+   "40 N/cm"
+  ],
+  "answer": "C",
+  "explanation": "The extension is 17.0 − 12.0 = 5.0 cm, so k = F ÷ x = 8.0 ÷ 5.0 = 1.6 N/cm. Using the full stretched length instead of the extension gives 0.47 N/cm."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.1.9",
+  "difficulty": "ExamLevel",
+  "prompt": "A bunch of bananas of mass 1.5 kg hangs from a spring in a shop scale. The spring constant is 250 N/m.\n\nWhat is the extension of the spring?",
+  "options": [
+   "0.60 cm",
+   "5.9 cm",
+   "17 cm",
+   "37 cm"
+  ],
+  "answer": "B",
+  "explanation": "The load is the weight, 1.5 × 9.8 = 14.7 N, so x = F ÷ k = 14.7 ÷ 250 = 0.059 m = 5.9 cm. Using the mass in place of the force gives 0.60 cm."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-1.5.1.9",
+  "difficulty": "ExamLevel",
+  "prompt": "A baby bouncer hangs from a door frame on a spring with a spring constant of 320 N/m. The unstretched spring is 0.55 m long. A baby of mass 9.6 kg sits still in the bouncer. The mass of the seat can be ignored.\n\nDefine spring constant and calculate the length of the stretched spring.",
+  "marks": 4,
+  "model_answer": "The spring constant is the force per unit extension. The load is the weight of the baby, W = 9.6 × 9.8 = 94 N. The extension is x = F ÷ k = 94 ÷ 320 = 0.29 m. The stretched length is 0.55 + 0.29 = 0.84 m.",
+  "mark_scheme": "force per unit extension (1); load of 94 N (1); extension 0.29 m (1); length 0.84 m (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.1.1",
+  "difficulty": "Intro",
+  "prompt": "In which example is the main effect of the force a change in the shape of an object?",
+  "options": [
+   "Kicking a stationary ball along the ground",
+   "Pressing a lump of dough flat",
+   "Steering a moving bicycle round a corner",
+   "Pulling a sledge from rest"
+  ],
+  "answer": "B",
+  "explanation": "Pressing the dough changes its shape. In the other examples the main effect of the force is to change the motion of the object, either its speed or its direction."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.1.1",
+  "difficulty": "Standard",
+  "prompt": "A climbing rope is 30.0 m long. When a climber hangs at rest from its lower end, the rope is 32.1 m long.\n\nWhy is the rope longer?",
+  "options": [
+   "The climber's mass has been added to the rope",
+   "Forces pull on the rope at both ends",
+   "The resultant force on the rope is downwards",
+   "The matter in the rope has increased"
+  ],
+  "answer": "B",
+  "explanation": "The climber pulls down on one end and the support pulls up on the other, so the rope is stretched. It is at rest, so the resultant force on it is zero, and no matter has been added."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.5.1.1",
+  "difficulty": "Standard",
+  "prompt": "An engineer tests a flexible plastic strip in four ways:\n\nP: pulls the two ends apart\nQ: pushes the two ends towards each other without the strip bending\nR: rests the ends on two blocks and pushes down on the middle\nS: turns the two ends in opposite directions\n\nState the change that the forces produce in the strip in each test.",
+  "marks": 4,
+  "model_answer": "In P the strip is stretched, so it becomes longer. In Q it is compressed, so it becomes shorter. In R it bends. In S it is twisted.",
+  "mark_scheme": "P stretched or longer (1); Q compressed or shorter (1); R bent (1); S twisted (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.1.10",
+  "difficulty": "Standard",
+  "prompt": "A wire is loaded in steps and its extension is measured.\n\nLoad in N: 0, 1, 2, 3, 4, 5, 6\nExtension in mm: 0, 1.5, 3.0, 4.5, 6.0, 8.1, 11.2\n\nWhere is the limit of proportionality?",
+  "options": [
+   "Between 0 N and 1 N",
+   "Between 2 N and 3 N",
+   "Between 4 N and 5 N",
+   "Between 5 N and 6 N"
+  ],
+  "answer": "C",
+  "explanation": "Up to 4 N, every extra newton adds 1.5 mm. The step from 4 N to 5 N adds 2.1 mm, so extension has stopped being proportional to load somewhere in that step."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.1.10",
+  "difficulty": "Standard",
+  "prompt": "Where on a load–extension graph is the limit of proportionality?",
+  "options": [
+   "Where the line through the origin stops being straight",
+   "Where the line first leaves the origin",
+   "Where the plotted load is greatest",
+   "Where the wire finally breaks"
+  ],
+  "answer": "A",
+  "explanation": "Extension is proportional to load only while the line is straight and passes through the origin. The limit is the point where it starts to curve, which normally comes well before the wire breaks."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-1.5.1.10",
+  "difficulty": "ExamLevel",
+  "prompt": "A nylon fishing line is tested by hanging loads from it.\n\nLoad in N: 10, 20, 30, 40\nExtension in mm: 4.0, 8.0, 12.0, 17.0",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State what is meant by the limit of proportionality.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Use the data to show that the limit of proportionality has been passed at 40 N.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "A learner uses the first reading to predict an extension of 20.0 mm for a load of 50 N. Explain whether the true extension is likely to be smaller than, equal to or greater than this.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) It is the point beyond which extension is no longer proportional to load.\n(b) Up to 30 N the extension is 4.0 mm for every 10 N, so 40 N should give 16.0 mm. The measured extension is 17.0 mm, so it is no longer proportional to the load.\n(c) The prediction assumes that the extension is still proportional to load at 50 N. Beyond the limit each extra 10 N gives more than 4.0 mm, so the true extension is likely to be greater than 20.0 mm.",
+  "mark_scheme": "(a) the point beyond which extension is not proportional to load (1). (b) extension is 4.0 mm per 10 N up to 30 N (1); 40 N should give 16.0 mm but gives 17.0 mm (1). (c) greater than 20.0 mm (1); the prediction assumes proportionality, but beyond the limit each extra newton gives a larger extension (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.1.2",
+  "difficulty": "Standard",
+  "prompt": "A learner loads a spring and plots a graph with load on the horizontal axis. The points lie on a straight line, but the line meets the vertical axis at 6 cm instead of passing through the origin.\n\nWhat is the most likely reason?",
+  "options": [
+   "The spring was overloaded at the start",
+   "The length was plotted instead of the extension",
+   "The loads were added in unequal steps",
+   "The spring constant changed with each load"
+  ],
+  "answer": "B",
+  "explanation": "With no load the extension is zero, so a load–extension line starts at the origin. A value of 6 cm at zero load is the unstretched length of the spring. Unequal loads would still give a line through the origin."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.1.2",
+  "difficulty": "Intro",
+  "prompt": "A spring hangs beside a vertical ruler. Which step reduces parallax error when the position of the bottom of the spring is read?",
+  "options": [
+   "Reading the ruler with the eye level with the pointer",
+   "Using smaller loads and adding them one at a time",
+   "Waiting until the spring has stopped bouncing",
+   "Repeating each reading while the loads are removed"
+  ],
+  "answer": "A",
+  "explanation": "Parallax error comes from looking at the scale at an angle, so the eye must be level with the pointer. The other steps are good practice, but they deal with different errors."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.5.1.2",
+  "difficulty": "Standard",
+  "prompt": "Describe an experiment to obtain the data for a load–extension graph for a steel spring. State the measurements you would take, how you would find the extension, and the shape of graph you expect if the spring is not overloaded.",
+  "marks": 6,
+  "model_answer": "Hang the spring from a clamp and stand, with a ruler fixed vertically beside it. Measure the length of the spring with no load. Hang a known load, such as 1 N, from the spring, wait until it is still, and measure the new length. Repeat for several more loads, adding 1 N each time. For each load, the extension is the stretched length minus the original length. Plot a graph of extension against load. It should be a straight line through the origin.",
+  "mark_scheme": "spring hung from a support with a ruler beside it (1); original length measured with no load (1); known load added and new length measured (1); repeated for several different loads (1); extension equals stretched length minus original length (1); straight line through the origin (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.1.11",
+  "difficulty": "Standard",
+  "prompt": "A shopper pushes a loaded trolley of mass 25 kg with a horizontal force of 40 N. The friction force on the trolley is 15 N.\n\nWhat is the acceleration of the trolley?",
+  "options": [
+   "0.60 m/s²",
+   "1.0 m/s²",
+   "1.6 m/s²",
+   "2.2 m/s²"
+  ],
+  "answer": "B",
+  "explanation": "The resultant force is 40 − 15 = 25 N, so a = F ÷ m = 25 ÷ 25 = 1.0 m/s². Ignoring friction gives 1.6 m/s²."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.1.11",
+  "difficulty": "Standard",
+  "prompt": "A taxi is moving east along a straight road and is slowing down.\n\nWhat are the directions of the resultant force on the taxi and of its acceleration?",
+  "options": [
+   "Force east, acceleration east",
+   "Force east, acceleration west",
+   "Force west, acceleration east",
+   "Force west, acceleration west"
+  ],
+  "answer": "D",
+  "explanation": "The taxi loses speed, so its acceleration is opposite to its motion, towards the west. The resultant force is always in the same direction as the acceleration, so it is west too."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-1.5.1.11",
+  "difficulty": "ExamLevel",
+  "prompt": "A model rocket of mass 0.40 kg stands on its launch pad. Its engine produces an upward force of 9.0 N.\n\nCalculate the acceleration of the rocket at the moment it leaves the pad, and state its direction.",
+  "marks": 4,
+  "model_answer": "The weight of the rocket is 0.40 × 9.8 = 3.92 N downwards. The resultant force is 9.0 − 3.92 = 5.08 N upwards. a = F ÷ m = 5.08 ÷ 0.40 = 12.7 m/s², which is 13 m/s² to two significant figures. The acceleration is upwards, in the direction of the resultant force.",
+  "mark_scheme": "weight 3.9 N (1); resultant force 5.1 N (1); 13 m/s², accept 12.7 to 12.8 m/s² (1); upwards (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.1.3",
+  "difficulty": "Standard",
+  "prompt": "In a tug-of-war, the two members of the left team pull with forces of 520 N and 480 N. The two members of the right team pull with forces of 610 N and 450 N.\n\nWhat is the resultant force on the rope?",
+  "options": [
+   "60 N to the left",
+   "60 N to the right",
+   "1060 N to the right",
+   "2060 N to the right"
+  ],
+  "answer": "B",
+  "explanation": "The total to the left is 1000 N and the total to the right is 1060 N. The resultant is the difference, 60 N to the right. Adding all four forces ignores their directions."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.1.3",
+  "difficulty": "Standard",
+  "prompt": "A lift cage weighs 5000 N and carries passengers who weigh 1800 N in total. The cable pulls the cage upwards with a force of 7200 N.\n\nWhat is the resultant force on the loaded cage?",
+  "options": [
+   "400 N downwards",
+   "400 N upwards",
+   "2200 N upwards",
+   "5400 N upwards"
+  ],
+  "answer": "B",
+  "explanation": "The total weight is 5000 + 1800 = 6800 N downwards, so the resultant is 7200 − 6800 = 400 N upwards. Forgetting the passengers gives 2200 N."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-1.5.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "An underwater robot weighs 850 N, and the water exerts an upthrust of 790 N on it. Its rear thruster pushes it forwards with 120 N, while drag of 45 N and a trailing cable pulling with 30 N both act backwards.\n\nCalculate the vertical force that a second thruster must provide so that the robot does not sink or rise, starting from rest. Then calculate the horizontal resultant force. Give the direction of each.",
+  "marks": 4,
+  "model_answer": "Vertically, the resultant without the thruster is 850 − 790 = 60 N downwards. The thruster must therefore push with 60 N upwards. Horizontally, the backward forces add to 45 + 30 = 75 N, so the resultant is 120 − 75 = 45 N forwards.",
+  "mark_scheme": "60 N (1); upwards (1); 45 N (1); forwards (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.1.4",
+  "difficulty": "Intro",
+  "prompt": "A space probe is moving far from any star or planet. Its engines are switched off and no resultant force acts on it.\n\nWhat happens to the probe?",
+  "options": [
+   "It gradually slows down and stops",
+   "It stops as soon as the engines are off",
+   "It carries on in a straight line at constant speed",
+   "It keeps speeding up in a straight line"
+  ],
+  "answer": "C",
+  "explanation": "With no resultant force the velocity does not change. A force is needed to change motion, not to keep it going. Things slow down on Earth because friction and drag act on them."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.1.4",
+  "difficulty": "Standard",
+  "prompt": "A van travels along a straight, level road at a steady 20 m/s. The forward force on it is 1400 N.\n\nWhat is the total resistive force on the van?",
+  "options": [
+   "Zero, because its speed is constant",
+   "Less than 1400 N, because it is moving forwards",
+   "Equal to 1400 N, because its velocity is constant",
+   "More than 1400 N, because it is moving fast"
+  ],
+  "answer": "C",
+  "explanation": "Constant speed in a straight line means there is no resultant force, so the resistive force must be 1400 N. A forward force larger than the resistive force would make the van speed up."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.5.1.4",
+  "difficulty": "Standard",
+  "prompt": "A box rests on the smooth, flat bed of a truck. When the truck brakes hard, the box slides forwards towards the cab. The driver says: \"Something must have pushed the box forwards.\"\n\nExplain what really happens to the box.",
+  "marks": 3,
+  "model_answer": "Nothing pushes the box forwards. Before braking, the box and the truck move at the same speed. A backward force from the brakes slows the truck, but there is very little friction on the box because the bed is smooth. With almost no resultant force on it, the box carries on at nearly its original speed in a straight line while the truck slows down beneath it.",
+  "mark_scheme": "box was already moving at the speed of the truck (1); very little or no resultant force acts on the box (1); box continues in a straight line at the same speed while the truck slows (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.1.12",
+  "difficulty": "Standard",
+  "prompt": "A hammer thrower swings a heavy ball in a circle. The thrower then pulls harder on the wire, keeping the radius of the circle the same.\n\nWhat happens to the ball?",
+  "options": [
+   "Its speed increases",
+   "Its speed decreases",
+   "Its mass increases",
+   "Its speed stays the same"
+  ],
+  "answer": "A",
+  "explanation": "With the mass and radius constant, a larger force towards the centre goes with a higher speed. Moving in the same circle does not mean moving at the same speed."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.1.12",
+  "difficulty": "Standard",
+  "prompt": "A train travels round a horizontal circular bend at constant speed. What is the direction of the resultant force on the train?",
+  "options": [
+   "Forwards, along its direction of motion",
+   "Towards the centre of the bend",
+   "Away from the centre of the bend",
+   "There is no resultant force"
+  ],
+  "answer": "B",
+  "explanation": "The direction of motion keeps changing, so a resultant force must act. It is perpendicular to the motion, towards the centre. A force along the motion would change the speed."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.5.1.12",
+  "difficulty": "ExamLevel",
+  "prompt": "A car goes round a circular bend. Friction between the tyres and the road provides the force towards the centre of the bend.\n\nPredict what happens in each of these cases, giving a reason:\n\ncase 1: the car travels at the same speed, but oil on the road makes the friction force smaller\ncase 2: the car carries four extra passengers and goes round the same bend at the same speed.",
+  "marks": 4,
+  "model_answer": "In case 1 the force towards the centre is smaller while the mass and speed are the same, so the car follows a path of larger radius. It drifts towards the outside of the bend. In case 2 the mass is greater, so a larger friction force towards the centre is needed to keep the same speed and radius.",
+  "mark_scheme": "case 1: radius of the path increases, or the car drifts outwards (1); because a smaller force at the same mass and speed gives a larger radius (1); case 2: a greater friction force is needed (1); because the mass is greater with speed and radius unchanged (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.1.5",
+  "difficulty": "Intro",
+  "prompt": "In which situation does the resultant force change only the direction of motion of the object?",
+  "options": [
+   "A cyclist brakes to a stop on a straight road",
+   "A stone slides across ice and slows down",
+   "A toy train runs round a curved track at steady speed",
+   "A sprinter leaves the starting blocks"
+  ],
+  "answer": "C",
+  "explanation": "The speed of the toy train is steady, but its direction keeps changing. In the other three situations the object moves in a straight line and its speed changes."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.1.5",
+  "difficulty": "Standard",
+  "prompt": "A hockey ball is rolling due north. A player hits it with a stick, giving it a brief force due east.\n\nIn which direction does the ball move just after the hit?",
+  "options": [
+   "Due north, but faster than before",
+   "Due east, at a right angle to its first path",
+   "Between north and east",
+   "Between north and west"
+  ],
+  "answer": "C",
+  "explanation": "The force adds motion towards the east while the ball keeps its motion towards the north, so it travels between the two. The ball would go due east only if it had been at rest."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.5.1.5",
+  "difficulty": "Standard",
+  "prompt": "A spacecraft is moving in a straight line. It can fire a small engine so that the force on the craft acts forwards, backwards or sideways.\n\nState how the velocity of the craft begins to change in each case.",
+  "marks": 3,
+  "model_answer": "With a forward force, the speed increases and the direction stays the same. With a backward force, the speed decreases and the direction stays the same. With a sideways force, the direction of motion changes.",
+  "mark_scheme": "forwards: speed increases (1); backwards: speed decreases (1); sideways: direction changes (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.1.6",
+  "difficulty": "Intro",
+  "prompt": "A rescue worker slides down a rope, and the palms of the worker's gloves become hot. What causes this?",
+  "options": [
+   "Friction between the gloves and the rope",
+   "The weight of the rope on the gloves",
+   "Air resistance on the falling worker",
+   "Heat stored in the rope before the slide"
+  ],
+  "answer": "A",
+  "explanation": "Friction acts between the two surfaces as they slide over each other, and this produces heating. Air resistance acts on the whole body and is far too small at this speed to heat the gloves."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.1.6",
+  "difficulty": "Standard",
+  "prompt": "A person pushes a heavy crate towards the right, but the crate does not move.\n\nWhat is the direction of the friction force that the floor exerts on the crate?",
+  "options": [
+   "Towards the right",
+   "Towards the left",
+   "Vertically upwards",
+   "No friction acts because the crate is still"
+  ],
+  "answer": "B",
+  "explanation": "Friction acts along the surfaces and opposes the motion that the push would cause, so it is towards the left. It balances the push, which is why the crate stays still."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.5.1.6",
+  "difficulty": "Standard",
+  "prompt": "A metal shaft turns inside the metal bearing of a water pump. The oil has run dry.\n\nDescribe two effects of friction on the pump, and explain how adding oil helps.",
+  "marks": 4,
+  "model_answer": "Friction acts between the surface of the shaft and the surface of the bearing. It opposes the turning, so the shaft is harder to turn or runs more slowly. It also makes the shaft and the bearing hot. Oil forms a thin layer that keeps the two metal surfaces apart, so the friction is smaller.",
+  "mark_scheme": "friction opposes or slows the turning of the shaft (1); friction makes the metal hot (1); oil forms a layer that separates the surfaces (1); this reduces friction (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.1.7",
+  "difficulty": "Intro",
+  "prompt": "A swimmer pushes off from the wall of a pool and glides underwater without moving their arms or legs.\n\nWhy does the swimmer slow down?",
+  "options": [
+   "The force from the push has been used up",
+   "The water exerts drag against the motion",
+   "The weight of the swimmer acts backwards",
+   "The swimmer's mass increases in the water"
+  ],
+  "answer": "B",
+  "explanation": "Drag from the water acts in the opposite direction to the motion and reduces the speed. A force is not stored and used up: the push stops acting when the feet leave the wall."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.1.7",
+  "difficulty": "Standard",
+  "prompt": "A seal swims vertically upwards through still water, then turns and swims vertically downwards.\n\nIn which directions does the drag of the water act on the seal?",
+  "options": [
+   "Upwards on the way up, downwards on the way down",
+   "Downwards on the way up, upwards on the way down",
+   "Upwards on the way up and on the way down",
+   "Downwards on the way up and on the way down"
+  ],
+  "answer": "B",
+  "explanation": "Drag always acts against the motion through the liquid, so it reverses when the seal turns round. Weight, in contrast, acts downwards all the time."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.5.1.7",
+  "difficulty": "Standard",
+  "prompt": "Two pieces of modelling clay have the same mass. One is rolled into a long, pointed shape and the other is pressed into a flat disc. Both are released at the top of a tall cylinder of water, with the disc held level. The pointed shape reaches the bottom in 0.9 s and the disc in 2.1 s.\n\nExplain the difference in the times.",
+  "marks": 3,
+  "model_answer": "As each piece moves down through the water, drag acts upwards on it, against its motion. The flat disc meets the water with a much larger area, so the drag on it is greater at the same speed. It therefore falls more slowly and takes longer to reach the bottom.",
+  "mark_scheme": "drag from the water acts against the motion (1); drag is greater on the disc because of its shape or larger area (1); so the disc falls more slowly and takes longer (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.1.8",
+  "difficulty": "Standard",
+  "prompt": "Which change reduces the air resistance on a racing cyclist who is travelling at a fixed speed?",
+  "options": [
+   "Oiling the chain and gears",
+   "Pumping the tyres up harder",
+   "Crouching low over the handlebars",
+   "Fitting brakes with a stronger grip"
+  ],
+  "answer": "C",
+  "explanation": "Crouching gives the air a smaller, smoother area to push against. Oil and hard tyres reduce friction in other places, not the drag of the air."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.1.8",
+  "difficulty": "Intro",
+  "prompt": "A motorbike starts from rest and speeds up to 30 m/s on a calm day. How does the air resistance on it change?",
+  "options": [
+   "It is large at first and falls to zero",
+   "It is constant, because the air is still",
+   "It is zero throughout, because the day is calm",
+   "It starts at zero and becomes larger"
+  ],
+  "answer": "D",
+  "explanation": "Drag acts only when an object moves through the air, so it is zero at rest and it grows as the speed rises. Calm air still has to be pushed out of the way."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.5.1.8",
+  "difficulty": "Standard",
+  "prompt": "A haulage company fits smooth, curved panels above the cabs of its lorries. At the same steady motorway speed, the lorries now use less fuel.\n\nExplain why, referring to the forces on a lorry.",
+  "marks": 3,
+  "model_answer": "Air resistance acts on a moving lorry in the opposite direction to its motion. The curved panel lets air flow smoothly over the lorry, so the air resistance is smaller. At a steady speed the forward force equals the total resistive force, so a smaller forward force is needed from the engine and less fuel is used.",
+  "mark_scheme": "air resistance acts against the motion of the lorry (1); the panel makes the lorry more streamlined, which reduces air resistance (1); a smaller forward force is needed to keep a steady speed, so less fuel is used (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.2.1",
+  "difficulty": "Intro",
+  "prompt": "Which action depends on the turning effect of a force?",
+  "options": [
+   "Dragging a suitcase across a floor",
+   "Loosening a nut with a spanner",
+   "Stretching an elastic band",
+   "Pressing a drawing pin into a board"
+  ],
+  "answer": "B",
+  "explanation": "The force on the end of the spanner makes the nut turn about its centre, so it has a moment. The other forces slide, stretch or push an object without turning it about a pivot."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-1.5.2.1",
+  "difficulty": "Standard",
+  "prompt": "A round tap handle is replaced by one long lever so that a person with weak hands can turn the tap more easily.\n\nWhy does the lever help?",
+  "options": [
+   "The same moment is produced by a smaller force",
+   "A smaller moment is produced by a smaller force",
+   "The tap needs no moment when a lever is used",
+   "The force acts closer to the centre of the tap"
+  ],
+  "answer": "A",
+  "explanation": "The tap needs the same turning effect as before. The lever lets the force act further from the pivot, so a smaller force gives that moment."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-1.5.2.1",
+  "difficulty": "Standard",
+  "prompt": "A screwdriver is used to open a tin of paint. Its tip is placed under the lid, it rests on the rim of the tin, and its handle is pushed down.\n\nExplain how this lifts the lid, using the term moment. State one change that would make the job easier.",
+  "marks": 3,
+  "model_answer": "The rim of the tin is the pivot. Pushing down on the handle produces a moment, which is a turning effect, about the rim. The screwdriver turns, so its tip moves up and lifts the lid. Using a longer screwdriver would make it easier, because the force would act further from the pivot.",
+  "mark_scheme": "the rim acts as the pivot (1); the push has a moment, or turning effect, that turns the screwdriver and raises the tip (1); use a longer screwdriver or push further from the rim (1)"
+ }
+]

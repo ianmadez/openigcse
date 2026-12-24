@@ -1,0 +1,1478 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.3.6",
+  "difficulty": "Intro",
+  "prompt": "A learner makes a model stomach by sealing pieces of boiled potato and some water in a strong plastic bag, then squeezing the bag repeatedly by hand.\n\nWhat does the squeezing represent?",
+  "options": [
+   "enzymes in the stomach breaking down large molecules",
+   "acid in the stomach making the food softer",
+   "muscles in the stomach wall contracting to churn food",
+   "digested food being pushed through the stomach wall"
+  ],
+  "answer": "C",
+  "explanation": "The muscular wall of the stomach contracts and relaxes to churn food, breaking it into smaller pieces. This is physical digestion: no enzyme or acid is represented by the hand."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.3.6",
+  "difficulty": "Standard",
+  "prompt": "Some people with diabetes develop nerve damage that makes the muscles of the stomach wall contract only weakly.\n\nWhat is the direct effect of this on digestion in the stomach?",
+  "options": [
+   "Food molecules are absorbed before they have been digested.",
+   "The gastric juice becomes alkaline, so enzymes stop working.",
+   "Protein molecules change into fats instead of amino acids.",
+   "Food stays in larger pieces with a smaller total surface area."
+  ],
+  "answer": "D",
+  "explanation": "Churning by the stomach muscles breaks food into smaller pieces. With weak contractions the pieces stay large, so enzymes have less surface to act on. The nerve damage described affects the muscles, not the chemistry of the food."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-7.3.6",
+  "difficulty": "Standard",
+  "prompt": "A person eats a handful of almonds quickly and swallows them after very little chewing.\n\nDescribe how the stomach continues the physical digestion of the almonds and how this helps the enzymes that act later.",
+  "marks": 3,
+  "model_answer": "The muscles in the stomach wall contract and relax, churning the almonds and mixing them with gastric juice. This breaks them into smaller pieces without changing the molecules they are made of. The smaller pieces have a larger total surface area, so enzymes can act on them more quickly.",
+  "mark_scheme": "muscles in the stomach wall contract to churn or mix the food (1); food is broken into smaller pieces without chemical change to its molecules (1); surface area for enzyme action is increased (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.3.7",
+  "difficulty": "Standard",
+  "prompt": "A learner shakes a few drops of olive oil with water and bile salts in a test-tube. No enzyme is added.\n\nWhat will the tube contain after one minute?",
+  "options": [
+   "many tiny droplets, each made of fatty acids",
+   "a clear solution of fatty acids and glycerol",
+   "many tiny droplets of oil, still made of fat molecules",
+   "one layer of oil, now made of smaller fat molecules"
+  ],
+  "answer": "C",
+  "explanation": "Bile emulsifies oil: large drops are split into tiny droplets. The fat molecules themselves are unchanged. Only lipase breaks them down into fatty acids and glycerol, and there is none in the tube."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.3.7",
+  "difficulty": "ExamLevel",
+  "prompt": "A spherical drop of oil has a surface area of 12 mm². Bile splits it into 1000 equal droplets. Each droplet has a surface area of 0.12 mm².\n\nWhat total surface area of oil is now available to lipase?",
+  "options": [
+   "0.12 mm²",
+   "12 mm²",
+   "120 mm²",
+   "12 000 mm²"
+  ],
+  "answer": "C",
+  "explanation": "The total is 1000 × 0.12 mm² = 120 mm², ten times the area of the original drop. The volume of oil has not changed, but its surface area has. Multiplying the original 12 mm² by 1000 forgets that each droplet is much smaller than the first drop."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-7.3.7",
+  "difficulty": "ExamLevel",
+  "prompt": "Two test-tubes each contain 5 cm³ of cream, the same volume of lipase solution and an indicator that turns colourless when enough fatty acid has formed. Bile salts are added to tube 1 and the same volume of water to tube 2. Both start at the same pH and are kept at 37 °C. Tube 1 turns colourless after 90 s and tube 2 after 260 s.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State what the bile salts do to the fat in tube 1.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why tube 1 changed colour sooner.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "A learner concludes that bile salts are an enzyme. Suggest a third tube that would test this idea, and the result you would expect.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) They emulsify the fat, breaking large drops into many small droplets.\n(b) The small droplets have a much larger total surface area than the large drops in tube 2. More lipase molecules can act on the fat at the same time, so fatty acids are produced faster.\n(c) Set up a tube with cream, indicator and bile salts but no lipase. It should not turn colourless, because bile salts do not break fat down into fatty acids.",
+  "mark_scheme": "(a) emulsify fat or break large drops into small droplets (1). (b) larger surface area of fat (1); more lipase can act at once, so fat is broken down faster (1); fatty acids are produced sooner (1). (c) tube with cream and bile salts but no lipase (1); no colour change, as no fatty acids are formed (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.4.1",
+  "difficulty": "Intro",
+  "prompt": "Which change is an example of chemical digestion?",
+  "options": [
+   "glucose passing into a blood capillary",
+   "protein in lentils becoming amino acids",
+   "bread being torn into crumbs by teeth",
+   "butter separating into small droplets"
+  ],
+  "answer": "B",
+  "explanation": "Chemical digestion breaks large molecules into smaller ones, as when protein becomes amino acids. Forming droplets or crumbs only makes pieces smaller, and passing into the blood is absorption."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.4.1",
+  "difficulty": "Standard",
+  "prompt": "A cloudy mixture of starch and water becomes clear a few minutes after amylase is added.\n\nWhat has happened?",
+  "options": [
+   "Large insoluble molecules have been broken down into small soluble ones.",
+   "Large insoluble molecules have been absorbed by the amylase molecules.",
+   "Small insoluble molecules have been joined into large soluble ones.",
+   "Large insoluble molecules have dissolved without being changed."
+  ],
+  "answer": "A",
+  "explanation": "The cloudiness is caused by insoluble starch. Amylase breaks starch into small soluble sugar molecules, which dissolve to give a clear solution. Starch does not simply dissolve unchanged: a new substance has formed."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-7.4.1",
+  "difficulty": "Standard",
+  "prompt": "A cube of cheese is chewed into small pieces. Later, its protein is acted on by protease.\n\nExplain why chewing the cheese is not chemical digestion but the action of protease is.",
+  "marks": 3,
+  "model_answer": "Chewing only cuts the cheese into smaller pieces. The protein molecules in each piece are the same as before, and are still large and insoluble. Protease breaks these large insoluble protein molecules into small soluble molecules called amino acids, so new substances are formed.",
+  "mark_scheme": "chewing makes smaller pieces but does not change the molecules (1); protease breaks down large or insoluble protein molecules (1); small, soluble molecules or amino acids are formed (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.4.2",
+  "difficulty": "Standard",
+  "prompt": "A cyclist can choose between a drink containing glucose and a drink containing the same mass of starch. The glucose drink raises the glucose concentration of the blood sooner.\n\nWhy is this?",
+  "options": [
+   "Starch molecules are soluble and are lost in the faeces.",
+   "Glucose molecules are small enough to be absorbed undigested.",
+   "Starch molecules must be made larger before being absorbed.",
+   "Glucose molecules are absorbed by the mouth and starch by the colon."
+  ],
+  "answer": "B",
+  "explanation": "Only small soluble molecules can pass through the wall of the intestine. Glucose is already small and soluble, but starch must first be broken down by chemical digestion, which takes time."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.4.2",
+  "difficulty": "Standard",
+  "prompt": "Visking tubing has tiny holes and can be used as a model of the intestine wall. A bag of it is filled with a mixture of starch, protein, glucose and amino acids and placed in water.\n\nWhich substances will be found in the water after an hour?",
+  "options": [
+   "glucose and starch",
+   "starch and protein",
+   "protein and amino acids",
+   "glucose and amino acids"
+  ],
+  "answer": "D",
+  "explanation": "Glucose and amino acids are small soluble molecules, so they pass through the holes. Starch and protein molecules are too large. This is why the body needs chemical digestion before absorption."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-7.4.2",
+  "difficulty": "Standard",
+  "prompt": "A company makes a baby cereal from oats. It treats the oats with amylase in the factory so that some of the starch is already digested when the baby eats it.\n\nExplain why nutrients from this cereal can be absorbed sooner than nutrients from untreated oats.",
+  "marks": 3,
+  "model_answer": "Starch molecules are too large and are insoluble, so they cannot pass through the wall of the intestine. In the treated cereal some starch has already been broken down into sugar molecules. These are small and soluble, so they need little or no further digestion before they are absorbed into the blood.",
+  "mark_scheme": "starch molecules are too large or insoluble to be absorbed (1); amylase has already broken starch into smaller, soluble molecules or sugars (1); these can pass through the intestine wall into the blood with less digestion (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.4.6",
+  "difficulty": "Standard",
+  "prompt": "A person's small intestine makes no maltase. The person eats a bowl of noodles.\n\nWhich substance derived from the starch will build up in the small intestine?",
+  "options": [
+   "maltose",
+   "glycerol",
+   "amylase",
+   "glucose"
+  ],
+  "answer": "A",
+  "explanation": "Amylase still breaks the starch down to maltose, but without maltase the maltose is not converted to glucose, so maltose builds up."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.4.6",
+  "difficulty": "Intro",
+  "prompt": "Where is maltose broken down to glucose?",
+  "options": [
+   "on the membranes of cells lining the small intestine",
+   "in the pancreas, before its juice is released",
+   "in the acidic liquid that fills the stomach",
+   "inside the blood capillaries of each villus"
+  ],
+  "answer": "A",
+  "explanation": "Maltase is found on the membranes of the epithelium lining the small intestine, so glucose is formed right where it can be absorbed. Only the finished product, glucose, passes on into the capillaries."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-7.4.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A person eats a portion of fufu, a food made from cassava that is rich in starch.\n\nDescribe how the starch is fully digested to glucose, naming the enzymes, the products and the places where they act.",
+  "marks": 4,
+  "model_answer": "Salivary amylase begins to break starch down to maltose in the mouth. Digestion continues in the small intestine, where amylase from the pancreas breaks the remaining starch down to maltose. Maltase, on the membranes of the epithelial cells lining the small intestine, then breaks maltose down to glucose.",
+  "mark_scheme": "amylase breaks down starch to maltose (1); amylase acts in the mouth and the small intestine (1); maltase breaks down maltose to glucose (1); maltase is on the membranes of the epithelium of the small intestine (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.4.3",
+  "difficulty": "Standard",
+  "prompt": "Dried egg yolk on a plate is mainly protein and fat. A company wants to add enzymes to its dishwasher tablets to remove egg yolk.\n\nWhich enzymes should it choose?",
+  "options": [
+   "protease and amylase",
+   "lipase and amylase",
+   "lipase and maltase",
+   "protease and lipase"
+  ],
+  "answer": "D",
+  "explanation": "Protease breaks down protein and lipase breaks down fats. Amylase acts on starch, and egg yolk contains almost none."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.4.3",
+  "difficulty": "Standard",
+  "prompt": "An enzyme is added to neutral olive oil and water. After ten minutes the pH has fallen from 7.0 to 5.8.\n\nWhat explains the fall in pH?",
+  "options": [
+   "Amylase has produced reducing sugars.",
+   "Lipase has produced amino acids.",
+   "Protease has produced amino acids.",
+   "Lipase has produced fatty acids."
+  ],
+  "answer": "D",
+  "explanation": "Olive oil is broken down by lipase into fatty acids and glycerol. The fatty acids make the mixture more acidic. The other enzymes do not act on oil."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-7.4.3",
+  "difficulty": "Intro",
+  "prompt": "A chicken sandwich contains starch in the bread, protein in the chicken and fat in the mayonnaise.\n\nState the enzyme that digests each of these nutrients and the product or products formed.",
+  "marks": 6,
+  "model_answer": "Starch is broken down by amylase to simple reducing sugars. Protein is broken down by protease to amino acids. Fat is broken down by lipase to fatty acids and glycerol.",
+  "mark_scheme": "starch: amylase (1); simple reducing sugars (1); protein: protease (1); amino acids (1); fat: lipase (1); fatty acids and glycerol (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.4.7",
+  "difficulty": "Standard",
+  "prompt": "Four tubes contain a cloudy suspension of egg-white protein, which turns clear when the protein is digested.\n\nWhich tube turns clear fastest at 37 °C?",
+  "options": [
+   "pepsin at pH 7",
+   "pepsin at pH 8",
+   "trypsin at pH 8",
+   "trypsin at pH 2"
+  ],
+  "answer": "C",
+  "explanation": "Trypsin works in the alkaline conditions of the small intestine, so it is active at pH 8. Pepsin works in the acidic stomach and is inactive in neutral or alkaline conditions."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.4.7",
+  "difficulty": "Standard",
+  "prompt": "Pepsin in partly digested food passes from the stomach into the small intestine.\n\nWhat happens next to protein digestion?",
+  "options": [
+   "Pepsin and trypsin act together in acidic conditions.",
+   "Pepsin acts faster because the conditions are alkaline.",
+   "Pepsin changes into trypsin and breaks down the protein.",
+   "Pepsin stops acting and trypsin breaks down the protein."
+  ],
+  "answer": "D",
+  "explanation": "The small intestine is alkaline. This does not suit pepsin, which needs acidic conditions, but it does suit trypsin, so trypsin takes over. They are two different enzymes and one does not turn into the other."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-7.4.7",
+  "difficulty": "ExamLevel",
+  "prompt": "Two human protein-digesting enzymes, P and Q, were tested at three pH values. The activity is given as a percentage of the highest activity of each enzyme.\n\nEnzyme P: 96% at pH 2, 12% at pH 5, 0% at pH 8.\nEnzyme Q: 0% at pH 2, 20% at pH 5, 98% at pH 8.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Identify enzymes P and Q, and state where each acts in the digestive system.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Use the data to explain why both enzymes are needed for protein to go on being digested as food moves along the digestive system.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) P is pepsin, which acts in the stomach. Q is trypsin, which acts in the small intestine.\n(b) The stomach is acidic, about pH 2, where P is at 96% but Q does not work at all. In the alkaline small intestine, at about pH 8, P has no activity but Q is at 98%. One enzyme alone could work in only one of these places.",
+  "mark_scheme": "(a) P is pepsin and Q is trypsin (1); P acts in the stomach (1); Q acts in the small intestine (1). (b) stomach is acidic, where only P is active (1); small intestine is alkaline, where only Q is active (1); correct use of figures, for example 96% and 0% at pH 2 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.4.4",
+  "difficulty": "Standard",
+  "prompt": "A blockage prevents juice made in the pancreas from reaching the small intestine.\n\nThe supply of which enzymes to the small intestine is reduced?",
+  "options": [
+   "amylase, protease and lipase",
+   "lipase only",
+   "protease and lipase only",
+   "amylase and lipase only"
+  ],
+  "answer": "A",
+  "explanation": "The pancreas secretes amylase, protease and lipase, and all three act in the small intestine. It is a common mistake to link the pancreas with only one or two of them."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.4.4",
+  "difficulty": "Standard",
+  "prompt": "Which statement correctly links an enzyme with where it is secreted and where it acts?",
+  "options": [
+   "Lipase is secreted by the liver and acts in the small intestine.",
+   "Amylase is secreted by the pancreas and acts in the stomach.",
+   "Protease is secreted by the stomach and acts in the stomach.",
+   "Amylase is secreted by the stomach and acts in the mouth."
+  ],
+  "answer": "C",
+  "explanation": "The stomach secretes protease in gastric juice, and it acts there. The liver makes bile, which is not an enzyme. Amylase comes from the salivary glands and the pancreas."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-7.4.4",
+  "difficulty": "Standard",
+  "prompt": "A patient has had the whole stomach removed. The oesophagus has been joined directly to the small intestine.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State which type of enzyme can no longer be secreted by the stomach.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "The patient can still digest protein. State where the enzyme that does this is secreted and where it acts.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why the operation has little effect on where starch is digested.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Protease.\n(b) Protease is secreted by the pancreas and acts in the small intestine.\n(c) Amylase is not secreted by the stomach. It is secreted by the salivary glands, acting in the mouth, and by the pancreas, acting in the small intestine. These parts have not been removed.",
+  "mark_scheme": "(a) protease (1). (b) secreted by the pancreas (1); acts in the small intestine (1). (c) amylase is secreted by the salivary glands and pancreas, not the stomach (1); it acts in the mouth and small intestine, which are still present (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.4.5",
+  "difficulty": "Standard",
+  "prompt": "A person takes tablets that raise the pH of the stomach contents from 2 to 5 for several weeks.\n\nWhich problem becomes more likely?",
+  "options": [
+   "loss of amylase made by the stomach",
+   "infection by bacteria swallowed in food",
+   "faster digestion of protein in the stomach",
+   "damage to the teeth by stomach acid"
+  ],
+  "answer": "B",
+  "explanation": "Hydrochloric acid at about pH 2 kills most harmful microorganisms in food. At pH 5 more of them survive and reach the intestines. Protein digestion would slow down, because the stomach protease works best at a low pH."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.4.5",
+  "difficulty": "Intro",
+  "prompt": "How does hydrochloric acid help the digestion of protein in the stomach?",
+  "options": [
+   "It keeps the stomach contents warm enough.",
+   "It neutralises the enzyme once it has acted.",
+   "It breaks protein molecules into amino acids.",
+   "It gives the best pH for the stomach enzyme."
+  ],
+  "answer": "D",
+  "explanation": "The protease in gastric juice has an acidic optimum pH, and the acid provides this. The enzyme, not the acid, breaks down the protein."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-7.4.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Samples containing 1 000 000 live Salmonella bacteria were kept in liquids of different pH at 37 °C for 30 minutes. At pH 2, 100 bacteria survived. At pH 5, 800 000 survived.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the percentage of bacteria that survived at pH 5.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Explain what the results show about one function of the hydrochloric acid in gastric juice.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "State one other function of this acid and explain why it matters.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) 800 000 ÷ 1 000 000 × 100 = 80%\n(b) At pH 2, similar to the stomach, only 100 of the million bacteria survived, but at pH 5 most did. This shows that the strong acid in gastric juice kills harmful microorganisms that are swallowed with food.\n(c) It provides an acidic pH that is the optimum for protease in the stomach, so protein is digested quickly.",
+  "mark_scheme": "(a) 80% (1). (b) far fewer bacteria survive at pH 2 than at pH 5 (1); acid in the stomach kills harmful microorganisms in food (1). (c) provides an acidic pH for the stomach enzyme or protease (1); so the enzyme works at or near its optimum, digesting protein quickly (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.4.8",
+  "difficulty": "Standard",
+  "prompt": "The contents of the stomach have a pH of about 2. Shortly after they enter the duodenum and mix with bile, the pH is above 7.\n\nWhich property of bile helps to cause this change?",
+  "options": [
+   "It is an enzyme.",
+   "It emulsifies fats.",
+   "It is alkaline.",
+   "It is a dilute acid."
+  ],
+  "answer": "C",
+  "explanation": "Bile is an alkaline mixture, so it neutralises the acid from the stomach. Bile also emulsifies fats, but that does not change the pH, and it contains no enzymes."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.4.8",
+  "difficulty": "ExamLevel",
+  "prompt": "A gallstone stops bile from entering the duodenum.\n\nApart from its effect on fat droplets, how could this slow digestion in the small intestine?",
+  "options": [
+   "The pepsin from the stomach is destroyed as soon as it arrives.",
+   "The contents stay too acidic for the enzymes there to work well.",
+   "The contents become too alkaline for the enzymes there to work well.",
+   "The enzymes that bile normally carries are missing from the contents."
+  ],
+  "answer": "B",
+  "explanation": "Bile neutralises the acidic mixture from the stomach. With less neutralisation, the pH stays below the optimum of the enzymes in the small intestine. Bile contains no digestive enzymes of its own."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-7.4.8",
+  "difficulty": "Standard",
+  "prompt": "Explain why it is important that bile is alkaline and not neutral. Refer to the food entering the duodenum and to enzymes in your answer.",
+  "marks": 4,
+  "model_answer": "Food leaving the stomach is mixed with gastric juice, so it is strongly acidic. Because bile is alkaline, it neutralises this acid as the food enters the duodenum. This gives a slightly alkaline pH, close to the optimum for the enzymes in the small intestine such as trypsin and lipase. A neutral liquid would not neutralise the acid, and the enzymes would work slowly or be denatured.",
+  "mark_scheme": "food from the stomach is acidic because of gastric juice (1); alkaline bile neutralises the acid (1); this gives a suitable or optimum pH for enzymes in the small intestine (1); otherwise the enzymes would work slowly or be denatured (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.5.1",
+  "difficulty": "Standard",
+  "prompt": "A patient has had most of the small intestine removed. The rest of the digestive system is healthy.\n\nWhat is the most likely effect?",
+  "options": [
+   "The patient loses weight because fewer nutrients are absorbed.",
+   "The patient loses weight because food can no longer be egested.",
+   "The patient gains weight because food stays in the stomach.",
+   "The patient is unaffected because the colon absorbs most nutrients."
+  ],
+  "answer": "A",
+  "explanation": "The small intestine is the region where nutrients are absorbed. With only a short length left, less glucose, amino acids and fat reach the blood. The colon absorbs some water but cannot replace the small intestine."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.5.1",
+  "difficulty": "Standard",
+  "prompt": "The concentration of glucose was measured in the contents of the digestive system after a starchy meal, in arbitrary units.\n\nstomach: 2\nstart of small intestine: 40\nend of small intestine: 1\ncolon: 1\n\nWhat explains the fall from 40 to 1?",
+  "options": [
+   "Glucose was digested in the small intestine.",
+   "Glucose was egested through the anus.",
+   "Glucose was turned into starch in the colon.",
+   "Glucose was absorbed in the small intestine."
+  ],
+  "answer": "D",
+  "explanation": "Glucose leaves the contents because it is absorbed through the wall of the small intestine. Glucose is already a small molecule, so it does not need to be digested."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-7.5.1",
+  "difficulty": "Intro",
+  "prompt": "A person swallows a vitamin C tablet that dissolves in the stomach.\n\nName the region of the digestive system where the vitamin C is absorbed, and state what is meant by absorbed here.",
+  "marks": 2,
+  "model_answer": "It is absorbed in the small intestine. This means that the vitamin C passes through the wall of the intestine into the blood.",
+  "mark_scheme": "small intestine (1); vitamin or nutrient moves through the intestine wall into the blood (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.5.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A piece of intestine lining would have a surface area of 2.0 cm² if it were smooth. Villi make the area 6 times larger. Microvilli then make this new area 15 times larger.\n\nWhat is the final surface area?",
+  "options": [
+   "30 cm²",
+   "42 cm²",
+   "90 cm²",
+   "180 cm²"
+  ],
+  "answer": "D",
+  "explanation": "Villi give 2.0 × 6 = 12 cm², and microvilli give 12 × 15 = 180 cm². The two factors must be multiplied, not added, because the microvilli cover the whole surface of the villi."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.5.3",
+  "difficulty": "Standard",
+  "prompt": "The parasite Giardia can destroy microvilli while leaving the shape of the villi unchanged.\n\nWhy does an infected person absorb nutrients more slowly?",
+  "options": [
+   "The epithelial cells have a smaller surface area.",
+   "The epithelial layer becomes several cells thick.",
+   "The villi can no longer move food by peristalsis.",
+   "The epithelial cells no longer have a blood supply."
+  ],
+  "answer": "A",
+  "explanation": "Microvilli are tiny folds on the surface of each epithelial cell and greatly increase its area. Losing them leaves less membrane through which nutrients can be absorbed. The blood vessels lie inside the villus and are not described as damaged."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-7.5.3",
+  "difficulty": "ExamLevel",
+  "prompt": "In a person with untreated coeliac disease, the villi of the small intestine become short and flat. The person eats a balanced diet but is underweight and tired.\n\nExplain these symptoms.",
+  "marks": 4,
+  "model_answer": "Villi and their microvilli give the small intestine a very large internal surface area. When the villi are flattened, this area is much smaller, so digested nutrients such as glucose and amino acids are absorbed more slowly and many pass out in the faeces. With less glucose reaching the cells, less energy is released in respiration, so the person feels tired, and there are fewer nutrients for growth, so the person is underweight.",
+  "mark_scheme": "internal surface area of the small intestine is reduced (1); fewer nutrients are absorbed or absorption is slower (1); less glucose for respiration, so less energy is released, causing tiredness (1); fewer nutrients available for growth or storage, so low body mass (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.5.4",
+  "difficulty": "Standard",
+  "prompt": "A glucose molecule moves from the space inside the small intestine into the blood in a villus.\n\nWhich parts does it pass through, in order?",
+  "options": [
+   "epithelial cell, then capillary wall",
+   "epithelial cell, then lacteal wall",
+   "capillary wall, then epithelial cell",
+   "lacteal wall, then capillary wall"
+  ],
+  "answer": "A",
+  "explanation": "The surface of a villus is a single layer of epithelial cells, with blood capillaries just beneath it. The lacteal is in the centre and does not carry blood."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.5.4",
+  "difficulty": "Intro",
+  "prompt": "A finger-shaped projection from the small intestine is seen in section. A network of fine vessels carrying red blood cells lies just under its surface. A single wider vessel with a closed end runs up the centre and has no red blood cells in it.\n\nWhat is the central vessel?",
+  "options": [
+   "capillary",
+   "bile duct",
+   "lacteal",
+   "artery"
+  ],
+  "answer": "C",
+  "explanation": "The central, blind-ended vessel of a villus is the lacteal. It contains lymph, not blood, so no red blood cells are seen. The fine network is made of capillaries."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-7.5.4",
+  "difficulty": "Standard",
+  "prompt": "Describe the structure of a villus in enough detail for another learner to draw and label it correctly.",
+  "marks": 5,
+  "model_answer": "A villus is a finger-shaped projection from the inner wall of the small intestine. Its surface is a layer of epithelium only one cell thick, and the surface membranes of these cells are folded into microvilli. Just under the epithelium is a network of blood capillaries. A single lacteal runs up the centre.",
+  "mark_scheme": "finger-like projection from the wall of the small intestine (1); epithelium one cell thick (1); microvilli on the surface of the epithelial cells (1); network of blood capillaries inside (1); lacteal in the centre (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.5.5",
+  "difficulty": "Standard",
+  "prompt": "A few hours after a person eats food rich in cream, the fluid in one type of vessel in the villi turns milky.\n\nWhich vessel is this, and why does its fluid look milky?",
+  "options": [
+   "the lacteal, because it takes up absorbed fats",
+   "the capillary, because it takes up milk sugar",
+   "the capillary, because it takes up absorbed fats",
+   "the lacteal, because it takes up amino acids"
+  ],
+  "answer": "A",
+  "explanation": "Fatty acids and glycerol are absorbed from the small intestine and carried away as fats in the lacteals, which makes the lymph look milky. Glucose and amino acids go into the capillaries."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.5.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Blood flow through the capillaries of the villi falls sharply during hard exercise, and glucose is then absorbed more slowly.\n\nWhy?",
+  "options": [
+   "The capillaries stop releasing the enzymes that digest starch.",
+   "The concentration gradient of glucose into the blood becomes less steep.",
+   "The surface area of the villi is reduced as the blood slows down.",
+   "The glucose is diverted into the lacteals, which are then blocked."
+  ],
+  "answer": "B",
+  "explanation": "Flowing blood carries absorbed glucose away, keeping its concentration in the capillaries low. When blood flows slowly, glucose builds up there, so the gradient from the intestine to the blood is less steep."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-7.5.5",
+  "difficulty": "Standard",
+  "prompt": "A person eats grilled mackerel, an oily fish, with rice.\n\nDescribe the different roles of the capillaries and the lacteals in the villi in absorbing the digested products of this meal.",
+  "marks": 4,
+  "model_answer": "The capillaries absorb glucose from the digested rice and amino acids from the digested fish protein, and the blood carries them away. The lacteals absorb the products of digesting the fish oil, fatty acids and glycerol, and carry them away in the lymph.",
+  "mark_scheme": "capillaries absorb glucose (1); capillaries absorb amino acids (1); lacteals absorb fatty acids and glycerol or fats (1); substances are carried away in blood by capillaries and in lymph by lacteals (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.5.2",
+  "difficulty": "ExamLevel",
+  "prompt": "In one day, 9.0 dm³ of water entered a person's small intestine from food, drink and digestive juices. Of this, 1.5 dm³ passed on into the colon and 0.1 dm³ was lost in the faeces.\n\nWhat percentage of the 9.0 dm³ was absorbed in the small intestine?",
+  "options": [
+   "17%",
+   "83%",
+   "93%",
+   "99%"
+  ],
+  "answer": "B",
+  "explanation": "The small intestine absorbed 9.0 − 1.5 = 7.5 dm³, and 7.5 ÷ 9.0 × 100 = 83%. The colon absorbed a further 1.4 dm³. Using the faeces figure instead gives 99%, which is the share absorbed by both regions together."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-7.5.2",
+  "difficulty": "Standard",
+  "prompt": "A person has the whole colon removed. The small intestine is healthy.\n\nWhat change is expected?",
+  "options": [
+   "The faeces are more watery, as no water is now absorbed.",
+   "The faeces are drier, as more water is absorbed than before.",
+   "The faeces are more watery, but most water is still absorbed.",
+   "The faeces are unchanged, as the colon absorbs no water."
+  ],
+  "answer": "C",
+  "explanation": "Most water is absorbed from the small intestine, so this continues. The colon normally absorbs some of the rest, so without it more water is left in the faeces."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-7.5.2",
+  "difficulty": "Intro",
+  "prompt": "A learner writes: \"Digested food is absorbed in the small intestine and water is absorbed in the colon.\"\n\nCorrect the learner's statement about water.",
+  "marks": 2,
+  "model_answer": "Water is absorbed in both regions. Most of it is absorbed from the small intestine, and only some of it is absorbed from the colon.",
+  "mark_scheme": "most water is absorbed from the small intestine (1); some water is also absorbed from the colon (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.1.3",
+  "difficulty": "Standard",
+  "prompt": "A mutant plant makes xylem vessels without lignin. On hot days many of its vessels collapse inwards and its leaves droop.\n\nWhat does this show about lignin?",
+  "options": [
+   "It fills the centre of the vessels.",
+   "It carries water up the vessels.",
+   "It strengthens the vessel walls.",
+   "It lets water leave through the walls."
+  ],
+  "answer": "C",
+  "explanation": "Lignin makes the walls thick and strong, so vessels stay open when water is pulled up them. The lignin is in the wall only. The centre of a vessel is empty, which is where the water flows."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.1.3",
+  "difficulty": "Standard",
+  "prompt": "While a xylem vessel is developing, the cross walls between its cells and all the cell contents disappear.\n\nHow does this suit the vessel to its function?",
+  "options": [
+   "Water can be pumped upwards by the empty cells.",
+   "Water can be kept inside each separate cell.",
+   "Sucrose can be stored in the space inside the cells.",
+   "Water can flow through a long tube without obstruction."
+  ],
+  "answer": "D",
+  "explanation": "With no cross walls and no cell contents, cells joined end to end form one continuous open tube. Xylem vessels are dead, so they cannot pump water, and sucrose is carried by phloem."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-8.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A plastic drinking straw is sometimes used as a model of a xylem vessel.\n\nExplain how the structure of a xylem vessel is related to its functions, including one way in which the straw is a good model.",
+  "marks": 4,
+  "model_answer": "A xylem vessel is made of cells joined end to end with no cross walls, so it forms a long continuous tube through which water can pass from the roots to the leaves. A straw is a good model of this because it is also a hollow open tube. The vessel has no cell contents, so there is nothing to slow the flow of water. Its thick walls contain lignin, which stops the vessel collapsing and helps to support the plant.",
+  "mark_scheme": "no cross walls, so a long continuous tube is formed for water to flow through (1); no cell contents, so there is little resistance to flow (1); thick walls with lignin prevent collapse or give support (1); valid similarity, for example the straw is also hollow or open from end to end (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.1.1",
+  "difficulty": "Standard",
+  "prompt": "An aphid pushes its hollow mouthpart into a rose stem. The liquid it takes in is rich in sucrose and also contains amino acids.\n\nWhich tissue has the mouthpart entered?",
+  "options": [
+   "phloem",
+   "epidermis",
+   "palisade mesophyll",
+   "xylem"
+  ],
+  "answer": "A",
+  "explanation": "Phloem transports sucrose and amino acids. The liquid in xylem is mainly water and mineral ions."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.1.1",
+  "difficulty": "Intro",
+  "prompt": "Which pair of substances is transported in the xylem?",
+  "options": [
+   "amino acids and nitrate ions",
+   "water and sucrose",
+   "water and nitrate ions",
+   "sucrose and amino acids"
+  ],
+  "answer": "C",
+  "explanation": "Xylem transports water and mineral ions, such as nitrate ions, from the roots. Sucrose and amino acids are transported in the phloem."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-8.1.1",
+  "difficulty": "Standard",
+  "prompt": "A fungus that lives in soil infects banana plants and blocks their xylem. The phloem is not affected.\n\nPredict how the infection will affect the transport of substances to the leaves, and name two substances that will still be transported around the plant normally at first.",
+  "marks": 4,
+  "model_answer": "The leaves will receive less water and fewer mineral ions, because these are carried in the xylem. Sucrose and amino acids will still be transported at first, because they are carried in the phloem.",
+  "mark_scheme": "less water reaches the leaves (1); fewer mineral ions reach the leaves (1); sucrose still transported (1); amino acids still transported (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.1.2",
+  "difficulty": "Standard",
+  "prompt": "A thin section of a buttercup organ is viewed with a microscope. In the centre is a star-shaped tissue, X. Patches of a second tissue, Y, lie between the arms of the star.\n\nWhat are the organ and the two tissues?",
+  "options": [
+   "stem, with X as phloem and Y as xylem",
+   "stem, with X as xylem and Y as phloem",
+   "root, with X as xylem and Y as phloem",
+   "root, with X as phloem and Y as xylem"
+  ],
+  "answer": "C",
+  "explanation": "In a root of a dicotyledonous plant the xylem forms a central star with phloem between its arms. In a stem the vascular tissue is in separate bundles arranged in a ring."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.1.2",
+  "difficulty": "Standard",
+  "prompt": "In a cross-section of a sunflower stem, the vascular bundles form a ring near the outside.\n\nWhere is the phloem?",
+  "options": [
+   "in the outermost layer of the stem",
+   "on the outer side of each bundle",
+   "on the inner side of each bundle",
+   "in the centre of the stem"
+  ],
+  "answer": "B",
+  "explanation": "In a stem, each bundle has phloem towards the outside and xylem towards the centre. The centre of the stem is packing tissue, and the outermost layer is the epidermis."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-8.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A learner has three unlabelled microscope slides of a non-woody dicotyledonous plant. They are cross-sections of a root, a stem and a leaf.\n\nDescribe where the learner should look for xylem in each section, and state the position of the phloem compared with the xylem in the leaf.",
+  "marks": 4,
+  "model_answer": "In the root, the xylem is in the centre, often in the shape of a star. In the stem, it is on the inner side of each vascular bundle, and the bundles are arranged in a ring. In the leaf, it is in the upper part of each vein, including the midrib. The phloem in the leaf is below the xylem, nearer the lower surface.",
+  "mark_scheme": "root: xylem in the centre or star-shaped in the centre (1); stem: xylem on the inner side of bundles arranged in a ring (1); leaf: xylem in the upper part of the vein or midrib (1); phloem in the leaf is below the xylem (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.2.1",
+  "difficulty": "Intro",
+  "prompt": "A cell taken from a young plant has a long, thin extension on one side, a large vacuole and no chloroplasts.\n\nWhat are the cell and its function?",
+  "options": [
+   "xylem vessel, transporting water and mineral ions",
+   "root hair cell, absorbing water and mineral ions",
+   "root hair cell, making glucose by photosynthesis",
+   "palisade mesophyll cell, absorbing water vapour"
+  ],
+  "answer": "B",
+  "explanation": "The long, thin extension identifies a root hair cell, which absorbs water and mineral ions from the soil. It has no chloroplasts because roots are in the dark."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.2.1",
+  "difficulty": "Standard",
+  "prompt": "When cabbage seedlings are pulled up and planted in a new place, many of their root hairs are torn off. The leaves droop for the next few days, even in moist soil.\n\nWhy do they droop?",
+  "options": [
+   "The roots absorb less sucrose.",
+   "The roots absorb less water.",
+   "The leaves lose less water vapour.",
+   "The stems contain less xylem."
+  ],
+  "answer": "B",
+  "explanation": "Root hair cells absorb water from the soil. With fewer of them, uptake is too slow to replace the water lost from the leaves. Plants make their own sucrose and do not absorb it from soil."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-8.2.1",
+  "difficulty": "Intro",
+  "prompt": "Cress seeds are grown on damp paper. After three days, a fuzzy white zone can be seen just behind the tip of each root.\n\nName the cells that make up this fuzzy zone, describe how one would be recognised under a microscope, and state their two functions.",
+  "marks": 4,
+  "model_answer": "They are root hair cells. Each one has a long, thin extension growing out from the side of the cell. Their functions are to absorb water and to absorb mineral ions.",
+  "mark_scheme": "root hair cells (1); long, thin projection or extension from the cell (1); absorb water (1); absorb mineral ions (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A 1 cm length of root has an outer surface area of 0.3 cm² without its root hairs. It has 2000 root hairs, and each one adds 0.0003 cm² of surface.\n\nHow many times larger is the total surface area with the hairs than without them?",
+  "options": [
+   "2 times",
+   "3 times",
+   "6 times",
+   "9 times"
+  ],
+  "answer": "B",
+  "explanation": "The hairs add 2000 × 0.0003 = 0.6 cm², so the total is 0.3 + 0.6 = 0.9 cm². Then 0.9 ÷ 0.3 = 3. The answer 2 comes from comparing only the hairs with the root and leaving out the surface of the root itself."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.2.2",
+  "difficulty": "Standard",
+  "prompt": "Two varieties of rice are grown in soil that contains little phosphate. The variety with longer root hairs takes up more phosphate and grows better.\n\nWhy does it take up more phosphate?",
+  "options": [
+   "Its root hairs stop water from entering along with the ions.",
+   "Its roots have thicker walls that hold more phosphate ions.",
+   "Its root hairs make extra phosphate ions by photosynthesis.",
+   "Its roots have a larger surface area in contact with the soil."
+  ],
+  "answer": "D",
+  "explanation": "Longer root hairs give the root a larger surface area, which increases the uptake of mineral ions. The same feature increases water uptake as well."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-8.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Normal barley and a mutant barley that has no root hairs were grown in the same conditions for two weeks. The normal plants took up 48 units of phosphate and 30 cm³ of water per day. The mutant plants took up 20 units of phosphate and 18 cm³ of water per day.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the percentage decrease in phosphate uptake in the mutant compared with the normal barley. Give your answer to the nearest whole number.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain the difference in the uptake of both substances.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "The mutant still took up some water. Suggest why.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Decrease = 48 − 20 = 28 units. 28 ÷ 48 × 100 = 58%\n(b) The root hairs of the normal barley give its roots a large surface area. This increases the uptake of both water and mineral ions such as phosphate. The mutant has only the smooth surface of the root, so it takes up less of both.\n(c) Water can still enter through the surface of the other cells on the outside of the root.",
+  "mark_scheme": "(a) 48 − 20 = 28 or 28 ÷ 48 (1); 58% (1). (b) root hairs give a large surface area (1); this increases uptake of water and mineral ions, or the mutant has a smaller area so less uptake (1). (c) water enters through the rest of the root surface (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.2.3",
+  "difficulty": "Intro",
+  "prompt": "What is the pathway of water through a plant from the soil to a leaf?",
+  "options": [
+   "root hair cell → root cortex cell → mesophyll cell → xylem",
+   "root hair cell → root cortex cell → xylem → mesophyll cell",
+   "root cortex cell → root hair cell → xylem → mesophyll cell",
+   "root hair cell → xylem → root cortex cell → mesophyll cell"
+  ],
+  "answer": "B",
+  "explanation": "Water enters through root hair cells, crosses the root cortex to the xylem in the centre of the root, travels up the stem in the xylem and passes into mesophyll cells in the leaf."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.2.3",
+  "difficulty": "Standard",
+  "prompt": "Water labelled with a heavy isotope is added to the soil around a maize seedling. When the seedling is examined, labelled water has just reached the xylem of the stem but is not yet in the leaves.\n\nWhich cells has this water already passed through?",
+  "options": [
+   "mesophyll cells and palisade cells",
+   "root cortex cells and mesophyll cells",
+   "root hair cells and root cortex cells",
+   "root hair cells and mesophyll cells"
+  ],
+  "answer": "C",
+  "explanation": "To reach the xylem, water must cross the root hair cells and then the root cortex cells. Mesophyll cells are in the leaf, after the xylem on the pathway."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-8.2.3",
+  "difficulty": "Standard",
+  "prompt": "A gardener waters the soil around a tomato plant.\n\nOutline the pathway that the water takes from the soil until it reaches the cells of a leaf where photosynthesis takes place.",
+  "marks": 4,
+  "model_answer": "Water enters the root through the root hair cells. It passes across the root cortex cells to the xylem in the centre of the root. It then moves up the xylem through the root and stem into the leaf, where it passes out into the mesophyll cells.",
+  "mark_scheme": "enters through root hair cells (1); passes through root cortex cells (1); moves up in the xylem of root and stem (1); passes into mesophyll cells of the leaf (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.2.4",
+  "difficulty": "Standard",
+  "prompt": "The cut end of a busy lizzie shoot stands in red dye for two hours. A thin slice is then cut across the stem above the level of the dye.\n\nWhat will be seen in the slice?",
+  "options": [
+   "red spots in a ring, where the xylem is",
+   "red spots in a ring, where the phloem is",
+   "an even red colour across the whole stem",
+   "one red spot in the centre, where the pith is"
+  ],
+  "answer": "A",
+  "explanation": "The dye travels in water through the xylem, which in a stem is found in vascular bundles arranged in a ring. The phloem in the same bundles carries sucrose and amino acids, not water drawn up from the cut end."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.2.4",
+  "difficulty": "Standard",
+  "prompt": "A leafy celery stalk is placed in blue dye. After 35 minutes, thin slices show that the dye has risen 84 mm.\n\nWhat is the mean speed at which the dye moved up the stalk?",
+  "options": [
+   "0.42 mm per minute",
+   "2.4 mm per minute",
+   "49 mm per minute",
+   "2940 mm per minute"
+  ],
+  "answer": "B",
+  "explanation": "Speed is distance divided by time: 84 mm ÷ 35 min = 2.4 mm per minute. Dividing the time by the distance gives 0.42, which is the number of minutes taken for each millimetre."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-8.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "You are given white carnations with leafy stems, a beaker of water, blue food dye, a sharp blade, a white tile and a hand lens.\n\nDescribe how you would use these to show the pathway of water through the stem and up to the petals.",
+  "marks": 5,
+  "model_answer": "Add dye to the water in the beaker. Cut the end off the stem and stand it in the dyed water at once. Leave it in a bright, airy place for several hours. Look for blue colour in the veins of the petals and leaves. Then lay the stem on the tile, cut thin slices across it at different heights, and use the hand lens to see which parts are blue. The colour is in the xylem in the vascular bundles. Cut away from the fingers when using the blade.",
+  "mark_scheme": "any five from: stand the cut stem in water containing the dye (1); leave for a stated suitable time, such as several hours (1); cut thin sections across the stem (1); use the hand lens to observe the coloured tissue (1); colour is found in the xylem and in the veins of leaves or petals (1); safe use of the blade, for example cutting on a tile away from the fingers (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.3.1",
+  "difficulty": "Intro",
+  "prompt": "Which event is an example of transpiration?",
+  "options": [
+   "Rainwater evaporates from the top of a leaf.",
+   "Water vapour passes out of an oak leaf.",
+   "Drops of liquid water fall from a wet branch.",
+   "Water enters a root hair cell from the soil."
+  ],
+  "answer": "B",
+  "explanation": "Transpiration is the loss of water vapour from leaves. Rainwater lying on a leaf has never been inside the plant, so its evaporation is not transpiration."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.3.1",
+  "difficulty": "Standard",
+  "prompt": "A dry, clear plastic bag is tied around the leaves of a potted geranium. The pot and soil are outside the bag. After an hour in sunlight, droplets of a colourless liquid are seen inside the bag. They turn blue cobalt chloride paper pink.\n\nWhere did the droplets come from?",
+  "options": [
+   "liquid water pushed out through the walls of the stem",
+   "sucrose solution that leaked from the leaf veins",
+   "water vapour lost by the leaves, which then condensed",
+   "water vapour from the soil, which then condensed"
+  ],
+  "answer": "C",
+  "explanation": "Cobalt chloride paper turns pink with water. The leaves lost water vapour by transpiration, and it condensed on the plastic. The soil is outside the bag, so it cannot be the source."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-8.3.1",
+  "difficulty": "Standard",
+  "prompt": "A learner uses a balance to measure transpiration from a potted pepper plant over 24 hours. Before starting, the learner ties a plastic bag tightly around the pot and soil, leaving the leaves uncovered.\n\nState what is meant by transpiration, and explain why the bag is needed.",
+  "marks": 3,
+  "model_answer": "Transpiration is the loss of water vapour from the leaves of a plant. Water also evaporates from the soil, which would make the mass fall as well. The bag prevents this, so the fall in mass is due to water lost from the plant.",
+  "mark_scheme": "loss of water vapour from leaves (1); water would otherwise evaporate from the soil (1); so the change in mass is due only to loss from the plant (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.3.2",
+  "difficulty": "Standard",
+  "prompt": "At which place in a leaf does liquid water change into water vapour before it leaves through the stomata?",
+  "options": [
+   "the vacuoles of the guard cells",
+   "the surfaces of the mesophyll cells",
+   "the inside of the xylem vessels",
+   "the surface of the waxy cuticle"
+  ],
+  "answer": "B",
+  "explanation": "Water evaporates from the moist surfaces of the mesophyll cells into the air spaces. The vapour then diffuses out through the stomata. In the xylem the water is still liquid."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.3.2",
+  "difficulty": "Standard",
+  "prompt": "The stomata of a lemon leaf close at midday.\n\nWhich step in the loss of water from the leaf is stopped directly?",
+  "options": [
+   "evaporation of water from the wet walls of xylem vessels",
+   "osmosis of water from the soil into the root hair cells",
+   "diffusion of liquid water through the upper epidermis cells",
+   "diffusion of water vapour from air spaces to the outside air"
+  ],
+  "answer": "D",
+  "explanation": "Water vapour leaves the air spaces by diffusing through open stomata. When they close, this route is shut. Other steps may slow down later as a result, but they are not blocked directly."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-8.3.2",
+  "difficulty": "Standard",
+  "prompt": "A water molecule has just reached a spongy mesophyll cell in a leaf.\n\nDescribe what happens to this molecule as it is lost from the plant.",
+  "marks": 4,
+  "model_answer": "The water evaporates from the surface of the mesophyll cell and becomes water vapour in the air space. The vapour then diffuses through the air spaces and out of the leaf through a stoma.",
+  "mark_scheme": "evaporates from the surface of the mesophyll cell (1); enters the air space as water vapour (1); diffuses out (1); through the stomata (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Leaf P has an area of 1200 mm² and 200 stomata per mm². Leaf Q has an area of 3000 mm² and 50 stomata per mm². The stomata are the same size and all are open. Conditions are the same.\n\nWhich leaf is likely to lose water vapour faster, and why?",
+  "options": [
+   "Q, because it has a larger surface area",
+   "P, because it has a smaller surface area",
+   "Q, because its stomata are further apart",
+   "P, because it has more stomata in total"
+  ],
+  "answer": "D",
+  "explanation": "P has 1200 × 200 = 240 000 stomata, and Q has 3000 × 50 = 150 000. Most water vapour leaves through stomata, so P is likely to lose it faster even though Q is the larger leaf."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.3.4",
+  "difficulty": "Standard",
+  "prompt": "In one species the mesophyll cells of the leaf are loosely packed with large air spaces between them. In another they are tightly packed with few air spaces.\n\nWhy does the first species usually lose water vapour faster?",
+  "options": [
+   "More water is stored as liquid in the large air spaces.",
+   "More cell surface is exposed for water to evaporate from.",
+   "More stomata can open when the cells are loosely packed.",
+   "More water is made by cells that are further apart."
+  ],
+  "answer": "B",
+  "explanation": "The connected air spaces expose a large internal surface of moist cell walls, so more water evaporates. The spaces contain air and water vapour, not a store of liquid water."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-8.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Leaves of the olive tree have tightly packed mesophyll cells with small air spaces, and few, very small stomata. Lettuce leaves have large air spaces and many larger stomata.\n\nExplain why an olive leaf loses water vapour more slowly than a lettuce leaf of the same area in the same conditions.",
+  "marks": 4,
+  "model_answer": "The small air spaces in the olive leaf mean that less mesophyll cell surface is exposed to air inside the leaf. Less water therefore evaporates from the cells into the air spaces. The olive leaf also has fewer stomata, and each has a smaller opening, so water vapour diffuses out of the leaf more slowly than from the lettuce leaf.",
+  "mark_scheme": "smaller air spaces give a smaller internal surface area (1); so less water evaporates from the mesophyll cells (1); fewer stomata and smaller stomata (1); so less water vapour diffuses out in a given time (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.3.5",
+  "difficulty": "Standard",
+  "prompt": "What holds water together as a continuous column while it is drawn up a 60 m eucalyptus tree?",
+  "options": [
+   "active transport by living cells in the xylem",
+   "contraction of the walls of the xylem vessels",
+   "pressure from sucrose moving in the phloem",
+   "forces of attraction between water molecules"
+  ],
+  "answer": "D",
+  "explanation": "Water molecules attract one another, so when some are pulled up, others follow and the column does not break. Xylem vessels are dead, so they can neither contract nor carry out active transport."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A bubble of air forms inside a xylem vessel and fills its whole width.\n\nWhy does water stop rising in this vessel?",
+  "options": [
+   "The leaves can no longer lose any water vapour to the outside air.",
+   "The roots push the air bubble upwards faster than the water rises.",
+   "The pull from the leaves is no longer passed down the water column.",
+   "The oxygen in the bubble kills the living cells of the xylem vessel."
+  ],
+  "answer": "C",
+  "explanation": "Water is pulled up as an unbroken column held together by attraction between water molecules. The bubble breaks the column, so the pull cannot reach the water beneath it. The leaves continue to transpire using water from other vessels."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-8.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A kapok tree in a rainforest is 50 m tall. It has no pump to move water to its highest leaves.\n\nExplain how water is moved from the roots to the top of this tree.",
+  "marks": 5,
+  "model_answer": "Water evaporates from the surfaces of mesophyll cells in the leaves and the vapour diffuses out through the stomata. The water lost is replaced by water drawn out of the xylem in the leaf. This creates a transpiration pull on the water in the xylem. Water molecules are attracted to one another, so they stay together in a continuous column, and the whole column is pulled up from the roots.",
+  "mark_scheme": "water vapour is lost from the leaves in transpiration (1); water leaves the xylem to replace it (1); this creates a transpiration pull or tension (1); water molecules are held together by forces of attraction (1); a continuous column of water is drawn up the xylem (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.3.6",
+  "difficulty": "Standard",
+  "prompt": "Farmers in a windy valley plant a row of trees beside a field of beans. The bean plants then transpire more slowly.\n\nHow does the shelter cause this?",
+  "options": [
+   "Water vapour stays near the leaves, so the concentration gradient is less steep.",
+   "Water vapour is blown away from the leaves, so the gradient is steeper.",
+   "The leaves become warmer, so water molecules have less kinetic energy.",
+   "The air becomes drier, so water vapour diffuses out of the leaves faster."
+  ],
+  "answer": "A",
+  "explanation": "Wind removes water vapour from around the stomata and keeps the gradient steep. In still air, water vapour collects near the leaf, so diffusion out of the leaf is slower."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.3.6",
+  "difficulty": "Standard",
+  "prompt": "A nursery sprays a fine mist into the air around young orchids to raise the humidity. The temperature does not change.\n\nWhy does this slow transpiration?",
+  "options": [
+   "There is a larger difference in water vapour concentration between leaf and air.",
+   "Water molecules inside the leaf have less kinetic energy to evaporate.",
+   "Water vapour is carried away from the stomata more quickly by the mist.",
+   "There is a smaller difference in water vapour concentration between leaf and air."
+  ],
+  "answer": "D",
+  "explanation": "Humid air already contains much water vapour, so the gradient from the air spaces to the outside is less steep and diffusion is slower. Kinetic energy depends on temperature, which stays the same."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-8.3.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A potted fig plant was kept in still air in three sets of conditions, with the same light intensity. The mass of water vapour lost was measured.\n\nCondition 1: 20 °C, dry air, 2.0 g per hour.\nCondition 2: 30 °C, dry air, 3.6 g per hour.\nCondition 3: 20 °C, humid air, 0.6 g per hour.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain the difference between the results for conditions 1 and 2.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Explain the difference between the results for conditions 1 and 3.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Predict and explain the effect of using a fan in condition 1.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) At 30 °C water molecules have more kinetic energy than at 20 °C. Water evaporates faster from the surfaces of the mesophyll cells, and water vapour diffuses out through the stomata faster, so more is lost each hour.\n(b) The humid air has a higher concentration of water vapour. The concentration gradient between the air spaces in the leaf and the outside air is less steep, so water vapour diffuses out more slowly.\n(c) The rate would rise above 2.0 g per hour. Moving air carries water vapour away from the leaf surface, which keeps the concentration gradient steep.",
+  "mark_scheme": "(a) water molecules have more kinetic energy at the higher temperature (1); faster evaporation from mesophyll cells (1); faster diffusion of water vapour out of the leaf (1). (b) humid air contains more water vapour (1); concentration gradient is less steep, so diffusion is slower (1). (c) rate increases (1); moving air removes water vapour, keeping the gradient steep (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A potometer measures how fast a leafy shoot takes up water. An air bubble moves 45 mm along a capillary tube in 5 minutes. The hole in the tube has a cross-sectional area of 0.8 mm².\n\nWhat is the rate of water uptake?",
+  "options": [
+   "7.2 mm³ per minute",
+   "9.0 mm³ per minute",
+   "36 mm³ per minute",
+   "180 mm³ per minute"
+  ],
+  "answer": "A",
+  "explanation": "The volume taken up is 45 × 0.8 = 36 mm³. Dividing by 5 minutes gives 7.2 mm³ per minute. The value 36 is the volume for the whole 5 minutes, and 9.0 is the distance moved per minute."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.3.3",
+  "difficulty": "Standard",
+  "prompt": "A learner investigates the effect of wind speed on transpiration by moving a fan closer to a leafy shoot.\n\nWhich change during the investigation would make the results hardest to interpret?",
+  "options": [
+   "The same shoot is used at every fan distance.",
+   "The measurements are repeated at each fan distance.",
+   "The room becomes warmer as the fan is moved closer.",
+   "The fan is kept at each distance for ten minutes."
+  ],
+  "answer": "C",
+  "explanation": "Temperature also affects the rate of transpiration, so it must be kept constant. If it changes along with wind speed, the learner cannot tell which one caused the effect. The other features improve the investigation."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-8.3.3",
+  "difficulty": "Standard",
+  "prompt": "A learner used a potometer to study a leafy bay shoot next to a fan. The rate was recorded as the distance moved by the bubble in one minute.\n\nFan off: 12 mm.\nLow speed: 19 mm.\nMedium speed: 25 mm.\nHigh speed: 27 mm.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the effect of wind speed on the transpiration rate shown by these results.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "State two variables, other than the shoot itself, that the learner should keep constant.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Describe how the learner could change the method to investigate the effect of temperature.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) As wind speed increases, the rate of transpiration increases, from 12 mm to 27 mm per minute. The increase from medium to high speed is much smaller than the earlier increases.\n(b) The temperature of the air and the light intensity.\n(c) Keep the fan speed the same each time. Place the potometer in rooms at different temperatures, for example 15 °C, 20 °C, 25 °C and 30 °C, leave it to adjust, then measure the distance moved by the bubble in one minute.",
+  "mark_scheme": "(a) rate increases as wind speed increases (1); smaller increase between medium and high speed, or figures quoted from the data (1). (b) any two from: temperature (1); light intensity (1); humidity (1). (c) use at least three different temperatures (1); keep wind speed constant (1); measure the bubble movement in the same time at each temperature (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.3.7",
+  "difficulty": "ExamLevel",
+  "prompt": "On a sunny, windy winter day the soil around an evergreen laurel is frozen solid. The laurel's leaves wilt.\n\nWhy do they wilt?",
+  "options": [
+   "Water is lost from the roots into the frozen soil by transpiration.",
+   "Water taken up from the ice makes the leaf cells too turgid.",
+   "Water cannot leave the leaves, so the cells burst and go limp.",
+   "Water is lost from the leaves faster than the roots can take it up."
+  ],
+  "answer": "D",
+  "explanation": "Sun and wind keep transpiration going, but the roots can absorb little water from frozen soil. The cells lose water that is not replaced and become less turgid, so they no longer support the leaves."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.3.7",
+  "difficulty": "Standard",
+  "prompt": "A courgette plant wilts during a hot afternoon. By the next morning its leaves are firm again, although nobody has watered it.\n\nWhat happened overnight?",
+  "options": [
+   "The cell walls became thicker, so the leaves were held up.",
+   "Water loss exceeded water uptake, so the cells became turgid.",
+   "The cells took in sucrose from the soil, so they expanded.",
+   "Water uptake exceeded water loss, so the cells became turgid."
+  ],
+  "answer": "D",
+  "explanation": "At night it is cooler and the stomata close, so transpiration is slow. The roots continue to absorb water, which refills the cells. Water pressing outwards on the cell walls makes the cells turgid and the leaves firm."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-8.3.7",
+  "difficulty": "ExamLevel",
+  "prompt": "Lettuces cut from a field on a warm day soon go limp. A grocer stands the cut stems in cold water and they become crisp again.\n\nExplain why the leaves went limp and why the water made them crisp.",
+  "marks": 5,
+  "model_answer": "After cutting, the leaves continued to lose water vapour by transpiration but could no longer receive water from the roots. The cells lost water, so the pressure of the contents on the cell walls fell. The cells were no longer turgid and could not support the leaf. When the stems were put in water, water moved up the xylem and entered the cells by osmosis. This made the cells turgid again, so the leaves became firm.",
+  "mark_scheme": "water vapour continues to be lost by transpiration (1); water lost is greater than water taken in (1); cells lose turgor pressure or are no longer turgid, so do not support the leaf (1); in water, cells take in water by osmosis (1); cells become turgid again (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.4.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A ring of tissue that includes the phloem, but not the xylem, is removed from around a branch of a mango tree. After some weeks the branch is swollen just on the leaf side of the ring.\n\nWhy does the swelling form there?",
+  "options": [
+   "Starch moving down in the xylem is blocked at the ring.",
+   "Water and mineral ions moving from the roots collect there.",
+   "Glucose made by the roots cannot pass beyond the ring.",
+   "Sucrose and amino acids moving from the leaves collect there."
+  ],
+  "answer": "D",
+  "explanation": "Sucrose and amino acids are translocated in the phloem from the leaves, which are sources. Without phloem at the ring they cannot pass, so they build up on the leaf side. Water still flows because the xylem is intact."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.4.1",
+  "difficulty": "Standard",
+  "prompt": "One leaf of a soya bean plant is given carbon dioxide containing radioactive carbon. Some hours later, radioactivity is found in the roots.\n\nIn what form and in which tissue did most of the carbon travel?",
+  "options": [
+   "as sucrose in the phloem",
+   "as sucrose in the xylem",
+   "as starch in the phloem",
+   "as carbon dioxide in the xylem"
+  ],
+  "answer": "A",
+  "explanation": "The leaf uses the carbon dioxide to make sugars, which are translocated as sucrose in the phloem to the roots. Starch is insoluble, so it cannot be transported."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-8.4.1",
+  "difficulty": "Standard",
+  "prompt": "In summer, the leaves of a sugar beet plant make sugars and amino acids. The swollen root stores large amounts of sucrose.\n\nDescribe translocation in this plant. Name the tissue, the substances, the source and the sink.",
+  "marks": 4,
+  "model_answer": "Translocation is the movement of sucrose and amino acids in the phloem from a source to a sink. In the sugar beet in summer, the leaves are the source and the swollen root is the sink.",
+  "mark_scheme": "movement of sucrose (1); and amino acids (1); in the phloem (1); leaves are the source and the root is the sink (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.4.2",
+  "difficulty": "Standard",
+  "prompt": "In an orchard in early summer, small apples are growing on the trees.\n\nWhich parts act as a source and a sink at this time?",
+  "options": [
+   "young apples as the source and mature leaves as the sink",
+   "mature leaves as the source and young apples as the sink",
+   "root tips as the source and young apples as the sink",
+   "mature leaves as the source and the soil as the sink"
+  ],
+  "answer": "B",
+  "explanation": "Mature leaves make more sugar than they need and release sucrose, so they are a source. The growing apples use and store it, so they are a sink. Sources and sinks are parts of the plant, so the soil cannot be one."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.4.2",
+  "difficulty": "Standard",
+  "prompt": "Which three parts of a pea plant are all acting as sinks?",
+  "options": [
+   "filling seed, unopened leaf bud, fully grown leaf",
+   "growing root tip, filling seed, fully grown leaf",
+   "growing root tip, filling seed, unopened leaf bud",
+   "fully grown leaf, growing root tip, unopened leaf bud"
+  ],
+  "answer": "C",
+  "explanation": "Sinks use or store sucrose or amino acids. Root tips and buds use them for growth, and seeds store them. A fully grown leaf in light releases sucrose, so it is a source."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-8.4.2",
+  "difficulty": "ExamLevel",
+  "prompt": "On a pumpkin plant, a grower removes most of the large leaves while the fruits are still swelling. The fruits stay small.\n\nExplain this result using the terms source and sink.",
+  "marks": 4,
+  "model_answer": "The large leaves are sources because they make sugars and release sucrose into the phloem. The swelling fruits are sinks because they use sucrose for growth and store it. With fewer source leaves, less sucrose is released and translocated to the fruits, so they grow less.",
+  "mark_scheme": "source is a part that releases sucrose or amino acids (1); large leaves are the source (1); fruits are sinks because they use or store sucrose (1); fewer leaves means less sucrose is translocated to the fruits, so less growth (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.4.3",
+  "difficulty": "Standard",
+  "prompt": "A dahlia plant stores starch in its underground tubers in autumn. In spring new shoots grow from the tubers before any leaves have opened.\n\nWhat is the role of the tubers in each season?",
+  "options": [
+   "a sink in autumn and a source in spring",
+   "a source in autumn and also in spring",
+   "a source in autumn and a sink in spring",
+   "a sink in autumn and also in spring"
+  ],
+  "answer": "A",
+  "explanation": "In autumn the tubers receive sucrose and store it as starch, so they are sinks. In spring the starch is changed back to sucrose, which is sent to the growing shoots, so the tubers are sources."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-8.4.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A young bean leaf imports sucrose until it is about one third of its full size. After that, it exports sucrose.\n\nWhat explains the change?",
+  "options": [
+   "It now makes more sugar in photosynthesis than it uses.",
+   "It now uses more sugar in growth than it can make.",
+   "It now has xylem, so sucrose can leave the leaf.",
+   "It now stops respiring, so it has no need for sugar."
+  ],
+  "answer": "A",
+  "explanation": "A very young leaf uses sucrose for growth faster than it can make it, so it is a sink. As it gets larger it photosynthesises more and grows more slowly, so it has sucrose to release and becomes a source."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-8.4.3",
+  "difficulty": "ExamLevel",
+  "prompt": "An onion plant has a bulb that lies underground through the winter. In spring the bulb shrinks as new green leaves and a flower stalk grow. During the summer a new bulb swells.\n\nExplain why the bulb acts as a source at one time and as a sink at another.",
+  "marks": 4,
+  "model_answer": "In spring there are few or no leaves to photosynthesise, so the bulb releases its stored food as sucrose, which moves in the phloem to the growing leaves and flower stalk. The bulb is then a source. In summer the grown leaves photosynthesise and make more sucrose than they need. This is translocated down to the bulb and stored there, so the bulb is then a sink.",
+  "mark_scheme": "in spring the bulb releases sucrose or amino acids, so it is a source (1); these are used by growing leaves or the flower stalk, which cannot yet make enough of their own (1); in summer the leaves photosynthesise and release sucrose (1); the bulb stores it, so it is a sink (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.1.1",
+  "difficulty": "Intro",
+  "prompt": "A home heating system has a pump, pipes, and valves that let water flow only one way.\n\nWhich part of the human circulatory system matches the pump, and what matches the pipes?",
+  "options": [
+   "blood vessels and valves",
+   "lungs and blood vessels",
+   "heart and air passages",
+   "heart and blood vessels"
+  ],
+  "answer": "D",
+  "explanation": "The heart pumps blood, and the blood vessels carry it round the body. Valves in the heart and veins act like the one-way valves in the heating system."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.1.1",
+  "difficulty": "Standard",
+  "prompt": "One valve in a person's circulatory system fails to close fully. The heart still beats at its normal rate.\n\nWhat is the immediate effect?",
+  "options": [
+   "Blood flows forwards faster through the valve.",
+   "The blood loses its oxygen at the valve.",
+   "Some blood flows backwards through the valve.",
+   "Blood stops flowing in every blood vessel."
+  ],
+  "answer": "C",
+  "explanation": "Valves close to prevent backflow, so blood travels in one direction. A valve that does not close fully lets some blood leak back, although the heart still pumps most of it forwards."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-9.1.1",
+  "difficulty": "Standard",
+  "prompt": "During some heart operations, a machine takes over the work of moving blood round the body.\n\nState the three main parts of the human circulatory system, and explain the job of the part that the machine must include to stop blood flowing the wrong way.",
+  "marks": 4,
+  "model_answer": "The circulatory system consists of blood vessels, a pump (the heart) and valves. The machine must include valves. These open to let blood through in one direction and close to prevent it flowing backwards.",
+  "mark_scheme": "blood vessels (1); heart or pump (1); valves (1); valves prevent backflow or ensure one-way flow (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.1.2",
+  "difficulty": "Standard",
+  "prompt": "A scientist takes a sample of blood from inside the heart of a tuna.\n\nWhat is true of this blood?",
+  "options": [
+   "It is oxygenated and is about to go to the muscles.",
+   "It is oxygenated and is about to go to the gills.",
+   "It is deoxygenated and is about to go to the gills.",
+   "It is deoxygenated and is about to go to the muscles."
+  ],
+  "answer": "C",
+  "explanation": "In a fish, blood returns from the body to the heart with little oxygen left and is pumped to the gills to be oxygenated. It then goes straight on to the body without returning to the heart."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.1.2",
+  "difficulty": "Intro",
+  "prompt": "How many times does blood pass through the heart of a fish in one complete circuit of its body?",
+  "options": [
+   "once",
+   "twice",
+   "three times",
+   "four times"
+  ],
+  "answer": "A",
+  "explanation": "A fish has a single circulation: heart, gills, body, then back to the heart. The heart has only two chambers, but the blood still makes one passage through it."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-9.1.2",
+  "difficulty": "Standard",
+  "prompt": "Describe the route taken by blood in one complete circuit of a tilapia, a freshwater fish. Start at the heart, and state where the blood gains oxygen and where it loses oxygen.",
+  "marks": 4,
+  "model_answer": "The heart pumps blood to the gills, where it gains oxygen. From the gills it flows directly to the rest of the body, where it gives up oxygen to the cells. It then returns to the heart, having passed through the heart only once.",
+  "mark_scheme": "heart pumps blood to the gills (1); blood gains oxygen at the gills (1); blood goes directly from the gills to the body, where it loses oxygen (1); blood returns to the heart, passing through it once per circuit (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.1.3",
+  "difficulty": "Standard",
+  "prompt": "A red blood cell leaves a capillary in the foot of a horse, travels round the body and returns to a capillary in the same foot by the shortest route.\n\nHow many times does it pass through the heart?",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "4"
+  ],
+  "answer": "C",
+  "explanation": "A mammal has a double circulation. The cell passes through the right side of the heart on its way to the lungs and through the left side on its way back to the body, making two passages. There are four chambers, but the cell crosses them in two passages."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.1.3",
+  "difficulty": "Intro",
+  "prompt": "In a mammal, one circuit carries blood to the lungs and back.\n\nWhere does this circuit begin and end in the heart?",
+  "options": [
+   "begins in the left ventricle and ends in the left atrium",
+   "begins in the right ventricle and ends in the left atrium",
+   "begins in the right atrium and ends in the left ventricle",
+   "begins in the left ventricle and ends in the right atrium"
+  ],
+  "answer": "B",
+  "explanation": "The right ventricle pumps deoxygenated blood to the lungs, and oxygenated blood returns to the left atrium. The route from left ventricle to right atrium is the circuit round the body."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-9.1.3",
+  "difficulty": "Standard",
+  "prompt": "Describe the double circulation of a rabbit. Name the two circuits by where they carry blood, state which side of the heart pumps blood into each one, and say whether the blood leaving the heart in each is oxygenated or deoxygenated.",
+  "marks": 4,
+  "model_answer": "One circuit carries blood from the heart to the lungs and back. The right side of the heart pumps deoxygenated blood into it. The other circuit carries blood from the heart to the rest of the body and back. The left side of the heart pumps oxygenated blood into it. Blood therefore passes through the heart twice in each complete circuit.",
+  "mark_scheme": "one circuit to the lungs and one to the rest of the body (1); right side pumps blood to the lungs, which is deoxygenated (1); left side pumps blood to the body, which is oxygenated (1); blood passes through the heart twice for each complete circuit (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Blood leaves the gills of a trout at a pressure of 3.9 kPa and flows on to its muscles. Blood enters the main artery to the body of a rat at 16 kPa.\n\nWhy can the rat supply its muscles at the higher pressure?",
+  "options": [
+   "Blood is pumped by both sides of the heart at the same moment.",
+   "Blood misses the lungs, so it does not lose any pressure there.",
+   "Blood passes through more capillaries on its way to the muscles.",
+   "Blood returns to the heart after the lungs and is pumped again."
+  ],
+  "answer": "D",
+  "explanation": "In a double circulation, blood goes back to the heart after the lungs and is pumped to the body at high pressure. In a fish, blood loses pressure in the gill capillaries and goes on to the body without being pumped again."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.1.4",
+  "difficulty": "Standard",
+  "prompt": "In a mammal, blood is pumped to the lungs at a much lower pressure than to the rest of the body.\n\nWhy is this an advantage?",
+  "options": [
+   "It allows the blood to miss the capillaries in the lungs.",
+   "It lets deoxygenated blood travel around the body more quickly.",
+   "It keeps oxygenated blood from ever reaching the left atrium.",
+   "It prevents damage to the thin-walled capillaries in the lungs."
+  ],
+  "answer": "D",
+  "explanation": "Lung capillaries are delicate and could be damaged by high pressure. A double circulation lets the two circuits run at different pressures, which a single circulation cannot do."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-9.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A cheetah's muscles respire very fast when it runs. Its double circulation supports this better than a single circulation would.\n\nExplain the advantages of a double circulation to the cheetah.",
+  "marks": 4,
+  "model_answer": "Blood loses pressure as it passes through the lung capillaries. In a double circulation it returns to the heart and is pumped again, so it travels to the muscles at high pressure and speed. This delivers oxygen and glucose quickly for respiration. Blood can also be sent to the lungs at a lower pressure, which avoids damage to the lung capillaries.",
+  "mark_scheme": "blood loses pressure in the lung capillaries (1); it returns to the heart to be pumped again at high pressure (1); oxygen and glucose reach the muscles faster for respiration (1); blood goes to the lungs at lower pressure, so lung capillaries are not damaged (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.2.7",
+  "difficulty": "Standard",
+  "prompt": "A surgeon replaces a faulty valve at the place where the aorta leaves the heart.\n\nWhich type of valve is being replaced, and which chamber lies just before it?",
+  "options": [
+   "an atrioventricular valve, after the right ventricle",
+   "an atrioventricular valve, after the left atrium",
+   "a semilunar valve, after the left ventricle",
+   "a semilunar valve, after the left atrium"
+  ],
+  "answer": "C",
+  "explanation": "Semilunar valves lie where the arteries leave the ventricles. The aorta leaves the left ventricle. Atrioventricular valves lie between the atria and the ventricles."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-9.2.7",
+  "difficulty": "Standard",
+  "prompt": "In a sheep's heart cut open lengthways, a valve is seen between the upper and lower chambers. Thin tendons join its flaps to the wall of the lower chamber.\n\nWhat is this valve?",
+  "options": [
+   "a valve in the pulmonary artery",
+   "a valve in the vena cava",
+   "a semilunar valve",
+   "an atrioventricular valve"
+  ],
+  "answer": "D",
+  "explanation": "A valve between an atrium and a ventricle is an atrioventricular valve, and its flaps are held by tendons. Semilunar valves are at the start of the aorta and the pulmonary artery and have no tendons."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-9.2.7",
+  "difficulty": "ExamLevel",
+  "prompt": "A learner is given a section through a pig's heart that shows all four chambers and the two main arteries leaving it.\n\nDescribe how the learner can identify the atrioventricular valves and the semilunar valves, and state how many of each there are.",
+  "marks": 4,
+  "model_answer": "There are two atrioventricular valves, one on each side of the heart, lying between the atrium and the ventricle. There are two semilunar valves. One is where the aorta leaves the left ventricle, and the other is where the pulmonary artery leaves the right ventricle.",
+  "mark_scheme": "atrioventricular valves are between the atria and the ventricles (1); semilunar valves are where the arteries leave the ventricles, at the start of the aorta and pulmonary artery (1); two atrioventricular valves (1); two semilunar valves (1)"
+ }
+]

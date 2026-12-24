@@ -1,0 +1,1571 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-15.1.2",
+  "difficulty": "Intro",
+  "prompt": "A gardener cuts his hand and the wound becomes infected with bacteria. Which type of drug should be used to treat the infection?",
+  "options": [
+   "An antibiotic",
+   "A hormone",
+   "A painkiller",
+   "A vaccine"
+  ],
+  "answer": "A",
+  "explanation": "Antibiotics are drugs used to treat bacterial infections. A painkiller may reduce the discomfort but does not act on the bacteria, and a vaccine is given before an infection to prevent it."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-15.1.2",
+  "difficulty": "Standard",
+  "prompt": "Penicillin is dropped on to a plate covered with a layer of living bacteria. After a day there is a clear ring around the drop. What does the clear ring show?",
+  "options": [
+   "Bacteria near the drop have grown faster than the others",
+   "Bacteria near the drop have been used as food by the antibiotic",
+   "Bacteria near the drop have become resistant to the antibiotic",
+   "Bacteria near the drop have been killed by the antibiotic"
+  ],
+  "answer": "D",
+  "explanation": "The ring is clear because no living bacteria are left there. Resistant bacteria would have continued to grow right up to the drop."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-15.1.2",
+  "difficulty": "Standard",
+  "prompt": "A doctor takes a swab from a child's sore throat and sends it to a laboratory. The report says that a species of bacterium is causing the infection. The doctor then prescribes amoxicillin, an antibiotic.\n\nExplain why the doctor waited for the report before prescribing the antibiotic, and describe how the antibiotic helps the child to recover.",
+  "marks": 3,
+  "model_answer": "Antibiotics are used to treat infections caused by bacteria, so the doctor needed to know that bacteria were the cause. The amoxicillin kills the bacteria in the child's throat, so the infection is cleared.",
+  "mark_scheme": "antibiotics are used only for bacterial infections (1); report shows that the infection is caused by bacteria (1); the antibiotic kills the bacteria in the child's body (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-15.1.3",
+  "difficulty": "Standard",
+  "prompt": "A patient takes the correct dose of an antibiotic for a bacterial lung infection, but the infection gets worse. What is the most likely reason?",
+  "options": [
+   "The patient is resistant to the antibiotic",
+   "The bacteria are resistant to the antibiotic",
+   "The antibiotic has made the bacteria into viruses",
+   "The antibiotic has turned into a pathogen"
+  ],
+  "answer": "B",
+  "explanation": "Some bacteria are resistant to certain antibiotics, so the drug does not kill them. It is the bacteria that are resistant, not the person."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-15.1.3",
+  "difficulty": "Standard",
+  "prompt": "A hospital recorded how many patients out of every 100 were cured of the same bacterial infection by the same antibiotic. In 1995 it was 96, in 2005 it was 81 and in 2015 it was 58. Which statement best explains the change?",
+  "options": [
+   "More of the bacteria causing the infection were resistant",
+   "More of the infections were caused by a type of virus",
+   "More of the antibiotic was being given to each patient",
+   "More of the patients had become resistant to the antibiotic"
+  ],
+  "answer": "A",
+  "explanation": "As a larger proportion of the bacteria become resistant, the antibiotic becomes less effective and cures fewer patients. The same bacterial infection was studied each time, so viruses are not the cause."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-15.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Discs containing four different antibiotics, W, X, Y and Z, were placed on a plate covered with bacteria taken from a patient. The width of the clear area around each disc was measured after 24 hours.\nW: 14 mm\nX: 0 mm\nY: 23 mm\nZ: 6 mm\n\nIdentify the antibiotic that these bacteria are resistant to, and explain what this means for the treatment of the patient.",
+  "marks": 3,
+  "model_answer": "The bacteria are resistant to antibiotic X, because there is no clear area around it, so none of the bacteria were killed. X would not be effective in treating this patient, so a different antibiotic such as Y should be used.",
+  "mark_scheme": "X (1); no clear area, so the bacteria were not killed (1); X would not be effective, so another antibiotic should be used (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-15.1.5",
+  "difficulty": "Standard",
+  "prompt": "How does using antibiotics only when they are essential help to limit the spread of MRSA?",
+  "options": [
+   "Resistant bacteria are given an advantage less often",
+   "Non-resistant bacteria are killed by antibiotics more often",
+   "Resistant bacteria are changed back into harmless bacteria",
+   "People's bodies become less used to the effects of antibiotics"
+  ],
+  "answer": "A",
+  "explanation": "When antibiotics are used, non-resistant bacteria die while resistant ones survive and reproduce. Using antibiotics less often means fewer occasions when resistant bacteria are favoured in this way."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-15.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "In a country where antibiotics could be bought without a prescription, resistant bacteria became common. The law was changed so that a doctor had to prescribe them. Why would this slow the development of resistance?",
+  "options": [
+   "Doctors can make their patients resistant to the most harmful bacteria",
+   "Doctors can prescribe antibiotics that also kill all types of virus",
+   "Fewer courses are taken when there is no bacterial infection to treat",
+   "Fewer bacteria are exposed to the viruses that make them resistant"
+  ],
+  "answer": "C",
+  "explanation": "Many people had been taking antibiotics for illnesses that did not need them. Each unnecessary course kills non-resistant bacteria in the body and leaves any resistant ones to multiply."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-15.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Two hospitals of similar size had the same number of MRSA infections in one year. Hospital 1 then began to use antibiotics only when they were essential. Hospital 2 did not change. Five years later, hospital 1 had 12 cases of MRSA a year and hospital 2 had 45.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain how frequent use of antibiotics leads to an increase in resistant bacteria such as MRSA.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Suggest why the change made by hospital 1 did not reduce the number of cases to zero.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) A few bacteria in a population may already be resistant to the antibiotic. When it is used, the non-resistant bacteria are killed but the resistant ones survive. They reproduce without competition and pass on the resistance, so resistant bacteria become more common.\n(b) Antibiotics were still used when they were essential, so some resistant bacteria still survived and spread. New patients could also bring MRSA into the hospital.",
+  "mark_scheme": "(a) some bacteria are resistant (1); antibiotic kills the non-resistant bacteria but resistant ones survive (1); resistant bacteria reproduce and pass on their resistance (1)\n(b) any one from: antibiotics were still used at times, so resistant bacteria still had an advantage (1); MRSA already present could still spread, or be brought in by patients or visitors (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-15.1.4",
+  "difficulty": "Intro",
+  "prompt": "Influenza is caused by a virus. A man with influenza asks his doctor for an antibiotic. Why does the doctor refuse?",
+  "options": [
+   "Antibiotics turn viruses into bacteria",
+   "Antibiotics do not affect viruses",
+   "Antibiotics make viruses multiply",
+   "Antibiotics kill only large viruses"
+  ],
+  "answer": "B",
+  "explanation": "Antibiotics kill bacteria but do not affect viruses, so the drug would not treat influenza."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-15.1.4",
+  "difficulty": "Standard",
+  "prompt": "A mixture of living bacteria and viruses is treated with an antibiotic. The bacteria are not resistant. What is left after treatment?",
+  "options": [
+   "The viruses only",
+   "Neither viruses nor bacteria",
+   "The bacteria only",
+   "The viruses and the bacteria"
+  ],
+  "answer": "A",
+  "explanation": "The antibiotic kills the bacteria but has no effect on the viruses."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-15.1.4",
+  "difficulty": "Standard",
+  "prompt": "Three people ask for antibiotics.\nMia has a common cold, caused by a virus.\nOmar has cholera, caused by a bacterium.\nLeah has measles, caused by a virus.\n\nState which of them could be helped by an antibiotic. Explain your answer.",
+  "marks": 3,
+  "model_answer": "Only Omar could be helped, because antibiotics kill bacteria and cholera is caused by a bacterium. Antibiotics do not affect viruses, so they would not treat Mia's cold or Leah's measles.",
+  "mark_scheme": "Omar only (1); antibiotics kill bacteria (1); antibiotics do not affect viruses, so they would not treat a cold or measles (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.1.1",
+  "difficulty": "Intro",
+  "prompt": "A single aphid that has never mated gives birth to 40 young. The young are all genetically identical to her. What type of process is this?",
+  "options": [
+   "Cross-pollination",
+   "Fertilisation",
+   "Asexual reproduction",
+   "Sexual reproduction"
+  ],
+  "answer": "C",
+  "explanation": "One parent producing genetically identical offspring is asexual reproduction. The other processes involve gametes or their transfer."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.1.1",
+  "difficulty": "Standard",
+  "prompt": "The DNA of four young plants was compared with the DNA of the plants growing near them. Which result shows that a young plant was produced by asexual reproduction?",
+  "options": [
+   "Its DNA is half the same as that of one nearby plant",
+   "Half its DNA matches one plant and half matches another",
+   "Its DNA is identical to the DNA of one nearby plant",
+   "Its DNA is different from that of every nearby plant"
+  ],
+  "answer": "C",
+  "explanation": "Asexual reproduction involves one parent, and the offspring are genetically identical to it. DNA that matches two plants, half each, shows sexual reproduction with two parents."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-16.1.1",
+  "difficulty": "Standard",
+  "prompt": "Every banana plant of the variety Cavendish on a farm in Ecuador has grown from a side shoot of an older Cavendish plant. No seeds are used.\n\nExplain why this is asexual reproduction, and state what can be concluded about the genes of the plants.",
+  "marks": 3,
+  "model_answer": "Each new plant comes from only one parent plant, and no gametes or fertilisation are involved. The offspring are therefore genetically identical to the parent and to each other.",
+  "mark_scheme": "only one parent is involved (1); there are no gametes or there is no fertilisation (1); the plants are genetically identical (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.1.2",
+  "difficulty": "Intro",
+  "prompt": "Which of these is an example of asexual reproduction?",
+  "options": [
+   "A strawberry plant forms new plants along its runners",
+   "A maize plant forms grains after being pollinated",
+   "A hen lays eggs that hatch after she has mated",
+   "A frog releases eggs that are fertilised in a pond"
+  ],
+  "answer": "A",
+  "explanation": "The runner is a stem of a single parent, and the new plants on it are genetically identical to that parent. All the other examples include fertilisation."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Four statements about a species of sea anemone are given. Which one describes asexual reproduction?",
+  "options": [
+   "Eggs and sperm are released into the sea and fuse together",
+   "An adult that loses a tentacle grows a new one in its place",
+   "An adult splits down the middle and forms two adults",
+   "A young anemone settles on a rock and grows into an adult"
+  ],
+  "answer": "C",
+  "explanation": "Splitting produces a new individual from one parent. Growing to adult size or replacing a tentacle does not increase the number of anemones, so neither is reproduction."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-16.1.2",
+  "difficulty": "Standard",
+  "prompt": "Read these descriptions of reproduction.\nP: a yeast cell forms a small bud, which breaks off as a new cell.\nQ: pollen from one apple tree lands on the flower of another, and seeds form.\nR: a potato tuber left in the soil grows into several new potato plants.\nS: a male salmon releases sperm over eggs laid by a female.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Identify the two examples of asexual reproduction.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Give one piece of evidence from each description in (a) that supports your choice.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) P and R.\n(b) In P, a single yeast cell produces the new cell on its own. In R, the new plants grow from one tuber, which is part of one parent plant, and no gametes are mentioned.",
+  "mark_scheme": "(a) P (1); R (1)\n(b) P: the bud comes from one cell, so there is one parent (1); R: the new plants grow from part of one parent plant, or without gametes (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.1.3",
+  "difficulty": "Standard",
+  "prompt": "A single duckweed plant is carried by a bird to a new pond with no other duckweed. Within weeks the pond is covered. Which advantage of asexual reproduction does this show?",
+  "options": [
+   "A population can become more varied with each generation",
+   "A population can grow quickly from only one parent",
+   "A population can avoid competing for light and mineral ions",
+   "A population can adapt quickly when a new disease arrives"
+  ],
+  "answer": "B",
+  "explanation": "No mate is needed, so one plant can produce a large population quickly. The plants are genetically identical, so they are not varied and are all likely to be affected by the same disease."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.1.3",
+  "difficulty": "Standard",
+  "prompt": "A farmer grows potatoes from tubers of one plant that gave a high yield. What is the main risk of doing this?",
+  "options": [
+   "The tubers could take longer to grow than seeds",
+   "Each plant could give a very different yield",
+   "One disease could damage the whole of the crop",
+   "The plants could fail to be visited by pollinators"
+  ],
+  "answer": "C",
+  "explanation": "The plants are genetically identical, so if one has no resistance to a disease then none of them has. Their yields should be similar, which is an advantage of the method."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-16.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A grower in Kenya produces 5000 tea bushes by taking cuttings from one bush. Cuttings are a form of asexual reproduction. The bush was chosen because of the excellent flavour of its leaves.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain two advantages to the grower of using cuttings instead of seeds.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "A wild population of a plant species that reproduces only asexually lives on a hillside. The climate there becomes much drier. Discuss how its method of reproduction may affect its survival.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) All the bushes are genetically identical to the parent, so they should all have the same excellent flavour. No pollination or second parent is needed, so many bushes can be produced quickly.\n(b) Because the plants are genetically identical, there is little variation. It is unlikely that some of them will be better suited to dry conditions than others, so the whole population may die out. If the plants do happen to be suited to the drier conditions, asexual reproduction would allow them to spread quickly.",
+  "mark_scheme": "(a) offspring are genetically identical, so all have the desired flavour (1); only one parent or no pollination is needed, so many can be produced quickly (1)\n(b) any three from: little or no genetic variation in the population (1); unlikely that any individuals are adapted to dry conditions (1); so the whole population could die out (1); if the plants happen to be suited to the conditions, their numbers can increase quickly (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.2.1",
+  "difficulty": "Standard",
+  "prompt": "Two brown rabbits mate and have six young. The young differ from each other in their genes. What explains this?",
+  "options": [
+   "Each received all its genes from the mother and none from the father",
+   "Each developed from the same zygote, which divided to form six young",
+   "Each developed from a different zygote, formed by a different pair of gametes",
+   "Each received all the genes of both the mother and the father"
+  ],
+  "answer": "C",
+  "explanation": "In sexual reproduction, each zygote is formed by the fusion of the nuclei of two gametes. The gametes differ genetically, so the offspring differ from each other."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.2.1",
+  "difficulty": "Standard",
+  "prompt": "Which sequence describes sexual reproduction?",
+  "options": [
+   "A zygote forms, gamete nuclei fuse, varied offspring develop",
+   "One parent cell divides, a zygote forms, identical offspring develop",
+   "Gamete nuclei fuse, a zygote forms, identical offspring develop",
+   "Gamete nuclei fuse, a zygote forms, varied offspring develop"
+  ],
+  "answer": "D",
+  "explanation": "The nuclei of two gametes fuse to form a zygote, which develops into an offspring. The offspring of sexual reproduction are genetically different from each other."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-16.2.1",
+  "difficulty": "Standard",
+  "prompt": "A breeder crosses two pea plants and collects 30 seeds. When the seeds are grown, the 30 plants show differences in height and flower colour, even though they are kept in identical conditions.\n\nExplain how the way the seeds were produced accounts for these differences.",
+  "marks": 4,
+  "model_answer": "The seeds were produced by sexual reproduction. The nucleus of a male gamete fused with the nucleus of a female gamete to form a zygote, which developed into each seed. The gametes were genetically different, so each zygote, and each plant, was genetically different from the others.",
+  "mark_scheme": "seeds produced by sexual reproduction (1); nuclei of two gametes fuse (1); to form a zygote (1); offspring are genetically different from each other (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.2.3",
+  "difficulty": "Standard",
+  "prompt": "A leaf cell of a rice plant has a diploid nucleus with 24 chromosomes. How many chromosomes are in the nucleus of a rice pollen gamete and in the nucleus of a rice zygote?",
+  "options": [
+   "12 in the gamete, 12 in the zygote",
+   "24 in the gamete, 24 in the zygote",
+   "24 in the gamete, 48 in the zygote",
+   "12 in the gamete, 24 in the zygote"
+  ],
+  "answer": "D",
+  "explanation": "The nucleus of a gamete is haploid, so it has half the diploid number, 12. Two gamete nuclei fuse, giving a diploid zygote with 24."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.2.3",
+  "difficulty": "Intro",
+  "prompt": "Which cell has a haploid nucleus?",
+  "options": [
+   "A cell in an embryo of a cat",
+   "A zygote in the oviduct of a cat",
+   "A cell in the skin of a cat",
+   "An unfertilised egg cell of a cat"
+  ],
+  "answer": "D",
+  "explanation": "Gametes, such as egg cells, have haploid nuclei. The zygote and all the body cells that develop from it are diploid."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-16.2.3",
+  "difficulty": "Standard",
+  "prompt": "A sperm cell of a donkey contains 31 chromosomes.\n\nState whether the nucleus of the sperm is haploid or diploid, and deduce the number of chromosomes in the nucleus of a donkey zygote. Explain your answer.",
+  "marks": 3,
+  "model_answer": "The nucleus of the sperm is haploid, because all gametes have haploid nuclei. The egg cell also has 31 chromosomes. The two nuclei fuse, so the zygote is diploid and contains 31 + 31 = 62 chromosomes.",
+  "mark_scheme": "sperm nucleus is haploid (1); zygote has 62 chromosomes (1); the zygote is diploid because the nuclei of two haploid gametes fuse (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.2.2",
+  "difficulty": "Intro",
+  "prompt": "At which moment does fertilisation take place in a sea urchin?",
+  "options": [
+   "When a sperm first touches the outer surface of an egg cell",
+   "When a fertilised egg cell first divides to form two new cells",
+   "When the male and female release their gametes into the water",
+   "When the nucleus of a sperm fuses with the nucleus of an egg cell"
+  ],
+  "answer": "D",
+  "explanation": "Fertilisation is the fusion of the nuclei of gametes. Contact between the cells comes before this, and cell division comes after."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Four egg cells are seen under a microscope. In which one has fertilisation been completed?",
+  "options": [
+   "There is one nucleus, and many sperm cells surround the cell",
+   "There are two nuclei, one from the egg and one from a sperm, lying apart",
+   "There is one nucleus, formed from a sperm nucleus and an egg nucleus",
+   "There is one nucleus, and one sperm cell is attached to the outside"
+  ],
+  "answer": "C",
+  "explanation": "Fertilisation is complete only when the two nuclei have fused. A sperm that is close to, attached to or even inside the egg has not fertilised it until this happens."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-16.2.2",
+  "difficulty": "Standard",
+  "prompt": "A student writes: 'Fertilisation happens in plants when pollen lands on a flower, and in animals when sperm enter the body of the female.'\n\nExplain why both parts of this statement are wrong, and describe what fertilisation is.",
+  "marks": 3,
+  "model_answer": "Both parts describe the male gametes being brought closer to the female gametes, not fertilisation itself. In both plants and animals, fertilisation is the fusion of the nucleus of a male gamete with the nucleus of a female gamete.",
+  "mark_scheme": "both events only move the male gametes towards the female gametes, or happen before fertilisation (1); fertilisation is the fusion of nuclei (1); the nuclei are those of a male gamete and a female gamete (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.2.4",
+  "difficulty": "Standard",
+  "prompt": "A new fungal disease reaches two wild populations of grass. One population reproduces sexually and the other only asexually. Why is the sexually reproducing population more likely to survive?",
+  "options": [
+   "Some of its plants may have alleles that give resistance",
+   "All of its plants will have alleles that give resistance",
+   "Its plants can produce offspring without another parent",
+   "Its plants use less energy to produce their offspring"
+  ],
+  "answer": "A",
+  "explanation": "Sexual reproduction gives genetic variation, so it is likely that at least some plants are resistant and survive. It does not make every plant resistant."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A grower has one apple tree with fruit of perfect flavour. She plants seeds from its apples, formed after pollination by other trees. Why might she be disappointed?",
+  "options": [
+   "The new trees will be identical, so all of them may get a disease",
+   "The new trees will vary, so their fruit may not taste the same",
+   "The new trees will all have fruit that tastes better but is smaller",
+   "The new trees will have only one parent, so they will be weak"
+  ],
+  "answer": "B",
+  "explanation": "The seeds are the result of sexual reproduction, so the new trees are genetically different from the parent. The perfect flavour may be lost. A grower who wants identical trees must use an asexual method."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-16.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Wild cheetahs reproduce sexually. In some areas adults live many kilometres apart. Wheat breeders also use sexual reproduction, crossing two varieties of wheat to try to produce a better one.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State one advantage and one disadvantage of sexual reproduction to the wild cheetah population.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Discuss one advantage and one disadvantage of sexual reproduction to the wheat breeders.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) An advantage is that the offspring vary genetically, so some may survive if the environment changes. A disadvantage is that two parents are needed, and it takes time and energy to find a mate when the adults live far apart.\n(b) An advantage is that crossing two varieties gives new combinations of features, so a plant with both a high yield and resistance to disease might be produced. A disadvantage is that the offspring vary, so many of them will not have the features that the breeder wants, and finding the best plants takes a long time.",
+  "mark_scheme": "(a) advantage: genetic variation, so some may survive a change in the environment or a disease (1); disadvantage: two parents are needed, or finding a mate takes time and energy (1)\n(b) advantage: offspring vary or features of two varieties are combined (1); so a variety with better yield or disease resistance may be produced (1); disadvantage: offspring are not all the same or may lack the desired features (1); so selecting the best plants takes more time or gives an uneven crop (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.3.1",
+  "difficulty": "Standard",
+  "prompt": "A student removes the petals of a lily. She sees six thin stalks, each with a swollen, powdery structure at its tip. What are the stalk and the structure at its tip called?",
+  "options": [
+   "Filament and stigma",
+   "Style and anther",
+   "Style and stigma",
+   "Filament and anther"
+  ],
+  "answer": "D",
+  "explanation": "Each stamen is made of a filament, the stalk, and an anther, which contains pollen. The style and stigma are parts of the carpel, in the centre of the flower."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.3.1",
+  "difficulty": "Intro",
+  "prompt": "A flower is cut in half from top to bottom. Which structures would be found inside the ovary?",
+  "options": [
+   "Anthers",
+   "Stigmas",
+   "Sepals",
+   "Ovules"
+  ],
+  "answer": "D",
+  "explanation": "Ovules are inside the ovary, at the base of the carpel. The stigma is also part of the carpel, but it is at the top, above the style."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-16.3.1",
+  "difficulty": "Standard",
+  "prompt": "A labelled diagram of an insect-pollinated flower describes these parts.\nP: green, leaf-like structures below the petals.\nQ: a sticky surface at the top of the structure in the centre of the flower.\nR: a narrow stalk joining Q to the swollen base.\nS: the swollen base, which contains small round structures.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Name P, Q, R and S.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "State the name given to parts Q, R and S together.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Name the two parts that make up a stamen.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) P is the sepals, Q is the stigma, R is the style and S is the ovary.\n(b) The carpel.\n(c) The anther and the filament.",
+  "mark_scheme": "(a) P: sepals (1); Q: stigma (1); R: style (1); S: ovary (1)\n(b) carpel (1)\n(c) anther (1); filament (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.3.2",
+  "difficulty": "Intro",
+  "prompt": "Late frost damages the anthers of the flowers on a plum tree but no other part. What can these flowers no longer do?",
+  "options": [
+   "Receive pollen grains",
+   "Attract bees by colour",
+   "Protect the flower buds",
+   "Produce pollen grains"
+  ],
+  "answer": "D",
+  "explanation": "Anthers produce pollen grains. Petals attract insects, the stigma receives pollen and the sepals protect the bud."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.3.2",
+  "difficulty": "Standard",
+  "prompt": "Which part of a flower holds the anther in a position where a visiting insect will brush against it?",
+  "options": [
+   "Sepal",
+   "Style",
+   "Ovary",
+   "Filament"
+  ],
+  "answer": "D",
+  "explanation": "The filament is the stalk that supports the anther. The style supports the stigma, so the two are easily confused."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-16.3.2",
+  "difficulty": "Standard",
+  "prompt": "A scientist removed one type of structure from each of four groups of poppy flowers, before the flowers were ready for pollination.\nGroup 1: petals removed\nGroup 2: stigmas removed\nGroup 3: ovules removed\nGroup 4: sepals removed from young buds",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain why few insects visited group 1.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why no seeds formed in group 2 or in group 3.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Suggest why many of the buds in group 4 were damaged.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The coloured petals attract insects, so without them the flowers were less likely to be noticed.\n(b) In group 2 there was no stigma for pollen grains to land on. In group 3 there were no ovules, which contain the female gametes and develop into seeds.\n(c) Sepals protect the flower while it is a bud.",
+  "mark_scheme": "(a) petals attract insects (1)\n(b) group 2: the stigma is where pollen grains land (1); group 3: ovules contain the female gametes or become seeds (1)\n(c) sepals protect the flower in the bud (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.3.3",
+  "difficulty": "Standard",
+  "prompt": "Which description matches the stigmas of a wind-pollinated grass?",
+  "options": [
+   "Large and feathery, enclosed inside the flower",
+   "Large and feathery, hanging outside the flower",
+   "Small and sticky, enclosed inside the flower",
+   "Small and smooth, hanging outside the flower"
+  ],
+  "answer": "B",
+  "explanation": "Feathery stigmas have a large surface area, and hanging outside the flower exposes them to pollen carried by the wind. Small, sticky, enclosed stigmas are typical of insect-pollinated flowers."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.3.3",
+  "difficulty": "Standard",
+  "prompt": "A gust of wind shakes a rye plant and a cloud of pollen is released. Which feature of its anthers makes this possible?",
+  "options": [
+   "They are held inside the flower on short, stiff filaments",
+   "They have a sticky surface that traps pollen from the air",
+   "They have bright colours that make the flower easy to see",
+   "They hang outside the flower on long, thin filaments"
+  ],
+  "answer": "D",
+  "explanation": "Anthers that hang outside on long, flexible filaments are easily shaken by the wind. A surface that traps pollen is a feature of a stigma."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-16.3.3",
+  "difficulty": "Standard",
+  "prompt": "A botanist finds an unfamiliar plant with small green flowers. She examines the anthers and stigmas with a hand lens and decides that the plant is wind-pollinated.\n\nDescribe what she saw, and explain how one of these features helps pollination by wind.",
+  "marks": 4,
+  "model_answer": "The anthers were hanging outside the flowers on long filaments. The stigmas were large and feathery, and also hung outside the flowers. The feathery stigmas have a large surface area, which makes them more likely to catch pollen grains carried in the air.",
+  "mark_scheme": "any three from: anthers hang outside the flower; long, flexible filaments; stigmas are feathery or have a large surface area; stigmas hang outside the flower (1) each; correct explanation of one feature, such as feathery stigmas catch pollen in the air or exposed anthers let pollen blow away (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.3.4",
+  "difficulty": "Standard",
+  "prompt": "Pollen grains from a hibiscus are large, with a spiky surface. How are they most likely to be carried, and why?",
+  "options": [
+   "By wind, because the spikes hold the pollen on the anther",
+   "By insects, because the spikes make the pollen lighter",
+   "By wind, because the spikes help the pollen to float",
+   "By insects, because the spikes cling to their bodies"
+  ],
+  "answer": "D",
+  "explanation": "Spiky or sticky pollen grains attach to the bodies of insects. Pollen carried by the wind is small, smooth and light."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Four samples of pollen were taken from the air on the roof of a tall building. Which description would be expected for most of the grains?",
+  "options": [
+   "Large, spiky and sticky",
+   "Large, smooth and heavy",
+   "Small, smooth and light",
+   "Small, spiky and sticky"
+  ],
+  "answer": "C",
+  "explanation": "Pollen high above the ground has been carried by the wind. Wind-pollinated plants have small, smooth, light grains. Spiky and sticky grains are adapted to cling to insects."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-16.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Pollen from two plants was examined under a microscope at the same magnification.\nPlant 1: mean diameter 0.024 mm, smooth surface, 4 million grains from each flower head\nPlant 2: mean diameter 0.11 mm, surface covered in spikes, 9 thousand grains from each flower head\n\nIdentify how each plant is pollinated. Use the data to support your answer.",
+  "marks": 4,
+  "model_answer": "Plant 1 is wind-pollinated. Its grains are small and smooth, so they are light and easily carried by the wind, and very large numbers are made because most grains never reach a stigma. Plant 2 is insect-pollinated. Its grains are larger, and the spikes help them to stick to the bodies of insects. Fewer grains are needed because insects carry them from flower to flower.",
+  "mark_scheme": "plant 1 is wind-pollinated and plant 2 is insect-pollinated (1); plant 1: small or smooth grains are light and easily carried in air (1); plant 2: spikes help grains to attach to insects (1); numbers: many grains are needed for wind pollination because most are lost, or fewer are needed with insects (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.3.5",
+  "difficulty": "Intro",
+  "prompt": "A child brushes against a hazel tree and pollen drops on to several parts of the plant. Which movement of pollen is pollination?",
+  "options": [
+   "From an anther to a stigma",
+   "From a stigma to an anther",
+   "From an anther to a petal",
+   "From a stigma to an ovule"
+  ],
+  "answer": "A",
+  "explanation": "Pollination is the transfer of pollen grains from an anther to a stigma. What happens between the stigma and the ovule is part of the events leading to fertilisation."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.3.5",
+  "difficulty": "Intro",
+  "prompt": "In a glasshouse with no insects or wind, a grower uses a soft brush to pollinate his melon flowers. What must he do with the brush?",
+  "options": [
+   "Touch the anthers, then touch the stigmas",
+   "Touch the anthers, then touch the ovaries",
+   "Touch the stigmas, then touch the anthers",
+   "Touch the petals, then touch the anthers"
+  ],
+  "answer": "A",
+  "explanation": "Pollen grains are made in the anthers and must be transferred to a stigma. Doing it in the opposite order would not carry pollen to the stigma."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-16.3.5",
+  "difficulty": "Standard",
+  "prompt": "In the 1840s, Edmond Albius found a quick way to pollinate the flowers of vanilla plants by hand. In each flower a thin flap separates the anther from the stigma. He lifted the flap with a small stick and pressed the two parts together.\n\nExplain why lifting the flap was necessary for pollination, and why pressing the parts together worked.",
+  "marks": 3,
+  "model_answer": "Pollination is the transfer of pollen grains from an anther to a stigma. The flap lies between them, so pollen could not reach the stigma until it was lifted. Pressing the parts together moved pollen grains from the anther directly on to the stigma.",
+  "mark_scheme": "pollination is the transfer of pollen from anther to stigma (1); the flap blocks pollen from reaching the stigma (1); pressing moves pollen from the anther on to the stigma (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.3.9",
+  "difficulty": "Standard",
+  "prompt": "A bee visits several flowers on two foxglove plants, plant 1 and plant 2. Which movement of pollen is self-pollination?",
+  "options": [
+   "From an anther on plant 1 to the ovule of the same flower on plant 1",
+   "From an anther on plant 2 to the stigma of a flower on plant 1",
+   "From an anther on plant 1 to the stigma of a flower on plant 2",
+   "From an anther on plant 1 to the stigma of another flower on plant 1"
+  ],
+  "answer": "D",
+  "explanation": "Self-pollination includes transfer between different flowers on the same plant, as well as within one flower. The pollen must land on a stigma, not on an ovule."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.3.9",
+  "difficulty": "ExamLevel",
+  "prompt": "A scientist covers a whole tomato plant with a fine net bag before any flowers open. Pollen cannot pass through the net. Many seeds form. What must have happened?",
+  "options": [
+   "Pollen moved between anthers and stigmas on the same plant",
+   "Pollen moved between anthers and stigmas of different plants",
+   "Seeds formed from the ovules without any pollination at all",
+   "Pollen from other plants reached the stigmas before the net did"
+  ],
+  "answer": "A",
+  "explanation": "The net was in place before the flowers opened, so all the pollen came from the same plant. This is self-pollination."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-16.3.9",
+  "difficulty": "Standard",
+  "prompt": "A student states, 'Self-pollination can only happen inside a single flower.'\n\nExplain why this is not completely correct, and describe what self-pollination is.",
+  "marks": 3,
+  "model_answer": "Self-pollination is the transfer of pollen grains from an anther to a stigma on the same plant. This can happen within one flower, but it also includes transfer to the stigma of a different flower on the same plant.",
+  "mark_scheme": "transfer of pollen grains from an anther to a stigma (1); can be within the same flower (1); can also be to a different flower on the same plant (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.3.10",
+  "difficulty": "Standard",
+  "prompt": "Which transfer of pollen is an example of cross-pollination?",
+  "options": [
+   "From an anther to the stigma within one cherry flower",
+   "From a cherry flower to a flower on a nearby rose bush",
+   "From a cherry flower to a flower on another cherry tree",
+   "From a cherry flower to a flower on the same cherry tree"
+  ],
+  "answer": "C",
+  "explanation": "Cross-pollination is between flowers on different plants of the same species. Pollen that reaches a different species does not count."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.3.10",
+  "difficulty": "ExamLevel",
+  "prompt": "Holly plants have either male flowers or female flowers, but never both on the same plant. Which statement about holly must be true?",
+  "options": [
+   "Its seeds are formed on every holly plant",
+   "Its seeds are formed without any pollination",
+   "Its seeds are formed only after cross-pollination",
+   "Its seeds are formed only after self-pollination"
+  ],
+  "answer": "C",
+  "explanation": "The anthers and the stigmas are on different plants, so pollen must move from one plant to another. Only the female plants can form seeds."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-16.3.10",
+  "difficulty": "Standard",
+  "prompt": "A gardener has a row of pear trees. A honeybee lands on a flower of tree 1 and then on a flower of tree 2. It then flies to a sunflower.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how the bee could bring about cross-pollination between tree 1 and tree 2.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why carrying pear pollen to the sunflower is not cross-pollination.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Pollen from an anther of the flower on tree 1 sticks to the bee's body. When the bee visits tree 2, some of the pollen is rubbed on to the stigma of the flower there.\n(b) Cross-pollination takes place between different plants of the same species, and a sunflower is a different species from a pear tree.",
+  "mark_scheme": "(a) pollen from an anther of tree 1 sticks to the bee (1); pollen is transferred to a stigma on tree 2 (1)\n(b) cross-pollination must be between plants of the same species (1); pear and sunflower are different species (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.3.11",
+  "difficulty": "Standard",
+  "prompt": "A single seed of a plant species reaches a remote island that has no insects. The plant can self-pollinate. Why is this an advantage there?",
+  "options": [
+   "It can form seeds without producing any pollen grains",
+   "It can form seeds that adapt to any change in climate",
+   "It can form seeds without pollinators or other plants",
+   "It can form seeds that vary more than its parents did"
+  ],
+  "answer": "C",
+  "explanation": "Self-pollination does not rely on pollinators or on a second plant. The disadvantage is that there is less variation, so the population is less able to respond to change."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.3.11",
+  "difficulty": "ExamLevel",
+  "prompt": "All the plants in a population have self-pollinated for many generations. The climate then becomes warmer. Why is this population at greater risk than one that is cross-pollinated?",
+  "options": [
+   "It has less variation, so fewer plants are likely to suit the new climate",
+   "It relies more on insects, which may not survive in the new climate",
+   "It produces no seeds, so it cannot increase its numbers in a new climate",
+   "It has more variation, so fewer plants are likely to suit the new climate"
+  ],
+  "answer": "A",
+  "explanation": "Self-pollination leads to less variation. There is a smaller chance that some plants already have features suited to the warmer climate. It is cross-pollinated plants that rely on pollinators."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-16.3.11",
+  "difficulty": "ExamLevel",
+  "prompt": "Two species of violet grow in the same wood. Species P is always cross-pollinated by one kind of bee. Species Q is nearly always self-pollinated.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Predict and explain what would happen to seed production in each species if this bee disappeared.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "The bee does not disappear, but a new disease of violets reaches the wood. Discuss which species is more likely to survive.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) Seed production in species P would fall to almost nothing, because it relies on the bee to carry its pollen between plants. Species Q would hardly be affected, because it does not rely on pollinators.\n(b) Species P is more likely to survive. Cross-pollination combines alleles from different plants, so its population has more variation. Some of its plants may be resistant to the disease, and they can survive and reproduce. Species Q has less variation, so there is a greater chance that all of its plants will be killed.",
+  "mark_scheme": "(a) P produces few or no seeds because it relies on the bee (1); Q is hardly affected because it does not rely on pollinators (1)\n(b) P has more variation because of cross-pollination (1); some plants of P may be resistant and survive to reproduce (1); Q has less variation, so more or all of its plants may be killed (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.3.12",
+  "difficulty": "Intro",
+  "prompt": "What is the route taken by a pollen tube as it grows?",
+  "options": [
+   "Anther, filament, ovary, ovule",
+   "Style, stigma, ovule, ovary",
+   "Stigma, ovary, style, ovule",
+   "Stigma, style, ovary, ovule"
+  ],
+  "answer": "D",
+  "explanation": "The tube grows from the pollen grain on the stigma, down the style, into the ovary and then into an ovule."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.3.12",
+  "difficulty": "ExamLevel",
+  "prompt": "A pollen grain lands on the stigma of a crocus. A chemical is then used to stop the growth of its pollen tube halfway down the style. What is the result?",
+  "options": [
+   "Pollination has taken place but fertilisation cannot",
+   "Fertilisation has taken place but pollination cannot",
+   "Pollination and fertilisation have both taken place",
+   "Pollination and fertilisation are both prevented"
+  ],
+  "answer": "A",
+  "explanation": "Pollination was complete when the pollen reached the stigma. The male nucleus travels in the pollen tube, so it cannot reach the ovule and no fusion of nuclei can happen."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-16.3.12",
+  "difficulty": "Standard",
+  "prompt": "In a maize plant, a pollen grain that lands on the stigma may be 20 cm away from the ovule.\n\nDescribe how the male nucleus reaches the female nucleus, and what happens when it gets there.",
+  "marks": 5,
+  "model_answer": "A pollen tube grows from the pollen grain. It grows down through the style to the ovary, with the male nucleus moving along inside the tube. The tube enters the ovule. The male nucleus then fuses with the nucleus of the female gamete, which is fertilisation.",
+  "mark_scheme": "pollen tube grows from the pollen grain (1); tube grows down through the style to the ovary (1); male nucleus travels in the tube (1); tube enters the ovule (1); male nucleus fuses with the female nucleus, which is fertilisation (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.3.6",
+  "difficulty": "Intro",
+  "prompt": "In which part of a pumpkin flower does fertilisation take place?",
+  "options": [
+   "In an anther",
+   "In the style",
+   "On the stigma",
+   "In an ovule"
+  ],
+  "answer": "D",
+  "explanation": "A pollen nucleus fuses with a nucleus in an ovule. The stigma is where pollination happens, which is an earlier event."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.3.6",
+  "difficulty": "Standard",
+  "prompt": "A pumpkin flower has 300 ovules in its ovary. Only 210 of them are fertilised. How many pollen nuclei have fused with a nucleus in an ovule?",
+  "options": [
+   "1",
+   "90",
+   "210",
+   "300"
+  ],
+  "answer": "C",
+  "explanation": "Each ovule is fertilised when one pollen nucleus fuses with a nucleus inside it, so 210 fertilised ovules need 210 pollen nuclei. One pollen nucleus cannot fertilise the whole flower."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-16.3.6",
+  "difficulty": "Standard",
+  "prompt": "Hundreds of pollen grains land on the stigma of a cotton flower, but the flower is picked and dried an hour later, before fertilisation.\n\nState what would still have to happen for fertilisation to occur, and where.",
+  "marks": 2,
+  "model_answer": "A nucleus from a pollen grain would have to fuse with a nucleus in an ovule, inside the ovary of the flower.",
+  "mark_scheme": "a pollen nucleus fuses with another nucleus (1); the other nucleus is in an ovule (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.3.7",
+  "difficulty": "Standard",
+  "prompt": "A flower has large purple petals, a scent, and nectar at its base. Its anthers are firmly attached inside the flower. Which statement explains the position of the anthers?",
+  "options": [
+   "Wind can blow through the flower and carry pollen away",
+   "Pollen can fall from them and be carried away by water",
+   "Pollen is hidden so that insects do not remove any of it",
+   "Insects brush against them while reaching for the nectar"
+  ],
+  "answer": "D",
+  "explanation": "The flower is adapted for insect pollination. Nectar draws insects into the flower, where they touch the anthers and pick up pollen. In wind-pollinated flowers the anthers hang outside."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.3.7",
+  "difficulty": "Standard",
+  "prompt": "Flowers of four plant species were examined. Which flower is adapted for pollination by wind?",
+  "options": [
+   "Small green petals, no nectar and long feathery stigmas",
+   "Small yellow petals, much nectar and small sticky stigmas",
+   "Large green sepals, a strong scent and anthers held inside",
+   "Large white petals, much nectar and small sticky stigmas"
+  ],
+  "answer": "A",
+  "explanation": "Wind-pollinated flowers do not need to attract insects, so they have small, dull petals and no nectar. Feathery stigmas catch pollen from the air."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-16.3.7",
+  "difficulty": "ExamLevel",
+  "prompt": "The flowers of plant 1 are bright yellow and scented, with lines on the petals that lead towards nectar. The flowers of plant 2 are tiny and green, with no scent, and each one releases a very large amount of pollen.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain how three features of the flowers of plant 1 help it to be pollinated.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why it is an advantage for plant 2 to release so much pollen.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Suggest why making bright petals would be of no benefit to plant 2.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The bright petals attract insects by sight and the scent attracts them from further away. The nectar provides food, so insects enter the flower, where they pick up pollen or leave it on the stigma.\n(b) Plant 2 is wind-pollinated. The wind carries pollen in all directions, so most of it never reaches a stigma of the same species. Releasing a very large amount makes it more likely that some will.\n(c) It does not need to attract insects, so making large, bright petals would use energy or materials for no gain.",
+  "mark_scheme": "(a) any three from: bright petals attract insects (1); scent attracts insects (1); lines guide insects to the nectar (1); nectar provides food, so insects enter and touch the anthers or stigma (1)\n(b) pollen is carried by the wind, so most is lost (1); more pollen increases the chance that some reaches a stigma (1)\n(c) it does not rely on insects, so energy or materials would be wasted (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.3.8",
+  "difficulty": "Standard",
+  "prompt": "Four sets of lettuce seeds were left for five days. In which set would the most seeds germinate?",
+  "options": [
+   "Damp cotton wool, in air at 1 °C",
+   "Under boiled, cooled water covered with oil, at 20 °C",
+   "Dry cotton wool, in air at 20 °C",
+   "Damp cotton wool, in air at 20 °C"
+  ],
+  "answer": "D",
+  "explanation": "Germination needs water, oxygen and a suitable temperature. The other sets are missing one of these: water, a suitable temperature or oxygen."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.3.8",
+  "difficulty": "ExamLevel",
+  "prompt": "A student wants to find out whether seeds need oxygen to germinate. She sets up damp seeds in a sealed flask containing a chemical that absorbs oxygen, at 25 °C. Which second flask makes this a fair comparison?",
+  "options": [
+   "Damp seeds at 25 °C, with twice as much of the chemical",
+   "Dry seeds at 25 °C, with no chemical to absorb oxygen",
+   "Damp seeds at 25 °C, with no chemical to absorb oxygen",
+   "Damp seeds at 5 °C, with no chemical to absorb oxygen"
+  ],
+  "answer": "C",
+  "explanation": "Only the presence of oxygen should differ between the two flasks. If water or temperature also changes, it is not possible to tell which condition caused the difference."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-16.3.8",
+  "difficulty": "ExamLevel",
+  "prompt": "Fifty radish seeds were placed in each of four dishes for one week.\nDish 1: damp, in air, 22 °C: 46 germinated\nDish 2: dry, in air, 22 °C: 0 germinated\nDish 3: damp, in air, 3 °C: 2 germinated\nDish 4: damp, in nitrogen gas, 22 °C: 0 germinated",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the percentage of the seeds that germinated in dish 1.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "State what is shown by comparing dish 1 with each of the other dishes.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Suggest how the student could show that the seeds in dish 2 were still alive.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) 46 ÷ 50 × 100 = 92%\n(b) Comparing dishes 1 and 2 shows that water is needed. Comparing dishes 1 and 3 shows that a suitable temperature is needed. Comparing dishes 1 and 4 shows that oxygen is needed.\n(c) Add water to the dish, keep it in air at 22 °C and see whether the seeds germinate.",
+  "mark_scheme": "(a) 92% (1)\n(b) dish 2: water is needed (1); dish 3: a suitable or warm temperature is needed (1); dish 4: oxygen is needed (1)\n(c) add water and see whether they germinate (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.4.1",
+  "difficulty": "Standard",
+  "prompt": "In an operation to prevent a man from fathering children, two tubes are cut so that sperm cannot leave the testes, but urine still passes out normally. Which tubes are cut?",
+  "options": [
+   "Urethra",
+   "Sperm ducts",
+   "Ureters",
+   "Oviducts"
+  ],
+  "answer": "B",
+  "explanation": "The sperm ducts carry sperm from the testes to the urethra. The urethra must not be cut because it also carries urine out of the body."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.4.1",
+  "difficulty": "Standard",
+  "prompt": "What is the function of the prostate gland?",
+  "options": [
+   "It makes fluid in which sperm can swim",
+   "It makes sperm and the hormone testosterone",
+   "It carries sperm from the testes to the urethra",
+   "It holds the testes outside the body cavity"
+  ],
+  "answer": "A",
+  "explanation": "The prostate gland secretes fluid that sperm swim in. Sperm and testosterone are made in the testes, which are held in the scrotum."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-16.4.1",
+  "difficulty": "Standard",
+  "prompt": "On a diagram of the male reproductive system, these parts are labelled.\nP: a pair of oval organs where sperm are made.\nQ: a bag of skin that holds P outside the body cavity.\nR: a single tube that carries both urine and semen, at different times.\nS: a gland that surrounds the top of R, just below the bladder.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Name P, Q, R and S.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Sperm develop best at about 35 °C, which is slightly below normal body temperature. Explain how Q helps with this.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) P is the testes, Q is the scrotum, R is the urethra and S is the prostate gland.\n(b) The scrotum holds the testes outside the body cavity, where they are kept cooler than the core of the body.",
+  "mark_scheme": "(a) P: testes (1); Q: scrotum (1); R: urethra (1); S: prostate gland (1)\n(b) holds the testes outside the body cavity, where it is cooler (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.4.2",
+  "difficulty": "Standard",
+  "prompt": "An infection leaves both of a woman's oviducts completely blocked. The rest of her reproductive system is healthy. Which process can no longer happen naturally?",
+  "options": [
+   "Fertilisation of an egg cell",
+   "Release of an egg cell",
+   "Growth of the uterus lining",
+   "Secretion of oestrogen"
+  ],
+  "answer": "A",
+  "explanation": "Fertilisation takes place in the oviduct. If it is blocked, sperm cannot meet the egg cell. The ovaries still release egg cells and hormones, and the uterus lining still develops."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.4.2",
+  "difficulty": "Intro",
+  "prompt": "Which structure is a ring of muscle at the lower end of the uterus?",
+  "options": [
+   "Vagina",
+   "Cervix",
+   "Oviduct",
+   "Ovary"
+  ],
+  "answer": "B",
+  "explanation": "The cervix is the ring of muscle at the opening of the uterus. The vagina is the passage that leads from the cervix to the outside of the body."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-16.4.2",
+  "difficulty": "Standard",
+  "prompt": "Describe the function of each of these parts of the female reproductive system in the order in which they are involved when a woman releases an egg cell, becomes pregnant and gives birth: ovary, oviduct, uterus, cervix and vagina.",
+  "marks": 5,
+  "model_answer": "The ovary releases an egg cell. The oviduct carries the egg cell towards the uterus and is the place where it is fertilised. The uterus is where the embryo implants and the fetus develops. The cervix is a ring of muscle that keeps the fetus in the uterus during pregnancy and widens at birth. The vagina is the passage through which the baby leaves the body.",
+  "mark_scheme": "ovary releases egg cells (1); oviduct is the site of fertilisation or carries the egg cell to the uterus (1); uterus is where the embryo implants and the fetus develops (1); cervix holds the fetus in during pregnancy, or widens at birth (1); vagina is the passage through which the baby is born, or receives sperm (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.4.3",
+  "difficulty": "Standard",
+  "prompt": "In one method of fertility treatment, a doctor uses a fine needle to place a single sperm inside an egg cell. What must still happen before the egg cell is fertilised?",
+  "options": [
+   "The egg cell must implant in the lining of the uterus",
+   "The nucleus of the sperm must fuse with the egg nucleus",
+   "The egg cell must divide into a ball of many cells",
+   "The sperm must swim out again and enter an oviduct"
+  ],
+  "answer": "B",
+  "explanation": "Fertilisation is the fusion of the nuclei of the male and female gametes. Division and implantation happen only after fertilisation."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.4.3",
+  "difficulty": "Intro",
+  "prompt": "What is formed immediately when the nucleus of a human sperm fuses with the nucleus of a human egg cell?",
+  "options": [
+   "A gamete",
+   "An ovary",
+   "A zygote",
+   "A fetus"
+  ],
+  "answer": "C",
+  "explanation": "The single cell formed at fertilisation is a zygote. It later divides to become an embryo, which develops into a fetus."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-16.4.3",
+  "difficulty": "Standard",
+  "prompt": "Millions of sperm are released near the cervix, and several hundred may reach the egg cell in the oviduct. The egg cell is surrounded by them.\n\nDescribe what takes place at fertilisation, and state why only one of these sperm fertilises the egg cell.",
+  "marks": 3,
+  "model_answer": "One sperm enters the egg cell. The nucleus of the sperm, the male gamete, fuses with the nucleus of the egg cell, the female gamete, to form a zygote. After the first sperm has entered, the jelly coat of the egg cell changes so that no other sperm can get in.",
+  "mark_scheme": "the nucleus of one sperm fuses with the nucleus of the egg cell (1); to form a zygote (1); the egg's jelly coat changes so that other sperm cannot enter (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.4.4",
+  "difficulty": "Standard",
+  "prompt": "A man's sperm have normal flagella, but very few mitochondria. How is this likely to affect them?",
+  "options": [
+   "They swim poorly, because they have no digestive enzymes",
+   "They cannot enter an egg cell, because they are too large",
+   "They swim poorly, because less energy is released",
+   "They cannot carry genes, because they have no nucleus"
+  ],
+  "answer": "C",
+  "explanation": "Mitochondria carry out aerobic respiration, which releases the energy that the flagellum needs to move. Digestive enzymes are found in the acrosome."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.4.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Sperm from one bull swim quickly and reach the egg cells, but none of them can get through the jelly coats. Which part of the sperm is most likely to be faulty?",
+  "options": [
+   "Mitochondria",
+   "Flagellum",
+   "Nucleus",
+   "Acrosome"
+  ],
+  "answer": "D",
+  "explanation": "The acrosome contains enzymes that digest a path through the jelly coat. The flagellum and mitochondria must be working because the sperm swim well."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-16.4.4",
+  "difficulty": "Standard",
+  "prompt": "To fertilise an egg cell, a human sperm has to travel a distance of more than 3000 times its own length and then pass through the outer covering of the egg cell.\n\nExplain how three of its features make this possible.",
+  "marks": 4,
+  "model_answer": "The sperm has a flagellum that moves to make it swim towards the egg cell. It contains many mitochondria, which release energy by aerobic respiration for this movement. The acrosome contains enzymes that digest the jelly coat of the egg cell, so that the sperm can enter.",
+  "mark_scheme": "flagellum allows the sperm to swim (1); mitochondria release energy (1); energy is used for movement (1); enzymes in the acrosome digest the jelly coat of the egg cell (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.4.5",
+  "difficulty": "Standard",
+  "prompt": "What happens to the jelly coat of a human egg cell as soon as a sperm has entered?",
+  "options": [
+   "It dissolves so that more sperm can enter",
+   "It releases energy for the embryo to grow",
+   "It attaches the egg cell to the uterus lining",
+   "It changes so that no more sperm can enter"
+  ],
+  "answer": "D",
+  "explanation": "The jelly coat changes at fertilisation and forms a barrier to other sperm. Energy for the early embryo comes from stores in the cytoplasm."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.4.5",
+  "difficulty": "Standard",
+  "prompt": "For several days after fertilisation, the developing human embryo is not attached to the mother's blood supply. How does it get the energy it needs?",
+  "options": [
+   "From glucose that passes through the placenta",
+   "From energy stores in the acrosome of the sperm",
+   "From the jelly coat that surrounds the egg cell",
+   "From energy stores in the cytoplasm of the egg cell"
+  ],
+  "answer": "D",
+  "explanation": "The egg cell has energy stores in its cytoplasm. These support the embryo until it implants. The placenta forms later."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-16.4.5",
+  "difficulty": "ExamLevel",
+  "prompt": "In an experiment, egg cells of a mouse were treated so that their jelly coats could no longer change. When sperm were added, many of the egg cells were entered by more than one sperm.\n\nExplain what this shows about the jelly coat. State and explain one other adaptive feature of an egg cell.",
+  "marks": 4,
+  "model_answer": "It shows that the jelly coat normally changes when the first sperm enters, and that this change prevents any more sperm from entering. Another feature is the energy store in the cytoplasm, which provides energy for the zygote to divide and the embryo to develop before it implants.",
+  "mark_scheme": "the jelly coat normally changes at fertilisation (1); the change stops other sperm from entering (1); energy stores in the cytoplasm (1); provide energy for the zygote or early embryo to divide and develop (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.4.6",
+  "difficulty": "Intro",
+  "prompt": "How do human sperm compare with human egg cells?",
+  "options": [
+   "They are smaller, cannot swim, and are made in larger numbers",
+   "They are smaller, can swim, and are made in larger numbers",
+   "They are larger, cannot swim, and are made in smaller numbers",
+   "They are larger, can swim, and are made in smaller numbers"
+  ],
+  "answer": "B",
+  "explanation": "Sperm are small, motile cells made in millions. Egg cells are much larger, cannot move themselves, and are usually released one at a time."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.4.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A human egg cell has a diameter of 0.12 mm. The head of a human sperm is 0.004 mm long. How many times larger is the diameter of the egg cell than the length of the sperm head?",
+  "options": [
+   "3",
+   "30",
+   "48",
+   "300"
+  ],
+  "answer": "B",
+  "explanation": "0.12 ÷ 0.004 = 30. The egg cell is much larger because its cytoplasm contains energy stores. An answer of 3 or 300 comes from a mistake with the decimal places."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-16.4.6",
+  "difficulty": "Standard",
+  "prompt": "Compare a human sperm with a human egg cell in terms of size, structure, motility and the numbers released.",
+  "marks": 4,
+  "model_answer": "The sperm is much smaller than the egg cell. The sperm has a flagellum and an acrosome, but the egg cell has a jelly coat and energy stores in its cytoplasm. The sperm can swim, but the egg cell cannot move itself. Millions of sperm are released at a time, but usually only one egg cell is released each month.",
+  "mark_scheme": "size: the sperm is smaller than the egg cell (1); structure: the sperm has a flagellum or acrosome, but the egg cell has a jelly coat or energy stores (1); motility: the sperm can swim, but the egg cell cannot (1); numbers: millions of sperm, but usually one egg cell at a time (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.4.7",
+  "difficulty": "Standard",
+  "prompt": "Six days after fertilisation, a human embryo is ready to implant. What does it look like, and where does it implant?",
+  "options": [
+   "A tiny baby, in the lining of the uterus",
+   "A single cell, in the lining of the uterus",
+   "A ball of cells, in the lining of the uterus",
+   "A ball of cells, in the wall of the oviduct"
+  ],
+  "answer": "C",
+  "explanation": "The zygote divides to form an embryo, which is a ball of cells. It implants into the lining of the uterus. The oviduct is where fertilisation takes place."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.4.7",
+  "difficulty": "Intro",
+  "prompt": "What is the correct order of these stages of early human development?",
+  "options": [
+   "Zygote, ball of cells, implantation",
+   "Zygote, implantation, ball of cells",
+   "Ball of cells, zygote, implantation",
+   "Implantation, zygote, ball of cells"
+  ],
+  "answer": "A",
+  "explanation": "The zygote is the first cell. It divides to form an embryo, a ball of cells, which then implants into the lining of the uterus."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-16.4.7",
+  "difficulty": "Standard",
+  "prompt": "In fertility treatment, an egg cell is fertilised in a dish. A few days later the embryo is placed in the mother's uterus.\n\nDescribe how the zygote changes in the dish, and state what the embryo must do in the uterus for the pregnancy to continue.",
+  "marks": 3,
+  "model_answer": "The zygote divides again and again to form an embryo, which is a ball of cells. In the uterus, the embryo must implant into the lining.",
+  "mark_scheme": "zygote divides (1); to form an embryo that is a ball of cells (1); embryo must implant into the lining of the uterus (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.4.8",
+  "difficulty": "Standard",
+  "prompt": "A pregnant woman is knocked in a crowded train, but the fetus is not harmed. Which part gives this protection?",
+  "options": [
+   "The amniotic fluid, which cushions the fetus",
+   "The amniotic sac, which is a thick layer of muscle",
+   "The umbilical cord, which holds the fetus still",
+   "The placenta, which surrounds the whole fetus"
+  ],
+  "answer": "A",
+  "explanation": "Amniotic fluid supports the fetus and protects it from knocks. The amniotic sac encloses the fluid but it is a thin membrane, and the placenta is attached to the uterus wall at one place."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.4.8",
+  "difficulty": "Intro",
+  "prompt": "Which structure connects the fetus to the placenta?",
+  "options": [
+   "Amniotic sac",
+   "Oviduct",
+   "Umbilical cord",
+   "Cervix"
+  ],
+  "answer": "C",
+  "explanation": "The umbilical cord contains blood vessels that link the fetus with the placenta. The amniotic sac is the membrane around the fetus and its fluid."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-16.4.8",
+  "difficulty": "Standard",
+  "prompt": "A diagram of a fetus in the uterus has these labels.\nP: a disc of tissue attached to the wall of the uterus.\nQ: a long, flexible structure joining P to the abdomen of the fetus.\nR: a thin membrane that encloses the fetus.\nS: the liquid that fills the space inside R.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Name P, Q, R and S.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "State the function of R and the function of S.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) P is the placenta, Q is the umbilical cord, R is the amniotic sac and S is amniotic fluid.\n(b) The amniotic sac holds the amniotic fluid around the fetus. The amniotic fluid protects the fetus from knocks.",
+  "mark_scheme": "(a) P: placenta (1); Q: umbilical cord (1); R: amniotic sac (1); S: amniotic fluid (1)\n(b) R: contains or produces the amniotic fluid (1); S: protects the fetus from mechanical damage or supports it (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.4.9",
+  "difficulty": "Standard",
+  "prompt": "Blood in the umbilical cord flows from the fetus to the placenta and back again. How does the blood change as it passes through the placenta?",
+  "options": [
+   "It gains urea and loses dissolved nutrients",
+   "It gains red blood cells and loses amino acids",
+   "It gains oxygen and loses carbon dioxide",
+   "It gains carbon dioxide and loses oxygen"
+  ],
+  "answer": "C",
+  "explanation": "In the placenta, oxygen and dissolved nutrients pass from the mother's blood into the blood of the fetus. Carbon dioxide and urea pass the other way. Red blood cells do not cross."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.4.9",
+  "difficulty": "ExamLevel",
+  "prompt": "The concentration of a substance is 7.5 units in the blood arriving at the placenta from the fetus, and 5.0 units in the blood returning to the fetus. What could the substance be?",
+  "options": [
+   "Urea",
+   "Oxygen",
+   "Amino acids",
+   "Glucose"
+  ],
+  "answer": "A",
+  "explanation": "The blood of the fetus has lost the substance in the placenta, so it must be an excretory product passing to the mother. Oxygen, glucose and amino acids are gained by the blood of the fetus."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-16.4.9",
+  "difficulty": "ExamLevel",
+  "prompt": "The blood of a mother and the blood of her fetus flow close to each other in the placenta, but they do not mix.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Name one gas and one type of dissolved nutrient that pass from the blood of the mother to the blood of the fetus.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Describe how urea made by the fetus is removed from its body.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "In some pregnancies the placenta is much smaller than normal. Explain why the baby is often smaller than normal at birth.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Oxygen and glucose.\n(b) The blood of the fetus carries urea along the umbilical cord to the placenta. There the urea diffuses into the blood of the mother, and she excretes it through her kidneys.\n(c) A small placenta has less surface area for exchange, so less oxygen and fewer nutrients reach the blood of the fetus. It has less energy and fewer materials for growth.",
+  "mark_scheme": "(a) oxygen (1); glucose, amino acids, fatty acids and glycerol, mineral ions or vitamins (1)\n(b) carried in blood in the umbilical cord to the placenta (1); diffuses from the blood of the fetus into the blood of the mother (1); excreted by the mother's kidneys (1)\n(c) less surface area for exchange, so less oxygen or fewer nutrients reach the fetus (1); so there is less respiration or less material for growth (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.4.10",
+  "difficulty": "Standard",
+  "prompt": "The blood of a mother and her fetus do not mix, but doctors advise pregnant women not to smoke. Why?",
+  "options": [
+   "Smoke can enter the uterus through the vagina",
+   "Tar in smoke can block the umbilical cord",
+   "Toxins in smoke can pass across the placenta",
+   "Smoke particles can collect in the lungs of the fetus"
+  ],
+  "answer": "C",
+  "explanation": "Toxins such as nicotine and carbon monoxide enter the mother's blood and pass across the placenta into the blood of the fetus."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.4.10",
+  "difficulty": "Standard",
+  "prompt": "A pregnant woman becomes infected with the rubella virus. Her baby is born with damaged hearing. What does this suggest?",
+  "options": [
+   "The virus was present in the sperm of the baby's father",
+   "The virus grew in the baby's ears after it had been born",
+   "The virus changed the genes of the mother's egg cell",
+   "The virus passed across the placenta to the fetus"
+  ],
+  "answer": "D",
+  "explanation": "The placenta does not stop all pathogens. Some viruses, such as rubella, can cross it and affect the development of the fetus."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-16.4.10",
+  "difficulty": "Standard",
+  "prompt": "A leaflet for pregnant women says: 'Do not drink alcohol. Avoid contact with people who have rubella.'\n\nExplain why each piece of advice helps to protect the fetus.",
+  "marks": 4,
+  "model_answer": "Alcohol is a toxin that can pass from the mother's blood across the placenta to the fetus and harm its development. Rubella is caused by a virus, a pathogen, which can also cross the placenta. If the mother is infected, the virus can infect the fetus and harm it.",
+  "mark_scheme": "alcohol is a toxin (1); rubella is caused by a pathogen (1); both can pass across the placenta (1); both can harm the development of the fetus (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.5.1",
+  "difficulty": "Intro",
+  "prompt": "A boy of 13 begins to grow hair on his face, and his voice becomes deeper. What causes these changes?",
+  "options": [
+   "Testosterone, secreted by the pancreas",
+   "Adrenaline, secreted by the adrenal glands",
+   "Testosterone, secreted by the testes",
+   "Oestrogen, secreted by the testes"
+  ],
+  "answer": "C",
+  "explanation": "Testosterone from the testes controls the development of male secondary sexual characteristics during puberty."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.5.1",
+  "difficulty": "Standard",
+  "prompt": "A girl's ovaries do not secrete oestrogen. Which change is least likely to happen when she reaches the usual age of puberty?",
+  "options": [
+   "Her breasts develop",
+   "Her hands grow larger",
+   "Her hair grows longer",
+   "Her adult teeth appear"
+  ],
+  "answer": "A",
+  "explanation": "Oestrogen controls the development of female secondary sexual characteristics, such as the growth of breasts. The other changes are not secondary sexual characteristics."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-16.5.1",
+  "difficulty": "Standard",
+  "prompt": "Puberty started late in two teenagers, Ben and Clara. Tests showed that Ben had a low concentration of testosterone and Clara had a low concentration of oestrogen.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe two secondary sexual characteristics that testosterone would be expected to cause in Ben.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Describe two secondary sexual characteristics that oestrogen would be expected to cause in Clara.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Name the organs that secrete each of these hormones.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) His voice would become deeper and hair would grow on his face.\n(b) Her breasts would develop and her hips would become wider.\n(c) Testosterone is secreted by the testes and oestrogen by the ovaries.",
+  "mark_scheme": "(a) any two from: deeper voice (1); growth of facial hair (1); growth of body, pubic or underarm hair (1); increased muscle growth (1); broader shoulders (1)\n(b) any two from: development of breasts (1); widening of the hips (1); growth of pubic hair (1); growth of underarm hair (1); start of menstruation (1)\n(c) testosterone: testes (1); oestrogen: ovaries (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.5.2",
+  "difficulty": "Standard",
+  "prompt": "In a woman with a 28-day menstrual cycle, day 1 is the first day of menstruation. What is happening on about day 14?",
+  "options": [
+   "An egg cell is implanted in the uterus",
+   "The lining of the uterus breaks down",
+   "An egg cell is released from an ovary",
+   "The lining of the uterus is at its thinnest"
+  ],
+  "answer": "C",
+  "explanation": "Ovulation, the release of an egg cell from an ovary, happens around the middle of the cycle. The lining breaks down at the start of the cycle and is thinnest just afterwards."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.5.2",
+  "difficulty": "ExamLevel",
+  "prompt": "The thickness of a woman's uterus lining was measured during one 28-day cycle. It was 2 mm on day 5, 9 mm on day 13 and 12 mm on day 21. She did not become pregnant. What is the most likely thickness on day 5 of her next cycle?",
+  "options": [
+   "2 mm",
+   "9 mm",
+   "12 mm",
+   "15 mm"
+  ],
+  "answer": "A",
+  "explanation": "If there is no pregnancy, the lining breaks down and is lost during menstruation, so by day 5 of the next cycle it is thin again. It continues to thicken only if an embryo implants."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-16.5.2",
+  "difficulty": "Standard",
+  "prompt": "Describe the changes that take place in the ovaries and in the lining of the uterus during one 28-day menstrual cycle in which the egg cell is not fertilised.",
+  "marks": 5,
+  "model_answer": "At the start of the cycle the lining of the uterus breaks down and is lost through the vagina. This is menstruation. The lining then becomes thicker again. Meanwhile, an egg cell matures in a follicle in one ovary, and it is released at about day 14. The lining stays thick and full of blood vessels for some days, ready for an embryo. Because the egg cell is not fertilised, the lining breaks down again at the end of the cycle.",
+  "mark_scheme": "any five from: lining breaks down during menstruation at the start of the cycle (1); lining then thickens again (1); egg cell or follicle matures in an ovary (1); egg cell is released, at about day 14 (1); lining is kept thick after ovulation (1); lining breaks down again as there is no fertilisation (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.5.3",
+  "difficulty": "Standard",
+  "prompt": "On day 20 of a menstrual cycle, which structure secretes most of the progesterone in a woman's blood?",
+  "options": [
+   "The lining of the uterus",
+   "The developing follicle in the ovary",
+   "The pituitary gland in the head",
+   "The corpus luteum in the ovary"
+  ],
+  "answer": "D",
+  "explanation": "After ovulation, the empty follicle becomes the corpus luteum, which secretes progesterone. The follicle secretes oestrogen before ovulation, and the uterus lining responds to these hormones."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.5.3",
+  "difficulty": "ExamLevel",
+  "prompt": "In month seven of a pregnancy, a surgeon has to remove both of a woman's ovaries. The concentrations of oestrogen and progesterone in her blood stay high. Why?",
+  "options": [
+   "Both hormones were stored in her blood early in pregnancy",
+   "Both hormones are now secreted by the placenta",
+   "Both hormones are now secreted by the pituitary gland",
+   "Both hormones are now secreted by the uterus lining"
+  ],
+  "answer": "B",
+  "explanation": "As pregnancy goes on, the placenta takes over from the ovaries as the site of production of oestrogen and progesterone."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-16.5.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Name the structures that secrete oestrogen and progesterone at each of these times: before ovulation, after ovulation in the same cycle, and late in pregnancy.",
+  "marks": 3,
+  "model_answer": "Before ovulation, oestrogen is secreted by the follicle in the ovary. After ovulation, the corpus luteum in the ovary secretes progesterone, along with some oestrogen. Late in pregnancy, both hormones are secreted by the placenta.",
+  "mark_scheme": "before ovulation: follicle in the ovary secretes oestrogen (1); after ovulation: corpus luteum secretes progesterone (1); late in pregnancy: placenta secretes both hormones (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.5.4",
+  "difficulty": "Intro",
+  "prompt": "Which hormone causes the release of an egg cell from an ovary, when its concentration rises to a sharp peak?",
+  "options": [
+   "FSH",
+   "Testosterone",
+   "Progesterone",
+   "LH"
+  ],
+  "answer": "D",
+  "explanation": "A sharp rise in LH causes ovulation. FSH causes follicles to develop earlier in the cycle, and progesterone maintains the uterus lining afterwards."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-16.5.4",
+  "difficulty": "ExamLevel",
+  "prompt": "One type of contraceptive pill keeps the concentration of progesterone in the blood high every day. How does this prevent pregnancy?",
+  "options": [
+   "It stimulates FSH and LH, so egg cells are released too early",
+   "It inhibits FSH and LH, so no egg cell matures or is released",
+   "It causes the lining of the uterus to break down every day",
+   "It stops oestrogen from being used, so sperm are not produced"
+  ],
+  "answer": "B",
+  "explanation": "Progesterone inhibits the secretion of FSH and LH. Without FSH no follicle matures, and without the peak of LH there is no ovulation."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-16.5.4",
+  "difficulty": "ExamLevel",
+  "prompt": "The concentrations of four hormones in a woman's blood were followed through a 28-day cycle. FSH was high near the start. Oestrogen was highest on day 12, LH was highest on day 13 and progesterone was highest on day 21.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain the roles of FSH and oestrogen in the first 13 days of the cycle.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "State the effect of the peak in LH.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Suppose that the woman had become pregnant in this cycle. Describe how the concentration of progesterone after day 21 would be different, and explain why this is important.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) FSH stimulates a follicle and its egg cell to mature in the ovary, and causes the ovary to secrete oestrogen. Oestrogen makes the lining of the uterus thicken. When its concentration is high, it stimulates the release of LH.\n(b) It causes ovulation, the release of an egg cell from the ovary.\n(c) The concentration of progesterone would stay high instead of falling. Progesterone maintains the thick lining of the uterus, so the embryo stays implanted. It also inhibits FSH and LH, so no more egg cells mature or are released.",
+  "mark_scheme": "(a) any three from: FSH stimulates a follicle or egg cell to mature (1); FSH stimulates the ovary to secrete oestrogen (1); oestrogen causes the uterus lining to repair or thicken (1); high oestrogen stimulates secretion of LH (1)\n(b) ovulation (1)\n(c) progesterone stays high instead of falling (1); this maintains the uterus lining for the embryo, so menstruation does not occur (1); it inhibits FSH or LH, so no more egg cells mature or are released (1)"
+ }
+]

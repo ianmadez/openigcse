@@ -1,0 +1,1784 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.6.2",
+  "difficulty": "Intro",
+  "prompt": "Solve the inequality $7 - 3x > 19$.",
+  "options": [
+   "$x > -4$",
+   "$x < 4$",
+   "$x < -4$",
+   "$x > 4$"
+  ],
+  "answer": "C",
+  "explanation": "Subtracting 7 gives $-3x > 12$. Dividing by $-3$ reverses the inequality sign, so $x < -4$. Leaving the sign unchanged gives $x > -4$, but $x = 0$ makes the left side only 7."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.6.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A drone's battery stores 5000 units of charge. Taking off and landing use 640 units altogether, and each minute in the air uses 285 units. The drone must finish with at least 750 units left.\nWhat is the greatest whole number of minutes it can spend in the air?",
+  "options": [
+   "12",
+   "13",
+   "15",
+   "17"
+  ],
+  "answer": "A",
+  "explanation": "The inequality is $5000 - 640 - 285m \\geqslant 750$, so $285m \\leqslant 3610$ and $m \\leqslant 12.66...$. The greatest whole number is 12. Rounding to 13 would leave fewer than 750 units, and 15 ignores the reserve."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E2.6.2",
+  "difficulty": "ExamLevel",
+  "prompt": "An isosceles triangle has two equal sides of length $(2x + 1)$ cm and a base of length $(x + 10)$ cm.\nThe base of any isosceles triangle is shorter than the total length of its two equal sides.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Use this fact to write down an inequality in $x$ and solve it.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "The perimeter of the triangle is not more than 57 cm. Show that $x \\leqslant 9$.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Given that $x$ is an integer, find how many different triangles are possible.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) $x + 10 < 2(2x + 1)$, so $x + 10 < 4x + 2$. Then $8 < 3x$, which gives $x > \\frac{8}{3}$.\n(b) The perimeter is $2(2x + 1) + x + 10 = 5x + 12$. So $5x + 12 \\leqslant 57$, $5x \\leqslant 45$ and $x \\leqslant 9$.\n(c) $x$ must satisfy $\\frac{8}{3} < x \\leqslant 9$, so $x$ is 3, 4, 5, 6, 7, 8 or 9. There are 7 possible triangles.",
+  "mark_scheme": "(a) $x + 10 < 2(2x + 1)$ (1); collects terms, $3x > 8$ (1); $x > \\frac{8}{3}$ (1). (b) $5x + 12 \\leqslant 57$ (1); $5x \\leqslant 45$ leading to $x \\leqslant 9$ (1). (c) Combines the two results to give the integers 3 to 9 (1); 7 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.6.3",
+  "difficulty": "Standard",
+  "prompt": "The inequality $y > 2x - 1$ is to be shown on a grid by shading the unwanted region. Which description is correct?",
+  "options": [
+   "Broken line through $(0, 2)$ and $(2, 0)$; the side containing $(0, 0)$ is left unshaded",
+   "Broken line through $(0, -1)$ and $(2, 3)$; the side containing $(0, 0)$ is left unshaded",
+   "Solid line through $(0, -1)$ and $(2, 3)$; the side containing $(0, 0)$ is left unshaded",
+   "Broken line through $(0, -1)$ and $(2, 3)$; the side containing $(0, 0)$ is shaded"
+  ],
+  "answer": "B",
+  "explanation": "The line $y = 2x - 1$ passes through $(0, -1)$ and $(2, 3)$, and it is broken because $>$ does not include the line. Testing $(0, 0)$: $0 > -1$ is true, so that side is wanted and stays unshaded."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.6.3",
+  "difficulty": "Standard",
+  "prompt": "A region is defined by $x + 2y \\leqslant 10$, $y > x$ and $x \\geqslant 1$. Which point is in the region?",
+  "options": [
+   "$(0, 3)$",
+   "$(1, 4)$",
+   "$(3, 3)$",
+   "$(2, 4.5)$"
+  ],
+  "answer": "B",
+  "explanation": "For $(1, 4)$: $1 + 8 = 9 \\leqslant 10$, $4 > 1$ and $1 \\geqslant 1$, so all three are true. $(0, 3)$ fails $x \\geqslant 1$, $(2, 4.5)$ gives $11$ in the first inequality, and $(3, 3)$ lies on the line $y = x$, which is not included."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E2.6.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Region $R$ is defined by the three inequalities $y \\geqslant 1$, $x + y \\leqslant 7$ and $y < 2x$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how to show $R$ on a grid. For each line, give two points on it and say whether it is solid or broken.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "List all the points in $R$ that have integer coordinates and $y = 3$.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Find the point where $y = 2x$ meets $x + y = 7$, and explain whether it belongs to $R$.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Draw $y = 1$ as a solid line, for example through $(0, 1)$ and $(5, 1)$.\nDraw $x + y = 7$ as a solid line through $(0, 7)$ and $(7, 0)$.\nDraw $y = 2x$ as a broken line through $(0, 0)$ and $(3, 6)$.\nShade the unwanted sides: below $y = 1$, above $x + y = 7$ and above $y = 2x$. The unshaded triangle is $R$.\n(b) When $y = 3$, $x \\leqslant 4$ and $3 < 2x$, so $x > 1.5$. The points are $(2, 3)$, $(3, 3)$ and $(4, 3)$.\n(c) $x + 2x = 7$, so $x = \\frac{7}{3}$ and $y = \\frac{14}{3}$. The point $\\left(\\frac{7}{3}, \\frac{14}{3}\\right)$ is not in $R$, because it lies on the broken line $y = 2x$ and $R$ needs $y < 2x$.",
+  "mark_scheme": "(a) $y = 1$ solid with two correct points (1); $x + y = 7$ solid with two correct points (1); $y = 2x$ broken with two correct points (1); identifies the region above $y = 1$, below $x + y = 7$ and below $y = 2x$ (1). (b) $1.5 < x \\leqslant 4$ or two correct points with none wrong (1); $(2, 3)$, $(3, 3)$ and $(4, 3)$ only (1). (c) $\\left(\\frac{7}{3}, \\frac{14}{3}\\right)$ (1); not in $R$ because points on $y = 2x$ are not included (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.6.4",
+  "difficulty": "Standard",
+  "prompt": "A region is the triangle with vertices $(0, 0)$, $(4, 0)$ and $(0, 8)$, including its edges. Two of the inequalities that define it are $x \\geqslant 0$ and $y \\geqslant 0$. What is the third?",
+  "options": [
+   "$2x + y \\geqslant 8$",
+   "$x + 2y \\leqslant 8$",
+   "$y \\leqslant 2x + 8$",
+   "$2x + y \\leqslant 8$"
+  ],
+  "answer": "D",
+  "explanation": "The third edge joins $(4, 0)$ and $(0, 8)$, which has equation $2x + y = 8$. The region contains points near $(0, 0)$, where $2x + y$ is less than 8. $x + 2y = 8$ would pass through $(8, 0)$ and $(0, 4)$ instead."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.6.4",
+  "difficulty": "Standard",
+  "prompt": "On a grid a solid vertical line passes through $(-1, 0)$ and a broken horizontal line passes through $(0, 4)$. The required region is to the right of the vertical line and below the horizontal line. Which inequalities define the region?",
+  "options": [
+   "$y \\geqslant -1$ and $x < 4$",
+   "$x \\leqslant -1$ and $y < 4$",
+   "$x \\geqslant -1$ and $y < 4$",
+   "$x > -1$ and $y \\leqslant 4$"
+  ],
+  "answer": "C",
+  "explanation": "Every point on the vertical line has $x = -1$, and the solid line is included, so $x \\geqslant -1$. Every point on the horizontal line has $y = 4$, and the broken line is not included, so $y < 4$."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E2.6.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A triangular region has vertices $A(0, 1)$, $B(6, 4)$ and $C(0, 7)$.\nSides $AC$ and $BC$ are drawn as solid lines. Side $AB$ is drawn as a broken line.\nFind the three inequalities that define the region inside the triangle.",
+  "marks": 5,
+  "model_answer": "$AC$ is the $y$-axis, $x = 0$. The region is to its right, so $x \\geqslant 0$.\n$AB$ has gradient $\\frac{4 - 1}{6 - 0} = \\frac{1}{2}$ and crosses the $y$-axis at 1, so its equation is $y = \\frac{1}{2}x + 1$. The region is above this broken line, so $y > \\frac{1}{2}x + 1$.\n$BC$ has gradient $\\frac{4 - 7}{6 - 0} = -\\frac{1}{2}$ and crosses the $y$-axis at 7, so its equation is $y = -\\frac{1}{2}x + 7$. The region is below this solid line, so $y \\leqslant -\\frac{1}{2}x + 7$.",
+  "mark_scheme": "$x \\geqslant 0$ (1); equation of $AB$ is $y = \\frac{1}{2}x + 1$ (1); $y > \\frac{1}{2}x + 1$ with strict inequality (1); equation of $BC$ is $y = -\\frac{1}{2}x + 7$ (1); $y \\leqslant -\\frac{1}{2}x + 7$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.7.1",
+  "difficulty": "Intro",
+  "prompt": "A sequence begins 3, 4, 6, 10, 18. What is the next term?",
+  "options": [
+   "26",
+   "30",
+   "34",
+   "36"
+  ],
+  "answer": "C",
+  "explanation": "The differences are 1, 2, 4 and 8, which double each time. The next difference is 16, so the next term is $18 + 16 = 34$. Adding 8 again gives 26, and doubling the last term gives 36."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.7.1",
+  "difficulty": "Standard",
+  "prompt": "A sequence of fractions, not simplified, begins $\\frac{2}{3}, \\frac{5}{6}, \\frac{8}{11}, \\frac{11}{18}$. What is the next fraction?",
+  "options": [
+   "$\\frac{14}{27}$",
+   "$\\frac{14}{25}$",
+   "$\\frac{14}{29}$",
+   "$\\frac{13}{27}$"
+  ],
+  "answer": "A",
+  "explanation": "The numerators go up by 3, so the next is 14. The denominators go up by 3, 5 and 7, so the next increase is 9 and the denominator is $18 + 9 = 27$. Adding 7 again gives the common wrong denominator, 25."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E2.7.1",
+  "difficulty": "Standard",
+  "prompt": "A grocer stacks oranges in triangular layers. Counting from the top, the layers contain 1, 3, 6 and 10 oranges, and the pattern continues.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Find the number of oranges in layer 5 and in layer 6.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "The grocer has 100 oranges and builds as many complete layers as possible. Find the number of layers and the number of oranges left over.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) The differences are 2, 3 and 4, so the next two are 5 and 6. Layer 5 has $10 + 5 = 15$ oranges and layer 6 has $15 + 6 = 21$ oranges.\n(b) Layer 7 has $21 + 7 = 28$ oranges. The running totals are 1, 4, 10, 20, 35, 56, 84 and, with layer 8, 120. There are enough for 7 layers, and $100 - 84 = 16$ oranges are left over.",
+  "mark_scheme": "(a) 15 (1); 21 (1). (b) Adds layers to find running totals (1); 7 layers (1); 16 left over (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.7.2",
+  "difficulty": "Standard",
+  "prompt": "The term-to-term rule of a sequence is 'subtract 4, then multiply by 2'. The third term is 12. What is the first term?",
+  "options": [
+   "6",
+   "9",
+   "10",
+   "16"
+  ],
+  "answer": "B",
+  "explanation": "Work backwards by undoing the steps in reverse order: divide by 2, then add 4. This gives $12 \\div 2 + 4 = 10$ for the second term and $10 \\div 2 + 4 = 9$ for the first. Undoing the steps in the wrong order gives 6."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.7.2",
+  "difficulty": "Standard",
+  "prompt": "Sequence $U$ begins 2, 4, 8, 16. Sequence $V$ begins 5, 11, 23, 47. How is each term of $V$ found from the matching term of $U$?",
+  "options": [
+   "Square and add 1",
+   "Multiply by 2 and add 3",
+   "Multiply by 2 and add 1",
+   "Multiply by 3 and subtract 1"
+  ],
+  "answer": "D",
+  "explanation": "$3 \\times 2 - 1 = 5$, $3 \\times 4 - 1 = 11$, $3 \\times 8 - 1 = 23$ and $3 \\times 16 - 1 = 47$, so the rule works for every pair. Squaring and adding 1, or doubling and adding 1, works only for the first pair."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E2.7.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A sequence begins 4, 7, 13. Its term-to-term rule is 'multiply by $p$, then add $q$', where $p$ and $q$ are integers.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Find the value of $p$ and the value of $q$.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Find the next two terms.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Another sequence begins 3, 6, 12, 24. Describe how the two sequences are related, and use this to find the 10th term of the first sequence.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) $4p + q = 7$ and $7p + q = 13$. Subtracting gives $3p = 6$, so $p = 2$. Then $q = 7 - 8 = -1$.\n(b) $13 \\times 2 - 1 = 25$ and $25 \\times 2 - 1 = 49$.\n(c) Each term of the first sequence is 1 more than the matching term of the second. The second sequence doubles each time, so its 10th term is $3 \\times 2^9 = 1536$. The 10th term of the first sequence is 1537.",
+  "mark_scheme": "(a) $4p + q = 7$ and $7p + q = 13$ (1); $p = 2$ (1); $q = -1$ (1). (b) 25 and 49 (1). (c) First sequence is 1 more than the second (1); $3 \\times 2^9$ or 1536 (1); 1537 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.7.3",
+  "difficulty": "Standard",
+  "prompt": "What is the $n$th term of the sequence 4, 9, 18, 31?",
+  "options": [
+   "$2n^2 + 2$",
+   "$5n - 1$",
+   "$2n^2 - n + 3$",
+   "$4n^2 - 7n + 7$"
+  ],
+  "answer": "C",
+  "explanation": "The first differences are 5, 9 and 13, so the second difference is 4 and the $n^2$ coefficient is $4 \\div 2 = 2$. Subtracting $2n^2$ leaves 2, 1, 0, $-1$, which is $3 - n$. Using the second difference itself as the coefficient gives $4n^2$, which fails at the third term."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.7.3",
+  "difficulty": "Standard",
+  "prompt": "What is the $n$th term of the sequence 12, 6, 3, 1.5?",
+  "options": [
+   "$12 \\times \\left(\\frac{1}{2}\\right)^n$",
+   "$18 - 6n$",
+   "$12 \\times 2^{n - 1}$",
+   "$24 \\times \\left(\\frac{1}{2}\\right)^n$"
+  ],
+  "answer": "D",
+  "explanation": "Each term is half the one before, so the $n$th term is $12 \\times \\left(\\frac{1}{2}\\right)^{n - 1}$, which equals $24 \\times \\left(\\frac{1}{2}\\right)^n$. Check: $n = 1$ gives 12. Using $12 \\times \\left(\\frac{1}{2}\\right)^n$ gives 6 for the first term."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E2.7.3",
+  "difficulty": "ExamLevel",
+  "prompt": "The $n$th term of a sequence is $an^2 + bn$. The 2nd term is 2 and the 5th term is 35.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Find the value of $a$ and the value of $b$.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Show that 170 is a term of the sequence and find its position.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) $4a + 2b = 2$, so $2a + b = 1$. $25a + 5b = 35$, so $5a + b = 7$. Subtracting gives $3a = 6$, so $a = 2$ and $b = -3$.\n(b) $2n^2 - 3n = 170$, so $2n^2 - 3n - 170 = 0$. This factorises as $(2n + 17)(n - 10) = 0$. Since $n$ must be a positive integer, $n = 10$, so 170 is the 10th term.",
+  "mark_scheme": "(a) $4a + 2b = 2$ and $25a + 5b = 35$ (1); eliminates one letter correctly (1); $a = 2$ and $b = -3$ (1). (b) $2n^2 - 3n - 170 = 0$ (1); $(2n + 17)(n - 10) = 0$ or correct use of the formula (1); $n = 10$, rejecting the negative value (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.8.1",
+  "difficulty": "Intro",
+  "prompt": "$y$ is inversely proportional to the square of $x$. When $x = 3$, $y = 8$. What is $y$ when $x = 6$?",
+  "options": [
+   "2",
+   "4",
+   "16",
+   "32"
+  ],
+  "answer": "A",
+  "explanation": "$y = \\frac{k}{x^2}$ with $k = 8 \\times 9 = 72$, so $y = \\frac{72}{36} = 2$. Doubling $x$ divides $y$ by 4. Forgetting the square gives 4, and using direct proportion gives 32."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.8.1",
+  "difficulty": "ExamLevel",
+  "prompt": "$P$ is directly proportional to the square root of $Q$. $Q$ is increased by 44%. What is the percentage increase in $P$?",
+  "options": [
+   "20%",
+   "22%",
+   "44%",
+   "107%"
+  ],
+  "answer": "A",
+  "explanation": "$Q$ is multiplied by 1.44, so $P$ is multiplied by $\\sqrt{1.44} = 1.2$, an increase of 20%. Halving 44% gives 22%, and squaring 1.44 instead of taking the root gives 107%."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E2.8.1",
+  "difficulty": "ExamLevel",
+  "prompt": "The brightness, $I$ units, of a stage lamp is inversely proportional to the square of the distance, $d$ metres, from the lamp. When $d = 2.4$, $I = 50$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Find a formula for $I$ in terms of $d$.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Find the brightness 4 m from the lamp.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "An actor needs a brightness of at least 32 units. Find the greatest distance the actor can stand from the lamp.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) $I = \\frac{k}{d^2}$, so $k = 50 \\times 2.4^2 = 288$. The formula is $I = \\frac{288}{d^2}$.\n(b) $I = \\frac{288}{4^2} = 18$ units.\n(c) $32 = \\frac{288}{d^2}$, so $d^2 = 9$ and $d = 3$. The greatest distance is 3 m.",
+  "mark_scheme": "(a) $I = \\frac{k}{d^2}$ (1); $I = \\frac{288}{d^2}$ (1). (b) 18 (1). (c) $d^2 = \\frac{288}{32}$ (1); 3 m (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.9.1",
+  "difficulty": "Standard",
+  "prompt": "An examiner changes raw marks to scaled marks with a straight-line conversion graph. A raw mark of 0 becomes 20, and a raw mark of 50 becomes 95. Which raw mark becomes a scaled mark of 74?",
+  "options": [
+   "36",
+   "39",
+   "49",
+   "54"
+  ],
+  "answer": "A",
+  "explanation": "The gradient is $\\frac{95 - 20}{50} = 1.5$ scaled marks for each raw mark. $74 - 20 = 54$ and $54 \\div 1.5 = 36$. The line does not pass through the origin, so using simple proportion, which gives 39, is wrong."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.9.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Two trams run on the same 12 km route between the Harbour and the Zoo. Each travels at a constant speed.\nTram 1 leaves the Harbour at 1000 and reaches the Zoo at 1030.\nTram 2 leaves the Zoo at 1010 and reaches the Harbour at 1030.\nAt what time do their lines cross on a travel graph?",
+  "options": [
+   "1015",
+   "1018",
+   "1020",
+   "1025"
+  ],
+  "answer": "B",
+  "explanation": "Tram 1 travels at 24 km/h and tram 2 at 36 km/h. At 1010, tram 1 has gone 4 km, so they are 8 km apart and closing at 60 km/h. This takes $\\frac{8}{60}$ hours, or 8 minutes, so they pass at 1018. 1020 is the middle of tram 2\\'s journey, not the crossing point."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E2.9.1",
+  "difficulty": "Standard",
+  "prompt": "Two taxi firms show their charges on the same graph, with distance in km across and cost in dollars up.\nThe line for Swift Cabs passes through $(0, 4)$ and $(10, 19)$.\nThe line for Metro Cars passes through $(0, 0)$ and $(10, 23)$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain what the 4 and the gradient of the Swift Cabs line tell a passenger.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Find the distance for which the two firms charge the same.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Which firm is cheaper for a journey of 8 km, and by how much?",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The 4 is a fixed charge of \\$4 before any distance is travelled. The gradient is $\\frac{19 - 4}{10} = 1.5$, so each kilometre costs \\$1.50.\n(b) The Metro Cars line has gradient 2.3. The costs are equal when $4 + 1.5x = 2.3x$, so $0.8x = 4$ and $x = 5$. The distance is 5 km.\n(c) Swift Cabs charges $4 + 1.5 \\times 8 = \\$16$. Metro Cars charges $2.3 \\times 8 = \\$18.40$. Swift Cabs is cheaper by \\$2.40.",
+  "mark_scheme": "(a) \\$4 fixed charge (1); gradient 1.5 found (1); means \\$1.50 per kilometre (1). (b) $4 + 1.5x = 2.3x$ or reads the crossing point (1); 5 km (1). (c) Finds both costs, \\$16 and \\$18.40 (1); Swift Cabs by \\$2.40 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.9.2",
+  "difficulty": "Standard",
+  "prompt": "Different masses are hung on a spring and its length is measured. The readings, as (mass in kg, length in cm), are\n(0, 12), (2, 15), (4, 18), (6, 22), (8, 24).\nWhen they are plotted, four of the points lie on a straight line. Which reading should be measured again?",
+  "options": [
+   "(2, 15)",
+   "(4, 18)",
+   "(6, 22)",
+   "(8, 24)"
+  ],
+  "answer": "C",
+  "explanation": "The length increases by 3 cm for every 2 kg from $(0, 12)$ to $(4, 18)$, and $(8, 24)$ fits the same pattern. At 6 kg the line gives 21 cm, so the reading of 22 cm is out of line."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.9.2",
+  "difficulty": "Standard",
+  "prompt": "A swimmer swims 50 m from one end of a pool to the other in 40 seconds, rests for 20 seconds, then swims back in 50 seconds. Which points, joined in order by straight lines, give the graph of distance from the starting end (metres) against time (seconds)?",
+  "options": [
+   "(0, 0), (50, 40), (50, 60), (0, 110)",
+   "(0, 0), (40, 50), (60, 50), (110, 100)",
+   "(0, 0), (40, 50), (60, 50), (110, 0)",
+   "(0, 0), (40, 50), (60, 50), (50, 0)"
+  ],
+  "answer": "C",
+  "explanation": "During the rest the distance stays at 50 m while time moves on to 60 s. The return takes 50 s more, ending at 110 s, back at distance 0. A final point of (110, 100) would show total distance swum, not distance from the starting end."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E2.9.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A water company charges \\$2 for each cubic metre used, up to 10 m³ in a month. Each cubic metre above 10 m³ costs \\$3.50. There is no fixed charge.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Work out the cost of using 0 m³, 10 m³, 16 m³ and 20 m³.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Describe the graph of cost against volume for 0 m³ to 20 m³, giving the points to be joined.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "One month the bill is \\$48. Find the volume of water used.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) 0 m³ costs \\$0. 10 m³ costs $10 \\times 2 = \\$20$. 16 m³ costs $20 + 6 \\times 3.5 = \\$41$. 20 m³ costs $20 + 10 \\times 3.5 = \\$55$.\n(b) Join $(0, 0)$ to $(10, 20)$ with a straight line, then join $(10, 20)$ to $(20, 55)$ with a second straight line. The second line is steeper, because each cubic metre costs more. The point $(16, 41)$ checks the second line.\n(c) \\$48 is more than \\$20, so more than 10 m³ was used. $48 - 20 = 28$ and $28 \\div 3.5 = 8$, so the volume is $10 + 8 = 18$ m³.",
+  "mark_scheme": "(a) \\$0 and \\$20 (1); \\$41 (1); \\$55 (1). (b) Straight line from $(0, 0)$ to $(10, 20)$ (1); steeper straight line from $(10, 20)$ to $(20, 55)$ (1). (c) $(48 - 20) \\div 3.5$ or reads the second line (1); 18 m³ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.9.3",
+  "difficulty": "Intro",
+  "prompt": "On a speed-time graph, a straight line joins the point (0 s, 4 m/s) to the point (8 s, 16 m/s). What is the acceleration?",
+  "options": [
+   "0.67 m/s²",
+   "1.5 m/s²",
+   "2 m/s²",
+   "2.5 m/s²"
+  ],
+  "answer": "B",
+  "explanation": "Acceleration is the gradient: $\\frac{16 - 4}{8 - 0} = 1.5$ m/s². Using $16 \\div 8$ ignores the starting speed, and 0.67 comes from dividing time by change in speed."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.9.3",
+  "difficulty": "Intro",
+  "prompt": "On a distance-time graph for a sledge, the curve rises, becomes less and less steep, and finally is horizontal. What does the graph show?",
+  "options": [
+   "The sledge slows down and stops",
+   "The sledge goes uphill, then along flat ground",
+   "The sledge slows down, then moves at a constant speed",
+   "The sledge speeds up, then moves at a constant speed"
+  ],
+  "answer": "A",
+  "explanation": "The gradient of a distance-time graph is the speed. A gradient that falls to zero means the sledge slows down and stops. The shape of the graph is not the shape of the slope, and a horizontal line here means distance is not changing."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E2.9.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A metro train starts from rest and accelerates at 0.4 m/s² for 50 seconds. It then travels at a constant speed for 90 seconds, and finally decelerates at 0.5 m/s² until it stops.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Find the constant speed of the train.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Find the total time from start to stop.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "For how many seconds is the train travelling faster than 12 m/s?",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) Speed $= 0.4 \\times 50 = 20$ m/s.\n(b) The deceleration takes $20 \\div 0.5 = 40$ s. Total time $= 50 + 90 + 40 = 180$ s.\n(c) It reaches 12 m/s after $12 \\div 0.4 = 30$ s. It starts to slow down at 140 s and falls back to 12 m/s after a further $(20 - 12) \\div 0.5 = 16$ s, at 156 s. The time above 12 m/s is $156 - 30 = 126$ s.",
+  "mark_scheme": "(a) 20 m/s (1). (b) $20 \\div 0.5 = 40$ (1); 180 s (1). (c) Reaches 12 m/s at 30 s (1); returns to 12 m/s at 156 s (1); 126 s (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.9.4",
+  "difficulty": "Standard",
+  "prompt": "A go-kart accelerates uniformly from rest to 12 m/s in 6 seconds, then travels at 12 m/s for a further 10 seconds. What distance does it travel altogether?",
+  "options": [
+   "96 m",
+   "120 m",
+   "156 m",
+   "192 m"
+  ],
+  "answer": "C",
+  "explanation": "The area is a triangle and a rectangle: $\\frac{1}{2} \\times 6 \\times 12 + 10 \\times 12 = 36 + 120 = 156$ m. Multiplying the whole 16 s by 12 m/s gives 192 m, which ignores the time spent speeding up."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.9.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A speed-time graph is a trapezium. A horse accelerates from rest to $v$ m/s in 8 seconds, runs at $v$ m/s for 16 seconds, then slows uniformly to rest in 8 seconds. It runs 240 m altogether. What is the value of $v$?",
+  "options": [
+   "5",
+   "7.5",
+   "10",
+   "15"
+  ],
+  "answer": "C",
+  "explanation": "The area of the trapezium is $\\frac{1}{2}(16 + 32)v = 24v$, so $24v = 240$ and $v = 10$. Dividing 240 by the total time of 32 s gives 7.5, which is the average speed, not the top speed."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E2.9.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A ferry leaves port and its speed increases uniformly from 0 to 30 km/h in 4 minutes. It travels at 30 km/h for 20 minutes, then slows down uniformly to rest in 6 minutes.\nCalculate the distance the ferry travels, in kilometres, and its average speed for the whole journey.",
+  "marks": 5,
+  "model_answer": "The speed-time graph is a trapezium with parallel sides of 20 minutes and $4 + 20 + 6 = 30$ minutes, and height 30 km/h.\nChanging to hours, 20 minutes is $\\frac{1}{3}$ hour and 30 minutes is $\\frac{1}{2}$ hour.\nDistance $= \\frac{1}{2}\\left(\\frac{1}{3} + \\frac{1}{2}\\right) \\times 30 = 12.5$ km.\nAverage speed $= 12.5 \\div \\frac{1}{2} = 25$ km/h.",
+  "mark_scheme": "Uses the area under the speed-time graph (1); changes minutes to hours, or divides by 60 (1); 12.5 km (1); divides their distance by 0.5 hours (1); 25 km/h (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.10.1",
+  "difficulty": "Standard",
+  "prompt": "What is the value of $y = 2x^2 - \\frac{6}{x}$ when $x = -2$?",
+  "options": [
+   "$-11$",
+   "$-5$",
+   "$5$",
+   "$11$"
+  ],
+  "answer": "D",
+  "explanation": "$2 \\times (-2)^2 = 8$ and $\\frac{6}{-2} = -3$, so $y = 8 - (-3) = 11$. Subtracting 3 instead of $-3$ gives 5, and taking $(-2)^2$ as $-4$ gives $-5$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.10.1",
+  "difficulty": "Standard",
+  "prompt": "The graph of $y = 2 \\times 3^x - 5$ is drawn. Where does it cross the $y$-axis, and which line does it approach for large negative values of $x$?",
+  "options": [
+   "$(0, -3)$ and $y = 0$",
+   "$(0, -5)$ and $y = -5$",
+   "$(0, 1)$ and $y = -5$",
+   "$(0, -3)$ and $y = -5$"
+  ],
+  "answer": "D",
+  "explanation": "When $x = 0$, $3^0 = 1$, so $y = 2 - 5 = -3$. For large negative $x$, $3^x$ is almost 0, so $y$ gets close to $-5$. Taking $3^0$ as 3 gives $6 - 5 = 1$, which is a common mistake."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E2.10.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A curve has equation $y = \\frac{1}{2}x^2 + \\frac{4}{x} - 3$ for $x > 0$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Find the values of $y$ when $x = 0.5$, $1$, $2$ and $4$.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why the curve does not meet the $y$-axis.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Paulo says, \"The lowest point of the curve is at $(2, 1)$ because 1 is the smallest value in the table.\" Use $x = 1.6$ to show that Paulo is wrong, and suggest how the curve should be drawn between $x = 1$ and $x = 2$.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) $x = 0.5$: $0.125 + 8 - 3 = 5.125$\n$x = 1$: $0.5 + 4 - 3 = 1.5$\n$x = 2$: $2 + 2 - 3 = 1$\n$x = 4$: $8 + 1 - 3 = 6$\n(b) On the $y$-axis $x = 0$, and $\\frac{4}{0}$ has no value, so there is no point on the curve with $x = 0$.\n(c) When $x = 1.6$, $y = 1.28 + 2.5 - 3 = 0.78$, which is lower than 1. The curve should be a smooth curve that dips below $y = 1$ between $x = 1$ and $x = 2$, then rises to $(2, 1)$.",
+  "mark_scheme": "(a) Any two correct (1); other two correct: 5.125 (or 5.13), 1.5, 1 and 6 (1). (b) Division by zero is not possible when $x = 0$ (1). (c) 0.78 (1); states this is less than 1, so $(2, 1)$ is not the lowest point (1); smooth curve with its lowest point between $x = 1$ and $x = 2$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.10.2",
+  "difficulty": "Standard",
+  "prompt": "The graph of $y = x^3 - 4x$ has been drawn. Which line should be added to solve $x^3 - 6x + 1 = 0$?",
+  "options": [
+   "$y = 6x - 1$",
+   "$y = 1 - 2x$",
+   "$y = 2x + 1$",
+   "$y = 2x - 1$"
+  ],
+  "answer": "D",
+  "explanation": "Rearrange so that the left side is $x^3 - 4x$: adding $2x - 1$ to both sides gives $x^3 - 4x = 2x - 1$. The line $y = 6x - 1$ would go with the graph of $y = x^3$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.10.2",
+  "difficulty": "ExamLevel",
+  "prompt": "The graphs of $y = \\frac{3}{x}$ and $y = x^2 - 2$ are drawn on the same axes. The $x$-coordinate of the point where they meet is a solution of which equation?",
+  "options": [
+   "$x^3 - 2x - 3 = 0$",
+   "$x^2 - 2x - 3 = 0$",
+   "$x^3 - 5 = 0$",
+   "$x^3 - 2x + 3 = 0$"
+  ],
+  "answer": "A",
+  "explanation": "At the intersection $\\frac{3}{x} = x^2 - 2$. Multiplying every term by $x$ gives $3 = x^3 - 2x$, so $x^3 - 2x - 3 = 0$. Multiplying only one term by $x$ leads to $x^3 - 5 = 0$."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E2.10.2",
+  "difficulty": "ExamLevel",
+  "prompt": "The graph of $y = 2^x$ is drawn for $-1 \\leqslant x \\leqslant 3$. It is used with a straight line to solve $2^x + x - 5 = 0$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Find the equation of the line and give two points that could be used to draw it.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Use the values of $2^x$ and of the line at $x = 1.7$ and $x = 1.8$ to show that the solution is between 1.7 and 1.8.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Explain how the shapes of the two graphs show that the equation has only one solution.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) $2^x = 5 - x$, so the line is $y = 5 - x$. It passes through $(0, 5)$ and $(3, 2)$.\n(b) At $x = 1.7$, $2^x = 3.25$ and the line is at 3.3, so the curve is below the line. At $x = 1.8$, $2^x = 3.48$ and the line is at 3.2, so the curve is above the line. They cross between these values.\n(c) $y = 2^x$ always rises from left to right and $y = 5 - x$ always falls, so once they have crossed they cannot meet again.",
+  "mark_scheme": "(a) $y = 5 - x$ (1); two correct points on it (1). (b) 3.25 and 3.3 at $x = 1.7$ (1); 3.48 and 3.2 at $x = 1.8$ (1); curve goes from below the line to above it, so they cross in between (1). (c) One graph always increases and the other always decreases, so they meet only once (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.10.3",
+  "difficulty": "Intro",
+  "prompt": "The mass, $M$ grams, of a radioactive sample after $t$ days is $M = 80 \\times 0.92^t$. What does the 0.92 show?",
+  "options": [
+   "The mass falls by 8% each day",
+   "The mass falls by 8 grams each day",
+   "The mass falls by 92% each day",
+   "The mass falls by 0.92 grams each day"
+  ],
+  "answer": "A",
+  "explanation": "Multiplying by 0.92 leaves 92% of the mass, so 8% is lost each day. The number of grams lost is not constant; it gets smaller as the mass gets smaller."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.10.3",
+  "difficulty": "Standard",
+  "prompt": "The number of fish in a lake grows exponentially, with $N = 500 \\times a^t$, where $t$ is the time in years. The graph passes through $(2, 720)$. What is the value of $a$?",
+  "options": [
+   "1.1",
+   "1.2",
+   "1.22",
+   "1.44"
+  ],
+  "answer": "B",
+  "explanation": "$500a^2 = 720$, so $a^2 = 1.44$ and $a = 1.2$. Stopping at 1.44 forgets that this is the multiplier for two years, and halving the 44% increase gives 1.22."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E2.10.3",
+  "difficulty": "ExamLevel",
+  "prompt": "The value of a caravan falls by 15% each year. It cost \\$24 000 when it was new.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write down a formula for its value, $V$ dollars, after $t$ years, and find $V$ to the nearest dollar when $t = 1$, $2$, $4$ and $5$.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Describe the shape of the graph of $V$ against $t$.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Use your values to estimate when the caravan will be worth half its original price.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) $V = 24\\,000 \\times 0.85^t$. The values are \\$20 400, \\$17 340, \\$12 528 and \\$10 649.\n(b) The graph starts at $(0, 24\\,000)$ and is a smooth curve that falls quickly at first and then less and less steeply. It gets closer to the $t$-axis but never reaches it.\n(c) Half the price is \\$12 000. The value is \\$12 528 after 4 years and \\$10 649 after 5 years. 12 000 is a little more than a quarter of the way from the first to the second, so it is about 4.3 years after it was bought.",
+  "mark_scheme": "(a) $V = 24\\,000 \\times 0.85^t$ (1); any two values correct (1); all four values 20 400, 17 340, 12 528 and 10 649 (1). (b) Decreasing smooth curve from $(0, 24\\,000)$ (1); becomes less steep and approaches the $t$-axis without reaching it (1). (c) Compares \\$12 000 with the values at 4 and 5 years (1); estimate from 4.2 to 4.4 years (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.11.1",
+  "difficulty": "ExamLevel",
+  "prompt": "The sketch of a cubic graph crosses the $x$-axis at $(-3, 0)$ and touches it, without crossing, at $(2, 0)$. Which equation could it have?",
+  "options": [
+   "$y = (x + 3)^2(x - 2)$",
+   "$y = (x + 3)(x - 2)$",
+   "$y = (x - 3)(x + 2)^2$",
+   "$y = (x + 3)(x - 2)^2$"
+  ],
+  "answer": "D",
+  "explanation": "A root of $-3$ comes from the factor $(x + 3)$. A graph touches the axis where a factor is repeated, so 2 comes from $(x - 2)^2$. Squaring $(x + 3)$ instead would make the graph touch at $-3$ and cross at 2."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.11.1",
+  "difficulty": "Standard",
+  "prompt": "What are the asymptotes of the graph of $y = \\frac{2}{x} + 3$?",
+  "options": [
+   "$x = 2$ and $y = 3$",
+   "$x = 0$ and $y = 3$",
+   "$x = 3$ and $y = 0$",
+   "$x = 0$ and $y = 0$"
+  ],
+  "answer": "B",
+  "explanation": "$x$ cannot be 0, so the $y$-axis is an asymptote. As $x$ becomes very large, $\\frac{2}{x}$ gets close to 0, so $y$ gets close to 3. The $+3$ moves the graph of $y = \\frac{2}{x}$ up by 3."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E2.11.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Sketch the graph of $y = 7 + 6x - x^2$. Describe your sketch by giving its shape, the coordinates of the points where it meets the axes, and the coordinates of its turning point.",
+  "marks": 5,
+  "model_answer": "The coefficient of $x^2$ is negative, so the graph is a parabola with a maximum point.\nWhen $x = 0$, $y = 7$, so it meets the $y$-axis at $(0, 7)$.\nWhen $y = 0$, $x^2 - 6x - 7 = 0$, so $(x - 7)(x + 1) = 0$. It meets the $x$-axis at $(-1, 0)$ and $(7, 0)$.\n$y = 16 - (x - 3)^2$, so the turning point is $(3, 16)$.",
+  "mark_scheme": "Inverted U-shaped parabola (1); $(0, 7)$ (1); factorises or solves $x^2 - 6x - 7 = 0$ (1); $(-1, 0)$ and $(7, 0)$ (1); $(3, 16)$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.12.1",
+  "difficulty": "Standard",
+  "prompt": "To estimate the gradient of a curve at the point $(2, 5)$, a learner draws the tangent there. The tangent also passes through $(5, 14)$. What is the estimate?",
+  "options": [
+   "0.33",
+   "2.5",
+   "2.8",
+   "3"
+  ],
+  "answer": "D",
+  "explanation": "The gradient of the tangent is $\\frac{14 - 5}{5 - 2} = 3$. Dividing the coordinates of one point, such as $14 \\div 5 = 2.8$, works only for a line through the origin."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.12.1",
+  "difficulty": "Standard",
+  "prompt": "A graph of the temperature, in °C, of a cup of tea against time, in minutes, is a curve. The tangent at 5 minutes passes through (0, 84) and (12, 48). What does its gradient show?",
+  "options": [
+   "At 5 minutes the tea is cooling at about 3 °C per minute",
+   "At 5 minutes the temperature of the tea is about 3 °C",
+   "At 5 minutes the tea is warming at about 3 °C per minute",
+   "During the first 12 minutes the tea cools by 3 °C"
+  ],
+  "answer": "A",
+  "explanation": "The gradient is $\\frac{48 - 84}{12 - 0} = -3$. The gradient of a tangent is the rate of change at that instant, and the negative sign shows that the temperature is falling."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E2.12.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A learner estimates the gradient of the curve $y = \\frac{12}{x}$ at the point where $x = 2$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "The learner draws a tangent by eye. It passes through $(0, 12.4)$ and $(4, -0.3)$. Find the estimate this gives.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Another estimate is the gradient of the chord joining the points on the curve where $x = 1.9$ and $x = 2.1$. Calculate this estimate.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "The exact gradient is $-3$. Calculate the percentage error in the estimate from the tangent.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Gradient $= \\frac{-0.3 - 12.4}{4 - 0} = \\frac{-12.7}{4} = -3.175$, which is about $-3.2$.\n(b) The points have $y = \\frac{12}{1.9} = 6.3158$ and $y = \\frac{12}{2.1} = 5.7143$. Gradient $= \\frac{5.7143 - 6.3158}{2.1 - 1.9} = -3.01$ to 3 significant figures.\n(c) Percentage error $= \\frac{3.175 - 3}{3} \\times 100 = 5.83\\%$.",
+  "mark_scheme": "(a) $\\frac{-0.3 - 12.4}{4 - 0}$ (1); $-3.175$ or $-3.18$ or $-3.2$ (1). (b) 6.316 and 5.714 (1); $-3.01$ (1). (c) $\\frac{0.175}{3} \\times 100$ (1); 5.83%, or 6.67% from $-3.2$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.12.2",
+  "difficulty": "Intro",
+  "prompt": "What is $\\frac{\\mathrm{d}y}{\\mathrm{d}x}$ when $y = 5x^3 - 7x + 4$?",
+  "options": [
+   "$15x^2 - 7x$",
+   "$15x^2 - 7$",
+   "$15x^2 - 3$",
+   "$5x^2 - 7$"
+  ],
+  "answer": "B",
+  "explanation": "Multiply by the power and reduce the power by one: $5x^3$ becomes $15x^2$, $-7x$ becomes $-7$, and the constant 4 becomes 0. Keeping the 4 gives $15x^2 - 3$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.12.2",
+  "difficulty": "Standard",
+  "prompt": "What is the derivative of $(2x - 3)(x + 4)$ with respect to $x$?",
+  "options": [
+   "$4x + 5$",
+   "$4x - 7$",
+   "$4x + 11$",
+   "$2$"
+  ],
+  "answer": "A",
+  "explanation": "Expand first: $(2x - 3)(x + 4) = 2x^2 + 5x - 12$, so the derivative is $4x + 5$. Differentiating each bracket separately and multiplying gives 2, which is not correct."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E2.12.2",
+  "difficulty": "Standard",
+  "prompt": "$y = px^4 + qx^2 + 7$, where $p$ and $q$ are constants.\n$\\frac{\\mathrm{d}y}{\\mathrm{d}x} = 6x^3 - 5x$\nFind the value of $p$, the value of $q$ and the value of $\\frac{\\mathrm{d}y}{\\mathrm{d}x}$ when $x = -2$.",
+  "marks": 4,
+  "model_answer": "Differentiating, $\\frac{\\mathrm{d}y}{\\mathrm{d}x} = 4px^3 + 2qx$.\nComparing the $x^3$ terms, $4p = 6$, so $p = \\frac{3}{2}$.\nComparing the $x$ terms, $2q = -5$, so $q = -\\frac{5}{2}$.\nWhen $x = -2$, $\\frac{\\mathrm{d}y}{\\mathrm{d}x} = 6(-8) - 5(-2) = -48 + 10 = -38$.",
+  "mark_scheme": "$4px^3 + 2qx$ (1); $p = \\frac{3}{2}$ (1); $q = -\\frac{5}{2}$ (1); $-38$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.12.3",
+  "difficulty": "Standard",
+  "prompt": "What is the gradient of the curve $y = x^3 - 5x^2$ at the point where $x = 2$?",
+  "options": [
+   "$-16$",
+   "$-12$",
+   "$-8$",
+   "$32$"
+  ],
+  "answer": "C",
+  "explanation": "$\\frac{\\mathrm{d}y}{\\mathrm{d}x} = 3x^2 - 10x$, and at $x = 2$ this is $12 - 20 = -8$. Substituting into the original equation gives $-12$, which is the $y$-coordinate, not the gradient."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.12.3",
+  "difficulty": "Standard",
+  "prompt": "What are the $x$-coordinates of the stationary points of $y = x^3 - 6x^2 - 36x + 2$?",
+  "options": [
+   "$x = -3$ and $x = 4$",
+   "$x = 0$ and $x = 4$",
+   "$x = -2$ and $x = 6$",
+   "$x = -6$ and $x = 2$"
+  ],
+  "answer": "C",
+  "explanation": "At a stationary point the gradient is 0: $3x^2 - 12x - 36 = 0$, so $x^2 - 4x - 12 = 0$ and $(x - 6)(x + 2) = 0$. Reading the signs straight from the brackets gives $-6$ and 2, which is wrong."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E2.12.3",
+  "difficulty": "ExamLevel",
+  "prompt": "The curve $y = x^3 + ax^2 + b$ has a stationary point at $(4, -20)$. Find the values of $a$ and $b$, and the coordinates of the other stationary point.",
+  "marks": 5,
+  "model_answer": "$\\frac{\\mathrm{d}y}{\\mathrm{d}x} = 3x^2 + 2ax$.\nAt $x = 4$ the gradient is 0, so $48 + 8a = 0$ and $a = -6$.\nThe point $(4, -20)$ is on the curve, so $64 - 6 \\times 16 + b = -20$ and $b = 12$.\nFor stationary points $3x^2 - 12x = 0$, so $3x(x - 4) = 0$ and $x = 0$ or $x = 4$.\nWhen $x = 0$, $y = 12$. The other stationary point is $(0, 12)$.",
+  "mark_scheme": "$3x^2 + 2ax$ (1); substitutes $x = 4$ and equates to 0 (1); $a = -6$ (1); $b = 12$ (1); $(0, 12)$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.12.4",
+  "difficulty": "Intro",
+  "prompt": "The gradient of a curve is 0.4 at $x = 2.9$, 0 at $x = 3$ and $-0.4$ at $x = 3.1$. What is the point on the curve where $x = 3$?",
+  "options": [
+   "The steepest point",
+   "A minimum point",
+   "A point on the $x$-axis",
+   "A maximum point"
+  ],
+  "answer": "D",
+  "explanation": "The curve rises before $x = 3$, is level at $x = 3$ and falls after it, so the point is a maximum. A zero gradient does not mean that $y$ is zero."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.12.4",
+  "difficulty": "Standard",
+  "prompt": "The curve $y = 2x^3 - 3x^2 - 12x$ has a stationary point at $x = -1$. Which statement about this point is correct?",
+  "options": [
+   "It is a maximum, because $\\frac{\\mathrm{d}y}{\\mathrm{d}x} = 0$ there",
+   "It is a maximum, because $\\frac{\\mathrm{d}^2y}{\\mathrm{d}x^2} = -18$ there",
+   "It is a minimum, because $\\frac{\\mathrm{d}^2y}{\\mathrm{d}x^2} = -18$ there",
+   "It is a minimum, because $\\frac{\\mathrm{d}y}{\\mathrm{d}x} = 0$ there"
+  ],
+  "answer": "B",
+  "explanation": "$\\frac{\\mathrm{d}^2y}{\\mathrm{d}x^2} = 12x - 6$, which is $-18$ at $x = -1$. A negative second derivative means a maximum. The first derivative is 0 at every stationary point, so that alone cannot decide between a maximum and a minimum."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E2.12.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Find the coordinates of the three stationary points of the curve $y = x^4 - 8x^2 + 3$, and determine whether each one is a maximum or a minimum.",
+  "marks": 6,
+  "model_answer": "$\\frac{\\mathrm{d}y}{\\mathrm{d}x} = 4x^3 - 16x = 4x(x^2 - 4)$.\nThis is 0 when $x = 0$, $x = 2$ or $x = -2$.\nThe points are $(0, 3)$, $(2, -13)$ and $(-2, -13)$.\n$\\frac{\\mathrm{d}^2y}{\\mathrm{d}x^2} = 12x^2 - 16$.\nAt $x = 0$ this is $-16$, which is negative, so $(0, 3)$ is a maximum.\nAt $x = 2$ and $x = -2$ it is $32$, which is positive, so $(2, -13)$ and $(-2, -13)$ are minimum points.",
+  "mark_scheme": "$4x^3 - 16x$ (1); $x = 0, 2, -2$ (1); $(0, 3)$, $(2, -13)$ and $(-2, -13)$ (1); $12x^2 - 16$, or tests gradients on both sides of each point (1); $(0, 3)$ maximum with a reason (1); both other points minimum with a reason (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.13.1",
+  "difficulty": "Intro",
+  "prompt": "$\\mathrm{f}(x) = 3 - 2x^2$. What is $\\mathrm{f}(-3)$?",
+  "options": [
+   "$-33$",
+   "$-15$",
+   "$21$",
+   "$39$"
+  ],
+  "answer": "B",
+  "explanation": "Square first, then multiply: $(-3)^2 = 9$, so $\\mathrm{f}(-3) = 3 - 18 = -15$. Multiplying before squaring gives $(-6)^2 = 36$ and $-33$. Treating $(-3)^2$ as $-9$ gives 21."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.13.1",
+  "difficulty": "ExamLevel",
+  "prompt": "$\\mathrm{f}(x) = x^2 - 1$ has domain $-2 \\leqslant x \\leqslant 3$. What is its range?",
+  "options": [
+   "$-5 \\leqslant \\mathrm{f}(x) \\leqslant 8$",
+   "$-1 \\leqslant \\mathrm{f}(x) \\leqslant 8$",
+   "$0 \\leqslant \\mathrm{f}(x) \\leqslant 8$",
+   "$3 \\leqslant \\mathrm{f}(x) \\leqslant 8$"
+  ],
+  "answer": "B",
+  "explanation": "The smallest value is at $x = 0$, which is in the domain: $\\mathrm{f}(0) = -1$. The largest is $\\mathrm{f}(3) = 8$. Working out only the two ends of the domain gives 3 and 8, which misses the lowest point of the graph."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E2.13.1",
+  "difficulty": "Standard",
+  "prompt": "$\\mathrm{f}(x) = \\frac{12}{x - 4}$ and $\\mathrm{g}(x) = 5x - 2$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write down the value of $x$ that cannot be in the domain of $\\mathrm{f}$, and give a reason.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "The domain of $\\mathrm{g}$ is $\\{-1, 0, 2\\}$. Find the range of $\\mathrm{g}$.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Solve $\\mathrm{f}(x) = x$.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) $x = 4$, because the denominator would be 0 and division by 0 is not possible.\n(b) $\\mathrm{g}(-1) = -7$, $\\mathrm{g}(0) = -2$ and $\\mathrm{g}(2) = 8$. The range is $\\{-7, -2, 8\\}$.\n(c) $\\frac{12}{x - 4} = x$, so $12 = x^2 - 4x$ and $x^2 - 4x - 12 = 0$. Then $(x - 6)(x + 2) = 0$, so $x = 6$ or $x = -2$.",
+  "mark_scheme": "(a) $x = 4$ (1); denominator is 0 (1). (b) $\\{-7, -2, 8\\}$ (1). (c) $x^2 - 4x - 12 = 0$ (1); $(x - 6)(x + 2) = 0$ (1); $x = 6$ and $x = -2$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.13.2",
+  "difficulty": "Standard",
+  "prompt": "$\\mathrm{f}(x) = \\frac{2x + 5}{3}$. What is $\\mathrm{f}^{-1}(x)$?",
+  "options": [
+   "$\\frac{3(x - 5)}{2}$",
+   "$\\frac{3x - 5}{2}$",
+   "$\\frac{3}{2x + 5}$",
+   "$\\frac{3x + 5}{2}$"
+  ],
+  "answer": "B",
+  "explanation": "Let $y = \\frac{2x + 5}{3}$. Then $3y = 2x + 5$ and $x = \\frac{3y - 5}{2}$, so $\\mathrm{f}^{-1}(x) = \\frac{3x - 5}{2}$. The notation $\\mathrm{f}^{-1}$ means the inverse function, not the reciprocal."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.13.2",
+  "difficulty": "Standard",
+  "prompt": "$\\mathrm{g}(x) = 4x - 7$. What is the value of $\\mathrm{g}^{-1}(9)$?",
+  "options": [
+   "0.5",
+   "4",
+   "16",
+   "29"
+  ],
+  "answer": "B",
+  "explanation": "$\\mathrm{g}^{-1}(9)$ is the number that $\\mathrm{g}$ changes into 9. Solving $4x - 7 = 9$ gives $x = 4$. Finding $\\mathrm{g}(9)$ instead gives 29, and stopping after adding 7 gives 16."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E2.13.2",
+  "difficulty": "ExamLevel",
+  "prompt": "$\\mathrm{f}(x) = \\frac{5}{x + 2}$, where $x \\neq -2$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Find $\\mathrm{f}^{-1}(x)$.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Without using your answer to part (a), explain why the solution of $\\mathrm{f}^{-1}(x) = 3$ is $x = \\mathrm{f}(3)$, and find it.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Write down the value of $\\mathrm{ff}^{-1}(8)$.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Let $y = \\frac{5}{x + 2}$. Then $y(x + 2) = 5$, so $x + 2 = \\frac{5}{y}$ and $x = \\frac{5}{y} - 2$. So $\\mathrm{f}^{-1}(x) = \\frac{5}{x} - 2$.\n(b) $\\mathrm{f}$ undoes $\\mathrm{f}^{-1}$, so applying $\\mathrm{f}$ to both sides gives $x = \\mathrm{f}(3)$. $\\mathrm{f}(3) = \\frac{5}{5} = 1$, so $x = 1$.\n(c) A function followed or preceded by its inverse returns the starting number, so the value is 8.",
+  "mark_scheme": "(a) $y(x + 2) = 5$, or the same with $x$ and $y$ swapped (1); isolates the correct letter (1); $\\frac{5}{x} - 2$ or $\\frac{5 - 2x}{x}$ (1). (b) $\\mathrm{f}$ is the inverse of $\\mathrm{f}^{-1}$, so apply $\\mathrm{f}$ to both sides (1); $x = 1$ (1). (c) 8 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.13.3",
+  "difficulty": "Standard",
+  "prompt": "$\\mathrm{f}(x) = 2x - 1$ and $\\mathrm{g}(x) = x^2 + 3$. What is $\\mathrm{gf}(x)$ in its simplest form?",
+  "options": [
+   "$2x^2 + 5$",
+   "$4x^2 - 4x + 4$",
+   "$4x^2 + 4$",
+   "$4x^2 - 4x + 2$"
+  ],
+  "answer": "B",
+  "explanation": "$\\mathrm{gf}(x)$ means do $\\mathrm{f}$ first: $(2x - 1)^2 + 3 = 4x^2 - 4x + 1 + 3 = 4x^2 - 4x + 4$. Doing $\\mathrm{g}$ first gives $2(x^2 + 3) - 1 = 2x^2 + 5$, which is $\\mathrm{fg}(x)$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E2.13.3",
+  "difficulty": "Standard",
+  "prompt": "$\\mathrm{f}(x) = 3^x$ and $\\mathrm{g}(x) = x - 4$. What is the value of $\\mathrm{fg}(2)$?",
+  "options": [
+   "$5$",
+   "$-18$",
+   "$-9$",
+   "$\\frac{1}{9}$"
+  ],
+  "answer": "D",
+  "explanation": "$\\mathrm{g}(2) = -2$, then $\\mathrm{f}(-2) = 3^{-2} = \\frac{1}{9}$. Applying $\\mathrm{f}$ first gives $9 - 4 = 5$, which is $\\mathrm{gf}(2)$, and multiplying the two function values gives $-18$."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E2.13.3",
+  "difficulty": "ExamLevel",
+  "prompt": "$\\mathrm{f}(x) = 2x + k$ and $\\mathrm{g}(x) = 3x - 4$, where $k$ is a constant. For all values of $x$, $\\mathrm{gf}(x) = \\mathrm{fg}(x)$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Show that $k = -2$.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Solve $\\mathrm{ff}(x) = \\mathrm{g}(x)$.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) $\\mathrm{gf}(x) = 3(2x + k) - 4 = 6x + 3k - 4$. $\\mathrm{fg}(x) = 2(3x - 4) + k = 6x - 8 + k$. So $3k - 4 = k - 8$, $2k = -4$ and $k = -2$.\n(b) $\\mathrm{ff}(x) = 2(2x - 2) - 2 = 4x - 6$. Then $4x - 6 = 3x - 4$, so $x = 2$.",
+  "mark_scheme": "(a) $6x + 3k - 4$ (1); $6x - 8 + k$ (1); $3k - 4 = k - 8$ leading to $k = -2$ (1). (b) $4x - 6$ (1); $x = 2$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E3.1.1",
+  "difficulty": "Standard",
+  "prompt": "$A(1, 2)$ and $C(7, 2)$ are opposite vertices of a square $ABCD$. What are the coordinates of the other two vertices?",
+  "options": [
+   "$(4, 8)$ and $(4, -4)$",
+   "$(1, 8)$ and $(7, 8)$",
+   "$(4, 2)$ and $(4, 6)$",
+   "$(4, 5)$ and $(4, -1)$"
+  ],
+  "answer": "D",
+  "explanation": "$AC$ is a diagonal of length 6 with midpoint $(4, 2)$. The other diagonal is perpendicular to it, has the same midpoint and the same length, so its ends are 3 units above and below $(4, 2)$. Treating $AC$ as a side gives $(1, 8)$ and $(7, 8)$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E3.1.1",
+  "difficulty": "Standard",
+  "prompt": "What is the area of the triangle with vertices $(-3, 1)$, $(5, 1)$ and $(2, 7)$?",
+  "options": [
+   "6 square units",
+   "12 square units",
+   "24 square units",
+   "48 square units"
+  ],
+  "answer": "C",
+  "explanation": "The base is horizontal, from $x = -3$ to $x = 5$, so it is 8 units long. The height is $7 - 1 = 6$ units. The area is $\\frac{1}{2} \\times 8 \\times 6 = 24$. Taking the base as $5 - 3 = 2$ gives 6, and forgetting the $\\frac{1}{2}$ gives 48."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E3.1.1",
+  "difficulty": "Standard",
+  "prompt": "$A(-2, 3)$, $B(1, 7)$ and $C(10, 3)$ are three vertices of a quadrilateral $ABCD$. The line $AC$ is a line of symmetry of $ABCD$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Find the coordinates of $D$.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Name the type of quadrilateral, giving a reason.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Calculate the area of $ABCD$.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) $AC$ is the horizontal line $y = 3$. $B$ is 4 units above it, so $D$ is 4 units below it, at $(1, -1)$.\n(b) $ABCD$ is a kite. The diagonal $AC$ is a line of symmetry, but the diagonals cross at $(1, 3)$, which is not the midpoint of $AC$, so it is not a rhombus.\n(c) $AC = 12$ and the height of each triangle is 4. Area $= 2 \\times \\frac{1}{2} \\times 12 \\times 4 = 48$ square units.",
+  "mark_scheme": "(a) Uses reflection in $y = 3$ (1); $(1, -1)$ (1). (b) Kite (1); two pairs of equal adjacent sides, or one diagonal is the only line of symmetry (1). (c) $\\frac{1}{2} \\times 12 \\times 4$ or $\\frac{1}{2} \\times 12 \\times 8$ (1); 48 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E3.2.1",
+  "difficulty": "Intro",
+  "prompt": "To draw the line $3x + 4y = 24$, a learner finds where it crosses the two axes. Which points should be joined?",
+  "options": [
+   "$(0, 8)$ and $(0, 6)$",
+   "$(6, 0)$ and $(0, 8)$",
+   "$(8, 0)$ and $(0, 6)$",
+   "$(3, 0)$ and $(0, 4)$"
+  ],
+  "answer": "C",
+  "explanation": "On the $x$-axis $y = 0$, so $3x = 24$ and $x = 8$. On the $y$-axis $x = 0$, so $4y = 24$ and $y = 6$. Swapping the two results gives $(6, 0)$ and $(0, 8)$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E3.2.1",
+  "difficulty": "Intro",
+  "prompt": "Three points are needed to draw the line $2x - y = 5$. What are the values of $y$ when $x = -1$, $0$ and $3$, in that order?",
+  "options": [
+   "$-7$, $-5$, $1$",
+   "$-3$, $-5$, $-11$",
+   "$3$, $5$, $11$",
+   "$7$, $5$, $-1$"
+  ],
+  "answer": "A",
+  "explanation": "Rearranging gives $y = 2x - 5$, so the values are $-7$, $-5$ and 1. Losing the negative sign on $y$ leads to $y = 5 - 2x$ and the values 7, 5 and $-1$."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E3.2.1",
+  "difficulty": "Standard",
+  "prompt": "Two lines are to be drawn on the same grid for $-2 \\leqslant x \\leqslant 6$. Line $L$ is $x + 2y = 6$ and line $M$ is $y = 2x - 7$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Find three points on $L$, including the points at the two ends of the given range.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why it is wise to plot three points when two are enough to fix a straight line.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Find the coordinates of the point where the two lines cross.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) When $x = -2$, $2y = 8$ and $y = 4$. When $x = 2$, $y = 2$. When $x = 6$, $y = 0$. The points are $(-2, 4)$, $(2, 2)$ and $(6, 0)$.\n(b) If the three points are not in a straight line, one of them has been worked out or plotted wrongly, so the third point is a check.\n(c) Substitute $y = 2x - 7$ into $x + 2y = 6$: $x + 4x - 14 = 6$, so $5x = 20$, $x = 4$ and $y = 1$. The lines cross at $(4, 1)$.",
+  "mark_scheme": "(a) $(-2, 4)$ and $(6, 0)$ (1); one more correct point (1). (b) Third point checks for a mistake (1). (c) Correct method: solves together, or finds points on $M$ and reads the crossing (1); $(4, 1)$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E3.3.1",
+  "difficulty": "Intro",
+  "prompt": "What is the gradient of the line $2x + 5y = 20$?",
+  "options": [
+   "$-\\frac{5}{2}$",
+   "$4$",
+   "$\\frac{2}{5}$",
+   "$-\\frac{2}{5}$"
+  ],
+  "answer": "D",
+  "explanation": "Make $y$ the subject: $5y = 20 - 2x$, so $y = 4 - \\frac{2}{5}x$. The gradient is the coefficient of $x$, $-\\frac{2}{5}$. The 4 is where the line crosses the $y$-axis."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E3.3.1",
+  "difficulty": "Standard",
+  "prompt": "Which line is the steepest?",
+  "options": [
+   "$y = 1 - 4x$",
+   "$2y = 7x - 1$",
+   "$y = \\frac{1}{5}x + 12$",
+   "$y = 3x + 9$"
+  ],
+  "answer": "A",
+  "explanation": "The gradients are $-4$, 3, 3.5 and 0.2. Steepness depends on the size of the gradient, not its sign, so the line with gradient $-4$ is steepest. $2y = 7x - 1$ must be divided by 2 before its gradient is read."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E3.3.1",
+  "difficulty": "Standard",
+  "prompt": "Line $P$ has equation $3x - 4y = 8$. Line $Q$ crosses the $x$-axis at 6 and the $y$-axis at $-9$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Find the gradient of $P$.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Find the gradient of $Q$.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "How many times as steep as $P$ is $Q$?",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) $4y = 3x - 8$, so $y = \\frac{3}{4}x - 2$ and the gradient is $\\frac{3}{4}$.\n(b) $Q$ rises 9 units as $x$ goes from 0 to 6, so the gradient is $\\frac{9}{6} = \\frac{3}{2}$.\n(c) $\\frac{3}{2} \\div \\frac{3}{4} = 2$, so $Q$ is twice as steep.",
+  "mark_scheme": "(a) $4y = 3x - 8$ (1); $\\frac{3}{4}$ (1). (b) $\\frac{0 - (-9)}{6 - 0}$ (1); $\\frac{3}{2}$ (1). (c) 2 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E3.3.2",
+  "difficulty": "Intro",
+  "prompt": "What is the gradient of the line that passes through $(-3, 8)$ and $(5, -4)$?",
+  "options": [
+   "$\\frac{3}{2}$",
+   "$-\\frac{3}{2}$",
+   "$-\\frac{2}{3}$",
+   "$-6$"
+  ],
+  "answer": "B",
+  "explanation": "Gradient $= \\frac{-4 - 8}{5 - (-3)} = \\frac{-12}{8} = -\\frac{3}{2}$. Taking $5 - 3 = 2$ for the change in $x$ gives $-6$, and dividing the change in $x$ by the change in $y$ gives $-\\frac{2}{3}$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E3.3.2",
+  "difficulty": "Standard",
+  "prompt": "The line joining $(2, k)$ and $(6, 3k)$ has gradient 3. What is the value of $k$?",
+  "options": [
+   "1.5",
+   "3",
+   "6",
+   "12"
+  ],
+  "answer": "C",
+  "explanation": "Gradient $= \\frac{3k - k}{6 - 2} = \\frac{2k}{4}$. So $\\frac{2k}{4} = 3$, $2k = 12$ and $k = 6$. Stopping at 12 gives the value of $2k$, and adding $k$ and $3k$ instead of subtracting gives 3."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E3.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "$P$ is $(-4, -1)$, $Q$ is $(2, 2)$ and $R$ is $(10, 6)$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Show that $P$, $Q$ and $R$ lie on one straight line.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "The point $(t, 12)$ is on the same line. Find the value of $t$.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Gradient of $PQ = \\frac{2 - (-1)}{2 - (-4)} = \\frac{3}{6} = \\frac{1}{2}$. Gradient of $QR = \\frac{6 - 2}{10 - 2} = \\frac{4}{8} = \\frac{1}{2}$. The gradients are equal and $Q$ is on both segments, so the three points are on one line.\n(b) $\\frac{12 - 2}{t - 2} = \\frac{1}{2}$, so $t - 2 = 20$ and $t = 22$.",
+  "mark_scheme": "(a) Gradient of $PQ$ is $\\frac{1}{2}$ (1); gradient of $QR$ is $\\frac{1}{2}$ (1); equal gradients with a common point (1). (b) $\\frac{12 - 2}{t - 2} = \\frac{1}{2}$ or equivalent (1); 22 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E3.4.1",
+  "difficulty": "Intro",
+  "prompt": "What is the length of the line segment joining $(-2, 3)$ to $(4, -5)$?",
+  "options": [
+   "2.83 units",
+   "10 units",
+   "14 units",
+   "100 units"
+  ],
+  "answer": "B",
+  "explanation": "The differences are $4 - (-2) = 6$ and $-5 - 3 = -8$, so the length is $\\sqrt{6^2 + 8^2} = \\sqrt{100} = 10$. Adding 6 and 8 gives 14, and forgetting the square root gives 100."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E3.4.1",
+  "difficulty": "ExamLevel",
+  "prompt": "The distance between $(1, k)$ and $(6, 2)$ is 13 units, and $k$ is positive. What is the value of $k$?",
+  "options": [
+   "10",
+   "12",
+   "14",
+   "20"
+  ],
+  "answer": "C",
+  "explanation": "$(6 - 1)^2 + (k - 2)^2 = 13^2$, so $(k - 2)^2 = 169 - 25 = 144$ and $k - 2 = 12$ or $-12$. This gives $k = 14$ or $k = -10$, and only 14 is positive. The 12 is the vertical distance, not the coordinate."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E3.4.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Triangle $ABC$ has vertices $A(-1, 2)$, $B(3, 10)$ and $C(7, -2)$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate $AB^2$, $AC^2$ and $BC^2$.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Describe the triangle as fully as you can. Give reasons.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Calculate the length of $BC$, correct to 1 decimal place.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) $AB^2 = 4^2 + 8^2 = 80$. $AC^2 = 8^2 + (-4)^2 = 80$. $BC^2 = 4^2 + (-12)^2 = 160$.\n(b) $AB^2 = AC^2$, so $AB = AC$ and the triangle is isosceles. $AB^2 + AC^2 = 80 + 80 = 160 = BC^2$, so by Pythagoras\\' theorem there is a right angle at $A$. It is a right-angled isosceles triangle.\n(c) $BC = \\sqrt{160} = 12.6$ units.",
+  "mark_scheme": "(a) One correct (1); all three correct, 80, 80 and 160 (1). (b) Isosceles because $AB = AC$ (1); right-angled because $AB^2 + AC^2 = BC^2$ (1). (c) 12.6 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E3.4.2",
+  "difficulty": "Intro",
+  "prompt": "What is the midpoint of the line segment joining $(-5, 4)$ and $(3, -10)$?",
+  "options": [
+   "$(-1, -3)$",
+   "$(-2, -6)$",
+   "$(-1, 7)$",
+   "$(4, -7)$"
+  ],
+  "answer": "A",
+  "explanation": "Take the mean of the coordinates: $\\frac{-5 + 3}{2} = -1$ and $\\frac{4 + (-10)}{2} = -3$. Halving the differences instead gives $(4, -7)$, and adding without halving gives $(-2, -6)$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E3.4.2",
+  "difficulty": "Standard",
+  "prompt": "$M(2, -1)$ is the midpoint of $AB$. $A$ is the point $(-3, 4)$. What are the coordinates of $B$?",
+  "options": [
+   "$(-8, 9)$",
+   "$(-0.5, 1.5)$",
+   "$(7, -6)$",
+   "$(5, -5)$"
+  ],
+  "answer": "C",
+  "explanation": "From $A$ to $M$, $x$ goes up by 5 and $y$ goes down by 5. The same step from $M$ reaches $B(7, -6)$. The point $(-0.5, 1.5)$ is the midpoint of $AM$, and $(5, -5)$ is only the size of the step."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E3.4.2",
+  "difficulty": "ExamLevel",
+  "prompt": "$A(-1, 7)$ and $B(5, -1)$ are the ends of a diameter of a circle.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Find the coordinates of the centre of the circle.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Show that the point $(6, 6)$ is on the circle.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "The diameter through $(6, 6)$ meets the circle again at $D$. Find the coordinates of $D$.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The centre is the midpoint of $AB$: $\\left(\\frac{-1 + 5}{2}, \\frac{7 + (-1)}{2}\\right) = (2, 3)$.\n(b) The radius is the distance from $(2, 3)$ to $(5, -1)$, which is $\\sqrt{3^2 + 4^2} = 5$. The distance from $(2, 3)$ to $(6, 6)$ is $\\sqrt{4^2 + 3^2} = 5$. The distances are equal, so $(6, 6)$ is on the circle.\n(c) The centre $(2, 3)$ is the midpoint of the diameter, so $D$ is $(2 \\times 2 - 6, 2 \\times 3 - 6) = (-2, 0)$.",
+  "mark_scheme": "(a) Uses the midpoint of $AB$ (1); $(2, 3)$ (1). (b) Radius is 5 (1); distance from the centre to $(6, 6)$ is 5, so the point is on the circle (1). (c) $(-2, 0)$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E3.5.1",
+  "difficulty": "Standard",
+  "prompt": "What is the equation of the straight line that passes through $(2, -1)$ and $(6, 11)$?",
+  "options": [
+   "$y = \\frac{1}{3}x + 9$",
+   "$y = 3x - 7$",
+   "$y = 3x + 5$",
+   "$y = 3x - 1$"
+  ],
+  "answer": "B",
+  "explanation": "The gradient is $\\frac{11 - (-1)}{6 - 2} = 3$. Substituting $(2, -1)$ into $y = 3x + c$ gives $-1 = 6 + c$, so $c = -7$. The $-1$ is not the $y$-intercept, because it is the value of $y$ when $x = 2$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E3.5.1",
+  "difficulty": "Standard",
+  "prompt": "What is $4x - 3y + 12 = 0$ when written in the form $y = mx + c$?",
+  "options": [
+   "$y = \\frac{4}{3}x + 4$",
+   "$y = -\\frac{4}{3}x - 4$",
+   "$y = \\frac{4}{3}x + 12$",
+   "$y = \\frac{4}{3}x - 4$"
+  ],
+  "answer": "A",
+  "explanation": "$3y = 4x + 12$, and dividing every term by 3 gives $y = \\frac{4}{3}x + 4$. Dividing only the $x$ term leaves 12 unchanged, which is a common slip."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E3.5.1",
+  "difficulty": "ExamLevel",
+  "prompt": "The height, $H$ cm, of a burning candle is plotted against the time, $t$ hours, since it was lit. The graph is a straight line through $(2, 23)$ and $(7, 13)$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Find the equation of the line in the form $H = mt + c$.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Interpret the gradient and the intercept on the vertical axis.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Find how long the candle lasts, stating an assumption you make.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) $m = \\frac{13 - 23}{7 - 2} = -2$. Then $23 = -2 \\times 2 + c$, so $c = 27$. The equation is $H = -2t + 27$.\n(b) The candle was 27 cm tall when it was lit, and its height falls by 2 cm every hour.\n(c) $0 = -2t + 27$ gives $t = 13.5$. The candle lasts 13.5 hours, assuming that it keeps burning at the same rate until nothing is left.",
+  "mark_scheme": "(a) Gradient $-2$ (1); substitutes a point to find $c$ (1); $H = -2t + 27$ (1). (b) 27 cm is the height when lit (1); height decreases by 2 cm per hour (1). (c) 13.5 hours (1); assumes the rate stays constant (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E3.6.1",
+  "difficulty": "Standard",
+  "prompt": "Which line is parallel to $2x + 3y = 9$ and passes through $(3, 4)$?",
+  "options": [
+   "$y = \\frac{3}{2}x - \\frac{1}{2}$",
+   "$y = -\\frac{2}{3}x + 6$",
+   "$y = -\\frac{2}{3}x + 3$",
+   "$y = \\frac{2}{3}x + 2$"
+  ],
+  "answer": "B",
+  "explanation": "$2x + 3y = 9$ rearranges to $y = -\\frac{2}{3}x + 3$, so the gradient is $-\\frac{2}{3}$. Then $4 = -\\frac{2}{3} \\times 3 + c$ gives $c = 6$. Keeping the 3 gives the original line, which does not pass through $(3, 4)$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E3.6.1",
+  "difficulty": "Standard",
+  "prompt": "Which pair of lines is parallel?",
+  "options": [
+   "$x + y = 4$ and $x - y = 4$",
+   "$2y = 6x + 1$ and $y = 6x - 4$",
+   "$y = 3x - 2$ and $y = 5 - 3x$",
+   "$y = 2x + 1$ and $4x - 2y = 7$"
+  ],
+  "answer": "D",
+  "explanation": "$4x - 2y = 7$ rearranges to $y = 2x - 3.5$, so both lines have gradient 2. $2y = 6x + 1$ looks as if it has gradient 6, but dividing by 2 shows that its gradient is 3."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E3.6.1",
+  "difficulty": "ExamLevel",
+  "prompt": "The line $kx + 2y = 8$ is parallel to the line through $(1, 3)$ and $(5, -7)$.\nFind the value of $k$. Then find the equation of the line that is parallel to both of these and passes through $(4, -3)$.",
+  "marks": 5,
+  "model_answer": "The gradient of the line through the two points is $\\frac{-7 - 3}{5 - 1} = -\\frac{5}{2}$.\n$kx + 2y = 8$ gives $y = -\\frac{k}{2}x + 4$, so its gradient is $-\\frac{k}{2}$.\nParallel lines have equal gradients, so $-\\frac{k}{2} = -\\frac{5}{2}$ and $k = 5$.\nThe new line is $y = -\\frac{5}{2}x + c$. Using $(4, -3)$, $-3 = -10 + c$, so $c = 7$.\nIts equation is $y = -\\frac{5}{2}x + 7$.",
+  "mark_scheme": "$-\\frac{5}{2}$ (1); gradient $-\\frac{k}{2}$ (1); $k = 5$ (1); substitutes $(4, -3)$ with their gradient (1); $y = -\\frac{5}{2}x + 7$ or $5x + 2y = 14$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E3.7.1",
+  "difficulty": "Intro",
+  "prompt": "What is the gradient of a line that is perpendicular to $y = 2 - \\frac{3}{4}x$?",
+  "options": [
+   "$-\\frac{4}{3}$",
+   "$\\frac{3}{4}$",
+   "$-\\frac{1}{2}$",
+   "$\\frac{4}{3}$"
+  ],
+  "answer": "D",
+  "explanation": "The gradients of perpendicular lines multiply to give $-1$, and $-\\frac{3}{4} \\times \\frac{4}{3} = -1$. Changing only the sign gives $\\frac{3}{4}$, and turning the fraction over without changing the sign gives $-\\frac{4}{3}$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E3.7.1",
+  "difficulty": "Standard",
+  "prompt": "Which line is perpendicular to $5x - 2y = 1$ and passes through $(10, 1)$?",
+  "options": [
+   "$y = -\\frac{2}{5}x + 5$",
+   "$y = -\\frac{5}{2}x + 26$",
+   "$y = \\frac{2}{5}x - 3$",
+   "$y = \\frac{5}{2}x - 24$"
+  ],
+  "answer": "A",
+  "explanation": "$5x - 2y = 1$ has gradient $\\frac{5}{2}$, so the perpendicular gradient is $-\\frac{2}{5}$. Then $1 = -\\frac{2}{5} \\times 10 + c$ gives $c = 5$. All four lines pass through $(10, 1)$, so the gradient decides."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-E3.7.1",
+  "difficulty": "ExamLevel",
+  "prompt": "$A$ is the point $(-3, 2)$ and $B$ is the point $(5, 6)$. The perpendicular bisector of $AB$ crosses the $x$-axis at $N$. Find the equation of the perpendicular bisector and the coordinates of $N$.",
+  "marks": 5,
+  "model_answer": "The midpoint of $AB$ is $\\left(\\frac{-3 + 5}{2}, \\frac{2 + 6}{2}\\right) = (1, 4)$.\nThe gradient of $AB$ is $\\frac{6 - 2}{5 - (-3)} = \\frac{1}{2}$, so the perpendicular gradient is $-2$.\n$4 = -2 \\times 1 + c$, so $c = 6$ and the equation is $y = -2x + 6$.\nOn the $x$-axis $0 = -2x + 6$, so $x = 3$ and $N$ is $(3, 0)$.",
+  "mark_scheme": "Midpoint $(1, 4)$ (1); gradient of $AB$ is $\\frac{1}{2}$ (1); perpendicular gradient $-2$ (1); $y = -2x + 6$ (1); $(3, 0)$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.1.1",
+  "difficulty": "Standard",
+  "prompt": "Which two shapes must be similar to each other?",
+  "options": [
+   "Two regular pentagons",
+   "Two rectangles",
+   "Two rhombuses",
+   "Two isosceles triangles"
+  ],
+  "answer": "A",
+  "explanation": "Every regular pentagon has five equal sides and five angles of $108^\\circ$, so one is always an enlargement of the other. Rhombuses can have different angles, rectangles can have different length to width ratios, and isosceles triangles can have different angles."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.1.1",
+  "difficulty": "Standard",
+  "prompt": "Three interior angles of a quadrilateral are $35^\\circ$, $40^\\circ$ and $60^\\circ$. What type of angle is the fourth interior angle?",
+  "options": [
+   "Acute",
+   "Reflex",
+   "Right angle",
+   "Obtuse"
+  ],
+  "answer": "B",
+  "explanation": "The four angles add up to $360^\\circ$, so the fourth is $360 - 135 = 225^\\circ$. An angle between $180^\\circ$ and $360^\\circ$ is reflex. An obtuse angle would have to be less than $180^\\circ$."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E4.1.1",
+  "difficulty": "Standard",
+  "prompt": "Two pylons, $X$ and $Y$, are 10 km apart. A straight road is the perpendicular bisector of the line segment $XY$ and crosses it at $M$. $P$ is a point on the road, 12 km from $M$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write down the size of angle $PMX$ and the length of $MX$.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the distance $PX$.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "State the distance $PY$ and explain how you know it without any more calculation.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Angle $PMX = 90^\\circ$ because the road is perpendicular to $XY$. $MX = 5$ km because the road bisects $XY$.\n(b) $PX = \\sqrt{12^2 + 5^2} = \\sqrt{169} = 13$ km.\n(c) $PY = 13$ km, because every point on the perpendicular bisector of $XY$ is the same distance from $X$ and $Y$.",
+  "mark_scheme": "(a) $90^\\circ$ (1); 5 km (1). (b) $12^2 + 5^2$ (1); 13 km (1). (c) 13 km (1); point on the perpendicular bisector is equidistant from both ends (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.1.2",
+  "difficulty": "Intro",
+  "prompt": "The diagonals of a quadrilateral are perpendicular. Only one of the diagonals is cut in half by the other. What is the quadrilateral?",
+  "options": [
+   "Square",
+   "Rhombus",
+   "Parallelogram",
+   "Kite"
+  ],
+  "answer": "D",
+  "explanation": "In a kite the line of symmetry is a diagonal that bisects the other diagonal at right angles but is not bisected itself. In a rhombus, a square and a parallelogram, both diagonals are bisected."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.1.2",
+  "difficulty": "Intro",
+  "prompt": "The cross-section of a prism is an octagon. How many edges does the prism have?",
+  "options": [
+   "10",
+   "16",
+   "24",
+   "32"
+  ],
+  "answer": "C",
+  "explanation": "There are 8 edges round each of the two octagons and 8 edges joining them, so there are $3 \\times 8 = 24$ edges. The prism has 10 faces and 16 vertices."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E4.1.2",
+  "difficulty": "Standard",
+  "prompt": "Zodwa and Marcus are discussing special quadrilaterals.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Zodwa says, \"Every square is a rhombus.\" Marcus says, \"Every rhombus is a square.\" State who is correct, and explain why the other person is wrong.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Marcus draws a quadrilateral with exactly one pair of parallel sides and two right angles. Name the quadrilateral and state the greatest number of acute angles it can have.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Zodwa is correct, because a rhombus is a quadrilateral with four equal sides and a square has these. Marcus is wrong, because a rhombus does not need to have right angles. For example, its angles could be $70^\\circ$, $110^\\circ$, $70^\\circ$ and $110^\\circ$.\n(b) It is a trapezium. The other two angles add up to $180^\\circ$ and cannot both be $90^\\circ$, so exactly one of them is acute.",
+  "mark_scheme": "(a) Zodwa (1); a square has four equal sides, which is all a rhombus needs (1); a rhombus need not have right angles (1). (b) Trapezium (1); 1 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.1.3",
+  "difficulty": "Intro",
+  "prompt": "A ruler is held so that its straight edge touches the rim of a circular plate at exactly one point. Which word describes the line along this edge?",
+  "options": [
+   "Diameter",
+   "Tangent",
+   "Chord",
+   "Radius"
+  ],
+  "answer": "B",
+  "explanation": "A tangent touches a circle at one point without crossing it. A chord joins two points on the circumference, and a radius and a diameter are drawn inside the circle."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.1.3",
+  "difficulty": "Standard",
+  "prompt": "Chord $AB$ of a circle, centre $O$, is the same length as the radius. What is the angle of the major sector $OAB$?",
+  "options": [
+   "$60^\\circ$",
+   "$120^\\circ$",
+   "$300^\\circ$",
+   "$330^\\circ$"
+  ],
+  "answer": "C",
+  "explanation": "$OA$, $OB$ and $AB$ are all equal, so triangle $OAB$ is equilateral and the minor sector has an angle of $60^\\circ$. The major sector has the rest of the full turn, $360 - 60 = 300^\\circ$."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E4.1.3",
+  "difficulty": "Standard",
+  "prompt": "$P$ and $Q$ are points on the circumference of a circle with centre $O$. Angle $POQ = 110^\\circ$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Name the region between the chord $PQ$ and the longer arc $PQ$.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Name the region bounded by $OP$, $OQ$ and the shorter arc $PQ$.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Write the length of the shorter arc $PQ$ as a fraction of the circumference, in its simplest form.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The major segment.\n(b) The minor sector.\n(c) $\\frac{110}{360} = \\frac{11}{36}$.",
+  "mark_scheme": "(a) Major segment (1). (b) Minor sector (1). (c) $\\frac{110}{360}$ (1); $\\frac{11}{36}$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.2.1",
+  "difficulty": "Intro",
+  "prompt": "A learner must draw a reflex angle of $318^\\circ$ with a protractor that measures only up to $180^\\circ$. Which smaller angle can be drawn so that the reflex angle on its other side is correct?",
+  "options": [
+   "$42^\\circ$",
+   "$48^\\circ$",
+   "$138^\\circ$",
+   "$222^\\circ$"
+  ],
+  "answer": "A",
+  "explanation": "The two angles at the point make a full turn, so the smaller angle is $360 - 318 = 42^\\circ$. Subtracting 180 gives $138^\\circ$, which would work only if it were added to a straight line."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.2.1",
+  "difficulty": "Standard",
+  "prompt": "A learner draws triangle $ABC$ accurately with $AB = 8$ cm, angle $BAC = 40^\\circ$ and angle $ABC = 75^\\circ$. What should the learner measure to check the drawing, and what should the result be?",
+  "options": [
+   "Angle $ACB$, which should be $75^\\circ$",
+   "Angle $ACB$, which should be $115^\\circ$",
+   "Side $BC$, which should be 8 cm",
+   "Angle $ACB$, which should be $65^\\circ$"
+  ],
+  "answer": "D",
+  "explanation": "The angles of a triangle add up to $180^\\circ$, so angle $ACB = 180 - 40 - 75 = 65^\\circ$. $115^\\circ$ is the sum of the two given angles, not the third angle."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "MA-0580-E4.2.1",
+  "difficulty": "Standard",
+  "prompt": "Describe how to draw triangle $PQR$ accurately, using a ruler, a protractor and a pencil, when $PQ = 9$ cm, angle $QPR = 125^\\circ$ and $PR = 6$ cm. Then state a measurement that two learners could compare to check that their triangles agree.",
+  "marks": 4,
+  "model_answer": "Draw a line 9 cm long with the ruler and label its ends $P$ and $Q$.\nPut the centre of the protractor on $P$ with the zero line along $PQ$. Read from the scale that starts at $0^\\circ$ on $PQ$, and mark a point at $125^\\circ$, which is obtuse.\nDraw a line from $P$ through the mark, and measure 6 cm along it from $P$ to fix $R$.\nJoin $R$ to $Q$.\nThe learners could compare the length of $QR$, which should be about 13.4 cm.",
+  "mark_scheme": "Draws $PQ = 9$ cm (1); centre of protractor at $P$ with zero line along $PQ$, $125^\\circ$ marked using the correct scale (1); measures $PR = 6$ cm along this line and joins $QR$ (1); compares $QR$, angle $PQR$ or angle $PRQ$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.2.2",
+  "difficulty": "Intro",
+  "prompt": "Using a ruler and compasses, a learner tries to construct four triangles from their side lengths. For which set of lengths do the two arcs fail to meet?",
+  "options": [
+   "3 cm, 4 cm and 6 cm",
+   "4 cm, 7 cm and 12 cm",
+   "5 cm, 12 cm and 13 cm",
+   "6 cm, 6 cm and 11 cm"
+  ],
+  "answer": "B",
+  "explanation": "With the longest side as the base, the arcs meet only if the other two lengths add up to more than the base. $4 + 7 = 11$, which is less than 12. In the other sets the sum of the two shorter sides is greater than the longest."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.2.2",
+  "difficulty": "Standard",
+  "prompt": "The line $AB$ is 9 cm long. With the compasses open to 6 cm, arcs are drawn from $A$ and from $B$, and they cross at $C$. Which statement about $C$ must be true?",
+  "options": [
+   "It is directly above $A$ or $B$",
+   "It is 6 cm above the midpoint of $AB$",
+   "It makes triangle $ABC$ equilateral",
+   "It is on the perpendicular bisector of $AB$"
+  ],
+  "answer": "D",
+  "explanation": "$AC$ and $BC$ are both 6 cm, so $C$ is the same distance from $A$ and $B$, and it must be on the perpendicular bisector. The 6 cm is measured along the sloping sides, so $C$ is less than 6 cm from the midpoint. $AB$ is 9 cm, so the triangle is only isosceles."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E4.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Triangle $ABC$ has $AB = 7$ cm, $BC = 5.5$ cm and $AC = 8$ cm.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how to construct the triangle using only a ruler and a pair of compasses, starting with $AB$.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Two learners follow the method correctly, but one has $C$ above $AB$ and the other has $C$ below $AB$. Explain whether the two triangles are congruent.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Draw $AB$ 7 cm long with the ruler.\nOpen the compasses to 8 cm, put the point on $A$ and draw an arc.\nOpen the compasses to 5.5 cm, put the point on $B$ and draw an arc that crosses the first one. The crossing point is $C$.\nJoin $C$ to $A$ and to $B$ with the ruler, leaving the arcs visible.\n(b) They are congruent. Both triangles have sides of 7 cm, 5.5 cm and 8 cm, and each is the reflection of the other in $AB$.",
+  "mark_scheme": "(a) Draws $AB = 7$ cm (1); arc of radius 8 cm, centre $A$ (1); arc of radius 5.5 cm, centre $B$ (1); joins the crossing point to $A$ and $B$, with arcs left visible (1). (b) Congruent (1); all three pairs of sides are equal, or one is a reflection of the other (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.2.3",
+  "difficulty": "Standard",
+  "prompt": "The curved surface of a cylinder is one rectangle of its net. The cylinder has radius 4 cm and height 10 cm. What are the measurements of the rectangle, correct to 1 decimal place where needed?",
+  "options": [
+   "8 cm by 10 cm",
+   "12.6 cm by 10 cm",
+   "25.1 cm by 10 cm",
+   "50.3 cm by 10 cm"
+  ],
+  "answer": "C",
+  "explanation": "The rectangle wraps once round the circular end, so one side equals the circumference, $2 \\times \\pi \\times 4 = 25.1$ cm. The other side is the height. Using the diameter gives 8 cm, and 50.3 is the area of the circle."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-E4.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "The net of a pyramid is a square of side 6 cm with an isosceles triangle on each side. Each triangle has a perpendicular height of 5 cm. What is the vertical height of the pyramid?",
+  "options": [
+   "4 cm",
+   "5 cm",
+   "5.8 cm",
+   "7.8 cm"
+  ],
+  "answer": "A",
+  "explanation": "The 5 cm is the sloping height of a face. The centre of the base is 3 cm from the middle of each side, so by Pythagoras' theorem the vertical height is $\\sqrt{5^2 - 3^2} = 4$ cm. Adding the squares gives 5.8 cm."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-E4.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A chocolate box is a prism 20 cm long. Its cross-section is a right-angled triangle with sides 8 cm, 15 cm and 17 cm.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the shapes in a net of the box, giving the measurements of each rectangle.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the area of card in the net.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) The net has two right-angled triangles with sides 8 cm, 15 cm and 17 cm. It also has three rectangles, 20 cm by 8 cm, 20 cm by 15 cm and 20 cm by 17 cm.\n(b) Triangles: $2 \\times \\frac{1}{2} \\times 8 \\times 15 = 120$ cm². Rectangles: $20 \\times (8 + 15 + 17) = 800$ cm². Total $= 920$ cm².",
+  "mark_scheme": "(a) Two congruent triangles with sides 8 cm, 15 cm and 17 cm (1); three rectangles with one side 20 cm (1); other sides 8 cm, 15 cm and 17 cm (1). (b) $\\frac{1}{2} \\times 8 \\times 15$ (1); $20 \\times 40$ or the sum of three rectangle areas (1); 920 cm² (1)."
+ }
+]

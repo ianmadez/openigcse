@@ -1,0 +1,818 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-8.1.3",
+  "difficulty": "Intro",
+  "prompt": "The variable Litres holds 12 and the variable Cost holds 18.6. What is displayed by this statement?\n\nOUTPUT \"Cost of \", Litres, \" litres: \", Cost",
+  "options": [
+   "Cost of Litres litres: Cost",
+   "Cost of 12 12: 18.6",
+   "Cost of 12 litres: 18.6",
+   "Cost of , 12, litres: , 18.6"
+  ],
+  "answer": "C",
+  "explanation": "Text inside quotation marks is displayed exactly as it is written. Names without quotation marks are replaced by the values they hold. The commas only separate the items."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-8.1.3",
+  "difficulty": "Standard",
+  "prompt": "A program waits for the user to type a room length, but the screen stays blank and the user does not know what to do. Which statement should be placed just before INPUT Length?",
+  "options": [
+   "OUTPUT Length",
+   "OUTPUT \"Enter the length in metres\"",
+   "INPUT \"Enter the length in metres\"",
+   "Length ← \"Enter the length in metres\""
+  ],
+  "answer": "B",
+  "explanation": "A prompt is an output that tells the user what to enter, including the units. INPUT must be followed by a variable, and OUTPUT Length would display a value that has not been entered yet."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-8.1.3",
+  "difficulty": "Standard",
+  "prompt": "A paint shop wants a program for its customers. The customer enters their name, and the width and height of a wall in metres. The program displays one message that contains the customer's name and the area of the wall. Write the program in pseudocode.",
+  "marks": 5,
+  "model_answer": "DECLARE Name : STRING\nDECLARE Width, Height, Area : REAL\nOUTPUT \"Enter your name\"\nINPUT Name\nOUTPUT \"Enter the width of the wall in metres\"\nINPUT Width\nOUTPUT \"Enter the height of the wall in metres\"\nINPUT Height\nArea ← Width * Height\nOUTPUT Name, \", you need paint for \", Area, \" square metres\"",
+  "mark_scheme": "prompts that tell the user what to enter (1); name input and stored in a suitable variable (1); width and height input and stored in suitable variables (1); area calculated as width multiplied by height (1); one output that contains the name, the area and suitable text (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-8.1.4",
+  "difficulty": "Standard",
+  "prompt": "The first character of a string is in position 1. What is output by this statement?\n\nOUTPUT SUBSTRING(UCASE(\"harbour\"), 4, 3)",
+  "options": [
+   "OUR",
+   "BOU",
+   "RBO",
+   "BOUR"
+  ],
+  "answer": "B",
+  "explanation": "UCASE gives HARBOUR. The substring starts at position 4, which is B, and is 3 characters long. The last number is the length of the substring, not the position where it ends."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-8.1.4",
+  "difficulty": "Standard",
+  "prompt": "A program must show a menu at least once, and keep showing it until the user chooses 0 to exit. Which statement fits this best?",
+  "options": [
+   "A FOR ... NEXT loop",
+   "A WHILE ... ENDWHILE loop",
+   "An IF ... ENDIF statement",
+   "A REPEAT ... UNTIL loop"
+  ],
+  "answer": "D",
+  "explanation": "A post-condition loop carries out its statements before testing the condition, so the menu is always shown at least once. A count-controlled loop needs the number of repeats to be known in advance."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-8.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A climbing wall uses this condition to decide who may climb.\n\n(Age >= 16 OR Trained = TRUE) AND NOT (Age < 10)\n\nWho may climb?",
+  "options": [
+   "A trained child aged 9",
+   "An untrained child aged 15",
+   "A trained child aged 12",
+   "An untrained child aged 8"
+  ],
+  "answer": "C",
+  "explanation": "For the trained child of 12, the first bracket is true because of the training, and Age < 10 is false, so NOT makes it true. The trained child of 9 fails the second part, and both untrained children fail the first bracket."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-8.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Write an algorithm in pseudocode that inputs a word and outputs the number of times the letter e appears in it. Capital and small letters must both be counted. For example, the input Everywhere gives the output 4.",
+  "marks": 6,
+  "model_answer": "DECLARE Word, Letter : STRING\nDECLARE Count, Position : INTEGER\nCount ← 0\nOUTPUT \"Enter a word\"\nINPUT Word\nFOR Position ← 1 TO LENGTH(Word)\n  Letter ← LCASE(SUBSTRING(Word, Position, 1))\n  IF Letter = \"e\"\n    THEN\n      Count ← Count + 1\n  ENDIF\nNEXT Position\nOUTPUT \"The letter e appears \", Count, \" times\"",
+  "mark_scheme": "count set to 0 before the loop, and the word is input (1); loop from 1 to the length of the word (1); SUBSTRING used to take one character at a time (1); LCASE or UCASE used, or both cases tested (1); 1 added to the count when the character matches (1); count output after the loop (1)"
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-8.1.4",
+  "difficulty": "Standard",
+  "prompt": "A ferry company uses this algorithm to work out a fare.\n\nFare ← 0\nINPUT Vehicle\nINPUT Passengers\nCASE OF Vehicle\n  'C' : Fare ← 18\n  'M' : Fare ← 9\n  'B' : Fare ← 40\n  OTHERWISE OUTPUT \"Unknown vehicle\"\nENDCASE\nIF Fare > 0\n  THEN\n    Fare ← Fare + Passengers * 2\n    OUTPUT Fare\nENDIF",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Give the output for each set of input data.\nSet 1: 'M' and 1\nSet 2: 'B' and 25",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "A user enters 'm' and 2. State what is output, and explain why.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Write one statement that could be added after INPUT Vehicle so that small letters are also accepted.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Set 1: 9 + 1 × 2 = 11. Set 2: 40 + 25 × 2 = 90.\n(b) \"Unknown vehicle\" is output. A small m is a different character from a capital M, so none of the listed cases match and the OTHERWISE part is used.\n(c) Vehicle ← UCASE(Vehicle)",
+  "mark_scheme": "(a) 11 (1); 90 (1)\n(b) \"Unknown vehicle\" (1); 'm' does not match 'M' or any other case, so OTHERWISE is used (1)\n(c) Vehicle ← UCASE(Vehicle) (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-8.1.5",
+  "difficulty": "Standard",
+  "prompt": "How many lines of output does this algorithm produce?\n\nFOR Row ← 1 TO 4\n  FOR Seat ← 1 TO 3\n    OUTPUT \"Row \", Row, \" seat \", Seat\n  NEXT Seat\n  OUTPUT \"End of row\"\nNEXT Row",
+  "options": [
+   "7",
+   "12",
+   "13",
+   "16"
+  ],
+  "answer": "D",
+  "explanation": "The inner loop produces 3 lines for each of the 4 rows, which is 12. The line \"End of row\" is inside the outer loop only, so it adds 4 more."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-8.1.5",
+  "difficulty": "Standard",
+  "prompt": "Balance holds 100 and Years holds 5. What is output by this algorithm?\n\nIF Balance >= 100\n  THEN\n    IF Years > 5\n      THEN\n        OUTPUT \"Gold\"\n      ELSE\n        OUTPUT \"Silver\"\n    ENDIF\n  ELSE\n    OUTPUT \"Standard\"\nENDIF",
+  "options": [
+   "Gold",
+   "Silver",
+   "Standard",
+   "Nothing is output"
+  ],
+  "answer": "B",
+  "explanation": "100 >= 100 is true, so the inner IF statement is reached. 5 > 5 is false, so its ELSE part is carried out. The word Standard belongs to the outer ELSE, which is not used."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-8.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A school has 8 classes of 25 pupils. Write an algorithm in pseudocode that inputs the number of books read by each pupil, one class at a time. After each class has been entered, the algorithm outputs the class number with \"wins a prize\" if the class has read 200 books or more. Otherwise it outputs the class number and its total.",
+  "marks": 6,
+  "model_answer": "DECLARE Class, Pupil, Books, Total : INTEGER\nFOR Class ← 1 TO 8\n  Total ← 0\n  FOR Pupil ← 1 TO 25\n    OUTPUT \"Enter the number of books read\"\n    INPUT Books\n    Total ← Total + Books\n  NEXT Pupil\n  IF Total >= 200\n    THEN\n      OUTPUT \"Class \", Class, \" wins a prize\"\n    ELSE\n      OUTPUT \"Class \", Class, \" read \", Total, \" books\"\n  ENDIF\nNEXT Class",
+  "mark_scheme": "outer loop that repeats 8 times (1); total set to 0 inside the outer loop, before the inner loop (1); inner loop that repeats 25 times (1); input of the books and adding to the total inside the inner loop (1); selection with >= 200 after the inner loop but inside the outer loop (1); correct output in both cases, with the class number (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-8.1.6",
+  "difficulty": "Standard",
+  "prompt": "What is output by this program?\n\nFUNCTION Adjust(A : INTEGER, B : INTEGER) RETURNS INTEGER\n  IF A > B\n    THEN\n      RETURN A - B\n    ELSE\n      RETURN A + B\n  ENDIF\nENDFUNCTION\nOUTPUT Adjust(4, 9) + Adjust(7, 2)",
+  "options": [
+   "8",
+   "10",
+   "18",
+   "22"
+  ],
+  "answer": "C",
+  "explanation": "In the first call 4 is not greater than 9, so 4 + 9 = 13 is returned. In the second call 7 is greater than 2, so 7 − 2 = 5 is returned. The two results add up to 18."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-8.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "What is output by this program, and why?\n\nDECLARE Score : INTEGER\nPROCEDURE Bonus()\n  DECLARE Score : INTEGER\n  Score ← 50\nENDPROCEDURE\nScore ← 10\nCALL Bonus()\nOUTPUT Score",
+  "options": [
+   "10, because the procedure changes only its own local variable",
+   "50, because the procedure changes the global variable",
+   "60, because the two values of Score are added together",
+   "Nothing, because two variables cannot share a name"
+  ],
+  "answer": "A",
+  "explanation": "The variable declared inside the procedure is local. It exists only while the procedure is running and is separate from the global variable of the same name. If the declaration inside the procedure were removed, the output would be 50."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-8.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A zoo charges 12.50 for an adult and 6.00 for a child. Groups of 10 or more people pay 10% less in total.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write a function called TicketCost in pseudocode. It takes the number of adults and the number of children as parameters, and returns the total cost.",
+    "marks": 5
+   },
+   {
+    "label": "b",
+    "prompt": "Write the part of the main program that inputs the two numbers and outputs the cost by calling your function.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "State one difference between a function and a procedure.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) FUNCTION TicketCost(Adults : INTEGER, Children : INTEGER) RETURNS REAL\n  DECLARE Cost : REAL\n  Cost ← Adults * 12.5 + Children * 6\n  IF Adults + Children >= 10\n    THEN\n      Cost ← Cost * 0.9\n  ENDIF\n  RETURN Cost\nENDFUNCTION\n(b) DECLARE NumAdults, NumChildren : INTEGER\nOUTPUT \"Enter the number of adults and then children\"\nINPUT NumAdults\nINPUT NumChildren\nOUTPUT \"Cost: \", TicketCost(NumAdults, NumChildren)\n(c) A function returns a value to the point where it was called, but a procedure does not.",
+  "mark_scheme": "(a) function header with two integer parameters (1); RETURNS REAL in the header (1); correct calculation of the full cost (1); reduction of 10% applied when there are 10 or more people (1); RETURN used to give back the cost (1)\n(b) both numbers input (1); function called with the two values, and its result output (1)\n(c) a function returns a value while a procedure does not (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-8.1.7",
+  "difficulty": "Intro",
+  "prompt": "A film lasts 200 minutes. Which expression gives the number of minutes left over after the whole hours are taken out?",
+  "options": [
+   "DIV(200, 60)",
+   "MOD(200, 60)",
+   "ROUND(200 / 60, 0)",
+   "MOD(60, 200)"
+  ],
+  "answer": "B",
+  "explanation": "MOD gives the remainder of a division, and 200 ÷ 60 is 3 remainder 20. DIV gives the 3 whole hours. MOD(60, 200) would give 60."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-8.1.7",
+  "difficulty": "ExamLevel",
+  "prompt": "RANDOM() returns a random number from 0 to 1 inclusive. Which whole numbers can this statement store in Spinner?\n\nSpinner ← ROUND(RANDOM() * 4, 0) + 1",
+  "options": [
+   "0 to 4",
+   "0 to 5",
+   "1 to 4",
+   "1 to 5"
+  ],
+  "answer": "D",
+  "explanation": "RANDOM() * 4 lies from 0 to 4, and rounding gives a whole number from 0 to 4. Adding 1 moves the whole range up, so the values stored are from 1 to 5."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-8.1.7",
+  "difficulty": "Standard",
+  "prompt": "A farm packs eggs in boxes of 12 and sells each full box for 2.375. Write an algorithm in pseudocode that inputs the number of eggs collected. It outputs the number of full boxes, the number of eggs left over, and the cost of all the full boxes rounded to 2 decimal places. Use library routines.",
+  "marks": 5,
+  "model_answer": "DECLARE Eggs, FullBoxes, LeftOver : INTEGER\nDECLARE Cost : REAL\nOUTPUT \"Enter the number of eggs\"\nINPUT Eggs\nFullBoxes ← DIV(Eggs, 12)\nLeftOver ← MOD(Eggs, 12)\nCost ← ROUND(FullBoxes * 2.375, 2)\nOUTPUT FullBoxes, \" full boxes and \", LeftOver, \" eggs left over\"\nOUTPUT \"Cost of the full boxes: \", Cost",
+  "mark_scheme": "number of eggs input (1); DIV used to find the number of full boxes (1); MOD used to find the eggs left over (1); cost calculated and rounded with ROUND to 2 places (1); all three results output (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-8.1.8",
+  "difficulty": "Standard",
+  "prompt": "Which comment would be the most useful to another programmer who has to maintain this statement?\n\nCharge ← Charge * 1.05",
+  "options": [
+   "// Multiplies Charge by 1.05",
+   "// This line changes a variable",
+   "// Adds the 5% late payment fee",
+   "// Written on a Tuesday morning"
+  ],
+  "answer": "C",
+  "explanation": "A good comment explains the purpose of the code. Repeating what the statement already says does not help, because the reader can see that Charge is multiplied by 1.05."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-8.1.8",
+  "difficulty": "Standard",
+  "prompt": "The same ten lines of code, which print an address label, appear in six places in a program. How can the program be made easier to maintain?",
+  "options": [
+   "Put the lines in a procedure and call it six times",
+   "Put a comment beside each of the sixty lines",
+   "Give the variables different names in each place",
+   "Join the ten lines together into two long lines"
+  ],
+  "answer": "A",
+  "explanation": "With one procedure, a change or correction has to be made only once. With six copies, one could easily be missed, and different names in each copy would make the code harder to follow."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-8.1.8",
+  "difficulty": "ExamLevel",
+  "prompt": "This algorithm calculates a worker's pay for a week. Every hour after the first 40 hours is paid at one and a half times the normal rate.\n\nINPUT x\nINPUT y\nz ← x * y\nIF x > 40\n  THEN\n    z ← z + (x - 40) * y * 0.5\nENDIF\nOUTPUT z",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain two reasons why this algorithm is difficult to maintain.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Rewrite the algorithm so that it is easier to maintain. It must still give the same results.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) The identifiers x, y and z do not tell the reader what they store. There are no comments to explain the calculation of overtime pay.\n(b) CONSTANT NormalHours ← 40\nCONSTANT ExtraRate ← 0.5\nINPUT HoursWorked\nINPUT HourlyPay\n// Pay for every hour at the normal rate\nWeeklyPay ← HoursWorked * HourlyPay\n// Add half as much again for each hour of overtime\nIF HoursWorked > NormalHours\n  THEN\n    WeeklyPay ← WeeklyPay + (HoursWorked - NormalHours) * HourlyPay * ExtraRate\nENDIF\nOUTPUT WeeklyPay",
+  "mark_scheme": "(a) the identifiers are not meaningful (1); there are no comments, or the values 40 and 0.5 are not explained (1)\n(b) meaningful names for all the variables (1); at least one comment that explains the purpose of the code (1); constants, or clearly explained values, used for 40 and 0.5 (1); the calculation and output still give the same results (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-8.2.1",
+  "difficulty": "Standard",
+  "prompt": "A program stores the rainfall in centimetres, for example 7.4, for each of 12 months at 6 weather stations. Which declaration is correct?",
+  "options": [
+   "DECLARE Rain : ARRAY[1:6] OF REAL",
+   "DECLARE Rain : ARRAY[1:72, 1:2] OF REAL",
+   "DECLARE Rain : ARRAY[1:6, 1:12] OF INTEGER",
+   "DECLARE Rain : ARRAY[1:6, 1:12] OF REAL"
+  ],
+  "answer": "D",
+  "explanation": "The data needs two dimensions, one for the 6 stations and one for the 12 months. The values have a decimal part, so the data type must be REAL."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-8.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "What is output by this part of a program?\n\nQueue[1] ← 14\nQueue[2] ← 3\nQueue[3] ← 27\nQueue[4] ← 2\nPlace ← Queue[4]\nOUTPUT Queue[Place] + Queue[Place + 1]",
+  "options": [
+   "5",
+   "17",
+   "29",
+   "30"
+  ],
+  "answer": "D",
+  "explanation": "Place is given the value stored in Queue[4], which is 2. The output is Queue[2] + Queue[3] = 3 + 27 = 30. An index chooses the position, and the value stored there is what is added."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-8.2.1",
+  "difficulty": "Standard",
+  "prompt": "A small aeroplane has 5 rows with 8 seats in each row. The state of every seat is stored in a two-dimensional (2D) array called Seats, as 'F' for free or 'B' for booked. The first index is the row and the second is the seat.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write a pseudocode declaration for the array.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Write statements that book seats 6 and 7 in row 3.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Write an IF statement that outputs \"Free\" if seat 1 in row 5 is free.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) DECLARE Seats : ARRAY[1:5, 1:8] OF CHAR\n(b) Seats[3, 6] ← 'B'\nSeats[3, 7] ← 'B'\n(c) IF Seats[5, 1] = 'F'\n  THEN\n    OUTPUT \"Free\"\nENDIF",
+  "mark_scheme": "(a) DECLARE Seats with ARRAY[1:5, 1:8] (1); OF CHAR (1)\n(b) Seats[3, 6] ← 'B' (1); Seats[3, 7] ← 'B' (1)\n(c) correct condition, Seats[5, 1] = 'F' (1); correct output inside a complete IF statement (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-8.2.2",
+  "difficulty": "Standard",
+  "prompt": "A program stores the times of 200 runners. Why is one array better than 200 separate variables?",
+  "options": [
+   "An array can hold the runners' names and times together",
+   "An array can be processed by a loop with a variable index",
+   "An array keeps the times after the program has closed",
+   "An array sorts the times as soon as they are entered"
+  ],
+  "answer": "B",
+  "explanation": "With an index such as Time[Runner], a few lines in a loop can deal with every element. An array holds one data type, is lost when the program ends unless it is saved to a file, and does not sort itself."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-8.2.2",
+  "difficulty": "Standard",
+  "prompt": "Which set of data is best stored in a two-dimensional (2D) array?",
+  "options": [
+   "The ages of the 40 members of a choir",
+   "The name of the captain of one ship",
+   "The marks of 30 students in 5 subjects",
+   "The total rainfall in each of 12 months"
+  ],
+  "answer": "C",
+  "explanation": "Each mark is found by using two values, the student and the subject, so the data has rows and columns. The ages and rainfall totals each need only one index, and the single name needs no array."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-8.2.2",
+  "difficulty": "Standard",
+  "prompt": "A programmer has written a program for a swimming club with 60 members. It uses the variables Fee1, Fee2, Fee3 and so on up to Fee60. Explain three ways in which the program would be improved by using a one-dimensional (1D) array.",
+  "marks": 3,
+  "model_answer": "All 60 fees could be stored under one identifier with one declaration, so the code would be much shorter. A loop could be used to input, total or output all the fees, by using the loop counter as the index. If the club grew, only the size of the array and the limit of the loop would need to change.",
+  "mark_scheme": "one identifier and one declaration are used instead of 60 (1); a loop can process all the elements by using a variable as the index (1); the program is easier to change or maintain, for example for a different number of members (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-8.2.3",
+  "difficulty": "Intro",
+  "prompt": "What is output by this algorithm?\n\nFOR Index ← 1 TO 5\n  Value[Index] ← Index * Index - 1\nNEXT Index\nOUTPUT Value[4]",
+  "options": [
+   "3",
+   "8",
+   "15",
+   "24"
+  ],
+  "answer": "C",
+  "explanation": "When Index is 4, the value stored is 4 × 4 − 1 = 15. The other answers are the values stored in positions 2, 3 and 5."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-8.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "The whole numbers 1 to 12 are input in order to this algorithm. Which element holds the number 7?\n\nFOR Shelf ← 1 TO 3\n  FOR Box ← 1 TO 4\n    INPUT Stock[Shelf, Box]\n  NEXT Box\nNEXT Shelf",
+  "options": [
+   "Stock[1, 7]",
+   "Stock[2, 3]",
+   "Stock[3, 2]",
+   "Stock[3, 1]"
+  ],
+  "answer": "B",
+  "explanation": "The inner loop fills all four boxes on a shelf before the outer loop moves to the next one. Shelf 1 receives 1 to 4 and shelf 2 receives 5 to 8, so 7 is in the third box on shelf 2."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-8.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A museum records its number of visitors on each of 7 days. Write an algorithm in pseudocode that stores the numbers in an array called Visitors, calculates the average, and then outputs the number of each day that had more visitors than the average.",
+  "marks": 7,
+  "model_answer": "DECLARE Visitors : ARRAY[1:7] OF INTEGER\nDECLARE Day, Total : INTEGER\nDECLARE Average : REAL\nTotal ← 0\nFOR Day ← 1 TO 7\n  OUTPUT \"Enter the number of visitors on day \", Day\n  INPUT Visitors[Day]\n  Total ← Total + Visitors[Day]\nNEXT Day\nAverage ← Total / 7\nFOR Day ← 1 TO 7\n  IF Visitors[Day] > Average\n    THEN\n      OUTPUT \"Day \", Day, \" was above average\"\n  ENDIF\nNEXT Day",
+  "mark_scheme": "Visitors declared as an array of 7 integers (1); first loop from 1 to 7 (1); input stored in the array with the loop counter as the index (1); total set to 0 and each value added (1); average calculated after the first loop (1); second loop that compares each element with the average (1); day number output when the element is greater (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-8.3.1",
+  "difficulty": "Intro",
+  "prompt": "A game keeps its high scores in a file instead of only in an array. What is the main reason?",
+  "options": [
+   "The scores are still there after the program closes",
+   "The scores can be read more quickly from a file",
+   "The scores cannot be changed once they are in a file",
+   "The scores can be stored only as strings in an array"
+  ],
+  "answer": "A",
+  "explanation": "An array is held in RAM, so its contents are lost when the program ends. A file is held in secondary storage, so the scores can be loaded the next time the game is played."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-8.3.1",
+  "difficulty": "Standard",
+  "prompt": "A till program saves the day's sales to a file called Sales.txt. How does this help the separate accounts program?",
+  "options": [
+   "The accounts program can run without any storage",
+   "The file turns the sales into source code for it",
+   "The accounts program can read the same data later",
+   "The file keeps the two programs running together"
+  ],
+  "answer": "C",
+  "explanation": "Data in a file can be shared, so another program can open it and use it. The sales do not have to be typed again, and the two programs need not run at the same time."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-8.3.1",
+  "difficulty": "Standard",
+  "prompt": "A weather station's program holds 1,440 temperature readings a day in an array and is restarted every midnight. Explain why the program should also write the readings to a file. Give three points.",
+  "marks": 3,
+  "model_answer": "The array is held in RAM, so the readings would be lost when the program restarts. A file keeps them permanently in secondary storage. Readings from many days can then be loaded again, for example to compare two weeks. The file can also be copied as a backup or used by another program.",
+  "mark_scheme": "data in an array is lost when the program closes or restarts (1); a file stores the data permanently (1); the data can be read again later, backed up, or used by another program (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-8.3.2",
+  "difficulty": "Standard",
+  "prompt": "The file Log.txt already contains one line of text. A program opens it with OPENFILE \"Log.txt\" FOR WRITE, writes the word Ready and closes it. What does the file contain now?",
+  "options": [
+   "The old line followed by the word Ready",
+   "The word Ready followed by the old line",
+   "The old line only, as the file already exists",
+   "The word Ready only, as the old line is lost"
+  ],
+  "answer": "D",
+  "explanation": "Opening a file for writing creates a new, empty file, so any data that was there is lost. To look at the existing data, the file has to be opened for reading."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-8.3.2",
+  "difficulty": "Standard",
+  "prompt": "A program must copy one line from Plan.txt into the variable Task. Which statements are correct?",
+  "options": [
+   "OPENFILE \"Plan.txt\" FOR WRITE, READFILE \"Plan.txt\", Task, CLOSEFILE \"Plan.txt\"",
+   "OPENFILE \"Plan.txt\" FOR READ, READFILE \"Plan.txt\", Task, CLOSEFILE \"Plan.txt\"",
+   "OPENFILE \"Plan.txt\" FOR READ, WRITEFILE \"Plan.txt\", Task, CLOSEFILE \"Plan.txt\"",
+   "READFILE \"Plan.txt\", Task, OPENFILE \"Plan.txt\" FOR READ, CLOSEFILE \"Plan.txt\""
+  ],
+  "answer": "B",
+  "explanation": "The file must be opened for reading before it is used, then read, and then closed. WRITEFILE would send the contents of Task to the file, which is the wrong direction."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-8.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "The file Best.txt holds one value, the fastest time in seconds for a go-kart track. Write an algorithm in pseudocode that reads this time from the file and inputs a new time. If the new time is faster, the algorithm replaces the time in the file and outputs \"New record\".",
+  "marks": 6,
+  "model_answer": "DECLARE BestTime, NewTime : REAL\nOPENFILE \"Best.txt\" FOR READ\nREADFILE \"Best.txt\", BestTime\nCLOSEFILE \"Best.txt\"\nOUTPUT \"Enter the new time in seconds\"\nINPUT NewTime\nIF NewTime < BestTime\n  THEN\n    OPENFILE \"Best.txt\" FOR WRITE\n    WRITEFILE \"Best.txt\", NewTime\n    CLOSEFILE \"Best.txt\"\n    OUTPUT \"New record\"\nENDIF",
+  "mark_scheme": "Best.txt opened for READ (1); value read from the file into a variable (1); file closed before it is opened again (1); new time input and compared with the old one using < (1); file opened for WRITE and the new time written to it inside the IF statement (1); file closed after writing, and the message output (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-9.1",
+  "difficulty": "Intro",
+  "prompt": "A single-table database stores the name, height and country of 85 mountains. Which statement is correct?",
+  "options": [
+   "It has 85 records, and each has 3 fields",
+   "It has 3 records, and each has 85 fields",
+   "It has 85 fields, and each has 3 records",
+   "It has 255 records, and each has 1 field"
+  ],
+  "answer": "A",
+  "explanation": "A record holds all the data about one item, so each mountain has its own record. A field is one kind of data, such as height."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-9.1",
+  "difficulty": "Standard",
+  "prompt": "A database table for a ski school has a field called Level. It must hold only 1, 2 or 3. Which validation is the most suitable for this field?",
+  "options": [
+   "A presence check",
+   "A length check of 3 characters",
+   "A range check from 1 to 3",
+   "A check digit"
+  ],
+  "answer": "C",
+  "explanation": "A range check rejects any number below 1 or above 3. A presence check only makes sure that something has been entered, and a length check of 3 characters would refuse the correct values."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-9.1",
+  "difficulty": "Standard",
+  "prompt": "A beekeeper wants a single-table database called HIVE. For each hive it must store a code of one letter and two digits, such as B07, the date of the last inspection, the mass of honey collected in kilograms, and whether the hive has been treated for mites.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Give suitable names for the four fields.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "State what one record in this table holds.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Describe a suitable validation check for the hive code, and one for the mass of honey.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) HiveCode, LastInspected, HoneyMass and Treated.\n(b) One record holds all the data about one hive.\n(c) The hive code should have a format check, which makes sure that it is one letter followed by two digits. The mass should have a range check, which rejects any value below 0 or above a sensible maximum such as 100.",
+  "mark_scheme": "(a) two suitable field names without spaces (1); two further suitable field names without spaces (1)\n(b) all the data about one hive (1)\n(c) format check for the hive code (1); tests for one letter followed by two digits, or a length check described as exactly 3 characters (1); range check for the mass (1); tests that it is not below 0 or above a sensible maximum, or a type check described as testing for a number (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-9.2",
+  "difficulty": "Intro",
+  "prompt": "A vet's database has a field called Vaccinated, which shows whether or not an animal has had its injections. Which data type is the most suitable?",
+  "options": [
+   "Character",
+   "Integer",
+   "Text",
+   "Boolean"
+  ],
+  "answer": "D",
+  "explanation": "The field can hold only one of two values, yes or no, so Boolean is the best choice. The other types would allow entries that have no meaning here."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-9.2",
+  "difficulty": "Standard",
+  "prompt": "A bookshop database stores each book's 13-digit ISBN. Which data type and reason are correct?",
+  "options": [
+   "Integer, because an ISBN contains only digits",
+   "Text, because an ISBN is not used in calculations",
+   "Real, because an ISBN is too long to be an integer",
+   "Date/time, because an ISBN has a fixed length"
+  ],
+  "answer": "B",
+  "explanation": "Codes made of digits, such as ISBNs and phone numbers, are identifiers and nobody adds them up. Storing them as text keeps every digit exactly as it was entered, including any zeros at the start."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-9.2",
+  "difficulty": "Standard",
+  "prompt": "A cycle hire shop has a database table with these fields.\nBikeCode, for example MB114\nFrameSize in whole centimetres, for example 54\nDailyCharge, for example 12.75\nLastService, for example 14/03/2026\nOnHire, yes or no\nState the most suitable data type for each field.",
+  "marks": 5,
+  "model_answer": "BikeCode is text/alphanumeric. FrameSize is integer. DailyCharge is real. LastService is date/time. OnHire is Boolean.",
+  "mark_scheme": "BikeCode is text/alphanumeric (1); FrameSize is integer (1); DailyCharge is real (1); LastService is date/time (1); OnHire is Boolean (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-9.3",
+  "difficulty": "Standard",
+  "prompt": "A database table stores the students in a music school. Which field is the most suitable primary key?",
+  "options": [
+   "FamilyName",
+   "DateOfBirth",
+   "StudentNumber",
+   "Instrument"
+  ],
+  "answer": "C",
+  "explanation": "A primary key must be different in every record, and the school can give each student their own number. Two students could share a family name, a birthday or an instrument."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-9.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A cinema chain's database table has one record for each showing of a film. The fields are FilmTitle, ScreenNumber, StartTime and SeatsSold. Why should a new field, ShowingID, be added?",
+  "options": [
+   "The table must have at least five fields to be searched",
+   "SeatsSold changes, so the table cannot be sorted by it",
+   "FilmTitle is text, and a primary key has to be a number",
+   "The values in each existing field can repeat between records"
+  ],
+  "answer": "D",
+  "explanation": "The same film, screen, time and number of seats can appear in many records, so none of the fields identifies one showing. A primary key can be text or a number, as long as every value is unique."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-9.3",
+  "difficulty": "Standard",
+  "prompt": "A car repair garage has a database table with the fields RegistrationNumber, OwnerName, Colour and Make. There is one record for each car. Explain the purpose of a primary key, and identify the most suitable primary key for this table with a reason.",
+  "marks": 3,
+  "model_answer": "A primary key is a field that uniquely identifies each record in a table. RegistrationNumber is the most suitable, because no two cars have the same registration number. An owner may have several cars, and many cars share a colour or a make.",
+  "mark_scheme": "it uniquely identifies each record (1); RegistrationNumber (1); no two cars have the same registration number, while the other fields can contain repeated values (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-9.4",
+  "difficulty": "ExamLevel",
+  "prompt": "The table LIGHTHOUSE has the fields Name, Country, Height and Automatic. Its records are:\nCape Grim, Chile, 34, TRUE\nNorth Point, Canada, 21, FALSE\nGull Rock, Canada, 48, TRUE\nOld Head, Ireland, 48, FALSE\nPine Bay, Canada, 30, TRUE\n\nHow many names are output by this SQL statement?\n\nSELECT Name\nFROM LIGHTHOUSE\nWHERE Height > 30 OR Automatic = FALSE;",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": "D",
+  "explanation": "Cape Grim, Gull Rock and Old Head are taller than 30, and North Point is not automatic. Only one of the two conditions has to be true with OR. Pine Bay is exactly 30 and is automatic, so it is left out."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-9.4",
+  "difficulty": "Standard",
+  "prompt": "A database table called PARCEL has the fields ParcelID, City and Mass. Which SQL statement finds the total mass of the parcels going to Harare?",
+  "options": [
+   "SELECT COUNT(Mass) FROM PARCEL WHERE City = 'Harare';",
+   "SELECT SUM(Mass) FROM PARCEL WHERE City = 'Harare';",
+   "SELECT SUM(City) FROM PARCEL WHERE Mass = 'Harare';",
+   "SELECT Mass FROM PARCEL ORDER BY City ASCENDING;"
+  ],
+  "answer": "B",
+  "explanation": "SUM adds up the values in a numeric field, and WHERE limits the records to one city. COUNT would give the number of parcels, not their mass."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-9.4",
+  "difficulty": "Standard",
+  "prompt": "A garden centre has a database table called PLANT with the fields PlantName, Height, Shade and Price. Its records are:\nAster, 60, FALSE, 4.50\nFern, 45, TRUE, 6.00\nHosta, 40, TRUE, 7.25\nIvy, 200, TRUE, 3.75\nLupin, 90, FALSE, 5.50",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Give the output from this SQL statement.\n\nSELECT PlantName, Price\nFROM PLANT\nWHERE Shade = TRUE\nORDER BY Price DESCENDING;",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Write an SQL statement that outputs the number of plants that are at least 45 tall and cost less than 6.00.",
+    "marks": 4
+   },
+   {
+    "label": "c",
+    "prompt": "State the output from your statement in part (b).",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Hosta 7.25\nFern 6.00\nIvy 3.75\n(b) SELECT COUNT(PlantName)\nFROM PLANT\nWHERE Height >= 45 AND Price < 6;\n(c) 3 (Aster, Ivy and Lupin)",
+  "mark_scheme": "(a) only Hosta, Fern and Ivy are listed (1); the name and the price of each are given, with no other fields (1); the order is Hosta, Fern, Ivy (1)\n(b) SELECT COUNT with a suitable field (1); FROM PLANT (1); WHERE Height >= 45 (1); AND Price < 6 (1)\n(c) 3 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-10.1",
+  "difficulty": "Intro",
+  "prompt": "A logic gate symbol is a triangle that points to the output and has a small circle at its tip. It has one input. Which gate is it?",
+  "options": [
+   "AND",
+   "OR",
+   "NOT",
+   "XOR"
+  ],
+  "answer": "C",
+  "explanation": "The NOT gate is the only gate with a single input. The small circle shows that the signal is inverted."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-10.1",
+  "difficulty": "Standard",
+  "prompt": "A small circle is added to the output of the standard symbol for an AND gate. Which gate does the new symbol represent?",
+  "options": [
+   "NAND",
+   "NOR",
+   "XOR",
+   "NOT"
+  ],
+  "answer": "A",
+  "explanation": "A circle at the output means that the result is inverted, and an inverted AND gate is a NAND gate. Adding the same circle to an OR gate makes a NOR gate."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-10.1",
+  "difficulty": "Standard",
+  "prompt": "Describe the difference between the standard symbols for these pairs of logic gates.\nPair 1: AND and OR\nPair 2: OR and NOR\nPair 3: OR and XOR",
+  "marks": 3,
+  "model_answer": "Pair 1: the AND symbol has a straight edge where the inputs enter and a rounded end, while the OR symbol has a curved input edge and a pointed end.\nPair 2: the NOR symbol is the OR symbol with a small circle at the output.\nPair 3: the XOR symbol is the OR symbol with an extra curved line across the input side.",
+  "mark_scheme": "AND has a straight input edge while OR has a curved input edge and a pointed end (1); NOR has a small circle at the output (1); XOR has an extra curved line at the input side (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-10.2",
+  "difficulty": "Standard",
+  "prompt": "A two-input logic gate gives the output 1 only when both of its inputs are 0. Which gate is it?",
+  "options": [
+   "AND",
+   "NAND",
+   "XOR",
+   "NOR"
+  ],
+  "answer": "D",
+  "explanation": "A NOR gate gives the opposite of OR, so any input of 1 makes its output 0. A NAND gate also gives 1 for two inputs of 0, but it gives 1 for 0 and 1 as well."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-10.2",
+  "difficulty": "Standard",
+  "prompt": "One light on a staircase is controlled by two switches. The light is on when the switches are in different positions and off when they are in the same position. Which logic gate behaves in this way?",
+  "options": [
+   "OR",
+   "XOR",
+   "AND",
+   "NAND"
+  ],
+  "answer": "B",
+  "explanation": "An XOR gate gives 1 only when its two inputs are different. An OR gate would also turn the light on when both switches were 1."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-10.2",
+  "difficulty": "ExamLevel",
+  "prompt": "An unlabelled chip contains one logic gate with two inputs, P and Q. The gate is AND, OR, NAND, NOR or XOR. A student carries out two tests.\nTest 1: P = 1 and Q = 1 gives the output 0\nTest 2: P = 0 and Q = 1 gives the output 1",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State which two gates the chip could contain, and explain why the other three are ruled out.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Describe one more test that would show which gate it is, and state the result for each of the two gates.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) It could be NAND or XOR. AND and OR are ruled out by Test 1, because they give 1 when both inputs are 1. NOR is ruled out by Test 2, because it gives 0 when either input is 1.\n(b) Set P = 0 and Q = 0. A NAND gate gives the output 1, and an XOR gate gives 0.",
+  "mark_scheme": "(a) NAND and XOR (1); AND and OR would give 1 in Test 1 (1); NOR would give 0 in Test 2 (1)\n(b) P = 0 and Q = 0 (1); NAND gives 1 and XOR gives 0 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-10.3",
+  "difficulty": "Standard",
+  "prompt": "A logic circuit has the inputs P, Q and R. Gate 1 is a NAND gate with the inputs P and Q. Gate 2 is an OR gate with two inputs: the output of Gate 1, and R. Which inputs make the final output 0?",
+  "options": [
+   "P = 0, Q = 0, R = 0",
+   "P = 1, Q = 0, R = 0",
+   "P = 1, Q = 1, R = 0",
+   "P = 1, Q = 1, R = 1"
+  ],
+  "answer": "C",
+  "explanation": "An OR gate gives 0 only when both of its inputs are 0. So R must be 0 and the NAND gate must give 0, which happens only when P and Q are both 1."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CS-0478-10.3",
+  "difficulty": "Standard",
+  "prompt": "An incubator's alarm X sounds if the temperature is too high (T = 1) or the lid is open (L = 1), but only when the mute button is not pressed (M = 0). Which logic expression is correct?",
+  "options": [
+   "X = (T AND L) OR NOT M",
+   "X = T OR (L AND NOT M)",
+   "X = NOT (T OR L) AND M",
+   "X = (T OR L) AND NOT M"
+  ],
+  "answer": "D",
+  "explanation": "Either fault is enough, so T and L are joined with OR. That whole result must be true together with NOT M. Without brackets around T OR L, a high temperature would sound the alarm even when it was muted."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CS-0478-10.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A lock on a laboratory cupboard has three inputs, P, Q and R, and one output X. The lock opens (X = 1) if exactly one of the two keys P and Q is turned and the alarm R is off (R = 0).",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write a logic expression for X.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Complete a truth table for X. List the rows in the order P Q R, from 0 0 0 to 1 1 1.",
+    "marks": 4
+   },
+   {
+    "label": "c",
+    "prompt": "Describe the logic circuit for X. Name each gate and state its inputs.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) X = (P XOR Q) AND NOT R\n(b) P Q R   X\n0 0 0   0\n0 0 1   0\n0 1 0   1\n0 1 1   0\n1 0 0   1\n1 0 1   0\n1 1 0   0\n1 1 1   0\n(c) P and Q are the inputs to an XOR gate. R is the input to a NOT gate. The outputs of the XOR gate and the NOT gate are the two inputs to an AND gate, and its output is X.",
+  "mark_scheme": "(a) P XOR Q (1); joined with AND NOT R (1)\n(b) first and second rows correct, 0 and 0 (1); third and fourth rows correct, 1 and 0 (1); fifth and sixth rows correct, 1 and 0 (1); seventh and eighth rows correct, 0 and 0 (1)\n(c) XOR gate with inputs P and Q (1); NOT gate with input R (1); AND gate with the outputs of the other two gates as its inputs and X as its output (1)"
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CS-0478-10.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A logic circuit has the inputs P, Q and R and the output X. Its truth table is listed row by row.\nP Q R X\n0 0 0 0\n0 0 1 0\n0 1 0 0\n0 1 1 1\n1 0 0 0\n1 0 1 0\n1 1 0 1\n1 1 1 0\nWrite a logic expression for X that uses AND, OR and NOT, and explain how the rows of the table lead to it.",
+  "marks": 3,
+  "model_answer": "X is 1 in only two rows. In the row 0 1 1, P is 0 while Q and R are 1, which gives (NOT P AND Q AND R). In the row 1 1 0, P and Q are 1 while R is 0, which gives (P AND Q AND NOT R). Either row makes X equal to 1, so the two parts are joined with OR.\nX = (NOT P AND Q AND R) OR (P AND Q AND NOT R)",
+  "mark_scheme": "(NOT P AND Q AND R) from the row 0 1 1 (1); (P AND Q AND NOT R) from the row 1 1 0 (1); the two parts joined with OR (1)"
+ }
+]

@@ -1,0 +1,1267 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-3.1.3",
+  "difficulty": "Intro",
+  "prompt": "You want to tell someone about a hope for your future. Which sentence does this?",
+  "options": [
+   "Trabajé en un barco el verano pasado.",
+   "Mi tío trabaja en un barco de pesca.",
+   "Me gustaba el barco de mi tío.",
+   "Espero trabajar en un barco algún día."
+  ],
+  "answer": "D",
+  "explanation": "'Espero' with an infinitive says what you hope to do, and 'algún día' points to the future. 'Trabajé' is a finished past event and 'me gustaba' describes how things used to be."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-3.1.3",
+  "difficulty": "Standard",
+  "prompt": "A friend asks why you gave up karate. Which reply gives a clear reason?",
+  "options": [
+   "Lo dejé porque me hice daño en la espalda.",
+   "Lo dejé en el mes de noviembre.",
+   "Lo dejé y ahora practico natación.",
+   "Lo dejé cuando tenía once años."
+  ],
+  "answer": "A",
+  "explanation": "Only 'porque me hice daño' (because I hurt myself) says why. The others say when it happened or what you did next."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-3.1.3",
+  "difficulty": "Standard",
+  "prompt": "You are describing a school trip to a volcano. Which verbs complete the sentence?\n«Cuando ... a la cima, ... mucho viento.»",
+  "options": [
+   "llegábamos / hizo",
+   "llegamos / hacía",
+   "llegamos / hace",
+   "llegaremos / hacía"
+  ],
+  "answer": "B",
+  "explanation": "Reaching the top is a single completed event (preterite 'llegamos'), and the wind is the background at that moment (imperfect 'hacía'). A present or future verb does not match a story about the past."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-3.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A friend asks: «¿Qué tal la obra de teatro?» Which reply both describes the past experience and justifies an opinion?",
+  "options": [
+   "Me pareció divertida, y a mis padres también les pareció muy buena.",
+   "Me pareció divertida, porque un actor olvidó su texto e improvisó.",
+   "Un actor olvidó su texto, y la obra duró casi dos horas.",
+   "Me parece que la obra va a ser divertida, porque el actor es bueno."
+  ],
+  "answer": "B",
+  "explanation": "It gives an opinion about a past event and supports it with something that happened. One reply has an opinion with no reason, one has facts with no opinion, and one is about a play still to come."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-3.1.3",
+  "difficulty": "Intro",
+  "prompt": "A new friend asks: «¿Qué quieres hacer después del colegio?» Reply in Spanish. Say what you want to do and give one reason.",
+  "marks": 2,
+  "model_answer": "Quiero ser arquitecta porque me encanta dibujar casas.",
+  "mark_scheme": "A plan or ambition with a suitable structure such as quiero, me gustaría or voy a (1); a relevant reason (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "SP-0530-3.1.3",
+  "difficulty": "Standard",
+  "prompt": "Conversation about a day at a water park last summer. Reply to each question in Spanish.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "¿Con quién fuiste y cómo llegasteis?",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "¿Qué fue lo mejor del día y por qué?",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "¿Volverías? ¿Por qué o por qué no?",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Fui con mi primo y llegamos en tren.\n(b) Lo mejor fue el tobogán gigante, porque era rapidísimo.\n(c) Sí, volvería, pero en junio, porque en agosto había demasiada gente.",
+  "mark_scheme": "(a) Companion (1); transport in a past tense (1). (b) Names the best part (1); gives a reason (1). (c) Says whether they would go back (1); gives a reason (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-3.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "In your speaking test you are asked: «Háblame de una vez que tuviste miedo.» Write what you would say in Spanish, in five or six sentences. Set the scene, say what happened, how you felt at the time, how it ended and what you think about it now.",
+  "marks": 6,
+  "model_answer": "Una noche estaba solo en casa y veía la tele. De repente oí un ruido en la cocina. Tenía mucho miedo y no podía moverme. Cogí una escoba y abrí la puerta despacio. ¡Era el gato del vecino, que comía mi cena! Ahora me río cuando lo recuerdo, pero desde entonces cierro siempre la ventana.",
+  "mark_scheme": "Sets the scene with a description in the imperfect (1); at least one clear event in the preterite (1); feeling at the time (1); how it ended (1); view of it now in the present (1); tenses accurate enough for the story to be clear (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-3.1.3",
+  "difficulty": "Standard",
+  "prompt": "Your Spanish teacher asks: «¿Prefieres trabajar en una oficina o al aire libre?» Write a reply in Spanish that states your preference, gives a reason, mentions a past experience linked to it and says what plan you have.",
+  "marks": 4,
+  "model_answer": "Prefiero trabajar al aire libre, porque no me gusta estar sentado todo el día. El verano pasado ayudé a mi abuelo a recoger aceitunas y lo pasé muy bien. Voy a estudiar ingeniería forestal.",
+  "mark_scheme": "Preference (1); reason (1); relevant past experience in a past tense (1); a plan with a future structure (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-3.1.4",
+  "difficulty": "Intro",
+  "prompt": "You want to say that you like horror films. Which sentence is correct?",
+  "options": [
+   "Me gusta las películas de terror.",
+   "Me gustan las películas de terror.",
+   "Yo gusto las películas de terror.",
+   "Me gustan películas de terror."
+  ],
+  "answer": "B",
+  "explanation": "The films are the subject of 'gustar', so the verb is plural, and Spanish needs the article 'las'. 'Yo gusto' copies the English word order."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-3.1.4",
+  "difficulty": "Standard",
+  "prompt": "You ring a friend to explain why you are not at school. Which sentence is correct?",
+  "options": [
+   "Soy enfermo y tengo fiebre.",
+   "Estoy enfermo y soy fiebre.",
+   "Estoy enfermo y tengo fiebre.",
+   "Tengo enfermo y estoy fiebre."
+  ],
+  "answer": "C",
+  "explanation": "Being ill is a state, so it takes 'estar'; a temperature is something you have, so it takes 'tener'. Using 'ser' for a temporary state is the usual slip."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-3.1.4",
+  "difficulty": "Standard",
+  "prompt": "You are telling a friend about your grandmother's job many years ago. Complete the sentence:\n«Mi abuela ... en un circo cuando era joven, y ... todos los días.»",
+  "options": [
+   "trabajará / ensayará",
+   "trabaja / ensayó",
+   "trabajaba / ensaya",
+   "trabajaba / ensayaba"
+  ],
+  "answer": "D",
+  "explanation": "Both verbs describe a repeated situation in the past ('cuando era joven', 'todos los días'), so both are in the imperfect."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-3.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A learner says: «Mañana fui al dentista porque me duele los dientes.» Which version corrects every mistake?",
+  "options": [
+   "Mañana voy a ir al dentista porque me duelen los dientes.",
+   "Mañana voy a ir al dentista porque me duele los dientes.",
+   "Mañana fui al dentista porque me duelen los dientes.",
+   "Mañana iré al dentista porque me duelo los dientes."
+  ],
+  "answer": "A",
+  "explanation": "There are two mistakes: 'mañana' (tomorrow) needs a future form, and 'los dientes' is plural, so the verb is 'me duelen'. Each of the other versions still has at least one error."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-3.1.4",
+  "difficulty": "Standard",
+  "prompt": "A learner says this about a day out: «Ayer visitamos una castillo muy antigua. Los torres eran altos y yo saqué muchos fotos.» Rewrite it in correct Spanish.",
+  "marks": 5,
+  "model_answer": "Ayer visitamos un castillo muy antiguo. Las torres eran altas y yo saqué muchas fotos.",
+  "mark_scheme": "Un castillo (1); antiguo (1); las torres (1); altas (1); muchas fotos (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "SP-0530-3.1.4",
+  "difficulty": "Standard",
+  "prompt": "Role play. You phone a sports centre in Valencia to book a badminton court. Reply in Spanish to each line.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Recepcionista: Dígame. ¿En qué puedo ayudarle?",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Recepcionista: ¿Han jugado aquí antes?",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Recepcionista: ¿Para qué día, a qué hora y cuántas personas van a jugar?",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) Buenos días. Quisiera reservar una pista de bádminton.\n(b) Sí, jugamos aquí el mes pasado y nos gustó mucho.\n(c) Para el jueves a las seis y media. Vamos a ser cuatro.",
+  "mark_scheme": "(a) Asks to book a court (1); polite and accurate form such as quisiera or me gustaría (1). (b) Answers yes or no (1); adds a detail in an accurate past tense (1). (c) Day (1); time with 'a las' or 'a la' (1); number of people (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-3.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Talk about your mobile phone in Spanish using three time frames. Write three or four sentences that say how old you were when you got it, what you use it for now and what kind of phone you would like in the future. Use at least one adjective that agrees with a feminine noun.",
+  "marks": 5,
+  "model_answer": "Me regalaron mi primer móvil cuando tenía doce años. Ahora lo uso para escuchar música y hablar con mis amigas. La pantalla está rota, así que en el futuro me gustaría tener un móvil más resistente, con una cámara buena.",
+  "mark_scheme": "Past: when they got it, with 'tenía... años' (1); present: what it is used for (1); future or conditional: the phone they would like (1); a feminine adjective agreement that is correct (1); verbs in all three time frames correctly formed (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-3.1.4",
+  "difficulty": "Intro",
+  "prompt": "Complete what these people say with the correct form of the verb in brackets.\n1. Ahora mismo mi hermana ... (tocar) el piano con su profesor.\n2. Anoche nosotros ... (cenar) en un restaurante indio.\n3. El año que viene mis padres ... (ir) a comprar una caravana.",
+  "marks": 3,
+  "model_answer": "1. está tocando (o toca)\n2. cenamos\n3. van",
+  "mark_scheme": "Está tocando / toca (1); cenamos (1); van / irán (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-3.1.5",
+  "difficulty": "Intro",
+  "prompt": "Complete what Rocío says: «Tengo hambre, ... no hay nada en la nevera.»",
+  "options": [
+   "porque",
+   "pero",
+   "así que",
+   "o"
+  ],
+  "answer": "B",
+  "explanation": "The second idea is a problem that contrasts with the first, so 'pero' (but) fits. An empty fridge is neither the reason for being hungry nor a result of it."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-3.1.5",
+  "difficulty": "Standard",
+  "prompt": "Complete what Jacobo says: «Se me rompió la cadena de la bici, ... tuve que empujarla hasta casa.»",
+  "options": [
+   "porque",
+   "aunque",
+   "sin embargo",
+   "así que"
+  ],
+  "answer": "D",
+  "explanation": "Pushing the bike is the result of the broken chain, so a connector of consequence is needed. 'Porque' would turn the result into the cause."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-3.1.5",
+  "difficulty": "Standard",
+  "prompt": "You are explaining how you make a paper lantern. Which set of connectors puts the steps in a sensible order?\n«..., doblo el papel; ..., lo corto; ..., pego los bordes.»",
+  "options": [
+   "Primero / por último / luego",
+   "Luego / primero / al final",
+   "Por último / después / primero",
+   "Primero / luego / por último"
+  ],
+  "answer": "D",
+  "explanation": "'Primero' opens the sequence, 'luego' introduces the next step and 'por último' the last one. Knowing the words is not enough: they have to come in that order."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-3.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Complete what Greta says: «No fuimos al acuario el lunes, ... el martes, ... el lunes estaba cerrado.»",
+  "options": [
+   "pero / porque",
+   "sino / porque",
+   "sino / por eso",
+   "pero / aunque"
+  ],
+  "answer": "B",
+  "explanation": "After a negative, 'sino' corrects one piece of information with another (not Monday but Tuesday). The closure is the cause, so 'porque' follows; 'por eso' would introduce a result."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-3.1.5",
+  "difficulty": "Standard",
+  "prompt": "Join each pair of ideas into one spoken sentence in Spanish. Use a different connector each time and do not use «y».\n1. Me gusta el surf. El agua está fría.\n2. No salí anoche. Tenía un examen.\n3. Hago los deberes. Juego con la consola.",
+  "marks": 3,
+  "model_answer": "1. Me gusta el surf, aunque el agua está fría.\n2. No salí anoche porque tenía un examen.\n3. Hago los deberes antes de jugar con la consola.",
+  "mark_scheme": "1 a connector of contrast such as pero or aunque (1); 2 a connector of cause such as porque or, with the ideas reversed, así que (1); 3 a connector of time such as antes de, después or luego (1). A connector used twice scores only once."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-3.1.5",
+  "difficulty": "Intro",
+  "prompt": "Complete what Said says with the connectors from this list. Use each one once: además, cuando, pero, porque.\n«Me gusta vivir con mis abuelos ... son divertidos. ..., mi abuela cocina muy bien. ... llego a casa, siempre hay algo rico en la mesa, ... mi abuelo nunca me deja ver la tele.»",
+  "marks": 4,
+  "model_answer": "Me gusta vivir con mis abuelos porque son divertidos. Además, mi abuela cocina muy bien. Cuando llego a casa, siempre hay algo rico en la mesa, pero mi abuelo nunca me deja ver la tele.",
+  "mark_scheme": "Porque (1); además (1); cuando (1); pero (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-3.1.5",
+  "difficulty": "Standard",
+  "prompt": "You are telling a classmate about a disastrous barbecue. Use these notes to say it in Spanish as one connected story, with at least four different connectors and verbs in the past:\ncomprar carne / olvidar el carbón / volver a la tienda / empezar a llover / comer dentro / pasarlo bien",
+  "marks": 6,
+  "model_answer": "Primero compramos la carne, pero olvidamos el carbón, así que volvimos a la tienda. Cuando llegamos a casa, empezó a llover. Por eso comimos dentro. Al final lo pasamos bien.",
+  "mark_scheme": "One mark for each different connector used correctly, up to four (4); events in a logical order that covers the notes (1); past tenses mostly correct (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "SP-0530-3.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A candidate answers a question about her town like this: «Vivo en un pueblo. Es pequeño. Me gusta. No hay cine. Voy a la ciudad. Voy los sábados. Mis amigos viven allí.»",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "In English, explain what makes this answer sound weak, although each sentence is correct.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Rewrite the answer in Spanish as two or three connected sentences. Use at least four different connectors.",
+    "marks": 5
+   }
+  ],
+  "model_answer": "(a) It is a list of very short separate sentences, so the listener cannot tell how the ideas are related.\n(b) Vivo en un pueblo pequeño y me gusta, pero no hay cine. Por eso voy a la ciudad los sábados. Además, mis amigos viven allí.",
+  "mark_scheme": "(a) The ideas are not linked / no connectors show the relationship between them (1). (b) One mark for each different connector used correctly, up to four (4); all the original information is kept and reads naturally (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-3.1.6",
+  "difficulty": "Intro",
+  "prompt": "In a conversation in Spanish, the other person speaks too fast and you miss the question. What is the best thing to say?",
+  "options": [
+   "¿Puede hablar más alto, por favor?",
+   "¿Puede repetir más despacio, por favor?",
+   "Sí, claro, estoy de acuerdo.",
+   "No me gusta esa pregunta."
+  ],
+  "answer": "B",
+  "explanation": "The problem is speed, so ask for a slower repetition. Asking for more volume solves a different problem, and agreeing with something you have not understood soon breaks the conversation."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-3.1.6",
+  "difficulty": "Standard",
+  "prompt": "You are describing a kitchen accident and cannot remember the word for a corkscrew («sacacorchos»). Which is the best strategy?",
+  "options": [
+   "Decir: «Es una cosa que se usa para abrir botellas de vino.»",
+   "Decir: «Un corkscrew», y seguir como si nada.",
+   "Dejar de hablar hasta recordar la palabra.",
+   "Cambiar de tema y hablar de otra habitación."
+  ],
+  "answer": "A",
+  "explanation": "Describing what the object is for keeps the message clear and stays in Spanish. Switching to English or going silent loses the listener, and changing the subject abandons what you wanted to say."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-3.1.6",
+  "difficulty": "Standard",
+  "prompt": "The examiner asks a hard question about the environment and you need a few seconds to think. Which phrase helps you without a long silence?",
+  "options": [
+   "Muchas gracias por todo. Hasta luego.",
+   "Perdón, no hablo nada de español.",
+   "Pues... es una pregunta interesante. A ver...",
+   "Muy bien, gracias. ¿Y usted?"
+  ],
+  "answer": "C",
+  "explanation": "'Pues' and 'a ver' are natural Spanish fillers that show you are about to speak. The other phrases end the conversation, give up or answer a question nobody asked."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-3.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Your friend says: «Anoche casi no dormí. Los vecinos tuvieron una fiesta.» Which reply does most to keep the conversation going?",
+  "options": [
+   "Vaya. Yo duermo siempre muy bien.",
+   "Sí, sí. Las fiestas son por la noche.",
+   "¿Perdón? ¿Quién eres tú?",
+   "¡Qué horror! ¿Y no les dijiste nada?"
+  ],
+  "answer": "D",
+  "explanation": "It reacts to what was said with sympathy and then asks a question about the story. The reply about your own sleep turns away from your friend and leaves nothing to answer."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-3.1.6",
+  "difficulty": "Standard",
+  "prompt": "You are ordering in a restaurant in Uruguay and the waiter recommends «chivito», a word you do not know. Write in Spanish three things you could say, one after another: ask what it is, check whether it contains something you do not eat, and confirm what you have understood.",
+  "marks": 3,
+  "model_answer": "Perdone, ¿qué es un chivito?\n¿Lleva cebolla? Es que no me gusta.\nEntonces, es un bocadillo de carne sin cebolla, ¿verdad?",
+  "mark_scheme": "Asks for an explanation (1); asks about an ingredient (1); checks understanding, for example with entonces or ¿verdad? (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-3.1.6",
+  "difficulty": "Standard",
+  "prompt": "You do not know the Spanish word for each of these things. Without using English or naming the object, write a sentence in Spanish that would make a listener understand it.\n1. an umbrella\n2. a wheelbarrow\n3. a lighthouse",
+  "marks": 3,
+  "model_answer": "1. Es una cosa que llevas en la mano cuando llueve para no mojarte.\n2. Es como una caja con una rueda que se usa en el jardín para llevar tierra.\n3. Es una torre con una luz en la costa que ayuda a los barcos por la noche.",
+  "mark_scheme": "Umbrella: use in the rain (1); wheelbarrow: wheel or use for carrying things in a garden or on a building site (1); lighthouse: tower or light for ships (1). Each description must identify the object without English."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-3.1.6",
+  "difficulty": "Intro",
+  "prompt": "Your friend tells you three pieces of news. Write a short reaction in Spanish to each one that shows interest.\n1. «¡He aprobado el examen de conducir!»\n2. «Mi abuelo está en el hospital.»\n3. «Ayer vi un delfín en la playa.»",
+  "marks": 3,
+  "model_answer": "1. ¡Enhorabuena!\n2. Lo siento mucho. ¿Cómo está?\n3. ¿De verdad? ¡Qué suerte!",
+  "mark_scheme": "1 congratulates (1); 2 shows sympathy (1); 3 shows surprise or interest (1). Do not accept a bare sí or vale."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "SP-0530-3.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Read this conversation from a speaking test.\nExaminadora: ¿Practicas algún deporte?\nCandidato: Sí.\nExaminadora: ¿Cuál?\nCandidato: Remo.\nExaminadora: ¡Ah! ¿Y qué es lo más difícil del remo?\nCandidato: (Silencio.)",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain in English two ways in which the candidate fails to keep the conversation going.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Write in Spanish a better first answer that makes the question «¿Cuál?» unnecessary and adds a detail.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "The candidate did not understand «lo más difícil». Write in Spanish what he could say instead of staying silent.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) He gives one-word answers, so the examiner has to do all the work. When he does not understand, he says nothing instead of asking for help.\n(b) Sí, practico remo dos veces por semana con un club de mi barrio.\n(c) Perdone, no entiendo «lo más difícil». ¿Me lo puede explicar?",
+  "mark_scheme": "(a) One-word answers with no development (1); silence instead of asking for repetition or explanation (1). (b) Names the sport in a full answer (1); adds a relevant detail (1). (c) Asks for repetition, an explanation or another way of saying it (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-3.1.7",
+  "difficulty": "Intro",
+  "prompt": "You say «Vas a la fiesta» and then want to turn the same words into a yes or no question. What do you do with your voice?",
+  "options": [
+   "Make it rise at the end",
+   "Make it fall at the end",
+   "Stress the first word only",
+   "Say every word more slowly"
+  ],
+  "answer": "A",
+  "explanation": "In a Spanish yes or no question the words can stay in the same order, so the rising tone at the end is what tells the listener that it is a question. A final fall makes it a statement."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-3.1.7",
+  "difficulty": "Standard",
+  "prompt": "You want to say that your sister arrived late yesterday, but you stress the first syllable and say «llego» instead of «llegó». What does the listener understand?",
+  "options": [
+   "She arrives",
+   "I arrived",
+   "She will arrive",
+   "I arrive"
+  ],
+  "answer": "D",
+  "explanation": "'Llego', stressed on 'lle', is the present tense for 'yo'. The stress on the final 'ó' is what makes 'llegó' mean he or she arrived."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-3.1.7",
+  "difficulty": "Standard",
+  "prompt": "You tell a Spanish friend: «Mi perro es negro.» Why is it important to roll the «rr» in «perro»?",
+  "options": [
+   "With a single tap it sounds like «pelo»",
+   "With a single tap it becomes a plural",
+   "With a single tap it sounds like «pero»",
+   "With a single tap it becomes a question"
+  ],
+  "answer": "C",
+  "explanation": "In Spanish the trilled 'rr' and the single tap 'r' distinguish words: 'perro' is a dog and 'pero' means but. 'Pelo' differs from both because it has an 'l'."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-3.1.7",
+  "difficulty": "ExamLevel",
+  "prompt": "Your friend shows you a very ugly hat. You say «¡Qué bonito!» but mean the opposite. What makes your real attitude clear?",
+  "options": [
+   "A normal, friendly tone",
+   "A rising tone, as in a question",
+   "A quiet, very quick tone",
+   "An exaggerated, drawn-out tone"
+  ],
+  "answer": "D",
+  "explanation": "The words are positive, so only the voice can show irony: stretching the vowels and exaggerating the tone signals that you do not mean it. A normal friendly tone would be taken as a real compliment."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-3.1.7",
+  "difficulty": "Standard",
+  "prompt": "For each word, write the syllable that carries the stress: camión, ventana, reloj, música.",
+  "marks": 4,
+  "model_answer": "camión: -mión\nventana: -ta-\nreloj: -loj\nmúsica: mú-",
+  "mark_scheme": "Mión (1); ta (1); loj (1); mú (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-3.1.7",
+  "difficulty": "Intro",
+  "prompt": "Explain in English the difference in meaning between «papa» and «papá», and say how your voice shows it.",
+  "marks": 2,
+  "model_answer": "«Papa» is a potato in Latin American Spanish (or the Pope), and «papá» means dad. You stress the first syllable in «papa» and the last in «papá».",
+  "mark_scheme": "Correct meanings for both words (1); first syllable stressed in papa and last in papá (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "SP-0530-3.1.7",
+  "difficulty": "Standard",
+  "prompt": "Think about how a Spanish speaker's voice changes the message in these situations.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Someone says «Has terminado» with a falling tone, then «¿Has terminado?» with a rising tone. Explain the difference in meaning.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "A learner pronounces the «h» in «hermano» and the «u» in «guitarra». Say how each letter should be treated.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) With a falling tone it is a statement: you have finished. With a rising tone it is a question: have you finished?\n(b) Both letters are silent. The h is never pronounced in hermano, and the u in gui only keeps the g hard, as in go.",
+  "mark_scheme": "(a) Falling: a statement (1); rising: a question (1). (b) The h is silent (1); the u in gui is silent / only shows a hard g (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-3.1.7",
+  "difficulty": "ExamLevel",
+  "prompt": "You are going to say this aloud to a friend: «¿Que has perdido las llaves? ¡Otra vez! Bueno... no pasa nada.» Describe in English how you would use your voice in each of the three parts to show surprise, annoyance and then calm.",
+  "marks": 3,
+  "model_answer": "In the first part I would raise my voice at the end to show surprise and disbelief. I would say «¡Otra vez!» louder and more sharply, with strong stress on «vez», to sound annoyed. I would pause after «Bueno» and finish in a softer, slower, falling tone to sound calm.",
+  "mark_scheme": "Surprise: rising tone or higher pitch (1); annoyance: louder, sharper or stronger stress (1); calm: a pause, softer, slower or falling tone (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-4.1.1",
+  "difficulty": "Intro",
+  "prompt": "Your name is Ana Belén Torres Vidal. You are filling in a form in Spanish. What do you write next to «Apellidos»?",
+  "options": [
+   "Ana Belén",
+   "Belén Torres",
+   "Ana Vidal",
+   "Torres Vidal"
+  ],
+  "answer": "D",
+  "explanation": "'Apellidos' are surnames, and Spanish speakers usually have two. 'Ana Belén' is a double first name and goes next to 'Nombre'."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-4.1.1",
+  "difficulty": "Standard",
+  "prompt": "A library card form asks for «Fecha de nacimiento». Which entry is suitable?",
+  "options": [
+   "En Lima, en 2012",
+   "9 de abril de 2012",
+   "Tengo catorce años",
+   "El próximo 9 de abril"
+  ],
+  "answer": "B",
+  "explanation": "The form wants the date you were born, with day, month and year. The place answers 'Lugar de nacimiento', and an age answers 'Edad'."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-4.1.1",
+  "difficulty": "Standard",
+  "prompt": "A form for a summer camp has this line: «Alergias o intolerancias: ...» Which entry gives useful information?",
+  "options": [
+   "Muy simpática",
+   "Frutos secos",
+   "Dos hermanos",
+   "Verano y otoño"
+  ],
+  "answer": "B",
+  "explanation": "The camp needs to know what makes you ill, for example nuts ('frutos secos'). Personality, family and favourite seasons belong in other parts of a form."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-4.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Marcelo fills in a form to borrow a bicycle. Which line has the wrong kind of information?",
+  "options": [
+   "Domicilio: brasileño",
+   "Correo electrónico: marcelo@correo.example",
+   "Hora de recogida: las 10:30",
+   "Duración del alquiler: tres horas"
+  ],
+  "answer": "A",
+  "explanation": "'Domicilio' is a home address, so it needs a street and a town. 'Brasileño' is a nationality. The other three entries match their headings."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-4.1.1",
+  "difficulty": "Intro",
+  "prompt": "You want to join a swimming club in Spain. Copy and complete the form in Spanish.\nMes de nacimiento: ...\nColor preferido para el gorro: ...\nDía de la semana para entrenar: ...\nMedio de transporte para llegar: ...\nOtra actividad que te gusta: ...",
+  "marks": 5,
+  "model_answer": "Mes de nacimiento: octubre\nColor preferido para el gorro: azul\nDía de la semana para entrenar: jueves\nMedio de transporte para llegar: autobús\nOtra actividad que te gusta: bailar",
+  "mark_scheme": "A month (1); a colour (1); a day (1); a means of transport (1); a leisure activity (1). Accept minor spelling errors if the word is still recognisable to a Spanish speaker."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-4.1.1",
+  "difficulty": "Standard",
+  "prompt": "Your family is booking a room at a rural hotel. Read the information and complete the form in Spanish.\nYou are two adults and one child. You arrive on 3 May and stay for four nights. You want breakfast but no other meals. You are bringing a small dog.\nNúmero de personas: ...\nFecha de llegada: ...\nFecha de salida: ...\nComidas: ...\nAnimales: ...",
+  "marks": 5,
+  "model_answer": "Número de personas: tres (dos adultos y un niño)\nFecha de llegada: 3 de mayo\nFecha de salida: 7 de mayo\nComidas: desayuno\nAnimales: un perro pequeño",
+  "mark_scheme": "Tres / dos adultos y un niño (1); 3 de mayo (1); 7 de mayo, worked out from four nights (1); desayuno (1); un perro (pequeño) (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-4.1.1",
+  "difficulty": "Standard",
+  "prompt": "You have left your rucksack on a train in Spain. Complete the lost property form in Spanish.\nObjeto perdido: ...\nColor y tamaño: ...\nDos cosas que había dentro: ...\nLugar donde lo perdió: ...",
+  "marks": 5,
+  "model_answer": "Objeto perdido: una mochila\nColor y tamaño: verde y grande\nDos cosas que había dentro: un estuche y unas gafas de sol\nLugar donde lo perdió: en el tren",
+  "mark_scheme": "Mochila (1); a colour and a size, both needed (1); first item (1); second item (1); en el tren (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "SP-0530-4.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "You are applying to help at a children's sports day in Mexico. The form has short boxes and two boxes for a full sentence.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Complete in Spanish: Idiomas que habla: ... / Dos cualidades personales: ...",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Complete in a full Spanish sentence: ¿Qué experiencia tiene con niños?",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Complete in a full Spanish sentence: ¿Por qué quiere participar?",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Idiomas que habla: inglés y español. Dos cualidades personales: paciente y responsable.\n(b) Cuido a mis primos pequeños todos los sábados.\n(c) Quiero participar porque me gusta mucho organizar juegos.",
+  "mark_scheme": "(a) At least one language (1); first quality (1); second quality (1). (b) Relevant experience (1); full sentence with a correct verb (1). (c) Relevant reason (1); full sentence with a correct verb (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-4.1.2",
+  "difficulty": "Intro",
+  "prompt": "You leave a note for your brother: the key is under the flowerpot. Which note is correct?",
+  "options": [
+   "La llave es debajo de la maceta.",
+   "La llave está debajo de la maceta.",
+   "La llave está encima de la maceta.",
+   "La llave hay debajo de la maceta."
+  ],
+  "answer": "B",
+  "explanation": "Position takes 'estar', and 'debajo de' means under. 'Encima de' would send your brother to look on top of the flowerpot."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-4.1.2",
+  "difficulty": "Standard",
+  "prompt": "You write to a Spanish friend: «The shop opens at half past nine and closes at a quarter to eight.» Which version is right?",
+  "options": [
+   "La tienda abre a las diez y media y cierra a las ocho menos cuarto.",
+   "La tienda abre a las nueve y media y cierra a las ocho y cuarto.",
+   "La tienda abre a las nueve menos media y cierra a las siete y cuarto.",
+   "La tienda abre a las nueve y media y cierra a las ocho menos cuarto."
+  ],
+  "answer": "D",
+  "explanation": "Spanish adds the half hour to the hour that has passed ('nueve y media') and takes the quarter from the next one ('ocho menos cuarto')."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-4.1.2",
+  "difficulty": "Standard",
+  "prompt": "You are writing a caption for a photo of your street. You want to say that there are three trees. Which is correct?",
+  "options": [
+   "Hay tres árboles.",
+   "Están tres árboles.",
+   "Son tres árboles en la calle.",
+   "Hay los tres árboles."
+  ],
+  "answer": "A",
+  "explanation": "'Hay' is used to say that something exists, for one thing or several, and it is not followed by 'los'. English 'there are' tempts learners to use 'están' or 'son'."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-4.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "You read this fact file on a class noticeboard: «Quito está en Ecuador. Es la capital del país. Es a 2.850 metros de altitud. Tiene un centro histórico muy bonito.» Which correction does it need?",
+  "options": [
+   "«Quito es en Ecuador» instead of «Quito está en Ecuador»",
+   "«Está a 2.850 metros» instead of «Es a 2.850 metros»",
+   "«Está la capital» instead of «Es la capital»",
+   "«Es un centro histórico» instead of «Tiene un centro histórico»"
+  ],
+  "answer": "B",
+  "explanation": "Altitude, like any location, is expressed with 'estar a'. 'Es la capital' is right because it says what Quito is, and 'está en Ecuador' already says correctly where it is."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-4.1.2",
+  "difficulty": "Intro",
+  "prompt": "You are packing for a weekend in the mountains. Write a list in Spanish of five things that you are going to take. Do not write names of people or places.",
+  "marks": 5,
+  "model_answer": "una linterna\nunas botas\nun jersey\nuna botella de agua\nun saco de dormir",
+  "mark_scheme": "One mark for each different suitable item in recognisable Spanish, up to five (5)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-4.1.2",
+  "difficulty": "Standard",
+  "prompt": "A Spanish-speaking family is going to look after your hamster for a week. Write a note in Spanish with four short sentences. Say what it eats, when it eats, where it sleeps and one thing they must not do.",
+  "marks": 4,
+  "model_answer": "Come semillas y un poco de manzana. Come dos veces al día, por la mañana y por la noche. Duerme en su jaula. No le deis chocolate, por favor.",
+  "mark_scheme": "Food (1); time or frequency (1); place where it sleeps (1); something they must not do (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-4.1.2",
+  "difficulty": "Standard",
+  "prompt": "Write three sentences in Spanish for a school website for visitors from Chile. Use this information: 850 pupils; next to the river; uniform is grey and white.",
+  "marks": 3,
+  "model_answer": "Nuestro colegio tiene ochocientos cincuenta alumnos. Está al lado del río. El uniforme es gris y blanco.",
+  "mark_scheme": "850 pupils, with tiene or hay (1); next to the river, with está (1); grey and white uniform (1). Accept the number in figures."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-4.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "You are organising a second-hand clothes sale at school. Write the text of a poster in Spanish, in 40 to 50 words. Include the day and time, the place, what people can buy, how much things cost and what will happen to the money.",
+  "marks": 7,
+  "model_answer": "¡Gran mercadillo de ropa! El viernes 8 de mayo, de cuatro a siete de la tarde, en el gimnasio del colegio. Vendemos camisetas, chaquetas y zapatos de segunda mano. Cada prenda cuesta entre dos y cinco euros. El dinero es para comprar libros para la biblioteca. ¡Os esperamos!",
+  "mark_scheme": "Day and time, both needed (1); place (1); items for sale (1); price (1); use of the money (1); clear, suitable style for a poster (1); vocabulary and verbs mostly accurate (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-4.1.3",
+  "difficulty": "Intro",
+  "prompt": "You are writing about your holiday. Which ending completes the sentence sensibly?\n«Fuimos a la costa y ...»",
+  "options": [
+   "nos bañamos en el mar.",
+   "nos bañaremos en el mar.",
+   "bañarse en el mar.",
+   "nos bañamos en la nieve."
+  ],
+  "answer": "A",
+  "explanation": "The sentence needs another past verb that fits the coast. 'Bañaremos' is future, 'bañarse' has not been conjugated, and snow does not go with the seaside."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-4.1.3",
+  "difficulty": "Standard",
+  "prompt": "Which sentence about your daily routine is linked correctly?",
+  "options": [
+   "Me ducho y después de desayuno con mi padre.",
+   "Me ducho y después desayunar con mi padre.",
+   "Me ducho y después desayuno con mi padre.",
+   "Ducho y después me desayuno con mi padre."
+  ],
+  "answer": "C",
+  "explanation": "'Después' before a conjugated verb stands alone; 'después de' needs an infinitive or a noun. 'Ducharse' is reflexive here, while 'desayunar' is not."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-4.1.3",
+  "difficulty": "Standard",
+  "prompt": "You are writing about a camping trip: «Dormimos en una tienda, pero ...» Which ending fits the connector best?",
+  "options": [
+   "la montamos al lado de un lago.",
+   "estábamos muy cansados del viaje.",
+   "la tienda era de color azul y blanco.",
+   "no descansamos nada por los mosquitos."
+  ],
+  "answer": "D",
+  "explanation": "'Pero' introduces something unexpected or opposite: they went to bed but got no rest. The other endings do not contrast with sleeping in a tent: they simply add a detail or give a reason."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-4.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "You want to add one sentence to the end of this paragraph:\n«En Navidad vamos a casa de mis tíos. Mi tía prepara la cena y los niños decoramos la mesa. Después cantamos.»\nWhich sentence matches the paragraph in time and topic?",
+  "options": [
+   "Al final abrirán los regalos el año que viene.",
+   "Al final mi tía trabajaba en un banco.",
+   "Primero mi tía empieza a preparar la cena.",
+   "Al final abrimos los regalos y todos reímos."
+  ],
+  "answer": "D",
+  "explanation": "The paragraph describes what the family usually does, in the present and in order, so 'Al final abrimos...' closes it well. The others jump to next year, move to an unrelated topic or go back to a step already mentioned."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-4.1.3",
+  "difficulty": "Intro",
+  "prompt": "Write three sentences in Spanish about a member of your family. Say what the person is like, what he or she likes doing, and why you get on well. Link at least two ideas with a connector.",
+  "marks": 4,
+  "model_answer": "Mi tío Rafael es alto y muy gracioso. Le gusta arreglar motos viejas. Me llevo bien con él porque siempre tiene tiempo para mí.",
+  "mark_scheme": "What the person is like (1); what he or she likes (1); why you get on (1); a connector used correctly (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-4.1.3",
+  "difficulty": "Standard",
+  "prompt": "Write about a holiday on a farm in Spanish, in 60 to 70 words. Say\nwhere the farm was and who you went with\nwhat the weather was like\ntwo things you did\nwhat you did not like\nUse at least three different connectors.",
+  "marks": 8,
+  "model_answer": "En julio fui con mis padres a una granja en Asturias. Hacía sol por la mañana, pero llovía casi todas las tardes. El primer día di de comer a las gallinas y después aprendí a montar en burro. También hicimos mermelada con la dueña. No me gustó levantarme a las seis, porque estaba de vacaciones. Sin embargo, me encantaría volver el próximo verano con mi mejor amiga.",
+  "mark_scheme": "Place and companions (1); weather (1); first activity (1); second activity (1); something not liked (1); at least three connectors used correctly (1); past tenses mostly correct (1); vocabulary suitable and varied (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-4.1.3",
+  "difficulty": "Standard",
+  "prompt": "Look at these notes about a Saturday: 10:00 mercado con mamá; 12:00 lavar el coche; 14:00 comida en casa de los abuelos; 17:00 siesta (¡cansado!). Write a paragraph in Spanish in the past that uses all the notes. Link the sentences so that the order is clear and explain why you slept in the afternoon.",
+  "marks": 7,
+  "model_answer": "El sábado por la mañana fui al mercado con mi madre. Luego, a mediodía, lavé el coche. Más tarde comimos en casa de mis abuelos. Por la tarde dormí la siesta porque estaba muy cansado.",
+  "mark_scheme": "Mercado (1); coche (1); comida con los abuelos (1); siesta (1); reason with porque or como (1); at least two time connectors (1); verbs mostly correct in the past (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "SP-0530-4.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Your Spanish class is making a booklet called «Mi mundo».",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write two linked sentences in Spanish about your street or area. Include one good thing and one bad thing.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Write two linked sentences in Spanish about what you do there with your friends, with a time expression.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Write one sentence in Spanish that says how you would change your area and why.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) Mi calle es tranquila y tiene muchos árboles. Sin embargo, no hay ninguna tienda cerca.\n(b) Los viernes por la tarde quedo con mis amigos en la plaza. Allí charlamos y a veces jugamos al baloncesto.\n(c) Me gustaría tener un carril bici, porque hay demasiados coches.",
+  "mark_scheme": "(a) A good thing (1); a bad thing (1); a suitable connector (1). (b) An activity (1); a time expression (1); ideas linked (1). (c) A change (1); a reason (1); conditional or me gustaría used correctly (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-4.1.4",
+  "difficulty": "Intro",
+  "prompt": "You are writing an email to your Spanish friend Lola. Which opening is best?",
+  "options": [
+   "Estimada señora Lola:",
+   "Atentamente, Lola:",
+   "¡Hola, Lola! ¿Qué tal estás?",
+   "Un abrazo, Lola. ¿Cómo está usted?"
+  ],
+  "answer": "C",
+  "explanation": "An informal greeting and the 'tú' form suit a friend. 'Estimada señora' is for formal letters, and 'atentamente' and 'un abrazo' are used to close a message."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-4.1.4",
+  "difficulty": "Standard",
+  "prompt": "You are writing to a hotel manager to ask about a summer job. Which ending is suitable?",
+  "options": [
+   "Quedo a la espera de su respuesta. Atentamente,",
+   "Escríbeme pronto. Un beso,",
+   "Bueno, te dejo, que ceno. Chao,",
+   "Espero tu respuesta. Atentamente,"
+  ],
+  "answer": "A",
+  "explanation": "A formal email needs 'su' (usted) and a formal close. 'Espero tu respuesta. Atentamente' mixes the informal 'tu' with a formal ending."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-4.1.4",
+  "difficulty": "Standard",
+  "prompt": "Your friend Kike writes: «¿Quedamos el sábado para ver el desfile? ¿Dónde y a qué hora?» Which reply answers everything?",
+  "options": [
+   "Vale, nos vemos el sábado delante del ayuntamiento.",
+   "Vale, nos vemos a las once delante del ayuntamiento.",
+   "Vale, el desfile empieza a las once y es muy largo.",
+   "Vale, me encantan los desfiles, sobre todo el de mayo."
+  ],
+  "answer": "B",
+  "explanation": "Kike asks for a place and a time, and he has already named the day. One reply leaves out the time, one gives the time of the parade but no meeting place, and one gives neither."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-4.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "You are writing an article called «Mi pasión: la astronomía». In which order do these sentences make a connected text?\n1. Por eso, mis padres me regalaron un telescopio.\n2. Todo empezó una noche de agosto, cuando vi una estrella fugaz.\n3. Hoy lo uso todos los fines de semana.\n4. Desde aquel momento no dejaba de hacer preguntas sobre el cielo.",
+  "options": [
+   "2, 1, 3, 4",
+   "4, 2, 1, 3",
+   "2, 3, 4, 1",
+   "2, 4, 1, 3"
+  ],
+  "answer": "D",
+  "explanation": "'Todo empezó' opens the story and 'aquel momento' refers back to that night. The questions explain 'por eso' and the present, and 'lo' in 'lo uso' refers to the telescope."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-4.1.4",
+  "difficulty": "Standard",
+  "prompt": "Your friend Mireia is coming to stay with you for a weekend. Write her an email in Spanish, in 80 to 90 words. Include\nwhat your home is like\nwhat you are going to do on Saturday\nwhat she should bring and why\na question about food",
+  "marks": 12,
+  "model_answer": "¡Hola, Mireia!\n¡Qué ganas tengo de verte! Vivo en un piso pequeño, pero mi habitación es cómoda y hay una cama para ti. El sábado por la mañana vamos a ir a un museo de coches antiguos y por la tarde vamos a patinar sobre hielo con mis primos. Tienes que traer guantes y un jersey grueso, porque en la pista hace mucho frío. Mi padre quiere preparar una cena especial. ¿Qué te gusta comer? ¿Eres alérgica a algo? ¡Escríbeme pronto!\nUn abrazo,\nNadia",
+  "mark_scheme": "Content: home (1); plan for Saturday (1); a second detail of the plan (1); what to bring (1); why (1); question about food (1). Style: informal greeting and close with tú throughout (1); ideas linked with connectors (1); varied vocabulary (1). Accuracy: present verbs (1); future plans (1); agreement and spelling mostly correct (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-4.1.4",
+  "difficulty": "Intro",
+  "prompt": "Write a short message in Spanish to your friend Pau. Say that you cannot go to the gym today, give a reason and suggest another day.",
+  "marks": 3,
+  "model_answer": "Hola, Pau: Hoy no puedo ir al gimnasio porque tengo que cuidar a mi hermano. ¿Vamos el miércoles? ¡Hasta luego!",
+  "mark_scheme": "Cannot go to the gym today (1); a reason (1); another day suggested (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-4.1.4",
+  "difficulty": "Standard",
+  "prompt": "Write an article for your school magazine in Spanish, in 70 to 80 words, about a hobby that costs very little. Say what it is and how often you do it, how you began, what you need, and why you recommend it.",
+  "marks": 10,
+  "model_answer": "Mi pasatiempo favorito es la papiroflexia, es decir, hacer figuras de papel. La practico casi todas las noches antes de dormir. Empecé hace dos años, cuando mi vecina japonesa me enseñó a hacer una grulla. Solo necesitas papel y un poco de paciencia, así que es muy barato. Puedes usar incluso periódicos viejos. Os lo recomiendo porque es relajante y, además, ayuda a concentrarse. ¡Y las figuras son regalos muy originales!",
+  "mark_scheme": "Content: the hobby (1); how often (1); how it began (1); what is needed (1); why it is recommended (1). Style: suitable for an article for other pupils (1); ideas linked into a connected text (1); varied vocabulary (1). Accuracy: present and past verbs mostly correct (1); agreement and spelling mostly correct (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "SP-0530-4.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "You have seen this advertisement: «Buscamos jóvenes para trabajar en julio en nuestra tienda de recuerdos en Cádiz. Escriba a la señora Prieto.»",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write a suitable greeting and first sentence in Spanish that says why you are writing.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Write two sentences in Spanish about your experience and your languages.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Write one formal question in Spanish about the working hours and a suitable close.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) Estimada señora Prieto: Le escribo porque me interesa el trabajo en su tienda de recuerdos.\n(b) El verano pasado trabajé en la librería de mi tía y atendía a los clientes. Hablo inglés y español, y entiendo un poco de portugués.\n(c) ¿Podría decirme cuál es el horario de trabajo? Atentamente, Oliver Chan",
+  "mark_scheme": "(a) Formal greeting (1); reason for writing (1); usted form or neutral formal style (1). (b) Work or other relevant experience (1); languages (1); verbs accurate (1). (c) Question about hours (1); formal form such as podría or puede (1); formal close (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-4.1.5",
+  "difficulty": "Intro",
+  "prompt": "You are writing about something that you hope to do one day. Which sentence expresses a hope?",
+  "options": [
+   "Aprendí a pilotar un globo en 2023.",
+   "Me gustaría aprender a pilotar un globo.",
+   "Mi prima sabe pilotar un globo.",
+   "No me gustó nada el viaje en globo."
+  ],
+  "answer": "B",
+  "explanation": "'Me gustaría' with an infinitive says what you would like to do. The other sentences describe a past event, someone else's skill and a past opinion."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-4.1.5",
+  "difficulty": "Standard",
+  "prompt": "You write: «El viaje en barco fue horrible ...» Which ending gives a reason for the opinion?",
+  "options": [
+   "y duró desde las ocho hasta las doce.",
+   "aunque la tripulación era muy amable.",
+   "cuando fuimos a las islas en septiembre.",
+   "porque las olas eran enormes y me mareé."
+  ],
+  "answer": "D",
+  "explanation": "Huge waves and seasickness explain why it was horrible. The kind crew is a positive point that works against the opinion, and the other endings add only times."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-4.1.5",
+  "difficulty": "Standard",
+  "prompt": "Complete this sentence from a diary:\n«Ayer ... mi primera entrevista de trabajo. ... tan nervioso que ... mi propio número de teléfono.»",
+  "options": [
+   "tenía / Estuve / olvidaba",
+   "tuve / Estaba / olvidé",
+   "tuve / Era / olvidé",
+   "tuve / Estaba / olvidaré"
+  ],
+  "answer": "B",
+  "explanation": "The interview and forgetting the number are completed events (preterite); being nervous is the background state, with 'estar' in the imperfect. 'Era nervioso' would describe a permanent character."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-4.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Which paragraph gives an opinion, supports it and adds a plan?",
+  "options": [
+   "El curso de cerámica me encantó. Era los lunes y costaba treinta euros al mes.",
+   "El curso de cerámica me encantó porque era creativo. En otoño voy a hacer otro.",
+   "El curso de cerámica era creativo. Hice dos platos, una taza y un jarrón azul.",
+   "En otoño voy a hacer un curso de cerámica. Empieza en octubre y dura diez semanas."
+  ],
+  "answer": "B",
+  "explanation": "It has all three elements: 'me encantó' (opinion), 'porque era creativo' (reason) and 'voy a hacer otro' (plan). The other paragraphs give facts in place of the reason, the opinion or both."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-4.1.5",
+  "difficulty": "Standard",
+  "prompt": "Write a paragraph in Spanish, in 50 to 60 words, about a present that you were given and that disappointed you. Say what it was, who gave it to you, how you reacted, why you did not like it and what you did with it.",
+  "marks": 8,
+  "model_answer": "Cuando cumplí trece años, mi tío me regaló una corbata marrón. Le di las gracias y sonreí, pero por dentro estaba decepcionado. No me gustó porque nunca llevo corbata y el color era feísimo. La guardé en un cajón durante meses. Al final la usé para hacer un disfraz de pirata, y mi tío se rio mucho.",
+  "mark_scheme": "What it was (1); who gave it (1); reaction (1); reason for not liking it (1); what happened to it (1); ideas linked (1); preterite for events (1); imperfect or adjectives of feeling used correctly (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-4.1.5",
+  "difficulty": "Intro",
+  "prompt": "Complete these sentences in Spanish in your own words. Give a reason each time.\n1. De mayor quiero ser ... porque ...\n2. No me gustaría vivir en el desierto porque ...",
+  "marks": 3,
+  "model_answer": "1. De mayor quiero ser periodista porque me interesa la política.\n2. No me gustaría vivir en el desierto porque hace demasiado calor.",
+  "mark_scheme": "1 a job (1); a suitable reason for it (1); 2 a suitable reason (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-4.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Your Spanish school magazine asks: «¿Qué experiencia te ha cambiado?» Write 100 to 120 words in Spanish. Describe what happened, how you felt at the beginning and at the end, what you think of the experience now and why, and how it has affected your plans for the future.",
+  "marks": 15,
+  "model_answer": "Hace un año pasé una semana sin internet. Mi instituto organizó el proyecto y, la verdad, yo no quería participar. El primer día estaba de mal humor y miraba el bolsillo cada cinco minutos. El miércoles, sin embargo, empecé a leer una novela policíaca y no pude parar. También hablé más con mi hermana, que tenía problemas y yo no lo sabía. Al final de la semana me sentía tranquila y un poco orgullosa. Ahora creo que fue una experiencia muy útil, porque aprendí a escuchar. Desde entonces apago el móvil durante la cena. En el futuro me gustaría estudiar Psicología, y este verano voy a ir a un campamento donde no hay cobertura.",
+  "mark_scheme": "Content: what happened (1); a further detail of the event (1); feeling at the beginning (1); feeling at the end (1); opinion now (1); reason (1); effect on future plans (1). Range: preterite (1); imperfect (1); future or conditional structure (1); connectors that make the text flow (1); varied vocabulary, including feelings (1). Accuracy: verbs mostly correct (1); agreement mostly correct (1); spelling and accents mostly correct (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "SP-0530-4.1.5",
+  "difficulty": "Standard",
+  "prompt": "You are writing a blog in Spanish about learning to cook.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe your first attempt to cook something in two sentences. Say what you made and what went wrong.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Give your opinion of cooking lessons in schools with one reason.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Say which dish you hope to learn to make and why.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) La primera vez hice una paella para mis padres. Puse demasiada sal y nadie pudo comerla.\n(b) Creo que las clases de cocina son necesarias, porque muchos jóvenes solo comen platos preparados.\n(c) Espero aprender a hacer sushi, porque es mi comida favorita y comprarlo es caro.",
+  "mark_scheme": "(a) What was made (1); what went wrong (1); preterite used correctly (1). (b) Opinion (1); reason (1). (c) Dish with a structure for hopes such as espero or me gustaría (1); reason (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-4.1.6",
+  "difficulty": "Intro",
+  "prompt": "Which time expression completes this sentence?\n«... vamos a pintar el salón de verde.»",
+  "options": [
+   "La semana pasada",
+   "La semana que viene",
+   "Hace una semana",
+   "Anteayer"
+  ],
+  "answer": "B",
+  "explanation": "'Vamos a pintar' is a plan, so it needs a future time expression. The other three all point to the past."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-4.1.6",
+  "difficulty": "Standard",
+  "prompt": "You are writing about your cousin's wedding. Which sentence is completely correct?",
+  "options": [
+   "La novia llevaba un vestido precioso y los invitados estaban muy contentos.",
+   "La novia llevaba un vestido preciosa y los invitados estaban muy contentos.",
+   "La novia llevaba un vestido precioso y los invitados eran muy contento.",
+   "La novia llevaban un vestido precioso y los invitados estaba muy contentos."
+  ],
+  "answer": "A",
+  "explanation": "'Vestido' is masculine singular, 'invitados' is masculine plural, each verb agrees with its subject, and 'contento' takes 'estar' because it is a state."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-4.1.6",
+  "difficulty": "Standard",
+  "prompt": "You want to avoid repeating «el paquete»: «Recibí el paquete ayer y abrí el paquete enseguida.» Which version is best?",
+  "options": [
+   "Recibí el paquete ayer y lo abrí enseguida.",
+   "Recibí el paquete ayer y abrí lo enseguida.",
+   "Recibí el paquete ayer y la abrí enseguida.",
+   "Recibí el paquete ayer y le abrí enseguida."
+  ],
+  "answer": "A",
+  "explanation": "'Paquete' is a masculine direct object, so the pronoun is 'lo', and it goes before a conjugated verb. Putting it after the verb copies English 'opened it'."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-4.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Choose the verbs that complete the text:\n«Siempre ... miedo a los perros, pero desde que ... a Canela, mi vida ... mucho.»",
+  "options": [
+   "tuve / adoptaba / cambiaba",
+   "tenía / adoptaré / ha cambiado",
+   "tengo / adopté / cambiará",
+   "tenía / adopté / ha cambiado"
+  ],
+  "answer": "D",
+  "explanation": "The old, continuing fear is in the imperfect, the adoption is a single past event in the preterite, and 'ha cambiado' links the past to the present after 'desde que'."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-4.1.6",
+  "difficulty": "Standard",
+  "prompt": "A learner has written this. There are six mistakes in it. Copy the text in Spanish and correct them.\n«El mes pasado mi familia y yo fue a Roma. El hotel era cómoda, pero las camas era pequeñas. Visitamos muchas monumentos y comimos helados todos los días. El próximo año fuimos a Atenas porque me interesa los edificios antiguos.»",
+  "marks": 6,
+  "model_answer": "El mes pasado mi familia y yo fuimos a Roma. El hotel era cómodo, pero las camas eran pequeñas. Visitamos muchos monumentos y comimos helados todos los días. El próximo año vamos a ir a Atenas porque me interesan los edificios antiguos.",
+  "mark_scheme": "Fuimos (1); cómodo (1); eran (1); muchos (1); vamos a ir / iremos / vamos (1); me interesan (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-4.1.6",
+  "difficulty": "Intro",
+  "prompt": "Rewrite this sentence in Spanish twice: first about last Friday, then about next Friday. Begin with the time expression.\n«Los viernes como pescado con mi abuela.»",
+  "marks": 4,
+  "model_answer": "El viernes pasado comí pescado con mi abuela.\nEl viernes que viene voy a comer pescado con mi abuela.",
+  "mark_scheme": "El viernes pasado (1); comí (1); el viernes que viene / el próximo viernes (1); voy a comer / comeré (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-4.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Write 90 to 100 words in Spanish about food in your life. Say what you used to eat when you were small, what you ate yesterday, what you normally eat now and how you would like to change your diet. Include at least one comparison and one negative sentence.",
+  "marks": 12,
+  "model_answer": "De pequeño comía muy mal: solo quería macarrones y galletas, y nunca probaba las verduras. Mi madre se desesperaba. Ahora como de todo y desayuno fruta casi todos los días. Ayer, por ejemplo, comí sopa de calabaza y pescado a la plancha, y por la noche cené una ensalada enorme. Creo que la comida casera es mejor que la comida rápida, porque tiene menos grasa. Sin embargo, todavía bebo demasiados refrescos. En el futuro me gustaría dejar el azúcar y aprender a hacer mi propio pan. ¡Será difícil, pero voy a intentarlo!",
+  "mark_scheme": "Content: diet when small (1); food eaten yesterday (1); normal diet now (1); wish to change (1). Range: a comparison (1); a negative structure (1); connectors and varied food vocabulary (1). Accuracy: imperfect (1); preterite (1); present (1); conditional or future (1); agreement and spelling mostly correct (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "SP-0530-4.1.6",
+  "difficulty": "Standard",
+  "prompt": "Your friend Tamara is learning Spanish and asks you to improve her sentences by using more varied language.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "«La película es buena. El libro es muy bueno.» Write one sentence in Spanish that compares the two and avoids the word «bueno» in all its forms.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "«Tengo una amiga. Mi amiga vive en Malta.» Join these into one sentence with «que».",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "«Estudio italiano. Empecé hace tres años.» Write one sentence with «desde hace».",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) El libro es más interesante que la película.\n(b) Tengo una amiga que vive en Malta.\n(c) Estudio italiano desde hace tres años.",
+  "mark_scheme": "(a) A comparison in favour of the book (1); a suitable adjective other than bueno or mejor, with correct agreement (1). (b) Tengo una amiga que vive en Malta (1). (c) Estudio in the present (1); desde hace tres años (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-4.1.7",
+  "difficulty": "Intro",
+  "prompt": "Complete the sentence: «Llevo paraguas ... está lloviendo.»",
+  "options": [
+   "porque",
+   "pero",
+   "por eso",
+   "sin embargo"
+  ],
+  "answer": "A",
+  "explanation": "The rain is the reason for the umbrella, so 'porque' is right. 'Por eso' introduces a result and would work only the other way round: 'Está lloviendo; por eso llevo paraguas'."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-4.1.7",
+  "difficulty": "Standard",
+  "prompt": "Complete this text from a story: «Rosa buscó el anillo por toda la casa. ..., lo encontró en el congelador.»",
+  "options": [
+   "En primer lugar",
+   "Por ejemplo",
+   "Finalmente",
+   "Por un lado"
+  ],
+  "answer": "C",
+  "explanation": "Finding the ring ends a long search, so 'finalmente' (finally) fits. 'En primer lugar' would open a list and 'por un lado' would introduce one side of an argument."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-4.1.7",
+  "difficulty": "Standard",
+  "prompt": "Which sentence means the same as «Aunque estaba cansada, terminé el mural»?",
+  "options": [
+   "Estaba cansada porque terminé el mural.",
+   "Estaba cansada, pero terminé el mural.",
+   "Estaba cansada, así que terminé el mural.",
+   "Estaba cansada cuando terminé el mural."
+  ],
+  "answer": "B",
+  "explanation": "'Aunque' (although) contrasts two facts, just as 'pero' does. The other connectors make finishing the mural the cause, the result or simply the moment of being tired."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "SP-0530-4.1.7",
+  "difficulty": "ExamLevel",
+  "prompt": "Read this paragraph: «Me encanta mi monopatín, porque mi madre dice que es peligroso. Además, siempre llevo casco.» Which connectors make it logical?",
+  "options": [
+   "pero / Porque",
+   "así que / Por eso",
+   "aunque / Por ejemplo",
+   "pero / Por eso"
+  ],
+  "answer": "D",
+  "explanation": "The mother's worry contrasts with loving the skateboard ('pero'), and wearing a helmet is a result of the danger ('por eso'). 'Así que' would make the mother's warning a result of loving the skateboard, and 'por ejemplo' would make the helmet an example of nothing in the text."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-4.1.7",
+  "difficulty": "Intro",
+  "prompt": "Put these sentences in the right order and write them as one paragraph in Spanish. Add «primero», «luego» and «al final» in the right places.\nMetí la carta en el sobre.\nEché la carta en el buzón.\nEscribí la carta.",
+  "marks": 4,
+  "model_answer": "Primero escribí la carta. Luego metí la carta en el sobre. Al final eché la carta en el buzón.",
+  "mark_scheme": "Sentences in the logical order (1); primero with the first step (1); luego with the second (1); al final with the last (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-4.1.7",
+  "difficulty": "Standard",
+  "prompt": "Write a paragraph in Spanish, in 40 to 50 words, to explain why you prefer reading on paper or on a screen. Use «por un lado», «por otro lado», «además» and «por eso».",
+  "marks": 6,
+  "model_answer": "Por un lado, leer en una pantalla es práctico, porque puedes llevar cien libros en el bolso. Por otro lado, me cansa los ojos. Además, me encanta el olor de los libros nuevos. Por eso prefiero leer en papel, sobre todo en la cama.",
+  "mark_scheme": "Por un lado and por otro lado used for two contrasting points (1); a valid idea after each (1); además adds a point on the same side (1); por eso introduces a logical conclusion (1); clear preference (1); language mostly accurate (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "SP-0530-4.1.7",
+  "difficulty": "Standard",
+  "prompt": "Finish each sentence in Spanish in a way that fits the connector.\n1. Mi perro es viejo; sin embargo, ...\n2. Perdí el último tren, así que ...\n3. Voy a ahorrar dinero para ...\n4. Mientras mi hermano cocinaba, yo ...",
+  "marks": 4,
+  "model_answer": "1. Mi perro es viejo; sin embargo, corre como un cachorro.\n2. Perdí el último tren, así que dormí en casa de un amigo.\n3. Voy a ahorrar dinero para comprar una cámara.\n4. Mientras mi hermano cocinaba, yo ponía la mesa.",
+  "mark_scheme": "1 a contrast (1); 2 a result (1); 3 a purpose, with an infinitive or a noun (1); 4 an action at the same time, in a past tense (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "SP-0530-4.1.7",
+  "difficulty": "ExamLevel",
+  "prompt": "Read these notes for a report on a beach clean-up: «treinta voluntarios / viento muy fuerte / no cancelar / recoger 200 kilos de plástico / todos cansados pero contentos / repetir en otoño».",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write a connected report in Spanish in the past, in 45 to 60 words, that uses all the notes. Use at least four different connectors.",
+    "marks": 8
+   },
+   {
+    "label": "b",
+    "prompt": "Choose one connector from your report and explain in English what relationship it shows between the two ideas.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) El domingo treinta voluntarios fuimos a limpiar la playa. Hacía un viento muy fuerte, pero no cancelamos la actividad. Primero formamos grupos y después recogimos doscientos kilos de plástico. Al final todos estábamos cansados, aunque muy contentos. Como fue un éxito, vamos a repetir la experiencia en otoño.\n(b) «Pero» shows a contrast: the strong wind was a reason to cancel, and yet the activity went ahead.",
+  "mark_scheme": "(a) All the notes included (1); events in a logical order (1); one mark for each different connector used correctly, up to four (4); past tenses mostly correct (1); other language mostly correct (1). (b) Correct explanation of the relationship shown by the connector chosen (1)."
+ }
+]

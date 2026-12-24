@@ -1,0 +1,1489 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-7.1.1",
+  "difficulty": "Standard",
+  "prompt": "Country F is a high-income country where 84% of people already live in towns. Country G is a low-income country where 22% do. Why is the urban population of Country G likely to grow faster?",
+  "options": [
+   "A higher share of F's people have moved to the countryside",
+   "Cities in G already offer more jobs than those in F",
+   "Every low-income country has a larger population than F",
+   "Many people in G still live in rural areas and could move"
+  ],
+  "answer": "D",
+  "explanation": "When most people are already urban, few are left to move in. Country G has a large rural population that can migrate, and its youthful cities are also likely to have high natural increase. A low urban percentage does not mean that its cities are already rich in jobs."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-7.1.1",
+  "difficulty": "Standard",
+  "prompt": "City P grew from 2.0 million to 2.6 million people in ten years. City Q grew from 10.0 million to 11.5 million in the same period. What was the percentage growth of the faster-growing city?",
+  "options": [
+   "6%",
+   "15%",
+   "23%",
+   "30%"
+  ],
+  "answer": "D",
+  "explanation": "City P grew by 0.6 ÷ 2.0 × 100 = 30%. City Q added more people but grew by only 1.5 ÷ 10.0 × 100 = 15%. Dividing by the final population of City P gives 23%, which is a common slip."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-7.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "In one high-income country the population of the largest city fell slightly for 20 years. In the same period the largest city of a low-income country doubled in size.\n\nSuggest reasons for the difference in urban growth rates.",
+  "marks": 5,
+  "model_answer": "In the low-income country, large numbers of people were still moving from rural areas because farm incomes were low and the city offered a hope of paid work. Many of the migrants were young adults, so birth rates in the city were high while health care kept death rates down, and natural increase added even more people. The high-income country had already urbanised, so there were few rural people left to move. Some city residents probably left for smaller towns or villages because of high house prices, congestion and pollution, helped by good transport and working from home. Its low birth rate meant that births did not replace the people who left.",
+  "mark_scheme": "rural to urban migration to the city in the LIC (1); youthful population or falling death rate gives high natural increase in the LIC (1); HIC already highly urbanised so few rural migrants (1); counter-urbanisation from the HIC city (1); reason for counter-urbanisation, such as house prices, congestion or remote working (1); low birth rate or ageing population in the HIC (1); decline of industry in the HIC city (1). Maximum 4 if only one country is covered"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-7.1.2",
+  "difficulty": "Intro",
+  "prompt": "Which of these is a pull factor that attracts rural people to a city in a low-income country?",
+  "options": [
+   "Machines replacing farm labour",
+   "Farms divided between children",
+   "Harvests lost to drought",
+   "A wider choice of paid work"
+  ],
+  "answer": "D",
+  "explanation": "A pull factor is an attraction of the destination. Failed harvests, very small farms and mechanisation are all push factors, because they drive people away from the countryside."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-7.1.2",
+  "difficulty": "Standard",
+  "prompt": "In one year a city in a low-income country grew by 180 000 people. There were 130 000 births and 40 000 deaths in the city. How many of the extra people were added by net migration?",
+  "options": [
+   "50 000",
+   "90 000",
+   "140 000",
+   "270 000"
+  ],
+  "answer": "B",
+  "explanation": "Natural increase was 130 000 − 40 000 = 90 000. The rest of the growth, 180 000 − 90 000 = 90 000, came from net migration. Forgetting to take away the deaths gives 50 000."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-7.1.2",
+  "difficulty": "Standard",
+  "prompt": "Explain how environmental, economic and political factors can each cause people to leave rural areas and move to cities in low-income countries. Give one explained reason for each factor.",
+  "marks": 6,
+  "model_answer": "Environmental: repeated drought can cause crops to fail and animals to die, so families can no longer feed themselves and move to the city to survive. Economic: farm work is often seasonal and badly paid, while a city offers a chance of regular wages in factories or services, so people move to earn more. Political: fighting between armed groups can make villages unsafe, so people flee to cities, which are often better protected by the government.",
+  "mark_scheme": "environmental factor, such as drought, flooding or soil erosion (1); how it leads to movement, such as loss of food or income (1); economic factor, such as low farm wages or lack of jobs (1); linked to better prospects in the city (1); political factor, such as conflict or government spending concentrated in cities (1); linked to movement to the city (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-7.2.1",
+  "difficulty": "Standard",
+  "prompt": "A specialist heart hospital opens in a city of 5 million people but would not open in a town of 20 000. Which opportunity of urban living does this best illustrate?",
+  "options": [
+   "Hospitals are free to use for people who live in cities",
+   "A large population can support specialised services",
+   "City residents are healthier than people in small towns",
+   "City land is cheaper for buildings that need more space"
+  ],
+  "answer": "B",
+  "explanation": "Only a small share of people need a heart specialist, so a large population is needed to keep the hospital busy. City land is usually more expensive, and living in a city does not by itself make people healthier or treatment free."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-7.2.1",
+  "difficulty": "Intro",
+  "prompt": "A young musician moves from a farming village to a large city. Which benefit would be a cultural opportunity rather than an economic one?",
+  "options": [
+   "Earning a wage by teaching music in a school",
+   "Paying lower prices in competing music shops",
+   "Borrowing money to open a recording studio",
+   "Playing with people from many musical traditions"
+  ],
+  "answer": "D",
+  "explanation": "Meeting people with different traditions and sharing their music is a cultural opportunity. Wages, lower prices and business loans all concern income or spending, so they are economic."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-7.2.1",
+  "difficulty": "Intro",
+  "prompt": "Describe four opportunities that living in a city can offer to a family that has moved from a remote rural area.",
+  "marks": 4,
+  "model_answer": "There is a wider range of jobs, so both parents may be able to earn a regular wage. Children can attend secondary schools and universities that are close to home. The family can use cinemas, sports grounds and parks in their free time. They can also buy a greater variety of goods, because the city has markets and shopping centres that compete for customers.",
+  "mark_scheme": "any four: wider range of jobs (1); higher wages (1); better access to schools or universities (1); hospitals or clinics nearby (1); leisure such as sport, cinema or parks (1); greater choice of shops and goods (1); cultural events or mixing with different groups (1); homes with electricity (1); piped water (1); public transport (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-7.2.2",
+  "difficulty": "Standard",
+  "prompt": "In an unplanned settlement, 60 families share one tap and buy extra water from a tanker. Families in a rich district have piped water at a lower price per litre. What does this show?",
+  "options": [
+   "Rapid growth always lowers the price of basic services",
+   "Tanker water is cleaner, so people choose to pay for it",
+   "Unplanned settlements use more water than rich districts",
+   "Unequal access to services can make poverty worse"
+  ],
+  "answer": "D",
+  "explanation": "The poorest families pay more for a worse service, leaving less money for food and school. They normally use far less water than rich households, and they buy from tankers because they lack a pipe, not because the water is cleaner."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-7.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Thousands of people in a fast-growing city earn money by collecting and selling plastic, metal and paper from rubbish. The city plans to replace them with a single private company. Which statement gives the most balanced view of the present system?",
+  "options": [
+   "It creates no benefits, because informal jobs do not count as work",
+   "It provides income and recycling, but the work is unsafe and insecure",
+   "It provides safe work and removes all of the waste the city produces",
+   "It earns the city high taxes, but very little of the waste is recycled"
+  ],
+  "answer": "B",
+  "explanation": "Informal collectors reduce the waste sent to landfill and earn a living, but they face injury, disease and unreliable pay. Informal work is rarely taxed, and it does not collect everything."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-7.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Porto Selvo is an invented city in a middle-income country. Its population rose from 1.5 million to 3.6 million in 20 years. Now 40% of its people live in unplanned settlements, the average journey to work takes 95 minutes, and only 55% of household waste is collected.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the number of people who now live in unplanned settlements.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Explain two problems that are caused by the uncollected waste.",
+    "marks": 4
+   },
+   {
+    "label": "c",
+    "prompt": "Suggest how the growth of the city could also bring opportunities.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) 40% of 3.6 million = 0.4 × 3.6 = 1.44 million people.\n(b) Waste dumped in streets blocks drains, so heavy rain cannot flow away and homes are flooded. Rotting waste also attracts flies and rats, which spread diseases such as cholera and dysentery among people living nearby.\n(c) The growing population gives factories a large supply of workers, which may attract companies to the city. The same people are also customers, so new shops, bus services and repair businesses can start. The taxes paid by these businesses could be spent on better schools and water pipes.",
+  "mark_scheme": "(a) 1.44 million or 1 440 000 (1). (b) blocked drains (1) leading to flooding (1); pests such as rats or flies (1) spreading disease (1); polluted water (1) causing illness or killing fish (1); burning waste (1) causing air pollution and breathing problems (1). Maximum two problems. (c) large workforce attracts investment (1); larger market for goods and services (1); more tax income to improve services (1); new ideas, skills or cultural variety (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-7.2.3",
+  "difficulty": "Standard",
+  "prompt": "Houses are built on fields at the edge of a city. The next time it rains heavily, a village downstream floods for the first time. What is the most likely link?",
+  "options": [
+   "Water runs off roofs and roads faster than it ran off the fields",
+   "The new residents use so much water that the river level rises",
+   "Soil beneath the houses can now absorb more of the rainfall",
+   "Buildings make more rain fall over the edge of the city"
+  ],
+  "answer": "A",
+  "explanation": "Concrete and tarmac are impermeable, so less rain infiltrates and drains carry it quickly to the river. Household water use is small compared with storm rainfall, and covered soil absorbs less water, not more."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-7.2.3",
+  "difficulty": "Standard",
+  "prompt": "A farmer on the rural-urban fringe sells land to a housing developer. Which group is most likely to be harmed by the sale?",
+  "options": [
+   "Builders who have a contract for the houses",
+   "Farm workers who were employed on the land",
+   "The farmer, because land there loses value",
+   "Shopkeepers in the nearest suburban centre"
+  ],
+  "answer": "B",
+  "explanation": "The workers lose their jobs when farming ends. Builders and shopkeepers gain work or customers, and the farmer benefits because demand for building land on the fringe raises its price."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-7.2.3",
+  "difficulty": "Standard",
+  "prompt": "An out-of-town shopping centre, a motorway junction and 3000 homes have been built on farmland around the village of Eastholt, an invented place beside a growing city.\n\nExplain the negative and positive impacts that this urban sprawl may have on the village and the area around it.",
+  "marks": 6,
+  "model_answer": "Farmland is lost, so less food is produced locally and some farm workers lose their jobs. Hedgerows and woods are removed, which destroys habitats for birds and insects. Traffic to the shopping centre causes noise and air pollution in a village that used to be quiet. The new homes may attract wealthy commuters, so house prices rise and young villagers cannot afford to stay. On the other hand, the shopping centre provides jobs for local people. The larger population may also keep the village school open and support a better bus service.",
+  "mark_scheme": "loss of farmland or local food (1); loss of farm jobs (1); loss of habitats or wildlife (1); more traffic or congestion (1); noise or air pollution (1); more surface runoff or flood risk (1); higher house prices push out local people (1); loss of village character (1); jobs in shops or construction (1); more customers or pupils support local services (1); better roads or public transport (1). Maximum 5 if only negative or only positive impacts are given"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-7.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A city charges cars \\$8 to enter its centre. Traffic falls by 20%, but some low-paid night cleaners now struggle to reach work. Which change would best improve both the environmental and the social success of the scheme?",
+  "options": [
+   "Raising the charge so that traffic falls even further",
+   "Ending the charge so that every car can enter free",
+   "Using the income to run cheap buses through the night",
+   "Using the income to build more parking in the centre"
+  ],
+  "answer": "C",
+  "explanation": "Cheap night buses help the cleaners and give drivers another reason to leave cars at home. A higher charge would harm low earners more, while free entry or extra parking would bring traffic back."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-7.3.1",
+  "difficulty": "Standard",
+  "prompt": "Copenhagen's Finger Plan of 1947 guided new building along railway lines, with green land kept between the 'fingers'. Which aim of sustainable urban growth did this design serve best?",
+  "options": [
+   "Letting suburbs grow near public transport while protecting open land",
+   "Moving most of the city's jobs into factories on the green land",
+   "Making every suburb an equal distance from the city centre",
+   "Stopping the city from growing by banning all building in new suburbs"
+  ],
+  "answer": "A",
+  "explanation": "Homes close to stations make it easier to travel without a car, and the green wedges limit sprawl. The plan shaped growth rather than stopping it."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-7.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A city council in a low-income country is considering two strategies for its unplanned settlements.\nStrategy 1: clear the settlements and move families to new flats 18 km from the centre.\nStrategy 2: give residents legal rights to their plots, and add water pipes, drains and paved paths.\n\nEvaluate the two strategies and decide which is more sustainable.",
+  "marks": 7,
+  "model_answer": "Strategy 1 would give families solid homes with electricity and toilets, and the cleared land could be used for new roads or offices. However, the flats are far from the jobs that many people walk to, so bus fares could take a large part of their income. Communities would also be broken up, and new flats are expensive, so only some families would be housed. Strategy 2 is cheaper per family, so the council can help more people. Residents keep their jobs and neighbours, and legal rights encourage them to improve their own homes because they no longer fear eviction. Its weakness is that houses may remain overcrowded, and some may stand on steep or flood-prone land. Overall, Strategy 2 is more sustainable because it improves health at a cost the council can afford without destroying livelihoods, although homes in dangerous places would still need to be moved.",
+  "mark_scheme": "Strategy 1 strength, such as solid homes with services (1); Strategy 1 weakness, such as distance from jobs or high cost (1); effect of the weakness on families (1); Strategy 2 strength, such as low cost or community kept together (1); effect of the strength, such as residents investing in their homes (1); Strategy 2 weakness, such as overcrowding or unsafe sites (1); reasoned judgement that refers to sustainability (1). Maximum 4 if only one strategy is evaluated"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-7.3.2",
+  "difficulty": "Standard",
+  "prompt": "In 2004 the city of Medellín, Colombia, opened a cable car linking poor hillside districts to its metro. Some residents had spent more than two hours travelling to work. How did the cable car increase opportunities most directly?",
+  "options": [
+   "It gave hillside families new homes on flatter land",
+   "It stopped rural people from migrating to the city",
+   "It moved the city's main factories up to the hillsides",
+   "It put more jobs within reach of people on the hillsides"
+  ],
+  "answer": "D",
+  "explanation": "The problem was access: steep, winding streets cut the districts off from work and services. A quick link to the metro let residents travel to more jobs. The cable car itself neither moved employers nor housed people."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-7.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Dhaka, Bangladesh, opened its first metro line in December 2022. It cut a cross-city journey of about two hours by road to less than 40 minutes. Which finding would do most to show that the line is NOT a complete answer to the city's transport problems?",
+  "options": [
+   "Many of the poorest residents cannot afford the fares",
+   "Trains carry several hundred thousand people a day",
+   "Many office workers have stopped travelling by car",
+   "Trains on the line run on electricity rather than petrol"
+  ],
+  "answer": "A",
+  "explanation": "A strategy is only a partial success if it leaves out the people with the greatest need. The other three facts describe benefits: cleaner power at street level, fewer cars and high use."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-7.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Choose one named urban area that has grown. Name it before you answer.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain two causes of its growth.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Describe two challenges that growth has brought.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Evaluate the strategies used to manage its growth. Consider how sustainable they are.",
+    "marks": 5
+   }
+  ],
+  "model_answer": "Lagos, Nigeria.\n(a) Many people have moved to Lagos from rural Nigeria because the city has the country's main ports and many of its companies, so there is more chance of finding paid work. Natural increase is also important. Many migrants are young adults who have children in the city, and clinics help more babies to survive, so births are far higher than deaths.\n(b) Many people live in unplanned settlements such as Makoko, where houses stand on stilts above polluted water. The city also produces so much waste that large dumps such as Olusosun are now surrounded by homes.\n(c) A bus rapid transit system began in 2008. Its buses have separate lanes on parts of the route, so they avoid some of the traffic, and one bus replaces many cars. This is affordable for the city, but buses are crowded and cannot meet demand. In September 2023 the first section of the Blue Line railway opened between Marina and Mile 2. It is faster than travelling by road, but the first 13 km serve only a small part of a huge city. Overall, public transport is a sustainable approach because it reduces traffic for each passenger. It has not solved the city's problems, because the network is still small and transport alone does not improve housing in places such as Makoko.",
+  "mark_scheme": "(a) two causes, each identified (1) and explained for the named area (1); second cause identified (1) and explained (1). (b) any two challenges, such as unplanned settlements (1); traffic congestion (1); waste (1); air or water pollution (1); lack of clean water (1); unemployment (1); inequality (1). (c) strategy described with detail from the area (1); success of the strategy (1); limitation of the strategy (1); second strategy or further evaluation (1); supported judgement about sustainability (1). Maximum 8 of 11 marks if no urban area is named"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-8.1.1",
+  "difficulty": "Intro",
+  "prompt": "What does the infant mortality rate measure?",
+  "options": [
+   "Babies who die before they are born per 1000 women in a year",
+   "Deaths of babies under one year old per 1000 people in a year",
+   "Deaths of babies under one year old per 1000 live births in a year",
+   "Deaths of children under five years old per 1000 people in a year"
+  ],
+  "answer": "C",
+  "explanation": "It compares the deaths of babies in their first year with the number of live births, not with the whole population. A high rate suggests poor health care, water supply or nutrition."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-8.1.1",
+  "difficulty": "Intro",
+  "prompt": "A country wants one figure that combines health, education and income. Which indicator should it use?",
+  "options": [
+   "Gross national income per person",
+   "Average life expectancy",
+   "Adult literacy rate",
+   "Human Development Index"
+  ],
+  "answer": "D",
+  "explanation": "The Human Development Index combines life expectancy, years of schooling and gross national income per person. Each of the other indicators covers only one of these."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "GG-0460-8.1.1",
+  "difficulty": "Standard",
+  "prompt": "Country K has a GDP of \\$96 billion and 32 million people. During the year its citizens and companies abroad sent home \\$6 billion of income, and \\$14 billion of income earned in the country was sent to other countries.\n\nCalculate the GDP per person and the GNI per person, and state why the GNI is lower.",
+  "marks": 4,
+  "model_answer": "GDP per person = \\$96 billion ÷ 32 million = \\$3000.\nGNI = 96 + 6 − 14 = \\$88 billion.\nGNI per person = \\$88 billion ÷ 32 million = \\$2750.\nThe GNI is lower because more income leaves the country, for example as the profits of foreign companies, than is earned abroad and sent home.",
+  "mark_scheme": "GDP per person \\$3000 (1); GNI \\$88 billion (1); GNI per person \\$2750 (1); more income flows out of the country than comes in from abroad (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-8.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Country X has a GNI per person of \\$9000 and a life expectancy of 63. Country Y has a GNI per person of \\$4000 and a life expectancy of 76. What is the best conclusion?",
+  "options": [
+   "Raising income makes the average life in a country shorter",
+   "Income alone does not show how well people live in a country",
+   "Life expectancy must have been measured wrongly in Y",
+   "Country X is more developed because its income is higher"
+  ],
+  "answer": "B",
+  "explanation": "Country Y turns a lower income into longer lives, perhaps by spending on basic health care or sharing income more equally. Two countries cannot prove that income shortens life, and a difference like this is no reason to reject the data."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-8.1.2",
+  "difficulty": "Standard",
+  "prompt": "In a low-income country, most families grow their own food and exchange work with neighbours. Why might GDP per person underestimate their standard of living?",
+  "options": [
+   "Goods and work that are not sold are usually hard to count",
+   "Food grown at home is worth less than food from a shop",
+   "Farm families are not included in the country's population",
+   "GDP counts only the goods that are exported from a country"
+  ],
+  "answer": "A",
+  "explanation": "GDP is based mainly on recorded production that is bought and sold, so home-grown food and unpaid work may be missed or only estimated. GDP includes goods sold inside the country as well as exports."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-8.1.2",
+  "difficulty": "Standard",
+  "prompt": "Three invented countries have these indicators.\nAlvenia: GNI per person \\$48 000; doctors per 1000 people 4.1; adult literacy 99%.\nBrevia: GNI per person \\$7200; doctors per 1000 people 1.6; adult literacy 93%.\nCorvia: GNI per person \\$900; doctors per 1000 people 0.1; adult literacy 58%.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the relationship between GNI per person and the other two indicators.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Suggest one reason why Corvia has so few doctors.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why averages like these may give a misleading picture of life in Brevia.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) As GNI per person rises, both the number of doctors and the adult literacy rate rise. The increase in literacy is smaller between Brevia and Alvenia, because the rate cannot go above 100%.\n(b) The government of Corvia collects little tax from people on low incomes, so it cannot afford to train and pay many doctors.\n(c) A national average hides differences within the country. A small number of very rich people could raise the average income while most families earn far less than \\$7200. Doctors may also be concentrated in the cities, so people in rural parts of Brevia might have to travel for hours to find one.",
+  "mark_scheme": "(a) positive relationship, both rise with GNI (1); further detail, such as figures or the smaller rise in literacy at high income (1). (b) valid reason, such as low government income, few medical schools or emigration of doctors (1); explained (1). (c) averages hide inequality (1); income example, such as a rich minority raising the mean (1); difference between areas or groups, such as urban and rural or men and women (1); data may be old or inaccurate (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-8.1.3",
+  "difficulty": "Standard",
+  "prompt": "Which change would improve a person's quality of life without directly raising their standard of living?",
+  "options": [
+   "Air pollution falls in the district where they live",
+   "They can afford to buy a car and a refrigerator",
+   "Their employer gives them a large rise in pay",
+   "The price of food falls while wages stay the same"
+  ],
+  "answer": "A",
+  "explanation": "Standard of living is about income and the goods and services a person can afford. Quality of life is wider and includes health, safety, freedom and the environment, so cleaner air improves it even when income does not change."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-8.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Two engineers earn the same salary. One lives in a city with high rents and a 90-minute journey to work, and the other lives in a small town with low rents and a 10-minute journey. Which statement is most likely to be correct?",
+  "options": [
+   "The town engineer has more spending money and more free time",
+   "Both have the same quality of life because they do the same job",
+   "Both have the same standard of living because their pay is equal",
+   "The city engineer has a higher income after paying for housing"
+  ],
+  "answer": "A",
+  "explanation": "Equal pay does not buy an equal life. After rent, the town engineer can afford more, and a short journey leaves more time for family and leisure."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-8.1.3",
+  "difficulty": "Standard",
+  "prompt": "Income in a mining town has doubled since a copper mine opened, but a survey finds that many residents think life there has become worse.\n\nExplain how both statements can be true.",
+  "marks": 4,
+  "model_answer": "Miners and shopkeepers now earn more, so families can buy better food, furniture and vehicles. Their standard of living has therefore risen. Quality of life also depends on things that money does not measure. Dust from the mine may cause breathing problems, and heavy lorries may make the streets noisy and dangerous. Rents may also have risen, so people who do not work at the mine could be worse off even though the average income has doubled.",
+  "mark_scheme": "higher income raises the standard of living (1); example of what it can buy (1); quality of life includes factors other than income (1); example of a negative change, such as pollution, noise, crime or long shifts (1); average hides people who have not gained or face higher prices (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-8.2.1",
+  "difficulty": "Standard",
+  "prompt": "A country has no coastline, and its exports must travel 1100 km through a neighbouring state to reach a port. How does this most directly slow its development?",
+  "options": [
+   "The neighbouring state owns the goods while they travel",
+   "Its people cannot be trained to work in modern industry",
+   "Landlocked countries are not allowed to join trade groups",
+   "High transport costs make its exports less competitive"
+  ],
+  "answer": "D",
+  "explanation": "Long journeys, border checks and port charges add to the price of exports, so the country earns less from trade. Landlocked countries can join trade groups and own what they send."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-8.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A country earns 80% of its export income from cocoa beans. It then buys chocolate and machinery from abroad. Why does this pattern tend to keep the development gap wide?",
+  "options": [
+   "Selling raw materials always earns more than selling goods",
+   "Countries that export crops are not able to import machinery",
+   "Cocoa beans are too heavy to be processed near the farms",
+   "Processing adds most of the value, and this happens elsewhere"
+  ],
+  "answer": "D",
+  "explanation": "Raw beans sell for much less than finished chocolate, so the profits and skilled jobs go to the country that processes them. The exporter is also exposed to sudden falls in the world price of one crop."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-8.2.1",
+  "difficulty": "Standard",
+  "prompt": "Explain how social, economic and environmental factors can each hold back the development of a country. Use a chain of cause and effect for each factor.",
+  "marks": 6,
+  "model_answer": "Social: if many girls leave school early, fewer adults have the skills for well-paid work, so companies find it harder to recruit and incomes stay low. Economic: a government with large debts must use its income to pay interest, so it has less to spend on roads, schools and hospitals. Environmental: a country that is hit by tropical storms every few years must repeatedly spend money on repairing homes and bridges, so there is less to invest in new industry.",
+  "mark_scheme": "social factor, such as poor education, health care or inequality for women (1); effect on development (1); economic factor, such as debt, trade in raw materials or lack of investment (1); effect on development (1); environmental factor, such as natural hazards, drought or being landlocked (1); effect on development (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-8.2.2",
+  "difficulty": "Intro",
+  "prompt": "In which region of the world are most low-income countries found?",
+  "options": [
+   "South-East Asia",
+   "Central America",
+   "Sub-Saharan Africa",
+   "Eastern Europe"
+  ],
+  "answer": "C",
+  "explanation": "Most of the countries that the World Bank classes as low income are in Africa south of the Sahara. Most countries in the other three regions are now classed as middle income or high income."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-8.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "An old map divides the world into a rich north and a poor south with a single line. Which fact gives the strongest reason to replace it with a map of LICs, MICs and HICs?",
+  "options": [
+   "Most countries in the southern hemisphere have become low income",
+   "Many countries once called poor now have middle or high incomes",
+   "Every country to the north of the line is now a high-income country",
+   "There are no longer any large differences in income between countries"
+  ],
+  "answer": "B",
+  "explanation": "A two-part division hides the large middle group, and countries such as Singapore and Chile are now high income. Large gaps still exist, and some countries north of the line are middle income."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-8.2.2",
+  "difficulty": "Standard",
+  "prompt": "Describe the global pattern of HICs, MICs and LICs. Refer to named continents or regions, and include one exception to the pattern.",
+  "marks": 4,
+  "model_answer": "Most HICs are in North America, western Europe and Australasia, with others in East Asia, such as Japan and South Korea. MICs are the largest group and are spread across Latin America, much of Asia and northern and southern Africa. LICs are concentrated in Sub-Saharan Africa. There are exceptions. For example, Afghanistan is an LIC in Asia, a continent where most countries are MICs or HICs.",
+  "mark_scheme": "HICs in North America, western Europe or Australasia (1); MICs across Latin America, much of Asia or north and south Africa (1); LICs concentrated in Sub-Saharan Africa (1); valid exception, such as Afghanistan as an LIC in Asia, Japan as an HIC in Asia or Seychelles as an HIC in Africa (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-8.3.1",
+  "difficulty": "Intro",
+  "prompt": "Which statement best defines sustainable development?",
+  "options": [
+   "Using aid from richer countries until a poorer country can pay for its own needs",
+   "Raising the income of a country as quickly as possible with modern technology",
+   "Protecting the natural environment by stopping the use of all natural resources",
+   "Meeting today's needs without harming the ability of future people to meet theirs"
+  ],
+  "answer": "D",
+  "explanation": "The key idea is balance between the needs of people now and those of people in the future. It allows resources to be used, provided that use can continue, and it does not mean stopping economic growth."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-8.3.1",
+  "difficulty": "Standard",
+  "prompt": "A forest grows 5000 m³ of new timber each year. A company plans to cut 8000 m³ a year, which would create 300 jobs. Why does the plan fail to meet the definition of sustainable development?",
+  "options": [
+   "Cutting any timber is harmful to the environment",
+   "The jobs would benefit only people living today",
+   "Timber would be used faster than it can be replaced",
+   "Forests should not be used by private companies"
+  ],
+  "answer": "C",
+  "explanation": "Each year the forest would lose 3000 m³ more than it grows, so later generations would have less timber and fewer jobs. Cutting 5000 m³ or less could be sustainable, because using a resource is not ruled out by the definition."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-8.3.1",
+  "difficulty": "Standard",
+  "prompt": "A mayor says, 'Our new road is sustainable because it will create jobs for the next two years.'\n\nExplain what is missing from the mayor's idea of sustainable development.",
+  "marks": 3,
+  "model_answer": "Sustainable development means meeting the needs of people today without damaging the ability of future generations to meet their own needs. The mayor mentions only an economic benefit, and it lasts for just two years. The mayor should also consider whether the road will damage the environment, for example by destroying habitats, and whether it will improve the lives of all groups in the community over many years.",
+  "mark_scheme": "needs of future generations must be considered or two years is too short (1); environmental effects must be considered (1); social effects or fairness must be considered (1); only an economic benefit is mentioned (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-8.3.2",
+  "difficulty": "Standard",
+  "prompt": "A village in a low-income country is given a water pump. Which feature would make the project most sustainable?",
+  "options": [
+   "A foreign engineer visits once a year to inspect it",
+   "The water is supplied free until the pump breaks down",
+   "Local people are trained and can buy spare parts nearby",
+   "The pump is the most advanced model that is available"
+  ],
+  "answer": "C",
+  "explanation": "The village can keep the pump working itself, so the benefits last. An advanced pump may be too costly to mend, and waiting a year for an engineer could leave people without clean water."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-8.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A bank gives small loans to rural women to start businesses. After five years most loans have been repaid, more daughters are in school, and some borrowers have cut down trees to make charcoal. How should the scheme be judged?",
+  "options": [
+   "Successful in every way, because most loans were repaid",
+   "Good for society and incomes but weaker on nature",
+   "Strong on environmental aims but weaker on the economy",
+   "Unsuccessful in every way, because some trees were lost"
+  ],
+  "answer": "B",
+  "explanation": "Income and schooling have improved, but charcoal making damages woodland. Sustainable development has social, economic and environmental sides, so a judgement should weigh all three instead of using one result."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-8.3.2",
+  "difficulty": "Standard",
+  "prompt": "The government of a low-income island nation wants to develop sustainably. It has reliable wind, damaged coral reefs and many young people without work.\n\nSuggest one economic, one social and one environmental strategy that suit this country. Explain how each would help.",
+  "marks": 6,
+  "model_answer": "Economic: it could build wind farms, so that less money is spent on importing oil and more can be invested at home. Social: it could offer free technical training to young people, so that they gain skills and can find work in building or maintaining the turbines. Environmental: it could create protected zones where fishing is banned around part of the reef, so that coral and fish stocks can recover and support fishing in the future.",
+  "mark_scheme": "economic strategy that suits the country (1); explained benefit (1); social strategy that suits the country (1); explained benefit (1); environmental strategy that suits the country (1); explained benefit (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-8.3.3",
+  "difficulty": "Intro",
+  "prompt": "A high-income country lends a low-income country money for a railway, but the trains and rails must be bought from companies in the lending country. What is this type of help called?",
+  "options": [
+   "Debt relief",
+   "Emergency aid",
+   "Fair trade",
+   "Tied aid"
+  ],
+  "answer": "D",
+  "explanation": "Aid is tied when the receiver must spend it in the donor country. It may build something useful, but the receiver cannot choose a cheaper supplier. Debt relief would reduce what the country already owes."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-8.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Uganda received debt relief from 1998 and spent more on primary education, and the number of children enrolled rose sharply. Which extra information would be most useful for judging whether education really improved?",
+  "options": [
+   "The names of the countries and banks that cancelled the debt",
+   "The total area of the country and the length of its roads",
+   "The number of pupils for each teacher and their reading results",
+   "The value of the debts still owed by neighbouring countries"
+  ],
+  "answer": "C",
+  "explanation": "More pupils is a success only if they learn. A sudden rise can overcrowd classes, so class size and results show quality as well as quantity. The other information says nothing about learning."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-8.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "'Trade reduces uneven development more effectively than aid.'\n\nTo what extent do you agree? Refer to both trade and aid, and reach a conclusion.",
+  "marks": 8,
+  "model_answer": "Trade can provide income year after year. A country that exports clothing creates jobs, earns foreign currency and collects taxes that can pay for schools. Workers gain skills, and the country does not depend on decisions made by donors. However, trade is not always fair. Many poorer countries sell raw materials whose prices can fall suddenly, and tariffs may be placed on their manufactured goods. Aid can reach people whom trade misses. After an earthquake, food and shelter are needed at once, and vaccines can save children in areas where companies would make no profit. Aid also has weaknesses. It may be tied to buying the donor's goods, it can be lost through corruption, and long-term aid may lead to dependency. Overall, I agree to a large extent, because trade can continue to raise incomes after aid ends. Even so, the poorest countries may first need aid for roads, health and education before they can trade successfully, so the two work best together.",
+  "mark_scheme": "advantage of trade, such as jobs or foreign currency (1); developed or explained (1); limitation of trade, such as falling prices or tariffs (1); advantage of aid, such as rapid help or health care (1); developed or explained (1); limitation of aid, such as tied aid, corruption or dependency (1); judgement that answers the question (1); judgement supported by a reason that compares the two (1). Maximum 4 if only one side is considered"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-8.3.4",
+  "difficulty": "Standard",
+  "prompt": "Botswana was very poor when it became independent in 1966. Diamonds were later discovered, and in recent years they have made up 70% or more of its exports. Why does its government now want other industries to grow?",
+  "options": [
+   "Exporting one product protects a country from recession",
+   "A fall in demand for diamonds harms the whole economy",
+   "Diamond mining has not earned any income for the state",
+   "Diamonds can be mined again after the supply has ended"
+  ],
+  "answer": "B",
+  "explanation": "Depending on one product is risky, and demand has fallen as cheaper laboratory-grown diamonds have become popular. Diamond income helped to pay for development, but the mines will not last for ever."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-8.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "From 1994 Bangladesh paid small stipends across the country to families whose daughters stayed at secondary school and remained unmarried. How could this raise the level of development in the long term?",
+  "options": [
+   "Boys would leave school early, so that more workers were available",
+   "Educated women tend to earn more and have fewer, healthier children",
+   "Families would keep more daughters at home to work on their farms",
+   "The stipends would replace the money earned from exporting clothing"
+  ],
+  "answer": "B",
+  "explanation": "Studies found that the stipend gave girls more years of schooling and that they married later. This supports higher earnings and better child health. The payments were far too small to replace export income."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-8.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Choose one named country that is classified as an MIC or an LIC. Name it before you answer.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain two reasons for its current level of development.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Describe one strategy that has been used to improve quality of life there.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Evaluate how successful strategies to raise economic development have been in your chosen country.",
+    "marks": 5
+   }
+  ],
+  "model_answer": "Bangladesh, an MIC.\n(a) Much of Bangladesh is a low-lying delta, so river floods and cyclones regularly destroy crops, homes and roads. Money must be spent on repairs instead of on new industry, which slows development. On the other hand, the country has a large workforce that accepts low wages. This attracted clothing companies, whose factories have provided jobs and raised the country's income from low to middle.\n(b) From 1994 the government paid stipends to families across the country so that girls would stay at secondary school. Girls who received them completed more years of education and tended to marry later.\n(c) The growth of the clothing industry has been very successful in raising income. Clothing makes up around 80% of exports, and millions of workers, many of them women, earn a wage that they could not earn on a farm. However, wages are low and safety has been poor. In 2013 the Rana Plaza building, which contained clothing factories, collapsed and more than 1100 people died. Depending on one industry is also risky, because orders fall when shoppers in Europe and North America spend less. Overall, the strategy has raised economic development, but its benefits would last longer if the country made a wider range of products and protected its workers.",
+  "mark_scheme": "(a) two reasons, first identified (1) and explained (1); second identified (1) and explained (1). (b) strategy described (1); detail or effect on quality of life (1). (c) strategy described with detail from the country (1); evidence of success (1); limitation (1); second limitation or second strategy evaluated (1); supported judgement (1). Maximum 8 of 11 marks if no suitable country is named"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-9.1.1",
+  "difficulty": "Intro",
+  "prompt": "A company makes electric bicycles. Which of its workers has a job in the quaternary sector?",
+  "options": [
+   "A shop assistant selling bicycles to customers",
+   "A scientist designing a longer-lasting battery",
+   "A worker welding the frames of the bicycles",
+   "A driver delivering bicycles to the shops"
+  ],
+  "answer": "B",
+  "explanation": "Quaternary work is based on knowledge, research and high technology. Welding is manufacturing, which is secondary, while delivery and selling are services in the tertiary sector."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-9.1.1",
+  "difficulty": "Intro",
+  "prompt": "Which list shows a primary, a secondary and a tertiary activity, in that order?",
+  "options": [
+   "Growing wheat, quarrying stone, making cement",
+   "Making cement, quarrying stone, selling houses",
+   "Quarrying stone, selling houses, making cement",
+   "Quarrying stone, making cement, selling houses"
+  ],
+  "answer": "D",
+  "explanation": "Quarrying takes a raw material from the Earth, cement making turns it into a product, and selling houses is a service. Growing wheat and quarrying are both primary."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-9.1.1",
+  "difficulty": "Intro",
+  "prompt": "Use the example of a loaf of bread to describe the difference between primary, secondary, tertiary and quaternary industries.",
+  "marks": 4,
+  "model_answer": "Primary industry obtains raw materials, such as when a farmer grows wheat. Secondary industry processes them, such as when a mill makes flour and a factory bakes it into bread. Tertiary industry provides services, such as a shop that sells the loaves. Quaternary industry uses research and specialist knowledge, such as when scientists develop a wheat that resists disease.",
+  "mark_scheme": "primary obtains raw materials, with a relevant example (1); secondary manufactures or processes, with a relevant example (1); tertiary provides a service, with a relevant example (1); quaternary involves research or knowledge, with a relevant example (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-9.1.2",
+  "difficulty": "Standard",
+  "prompt": "Employment in three countries is described here.\nCountry 1: primary 63%, secondary 9%, tertiary 28%.\nCountry 2: primary 2%, secondary 19%, tertiary 79%.\nCountry 3: primary 24%, secondary 32%, tertiary 44%.\nWhich order runs from the least to the most economically developed?",
+  "options": [
+   "2, 3, 1",
+   "1, 2, 3",
+   "1, 3, 2",
+   "3, 1, 2"
+  ],
+  "answer": "C",
+  "explanation": "The share of primary work normally falls as a country develops, while the share of tertiary work rises. Country 1 depends on farming, Country 3 is industrialising and Country 2 has a service economy."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-9.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "In a high-income country the share of workers in factories fell from 34% to 15% in 40 years, but the value of goods made in its factories rose. What best explains this?",
+  "options": [
+   "Factory workers had moved into farming, which is better paid",
+   "The country had stopped making goods and bought them abroad",
+   "Machines and robots allowed fewer workers to produce more",
+   "The number of people of working age in the country had halved"
+  ],
+  "answer": "C",
+  "explanation": "Automation raises the output of each worker, so jobs can fall while production increases. If all manufacturing had moved abroad, the value of goods made in the country would have fallen as well."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-9.1.2",
+  "difficulty": "Standard",
+  "prompt": "Explain why employment in primary industry falls, and employment in tertiary industry rises, as a country develops from an LIC to an HIC.",
+  "marks": 5,
+  "model_answer": "Farms begin to use tractors and other machines, so fewer workers are needed on the land. Factories open in towns and offer higher wages, which draws people away from farming. As incomes rise, people can afford more services, such as restaurants, banking and tourism, so more jobs are created in these industries. Governments also collect more tax and can employ more teachers and nurses. Later, some manufacturing moves to countries with lower wages or is automated, so an even greater share of workers is employed in services.",
+  "mark_scheme": "mechanisation reduces the need for farm workers (1); workers attracted to towns by higher wages (1); raw materials run out (1); raw materials are imported more cheaply (1); rising incomes increase demand for services (1); governments can pay for more education or health workers (1); manufacturing moves abroad (1); manufacturing is automated (1); better education gives people the skills for service work (1). Maximum 4 if only one sector is explained"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-9.1.3",
+  "difficulty": "Standard",
+  "prompt": "A cement works uses 1.5 tonnes of limestone to make each tonne of cement. Where would its transport costs normally be lowest?",
+  "options": [
+   "At an international airport",
+   "Near a university science park",
+   "Close to its largest market",
+   "Beside the limestone quarry"
+  ],
+  "answer": "D",
+  "explanation": "The limestone is heavy and loses weight as it is processed, so it is cheaper to move the finished cement than the raw material. A market location suits goods that gain weight or are fragile."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-9.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Before containers were used, a ship's cargo was loaded by hand, sack by sack. How did containerisation change where factories could be located?",
+  "options": [
+   "Factories had to be inside ports, because containers cannot travel by road",
+   "Factories had to be closer to their markets, because ships became smaller",
+   "Factories moved to raw materials, because containers cannot carry goods",
+   "Factories could be further from their markets, because transport became cheap"
+  ],
+  "answer": "D",
+  "explanation": "Standard boxes pass quickly between ships, trains and lorries, so handling costs and theft fell. Goods can therefore be made where labour is cheap and sent across the world."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-9.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A company wants a site for a factory that will make medical sensors for export.\nSite 1: near a university and an airport; land is expensive and wages are high.\nSite 2: beside a container port; land is cheap and there are many workers with little training.\nSite 3: near coalfields and a railway in a remote valley; the government will pay half of the building cost.\nThe sensors are small, light and very valuable. They are designed by engineers.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain why being near raw materials or a coalfield matters little for this factory.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "State which site you would recommend and justify your choice. Explain why you rejected the other two sites.",
+    "marks": 5
+   }
+  ],
+  "model_answer": "(a) The sensors use only small amounts of light materials, which are cheap to transport. Modern factories use electricity from the grid, so they do not need to be near coal.\n(b) I would choose Site 1. The company needs highly skilled engineers, and graduates from the university could be recruited. It could also share research with the university. The sensors are light and valuable, so they can be sent quickly by air, and the cost of land and wages is small compared with the value of the product. Site 2 is better for bulky goods made in large numbers, and its workers lack the training needed. Site 3 offers government money, but skilled workers may not want to live in a remote valley.",
+  "mark_scheme": "(a) small quantity or light materials are cheap to move (1); electricity from the grid means coal is not needed on site (1). (b) suitable site chosen with one reason linked to the product (1); second reason (1); second reason developed (1); reason for rejecting one other site (1); reason for rejecting the remaining site (1). Site 2 can be credited if it is well justified, for example by low costs and training offered by the company"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-9.2.1",
+  "difficulty": "Intro",
+  "prompt": "What is meant by globalisation?",
+  "options": [
+   "The growing links between countries that make the world more interconnected",
+   "The movement of all factories from low-income to high-income countries",
+   "The growth of towns and cities until they cover most of a country's land",
+   "The control of every country's trade and laws by a single world government"
+  ],
+  "answer": "A",
+  "explanation": "Globalisation is the process by which countries become more connected and dependent on each other through trade, movement, ideas and communication. Countries still have their own governments and laws."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-9.2.1",
+  "difficulty": "Standard",
+  "prompt": "A frost damages coffee plants in Brazil, and within weeks cafés in Finland raise their prices. Which part of the meaning of globalisation does this illustrate?",
+  "options": [
+   "Local events only have local effects",
+   "All countries share one culture",
+   "Countries depend on one another",
+   "Wealth is spread evenly between countries"
+  ],
+  "answer": "C",
+  "explanation": "The Finnish cafés rely on a crop grown on another continent, so an event in one place soon affects another. This interdependence is central to globalisation. It does not mean that wealth or culture is the same everywhere."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-9.2.1",
+  "difficulty": "Standard",
+  "prompt": "A student writes: 'Globalisation means that companies sell their products in other countries.'\n\nExplain why this definition is incomplete, and write a better one.",
+  "marks": 3,
+  "model_answer": "The student describes only international trade. Globalisation also includes the spread of culture and ideas, the movement of people and faster communication. A better definition is: the process by which countries become increasingly connected and dependent on each other through flows of goods, money, people and information.",
+  "mark_scheme": "definition refers only to trade (1); names another aspect, such as culture, migration, investment or communications (1); better definition that includes increasing connection or interdependence between countries (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-9.2.2",
+  "difficulty": "Standard",
+  "prompt": "A phone is designed in South Korea, uses lenses from Japan and is put together in Vietnam. Which feature of globalisation does this show most clearly?",
+  "options": [
+   "The spread of one culture around the world",
+   "An international division of labour",
+   "Protection of home industries by tariffs",
+   "Migration of workers between countries"
+  ],
+  "answer": "B",
+  "explanation": "Different stages of production take place in the countries that suit them best. It is the parts and tasks that move between countries, not the workers, and tariffs would make this kind of production harder."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-9.2.2",
+  "difficulty": "Standard",
+  "prompt": "Which change would weaken globalisation?",
+  "options": [
+   "A group of countries signs a free trade agreement",
+   "More people gain access to high-speed internet links",
+   "Many countries raise their taxes on imported goods",
+   "A bank in one country invests in firms in another"
+  ],
+  "answer": "C",
+  "explanation": "Tariffs make foreign goods dearer, so less is traded. Internet links, free trade agreements and foreign investment all increase flows between countries."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-9.2.2",
+  "difficulty": "Standard",
+  "prompt": "Describe four key features of globalisation. Give an example of the flow or link involved in each one.",
+  "marks": 4,
+  "model_answer": "International trade is growing, so goods such as clothing are sold far from where they are made. Money flows between countries when companies invest in factories abroad. People move more easily, as migrants and as tourists. Information spreads almost instantly through the internet, for example when a film or a news story is shared around the world.",
+  "mark_scheme": "four features, each with an example: trade in goods or services (1); investment or the growth of TNCs (1); movement of people (1); flow of information or faster communication (1); spread of culture (1); freer trade agreements (1); interdependence (1). Maximum 2 if no examples are given"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-9.2.3",
+  "difficulty": "Standard",
+  "prompt": "In March 2021 one container ship blocked the Suez Canal for six days. Factories in Europe then waited for parts from Asia. What does this show about the impact of globalisation on trade?",
+  "options": [
+   "Long supply chains can be disrupted by a single event",
+   "Shipping is too slow to be used in international trade",
+   "European factories no longer make any goods themselves",
+   "Trade between Asia and Europe stopped permanently"
+  ],
+  "answer": "A",
+  "explanation": "Factories that depend on distant suppliers and hold few spare parts are vulnerable to delays anywhere along the route. The canal reopened and trade continued, so the effect was serious but temporary."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-9.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "An embroidery group in a mountain village begins to sell on the internet to buyers in 20 countries. At the same time, village teenagers stop wearing the traditional clothing. What does this suggest about the impact of globalisation on culture?",
+  "options": [
+   "It can help a tradition to earn money while weakening its daily use",
+   "It has no effect on culture, because it is about trade alone",
+   "It always destroys local traditions as soon as they can be sold",
+   "It affects only the culture of the countries that buy the goods"
+  ],
+  "answer": "A",
+  "explanation": "The same connections that bring foreign customers also bring outside fashions. The impact is mixed, so a claim that globalisation always destroys culture, or never affects it, ignores half of the evidence."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-9.2.3",
+  "difficulty": "Standard",
+  "prompt": "Explain the impacts of globalisation on transport, communications and culture. Refer to one positive and one negative impact in your answer.",
+  "marks": 6,
+  "model_answer": "Transport: the growth of trade has led to larger container ships and more air freight. This has lowered the cost of moving each item, but it burns more fuel and adds carbon dioxide to the atmosphere. Communications: mobile phones and the internet allow offices in different continents to work together instantly, so companies can offer customer support from another country. Culture: people can enjoy food, music and films from around the world, but young people may use their own language less when most online content is in English.",
+  "mark_scheme": "transport impact (1); developed (1); communications impact (1); developed (1); culture impact (1); developed (1). Maximum 5 unless there is both a positive and a negative impact"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-9.2.4",
+  "difficulty": "Intro",
+  "prompt": "A sports shoe company has its headquarters in Germany and research centres in two high-income countries. Its shoes are made in Vietnam and Indonesia. Why does it usually keep its headquarters in a high-income country?",
+  "options": [
+   "Factory wages are lower there than in South-East Asia",
+   "Many skilled managers and financial services are there",
+   "Laws there do not allow offices to be moved abroad",
+   "Raw materials for making shoes are produced there"
+  ],
+  "answer": "B",
+  "explanation": "Decisions, finance and research need highly qualified staff and good business services. Low wages explain the location of the factories, not of the headquarters."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-9.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A TNC has the same car assembled in four countries, using parts from 15 others. Which event would harm this organisation most?",
+  "options": [
+   "Sudden border delays between the countries that supply it",
+   "A rise in the number of people who can afford a new car",
+   "A new trade agreement between the countries it works in",
+   "A fall in the cost of moving containers on large ships"
+  ],
+  "answer": "A",
+  "explanation": "Every car depends on many border crossings, so delays could stop the assembly lines. Cheaper shipping, freer trade and more customers would all help the company."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-9.2.4",
+  "difficulty": "Standard",
+  "prompt": "Describe how a transnational corporation (TNC) is usually organised around the world, and explain the reasons for this organisation.",
+  "marks": 5,
+  "model_answer": "A TNC operates in more than one country. Its headquarters are usually in a large city in an HIC, where there are skilled managers and good links with banks. Research and development is often placed near universities, because it needs scientists and engineers. Assembly is often located in LICs or MICs, where wages are lower, so the cost of production falls. Sales offices are found in many countries, so that products can be advertised and adapted to suit local customers.",
+  "mark_scheme": "operates in more than one country (1); headquarters usually in HICs (1); reason, such as skilled managers or financial services (1); research located near skilled workers or universities (1); factories often in LICs or MICs (1); reason, such as lower wages, tax breaks or fewer rules (1); sales offices or production near markets (1). Maximum 4 if no reasons are given"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-9.2.5",
+  "difficulty": "Standard",
+  "prompt": "A TNC opens a clothing factory with 4000 jobs. Which result shows the multiplier effect?",
+  "options": [
+   "Cafés and bus firms near the factory gain customers",
+   "The factory replaces some of its workers with machines",
+   "A local textile firm closes because it loses its staff",
+   "The factory sends its profits to its head office abroad"
+  ],
+  "answer": "A",
+  "explanation": "Factory workers spend their wages locally, which creates income and jobs in other businesses. Profits sent abroad are leakage, and the other two results reduce local employment."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-9.2.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A TNC earns \\$50 million profit from a mine in a low-income country. It pays 4% of this in tax and sends the rest abroad. The government had promised low taxes to attract the company. What is the strongest criticism of this arrangement?",
+  "options": [
+   "The country loses \\$50 million that it already had before the mine was opened",
+   "The government receives \\$48 million, but it does not spend the money at home",
+   "The company should not be allowed to earn any profit from a poor country",
+   "The country gains only \\$2 million in tax from a resource it cannot replace"
+  ],
+  "answer": "D",
+  "explanation": "4% of \\$50 million is \\$2 million, while \\$48 million leaves the country and the ore is used up. A fair criticism is about the size of the share, not about profit itself, and jobs would also need to be considered."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-9.2.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A TNC has run a large flower farm in a low-income country for 15 years. It employs 6000 people, mostly women, and has built a clinic. Wages are above the national average but too low for workers to save. Water in the nearby lake has fallen, and pesticides have been found in it.\n\nEvaluate the impacts of the TNC on the country.",
+  "marks": 7,
+  "model_answer": "The farm has clear economic and social benefits. It provides 6000 jobs with wages above the national average, and women gain an income of their own. Exports of flowers bring in foreign currency, and the clinic improves the health of workers and perhaps of their families. There are also costs. Workers cannot save, so they may remain close to poverty, and they could lose everything if the company moved to a cheaper country. The environmental impacts affect people who gain nothing from the farm. Fishing families may catch fewer fish because the water is lower and polluted. Overall, the impact is positive in the short term because so many people depend on the jobs. It will become negative if the lake continues to be damaged, so the government should charge for water and enforce limits on pesticides.",
+  "mark_scheme": "economic benefit, such as jobs or foreign currency (1); social benefit, such as the clinic or income for women (1); benefit developed (1); economic or social cost, such as low pay (1); second economic or social cost, such as risk of closure (1); loss of water (1); pollution of water (1); cost developed, such as the effect on fishing families (1); supported judgement (1). Maximum 7. Maximum 4 if only benefits or only costs are given"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-9.2.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Intel, a TNC that makes computer chips, opened a plant in Costa Rica in the late 1990s. In 2014 it announced that its assembly and testing work would move to Asia, with a loss of about 1500 jobs. It kept over 1000 staff in engineering and office work. What does this best show?",
+  "options": [
+   "TNCs always leave a country completely when costs begin to rise",
+   "A country gains nothing if a TNC reduces the size of its workforce",
+   "Assembly jobs can move away, while more skilled work may stay",
+   "TNCs prefer to keep factory work and to move engineers elsewhere"
+  ],
+  "answer": "C",
+  "explanation": "Assembly was moved because most buyers and suppliers were in Asia, but Costa Rica's educated workforce kept the more skilled work. The company did not leave completely, so an extreme conclusion does not fit the evidence."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-9.2.6",
+  "difficulty": "Standard",
+  "prompt": "In Plachimada, a village in Kerala, India, a Coca-Cola bottling plant closed in 2004 after protests. Residents said that their wells were drying up and that the water was polluted. What was the main conflict in this case?",
+  "options": [
+   "Local farmers against tourists who used most of the water",
+   "Industrial use of water against the needs of local people",
+   "Traditional drinks against the introduction of foreign foods",
+   "Factory wages against the higher pay offered in the cities"
+  ],
+  "answer": "B",
+  "explanation": "Bottling uses large amounts of groundwater, which villagers also needed for drinking and farming. The case shows that a TNC can bring jobs but also compete for a shared resource."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-9.2.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Choose one named country or area that has been affected by globalisation, and one named TNC that is located there. Name both before you answer.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe two impacts of globalisation on the country or area.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Assess whether the named TNC has brought more advantages than disadvantages.",
+    "marks": 6
+   }
+  ],
+  "model_answer": "Vietnam and Samsung.\n(a) Vietnam now makes goods for customers around the world, so exports such as phones and clothing have grown rapidly. This has created factory jobs and helped the country to become an MIC. Globalisation has also changed how people live. Many young people have left farming villages for industrial areas, where they buy foreign brands and use the internet to follow music and fashion from abroad.\n(b) Samsung employs more than 80 000 people in Vietnam, and many of them work in phone factories in Bac Ninh and Thai Nguyen. The company's products made up about 16% of the country's exports in 2023, so it earns a great deal of foreign currency. More Vietnamese firms have also become its suppliers, and there were about 300 of them by 2023. However, the country depends heavily on one company. If demand for phones falls or the company chooses another country, thousands could lose their jobs. Much of the profit also returns to South Korea, and much of the more valuable design work takes place there. Overall, I think the advantages have been greater because Vietnam has gained jobs, exports and skills, but it needs other industries to reduce the risk.",
+  "mark_scheme": "(a) two impacts, first identified (1) and developed (1); second identified (1) and developed (1). (b) advantage of the TNC (1); supported by detail specific to the place (1); second advantage (1); disadvantage (1); second disadvantage or development of the first (1); supported judgement (1). Maximum 7 of 10 marks if no country or TNC is named"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-9.3.1",
+  "difficulty": "Intro",
+  "prompt": "A country removes the need for a visa for visitors from 60 states, and arrivals double in three years. Which type of factor caused this growth in tourism?",
+  "options": [
+   "Physical",
+   "Political",
+   "Social",
+   "Economic"
+  ],
+  "answer": "B",
+  "explanation": "A government decision about who may enter is a political factor. Rising wages would be economic, longer holidays or changing fashions would be social, and beaches or wildlife would be physical."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-9.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Between 1990 and 2020 many people in middle-income countries took a foreign holiday for the first time. Which combination best explains this?",
+  "options": [
+   "Rising fuel prices and fewer direct flights",
+   "Falling disposable income and longer working hours",
+   "Shorter paid holidays and rising household size",
+   "Rising disposable income and falling real air fares"
+  ],
+  "answer": "D",
+  "explanation": "People need money left after paying for essentials, and cheaper flights bring more places within their budget. All the other combinations contain changes that would discourage travel."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-9.3.1",
+  "difficulty": "Standard",
+  "prompt": "Explain how changes in transport, in technology and in people's working lives have led to the growth of tourism.",
+  "marks": 6,
+  "model_answer": "Larger and more efficient aircraft and low-cost airlines have made flights faster and cheaper, so distant places can be reached by more people. The internet allows people to compare hotels, read reviews and book for themselves, which makes travel easier to organise. Social media also shows people places that they had never heard of. Many workers now have several weeks of paid holiday and higher incomes, so they have both the time and the money to travel more than once a year.",
+  "mark_scheme": "transport change, such as low-cost airlines or larger aircraft (1); link to more travel (1); technology change, such as online booking or social media (1); link to more travel (1); working life change, such as paid holiday, higher pay or early retirement (1); link to more travel (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-9.3.2",
+  "difficulty": "Standard",
+  "prompt": "In a fishing town, visitor numbers are rising quickly. Foreign companies have begun to build large hotels, and local people are losing control of the industry. Which stage of the Butler model does this describe?",
+  "options": [
+   "Development",
+   "Stagnation",
+   "Involvement",
+   "Exploration"
+  ],
+  "answer": "A",
+  "explanation": "Rapid growth, large outside investment and loss of local control are typical of development. In the involvement stage local people provide most of the facilities, and in stagnation visitor numbers stop growing."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-9.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A new resort was planned by a government and opened with 20 hotels in its first year. Why does it not fit the Butler model well?",
+  "options": [
+   "It missed the early stages of exploration and local involvement",
+   "It has foreign visitors, and the model covers only local visitors",
+   "It must already be in decline, because it has so many hotels",
+   "It can never stagnate, because it was planned by a government"
+  ],
+  "answer": "A",
+  "explanation": "The model assumes that a few visitors discover a place and that facilities grow slowly at first. A resort that is built all at once begins at the development stage. It may still stagnate later."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-9.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Visitor numbers to Sorvika Bay, an invented seaside resort, are listed here.\n1960: 2000. 1975: 40 000. 1990: 310 000. 2005: 520 000. 2015: 530 000. 2025: 410 000.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Identify the stage of the Butler model that Sorvika Bay had probably reached between 2005 and 2015. Give evidence.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Suggest two ways in which the resort could enter the rejuvenation stage.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain one strength and one limitation of using the Butler model to plan the future of the resort.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) Stagnation, because the number of visitors rose by only 10 000 in ten years after growing quickly before.\n(b) It could restore its old hotels and beach, or open a new attraction such as a water sports centre that brings visitors outside the summer.\n(c) A strength is that the model warns planners that growth will not continue for ever, so they can invest in new attractions before visitors leave. A limitation is that it is a general pattern based on typical resorts. It cannot show exactly when a stage will begin, and events such as a pandemic or an economic crisis may change visitor numbers suddenly.",
+  "mark_scheme": "(a) stagnation (1); supported by the figures, such as growth of only 10 000 in ten years (1). (b) any two suitable ideas, such as a new attraction (1); a cleaner beach or improved environment (1); modernised hotels (1); attracting a new type of visitor (1); extending the season (1). (c) strength, such as being simple or warning of decline (1); applied or explained (1); limitation, such as not fitting every resort or not giving a time scale (1); applied or explained (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-9.3.3",
+  "difficulty": "Intro",
+  "prompt": "A family pays \\$3000 for an all-inclusive beach holiday. Of this, \\$2100 goes to a foreign airline, tour operator and hotel company. What is the name for this problem?",
+  "options": [
+   "Seasonal employment",
+   "Carrying capacity",
+   "The multiplier effect",
+   "Economic leakage"
+  ],
+  "answer": "D",
+  "explanation": "70% of the money never reaches the destination or soon leaves it. The multiplier effect is the opposite: it happens when money is spent again within the local economy."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-9.3.3",
+  "difficulty": "Standard",
+  "prompt": "Which effect of tourism is a global problem rather than a local or national one?",
+  "options": [
+   "Hotels take water from a village's wells",
+   "Holiday homes raise rents in one town",
+   "Aircraft emissions add to climate change",
+   "A country relies on tourism for its income"
+  ],
+  "answer": "C",
+  "explanation": "Greenhouse gases from flights affect the climate of the whole world. Water shortages and rising rents are felt locally, while dependence on one industry is a national problem."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-9.3.3",
+  "difficulty": "Standard",
+  "prompt": "A cruise port on a small island receives 6000 visitors on some days and none on others. Most visitors stay for five hours and eat their meals on the ship.\n\nExplain the benefits and problems that this kind of tourism may bring to local people and to the island as a whole.",
+  "marks": 6,
+  "model_answer": "Local people can earn money by driving taxis, leading tours and selling crafts, and their spending helps other businesses. The island's government collects a fee from each ship, which could be spent on roads and clinics. However, work is unreliable because there are no visitors on some days. Passengers eat on board and stay for only five hours, so restaurants and hotels gain little. When 6000 people arrive at once, streets and beaches become crowded, and local people may find it hard to use their own town. Waste and fuel from ships can also pollute the sea and harm the island's coral and fishing.",
+  "mark_scheme": "jobs or income for local people (1); spending spreads through the economy (1); port fees or taxes for the government (1); irregular income (1); low spending because meals are taken on the ship (1); crowding or loss of access for residents (1); marine or air pollution (1); links to effects on fishing or wildlife (1). Maximum 5 if only benefits or only problems are given"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-9.3.4",
+  "difficulty": "Standard",
+  "prompt": "An old temple can safely hold 400 visitors at a time, but 1500 arrive at midday. Which strategy tackles the problem while keeping most of the income?",
+  "options": [
+   "Building a larger car park beside the main entrance",
+   "Selling timed tickets that spread visits through the day",
+   "Closing the temple to visitors for the next ten years",
+   "Advertising the temple more widely in other countries"
+  ],
+  "answer": "B",
+  "explanation": "The yearly number of visitors can stay high while the number inside at any one time remains below the limit. Closing the site removes the income, and the last two ideas would add to the crowding."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-9.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A lodge calls itself an ecotourism project. Which evidence would best support its claim?",
+  "options": [
+   "A share of profits funds wildlife patrols and local wages",
+   "Guests are flown by helicopter to a remote part of the forest",
+   "It is owned by a large hotel company with lodges worldwide",
+   "Its website has many photographs of forests and rare birds"
+  ],
+  "answer": "A",
+  "explanation": "Ecotourism should protect the environment and benefit local people. Photographs are only advertising, helicopters cause noise and emissions, and large foreign ownership may increase leakage."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-9.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A national park receives too many visitors in summer. It could limit the number of visitors each day, double its entry fee, or train local villagers as guides who must accompany every group.\n\nEvaluate these three strategies and decide which would manage tourism most sustainably.",
+  "marks": 7,
+  "model_answer": "A daily limit protects paths and wildlife directly, because numbers cannot go above the level that the park can cope with. However, nearby hotels and shops would lose customers on busy days. Doubling the fee would provide more money for conservation and might reduce crowding. Its weakness is that it is unfair, because wealthy tourists would still come while poorer citizens could be shut out of their own park. Using local guides creates jobs, so villagers gain from protecting the park, and guides can stop visitors from leaving the paths. On its own, though, it might not reduce the number of visitors enough. I would choose local guides as the main strategy because they bring social, economic and environmental benefits, but I would combine them with a daily limit in summer.",
+  "mark_scheme": "strength of the daily limit (1); weakness of the daily limit (1); strength of the higher fee (1); weakness of the higher fee (1); strength of local guides (1); weakness of local guides (1); reasoned decision linked to sustainability (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-9.3.5",
+  "difficulty": "Standard",
+  "prompt": "The Philippine island of Boracay was closed to tourists for six months in 2018, after untreated sewage had flowed into the sea. Which group probably paid the highest price in the short term?",
+  "options": [
+   "Fish living near the beach",
+   "Future visitors to the island",
+   "Tourists choosing a holiday",
+   "Local hotel and boat workers"
+  ],
+  "answer": "D",
+  "explanation": "Workers lost their income while the island was closed. Marine life and later visitors gained from cleaner water, and tourists could choose another destination."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-9.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Bhutan follows a policy of 'High Value, Low Volume' tourism and charges most foreign visitors a daily fee. What is a likely disadvantage of this strategy?",
+  "options": [
+   "Fewer visitors mean fewer customers for small guest houses",
+   "Large crowds of visitors wear away the paths to monasteries",
+   "The government earns no income to spend on public services",
+   "Low prices attract visitors who spend little in the country"
+  ],
+  "answer": "A",
+  "explanation": "The fee limits numbers and raises money for the state, which protects culture and nature. The cost is that businesses relying on a steady flow of visitors have fewer customers. Large crowds and low prices are what the policy is designed to avoid."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "GG-0460-9.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Choose one named country or area where tourism has grown. Name it before you answer.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain two reasons for the growth of tourism there.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Describe one benefit and one problem that tourism has caused.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Evaluate one or more strategies used to manage tourism sustainably there.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "The Maasai Mara in Kenya.\n(a) The area has a great variety of wildlife, including lions, elephants and the huge migrating herds of wildebeest, which visitors cannot see in their own countries. Transport has also improved. Tourists can fly to Nairobi and then take a small plane to an airstrip near their camp, so a journey that was once very long can be made quickly.\n(b) Tourism provides work for guides, drivers and camp staff. However, many vehicles may gather around one animal, which disturbs its hunting.\n(c) Conservancies have been created on land beside the national reserve. Tourism companies pay Maasai landowners a monthly rent, so families earn money by keeping the land open for wildlife. The number of beds and vehicles is limited, which reduces crowding. This is sustainable because both people and animals benefit. However, the rent depends on tourists continuing to visit, and those who own no land may gain little while losing places to graze their cattle. Overall, conservancies are more sustainable than uncontrolled growth, but the income should be shared more widely.",
+  "mark_scheme": "(a) two reasons, first identified (1) and explained (1); second identified (1) and explained (1). (b) benefit (1); problem (1). (c) strategy described for the named place (1); success explained (1); limitation explained (1); supported judgement about sustainability (1). Maximum 7 of 10 marks if no place is named"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.1.1",
+  "difficulty": "Intro",
+  "prompt": "A farm raises fish in tanks. Water containing waste from the fish is pumped to lettuces, which take in the nutrients, and the cleaned water returns to the fish. What type of farming is this?",
+  "options": [
+   "Hydroponics",
+   "Aeroponics",
+   "Aquaponics",
+   "Mixed farming"
+  ],
+  "answer": "C",
+  "explanation": "Aquaponics links fish farming with growing plants in water. Hydroponics also grows plants without soil, but its nutrients are added by the grower and there are no fish. In aeroponics the roots hang in the air and are sprayed."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.1.1",
+  "difficulty": "Standard",
+  "prompt": "A family in Laos grows rice and keeps a few chickens. It eats almost everything and sells a small surplus only in good years. How should the farm be classified?",
+  "options": [
+   "Pastoral and fully subsistence",
+   "Mixed and mainly subsistence",
+   "Mixed and mainly commercial",
+   "Arable and fully commercial"
+  ],
+  "answer": "B",
+  "explanation": "It is mixed because it has both crops and animals. The main aim is to feed the family, so it is subsistence, even though a little is sold in some years."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-10.1.1",
+  "difficulty": "Intro",
+  "prompt": "State the difference between each of these pairs of farming types:\narable and pastoral;\nsubsistence and commercial;\nhydroponics and aeroponics.",
+  "marks": 3,
+  "model_answer": "Arable farming grows crops, while pastoral farming raises animals. Subsistence farmers produce food mainly for their own families, while commercial farmers produce it to sell for profit. In hydroponics the roots grow in water that contains nutrients, while in aeroponics the roots hang in air and are sprayed with a mist of nutrients.",
+  "mark_scheme": "arable is crops and pastoral is animals (1); subsistence is for the family's own use and commercial is for sale (1); hydroponics uses nutrient-rich water and aeroponics uses a mist around roots in air (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.1.2",
+  "difficulty": "Intro",
+  "prompt": "In a farming system, which of these is a process?",
+  "options": [
+   "Wool sold to a mill",
+   "Rain falling on fields",
+   "Shearing the sheep",
+   "Grass on the hills"
+  ],
+  "answer": "C",
+  "explanation": "A process is work done on the farm to turn inputs into outputs. Wool is an output, while grass seed, pasture and rainfall are inputs."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.1.2",
+  "difficulty": "Standard",
+  "prompt": "A dairy farmer spreads cow manure on the fields where next year's cattle feed will grow. How does this fit into the farming system?",
+  "options": [
+   "An input is sold to another farm as an output",
+   "An output is returned to the system as an input",
+   "A physical input is turned into a human input",
+   "A process is removed from the farming system"
+  ],
+  "answer": "B",
+  "explanation": "Manure is a product of the cows that is used again to add nutrients to the soil. This feedback can reduce the need to buy fertiliser and reduces waste."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "GG-0460-10.1.2",
+  "difficulty": "Standard",
+  "prompt": "A wheat farmer spends \\$18 000 on seed and fertiliser, \\$9000 on fuel and machinery repairs and \\$13 000 on wages. The farm produces 220 tonnes of wheat, which sells for \\$240 a tonne.\n\nCalculate the profit. Then identify one human input and one output of this farming system.",
+  "marks": 4,
+  "model_answer": "Income = 220 × \\$240 = \\$52 800.\nTotal costs = \\$18 000 + \\$9000 + \\$13 000 = \\$40 000.\nProfit = \\$52 800 − \\$40 000 = \\$12 800.\nLabour is a human input, and wheat is an output.",
+  "mark_scheme": "income of \\$52 800 or costs of \\$40 000 (1); profit of \\$12 800 (1); human input, such as labour, fertiliser, seed, machinery or money (1); output, such as wheat, straw or profit (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.2.1",
+  "difficulty": "Intro",
+  "prompt": "Which pair of regions usually has the greatest difference in average daily calorie intake per person?",
+  "options": [
+   "Western Europe and Australasia",
+   "South Asia and Sub-Saharan Africa",
+   "North America and western Europe",
+   "North America and Sub-Saharan Africa"
+  ],
+  "answer": "D",
+  "explanation": "Average intake is among the highest in the world in North America and lowest in Sub-Saharan Africa. North America, western Europe and Australasia all have high intakes, while South Asia is also below the world average."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A country produces enough food to give each person 2700 kcal a day, but 20% of its people are undernourished. What is the most likely reason?",
+  "options": [
+   "The country does not grow enough food for its people",
+   "Every person in the country eats exactly 2700 kcal",
+   "Food cannot be grown in the climate of the country",
+   "Poor households cannot afford enough of the food"
+  ],
+  "answer": "D",
+  "explanation": "The average hides unequal access. There is enough food in total, but it goes to those who can pay for it, so poverty rather than production is the main cause."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-10.2.1",
+  "difficulty": "Standard",
+  "prompt": "Describe the global pattern of calorie intake, and explain two reasons for the variations between countries.",
+  "marks": 5,
+  "model_answer": "Average calorie intake is highest in HICs in North America and Europe. It is lowest in many LICs, especially in Sub-Saharan Africa, although many MICs, such as China, have seen a large increase. One reason is income. People in HICs can afford a wide variety of food, including meat and processed food, while poor families may be able to buy only basic cereals. A second reason is climate. In areas with unreliable rainfall, droughts can destroy harvests, and farmers who have no irrigation may have too little food until the next season.",
+  "mark_scheme": "high intake in HICs, such as North America or Europe (1); low intake in LICs, such as many in Sub-Saharan Africa (1); middle or rising intake in many MICs (1); reason identified (1); reason explained (1); second reason identified (1); second reason explained (1). Reasons may include income, climate, conflict, farming technology or trade. Maximum 3 for description and maximum 4 for reasons"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.2.2",
+  "difficulty": "Standard",
+  "prompt": "As incomes rise in a middle-income country, families eat more beef. Why does this cause demand for maize and soya beans to grow quickly as well?",
+  "options": [
+   "Cattle farms take over all of the land used for crops",
+   "Large amounts of crops are used to feed the cattle",
+   "Maize and soya beans become cheaper than grass",
+   "Families stop eating beef when they buy more crops"
+  ],
+  "answer": "B",
+  "explanation": "Several kilograms of feed are needed to produce one kilogram of beef, so a small rise in meat eating leads to a large rise in demand for crops."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Between two years a country's population rose by 10% and the food eaten by each person rose by 20%. By how much did its total food consumption rise?",
+  "options": [
+   "15%",
+   "22%",
+   "30%",
+   "32%"
+  ],
+  "answer": "D",
+  "explanation": "The two changes multiply: 1.10 × 1.20 = 1.32, a rise of 32%. Adding them to get 30% ignores the extra food eaten by the additional people."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-10.2.2",
+  "difficulty": "Standard",
+  "prompt": "Explain why the global production of food and the global consumption of food have both increased since 1960. Give two reasons for each.",
+  "marks": 4,
+  "model_answer": "Production has increased because high-yielding varieties of rice and wheat give larger harvests from each field. Irrigation and artificial fertilisers have also allowed farmers to grow crops where the land was once too dry or poor. Consumption has increased because the population of the world has more than doubled. Incomes have also risen in many countries, so people can afford to eat more, including more meat and dairy products.",
+  "mark_scheme": "any two for production: high-yielding or improved seeds (1); irrigation (1); fertilisers and pesticides (1); mechanisation (1); more land farmed (1). Any two for consumption: population growth (1); higher incomes (1); change to meat and processed food (1); more food available through trade or supermarkets (1). Maximum 2 for each side"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.2.3",
+  "difficulty": "Standard",
+  "prompt": "A dry country cannot expand its farmland because all of its fertile land is already used. Which strategy would increase its food supply without using more land?",
+  "options": [
+   "Planting varieties that give two harvests a year",
+   "Turning wheat fields into land for housing",
+   "Clearing hillside forests to make new fields",
+   "Letting fields rest without crops every other year"
+  ],
+  "answer": "A",
+  "explanation": "Quick-growing varieties raise the output of the land that is already farmed. Clearing forest expands the area, housing removes farmland, and leaving fields empty reduces the yearly harvest."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A farmer changes from flooding fields to drip irrigation. The harvest stays the same but water use falls by 40%. How could this increase the food supply of the district?",
+  "options": [
+   "The water saved could irrigate land that is now too dry",
+   "The farmer will be able to plant fewer seeds each year",
+   "The saved water will add nutrients to nearby fields",
+   "The crops will need less sunlight in order to ripen"
+  ],
+  "answer": "A",
+  "explanation": "Drip irrigation places water near the roots, so less evaporates. The harvest on this farm has not changed, so the gain comes from using the saved water elsewhere."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-10.2.3",
+  "difficulty": "Standard",
+  "prompt": "Two countries want to increase food supply. Country A is an HIC with cold winters and little farmland. Country B is an LIC with plenty of labour, little money and unreliable rain.\n\nSuggest one suitable strategy for each country and explain why it suits that country.",
+  "marks": 4,
+  "model_answer": "Country A could build heated greenhouses that use hydroponics. Vegetables could be grown all year in spite of the cold winters, and stacked layers would need little land. The country has the money to pay for this technology. Country B could build small stone walls and ponds to collect rainwater. This needs many workers but few expensive materials, and the stored water would keep crops alive when the rain fails.",
+  "mark_scheme": "suitable strategy for A, such as hydroponics, greenhouses or imported food (1); explained in relation to climate, land or wealth (1); suitable strategy for B, such as rainwater harvesting, drought-resistant seeds or shared tools (1); explained in relation to labour, cost or rainfall (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.2.4",
+  "difficulty": "Standard",
+  "prompt": "A supermarket in Norway sells fresh mangoes in January. Which development made this possible?",
+  "options": [
+   "A fall in the number of supermarkets in Europe",
+   "A shorter growing season in tropical countries",
+   "Refrigerated containers and fast freight links",
+   "Higher taxes on fruit from tropical countries"
+  ],
+  "answer": "C",
+  "explanation": "Cooling keeps fruit fresh on long journeys by sea or air, so shops can offer food out of season. Higher import taxes would discourage the trade."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.2.4",
+  "difficulty": "Standard",
+  "prompt": "A tomato grown in a heated greenhouse in a cold country costs \\$1.60 per kg to produce. The same tomato costs \\$0.70 per kg to grow in a warm country and \\$0.50 per kg to transport. Why does the cold country import tomatoes?",
+  "options": [
+   "Imported tomatoes cost \\$0.90 per kg less in total",
+   "Imported tomatoes cost \\$0.40 per kg less in total",
+   "The cold country is not able to grow any tomatoes",
+   "Transport costs more than growing tomatoes abroad"
+  ],
+  "answer": "B",
+  "explanation": "The total cost of imported tomatoes is \\$0.70 + \\$0.50 = \\$1.20, which is \\$0.40 below \\$1.60. The saving of \\$0.90 forgets the cost of transport."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-10.2.4",
+  "difficulty": "Standard",
+  "prompt": "Explain how each of these has helped to globalise the supply of food:\ntransnational food companies;\nrising incomes in many countries;\ntrade agreements between countries.",
+  "marks": 3,
+  "model_answer": "Transnational food companies buy crops wherever they are cheapest and sell the finished products in many countries. Rising incomes mean that more people can afford imported foods, such as avocados and coffee, and want a greater choice. Trade agreements reduce the taxes on imported food, so it becomes cheaper and more of it is traded.",
+  "mark_scheme": "companies buy, process and sell food in many countries (1); higher incomes increase demand for varied or out-of-season food (1); lower tariffs or fewer limits make imports cheaper (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.2.5",
+  "difficulty": "Standard",
+  "prompt": "Farmers in a dry district switch from millet for local markets to green beans for export. What is the main risk to people living there?",
+  "options": [
+   "Less local food and water may be left for poorer families",
+   "The beans will add too much water to rivers in the district",
+   "The district will stop earning any money from other countries",
+   "Jobs on farms will end, because beans grow without workers"
+  ],
+  "answer": "A",
+  "explanation": "Land and water that once supplied local markets now serve customers abroad. The farmers may earn more, but local food can become scarcer and dearer for people with low incomes."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "GG-0460-10.2.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A campaign tells shoppers to buy only local food in order to reduce 'food miles'. Which fact most weakens its argument that local food is always better for the climate?",
+  "options": [
+   "Heating a local greenhouse can release more CO₂ than shipping food",
+   "Food that travels a long way often needs a large amount of packaging",
+   "Food carried by air releases more CO₂ per kg than food carried by sea",
+   "Local farmers earn more when shoppers buy directly from their farms"
+  ],
+  "answer": "A",
+  "explanation": "Transport is only part of the total. Food grown in natural warmth and moved by ship can have a smaller carbon footprint than food from a heated greenhouse. The facts about air freight and packaging support the campaign."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "GG-0460-10.2.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Assess the impacts of the globalisation of food supplies on shoppers in high-income countries and on farmers in low-income countries.",
+  "marks": 6,
+  "model_answer": "Shoppers in HICs benefit from a greater choice of food throughout the year, and competition often keeps prices low. However, they may lose touch with local and seasonal foods, and their supplies can be interrupted by problems in distant countries. For farmers in LICs, exports can provide a higher income than local sales, which may pay for school or better seed. Not all farmers gain, though. Supermarkets have great buying power and may pay low prices or reject crops that do not look perfect, while small farmers may be unable to meet their rules. Overall, shoppers gain more reliably than farmers, because farmers carry most of the risk when prices fall or harvests fail.",
+  "mark_scheme": "benefit to shoppers, such as greater choice (1); second benefit to shoppers, such as lower prices (1); drawback for shoppers, such as dependence on imports (1); benefit to farmers, such as higher income (1); drawback for farmers, such as low or changing prices (1); one point developed (1); supported judgement comparing the two groups (1). Maximum 6. Maximum 3 if only one group is considered"
+ }
+]

@@ -1,0 +1,1542 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.1.1.3",
+  "difficulty": "Standard",
+  "prompt": "When α-particles were fired at a thin gold foil, only about 1 in 8000 was turned back through more than 90°. Which conclusion does this very small fraction support?",
+  "options": [
+   "The nucleus contains neutrons as well as protons",
+   "The electrons have most of the mass of the atom",
+   "The nucleus is very small compared with the atom",
+   "The gold foil absorbs most of the α-particles"
+  ],
+  "answer": "C",
+  "explanation": "Only an α-particle that passes very close to a nucleus is turned back. This happens to very few of them, so the nucleus must be a tiny target in a mostly empty atom. The α-particles that are not turned back pass through the foil; they are not absorbed."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.1.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "An early model of the atom had the positive charge and the mass spread evenly through the whole atom, with no nucleus. Which observation from the scattering of α-particles by a thin metal foil could this model not explain?",
+  "options": [
+   "A few α-particles rebound towards the source",
+   "Many α-particles are deflected by tiny angles",
+   "Some α-particles are not deflected at all",
+   "Most α-particles pass through the metal foil"
+  ],
+  "answer": "A",
+  "explanation": "Spread-out charge and mass could only push an α-particle very slightly off course. Turning one back needs a large force from a concentrated positive charge with a large mass, which is the nucleus. The other observations could be expected from either model."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-5.1.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A narrow beam of α-particles is aimed at a very thin sheet of silver in a vacuum. A detector is moved to different angles from the original direction of the beam. It records 62 000 counts per minute at 0°, 35 counts per minute at 60° and 2 counts per minute at 150°.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain what the reading at 0° shows about the structure of a silver atom.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain what the reading at 150° shows about the mass and the charge of the nucleus.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) Most of the α-particles went straight through without being deflected. They did not come near anything that could exert a large force on them, so most of the atom is empty space.\n(b) A few α-particles bounced back. To turn back a fast α-particle, the nucleus must have a much larger mass than the α-particle, so it contains most of the mass of the atom. The α-particle is positive and it was repelled, so the nucleus is also positively charged.",
+  "mark_scheme": "(a) most α-particles pass straight through undeflected (1); so the atom is mostly empty space (1).\n(b) a few α-particles are turned back (1); so the nucleus contains most of the mass of the atom (1); α-particles are positive and are repelled, so the nucleus is positive (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.1.1.2",
+  "difficulty": "Standard",
+  "prompt": "A neutral magnesium atom has 12 electrons. It becomes an ion that has 10 electrons. What is the relative charge on the ion, and how was the ion formed?",
+  "options": [
+   "+2, by gaining protons",
+   "−2, by losing electrons",
+   "+2, by losing electrons",
+   "−2, by gaining electrons"
+  ],
+  "answer": "C",
+  "explanation": "The atom has lost 2 electrons, so there are now 12 protons and only 10 electrons, giving a charge of +2. Losing electrons does not make the charge negative, because the electrons take negative charge away with them."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.1.1.2",
+  "difficulty": "Standard",
+  "prompt": "A particle found in sea water has 16 protons, 16 neutrons and 18 electrons. Which statement describes it?",
+  "options": [
+   "A positive ion, formed when an atom gained 2 electrons",
+   "A negative ion, formed when an atom gained 2 electrons",
+   "A negative ion, formed when an atom lost 2 protons",
+   "A positive ion, formed when an atom lost 2 electrons"
+  ],
+  "answer": "B",
+  "explanation": "There are 2 more electrons than protons, so the overall charge is negative. A neutral atom with 16 protons has 16 electrons, so it has gained 2. Ions form by gaining or losing electrons; the protons stay in the nucleus."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-5.1.1.2",
+  "difficulty": "Standard",
+  "prompt": "An α-particle passes close to a nitrogen atom in the air and removes one electron from it. The electron then joins a neutral oxygen molecule.\n\nState the type of charge on each of the two ions that are formed, and explain how each one gets its charge.",
+  "marks": 4,
+  "model_answer": "The nitrogen ion is positive. It has lost an electron, so it now has more protons than electrons. The oxygen ion is negative. It has gained an electron, so it now has more electrons than protons.",
+  "mark_scheme": "nitrogen ion is positive (1); because it has lost an electron, leaving more protons than electrons (1); oxygen ion is negative (1); because it has gained an electron, giving more electrons than protons (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.1.2.1",
+  "difficulty": "Intro",
+  "prompt": "A beryllium atom is made of 4 protons, 5 neutrons and 4 electrons. How many particles are there in its nucleus?",
+  "options": [
+   "4",
+   "5",
+   "9",
+   "13"
+  ],
+  "answer": "C",
+  "explanation": "The nucleus contains the protons and the neutrons, so there are 4 + 5 = 9 particles. The electrons are outside the nucleus, so counting all 13 particles is a mistake."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.1.2.1",
+  "difficulty": "Standard",
+  "prompt": "For a science fair, a learner models a carbon atom with 6 red balls for protons, 6 blue balls for neutrons and 6 white balls for electrons. All 18 balls are glued together in the centre. Which change would correct the model?",
+  "options": [
+   "Move only the blue balls out of the centre",
+   "Move only the white balls out of the centre",
+   "Move only the red balls out of the centre",
+   "Move the white and blue balls out of the centre"
+  ],
+  "answer": "B",
+  "explanation": "The nucleus is made of protons and neutrons, so the red and blue balls belong in the centre. The electrons orbit outside the nucleus, so the white balls must be moved."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-5.1.2.1",
+  "difficulty": "Intro",
+  "prompt": "A fluorine atom has 9 protons, 10 neutrons and 9 electrons.\n\nDescribe the nucleus of this atom. Include the types of particle in it, the total number of particles in it and whether the nucleus is charged.",
+  "marks": 3,
+  "model_answer": "The nucleus contains protons and neutrons only. There are 9 + 10 = 19 particles in it. It is positively charged, because the protons are positive and the neutrons have no charge.",
+  "mark_scheme": "contains protons and neutrons, and no electrons (1); 19 particles (1); positively charged (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.1.2.6",
+  "difficulty": "Standard",
+  "prompt": "In a reactor, a uranium nucleus absorbs a neutron and splits:\n\n$^{235}_{92}\\mathrm{U}$ + $^{1}_{0}\\mathrm{n}$ → $^{140}_{54}\\mathrm{Xe}$ + $^{94}_{38}\\mathrm{Sr}$ + x $^{1}_{0}\\mathrm{n}$\n\nWhat is the value of x?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": "B",
+  "explanation": "The nucleon numbers must balance: 235 + 1 = 236 on the left and 140 + 94 = 234 for the two large nuclei, so 2 neutrons are released. Forgetting the neutron that was absorbed gives 1."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.1.2.6",
+  "difficulty": "ExamLevel",
+  "prompt": "One of the nuclear reactions in the core of the Sun is\n\n$^{3}_{2}\\mathrm{He}$ + $^{3}_{2}\\mathrm{He}$ → $^{4}_{2}\\mathrm{He}$ + 2X\n\nWhat is X?",
+  "options": [
+   "$^{1}_{1}\\mathrm{H}$",
+   "$^{1}_{0}\\mathrm{n}$",
+   "$^{0}_{-1}\\mathrm{e}$",
+   "$^{2}_{1}\\mathrm{H}$"
+  ],
+  "answer": "A",
+  "explanation": "The two X particles share 6 − 4 = 2 nucleons and a proton number of 4 − 2 = 2. Each X therefore has nucleon number 1 and proton number 1, which is a hydrogen nucleus. Neutrons would balance the nucleon number but not the proton number."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-5.1.2.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Two nuclear reactions are:\n\nReaction 1: $^{2}_{1}\\mathrm{H}$ + $^{3}_{1}\\mathrm{H}$ → $^{4}_{2}\\mathrm{He}$ + $^{1}_{0}\\mathrm{n}$\n\nReaction 2: $^{239}_{94}\\mathrm{Pu}$ + $^{1}_{0}\\mathrm{n}$ → $^{134}_{54}\\mathrm{Xe}$ + $^{103}_{40}\\mathrm{Zr}$ + 3 $^{1}_{0}\\mathrm{n}$",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State which reaction is nuclear fusion and which is nuclear fission. Give a reason for each choice, using the nuclei in the equations.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Show that both the nucleon number and the proton number balance in reaction 2.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Describe what happens to the total mass in each reaction, and link this to energy.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Reaction 1 is fusion, because two small hydrogen nuclei join to make a larger helium nucleus. Reaction 2 is fission, because a large plutonium nucleus splits into two smaller nuclei.\n(b) Nucleon number: 239 + 1 = 240 on the left, and 134 + 103 + 3 = 240 on the right. Proton number: 94 on the left, and 54 + 40 = 94 on the right.\n(c) In both reactions the total mass after the reaction is slightly less than the total mass before it. The lost mass has been transferred as energy, so both reactions release energy.",
+  "mark_scheme": "(a) reaction 1 is fusion because small nuclei join (1); reaction 2 is fission because a large nucleus splits (1).\n(b) 240 on both sides for nucleon number (1); 94 on both sides for proton number (1).\n(c) total mass decreases (1); energy is released (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.1.2.2",
+  "difficulty": "Intro",
+  "prompt": "What are the relative charges of a proton, a neutron and an electron, in that order?",
+  "options": [
+   "+1, −1, 0",
+   "0, +1, −1",
+   "−1, 0, +1",
+   "+1, 0, −1"
+  ],
+  "answer": "D",
+  "explanation": "A proton is +1, a neutron is 0 and an electron is −1. The neutron is the neutral particle, as its name suggests."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.1.2.2",
+  "difficulty": "Standard",
+  "prompt": "Which group of particles has a total relative charge of −1?",
+  "options": [
+   "Two protons, one neutron and two electrons",
+   "Two protons, two neutrons and one electron",
+   "One proton, two neutrons and one electron",
+   "One proton, two neutrons and two electrons"
+  ],
+  "answer": "D",
+  "explanation": "One proton (+1), two neutrons (0) and two electrons (−2) give a total of −1. Neutrons add nothing to the charge, so only the numbers of protons and electrons matter."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-5.1.2.2",
+  "difficulty": "Standard",
+  "prompt": "A learner writes: \"In a neutral atom the neutrons have a charge of −1, so they cancel the charge of the protons. The electrons are so light that their charge is 0.\"\n\nState the two correct relative charges and explain what really makes the atom neutral.",
+  "marks": 3,
+  "model_answer": "The relative charge of a neutron is 0 and the relative charge of an electron is −1. The atom is neutral because the number of electrons equals the number of protons, so the negative charges cancel the positive charges.",
+  "mark_scheme": "neutron is 0 (1); electron is −1 (1); equal numbers of protons and electrons, so their charges cancel (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.1.2.3",
+  "difficulty": "Intro",
+  "prompt": "What does the nucleon number of an atom tell you?",
+  "options": [
+   "The number of neutrons only",
+   "The number of protons plus neutrons",
+   "The number of protons only",
+   "The number of protons plus electrons"
+  ],
+  "answer": "B",
+  "explanation": "Nucleons are the particles in the nucleus, so the nucleon number counts protons and neutrons together. The number of protons alone is the proton number."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.1.2.3",
+  "difficulty": "Standard",
+  "prompt": "The filament of an old lamp contains tungsten atoms with proton number 74 and nucleon number 184. How many neutrons are in the nucleus of one of these atoms?",
+  "options": [
+   "74",
+   "110",
+   "184",
+   "258"
+  ],
+  "answer": "B",
+  "explanation": "Number of neutrons = nucleon number − proton number = 184 − 74 = 110. Adding the two numbers gives 258, which counts the protons twice."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-5.1.2.3",
+  "difficulty": "Standard",
+  "prompt": "A silver nucleus has a proton number of 47 and contains 13 more neutrons than protons.\n\nDefine the terms proton number and nucleon number, and calculate the nucleon number of this nucleus.",
+  "marks": 4,
+  "model_answer": "The proton number is the number of protons in the nucleus. The nucleon number is the total number of protons and neutrons in the nucleus. Number of neutrons = 47 + 13 = 60. Nucleon number = 47 + 60 = 107.",
+  "mark_scheme": "proton number is the number of protons in the nucleus (1); nucleon number is the total number of protons and neutrons in the nucleus (1); 60 neutrons (1); nucleon number 107 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.1.2.7",
+  "difficulty": "Standard",
+  "prompt": "A nucleus of iron contains 26 protons and 30 neutrons. What is the relative charge on the nucleus?",
+  "options": [
+   "+26",
+   "0",
+   "+56",
+   "+30"
+  ],
+  "answer": "A",
+  "explanation": "Each proton has a relative charge of +1 and neutrons have none, so the relative charge equals the proton number, +26. A charge of 0 is the charge on the whole neutral atom, not on its nucleus."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.1.2.7",
+  "difficulty": "ExamLevel",
+  "prompt": "Nucleus P has 17 protons and 18 neutrons. Nucleus Q has twice the relative charge of P and contains 45 neutrons. What is the nucleon number of Q?",
+  "options": [
+   "34",
+   "62",
+   "70",
+   "79"
+  ],
+  "answer": "D",
+  "explanation": "The relative charge equals the proton number, so Q has 2 × 17 = 34 protons. Its nucleon number is 34 + 45 = 79. Doubling the nucleon number of P gives 70, but it is the charge that is doubled, not the mass."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-5.1.2.7",
+  "difficulty": "Standard",
+  "prompt": "A nucleus of argon-40 has a relative charge of +18. A nucleus of calcium-40 has a relative charge of +20.\n\nState the proton number of each nucleus, and explain how two nuclei with the same number of particles can have different charges.",
+  "marks": 3,
+  "model_answer": "The proton number equals the relative charge, so it is 18 for argon and 20 for calcium. Only protons are charged, and each has a relative charge of +1. Neutrons have no charge. Calcium-40 has more protons and fewer neutrons than argon-40, so its charge is greater although the total is the same.",
+  "mark_scheme": "proton numbers 18 and 20 (1); each proton has charge +1 and neutrons have no charge (1); calcium has more protons and fewer neutrons in the same total (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.1.2.8",
+  "difficulty": "Standard",
+  "prompt": "About how many helium nuclei, $^{4}_{2}\\mathrm{He}$, have the same total mass as one titanium nucleus, $^{48}_{22}\\mathrm{Ti}$?",
+  "options": [
+   "11",
+   "12",
+   "24",
+   "44"
+  ],
+  "answer": "B",
+  "explanation": "Relative mass is given by the nucleon number, so the answer is 48 ÷ 4 = 12. Dividing the proton numbers, 22 ÷ 2 = 11, compares the charges and not the masses."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.1.2.8",
+  "difficulty": "ExamLevel",
+  "prompt": "A calcium nucleus has proton number 20. Its relative mass is three times that of a nitrogen nucleus, $^{14}_{7}\\mathrm{N}$. How many neutrons are in the calcium nucleus?",
+  "options": [
+   "21",
+   "22",
+   "42",
+   "62"
+  ],
+  "answer": "B",
+  "explanation": "The nucleon number gives the relative mass, so the calcium nucleus has 3 × 14 = 42 nucleons. It has 42 − 20 = 22 neutrons. Multiplying the 7 neutrons of nitrogen by 3 gives 21, which wrongly assumes that the neutrons alone scale with mass."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-5.1.2.8",
+  "difficulty": "Standard",
+  "prompt": "A learner compares the nuclei $^{56}_{26}\\mathrm{Fe}$ and $^{112}_{48}\\mathrm{Cd}$. The learner says: \"The cadmium nucleus has less than twice the mass of the iron nucleus, because 48 is less than twice 26.\"\n\nExplain the mistake and work out the correct comparison.",
+  "marks": 3,
+  "model_answer": "The learner has used the proton numbers, which give the relative charges of the nuclei. Relative mass is given by the nucleon number, because protons and neutrons both have a relative mass of about 1. Since 112 ÷ 56 = 2, the cadmium nucleus has about twice the mass of the iron nucleus.",
+  "mark_scheme": "learner used proton number, which gives the charge and not the mass (1); relative mass is given by the nucleon number (1); 112 ÷ 56 = 2, so twice the mass (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.1.2.4",
+  "difficulty": "Intro",
+  "prompt": "A neutral atom of phosphorus is written as $^{31}_{15}\\mathrm{P}$. Which particles does it contain?",
+  "options": [
+   "15 protons, 16 neutrons, 15 electrons",
+   "31 protons, 15 neutrons, 31 electrons",
+   "15 protons, 31 neutrons, 15 electrons",
+   "16 protons, 15 neutrons, 16 electrons"
+  ],
+  "answer": "A",
+  "explanation": "The lower number is the proton number, 15, and a neutral atom has the same number of electrons. The upper number counts protons and neutrons together, so there are 31 − 15 = 16 neutrons."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.1.2.4",
+  "difficulty": "Standard",
+  "prompt": "A nickel nucleus contains 28 protons and 34 neutrons. How is it written in nuclide notation?",
+  "options": [
+   "$^{28}_{62}\\mathrm{Ni}$",
+   "$^{62}_{28}\\mathrm{Ni}$",
+   "$^{62}_{34}\\mathrm{Ni}$",
+   "$^{34}_{28}\\mathrm{Ni}$"
+  ],
+  "answer": "B",
+  "explanation": "The nucleon number, 28 + 34 = 62, goes at the top and the proton number, 28, goes at the bottom. Writing 34 at the top gives the neutron number instead of the nucleon number."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-5.1.2.4",
+  "difficulty": "Standard",
+  "prompt": "An arsenic nucleus found in a sample of well water is written as $^{75}_{33}\\mathrm{As}$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State the number of protons and the number of neutrons in this nucleus.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Another arsenic nucleus has two fewer neutrons. Write it in nuclide notation.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) There are 33 protons and 75 − 33 = 42 neutrons.\n(b) It has 33 protons and 40 neutrons, so its nucleon number is 73. It is written $^{73}_{33}\\mathrm{As}$.",
+  "mark_scheme": "(a) 33 protons (1); 42 neutrons (1).\n(b) nucleon number 73 at the top (1); proton number still 33 at the bottom (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.1.2.5",
+  "difficulty": "Standard",
+  "prompt": "Four nuclei are described.\n\nW: 20 protons, 20 neutrons\nX: 20 protons, 24 neutrons\nY: 24 protons, 20 neutrons\nZ: 19 protons, 21 neutrons\n\nWhich two are isotopes of the same element?",
+  "options": [
+   "X and Y",
+   "W and Y",
+   "W and Z",
+   "W and X"
+  ],
+  "answer": "D",
+  "explanation": "Isotopes have the same number of protons and different numbers of neutrons, which fits W and X. W and Y have equal numbers of neutrons, and W and Z have equal nucleon numbers, but in both cases the proton numbers differ."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.1.2.5",
+  "difficulty": "Intro",
+  "prompt": "Natural chlorine is a mixture of chlorine-35 and chlorine-37. Which quantity is the same for the nuclei of both isotopes?",
+  "options": [
+   "Proton number",
+   "Nucleon number",
+   "Neutron number",
+   "Relative mass"
+  ],
+  "answer": "A",
+  "explanation": "Isotopes of one element always have the same proton number. The numbers 35 and 37 are the nucleon numbers. These are different because the numbers of neutrons are different, so the relative masses differ too."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-5.1.2.5",
+  "difficulty": "Standard",
+  "prompt": "A banana contains three kinds of potassium atom: potassium-39, potassium-40 and potassium-41. The proton number of potassium is 19.\n\nExplain, using numbers of particles, why these are called isotopes, and state what this example shows about an element.",
+  "marks": 4,
+  "model_answer": "All three have 19 protons in the nucleus, so they are all potassium. They have different numbers of neutrons: 20, 21 and 22. Atoms of the same element with different numbers of neutrons are isotopes. The example shows that an element may have more than one isotope.",
+  "mark_scheme": "same number of protons, 19 (1); different numbers of neutrons (1); 20, 21 and 22 neutrons (1); an element may have more than one isotope (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.1.1",
+  "difficulty": "Intro",
+  "prompt": "What is meant by background radiation?",
+  "options": [
+   "Radio waves sent out by phone masts and routers",
+   "Radiation that leaks from a source during a test",
+   "Radiation left on the bench after a source is removed",
+   "Ionising radiation that is always present around us"
+  ],
+  "answer": "D",
+  "explanation": "Background radiation is the ionising radiation in our surroundings all the time, even when no radioactive source has been brought in. It does not come from the source being tested, and a sealed source leaves no radiation behind."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.1.1",
+  "difficulty": "Standard",
+  "prompt": "A school has no radioactive sources. A radiation detector left switched on in an empty classroom records 21, 18 and 24 counts in three successive minutes. What is the best explanation?",
+  "options": [
+   "It is detecting light from the windows",
+   "It is detecting background radiation",
+   "It is faulty and should read zero",
+   "It is counting particles of dust in the air"
+  ],
+  "answer": "B",
+  "explanation": "Background radiation is present everywhere, so a working detector never stays at zero. The readings differ because the emission of radiation is random, not because the detector is faulty."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-5.2.1.1",
+  "difficulty": "Standard",
+  "prompt": "A museum guide holds a radiation detector beside a meteorite. It records 20 counts in one minute, and the guide tells visitors that this proves the meteorite is radioactive.\n\nExplain why the guide's conclusion is not justified, and describe one further measurement that is needed.",
+  "marks": 3,
+  "model_answer": "There is always background radiation, so the detector would record some counts even without the meteorite. The 20 counts might all be background. The guide should move the meteorite far away, count for one minute in the same place and see whether the reading beside the meteorite is clearly higher.",
+  "mark_scheme": "background radiation is always present (1); so the 20 counts could be due to background alone (1); measure the count for the same time without the meteorite and compare (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.1.2",
+  "difficulty": "Standard",
+  "prompt": "A family lives in an area with granite under the houses. Tests find a raised level of background radiation in the cellar. It falls when a fan blows cellar air outside. Which source is mainly responsible for the raised level?",
+  "options": [
+   "Cosmic rays",
+   "Building bricks",
+   "Radon gas",
+   "Food and drink"
+  ],
+  "answer": "C",
+  "explanation": "Radon is a radioactive gas that seeps out of rocks and collects in closed rooms, so removing the air removes it. A fan would have no effect on radiation from bricks, food or cosmic rays."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.1.2",
+  "difficulty": "Standard",
+  "prompt": "The crew of an airliner flying at a height of 11 km receive more background radiation each hour than people on the ground. Which source causes the increase?",
+  "options": [
+   "Cosmic rays",
+   "Food and drink",
+   "Rocks",
+   "Radon gas"
+  ],
+  "answer": "A",
+  "explanation": "Cosmic rays arrive from space and are partly absorbed by the atmosphere, so there are more of them at a great height. Rocks and radon from the ground have less effect far above the surface."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-5.2.1.2",
+  "difficulty": "Standard",
+  "prompt": "At a public meeting someone says: \"If every nuclear power station were closed, there would be no background radiation.\"\n\nEvaluate this statement. Name three sources in your answer.",
+  "marks": 4,
+  "model_answer": "The statement is wrong. Most background radiation comes from natural sources that would still be there. These include radon gas in the air, rocks and the buildings made from them, and cosmic rays from space.",
+  "mark_scheme": "statement is wrong, because other sources would remain (1); any three from radon gas, rocks and buildings, food and drink, cosmic rays: first source (1); second source (1); third source (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.1.3",
+  "difficulty": "Intro",
+  "prompt": "A radiation detector is connected to a counter. What does the counter do?",
+  "options": [
+   "It records how many times radiation is detected",
+   "It stops background radiation from being detected",
+   "It supplies the detector with ionising radiation",
+   "It measures the wavelength of the radiation"
+  ],
+  "answer": "A",
+  "explanation": "The detector responds each time ionising radiation enters it, and the counter adds up these events. It cannot tell background radiation from radiation given out by a source."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.1.3",
+  "difficulty": "Standard",
+  "prompt": "A technician wants to find how much ionising radiation a sealed source sends out in five minutes. A stopwatch is ready. Which other equipment is needed?",
+  "options": [
+   "A voltmeter and an ammeter",
+   "A light sensor and a counter",
+   "A radiation detector and a thermometer",
+   "A radiation detector and a counter"
+  ],
+  "answer": "D",
+  "explanation": "Ionising nuclear radiation is measured with a detector connected to a counter. A light sensor responds to visible light, not to nuclear radiation."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-5.2.1.3",
+  "difficulty": "Standard",
+  "prompt": "A geologist has two rock samples of the same size and wants to know which one emits more ionising radiation.\n\nDescribe how the geologist can find out, using a detector and a counter.",
+  "marks": 4,
+  "model_answer": "Connect the detector to the counter. Place the detector a fixed short distance from the first rock and count for a measured time, such as five minutes. Replace the first rock with the second, keeping the distance and the time the same. The rock that gives the larger count emits more radiation.",
+  "mark_scheme": "detector connected to the counter and placed near the rock (1); count for a measured time (1); same distance and same time for the second rock (1); larger count means more radiation emitted (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.1.4",
+  "difficulty": "Intro",
+  "prompt": "A detector near a clock with a luminous dial records 540 counts in 3 minutes. What is the count rate?",
+  "options": [
+   "3 counts/s",
+   "9 counts/s",
+   "180 counts/s",
+   "1620 counts/s"
+  ],
+  "answer": "A",
+  "explanation": "3 minutes is 180 s, so the count rate is 540 ÷ 180 = 3 counts/s. The value 180 is correct in counts/minute but not in counts/s."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.1.4",
+  "difficulty": "Standard",
+  "prompt": "Four detectors give these results.\n\nP: 1500 counts in 5 minutes\nQ: 8 counts/s\nR: 420 counts/minute\nS: 900 counts in 2 minutes\n\nWhich detector has the highest count rate?",
+  "options": [
+   "P",
+   "S",
+   "Q",
+   "R"
+  ],
+  "answer": "C",
+  "explanation": "In counts/minute the rates are P 300, Q 8 × 60 = 480, R 420 and S 450, so Q is highest. The figure of 8 looks small only because it is for one second."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-5.2.1.4",
+  "difficulty": "Standard",
+  "prompt": "Detector P records 1260 counts in 3.5 minutes. Detector Q has a steady count rate of 6.4 counts/s.\n\nCalculate the count rate of P in counts/s, and calculate how many counts Q records in 3.5 minutes.",
+  "marks": 4,
+  "model_answer": "3.5 minutes = 3.5 × 60 = 210 s. Count rate of P = 1260 ÷ 210 = 6.0 counts/s. Counts recorded by Q = 6.4 × 210 = 1344 counts.",
+  "mark_scheme": "3.5 minutes = 210 s (1); 1260 ÷ 210 = 6.0 counts/s (1); 6.4 × 210 (1); 1344 counts (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.1.5",
+  "difficulty": "Standard",
+  "prompt": "The corrected count rate from a source is 4.5 counts/s. The background count rate is 30 counts/minute. How many counts does the counter record in one minute when the source is in place?",
+  "options": [
+   "240",
+   "270",
+   "300",
+   "2070"
+  ],
+  "answer": "C",
+  "explanation": "The source gives 4.5 × 60 = 270 counts in one minute. The counter also records the 30 background counts, so it reads 300. Subtracting the background would be right only if the reading were known and the corrected rate were wanted."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "With no source present, a counter records 150 counts in 5 minutes. With a source in place, it records 1560 counts in 2 minutes. What is the corrected count rate, in counts/minute?",
+  "options": [
+   "282",
+   "705",
+   "750",
+   "1410"
+  ],
+  "answer": "C",
+  "explanation": "The background rate is 150 ÷ 5 = 30 counts/minute and the measured rate is 1560 ÷ 2 = 780 counts/minute, so the corrected rate is 750 counts/minute. The two counts were taken over different times, so they cannot be subtracted before finding the rates."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-5.2.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "An engineer tests a block of lead for a shield. Three background readings, each for one minute, are 22, 26 and 24 counts. With a γ source in front of the detector the count rate is 504 counts/minute. With the lead block between the source and the detector it is 84 counts/minute.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the average background count rate.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the corrected count rate without the lead and with the lead.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Calculate the fraction of the γ-radiation reaching the detector that still gets through when the lead is in place.",
+    "marks": 1
+   },
+   {
+    "label": "d",
+    "prompt": "The engineer first calculated 84 ÷ 504 and got $\\frac{1}{6}$. Explain why this gives too large a fraction.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) (22 + 26 + 24) ÷ 3 = 24 counts/minute.\n(b) Without lead: 504 − 24 = 480 counts/minute. With lead: 84 − 24 = 60 counts/minute.\n(c) 60 ÷ 480 = $\\frac{1}{8}$.\n(d) Both readings include background radiation that did not come through the lead from the source. This is a much larger share of the small reading, so it makes the fraction too large.",
+  "mark_scheme": "(a) 24 counts/minute (1).\n(b) 480 counts/minute without lead (1); 60 counts/minute with lead (1).\n(c) one eighth, or 0.125 (1).\n(d) readings include background, which is a larger share of the smaller reading (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.2.1",
+  "difficulty": "Standard",
+  "prompt": "A tiny bare γ source is placed at the centre of a ring of eight identical detectors. Counts are taken for several hours. What is the most likely result?",
+  "options": [
+   "A high count in one detector and none in the rest",
+   "Nearly equal counts in all eight detectors",
+   "High counts in only two opposite detectors",
+   "Exactly equal counts in all eight detectors"
+  ],
+  "answer": "B",
+  "explanation": "Radiation is emitted in random directions, so no detector is favoured and the counts are close to each other. They are very unlikely to be exactly equal, because the process is random."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.2.1",
+  "difficulty": "Standard",
+  "prompt": "A sealed radioactive source is cooled from 20 °C to −196 °C in liquid nitrogen. What happens to the rate at which its nuclei emit radiation?",
+  "options": [
+   "It rises, as cold nuclei are less stable",
+   "It is unchanged, as emission is spontaneous",
+   "It falls to zero, as the nuclei are frozen",
+   "It falls, as the nuclei have less kinetic energy"
+  ],
+  "answer": "B",
+  "explanation": "Emission from a nucleus is spontaneous, so it is not affected by outside conditions such as temperature. The temperature affects the motion of the atoms, not the emission from their nuclei."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-5.2.2.1",
+  "difficulty": "Standard",
+  "prompt": "A learner has a small speck of a radioactive substance. The learner hopes to work out exactly when the next particle will be emitted, to make it come sooner by heating the speck, and to choose its direction by turning the speck round.\n\nExplain why none of these three plans will work.",
+  "marks": 3,
+  "model_answer": "The emission is random, so it is impossible to predict when the next particle will come out. It is also spontaneous, so heating does not trigger it or speed it up. Each particle leaves its nucleus in a random direction, so turning the speck does not aim the radiation.",
+  "mark_scheme": "emission is random in time, so it cannot be predicted (1); emission is spontaneous, so it is not affected by heating (1); direction of emission is random, so turning has no effect (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.2.2",
+  "difficulty": "Standard",
+  "prompt": "A source emits only one type of radiation. A sheet of paper in front of the detector does not change the count rate. A sheet of aluminium 5 mm thick reduces it to the background level. What does the source emit?",
+  "options": [
+   "α-particles",
+   "X-rays",
+   "γ-radiation",
+   "β-particles"
+  ],
+  "answer": "D",
+  "explanation": "β-particles pass through paper but are stopped by a few millimetres of aluminium. α-particles would have been stopped by the paper, and γ-radiation would have passed through both."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A source that emits helium nuclei is replaced by one that emits fast electrons from its nuclei. How does the radiation from the new source compare with that from the old one?",
+  "options": [
+   "Less ionising and more penetrating",
+   "More ionising and more penetrating",
+   "Less ionising and less penetrating",
+   "More ionising and less penetrating"
+  ],
+  "answer": "A",
+  "explanation": "Helium nuclei are α-particles, and fast electrons from a nucleus are β-particles. β-particles ionise less strongly than α-particles, so they lose energy more slowly and penetrate further."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-5.2.2.2",
+  "difficulty": "Standard",
+  "prompt": "The labels have come off three sealed sources, X, Y and Z. Each emits one type of radiation. The radiation from X is stopped by thin card. The radiation from Y passes through card and 5 mm of aluminium, and is only partly absorbed by 1 cm of lead. The radiation from Z passes through card but is stopped by 5 mm of aluminium.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Identify the radiation from each source.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "State the nature of the radiation from each source.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "State which source emits the most strongly ionising radiation.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) X emits α-particles, Y emits γ-radiation and Z emits β-particles.\n(b) The α-particles from X are helium nuclei, made of two protons and two neutrons. The γ-radiation from Y is high-frequency electromagnetic radiation. The β-particles from Z are fast-moving electrons.\n(c) Source X.",
+  "mark_scheme": "(a) X is α (1); Y is γ (1); Z is β (1).\n(b) α is a helium nucleus, or two protons and two neutrons (1); γ is electromagnetic radiation (1); β is an electron (1).\n(c) X (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.2.3",
+  "difficulty": "Standard",
+  "prompt": "A mixed beam of α-particles, β-particles and γ-radiation travels horizontally in a vacuum between two charged plates. The upper plate is positive and the lower plate is negative. What is deflected towards the upper plate?",
+  "options": [
+   "γ-radiation only",
+   "α-particles only",
+   "β-particles only",
+   "α-particles and β-particles"
+  ],
+  "answer": "C",
+  "explanation": "β-particles are negative, so they are attracted to the positive upper plate. α-particles are positive and are deflected towards the lower plate. γ-radiation has no charge and goes straight on."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "In a vacuum, α-particles moving to the right enter a uniform magnetic field and curve slightly up the page. Typical β-particles then enter the same field in the same direction. What path do the β-particles follow?",
+  "options": [
+   "They curve down the page, less sharply",
+   "They curve up the page, more sharply",
+   "They go straight on without curving",
+   "They curve down the page, more sharply"
+  ],
+  "answer": "D",
+  "explanation": "β-particles have the opposite charge to α-particles, so the force is in the opposite direction. They also have a very much smaller mass, so their path is bent far more, even though their charge is smaller."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-5.2.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Radiation from a rock containing uranium is formed into a narrow beam in a vacuum. The beam crosses a magnetic field and reaches a screen, where it makes three spots. Spot P is straight ahead. Spot Q is slightly to the left of P. Spot R is far to the right of P.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Identify the radiation that makes each spot.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why Q and R are on opposite sides of P.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "The direction of the magnetic field is reversed. Describe what happens to each of the three spots.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) P is made by γ-radiation, Q by α-particles and R by β-particles.\n(b) α-particles are positive and β-particles are negative, so the magnetic field exerts forces on them in opposite directions.\n(c) P stays where it is, because γ-radiation has no charge. Q moves to the right of P and R moves to the left of P, because the forces on them are reversed.",
+  "mark_scheme": "(a) P is γ (1); Q is α (1); R is β (1).\n(b) α and β have opposite charges, so the forces are in opposite directions (1).\n(c) P does not move (1); Q and R swap to the other sides of P (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.2.4",
+  "difficulty": "Standard",
+  "prompt": "Why does an α-particle from a typical source ionise air more strongly than a β-particle does?",
+  "options": [
+   "It has less charge and less kinetic energy",
+   "It has less charge and more kinetic energy",
+   "It has more charge and less kinetic energy",
+   "It has more charge and more kinetic energy"
+  ],
+  "answer": "D",
+  "explanation": "An α-particle has a relative charge of +2, compared with −1 for a β-particle, so it exerts larger forces on electrons in atoms. It usually has more kinetic energy as well, so it can remove more electrons."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.2.4",
+  "difficulty": "Standard",
+  "prompt": "Why is γ-radiation only weakly ionising?",
+  "options": [
+   "It is stopped by the first atom it meets",
+   "It travels more slowly than α-particles",
+   "It carries no energy",
+   "It has no electric charge"
+  ],
+  "answer": "D",
+  "explanation": "γ-radiation is uncharged, so it does not pull on or repel the electrons in the atoms it passes. It does carry energy, but it rarely transfers it to an atom, which is also why it is so penetrating."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-5.2.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "In each centimetre of air, an α-particle can produce about 40 000 ions, a β-particle about 100 ions and γ-radiation only about one ion.\n\nExplain these differences in terms of electric charge and kinetic energy.",
+  "marks": 4,
+  "model_answer": "Ionisation happens when radiation removes electrons from atoms. An α-particle has a charge of +2, so it exerts a large force on electrons in the atoms it passes. It also has a large kinetic energy, so it can remove many electrons. A β-particle has a charge of only −1 and usually has less kinetic energy, so it produces fewer ions. γ-radiation has no charge, so it hardly ever removes an electron.",
+  "mark_scheme": "α has the largest charge, +2, so exerts the largest force on electrons in atoms (1); α has the largest kinetic energy, so can remove many electrons (1); β has a smaller charge, −1, and less kinetic energy, so produces fewer ions (1); γ has no charge, so ionises very little (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.3.1",
+  "difficulty": "Intro",
+  "prompt": "What changes when radioactive decay takes place?",
+  "options": [
+   "The bonds between two atoms",
+   "An unstable nucleus",
+   "The outer electrons of an atom",
+   "An unstable molecule"
+  ],
+  "answer": "B",
+  "explanation": "Radioactive decay is a change in an unstable nucleus, which can emit α-particles or β-particles and/or γ-radiation. Changes to outer electrons and bonds are chemical changes."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.3.1",
+  "difficulty": "Standard",
+  "prompt": "A sample contains millions of identical unstable nuclei. One of these nuclei is chosen. What can be said about when it will decay?",
+  "options": [
+   "It will decay after exactly one half-life",
+   "It will decay sooner if the sample is squeezed",
+   "It will decay once the nuclei near it have decayed",
+   "The moment of its decay cannot be predicted"
+  ],
+  "answer": "D",
+  "explanation": "Decay is random, so nobody can say when a particular nucleus will decay. It is also spontaneous, so squeezing the sample or the decay of neighbouring nuclei does not trigger it."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-5.2.3.1",
+  "difficulty": "Standard",
+  "prompt": "A teacher uses 200 dice to model radioactive decay. Each die stands for an unstable nucleus. All the dice are thrown together, every die that shows a six is removed as \"decayed\", and the rest are thrown again.\n\nExplain one way in which this is a good model of radioactive decay and one way in which it is not.",
+  "marks": 4,
+  "model_answer": "It is a good model because the result is random. Nobody can predict which dice will show a six on the next throw, just as nobody can predict which nuclei will decay next. It is a poor model because the dice change only when somebody throws them. Real decay is spontaneous, so nuclei decay without anything being done to them.",
+  "mark_scheme": "good: the process is random (1); cannot predict which die, or nucleus, will be next (1); poor: dice have to be thrown (1); but nuclei decay spontaneously, with no outside cause (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.3.3",
+  "difficulty": "Standard",
+  "prompt": "Sodium-23 is stable, but sodium-24 is radioactive. The proton number of sodium is 11. What makes the sodium-24 nucleus unstable?",
+  "options": [
+   "It has too many neutrons",
+   "It has too many electrons",
+   "It has too many protons",
+   "It has too few nucleons"
+  ],
+  "answer": "A",
+  "explanation": "Both nuclei have 11 protons. Sodium-24 has 13 neutrons instead of 12, and this excess makes it unstable. Electrons are not part of the nucleus and do not affect its stability."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.3.3",
+  "difficulty": "Standard",
+  "prompt": "Every isotope of polonium, proton number 84, is radioactive, including those with relatively few neutrons. What is the reason?",
+  "options": [
+   "The nuclei are too heavy to be stable",
+   "The atoms react too easily with air",
+   "The atoms have lost too many electrons",
+   "The nuclei contain too many electrons"
+  ],
+  "answer": "A",
+  "explanation": "A nucleus can be unstable because it has an excess of neutrons or because it is too heavy. With 84 protons and well over 100 neutrons, polonium nuclei are too heavy. Reactions with air involve electrons, not the nucleus."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-5.2.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Iodine-127 is stable. Iodine-131 and radium-226 are both radioactive. The proton number of iodine is 53 and the proton number of radium is 88.\n\nCalculate the number of neutrons in each iodine nucleus. Use your answers to explain why iodine-131 is radioactive, and suggest a different reason why radium-226 is radioactive.",
+  "marks": 4,
+  "model_answer": "Iodine-127 has 127 − 53 = 74 neutrons and iodine-131 has 131 − 53 = 78 neutrons. Iodine-131 has four more neutrons than the stable isotope. This excess of neutrons makes its nucleus unstable. Radium-226 has a very large number of nucleons, so its nucleus is unstable because it is too heavy.",
+  "mark_scheme": "74 neutrons in iodine-127 (1); 78 neutrons in iodine-131 (1); iodine-131 has an excess of neutrons, which makes it unstable (1); radium-226 nucleus is too heavy (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.3.4",
+  "difficulty": "Standard",
+  "prompt": "What happens to the numbers of neutrons and protons in a nucleus when it emits a β-particle?",
+  "options": [
+   "One more neutron and one fewer proton",
+   "One fewer neutron and the same number of protons",
+   "One fewer neutron and one more proton",
+   "Two fewer neutrons and two fewer protons"
+  ],
+  "answer": "C",
+  "explanation": "In β-emission a neutron changes into a proton and an electron. The proton stays in the nucleus and the electron is emitted. Losing two of each is the effect of α-decay."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.3.4",
+  "difficulty": "Standard",
+  "prompt": "After emitting an α-particle, a nucleus also emits γ-radiation. What does the γ-emission alone do to the nucleus?",
+  "options": [
+   "It takes away two protons and two neutrons",
+   "It takes away one electron but no energy",
+   "It takes away energy but no nucleons",
+   "It takes away energy and one neutron"
+  ],
+  "answer": "C",
+  "explanation": "γ-radiation is electromagnetic, so it carries energy away and leaves the nucleus more stable. The numbers of protons and neutrons stay the same. The loss of two protons and two neutrons happened when the α-particle was emitted."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-5.2.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A nucleus of strontium-90 has 38 protons and 52 neutrons. It is unstable because it has an excess of neutrons, and it decays by emitting a β-particle.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the change that takes place inside the nucleus during this decay.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "State the number of protons and the number of neutrons in the nucleus after the decay.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why the decay makes the nucleus more stable.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) A neutron in the nucleus changes into a proton and an electron. The electron leaves the nucleus at high speed as the β-particle, and the proton remains.\n(b) There are 39 protons and 51 neutrons.\n(c) The number of excess neutrons has been reduced.",
+  "mark_scheme": "(a) a neutron changes into a proton and an electron (1); the electron is emitted and the proton stays (1).\n(b) 39 protons (1); 51 neutrons (1).\n(c) fewer excess neutrons (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.3.2",
+  "difficulty": "Standard",
+  "prompt": "A nucleus gives out radiation but is still a nucleus of the same element afterwards. What did it emit?",
+  "options": [
+   "γ-radiation only",
+   "α-particles only",
+   "β-particles only",
+   "An α-particle and a β-particle"
+  ],
+  "answer": "A",
+  "explanation": "In both α-decay and β-decay the nucleus changes to that of a different element. γ-radiation carries away energy but no charge, so the proton number and the element are unchanged."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.3.2",
+  "difficulty": "Intro",
+  "prompt": "During α-decay or β-decay the nucleus becomes that of a different element. Which change is responsible for this?",
+  "options": [
+   "The number of nucleons changes",
+   "The number of outer electrons changes",
+   "The number of protons changes",
+   "The number of neutrons changes"
+  ],
+  "answer": "C",
+  "explanation": "An element is fixed by its proton number. The number of neutrons can change without changing the element, as it does between isotopes, and in β-decay the number of nucleons does not change at all."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-5.2.3.2",
+  "difficulty": "Standard",
+  "prompt": "Lutetium-177 is used in some hospitals. It decays by β-emission. A trainee says: \"The new nucleus still has 177 nucleons, so it must still be lutetium.\"\n\nExplain why the trainee is wrong.",
+  "marks": 3,
+  "model_answer": "In β-decay the nucleus changes to that of a different element. The proton number goes up by one, and it is the proton number that decides which element a nucleus belongs to. The nucleon number can stay at 177 even though the element has changed.",
+  "mark_scheme": "the nucleus becomes a different element (1); because its proton number changes (1); the element is decided by proton number and not by nucleon number (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.3.5",
+  "difficulty": "Standard",
+  "prompt": "Radon-222, $^{222}_{86}\\mathrm{Rn}$, decays by emitting an α-particle. Which nucleus is formed?",
+  "options": [
+   "$^{220}_{84}\\mathrm{Po}$",
+   "$^{218}_{84}\\mathrm{Po}$",
+   "$^{218}_{86}\\mathrm{Rn}$",
+   "$^{222}_{87}\\mathrm{Fr}$"
+  ],
+  "answer": "B",
+  "explanation": "The α-particle is $^{4}_{2}\\mathrm{He}$, so the nucleon number falls by 4 to 218 and the proton number falls by 2 to 84. A nucleon number of 222 with a proton number of 87 would be the result of β-emission."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Thorium-232, $^{232}_{90}\\mathrm{Th}$, emits one α-particle. The nucleus formed then emits a β-particle, and the next nucleus also emits a β-particle. Which nucleus is present after these three decays?",
+  "options": [
+   "$^{228}_{88}\\mathrm{Ra}$",
+   "$^{230}_{90}\\mathrm{Th}$",
+   "$^{228}_{86}\\mathrm{Rn}$",
+   "$^{228}_{90}\\mathrm{Th}$"
+  ],
+  "answer": "D",
+  "explanation": "The α-decay lowers the nucleon number to 228 and the proton number to 88. Each β-decay then raises the proton number by 1, back to 90. Lowering the proton number for each β-particle would give 86, which is the usual mistake."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-5.2.3.5",
+  "difficulty": "Standard",
+  "prompt": "Iridium-192, $^{192}_{77}\\mathrm{Ir}$, is used to check welds in pipes. It decays to an isotope of platinum, Pt, by emitting a β-particle and γ-radiation.\n\nWrite the decay equation in nuclide notation, and show that it balances.",
+  "marks": 4,
+  "model_answer": "$^{192}_{77}\\mathrm{Ir}$ → $^{192}_{78}\\mathrm{Pt}$ + $^{0}_{-1}\\mathrm{e}$ + $^{0}_{0}\\gamma$\n\nNucleon numbers: 192 = 192 + 0 + 0. Proton numbers: 77 = 78 − 1 + 0.",
+  "mark_scheme": "platinum with nucleon number 192 and proton number 78 (1); β-particle written with 0 and −1 (1); γ included with 0 and 0, or as γ alone (1); shows 192 = 192 and 77 = 78 − 1 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.4.1",
+  "difficulty": "Standard",
+  "prompt": "The mass of carbon-11 in a sample is 6.4 μg at 09:00 and 0.80 μg at 10:00. What is the half-life of carbon-11?",
+  "options": [
+   "7.5 minutes",
+   "20 minutes",
+   "30 minutes",
+   "60 minutes"
+  ],
+  "answer": "B",
+  "explanation": "6.4 → 3.2 → 1.6 → 0.80 is three halvings in 60 minutes, so the half-life is 60 ÷ 3 = 20 minutes. Dividing 60 minutes by the factor of 8 gives 7.5 minutes, but the time must be divided by the number of halvings."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.4.1",
+  "difficulty": "Standard",
+  "prompt": "What fraction of the nuclei of an isotope in a sample has decayed after four half-lives?",
+  "options": [
+   "1/16",
+   "1/8",
+   "7/8",
+   "15/16"
+  ],
+  "answer": "D",
+  "explanation": "After four half-lives the fraction that remains is $\\left(\\frac{1}{2}\\right)^4 = \\frac{1}{16}$, so $\\frac{15}{16}$ has decayed. The question asks for the fraction that has decayed, not the fraction that is left."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-5.2.4.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A hospital measures the count rate from a sample of technetium-99m. Background radiation has already been subtracted.\n\nAt 0 h: 960 counts/s\nAt 3 h: 680 counts/s\nAt 6 h: 480 counts/s\nAt 9 h: 340 counts/s\nAt 12 h: 240 counts/s",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Define the half-life of an isotope.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Use two different pairs of readings to show that the half-life is 6 h.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Calculate the count rate expected at 24 h.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The half-life is the time taken for half the nuclei of that isotope in any sample to decay.\n(b) The count rate falls from 960 to 480 counts/s, which is half, between 0 h and 6 h. It falls from 680 to 340 counts/s, which is also half, between 3 h and 9 h. Each takes 6 h.\n(c) 24 h is 24 ÷ 6 = 4 half-lives. The count rate is 960 ÷ 2 ÷ 2 ÷ 2 ÷ 2 = 60 counts/s.",
+  "mark_scheme": "(a) time taken for half the nuclei (1); of that isotope in any sample to decay (1).\n(b) one correct pair, such as 960 to 480 in 6 h (1); second correct pair, such as 680 to 340 in 6 h (1).\n(c) 4 half-lives (1); 60 counts/s (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.4.2",
+  "difficulty": "ExamLevel",
+  "prompt": "The background count rate in a laboratory is 20 counts/minute. With a source in place, a detector reads 340 counts/minute. After 30 minutes it reads 100 counts/minute. What is the half-life of the isotope?",
+  "options": [
+   "7.5 minutes",
+   "15 minutes",
+   "17 minutes",
+   "30 minutes"
+  ],
+  "answer": "B",
+  "explanation": "Subtract the background first: the corrected count rate falls from 320 to 80 counts/minute. This is two halvings in 30 minutes, so the half-life is 15 minutes. Using the readings of 340 and 100 directly gives about 17 minutes."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.4.2",
+  "difficulty": "ExamLevel",
+  "prompt": "The half-life of an isotope is 2.6 h. A detector near a sample of it reads 495 counts/minute, including a background of 15 counts/minute. What will the detector read 10.4 h later, in counts/minute?",
+  "options": [
+   "30",
+   "31",
+   "45",
+   "75"
+  ],
+  "answer": "C",
+  "explanation": "The corrected count rate at the start is 480 counts/minute, and 10.4 h is 4 half-lives, so it falls to 480 ÷ 16 = 30 counts/minute. The detector still records the background as well, so it reads 45. Halving 495 four times wrongly treats the background as if it decayed."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-5.2.4.2",
+  "difficulty": "ExamLevel",
+  "prompt": "In a university laboratory a detector records 40 counts in 2 minutes with no source present. A sample of a radioactive isotope is then placed near it. The reading is 660 counts/minute at first and 100 counts/minute after 12 h. The detector and the sample are not moved.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the half-life of the isotope.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the reading on the detector 20 h after the start.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Background = 40 ÷ 2 = 20 counts/minute. The corrected count rates are 660 − 20 = 640 counts/minute and 100 − 20 = 80 counts/minute. 640 → 320 → 160 → 80 is 3 half-lives, so the half-life is 12 ÷ 3 = 4.0 h.\n(b) 20 h is 5 half-lives. The corrected count rate is 640 ÷ 32 = 20 counts/minute, so the reading is 20 + 20 = 40 counts/minute.",
+  "mark_scheme": "(a) background 20 counts/minute (1); corrected rates 640 and 80 counts/minute (1); 3 half-lives (1); 4.0 h (1).\n(b) corrected rate 20 counts/minute after 5 half-lives (1); adds background to give 40 counts/minute (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.4.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A factory needs a source to monitor continuously the thickness of steel plate that is about 10 mm thick. Which source is most suitable?",
+  "options": [
+   "α-particles, half-life 430 years",
+   "β-particles, half-life 29 years",
+   "γ-radiation, half-life 6 hours",
+   "γ-radiation, half-life 5 years"
+  ],
+  "answer": "D",
+  "explanation": "Only γ-radiation can pass through 10 mm of steel, with the amount getting through depending on the thickness. A half-life of years keeps the source strength nearly constant. With a half-life of 6 hours, the reading would fall during the day even if the thickness did not change."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.4.3",
+  "difficulty": "Standard",
+  "prompt": "A household smoke alarm uses an isotope that emits α-particles. Why would an isotope that emits only γ-radiation not work?",
+  "options": [
+   "γ-radiation ionises air more strongly than α-particles",
+   "γ-radiation passes through smoke almost unaffected",
+   "γ-radiation is only emitted by very short-lived isotopes",
+   "γ-radiation is stopped by the air before it meets smoke"
+  ],
+  "answer": "B",
+  "explanation": "The alarm sounds when smoke reduces the ionisation current between two plates. α-particles ionise air strongly and are easily absorbed by smoke. γ-radiation is weakly ionising and very penetrating, so smoke would make hardly any difference to it."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-5.2.4.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Cobalt-60 emits γ-radiation and has a half-life of 5.3 years. It is used to sterilise plastic syringes that are already sealed in their packets. Technetium-99m emits γ-radiation and has a half-life of 6 hours. It is injected into patients to help find cancer.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain why γ-radiation is suitable for sterilising syringes inside sealed packets.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why a half-life of 5.3 years is more convenient for the syringe factory than one of 6 hours.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why the type of radiation and the half-life of technetium-99m make it suitable for use inside a patient.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) γ-radiation is very penetrating, so it passes through the packets and reaches all parts of the syringes. It kills the bacteria on them.\n(b) The source stays strong enough to use for years, so it does not have to be replaced often.\n(c) γ-radiation can pass out of the body and be detected outside it. It is only weakly ionising, so it does little damage to cells. The half-life is long enough for the scan to be done but short enough for the radiation in the patient to fall to a low level soon afterwards.",
+  "mark_scheme": "(a) penetrates the packets (1); kills bacteria (1).\n(b) source does not need frequent replacement, or its activity stays nearly constant (1).\n(c) γ passes out of the body to a detector (1); weakly ionising, so little damage to cells (1); half-life long enough for the scan but short enough to limit the patient's exposure (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.5.1",
+  "difficulty": "Intro",
+  "prompt": "Ionising radiation alters the DNA of a skin cell. The cell survives and passes the altered DNA on when it divides. What is this change called?",
+  "options": [
+   "A mutation",
+   "Cell death",
+   "An infection",
+   "An allergy"
+  ],
+  "answer": "A",
+  "explanation": "A mutation is a change in the DNA of a cell. The cell survives in this case, so it is not cell death. An infection is caused by microorganisms, not by radiation."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.5.1",
+  "difficulty": "Standard",
+  "prompt": "In radiotherapy, γ-rays are aimed at a tumour. Some of the radiation also reaches healthy cells. Which effect on the tumour cells is wanted, and which effect on the healthy cells could cause a new cancer?",
+  "options": [
+   "Wanted: mutation; could cause cancer: cell death",
+   "Wanted: cell death; could cause cancer: mutation",
+   "Wanted: mutation; could cause cancer: cell growth",
+   "Wanted: cell growth; could cause cancer: mutation"
+  ],
+  "answer": "B",
+  "explanation": "The treatment works by killing tumour cells. A healthy cell that survives with a mutation may later divide out of control and form a cancer. A dead cell cannot divide, so cell death does not start a cancer."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-5.2.5.1",
+  "difficulty": "Standard",
+  "prompt": "In the 1920s, factory workers painted clock dials with paint containing radium, which emits ionising radiation. Many of them licked their brushes to make a fine point, and swallowed some of the paint.\n\nState three effects that the radiation could have had on the workers' bodies.",
+  "marks": 3,
+  "model_answer": "The radiation could have killed cells in the body. It could have caused mutations by damaging the DNA in cells. It could also have caused cancer.",
+  "mark_scheme": "cell death (1); mutations, or damage to DNA (1); cancer (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.5.2",
+  "difficulty": "Standard",
+  "prompt": "A γ source has to be taken by road from one hospital to another. Which container is most suitable?",
+  "options": [
+   "An open, labelled tray made of lead",
+   "A locked, unlabelled box lined with lead",
+   "A locked, labelled box lined with lead",
+   "A locked, labelled box lined with foam"
+  ],
+  "answer": "C",
+  "explanation": "The lead absorbs much of the γ-radiation, the lock keeps the source secure and the label warns people about the hazard. Foam protects against knocks but absorbs very little γ-radiation."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.5.2",
+  "difficulty": "Standard",
+  "prompt": "A teacher uses a small sealed β source in a demonstration. Which procedure is the safest?",
+  "options": [
+   "Hold it in a bare hand for as short a time as possible",
+   "Hold it with tongs, then leave it out for the next class",
+   "Hold it in a gloved hand, then return it to its lead box",
+   "Hold it with tongs, then return it to its lead box at once"
+  ],
+  "answer": "D",
+  "explanation": "Tongs keep the source away from the hand, and putting it straight back into its lead box limits everyone's exposure. A thin glove does not stop β-particles, and it leaves the source very close to the skin."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-5.2.5.2",
+  "difficulty": "Standard",
+  "prompt": "A college is about to receive its first sealed γ source.\n\nDescribe how staff should move the source to the laboratory, use it in an experiment and store it afterwards. Give one precaution for moving it, one for using it and two for storing it.",
+  "marks": 4,
+  "model_answer": "The source should be moved in a closed, lead-lined container. During the experiment it should be handled with long tongs and pointed away from people. Afterwards it should be put back in its lead-lined box, and the box should be locked in a store with a radiation warning label.",
+  "mark_scheme": "moving: carried in a closed lead-lined container (1); using: handled with tongs, or pointed away from people, or used for as short a time as possible (1); storing: kept in a lead-lined box (1); storing: locked away, or labelled with a radiation warning (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.5.3",
+  "difficulty": "ExamLevel",
+  "prompt": "At one place beside a reactor, a worker would receive a dose of 40 units in each hour. The worker is allowed no more than 10 units for the job. What is the longest time the worker can stay there?",
+  "options": [
+   "4 minutes",
+   "15 minutes",
+   "25 minutes",
+   "40 minutes"
+  ],
+  "answer": "B",
+  "explanation": "The dose is proportional to the exposure time. 10 units is a quarter of 40 units, so the time is a quarter of an hour, 15 minutes. This is why reducing exposure time is an effective precaution."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-5.2.5.3",
+  "difficulty": "Standard",
+  "prompt": "A worker has to open a valve near a strong γ source. Which change lowers the worker's dose by increasing the distance from the source?",
+  "options": [
+   "Standing behind a thick concrete block",
+   "Practising the job somewhere else first",
+   "Wearing a badge that records the dose",
+   "Turning the valve with a long rod"
+  ],
+  "answer": "D",
+  "explanation": "A long rod lets the worker stand further away, where the radiation is weaker. Practising first shortens the exposure time and concrete absorbs radiation, so these work in other ways. A badge only measures the dose."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-5.2.5.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Engineers use a strong γ source to look for cracks in an oil pipeline in the desert. The source is kept in a thick metal case and is moved out of it by remote control.\n\nExplain how the engineers can reduce the dose they receive. Refer to time, distance and shielding.",
+  "marks": 6,
+  "model_answer": "They should have the source out of its case for as short a time as possible, because the dose increases with the time of exposure. They should use a long remote control cable and stand far away, because the radiation spreads out and is weaker at a greater distance. They should stand behind a thick, dense barrier such as a lead or concrete wall, because this absorbs much of the γ-radiation before it reaches them.",
+  "mark_scheme": "keep exposure time short (1); less radiation is received in a shorter time (1); stay as far away as possible (1); radiation reaching the body is weaker at a greater distance (1); use shielding such as lead or thick concrete (1); shielding absorbs much of the radiation (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.1.1.1",
+  "difficulty": "Intro",
+  "prompt": "From Kuala Lumpur, the Sun appears to rise in the east and set in the west each day. What causes this?",
+  "options": [
+   "The Earth rotates from west to east",
+   "The Sun orbits the Earth once a day",
+   "The Earth rotates from east to west",
+   "The Earth orbits the Sun once a day"
+  ],
+  "answer": "A",
+  "explanation": "As the Earth turns towards the east, the Sun comes into view on the eastern horizon and later disappears in the west. The Sun only appears to move. The Earth takes about 365 days, not one day, to orbit the Sun."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.1.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "It is midday at a town on the equator. What is happening at a place on the equator that is a quarter of the way round the Earth to the east?",
+  "options": [
+   "It is midnight",
+   "It is also midday",
+   "The Sun is rising",
+   "The Sun is setting"
+  ],
+  "answer": "D",
+  "explanation": "The Earth rotates once in 24 hours, so a quarter of a turn takes 6 hours. Places to the east pass the midday position earlier, so there it is already about 18:00. The Sun would be rising a quarter of the way round to the west."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-6.1.1.1",
+  "difficulty": "Standard",
+  "prompt": "A camera fixed to a roof in Quito takes a photograph every 10 minutes for 24 hours. The Sun crosses the sky from one side to the other, and then the pictures are dark for about 12 hours.\n\nExplain these observations in terms of the motion of the Earth.",
+  "marks": 4,
+  "model_answer": "The Earth rotates on its axis from west to east, and one rotation takes about 24 hours. As Quito is carried round, the Sun appears to move across the sky from east to west. Quito has daylight while it is on the side of the Earth that faces the Sun. When the rotation has carried it to the side facing away from the Sun, it is night.",
+  "mark_scheme": "the Earth rotates on its axis (1); once in about 24 hours (1); so the Sun appears to move across the sky, or daylight occurs, while Quito is on the side facing the Sun (1); night when Quito is on the side facing away from the Sun (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.1.1.2",
+  "difficulty": "Standard",
+  "prompt": "Why is it winter in Cape Town, South Africa, in July?",
+  "options": [
+   "The Earth is at its greatest distance from the Sun",
+   "The southern hemisphere faces away from the Sun all day",
+   "The Earth's axis has turned round since January",
+   "The southern hemisphere is tilted away from the Sun"
+  ],
+  "answer": "D",
+  "explanation": "In July the southern hemisphere is tilted away from the Sun, so the sunlight is spread over a larger area and the days are shorter. The distance from the Sun cannot be the cause, because it is summer in the northern hemisphere at the same time."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.1.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Suppose the Earth's axis were not tilted, but the Earth still rotated and orbited the Sun as it does now. What would be different?",
+  "options": [
+   "A year would last less than 365 days",
+   "The seasons would be more extreme",
+   "There would be no day and night",
+   "There would be almost no seasons"
+  ],
+  "answer": "D",
+  "explanation": "The seasons happen because each hemisphere is tilted towards the Sun for part of the orbit and away from it for another part. Without the tilt this would not happen. Day and night depend on the rotation, and the length of the year depends on the orbit, so neither would change."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-6.1.1.2",
+  "difficulty": "Standard",
+  "prompt": "Reykjavik, in the northern hemisphere, has about 21 hours of daylight in the middle of June but only about 4 hours in the middle of December.\n\nExplain this difference, and explain why the pattern repeats every year.",
+  "marks": 4,
+  "model_answer": "The Earth's axis is tilted. In June the northern hemisphere is tilted towards the Sun, so Reykjavik spends most of each rotation in sunlight. In December the Earth is on the other side of its orbit and the northern hemisphere is tilted away from the Sun, so the days are short. The Earth takes about 365 days to orbit the Sun, so the same positions are reached again each year.",
+  "mark_scheme": "the Earth's axis is tilted (1); in June the northern hemisphere is tilted towards the Sun (1); in December it is tilted away from the Sun (1); the Earth orbits the Sun once in about 365 days, so the pattern repeats (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.1.1.4",
+  "difficulty": "Standard",
+  "prompt": "Mars moves in an orbit of average radius 2.28 × 10¹¹ m, with an orbital period of 5.94 × 10⁷ s. What is its average orbital speed?",
+  "options": [
+   "3.8 × 10³ m/s",
+   "1.2 × 10⁴ m/s",
+   "2.4 × 10⁴ m/s",
+   "1.5 × 10⁵ m/s"
+  ],
+  "answer": "C",
+  "explanation": "$v = \\frac{2\\pi r}{T} = \\frac{2\\pi \\times 2.28 \\times 10^{11}}{5.94 \\times 10^{7}} = 2.4 \\times 10^{4}$ m/s. Dividing the radius by the period without the factor $2\\pi$ gives 3.8 × 10³ m/s. The distance travelled in one period is the whole circumference."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.1.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A space station orbits 4.0 × 10⁵ m above the Earth's surface once every 5540 s. The radius of the Earth is 6.4 × 10⁶ m. What is its average orbital speed?",
+  "options": [
+   "450 m/s",
+   "1200 m/s",
+   "7300 m/s",
+   "7700 m/s"
+  ],
+  "answer": "D",
+  "explanation": "The radius of the orbit is measured from the centre of the Earth: 6.4 × 10⁶ + 0.4 × 10⁶ = 6.8 × 10⁶ m. Then $v = \\frac{2\\pi r}{T}$ = 7700 m/s. Using only the height gives 450 m/s, and using only the Earth's radius gives 7300 m/s."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "PH-0625-6.1.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Callisto, a moon of Jupiter, has an average orbital speed of 8.2 × 10³ m/s. The average radius of its orbit is 1.88 × 10⁹ m.\n\nState the equation that defines average orbital speed, and calculate the orbital period of Callisto in days.",
+  "marks": 4,
+  "model_answer": "$v = \\frac{2\\pi r}{T}$, where $r$ is the average radius of the orbit and $T$ is the orbital period.\n\n$T = \\frac{2\\pi r}{v} = \\frac{2\\pi \\times 1.88 \\times 10^{9}}{8.2 \\times 10^{3}} = 1.44 \\times 10^{6}$ s\n\nIn days this is 1.44 × 10⁶ ÷ (24 × 3600) = 16.7 days.",
+  "mark_scheme": "correct equation for v (1); rearranged with values substituted (1); 1.44 × 10⁶ s (1); 16.7 days, accept 17 days (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.1.1.3",
+  "difficulty": "Standard",
+  "prompt": "There is a full Moon on 3 March. What is the approximate date of the next full Moon?",
+  "options": [
+   "10 March",
+   "18 March",
+   "1 April",
+   "3 June"
+  ],
+  "answer": "C",
+  "explanation": "The cycle of phases takes about one month, because the Moon takes about a month to orbit the Earth. About two weeks after a full Moon there is a new Moon, so 18 March is the wrong time."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.1.1.3",
+  "difficulty": "Standard",
+  "prompt": "On a clear night the crew of a fishing boat cannot see the Moon at all, because it is a new Moon. Where is the Moon?",
+  "options": [
+   "On the opposite side of the Earth from the Sun",
+   "On the far side of the Sun",
+   "On the same side of the Earth as the Sun",
+   "In the shadow of the Earth"
+  ],
+  "answer": "C",
+  "explanation": "At new Moon the Moon is roughly between the Earth and the Sun, so its sunlit half faces away from the Earth. When it is on the opposite side of the Earth from the Sun, the sunlit half faces us and the Moon is full."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-6.1.1.3",
+  "difficulty": "Standard",
+  "prompt": "A child sees a full Moon one night and only half of the bright disc a week later. The child thinks that the Earth's shadow has covered the other half.\n\nGive the correct explanation for the change, and explain why the full Moon returns about a month later.",
+  "marks": 4,
+  "model_answer": "The Sun always lights up one half of the Moon. As the Moon moves round the Earth, we see different amounts of the sunlit half. A week after full Moon we see only half of the sunlit side, so the Earth's shadow is not involved. The Moon takes about one month to orbit the Earth, so after a month it is back in the same position and the full Moon is seen again.",
+  "mark_scheme": "half of the Moon is always lit by the Sun (1); the Moon moves in orbit round the Earth (1); so the amount of the sunlit half seen from the Earth changes (1); one orbit takes about one month, so the phases repeat (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.1.2.7",
+  "difficulty": "Standard",
+  "prompt": "The distance of a comet from the Sun varies between 90 million km and 5200 million km during each orbit. Where is the Sun?",
+  "options": [
+   "Inside the orbit, at its centre",
+   "At one point on the orbit itself",
+   "Outside the orbit, close to one end",
+   "Inside the orbit, close to one end"
+  ],
+  "answer": "D",
+  "explanation": "The comet follows a long, narrow ellipse. The Sun is inside the ellipse but not at the centre, which is why one distance is so much smaller than the other. At the centre, the distances to the two ends would be equal."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.1.2.7",
+  "difficulty": "Standard",
+  "prompt": "The closest and furthest distances from the Sun of four objects are given in millions of km.\n\nVenus: 107 and 109\nMercury: 46 and 70\nCeres: 382 and 446\nPluto: 4440 and 7380\n\nFor which object is it most accurate to say that the Sun is at the centre of its orbit?",
+  "options": [
+   "Ceres",
+   "Pluto",
+   "Venus",
+   "Mercury"
+  ],
+  "answer": "C",
+  "explanation": "The Sun is close to the centre only when an orbit is approximately circular, so that the closest and furthest distances are nearly equal. For Venus they differ by only about 2%. The other orbits are more clearly elliptical."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-6.1.2.7",
+  "difficulty": "ExamLevel",
+  "prompt": "The distance of the minor planet Eris from the Sun varies between 5700 million km and 14 600 million km. The distance of the planet Neptune varies between 4460 million km and 4540 million km.\n\nCompare the shapes of the two orbits and the position of the Sun in each. Use the data in your answer.",
+  "marks": 4,
+  "model_answer": "Both orbits are ellipses. The furthest distance of Eris is more than 2.5 times its closest distance, so its orbit is clearly elliptical, and the Sun is well away from the centre. Neptune's two distances are almost equal, so its orbit is approximately circular and the Sun is very near the centre.",
+  "mark_scheme": "Eris has a clearly elliptical orbit, because its distances are very different (1); the Sun is not at the centre of the orbit of Eris (1); Neptune's orbit is approximately circular, because its distances are nearly equal (1); the Sun is approximately at the centre of Neptune's orbit (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.1.2.1",
+  "difficulty": "Intro",
+  "prompt": "A space probe leaves the orbit of Saturn and travels outwards to the orbit of Neptune. Which planet's orbit does it cross on the way?",
+  "options": [
+   "Venus",
+   "Mars",
+   "Jupiter",
+   "Uranus"
+  ],
+  "answer": "D",
+  "explanation": "The order from the Sun is Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune, so Uranus lies between Saturn and Neptune. The orbit of Jupiter is inside the orbit of Saturn."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.1.2.1",
+  "difficulty": "Standard",
+  "prompt": "A rocky body 30 km across orbits the Sun between the orbits of Mars and Jupiter. What is it?",
+  "options": [
+   "A planet",
+   "A comet",
+   "An asteroid",
+   "A moon"
+  ],
+  "answer": "C",
+  "explanation": "The asteroid belt lies between Mars and Jupiter and contains many rocky minor planets. A moon orbits a planet and not the Sun directly, and there is no planet between Mars and Jupiter."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "PH-0625-6.1.2.1",
+  "difficulty": "Standard",
+  "prompt": "A learner writes: \"The Solar System has nine planets. In order from the Sun they are Mercury, Earth, Venus, Mars, Saturn, Jupiter, Uranus, Neptune and Pluto. Titan, which orbits Saturn, is a minor planet.\"\n\nIdentify four mistakes and correct each one.",
+  "marks": 4,
+  "model_answer": "Venus is closer to the Sun than the Earth, so it should come second and the Earth third. Jupiter is closer to the Sun than Saturn, so it should come fifth and Saturn sixth. Pluto is a dwarf planet, so there are only eight planets. Titan is a moon, because it orbits a planet.",
+  "mark_scheme": "Venus comes before the Earth (1); Jupiter comes before Saturn (1); Pluto is a dwarf planet, so there are eight planets (1); Titan is a moon, or natural satellite, because it orbits a planet (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.1.2.8",
+  "difficulty": "Standard",
+  "prompt": "Mercury is 58 million km from the Sun and has an average surface temperature of 170 °C. Venus is 108 million km from the Sun and has an average surface temperature of 460 °C. What do these data show?",
+  "options": [
+   "The distance from the Sun has no effect on any planet's temperature",
+   "Distance from the Sun is not the only thing that affects temperature",
+   "The surface temperature of a planet always rises with distance",
+   "Venus receives more energy from the Sun than Mercury on each square metre"
+  ],
+  "answer": "B",
+  "explanation": "If distance were the only factor, Venus would be cooler than Mercury. Another factor must be involved, which is the thick atmosphere of Venus. Two planets cannot show that temperature always rises with distance, or that distance never has any effect."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "PH-0625-6.1.2.8",
+  "difficulty": "ExamLevel",
+  "prompt": "Four planets orbit a distant star. Their average densities and gravitational field strengths at the surface are given.\n\nW: 5400 kg/m³, 9.1 N/kg\nX: 700 kg/m³, 11 N/kg\nY: 3900 kg/m³, 3.7 N/kg\nZ: 5200 kg/m³, 8.6 N/kg\n\nWhich planet is most likely to be large and gaseous?",
+  "options": [
+   "X",
+   "Y",
+   "Z",
+   "W"
+  ],
+  "answer": "A",
+  "explanation": "A density of only 700 kg/m³ is far too low for rock, so X is mostly gas. To have a strong field with such a low density it must also be very large. The other three densities are typical of rocky planets."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "PH-0625-6.1.2.8",
+  "difficulty": "ExamLevel",
+  "prompt": "Three planets orbit the same star.\n\nPlanet J: distance from the star 90 million km; orbital duration 190 days; density 5300 kg/m³; surface temperature 150 °C; gravitational field strength 8.2 N/kg\n\nPlanet K: distance from the star 160 million km; orbital duration 450 days; density 4100 kg/m³; surface temperature −20 °C; gravitational field strength 4.0 N/kg\n\nPlanet L: distance from the star 620 million km; orbital duration 3400 days; density 1200 kg/m³; surface temperature −140 °C; gravitational field strength 26 N/kg",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how the orbital duration changes with distance from the star.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "State which planet is most likely to be gaseous and give the evidence for your choice.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Calculate the weight of a 75 kg space probe on the surface of planet K.",
+    "marks": 2
+   },
+   {
+    "label": "d",
+    "prompt": "Suggest why planet L has the lowest surface temperature.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The orbital duration increases as the distance from the star increases.\n(b) Planet L, because its density of 1200 kg/m³ is much lower than the densities of the other two planets.\n(c) Weight = mass × gravitational field strength = 75 × 4.0 = 300 N.\n(d) It is the furthest from the star, so it receives the least radiation on each square metre.",
+  "mark_scheme": "(a) duration increases with distance (1).\n(b) planet L (1); its density is much lower than the others (1).\n(c) 75 × 4.0 (1); 300 N (1).\n(d) furthest from the star, so it receives least energy from it (1)."
+ }
+]

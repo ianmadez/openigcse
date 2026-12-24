@@ -1,0 +1,1415 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.3.8",
+  "difficulty": "Standard",
+  "prompt": "At Berchtesgaden on 15 September 1938 Chamberlain accepted that areas with a German majority should leave Czechoslovakia. Why did his next meeting with Hitler, at Bad Godesberg a week later, bring Europe close to war?",
+  "options": [
+   "Hitler announced that his troops had already entered Prague",
+   "Hitler announced that he had signed a treaty with the USSR",
+   "Hitler demanded that his troops occupy the Sudetenland at once",
+   "Hitler demanded that Britain hand over its navy to Germany"
+  ],
+  "answer": "C",
+  "explanation": "Chamberlain arrived with Czech agreement to a gradual transfer, but Hitler raised his demands and set a deadline of 1 October. Britain and France began to prepare for war until the Munich Conference was arranged."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.3.8",
+  "difficulty": "ExamLevel",
+  "prompt": "The USSR had a treaty with Czechoslovakia but was not invited to Munich. What was Stalin most likely to conclude from the agreement?",
+  "options": [
+   "Germany had given up its plans to expand to the east",
+   "Britain and France might not stand up to Hitler for his sake",
+   "Czechoslovakia had asked to join the Axis against him",
+   "Britain and France were planning to defend Poland with him"
+  ],
+  "answer": "B",
+  "explanation": "Stalin suspected that the western powers were happy to see Hitler turn east. This distrust helps to explain why he made his own agreement with Germany in August 1939."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-B.3.8",
+  "difficulty": "ExamLevel",
+  "prompt": "'Chamberlain was right to sign the Munich Agreement.' How far do you agree with this statement? Explain your answer.",
+  "marks": 10,
+  "model_answer": "There were strong reasons for Chamberlain's decision. Britain was not ready for war in 1938: its air defences were incomplete, with few modern fighters and an unfinished radar system. The extra year allowed Britain to build up the RAF. The public, who remembered the First World War, were strongly in favour of peace, and countries of the Empire were unwilling to fight for Czechoslovakia. Many people also believed that Sudeten Germans had a fair claim to join Germany.\n\nHowever, the agreement had serious costs. Czechoslovakia, which had a well-equipped army and strong border defences, was forced to give up those defences without being consulted. Germany also used the extra year to rearm, and it gained the rest of Czechoslovakia, including the Skoda arms works, in March 1939. Munich convinced Hitler that Britain and France would not fight, and it increased Stalin's distrust of them.\n\nOverall I agree only in part. Buying time to rearm was sensible, but Chamberlain was wrong to believe that Hitler could be trusted, and a valuable ally was lost.",
+  "mark_scheme": "Agree: Britain's armed forces were not ready (1); the extra time was used to strengthen the RAF or radar (1); the public or the Empire wanted peace (1); the Sudeten German claim seemed reasonable (1). Disagree: Czechoslovakia lost its defences or was abandoned without being consulted (1); Germany also grew stronger or gained Czech resources (1); Hitler was encouraged to demand more (1); Stalin's distrust of the West increased (1). Judgement: a clear decision (1); supported by a reason that weighs the evidence (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.3.9",
+  "difficulty": "Intro",
+  "prompt": "The Nazi-Soviet Pact of August 1939 was announced as a promise not to attack each other. What did its secret section agree?",
+  "options": [
+   "To share the Romanian oilfields equally",
+   "To attack France together in the spring of 1940",
+   "To give Germany the use of Soviet naval bases",
+   "To divide Poland between Germany and the USSR"
+  ],
+  "answer": "D",
+  "explanation": "Eastern Europe was split into areas of influence, with a dividing line through Poland. Germany attacked from the west on 1 September and Soviet troops entered from the east on 17 September."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.3.9",
+  "difficulty": "Standard",
+  "prompt": "On 31 March 1939 Britain promised to support Poland if its independence was threatened, although it had not fought for Czechoslovakia. What had caused the change?",
+  "options": [
+   "Hitler had taken Czech lands where few Germans lived",
+   "Hitler had sent troops to occupy the port of Danzig",
+   "Hitler had attacked British ships in the North Sea",
+   "Hitler had signed an agreement with Stalin on Poland"
+  ],
+  "answer": "A",
+  "explanation": "The occupation of Prague in March 1939 broke the promise made at Munich and showed that Hitler wanted more than land with a German population. The pact with Stalin came five months later."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-B.3.9",
+  "difficulty": "Standard",
+  "prompt": "Explain why Stalin chose to make an agreement with Hitler instead of with Britain and France in August 1939.",
+  "marks": 5,
+  "model_answer": "Stalin did not trust Britain and France, because they had given way to Hitler at Munich without inviting the USSR. The talks in Moscow that summer went slowly. Britain sent junior representatives, and Poland refused to allow Soviet troops to cross its land. Hitler, however, could offer something at once. The pact gave Stalin eastern Poland and a free hand in the Baltic states. It also gave him time to build up the Red Army, which had lost many of its officers in the purges, before a possible German attack.",
+  "mark_scheme": "Distrust of Britain and France after appeasement or Munich (1); slow or half-hearted talks with the western powers (1); Poland would not accept Soviet troops on its land (1); Hitler offered territory in Poland or the Baltic (1); Stalin gained time to prepare the Red Army (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.4.1",
+  "difficulty": "Standard",
+  "prompt": "Stalin found the American President harder to deal with at Potsdam in July 1945 than at Yalta five months earlier. Apart from Truman's dislike of communism, what gave the Americans new confidence?",
+  "options": [
+   "The success of Marshall Aid",
+   "A successful test of the atomic bomb",
+   "The final surrender of Japan",
+   "The signing of the NATO alliance"
+  ],
+  "answer": "B",
+  "explanation": "The first test took place on 16 July, the day before the conference opened. Japan surrendered in August, Marshall Aid followed in 1948 and NATO in 1949."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.4.1",
+  "difficulty": "ExamLevel",
+  "prompt": "In June 1948 some American commanders suggested forcing a way into Berlin with an armed convoy. Why did an airlift suit Truman better?",
+  "options": [
+   "It allowed American troops to leave the city safely",
+   "It could carry more goods each day than the railways",
+   "Stalin had promised to supply fuel for the aircraft",
+   "Stalin would have to fire the first shot to stop it"
+  ],
+  "answer": "D",
+  "explanation": "Tanks meeting a Soviet road block could have started a war. Unarmed aircraft kept West Berlin supplied and left Stalin to choose between giving way and shooting them down."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "HI-0470-B.4.1",
+  "difficulty": "ExamLevel",
+  "prompt": "At the end of the war Soviet troops occupied most of Eastern Europe. By 1948 the region was under communist control.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how communists took control of countries in Eastern Europe between 1945 and 1948.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why the USA introduced the Marshall Plan.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) The Red Army stayed in countries such as Poland, Hungary and Romania after driving the Germans out. Communists first joined coalition governments with other parties, and they usually took important posts such as control of the police. Opponents were then arrested or frightened into leaving politics, and elections were rigged. In Czechoslovakia, the last democracy in the region, communists took over in February 1948.\n(b) Truman believed that communism won support where people were poor and hungry, and much of Europe was still in ruins in 1947. By helping countries to recover, the USA hoped to keep them from turning to communism, and strong communist parties in France and Italy made this urgent. The aid also helped the American economy, because countries that recovered could buy American goods.",
+  "mark_scheme": "(a) Soviet troops remained in the countries they had freed (1); communists joined coalitions and took key posts such as the police (1); opponents were arrested or intimidated, or elections were rigged (1); a correct example, such as Czechoslovakia in 1948 or Poland in 1947 (1). (b) Europe was in economic ruin after the war (1); poverty was thought to make communism attractive (1); aid was intended to contain communism, for example in France or Italy (1); recovery would create markets for American goods (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.5.1",
+  "difficulty": "Standard",
+  "prompt": "The USSR could veto action by the UN Security Council. Why was the Council still able to call for help for South Korea in June 1950?",
+  "options": [
+   "The USSR was not yet a member of the UN",
+   "The USSR had agreed that North Korea was to blame",
+   "The USSR was refusing to attend its meetings",
+   "The USSR had lost its veto after the Berlin Blockade"
+  ],
+  "answer": "C",
+  "explanation": "The Soviet delegate was staying away in protest because communist China had not been given China's seat. He returned in August, too late to block the first decisions."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.5.1",
+  "difficulty": "Standard",
+  "prompt": "In October 1962 Khrushchev agreed in public to remove missiles from Cuba. What did the Americans agree to do but keep secret from their own people?",
+  "options": [
+   "Remove American missiles from Turkey",
+   "Return the base at Guantánamo Bay",
+   "Recognise Castro's government in Cuba",
+   "Remove American troops from West Berlin"
+  ],
+  "answer": "A",
+  "explanation": "Robert Kennedy told the Soviet ambassador privately that the missiles in Turkey would go. The promise not to invade Cuba was made openly, so many people thought that Khrushchev had simply backed down."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-B.5.1",
+  "difficulty": "ExamLevel",
+  "prompt": "'The USA withdrew from Vietnam mainly because of opposition at home.' How far do you agree with this statement? Explain your answer.",
+  "marks": 10,
+  "model_answer": "Opposition at home was very important. Television brought the war into American living rooms, and after the Tet Offensive of 1968 many people stopped believing that it was being won. News of the My Lai massacre and the shooting of four students at Kent State University in 1970 increased the protests. The war was also costly, both in lives and in money that could have been spent on social reform. President Johnson decided not to stand again, and Nixon was elected after promising peace with honour.\n\nHowever, people turned against the war largely because the army was failing. The Viet Cong used guerrilla tactics, hid among the villagers and used tunnels, so American firepower was often wasted. Search and destroy missions and chemicals such as Agent Orange turned peasants against the USA. North Vietnam also received weapons and supplies from China and the USSR, and it was willing to accept enormous losses. The government of South Vietnam was corrupt and unpopular.\n\nI agree to some extent. Public opinion forced politicians to act, but it was the failure to defeat the communists that had changed public opinion in the first place.",
+  "mark_scheme": "Agree: media coverage or the Tet Offensive reduced public support (1); protests grew, with an example such as Kent State or My Lai (1); cost in lives or money (1); political effect on Johnson or Nixon (1). Disagree: guerrilla tactics made American firepower ineffective (1); American methods lost the support of villagers (1); support for the North from China or the USSR, or its determination (1); weakness of the South Vietnamese government or army (1). Judgement: a clear decision (1); supported by a reason that links or weighs the factors (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.6.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Both Hungary in 1956 and Czechoslovakia in 1968 were invaded by Soviet forces. In what way were the plans of their leaders different?",
+  "options": [
+   "Dubček planned to join NATO, but Nagy did not",
+   "Nagy planned to leave the Warsaw Pact, but Dubček did not",
+   "Nagy planned to keep strict censorship, but Dubček did not",
+   "Dubček planned to end communist rule, but Nagy did not"
+  ],
+  "answer": "B",
+  "explanation": "Dubček had seen what happened to Hungary, so he promised to stay in the Pact and spoke of improving communism. Moscow invaded all the same, because it feared that his reforms would spread."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-B.6.1",
+  "difficulty": "Standard",
+  "prompt": "Between 1949 and 1961 more than 2.5 million people left East Germany, many of them through Berlin. Why was this especially harmful to the East German state?",
+  "options": [
+   "Many of those leaving were spies for the Stasi",
+   "Many of those leaving were soldiers from the USSR",
+   "Many of those leaving were young and skilled",
+   "Many of those leaving were retired and needed care"
+  ],
+  "answer": "C",
+  "explanation": "Doctors, engineers and skilled workers could earn much more in the West. Losing them hurt the economy and embarrassed the communists, so the Berlin Wall was built in August 1961."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "HI-0470-B.6.1",
+  "difficulty": "ExamLevel",
+  "prompt": "In 1980 strikes in Poland created Solidarity, the first independent trade union in the Soviet bloc. By the end of 1989 communist governments had fallen across Eastern Europe.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how Solidarity was formed and what happened to it between 1980 and 1981.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Explain how Gorbachev's policies helped to end Soviet control over Eastern Europe.",
+    "marks": 5
+   }
+  ],
+  "model_answer": "(a) In the summer of 1980 the government raised food prices, and workers went on strike. At the Lenin shipyard in Gdansk they were led by Lech Walesa and put forward 21 demands. The government gave way and allowed the independent union, which soon had more than 9 million members. In December 1981 General Jaruzelski introduced martial law, banned Solidarity's activities and arrested its leaders.\n(b) Gorbachev knew that the Soviet economy could no longer pay for the arms race and for large armies abroad, so he began to withdraw troops. He made it clear that the USSR would not use force to keep communist governments in power, which ended the Brezhnev Doctrine. His policies of glasnost and perestroika also encouraged people in Eastern Europe to demand reforms of their own. Without Soviet tanks behind them, unpopular leaders could not hold on. In 1989 Poland held partly free elections, Hungary opened its border with Austria, and in November the Berlin Wall was opened.",
+  "mark_scheme": "(a) Strikes began over rising prices (1); shipyard workers in Gdansk led by Walesa put forward 21 demands (1); the government agreed to recognise the union or it grew to millions of members (1); martial law was declared in December 1981 and leaders were arrested (1). (b) Economic problems led Gorbachev to reduce military spending or withdraw troops (1); he abandoned the Brezhnev Doctrine (1); so governments could not rely on Soviet force (1); glasnost and perestroika encouraged demands for reform (1); a correct example of the result in 1989 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.1.1",
+  "difficulty": "Standard",
+  "prompt": "Before 1914 Moltke changed Schlieffen's plan by placing more troops on the border with France in Lorraine. What was the effect in September 1914?",
+  "options": [
+   "The armies in the north were too weak to surround Paris",
+   "The French army was able to march through to Berlin",
+   "The British were able to land without being opposed",
+   "The Belgians were able to drive the Germans out"
+  ],
+  "answer": "A",
+  "explanation": "Schlieffen's idea depended on a very powerful right wing sweeping round Paris. With fewer men there, the German First Army turned east of the city and exposed its side to attack on the Marne."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.1.1",
+  "difficulty": "Standard",
+  "prompt": "German soldiers marched 30 km or more a day in August 1914. By early September they were short of food, shells and rest. What does this suggest about the Schlieffen Plan?",
+  "options": [
+   "It relied on capturing the Channel ports in the first week",
+   "It had been designed for a war against Russia first",
+   "It had been betrayed in advance to the French generals",
+   "It asked for more than men and supplies could deliver"
+  ],
+  "answer": "D",
+  "explanation": "The Belgians had wrecked railways and bridges, so supplies fell far behind the troops. French reserves, in contrast, could move quickly by rail to the area around Paris."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DA.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "'The Schlieffen Plan failed because of the resistance of the Belgians and the British.' How far do you agree? Explain your answer.",
+  "marks": 8,
+  "model_answer": "The Belgians and the British certainly upset the timetable. The forts at Liège held out for longer than expected and Belgian sabotage slowed supplies. The British Expeditionary Force then held up a much larger German army at Mons on 23 August, and later moved into the gap between two German armies on the Marne.\n\nHowever, other reasons were at least as important. Moltke had weakened the right wing, and he moved two army corps to the east after Russia attacked earlier than expected. The plan was also very ambitious, because exhausted soldiers had to march hundreds of kilometres ahead of their supplies. Finally, it was mainly the French, under Joffre, who counter-attacked on the Marne.\n\nI agree only partly. Belgian and British resistance caused delays, but the plan had little room for any delay at all, which was its real weakness.",
+  "mark_scheme": "Agree: Belgian resistance, for example at Liège or by sabotage, caused delay (1); the BEF slowed the advance at Mons (1); the BEF helped on the Marne (1). Disagree: Moltke's changes or the transfer of troops to the east weakened the right wing (1); troops were exhausted or short of supplies (1); the French counter-attacked at the Marne (1). Judgement: a clear decision (1); supported by a reason that weighs the factors (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.1.2",
+  "difficulty": "Standard",
+  "prompt": "By late 1914 an attacker might capture a trench but could rarely break right through. How did railways help to cause this?",
+  "options": [
+   "Attackers could move their heavy guns straight across No Man's Land",
+   "Attackers had to stop at each station to repair captured trains",
+   "Defenders could escape so quickly that no enemy was left to fight",
+   "Defenders could bring up reserves faster than attackers could advance"
+  ],
+  "answer": "D",
+  "explanation": "Fresh troops arrived by train behind the defenders' lines, while attackers had to cross broken ground on foot. Gaps were therefore closed before they could be used."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.1.2",
+  "difficulty": "Intro",
+  "prompt": "After losing the Battle of the Marne, what did the German armies do in the middle of September 1914?",
+  "options": [
+   "They dug trenches on high ground north of the River Aisne",
+   "They retreated across the Rhine and defended their own cities",
+   "They asked for an armistice and returned to Belgium",
+   "They turned south and attacked the French ports"
+  ],
+  "answer": "A",
+  "explanation": "The position above the Aisne was easy to defend, and Allied attacks on it failed. Both sides then dug in, which was the start of the trench system."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DA.1.2",
+  "difficulty": "Standard",
+  "prompt": "Explain why weapons available in 1914 gave the advantage to soldiers who were defending.",
+  "marks": 4,
+  "model_answer": "A machine gun could fire several hundred bullets a minute, so a few men could stop a large attack across open ground. Barbed wire held attackers up while they were under fire. Quick-firing artillery could drop shells on soldiers as they gathered or crossed the open. The defenders, meanwhile, were protected in trenches, while attackers had no armoured vehicles to shelter them.",
+  "mark_scheme": "Machine guns had a high rate of fire, so a few defenders could stop many attackers (1); barbed wire slowed attackers under fire (1); artillery destroyed attacks in the open (1); trenches protected defenders, while attackers had no equivalent protection such as tanks (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.1.3",
+  "difficulty": "Standard",
+  "prompt": "Many soldiers wrote that trench life was more boring than frightening. Which fact best explains this?",
+  "options": [
+   "Units in the front line had no duties during the day",
+   "Units were not allowed to fire at night or on Sundays",
+   "Units spent only part of each month in the front line",
+   "Units went back to Britain at the end of every week"
+  ],
+  "answer": "C",
+  "explanation": "Battalions moved between the front line, support, reserve and rest. Even in the front line many days were filled with sentry duty, repairs and carrying supplies, and large attacks were rare."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.1.3",
+  "difficulty": "Intro",
+  "prompt": "British soldiers in the front line were ordered to 'stand to' every morning just before dawn. Why?",
+  "options": [
+   "Hot breakfasts were handed out at that time",
+   "An enemy attack was most likely in the half-light",
+   "The changeover to fresh troops was made then",
+   "Letters from home were delivered at that time"
+  ],
+  "answer": "B",
+  "explanation": "Attackers could cross No Man's Land unseen in poor light, so every man had to be ready with his rifle. Relief of units was normally carried out in the dark for safety."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DA.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Officers read their men's letters before they were posted home. Explain how useful such letters are to a historian who wants to know what life in the trenches was like.",
+  "marks": 5,
+  "model_answer": "The letters are useful because they were written at the time by men who were there. They give everyday details, such as food, lice, mud and friendship, that official reports leave out. However, they have limits. Officers cut out information about places and plans, and soldiers knew that they were being read, so they may have avoided complaints. Many men also hid the worst so that their families would not worry. A historian should therefore compare letters with other evidence, such as private diaries, medical records and interviews given after the war.",
+  "mark_scheme": "Written at the time by eyewitnesses (1); show everyday details or feelings (1); censorship meant that some information was removed or avoided (1); writers hid the worst to protect their families (1); so they need to be compared with other evidence, or a supported conclusion on their usefulness (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "At Cambrai in November 1917 over 400 British tanks broke through the German line in a few hours. Within about ten days most of the ground had been lost again. What does this suggest about tanks at that stage of the war?",
+  "options": [
+   "They were too few to have any effect on the enemy",
+   "They were useful only when gas was not being used",
+   "They could hold a line but could not cross barbed wire",
+   "They could break a line but could not hold the ground won"
+  ],
+  "answer": "D",
+  "explanation": "Many tanks broke down or were knocked out, and there were not enough reserves to use the gap. Tanks worked best in 1918, when they were combined with infantry, artillery and aircraft."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.1.4",
+  "difficulty": "Standard",
+  "prompt": "Fighter pilots became famous in the First World War. Which work done by aircraft was of most use to the armies on the ground?",
+  "options": [
+   "Carrying infantry over the trenches to attack the rear",
+   "Sinking the ships that brought supplies to the enemy",
+   "Observing enemy positions and directing the artillery",
+   "Dropping bombs that destroyed whole trench systems"
+  ],
+  "answer": "C",
+  "explanation": "Photographs and radio reports from the air helped guns to hit targets that gunners could not see. Fighters were developed largely to protect or shoot down these observation aircraft."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DA.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "How important were new weapons in ending the stalemate on the Western Front? Explain your answer.",
+  "marks": 8,
+  "model_answer": "New weapons did help to end the stalemate. Tanks could crush barbed wire and give infantry protection, and more than 400 were used at Amiens in August 1918. Aircraft photographed enemy positions and attacked troops on the ground. Artillery also became more accurate, so guns could be silenced without a long bombardment that gave the attack away.\n\nHowever, weapons were not enough. Gas caused fear and suffering, but gas masks soon reduced its effect, and tanks often broke down. Germany was also exhausted by 1918. The blockade had caused shortages, the Spring Offensive had cost Germany well over half a million casualties, and American troops were arriving in huge numbers.\n\nI think that new weapons were important mainly because the Allies learned to use them together in 1918. They would probably not have brought victory so quickly against an enemy that was not already worn out.",
+  "mark_scheme": "Important: tanks crossed wire or protected infantry, with an example such as Amiens (1); aircraft observed or attacked enemy positions (1); improved artillery supported attacks (1). Less important: gas was limited by masks, or tanks were unreliable (1); Germany was weakened by the blockade or by the losses of the Spring Offensive (1); the arrival of American troops (1). Judgement: a clear decision (1); supported by a reason that weighs weapons against other factors (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.1.5",
+  "difficulty": "Standard",
+  "prompt": "The British commander, Haig, would have preferred to wait until August 1916 to attack on the Somme, but the battle began on 1 July. How was this connected with Verdun?",
+  "options": [
+   "The French needed pressure on them at Verdun to be reduced",
+   "The Germans had offered peace talks after their losses at Verdun",
+   "The Germans had begun to move their army away from Verdun",
+   "The French had already won at Verdun and could send their army"
+  ],
+  "answer": "A",
+  "explanation": "The Germans had been attacking Verdun since February, and French losses were very heavy. The Somme did force Germany to move men and guns, and it stopped attacking at Verdun in July."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.1.5",
+  "difficulty": "Standard",
+  "prompt": "Falkenhayn said after the war that he had chosen to attack Verdun because it would drain the strength of the French army. Why did he expect the French to suffer such heavy losses there?",
+  "options": [
+   "The British had promised to defend it for them",
+   "National pride would make them defend it at any cost",
+   "It had no forts, so troops would be in the open",
+   "It was the only port through which supplies arrived"
+  ],
+  "answer": "B",
+  "explanation": "Verdun was an ancient fortress town with a special place in French history. It had a ring of forts, and it lies far from the sea."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DA.1.5",
+  "difficulty": "Standard",
+  "prompt": "The front line moved only a few kilometres at Verdun and on the Somme. Explain why these battles were nevertheless significant.",
+  "marks": 6,
+  "model_answer": "First, the losses were enormous. There were about 700,000 casualties at Verdun and over a million on the Somme, and the German army lost many of its experienced soldiers, who were hard to replace. Second, the battles affected each other. The attack on the Somme helped to save Verdun, which kept France in the war. Third, they changed leaders and ideas. Falkenhayn was replaced by Hindenburg and Ludendorff, who withdrew to the stronger Hindenburg Line in early 1917. The British also learned from their mistakes and improved the way that artillery and infantry worked together.",
+  "mark_scheme": "Very heavy casualties on both sides (1); which wore down the German army or its experienced men (1); the Somme relieved pressure on Verdun (1); so France was able to stay in the war (1); changes of command or strategy, such as the fall of Falkenhayn or withdrawal to the Hindenburg Line (1); the British army learned better tactics, or public attitudes to the war changed (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.2.1",
+  "difficulty": "Standard",
+  "prompt": "Indian soldiers were in the front line in Flanders by late October 1914. Why was their arrival so valuable at that moment?",
+  "options": [
+   "The small British army had lost many of its trained men",
+   "The Canadian divisions had been defeated at Ypres",
+   "The British had just run out of volunteers at home",
+   "The French army had left the war after the Marne"
+  ],
+  "answer": "A",
+  "explanation": "The original BEF was badly reduced by the autumn battles. Hundreds of thousands of men had volunteered in Britain, but they were still being trained, and the first Canadian division did not reach the front until early 1915."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.2.1",
+  "difficulty": "Intro",
+  "prompt": "In April 1917 the four Canadian divisions fought side by side for the first time and captured a position that earlier French attacks had failed to take. Which position was it?",
+  "options": [
+   "Beaumont Hamel",
+   "Vimy Ridge",
+   "Hill 60",
+   "Fort Douaumont"
+  ],
+  "answer": "B",
+  "explanation": "Careful training and accurate artillery helped the Canadians to win the ridge. The victory has often been seen as an important moment in the growth of a separate Canadian identity."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DA.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "'Without troops from the Empire, Britain could not have carried on the war on the Western Front.' How far do you agree? Explain your answer.",
+  "marks": 8,
+  "model_answer": "Empire troops made a vital contribution. The Indian Corps helped to hold the line in the crisis of late 1914, when Britain had few trained soldiers left. Later, Canadian, Australian and New Zealand divisions were among the best attacking troops. The Canadians took Vimy Ridge in 1917, and Canadians and Australians led the advance at Amiens in August 1918.\n\nHowever, most of the soldiers in the British armies in France came from Britain itself, especially after conscription began in 1916. The Indian infantry left for the Middle East at the end of 1915. France also provided the largest Allied army for most of the war, and the arrival of the Americans in 1918 gave the Allies fresh strength.\n\nI agree to some extent. Britain would probably have been in serious danger in 1914 without Indian troops, but over the whole war the Empire strengthened the British effort and did not replace it.",
+  "mark_scheme": "Agree: Indian troops filled gaps in 1914 (1); Canadian success such as Vimy Ridge (1); Australian, New Zealand or Canadian troops led attacks in 1918, for example at Amiens (1). Disagree: most troops came from Britain itself, helped by conscription (1); Indian infantry left the Western Front at the end of 1915 (1); the size of the French army or the arrival of the Americans (1). Judgement: a clear decision (1); supported by a reason, such as a distinction between 1914 and later years (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.2.2",
+  "difficulty": "Standard",
+  "prompt": "In November 1914 about 8,000 troops from India landed at Tanga in German East Africa. What was the result?",
+  "options": [
+   "They joined the Portuguese and marched inland",
+   "They found that the Germans had already left",
+   "They captured the port and ended the campaign",
+   "They were driven back by a much smaller German force"
+  ],
+  "answer": "D",
+  "explanation": "Poor planning and strong resistance by about 1,000 of Lettow-Vorbeck's men forced them to withdraw, leaving weapons and stores behind. It showed that the campaign would not be easy."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "South African forces conquered German South West Africa in 1915. Apart from the land itself, what made this useful to the wider Allied war effort?",
+  "options": [
+   "Britain gained a railway to carry its troops to Egypt",
+   "Germany lost the gold mines that paid for its western armies",
+   "Germany lost radio stations and harbours that could help its ships",
+   "Britain gained recruits from the large German population"
+  ],
+  "answer": "C",
+  "explanation": "The powerful station at Windhoek could communicate with Germany and pass messages to ships in the Atlantic. South African troops were also then free to serve in East Africa and Europe."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DA.2.2",
+  "difficulty": "Standard",
+  "prompt": "Explain the contribution made by Indian and South African troops to the war in Africa.",
+  "marks": 5,
+  "model_answer": "Indian troops were used from the start in East Africa, where they defended British territory and the Uganda Railway after the failure at Tanga. South Africans did most of the fighting in German South West Africa, and under Botha they forced the Germans there to surrender in July 1915. In 1916 the South African general Smuts took command in East Africa. His force of South African, Indian and African troops occupied most of the German colony, including its railways and ports. However, they failed to destroy Lettow-Vorbeck's army, and disease forced most of the white South African troops to go home.",
+  "mark_scheme": "Indian troops fought in East Africa from 1914 or defended British territory there (1); South Africans conquered South West Africa in 1915 (1); Smuts led South African and other troops in East Africa in 1916 (1); they occupied most of the colony or its railways (1); a limit to their success, such as Tanga, disease or the failure to catch Lettow-Vorbeck (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.2.3",
+  "difficulty": "Standard",
+  "prompt": "Which Japanese action gave the most direct help to the Allies in European waters?",
+  "options": [
+   "Sending destroyers to escort troopships in the Mediterranean",
+   "Presenting China with the Twenty-One Demands in 1915",
+   "Capturing the German naval base at Tsingtao in China",
+   "Occupying German islands in the northern Pacific Ocean"
+  ],
+  "answer": "A",
+  "explanation": "From 1917 Japanese destroyers based at Malta protected ships against submarines. Tsingtao and the islands were in Asia and the Pacific, and the demands on China served Japan's own interests."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.2.3",
+  "difficulty": "Standard",
+  "prompt": "A historian argues that Japan's part in the Allied victory was limited. Which fact best supports this view?",
+  "options": [
+   "It declared war on Germany in the first month of the fighting",
+   "It turned down requests to send an army to the Western Front",
+   "It lent money and sold weapons to its Russian ally",
+   "It protected British trade routes in the Indian Ocean"
+  ],
+  "answer": "B",
+  "explanation": "The war against Germany was decided mainly in Europe, where Japan sent no divisions to fight. The other three facts are evidence that it did give useful help."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DA.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "'Japan joined the First World War to help itself, not to help the Allies.' How far do you agree? Explain your answer.",
+  "marks": 7,
+  "model_answer": "There is good evidence for this. Japan quickly took Tsingtao and Germany's Pacific islands, which increased its own power. In 1915 it presented the Twenty-One Demands to China, trying to gain control there while the European powers were busy. It also refused to send troops to the Western Front.\n\nHowever, Japan's actions helped the Allies as well. By taking Tsingtao it removed Germany's main naval base in the region. Its navy patrolled the Pacific and Indian Oceans, which allowed British ships to be used elsewhere, and in 1917 it sent destroyers to the Mediterranean.\n\nI largely agree. Japan helped its allies most where this cost little and suited its own plans, although its naval help was of real value.",
+  "mark_scheme": "Agree: Japan gained Tsingtao or German islands (1); it used the war to put pressure on China through the Twenty-One Demands (1); it would not send an army to Europe (1). Disagree: it removed the German base in the Far East (1); it patrolled sea lanes, freeing British ships (1); it sent destroyers to the Mediterranean (1). Judgement: a supported decision on how far (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.2.4",
+  "difficulty": "Standard",
+  "prompt": "Arab forces rarely fought large battles against the Ottoman army, but they attacked the Hejaz Railway again and again. How did this help the Allies?",
+  "options": [
+   "The Ottoman navy was cut off from its bases in the Black Sea",
+   "The Suez Canal could be used by the Allies for the first time",
+   "German troops could no longer reach the Western Front",
+   "Thousands of Ottoman troops had to stay behind to guard it"
+  ],
+  "answer": "D",
+  "explanation": "Raids kept the garrison at Medina isolated and tied down soldiers who could have fought the British in Palestine. The Suez Canal had been in British hands throughout."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Some historians think that the military importance of the Arab Revolt has been exaggerated. Which evidence best supports them?",
+  "options": [
+   "The Ottomans kept a large garrison in Medina",
+   "Arab forces captured the port of Aqaba in July 1917",
+   "Allenby's army did most of the fighting in Palestine",
+   "Arab forces helped to cut the railway around Deraa"
+  ],
+  "answer": "C",
+  "explanation": "The decisive victories at Gaza, Jerusalem and Megiddo were won mainly by British, Indian and other Empire troops. The other facts suggest that the Arabs did make a useful contribution."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DA.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "How important was the Arab Revolt to the defeat of the Ottoman Empire? Explain your answer.",
+  "marks": 8,
+  "model_answer": "The revolt was important in several ways. It took Mecca from the Ottomans in 1916, and it meant that the Sultan's call for all Muslims to fight the Allies lost much of its force. Attacks on the Hejaz Railway tied down thousands of troops. The capture of Aqaba in 1917 gave the Allies a supply port, and Arab forces then protected the right side of Allenby's army as it moved north.\n\nHowever, Arab forces were fairly small and relied on British gold, weapons and advisers. The main Ottoman armies were beaten by others. British and Empire troops took Baghdad and Jerusalem in 1917 and won at Megiddo in September 1918, while the Russians had caused heavy Ottoman losses in the Caucasus.\n\nI think that the revolt was a useful support to the campaign but not the main cause of the Ottoman defeat, because the Arabs could not have beaten the Ottoman army on their own.",
+  "mark_scheme": "Important: weakened the Sultan's religious appeal or took Mecca (1); tied down troops through railway raids (1); captured Aqaba or protected Allenby's flank (1). Less important: small forces that depended on British money, arms or advice (1); British and Empire armies won the main victories, with an example such as Jerusalem or Megiddo (1); other fronts such as the Caucasus or Mesopotamia weakened the Ottomans (1). Judgement: a clear decision (1); supported by a reason that weighs the evidence (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.3.1",
+  "difficulty": "Standard",
+  "prompt": "Which piece of evidence best supports the view that Britain was winning the war at sea by the end of 1917?",
+  "options": [
+   "Germany had lost fewer ships at Jutland",
+   "Germany was desperately short of imported food",
+   "Germany had destroyed its own fleet at Scapa Flow",
+   "Germany had built more than 300 submarines"
+  ],
+  "answer": "B",
+  "explanation": "The naval blockade cut off supplies that Germany could not replace, while British supplies kept arriving. The German fleet was scuttled at Scapa Flow in June 1919, after the fighting had ended."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "In April 1917 German submarines sank more than 800,000 tons of Allied and neutral shipping. By 1918 monthly losses had fallen by well over half, and new ships were being built faster than others were sunk. What is the best conclusion?",
+  "options": [
+   "Britain had never been in any real danger at sea",
+   "Britain had won control of the sea by sinking the German surface fleet",
+   "Germany had stopped using submarines by early 1918",
+   "Germany came close to success but was then overtaken"
+  ],
+  "answer": "D",
+  "explanation": "The figures for April 1917 alarmed the British government, but convoys, better weapons and American shipbuilding turned the situation round. The German battle fleet still existed but stayed in port."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DA.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "'Neither side won the war at sea.' How far do you agree with this statement? Explain your answer.",
+  "marks": 8,
+  "model_answer": "There is some support for this view. The two main fleets met only once in a full battle, at Jutland in 1916, and the result was not decisive. Britain lost more ships and men, but the German fleet returned to port. Germany's submarines also showed that Britain did not fully control the sea, since they sank hundreds of ships in the spring of 1917.\n\nHowever, the Allies achieved their main aims. The Royal Navy blockaded Germany throughout the war, causing serious shortages of food and raw materials. The convoy system defeated the U-boats, so food reached Britain and about two million American soldiers crossed the Atlantic with very few losses. Germany failed to achieve either of its aims, which were to break the blockade and to starve Britain.\n\nI disagree on the whole. There was no great victory in battle, but control of the sea lanes was what mattered, and by 1918 the Allies had it.",
+  "mark_scheme": "Agree: Jutland was not decisive (1); Britain lost more ships or men there (1); U-boats caused very heavy losses in 1917 (1). Disagree: the blockade caused shortages in Germany (1); convoys defeated the U-boat campaign (1); supplies and American troops crossed safely, or the German fleet stayed in port (1). Judgement: a clear decision (1); supported by a reason, such as what each side was trying to achieve (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.3.2",
+  "difficulty": "Standard",
+  "prompt": "On 18 March 1915 British and French warships tried to force their way through the Dardanelles without troops. How did this attack harm the later landings?",
+  "options": [
+   "It warned the Turks to strengthen their defences",
+   "It persuaded the Russians to leave the war",
+   "It destroyed the harbour that the troops needed",
+   "It used up all the shells kept for the Western Front"
+  ],
+  "answer": "A",
+  "explanation": "Mines sank three battleships and the attack was called off. The Turks, with German help, had more than five weeks to prepare before the landings on 25 April."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "In August 1915 about 20,000 British troops landed at Suvla Bay, where there were at first only about 1,500 defenders. Why did the landing fail to change the campaign?",
+  "options": [
+   "The defenders used tanks to push them back to the sea",
+   "Turkish warships sank most of the landing craft",
+   "Commanders delayed and did not seize the high ground",
+   "The troops had been landed on the wrong side of the straits"
+  ],
+  "answer": "C",
+  "explanation": "General Stopford did not push his men inland quickly, and Turkish reinforcements reached the hills first. The result was another stalemate like the one that the campaign was supposed to avoid."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DA.3.2",
+  "difficulty": "Standard",
+  "prompt": "Explain why living conditions and geography made it so difficult for Allied troops to succeed at Gallipoli.",
+  "marks": 5,
+  "model_answer": "The Allies landed on narrow beaches below steep hills and ravines, and the Turks held the high ground, so they could fire down on them. There was little room behind the front line, which meant that supplies, water and even hospitals were within range of enemy guns. Fresh water was scarce and had to be brought by ship. In the summer heat unburied bodies and flies spread dysentery, which made thousands of men too weak to fight. In November storms and frost killed or injured many more.",
+  "mark_scheme": "Steep ground or narrow beaches made it hard to advance (1); the Turks held the heights and could fire on Allied positions (1); water and supplies were short because they had to come by sea (1); heat, flies or unburied bodies caused dysentery (1); disease or winter storms reduced the number of men able to fight (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.3.3",
+  "difficulty": "Standard",
+  "prompt": "In June 1916 the Russian general Brusilov launched a huge attack on Austria-Hungary. How did it help the western Allies?",
+  "options": [
+   "Germany had to ask Italy to leave the Allied side",
+   "Germany had to send troops from the west to save its ally",
+   "Austria-Hungary had to stop its attack on the French at Verdun",
+   "Austria-Hungary had to make peace before the end of the year"
+  ],
+  "answer": "B",
+  "explanation": "Austria lost hundreds of thousands of men, and Germany had to move divisions east while it was fighting at Verdun and on the Somme. Austria-Hungary remained in the war until November 1918."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Russia made peace in March 1918. Which figures would be most useful to a historian who wants to judge how this affected the Western Front?",
+  "options": [
+   "The number of factories that were working in Petrograd",
+   "The number of people living in the lands that Russia lost",
+   "The number of German divisions in the west before and after",
+   "The number of Russian soldiers who had deserted in 1917"
+  ],
+  "answer": "C",
+  "explanation": "If the number of German divisions in France rose sharply between late 1917 and March 1918, this would show that peace in the east made the Spring Offensive possible. The other figures concern Russia itself."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DA.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Russia was defeated, yet some historians argue that the Eastern Front helped to save the Allies. Explain the case for and against this view.",
+  "marks": 6,
+  "model_answer": "The Eastern Front forced Germany to divide its forces from the beginning. In August 1914 two corps left for the east just before the Battle of the Marne, and in 1916 the Brusilov Offensive drew troops from the west. Fighting there also wore down Austria-Hungary, which lost over a million men in the first months of the war.\n\nOn the other hand, Germany defeated Russia with only part of its army and gained huge areas of land. When Russia left the war, Germany could move about 50 divisions to France, which almost brought defeat for the Allies in the spring of 1918. The Allies were saved in the end by the blockade, by American help and by their own armies in the west.",
+  "mark_scheme": "For: Germany had to fight on two fronts or moved troops in 1914 (1); the Brusilov Offensive drew German troops from the west in 1916 (1); Austria-Hungary was badly weakened (1). Against: Germany defeated Russia and gained land or resources (1); divisions moved west for the Spring Offensive in 1918 (1); victory was finally won in the west, or through the blockade and American help (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.3.4",
+  "difficulty": "Standard",
+  "prompt": "Food rationing was introduced for the whole of Britain in 1918. What had made it necessary?",
+  "options": [
+   "U-boat attacks had led to shortages and queues",
+   "Farm workers had refused to grow any more wheat",
+   "The government had sold food to pay for weapons",
+   "German troops had occupied the main farming areas"
+  ],
+  "answer": "A",
+  "explanation": "Sinkings in 1917 cut imports, and uneven supplies and rising prices caused anger. Rationing meant fairer shares, and most people's diet stayed adequate, unlike in German cities."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "During the war the death rate among German civilians rose well above its pre-war level, although very little fighting took place on German soil. What is the best explanation?",
+  "options": [
+   "Allied aircraft destroyed most of Germany's large cities",
+   "The Kaiser's government moved civilians to the front line",
+   "Russian troops occupied Berlin during the winter of 1916",
+   "Food shortages left people weak and open to disease"
+  ],
+  "answer": "D",
+  "explanation": "The blockade, poor harvests and the shortage of farm workers and fertiliser cut food supplies. Undernourished people were less able to survive illnesses such as tuberculosis and the influenza of 1918."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DA.3.4",
+  "difficulty": "Standard",
+  "prompt": "Compare the effects of food shortages on civilians in Britain and in Germany during the First World War.",
+  "marks": 6,
+  "model_answer": "Both countries depended partly on imported food, and in both of them prices rose and people had to queue. However, the shortages were much worse in Germany. The Allied blockade cut off imports for most of the war, and in the winter of 1916-17 many people had to eat turnips because the potato harvest had failed. Hundreds of thousands of civilians are thought to have died from the effects of hunger. This led to strikes and turned many people against the war.\n\nIn Britain the most dangerous time was 1917, when U-boats sank many ships. The government encouraged people to grow more food, and in 1918 it introduced rationing. As a result nobody starved, and support for the war remained fairly strong.",
+  "mark_scheme": "A similarity, such as rising prices, queues or enemy action against imports (1); Germany suffered longer or more severely because of the blockade (1); detail such as the Turnip Winter (1); German shortages led to deaths, strikes or loss of support for the war (1); Britain dealt with shortages by growing more food or by rationing in 1918 (1); so British civilians avoided starvation or morale held (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.1",
+  "difficulty": "Intro",
+  "prompt": "In August 1914 the German armies marched through neutral Belgium. What was the immediate effect on Britain?",
+  "options": [
+   "It asked Germany for help against France",
+   "It sent its main fleet to defend Antwerp",
+   "It declared war on Germany on 4 August",
+   "It introduced conscription for all men"
+  ],
+  "answer": "C",
+  "explanation": "Britain had signed the Treaty of London of 1839, which guaranteed Belgian neutrality, and it demanded that Germany withdraw. Conscription was not introduced until 1916."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.1",
+  "difficulty": "Standard",
+  "prompt": "Russian armies entered East Prussia in the middle of August 1914, weeks earlier than German planners had expected. How did this affect the German army in the west?",
+  "options": [
+   "Two army corps were taken away from it and sent east",
+   "Its advance was halted at the Belgian border for a month",
+   "All its cavalry was sent to defend the city of Berlin",
+   "Its commander was ordered to make peace with France"
+  ],
+  "answer": "A",
+  "explanation": "Moltke moved the two corps in late August. They arrived too late for the victory at Tannenberg, and they were missed when the French and British counter-attacked on the Marne."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DA.4.1",
+  "difficulty": "Standard",
+  "prompt": "Explain how events in Belgium in August 1914 upset the German timetable for defeating France.",
+  "marks": 4,
+  "model_answer": "The Belgians refused to let the German army pass and fought back. The forts around Liège held out until 16 August, when they were destroyed by very heavy guns. Belgian troops also wrecked bridges and railway lines, which slowed the movement of supplies. The invasion brought Britain into the war, and on 23 August the BEF used rapid rifle fire at Mons to hold up the German First Army for a day before retreating.",
+  "mark_scheme": "Belgium resisted instead of allowing the army through (1); the Liège forts delayed the advance (1); bridges or railways were damaged, which slowed supplies (1); the invasion brought in Britain, whose BEF delayed the Germans at Mons (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.2",
+  "difficulty": "Intro",
+  "prompt": "Between September and November 1914 each side moved north, trying to get round the end of the other's line. What name is given to these movements?",
+  "options": [
+   "The Battle of the Frontiers",
+   "The Race to the Sea",
+   "The Spring Offensive",
+   "The Hundred Days"
+  ],
+  "answer": "B",
+  "explanation": "Neither side managed to outflank the other, and the line of trenches finally reached the Belgian coast. The Battle of the Frontiers was fought in August, before the Marne."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.2",
+  "difficulty": "Standard",
+  "prompt": "At the First Battle of Ypres in October and November 1914 the BEF lost more than 50,000 men but held the town. Why was holding Ypres so important?",
+  "options": [
+   "It protected the coal mines that supplied the French factories",
+   "It gave the Allies control of the railway into the Rhineland",
+   "It gave the Allies control of the approaches to Paris",
+   "It protected the Channel ports that supplied the British army"
+  ],
+  "answer": "D",
+  "explanation": "If the Germans had broken through, they could have threatened ports such as Calais and Boulogne. Losing them would have cut the shortest route for British men and supplies."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DA.4.2",
+  "difficulty": "Standard",
+  "prompt": "The Battle of the Marne lasted for only about a week in September 1914. Explain why it is seen as a turning point in the war.",
+  "marks": 4,
+  "model_answer": "The Marne ended Germany's hope of a quick victory. The Schlieffen Plan had aimed to defeat France in about six weeks, but the German armies were forced to retreat to the Aisne. France and its capital were saved, so Germany had to fight on two fronts, which its plan had been designed to avoid. The Germans then dug in, and this began the trench warfare and the long war of attrition that followed.",
+  "mark_scheme": "It ended the attempt to defeat France quickly or the Schlieffen Plan (1); Paris was saved or France stayed in the war (1); Germany now faced a long war on two fronts (1); the retreat to the Aisne led to trenches and stalemate (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.3",
+  "difficulty": "Standard",
+  "prompt": "Trenches were dug in a zigzag pattern and not in long straight lines. What was the main purpose of this?",
+  "options": [
+   "To limit the effect of a shell or of enemy fire along the trench",
+   "To let rainwater drain away towards No Man's Land",
+   "To give every soldier his own separate shelter for sleeping",
+   "To make the trench quicker to dig and to repair after rain"
+  ],
+  "answer": "A",
+  "explanation": "In a straight trench one enemy machine gun could fire along the whole length, and a shell blast would travel further. The corners contained the damage."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.3",
+  "difficulty": "Intro",
+  "prompt": "During the first winter of the war thousands of British soldiers suffered from trench foot. Which measure did most to reduce it later?",
+  "options": [
+   "Steel helmets for front-line troops",
+   "Vaccination of all new recruits",
+   "Regular foot inspections and dry socks",
+   "Shorter artillery bombardments"
+  ],
+  "answer": "C",
+  "explanation": "Trench foot was caused by standing for long periods in cold water and mud. Officers were made responsible for checking that men dried their feet, rubbed them with whale oil and changed their socks."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DA.4.3",
+  "difficulty": "Standard",
+  "prompt": "A general orders an infantry attack on an enemy trench 300 metres away. Explain the problems that his men are likely to face, from the preparations to holding the trench if they capture it.",
+  "marks": 5,
+  "model_answer": "A long bombardment before the attack warns the enemy, who can bring up reserves. The shells also turn No Man's Land into deep mud and craters, which slow the men down. If the barbed wire has not been cut, they are trapped in front of it under machine-gun fire. Even if they take the front trench, there are support and reserve trenches behind it from which the enemy can counter-attack. Communication is also poor, because telephone wires are cut and runners are killed, so reinforcements and ammunition may not arrive in time.",
+  "mark_scheme": "Bombardment removes surprise (1); shell holes or mud slow the advance (1); uncut wire or machine guns cause heavy casualties (1); enemy reserve lines allow counter-attacks (1); poor communication or lack of supplies makes it hard to hold the ground (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.4",
+  "difficulty": "Standard",
+  "prompt": "Gas caused panic when it was first used on a large scale in 1915, but it killed far fewer men than artillery did. What did most to limit its effect?",
+  "options": [
+   "The use of deeper front-line trenches",
+   "The banning of gas by both sides in 1916",
+   "The use of aircraft to blow it away",
+   "The development of better gas masks"
+  ],
+  "answer": "D",
+  "explanation": "Early pads of wet cloth were replaced by respirators with filters. Gas is heavier than air and sank into trenches, so depth was a danger and not a protection. It was used until the end of the war."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A heavy machine gun of 1914 needed a crew of several men and was difficult to carry. Which change by 1918 made machine guns more useful in attack?",
+  "options": [
+   "Larger guns that could be fired from behind the hills",
+   "Lighter guns that one or two men could move forward",
+   "Slower guns that used less ammunition in a day",
+   "Fixed guns that were set in concrete behind the lines"
+  ],
+  "answer": "B",
+  "explanation": "Light guns such as the Lewis gun could go forward with the infantry and give covering fire. Heavy guns in fixed positions remained best suited to defence."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DA.4.4",
+  "difficulty": "Standard",
+  "prompt": "Describe how the use of aircraft changed between 1914 and 1918.",
+  "marks": 4,
+  "model_answer": "In 1914 aircraft were few, slow and unarmed, and they were used mainly to observe enemy movements. As they became more useful, each side tried to shoot down the other's machines, so by 1915 there were fighters with machine guns that fired through the propeller. Aircraft also took photographs of trenches and helped artillery to find targets. By 1918 larger aircraft were bombing railways and towns, and others attacked troops on the ground in support of advances such as Amiens.",
+  "mark_scheme": "Used at first for reconnaissance and largely unarmed (1); fighters with machine guns were developed (1); photography or directing artillery became important (1); bombing or direct attacks on ground troops by the end of the war (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.5",
+  "difficulty": "Standard",
+  "prompt": "The British fired about 1.5 million shells in the week before 1 July 1916, yet many Germans on the Somme survived. What is the best explanation?",
+  "options": [
+   "They were protected by new tanks",
+   "They had blown up the British guns",
+   "They were sheltering in deep dugouts",
+   "They had left the area the day before"
+  ],
+  "answer": "C",
+  "explanation": "Most of the shells were also of a type that did little damage to dugouts, and many failed to explode. When the bombardment stopped, the Germans had time to bring up their machine guns."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Haig continued the Battle of the Somme for more than four months although hopes of a breakthrough had faded. Which idea best explains his decision?",
+  "options": [
+   "The Americans would arrive to help before the winter",
+   "The German army would be worn down by steady losses",
+   "The German fleet would be drawn out to help the army",
+   "The French would leave the war if the attack succeeded"
+  ],
+  "answer": "B",
+  "explanation": "This is the idea of attrition: the side that ran out of men and supplies first would lose. The USA did not enter the war until April 1917."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DA.4.5",
+  "difficulty": "ExamLevel",
+  "prompt": "'Haig was a poor commander at the Battle of the Somme.' How far do you agree with this statement? Explain your answer.",
+  "marks": 10,
+  "model_answer": "There is a strong case against Haig. On the first day British casualties were over 57,000, including more than 19,000 dead, the worst day in the history of the British army. He was too confident that the bombardment would destroy the wire and the German trenches. He went on with attacks for four and a half months, and the furthest advance was only about 10 km. He also used tanks in September when there were fewer than 50 of them and many broke down, which gave away the secret of the new weapon.\n\nHowever, Haig faced difficult problems. The French needed help because of Verdun, so he had to attack earlier than he wished and with many inexperienced volunteers. No general on either side had yet found a way to break through trenches. The battle did relieve Verdun and cost the Germans hundreds of thousands of men, and the British improved their tactics, for example by using a creeping barrage. Haig later led the army to victory in 1918.\n\nI partly agree. The attack itself was hard to avoid, but Haig can fairly be blamed for expecting too much and for continuing into the autumn mud when little could be gained.",
+  "mark_scheme": "Agree: huge losses on the first day (1); mistaken faith in the bombardment (1); continued attacks for little ground (1); tanks were used in small numbers or too early (1). Disagree: he had to attack to relieve Verdun (1); his troops were inexperienced or no general had a solution to trench warfare (1); the German army was worn down (1); tactics improved or he led the army to victory in 1918 (1). Judgement: a clear decision (1); supported by a reason that weighs the evidence (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.6",
+  "difficulty": "Standard",
+  "prompt": "In March 1915 the British attacked at Neuve Chapelle. What part did Indian soldiers play in the battle?",
+  "options": [
+   "They made up about half of the attacking force",
+   "They were kept in reserve in the Channel ports",
+   "They drove the first tanks across the trenches",
+   "They dug the tunnels under the German lines"
+  ],
+  "answer": "A",
+  "explanation": "The Meerut and Lahore Divisions fought there and suffered more than 4,000 casualties. Tanks were not used until September 1916."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.6",
+  "difficulty": "Standard",
+  "prompt": "In April 1915 a cloud of chlorine opened a gap several kilometres wide in the Allied line near Ypres. What did the newly arrived Canadian division do?",
+  "options": [
+   "It crossed the German line and captured the gas cylinders",
+   "It was sent to Gallipoli before the German attack began",
+   "It refused to go forward until gas masks had been supplied",
+   "It moved to close the gap and held on under further attack"
+  ],
+  "answer": "D",
+  "explanation": "The French colonial troops who were hit first had been forced to flee. The Canadians had only wet cloths for protection and lost about 6,000 men, but they helped to prevent a breakthrough."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DA.4.6",
+  "difficulty": "Standard",
+  "prompt": "Explain the difficulties that Indian soldiers faced on the Western Front in 1914-15.",
+  "marks": 5,
+  "model_answer": "The first troops arrived in France in the autumn without enough warm clothing, and they had to live in freezing, waterlogged trenches. They were trained and equipped for fighting on the frontiers of India, and at first had few heavy guns, grenades or other trench weapons. Losses were heavy, and it was hard to replace men from the same regions, or British officers who spoke their languages. They were far from home and could not expect leave as British soldiers could. They were also treated unequally, because Indian officers ranked below even junior British officers.",
+  "mark_scheme": "Cold, wet conditions without suitable clothing (1); training or equipment not suited to trench warfare (1); heavy losses, or difficulty in replacing officers and men (1); distance from home, or lack of leave (1); unequal treatment or limits on promotion (1). Also accept language or communication difficulties in place of any point."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.7",
+  "difficulty": "Standard",
+  "prompt": "Lettow-Vorbeck knew that he could not win the war in East Africa. What was he trying to do by avoiding a decisive battle and fighting on?",
+  "options": [
+   "Protect the route from Germany to the Suez Canal",
+   "Keep Allied troops away from the war in Europe",
+   "Win time for a large German army to arrive by sea",
+   "Persuade the Belgians to hand over the Congo"
+  ],
+  "answer": "B",
+  "explanation": "With no more than about 15,000 men he kept a much larger Allied force busy for four years. The British navy prevented Germany from sending an army to help him."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.7",
+  "difficulty": "ExamLevel",
+  "prompt": "About a million Africans served as carriers for the armies in East Africa, and around 100,000 or more died. What was the main cause of these deaths?",
+  "options": [
+   "Disease, hunger and exhaustion",
+   "Air raids on their villages",
+   "Fighting in the front line",
+   "Shipwrecks on the great lakes"
+  ],
+  "answer": "A",
+  "explanation": "Roads and railways were few and the tsetse fly killed pack animals, so supplies had to be carried by people. Most were poorly fed and given little medical care."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "HI-0470-DA.4.7",
+  "difficulty": "Standard",
+  "prompt": "Germany lost South West Africa in 1915, but its forces in East Africa were still fighting when the war ended in Europe.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how South West Africa was taken from Germany.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why the campaign in East Africa lasted so much longer.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) Britain asked South Africa to invade the colony. The campaign was delayed in late 1914 by a rebellion of Boers who did not want to fight for Britain, and Botha's government had to defeat them first. In 1915 South African troops landed at Swakopmund, advanced along the railways and took the capital, Windhoek, in May. The Germans were heavily outnumbered and surrendered in July.\n(b) Lettow-Vorbeck used guerrilla tactics, attacking and then retreating before he could be surrounded. His African soldiers, the askari, were well trained and used to the country. The land was huge, with thick bush and few roads, so it was hard for the Allies to catch him or to move supplies. Malaria and other diseases also put large numbers of Allied soldiers out of action. He therefore did not surrender until 25 November 1918, two weeks after the Armistice.",
+  "mark_scheme": "(a) South Africa invaded at Britain's request (1); a Boer rebellion had to be defeated first (1); troops advanced along railways or captured Windhoek in May 1915 (1); outnumbered German forces surrendered in July 1915 (1). (b) Lettow-Vorbeck used guerrilla tactics and avoided large battles (1); he had skilled African troops who knew the conditions (1); distance, bush or lack of roads made pursuit and supply difficult (1); disease weakened Allied troops (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.8",
+  "difficulty": "Intro",
+  "prompt": "In August 1914 Japan demanded that Germany give up Tsingtao, and it attacked when no answer came. Why was Tsingtao important?",
+  "options": [
+   "It was Germany's only source of rubber",
+   "It was the capital of the Chinese government",
+   "It was the end of the Trans-Siberian Railway",
+   "It was Germany's main naval base in China"
+  ],
+  "answer": "D",
+  "explanation": "The port was the home of the German East Asia Squadron. The warships had left before the siege, but without the base they had nowhere to repair or refuel."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.8",
+  "difficulty": "Standard",
+  "prompt": "In November 1914 the Japanese warship Ibuki helped to escort 38 ships across the Indian Ocean. What were the ships carrying?",
+  "options": [
+   "Chinese gold to pay for Allied weapons",
+   "Prisoners captured in the siege of Tsingtao",
+   "Troops from Australia and New Zealand",
+   "Japanese soldiers for the Western Front"
+  ],
+  "answer": "C",
+  "explanation": "The convoy took the first ANZAC troops towards Egypt while German raiders such as the Emden were still at sea. Japan did not send an army to the Western Front."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DA.4.8",
+  "difficulty": "Standard",
+  "prompt": "Describe the siege of Tsingtao in 1914.",
+  "marks": 4,
+  "model_answer": "Japanese forces landed in September 1914 in Chinese territory to the north of the port and moved overland towards it, while Japanese warships blockaded the harbour. They were joined by about 1,500 British and Indian troops. The Allies had many more men than the garrison of around 4,000, and from the end of October heavy guns bombarded the forts. Aircraft were also used to observe and bomb the defences. The Germans ran short of ammunition and surrendered on 7 November.",
+  "mark_scheme": "Japan blockaded the port by sea and landed troops to surround it (1); a small British and Indian force took part (1); the defenders were outnumbered and heavily bombarded, or aircraft were used (1); the garrison surrendered in November 1914 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.9",
+  "difficulty": "Standard",
+  "prompt": "In letters written in 1915 and 1916 the British official McMahon encouraged Sharif Hussein of Mecca to rebel against the Ottomans. What did Hussein believe he had been promised?",
+  "options": [
+   "A seat on the Allied war council in Paris",
+   "A share of the profits of the Suez Canal",
+   "British support for an independent Arab state",
+   "British help to become the Ottoman Sultan"
+  ],
+  "answer": "C",
+  "explanation": "The letters were unclear about the exact borders, which led to bitter arguments later. Hussein began the revolt in June 1916."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.9",
+  "difficulty": "ExamLevel",
+  "prompt": "The Sykes-Picot Agreement was made in secret in 1916 and published by the Bolsheviks at the end of 1917. Why did it anger Arab leaders?",
+  "options": [
+   "It ended the supply of British weapons to the revolt",
+   "It promised that the Ottoman Empire would be restored",
+   "It gave control of Mecca to the Russian government",
+   "It divided Ottoman lands between Britain and France"
+  ],
+  "answer": "D",
+  "explanation": "Arabs were fighting for independence, but the agreement placed much of the region under British or French control or influence. It seemed to break the promises made to Hussein."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DA.4.9",
+  "difficulty": "Standard",
+  "prompt": "Describe the main events of the Arab Revolt from 1916 to 1918.",
+  "marks": 5,
+  "model_answer": "Sharif Hussein began the revolt in June 1916, and his forces soon captured Mecca, although they could not take Medina. Under his son Feisal, with advice from T. E. Lawrence and other officers, the Arabs turned to raids on the Hejaz Railway. In July 1917 they surprised the garrison of Aqaba by attacking from the desert and took the port. In 1918 they fought beside Allenby's army and cut railway lines around Deraa. At the beginning of October 1918 Arab forces entered Damascus as the Ottoman army collapsed.",
+  "mark_scheme": "Hussein began the revolt in June 1916 or Mecca was captured (1); raids on the Hejaz Railway (1); led by Feisal with help from Lawrence or British advisers (1); capture of Aqaba in July 1917 (1); support for Allenby in 1918 or entry into Damascus (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.10",
+  "difficulty": "Standard",
+  "prompt": "At Jutland in 1916 Britain lost 14 ships and Germany lost 11, yet Britain could claim to have gained more from the battle. Why?",
+  "options": [
+   "Germany had lost all its modern battleships",
+   "The German fleet rarely left port again",
+   "Germany had to stop building submarines",
+   "The German fleet surrendered the next day"
+  ],
+  "answer": "B",
+  "explanation": "The Royal Navy was ready for action again within a day and went on with the blockade. Germany could not afford another battle and turned to submarines instead."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.10",
+  "difficulty": "Standard",
+  "prompt": "Why were merchant ships safer from submarines when they sailed in convoys?",
+  "options": [
+   "Submarines that attacked could be hunted by the escort ships",
+   "Merchant ships were spread across the ocean and hard to track",
+   "Merchant ships could sail through the Channel only at night",
+   "Submarines could not travel as fast as the slowest merchant ship"
+  ],
+  "answer": "A",
+  "explanation": "Warships with depth charges stayed close to the group, and a single group was also harder to find than many ships sailing alone. Losses fell sharply after convoys began in May 1917."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "HI-0470-DA.4.10",
+  "difficulty": "ExamLevel",
+  "prompt": "On 1 February 1917 Germany began to sink without warning any ship that approached Britain, including ships of neutral countries.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain why Germany took this decision although it knew the risk.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why the campaign failed.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) Germany was suffering badly from the British blockade and could not be sure of winning a long war. After Jutland its surface fleet could not break the blockade. Naval leaders calculated that if about 600,000 tons of shipping were sunk each month, Britain would starve and make peace in about five or six months. They knew that the USA might declare war, but they believed that Britain would be beaten before American troops could arrive.\n(b) From May 1917 ships were organised into convoys protected by warships, so U-boats found fewer easy targets. Depth charges, mines and aircraft made attacks more dangerous, and many submarines were lost. New ships were built quickly, especially after the USA entered the war in April. Britain also grew more food and introduced rationing, so it was never starved into surrender.",
+  "mark_scheme": "(a) The British blockade was damaging Germany (1); the surface fleet could not break it after Jutland (1); it was calculated that Britain could be starved out within months (1); leaders expected to win before American help arrived (1). (b) Convoys protected merchant ships (1); weapons such as depth charges, mines or aircraft sank or deterred U-boats (1); shipbuilding or American entry replaced losses (1); Britain grew more food or used rationing (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.11",
+  "difficulty": "Standard",
+  "prompt": "Supporters of the Gallipoli campaign hoped to open the sea route through the Dardanelles. Which ally would this have helped most directly?",
+  "options": [
+   "Italy",
+   "Russia",
+   "France",
+   "Japan"
+  ],
+  "answer": "B",
+  "explanation": "The straits lead to the Black Sea, where Russia had important ports that could be used all year. Weapons could have been sent in and Russian grain brought out."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.11",
+  "difficulty": "ExamLevel",
+  "prompt": "Bulgaria joined the Central Powers in October 1915. How was this linked to events at Gallipoli?",
+  "options": [
+   "Allied failure there made the Central Powers look like winners",
+   "Allied troops there had crossed the border into Bulgaria",
+   "Allied ships there had bombed the capital city of Bulgaria",
+   "Allied leaders there had offered Bulgarian land to Serbia"
+  ],
+  "answer": "A",
+  "explanation": "Both sides had been trying to win Bulgaria's support. The stalemate at Gallipoli and Russian defeats persuaded its king that Germany would win, and Serbia was soon overrun."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DA.4.11",
+  "difficulty": "Standard",
+  "prompt": "Explain why the British government agreed to attack at Gallipoli in 1915.",
+  "marks": 5,
+  "model_answer": "By the end of 1914 there was stalemate on the Western Front, and leaders such as Churchill wanted to find another way to win. The Ottoman Empire was thought to be a weak enemy that could be defeated quickly, and its loss would leave Germany without one of its allies. Russia had asked for help, and opening the Dardanelles would allow supplies to reach it. The government also hoped that success would persuade Balkan states such as Greece and Bulgaria to join the Allies. Finally, Churchill believed at first that the navy could do the job with older ships, so few troops would be needed.",
+  "mark_scheme": "Stalemate in the west encouraged a search for another front (1); the Ottomans were thought to be weak or could be knocked out of the war (1); a supply route to Russia would be opened (1); Balkan states might join the Allies (1); it seemed possible with naval power and at low cost (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.12",
+  "difficulty": "Intro",
+  "prompt": "In August 1914 a German army led by Hindenburg and Ludendorff surrounded and destroyed the Russian Second Army. What is this battle called?",
+  "options": [
+   "Riga",
+   "Gorlice-Tarnów",
+   "Lemberg",
+   "Tannenberg"
+  ],
+  "answer": "D",
+  "explanation": "More than 90,000 Russians were captured and their commander, Samsonov, killed himself. At Lemberg, soon afterwards, the Russians defeated the Austrians."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.12",
+  "difficulty": "Standard",
+  "prompt": "In March 1918 the Bolsheviks signed the Treaty of Brest-Litovsk. Why did Lenin accept such harsh terms?",
+  "options": [
+   "He believed that the lost land was of no value to Russia",
+   "He wanted German soldiers to help him to defeat the Tsar",
+   "He needed peace in order to keep the Bolsheviks in power",
+   "He had been promised that the Allies would return the land"
+  ],
+  "answer": "C",
+  "explanation": "Russia lost about a third of its population and much of its best farmland and industry. Lenin argued that the army could not fight and that the revolution would be destroyed if the war went on."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DA.4.12",
+  "difficulty": "Standard",
+  "prompt": "Explain why Russia was defeated on the Eastern Front although it had the largest army in Europe.",
+  "marks": 5,
+  "model_answer": "Russia had millions of men but could not equip them. In 1915 there were shortages of rifles and shells, and some soldiers were sent to the front without a weapon. The railways could not carry enough food and supplies to the armies as well as to the cities. Many senior officers were poor leaders, as was shown at Tannenberg, and the Tsar made matters worse when he took personal command in 1915. The German army was better led and had more heavy artillery. By 1917 huge losses and the revolution had destroyed morale, and large numbers of soldiers deserted.",
+  "mark_scheme": "Shortages of weapons or ammunition (1); poor railways or supply (1); weak leadership by generals or the Tsar (1); superior German leadership, artillery or organisation (1); collapse of morale, desertion or revolution in 1917 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.13",
+  "difficulty": "Standard",
+  "prompt": "From January 1915 German airships dropped bombs on British towns. What was their most important effect on Britain?",
+  "options": [
+   "They forced the government to move out of London",
+   "They caused fear and led to blackouts and air defences",
+   "They destroyed most of the factories that made shells",
+   "They killed more people than the fighting at Ypres did"
+  ],
+  "answer": "B",
+  "explanation": "Air raids by airships and aircraft killed about 1,400 people in Britain during the war. The number was small beside losses at the front, but guns, aircraft and men had to be kept at home for defence."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.13",
+  "difficulty": "Intro",
+  "prompt": "The Defence of the Realm Act was passed in Britain in August 1914. What did it allow the government to do?",
+  "options": [
+   "Send children to work in coal mines",
+   "Give the vote to women over 30",
+   "End the powers of the House of Lords",
+   "Take over land and censor newspapers"
+  ],
+  "answer": "D",
+  "explanation": "The Act gave the government wide powers over daily life, including control of factories and shorter opening hours for pubs. Votes for some women came through a separate law in 1918."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DA.4.13",
+  "difficulty": "Standard",
+  "prompt": "Explain how the First World War changed the working lives of women in Britain.",
+  "marks": 5,
+  "model_answer": "As millions of men joined the army, women were needed to replace them. Many moved into jobs that had usually been done by men, such as driving buses, office work and engineering. By 1918 more than 900,000 worked in munitions factories. The pay was often better than in domestic service, and some women gained more independence, but they were usually paid less than men. The work could also be dangerous, because explosions killed workers and TNT poisoning turned the skin yellow. When the soldiers came home, most women had to give up these jobs, so many of the changes did not last.",
+  "mark_scheme": "Women replaced men who had joined the forces (1); examples of new work such as transport, engineering or munitions (1); better wages or more independence than in earlier jobs (1); unequal pay or dangerous conditions (1); many lost the jobs after the war (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.14",
+  "difficulty": "Standard",
+  "prompt": "Why did Ludendorff launch a great attack in the west in March 1918 instead of waiting until the summer?",
+  "options": [
+   "He wanted to win before Russia could rejoin the war",
+   "He wanted to use tanks before the British had any",
+   "He wanted to win before most of the Americans arrived",
+   "He wanted to stop the French from leaving the war"
+  ],
+  "answer": "C",
+  "explanation": "Peace with Russia had given Germany a short advantage in numbers. American soldiers were still few, but by the summer about 10,000 a day were landing in France."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.14",
+  "difficulty": "ExamLevel",
+  "prompt": "Between March and July 1918 the Germans advanced up to 65 km, further than any army in the west since 1914. Why did this success leave them in a weaker position?",
+  "options": [
+   "They had lost their best troops and held a longer line",
+   "They had used up the troops needed to guard the Russian Tsar",
+   "They had captured Paris but could not feed its people",
+   "They had moved so far that they had crossed the Swiss border"
+  ],
+  "answer": "A",
+  "explanation": "The advance created bulges that were hard to defend, supplies could not keep up, and the losses could not be replaced. The Allies attacked these positions from July and August."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DA.4.14",
+  "difficulty": "ExamLevel",
+  "prompt": "'The entry of the USA was the main reason for Germany's defeat in 1918.' How far do you agree? Explain your answer.",
+  "marks": 8,
+  "model_answer": "American entry was very important. The USA gave the Allies money, food and ships even before many of its soldiers were ready. By the end of the war about two million Americans had reached France. They fought at Château-Thierry and in the Meuse-Argonne, and the thought of endless fresh troops lowered German morale. It also pushed Ludendorff into the gamble of the Spring Offensive.\n\nHowever, there were other reasons. The Spring Offensive failed mainly because of French and British resistance and the exhaustion of the German troops. At Amiens in August it was British, French, Canadian and Australian troops who broke through with tanks and aircraft. The blockade had also left Germany short of food and materials, and its allies were collapsing by the autumn.\n\nI partly agree. American entry made a German victory almost impossible in the long term, but in 1918 most of the fighting was still done by the French and the British Empire.",
+  "mark_scheme": "Agree: American money, food or supplies (1); large numbers of fresh troops (1); the effect on German morale or on the decision to attack in March (1). Disagree: the failure or cost of the Spring Offensive (1); improved Allied tactics, for example at Amiens (1); the blockade or the collapse of Germany's allies (1). Judgement: a clear decision (1); supported by a reason that weighs the factors (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.15",
+  "difficulty": "Intro",
+  "prompt": "What led German sailors to mutiny at the end of October 1918?",
+  "options": [
+   "An order to sail out for a last battle with the British",
+   "News that the USA had just declared war on Germany",
+   "News that the Kaiser had escaped to the Netherlands",
+   "An order to hand their ships over to the Bolsheviks"
+  ],
+  "answer": "A",
+  "explanation": "The sailors knew that the war was nearly lost and saw the plan as a pointless sacrifice. The protest spread to Kiel, where workers joined in and councils were set up."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.15",
+  "difficulty": "Standard",
+  "prompt": "On 9 November 1918 the Kaiser's abdication was announced. Which loss of support finally made it impossible for him to continue?",
+  "options": [
+   "Leaders of the Catholic Church told him to leave the country",
+   "The British told him that they would no longer blockade him",
+   "The Austrian Emperor told him that their alliance had ended",
+   "Army leaders told him that the troops would not fight for him"
+  ],
+  "answer": "D",
+  "explanation": "General Groener told Wilhelm that the army would march home in good order, but not under his command. Without soldiers he could not put down the revolution, and he left for the Netherlands."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DA.4.15",
+  "difficulty": "Standard",
+  "prompt": "Explain why revolution broke out in Germany in the autumn of 1918.",
+  "marks": 5,
+  "model_answer": "The blockade had caused years of food and fuel shortages, and in 1918 hungry people were also hit by influenza. Germans had been told that victory was near, so the request for an armistice in October came as a great shock and destroyed trust in the government. The Kaiser was blamed for the war, and many believed that President Wilson would offer better terms if he went. The Russian Revolution had shown workers and soldiers that rulers could be overthrown. The mutiny at Kiel then provided the spark, and within days workers' and soldiers' councils had taken control of many cities.",
+  "mark_scheme": "Hunger, shortages or illness caused by the blockade and war (1); the shock of military defeat (1); blame for the Kaiser or belief that peace would be easier without him (1); the example of the Russian Revolution or growth of socialist ideas (1); the Kiel Mutiny sparked action that spread to other cities (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.16",
+  "difficulty": "Standard",
+  "prompt": "The Armistice of 11 November 1918 was only a ceasefire, not a peace treaty. Why did the Allies insist that Germany hand over thousands of guns, aircraft and railway engines?",
+  "options": [
+   "To make up for the weapons that Russia had lost in 1917",
+   "To give the German people proof that their army had won",
+   "To make it impossible for Germany to begin fighting again",
+   "To give Belgium an army that could occupy Germany alone"
+  ],
+  "answer": "C",
+  "explanation": "The Allies feared that Germany would use a pause to recover. The loss of weapons and transport, together with the continued blockade, meant that it would have to accept whatever peace terms followed."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DA.4.16",
+  "difficulty": "Intro",
+  "prompt": "Where did the terms of the Armistice say that German troops had to go?",
+  "options": [
+   "Back to the Belgian border",
+   "Back across the River Rhine",
+   "Back across the River Marne",
+   "Back to the Hindenburg Line"
+  ],
+  "answer": "B",
+  "explanation": "Germany had to leave France, Belgium, Luxembourg and Alsace-Lorraine, and also the land on the west bank of the Rhine, which Allied troops then occupied."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DA.4.16",
+  "difficulty": "ExamLevel",
+  "prompt": "When the Armistice was signed, German soldiers were still on French and Belgian soil. Explain why the Allies nevertheless agreed to stop fighting, and why this caused problems in Germany later.",
+  "marks": 5,
+  "model_answer": "The Allies agreed because the terms gave them what they wanted. Germany had to give up its weapons and withdraw, so it could not continue the war. An invasion of Germany would have cost many more lives when their own troops were also exhausted.\n\nIt caused problems later because most Germans had not seen Allied armies in their country, so they did not realise how badly their army had been beaten. Nationalists were able to claim that the undefeated army had been 'stabbed in the back' by politicians, socialists and Jews. This false story weakened the new Republic, because its leaders had signed the Armistice.",
+  "mark_scheme": "The terms left Germany unable to fight on (1); an invasion would have cost more lives or Allied troops were exhausted (1); Germans had not seen defeat on their own soil (1); so the 'stab in the back' myth was believed (1); which damaged the politicians of the new Republic (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.1.1",
+  "difficulty": "Standard",
+  "prompt": "The fighting stopped in November 1918, but many Germans went on suffering from hunger in the first half of 1919. What was one important reason?",
+  "options": [
+   "The Allies kept up their naval blockade",
+   "The Allies had taken over all German farms",
+   "The government had sent its grain to Russia",
+   "The Kaiser had taken the food reserves abroad"
+  ],
+  "answer": "A",
+  "explanation": "The blockade was not fully lifted until July 1919, after Germany had signed the peace treaty. The new government was blamed for conditions that it had inherited."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "In November 1918 Ebert, the new socialist leader, made an agreement with General Groener. The army would support the government, and the government would not reform the army. What was the long-term danger for democracy?",
+  "options": [
+   "The army became too weak to deal with left-wing risings",
+   "The army was allowed to choose the members of the Reichstag",
+   "The army stayed under officers who disliked the Republic",
+   "The army was placed under the control of the workers' councils"
+  ],
+  "answer": "C",
+  "explanation": "Ebert needed troops against the revolutionary left in the short term. However, the old officers kept their power and could not be relied on when the threat came from the right."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DB.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "'By the summer of 1919 Germany had made a successful change from empire to democracy.' How far do you agree? Explain your answer.",
+  "marks": 7,
+  "model_answer": "In some ways the change was a success. Elections were held in January 1919, women could vote for the first time, and more than three quarters of voters supported parties that accepted democracy. The attempt by the Spartacists to seize power had failed, and a new constitution was agreed at Weimar in the summer.\n\nHowever, the new state was weak. The government had used the Freikorps to crush the Spartacists, which left communists bitter enemies of the socialists. Many judges, officials and officers were still loyal to the Kaiser. Germany was also short of food and deeply in debt, and the new leaders were blamed for signing the Treaty of Versailles.\n\nI agree only partly, because democratic institutions had been created, but large groups on both the left and the right did not accept them.",
+  "mark_scheme": "Agree: free elections were held in January 1919 or democratic parties won a large majority (1); women gained the vote or a democratic constitution was agreed (1); the Spartacist rising was defeated (1). Disagree: violence left lasting hatred on the left (1); old elites such as judges or officers did not support the Republic (1); economic problems, defeat or the peace treaty made the government unpopular (1). Judgement: a supported decision on how far (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.1.2",
+  "difficulty": "Standard",
+  "prompt": "In the election of January 1919 the three parties that most strongly supported the Republic won about 76 per cent of the vote. In June 1920 they won less than half. What had most damaged them in between?",
+  "options": [
+   "They had been banned from campaigning by the Allies",
+   "They were blamed for accepting the Treaty of Versailles",
+   "They had tried to bring the Kaiser back to the throne",
+   "They were blamed for printing money during the Ruhr crisis"
+  ],
+  "answer": "B",
+  "explanation": "Members of these parties had governed Germany when the treaty was signed in June 1919. The Ruhr crisis came in 1923, after both elections."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "In 1921 Matthias Erzberger and in 1922 Walther Rathenau were murdered by right-wing extremists. What did the two politicians have in common in the eyes of their killers?",
+  "options": [
+   "They were linked to the Spartacist rising or to the Soviet government",
+   "They had refused to pay the reparations demanded by the Allies",
+   "They had ordered the army to fire on the supporters of Hitler",
+   "They were linked to the Armistice or to carrying out the peace terms"
+  ],
+  "answer": "D",
+  "explanation": "Erzberger had signed the Armistice, and Rathenau as foreign minister believed in trying to fulfil the treaty. Rathenau was also attacked because he was Jewish."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DB.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "How far was the Treaty of Versailles to blame for the problems of the Weimar Republic up to 1923? Explain your answer.",
+  "marks": 8,
+  "model_answer": "The treaty caused serious harm. It gave extreme nationalists a weapon, because they attacked the politicians who accepted it as traitors, along with the 'November criminals' who had signed the Armistice. The limit on the army led to the Kapp Putsch in 1920 when Freikorps units were to be disbanded. Reparations were a heavy burden, and Germany's failure to deliver them led to the occupation of the Ruhr and to the final collapse of the currency.\n\nHowever, there were other causes. The Kaiser's government had paid for the war by borrowing and printing money, so inflation had begun before 1919. Communists wanted a revolution like the one in Russia, whatever the treaty said. The constitution produced weak coalition governments, and many powerful people had never wanted a republic.\n\nThe treaty was to blame to a large extent, because it made every other problem worse, but the Republic would have been unstable even with a milder peace.",
+  "mark_scheme": "To blame: politicians were attacked as 'November criminals' or traitors (1); army limits led to the Kapp Putsch (1); reparations led to the Ruhr crisis or hyperinflation (1). Other causes: war debts or inflation that began before 1919 (1); communist risings (1); weak coalitions or hostility of the old elites (1). Judgement: a clear decision (1); supported by a reason that links or weighs the causes (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.1.3",
+  "difficulty": "Standard",
+  "prompt": "By 1928 German industry was producing more than in 1913. Why did some observers still think that the recovery was fragile?",
+  "options": [
+   "It had been paid for by printing more money",
+   "It had been paid for by ending all reparations",
+   "It depended heavily on coal from the USSR",
+   "It depended heavily on loans from the USA"
+  ],
+  "answer": "D",
+  "explanation": "Many of the loans were short-term, so American banks could ask for the money back quickly. When they did so after October 1929, German firms and banks collapsed."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "HI-0470-DB.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Which group of Germans would have been most likely to say in 1928 that the recovery had passed them by?",
+  "options": [
+   "Farmers, because world food prices were falling",
+   "Film-makers, because censorship had been increased",
+   "Bank managers, because the currency was too stable",
+   "Builders, because no new homes had been planned"
+  ],
+  "answer": "A",
+  "explanation": "Farmers had borrowed to buy machines and struggled to repay their debts as prices fell, so many later voted for the Nazis. Large numbers of homes were built with public money in these years."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "HI-0470-DB.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "How successfully did the Weimar Republic recover in the years 1924 to 1929? Explain your answer.",
+  "marks": 8,
+  "model_answer": "In many ways the recovery was impressive. A new currency ended hyperinflation, and the Dawes Plan of 1924 brought American loans. Industry grew and wages rose. There were no more attempts to seize power by force, and in the election of May 1928 parties that supported the Republic did well while the Nazis won only 12 seats. Germany was also accepted as an equal when it joined the League in 1926.\n\nHowever, there were weaknesses. The economy relied on foreign loans, unemployment was well over one million by 1928 and farmers were in difficulty. Governments were still coalitions that did not last long, and in 1925 the voters chose Hindenburg, an old supporter of the Kaiser, as President. Extremist parties had few seats but had not gone away.\n\nThe recovery was real but shallow. It was successful as long as the world economy was healthy, but the Republic had not solved the problems that would weaken it in a crisis.",
+  "mark_scheme": "Successful: currency stabilised or loans helped industry to grow (1); political violence declined or extremists did badly in 1928 (1); improved international position, such as League membership (1). Limited: dependence on American loans (1); unemployment or problems in farming (1); short-lived coalitions or the election of Hindenburg (1). Judgement: a clear decision (1); supported by a reason, such as the difference between short-term success and lasting stability (1)."
+ }
+]

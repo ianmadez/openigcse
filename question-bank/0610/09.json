@@ -1,0 +1,1473 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.14",
+  "difficulty": "Standard",
+  "prompt": "In camellias, one allele gives red petals and another gives white petals. A plant that has one of each allele has petals with both red and white patches. What does this show about the two alleles?",
+  "options": [
+   "Both alleles contribute to the phenotype",
+   "The red allele is dominant to the white allele",
+   "Neither allele affects the phenotype",
+   "The white allele is recessive to the red allele"
+  ],
+  "answer": "A",
+  "explanation": "The heterozygous plant shows the effect of both alleles, so they are codominant. If the red allele were dominant, the heterozygous petals would be completely red."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.14",
+  "difficulty": "Standard",
+  "prompt": "Four heterozygous organisms are described. Which one shows codominance?",
+  "options": [
+   "A pea plant with alleles for tall and dwarf stems has a stem as long as that of its tall parent",
+   "A person with alleles for M protein and N protein has both proteins on the red blood cells",
+   "A fruit fly with alleles for a grey body and a black body has a body that is completely grey",
+   "A cat with alleles for short hair and long hair has a coat in which every hair is short"
+  ],
+  "answer": "B",
+  "explanation": "With codominance, both alleles contribute to the phenotype of a heterozygous organism, so both proteins are present. In the other three organisms one allele is dominant and hides the effect of the other."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-17.4.14",
+  "difficulty": "ExamLevel",
+  "prompt": "A gardener crosses pure-breeding radishes that have red roots with pure-breeding radishes that have white roots. All the offspring have purple roots. The gardener says, \"Purple must be caused by a dominant allele.\"\n\nExplain why the gardener is wrong and describe what the result shows about the alleles for root colour.",
+  "marks": 4,
+  "model_answer": "All the offspring are heterozygous, because each has received one allele for red roots and one allele for white roots. If one of these alleles were dominant, the offspring would have looked exactly like one of the parents. Instead their roots are a different colour from both, so both alleles contribute to the phenotype. The alleles are codominant.",
+  "mark_scheme": "offspring are heterozygous, or have one allele for red and one for white (1); if one allele were dominant the offspring would look like one parent, red or white (1); both alleles contribute to the phenotype (1); the alleles are codominant (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.15",
+  "difficulty": "Standard",
+  "prompt": "A man with blood group AB and a woman with blood group O have a child. Which blood groups could the child have?",
+  "options": [
+   "Any of the four groups",
+   "Group AB only",
+   "Group AB or group O only",
+   "Group A or group B only"
+  ],
+  "answer": "D",
+  "explanation": "The woman ($I^oI^o$) can only pass on $I^o$. The man ($I^AI^B$) passes on either $I^A$ or $I^B$. The child is therefore $I^AI^o$, which is group A, or $I^BI^o$, which is group B, and cannot share the blood group of either parent."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.15",
+  "difficulty": "ExamLevel",
+  "prompt": "A woman with blood group A has a child with blood group O. What must be true?",
+  "options": [
+   "The allele $I^o$ is dominant to the allele $I^A$",
+   "The mother has the genotype $I^AI^A$",
+   "The father has the genotype $I^oI^o$",
+   "Each parent has at least one $I^o$ allele"
+  ],
+  "answer": "D",
+  "explanation": "Group O appears only in people who are $I^oI^o$, so the child received one $I^o$ from each parent. The father does not have to be group O himself: he could be $I^AI^o$ or $I^BI^o$."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-17.4.15",
+  "difficulty": "ExamLevel",
+  "prompt": "Mr and Mrs Osei have four children. The children have the blood groups A, B, AB and O. Mr Osei has blood group A and Mrs Osei has blood group B.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State the genotypes of Mr Osei and Mrs Osei.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain how the child with blood group O shows that you are right.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why the child who inherited an allele for group A and an allele for group B has blood group AB, but the child who inherited an allele for group A and an allele for group O has blood group A.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Mr Osei is $I^AI^o$ and Mrs Osei is $I^BI^o$.\n(b) A person with group O must have the genotype $I^oI^o$, and one of these alleles came from each parent, so both parents must carry $I^o$.\n(c) $I^A$ and $I^B$ are codominant, so both affect the phenotype of the child with group AB. $I^o$ is recessive to $I^A$, so it has no effect on the phenotype of the child with group A.",
+  "mark_scheme": "(a) Mr Osei $I^AI^o$ (1); Mrs Osei $I^BI^o$ (1). (b) group O has the genotype $I^oI^o$ (1); one $I^o$ allele was inherited from each parent (1). (c) $I^A$ and $I^B$ are codominant, or both contribute to the phenotype (1); $I^o$ is recessive, or $I^A$ is dominant to $I^o$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.16",
+  "difficulty": "Standard",
+  "prompt": "Four inherited conditions are each controlled by one gene. Which condition is most likely to be sex-linked?",
+  "options": [
+   "One that affects 6% of males and 0.4% of females",
+   "One that affects 0.1% of males and 0.1% of females",
+   "One that affects 45% of males and 46% of females",
+   "One that affects 4% of males and 4% of females"
+  ],
+  "answer": "A",
+  "explanation": "A sex-linked characteristic is more common in one sex than in the other because its gene is on a sex chromosome. How common the condition is overall does not matter; it is the difference between the sexes that counts."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.16",
+  "difficulty": "ExamLevel",
+  "prompt": "An inherited disorder of the immune system is recessive. It is found in about 1 in every 200 000 boys but almost never in girls. What is the best explanation?",
+  "options": [
+   "The gene is on the Y chromosome and girls have no Y chromosome",
+   "The gene is on the X chromosome and boys have only one X chromosome",
+   "The gene is in sperm cells only and girls do not produce sperm cells",
+   "The gene is on chromosome 7 and boys have two copies of this chromosome"
+  ],
+  "answer": "B",
+  "explanation": "A boy has no second X chromosome to carry a dominant allele, so one recessive allele is enough to cause the disorder. A gene on the Y chromosome could never affect a girl, but a few girls are affected."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-17.4.16",
+  "difficulty": "Standard",
+  "prompt": "Duchenne muscular dystrophy is a sex-linked condition caused by a recessive allele. Most of the patients at a muscle clinic who have this condition are boys.\n\nExplain what is meant by a sex-linked characteristic and why most of the patients are boys.",
+  "marks": 3,
+  "model_answer": "A sex-linked characteristic is one whose gene is located on a sex chromosome, in this case the X chromosome. Boys are XY, so they have only one copy of the gene and a single recessive allele causes the condition. Girls are XX, so they need two copies of the recessive allele, which is much less likely.",
+  "mark_scheme": "gene is located on a sex chromosome or the X chromosome (1); males have only one X chromosome, so one recessive allele causes the condition (1); females have two X chromosomes, so they need two recessive alleles (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.17",
+  "difficulty": "Standard",
+  "prompt": "A man with red-green colour blindness and a woman who has no allele for it have a son. Why does the son have normal colour vision?",
+  "options": [
+   "The father's X chromosome is hidden by the son's Y chromosome",
+   "The son received two X chromosomes from his mother",
+   "The son received his father's Y chromosome, not his X chromosome",
+   "The allele for colour blindness is found only in females"
+  ],
+  "answer": "C",
+  "explanation": "A father passes his Y chromosome to a son, so the allele on the father's X chromosome goes only to his daughters. The son's single X chromosome comes from his mother."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.17",
+  "difficulty": "Standard",
+  "prompt": "Priya has normal colour vision. Her father has red-green colour blindness. What can be concluded about Priya?",
+  "options": [
+   "She has two recessive alleles, because she is female",
+   "She is not a carrier, because fathers pass on only a Y chromosome",
+   "She is a carrier, because she received her father's only X chromosome",
+   "She may or may not be a carrier, because her father is heterozygous"
+  ],
+  "answer": "C",
+  "explanation": "Every daughter receives her father's X chromosome, which here carries the recessive allele. Priya sees normally, so the X chromosome from her mother must carry the dominant allele. A man has one X chromosome, so he cannot be heterozygous for this gene."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-17.4.17",
+  "difficulty": "ExamLevel",
+  "prompt": "In one large school, 8% of the 650 boys and 0.5% of the 600 girls have red-green colour blindness.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the number of boys and the number of girls who have red-green colour blindness.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why the condition is so much more common in the boys.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) Boys: 0.08 x 650 = 52. Girls: 0.005 x 600 = 3.\n(b) The gene is on the X chromosome and the allele for colour blindness is recessive. Boys have only one X chromosome, so one recessive allele gives them the condition. Girls have two X chromosomes and need a recessive allele on both of them.",
+  "mark_scheme": "(a) 52 boys (1); 3 girls (1). (b) gene is on the X chromosome (1); allele is recessive (1); boys have one X chromosome, so one recessive allele is enough (1); girls need the recessive allele on both X chromosomes (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.18",
+  "difficulty": "Standard",
+  "prompt": "Haemophilia is caused by a recessive allele on the X chromosome. A woman who is a carrier and a man who does not have haemophilia are expecting a child. What is the probability that the child will be a boy with haemophilia?",
+  "options": [
+   "0%",
+   "25%",
+   "50%",
+   "100%"
+  ],
+  "answer": "B",
+  "explanation": "The cross is $X^HX^h$ × $X^HY$. The four equally likely offspring are $X^HX^H$, $X^HX^h$, $X^HY$ and $X^hY$, and only the last is a boy with haemophilia. The figure of 50% is the probability for a child already known to be a boy."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-17.4.18",
+  "difficulty": "Standard",
+  "prompt": "In some chickens, alleles for black feathers and for white feathers are codominant. Heterozygous birds, called erminettes, have a mixture of black and white feathers. Two erminettes are crossed and 48 chicks hatch. How many of the chicks are expected to be erminettes?",
+  "options": [
+   "12",
+   "24",
+   "36",
+   "48"
+  ],
+  "answer": "B",
+  "explanation": "The cross $C^BC^W$ × $C^BC^W$ gives black, erminette and white chicks in the ratio 1 : 2 : 1, so half of the 48 chicks, which is 24, are expected to be erminettes. The figure of 36 comes from using a 3 : 1 ratio, which needs a dominant allele."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-17.4.18",
+  "difficulty": "ExamLevel",
+  "prompt": "In fruit flies, the gene for eye colour is on the X chromosome. The allele for red eyes, $X^R$, is dominant to the allele for white eyes, $X^r$. As in humans, females are XX and males are XY.\n\nA heterozygous red-eyed female is crossed with a white-eyed male. Use a genetic diagram to predict the genotypes and phenotypes of the offspring, and state the phenotypic ratio.",
+  "marks": 5,
+  "model_answer": "Parental genotypes: $X^RX^r$ × $X^rY$.\nGametes: $X^R$ and $X^r$ from the female; $X^r$ and $Y$ from the male.\nOffspring genotypes: $X^RX^r$, $X^rX^r$, $X^RY$, $X^rY$.\nPhenotypes, in the same order: red-eyed female, white-eyed female, red-eyed male, white-eyed male.\nRatio: 1 red-eyed female : 1 white-eyed female : 1 red-eyed male : 1 white-eyed male.",
+  "mark_scheme": "parental genotypes $X^RX^r$ and $X^rY$ (1); gametes $X^R$, $X^r$ and $X^r$, $Y$ (1); offspring genotypes $X^RX^r$, $X^rX^r$, $X^RY$, $X^rY$ (1); each genotype matched to the correct eye colour and sex (1); ratio 1 : 1 : 1 : 1, or 1 red-eyed : 1 white-eyed in each sex (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.1.1",
+  "difficulty": "Intro",
+  "prompt": "What does the word variation mean in biology?",
+  "options": [
+   "The number of different species in a habitat",
+   "Differences between organisms of different species",
+   "Changes in one individual as it grows and ages",
+   "Differences between individuals of the same species"
+  ],
+  "answer": "D",
+  "explanation": "Variation is about how members of one species differ from each other. The number of different species in a habitat is a separate idea."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.1.1",
+  "difficulty": "Standard",
+  "prompt": "A scientist wants evidence of variation in ring-tailed lemurs. Which set of measurements should be used?",
+  "options": [
+   "The mean tail lengths of ring-tailed lemurs and of brown lemurs",
+   "The tail lengths of 30 adult ring-tailed lemurs",
+   "The tail length of one ring-tailed lemur each month for a year",
+   "The body mass of one ring-tailed lemur before and after a meal"
+  ],
+  "answer": "B",
+  "explanation": "Variation is differences between individuals of the same species, so different ring-tailed lemurs must be compared. Repeated measurements of one animal show changes in that individual, and comparing two species does not show variation within either."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-18.1.1",
+  "difficulty": "Standard",
+  "prompt": "A horse and a donkey can breed together, but their offspring, a mule, is not fertile. A Shetland pony and a racehorse can breed together and their offspring are fertile.\n\nState whether the differences between each pair are an example of variation. Give a reason for each answer.",
+  "marks": 3,
+  "model_answer": "The differences between a horse and a donkey are not an example of variation, because their offspring are not fertile and so they belong to different species. The differences between a Shetland pony and a racehorse are variation, because they produce fertile offspring and so they are individuals of the same species.",
+  "mark_scheme": "horse and donkey: not variation, because they are different species (1); Shetland pony and racehorse: variation, because they are the same species (1); uses the fertility of the offspring as evidence for one of these (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.1.2",
+  "difficulty": "Intro",
+  "prompt": "Which human feature shows continuous variation?",
+  "options": [
+   "Red-green colour blindness",
+   "Biological sex",
+   "Body mass",
+   "ABO blood group"
+  ],
+  "answer": "C",
+  "explanation": "Body mass can have any value between two extremes. The other features put people into a small number of separate groups."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.1.2",
+  "difficulty": "Standard",
+  "prompt": "The shortest mussel in a large population is 31 mm long and the longest is 78 mm long. What is the best prediction about the other mussels?",
+  "options": [
+   "About half are 31 mm long and about half are 78 mm long",
+   "They are all 54.5 mm long, halfway between the extremes",
+   "They are close to 31 mm or 78 mm, with none near 55 mm",
+   "Their lengths are spread over the range from 31 mm to 78 mm"
+  ],
+  "answer": "D",
+  "explanation": "Body length shows continuous variation, so there is a range of phenotypes between the two extremes. Falling into two groups with nothing in between would be discontinuous variation."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-18.1.2",
+  "difficulty": "Standard",
+  "prompt": "A midwife records the body mass of 200 newborn babies. The lightest is 1.9 kg and the heaviest is 4.8 kg. Among the other babies are masses such as 2.75 kg, 3.1 kg, 3.32 kg and 3.4 kg.\n\nState the type of variation shown by body mass and explain how the records support your answer. State one other human feature that shows the same type of variation.",
+  "marks": 4,
+  "model_answer": "Body mass shows continuous variation. The masses form a range between two extremes, 1.9 kg and 4.8 kg, and a baby can have any value in between, such as 3.32 kg, rather than belonging to a separate group. Height is another feature that shows continuous variation.",
+  "mark_scheme": "continuous variation (1); a range between two extremes, 1.9 kg and 4.8 kg (1); intermediate values are found, or there are no separate groups (1); another example, such as height or foot length (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.1.3",
+  "difficulty": "Intro",
+  "prompt": "A plant breeder records four features of 500 pea plants. Which record shows discontinuous variation?",
+  "options": [
+   "Leaf area: from 9 cm² to 31 cm², with most near 20 cm²",
+   "Stem length: from 38 cm to 194 cm, with many values between",
+   "Pod mass: from 3.1 g to 8.7 g, with a mean of 5.6 g",
+   "Seed shape: 377 with round seeds and 123 with wrinkled seeds"
+  ],
+  "answer": "D",
+  "explanation": "Discontinuous variation gives a limited number of phenotypes with no intermediates. Every plant has either round or wrinkled seeds, but length, mass and area can take any value in a range."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.1.3",
+  "difficulty": "Standard",
+  "prompt": "A blood bank tests 1200 donors. Which finding shows that ABO blood group is an example of discontinuous variation?",
+  "options": [
+   "Every donor belongs to one of only four groups",
+   "The number of donors in each group is different",
+   "More donors are in group O than in group AB",
+   "Donors in the same family may be in different groups"
+  ],
+  "answer": "A",
+  "explanation": "Discontinuous variation means a limited number of phenotypes with no intermediates, which is what four separate groups show. How many people are in each group does not decide the type of variation."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-18.1.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A learner sorts a bag of 300 peas. Every pea is either yellow or green. The learner then measures the diameter of each pea and finds values from 6.1 mm to 8.9 mm. The learner decides, \"Peas show discontinuous variation.\"\n\nDiscuss whether this conclusion is correct.",
+  "marks": 4,
+  "model_answer": "The conclusion is only partly correct. Seed colour shows discontinuous variation, because there are only two phenotypes, yellow and green, with no intermediates. Seed diameter does not, because it can have any value within the range from 6.1 mm to 8.9 mm, so it shows continuous variation. The type of variation belongs to a feature, not to the whole plant.",
+  "mark_scheme": "seed colour shows discontinuous variation (1); because there are only two phenotypes with no intermediates (1); diameter shows continuous variation, or has a range of values (1); the type of variation must be decided separately for each feature (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.1.4",
+  "difficulty": "Intro",
+  "prompt": "What usually causes each type of variation?",
+  "options": [
+   "Continuous: environment only. Discontinuous: genes only.",
+   "Continuous: genes only. Discontinuous: environment only.",
+   "Continuous: genes only. Discontinuous: genes and environment.",
+   "Continuous: genes and environment. Discontinuous: genes only."
+  ],
+  "answer": "D",
+  "explanation": "Features such as height depend on inherited alleles and on conditions such as diet, while features such as blood group depend on alleles alone. It is a common mistake to leave genes out of continuous variation."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.1.4",
+  "difficulty": "Standard",
+  "prompt": "Two identical twins were brought up in different families. As adults, one has a mass of 61 kg and the other has a mass of 74 kg. Both have blood group B. What is the best explanation?",
+  "options": [
+   "The twins inherited different alleles for body mass",
+   "Blood group is affected by diet but body mass is not",
+   "Genes have no effect on body mass or blood group",
+   "The environment affects body mass but not blood group"
+  ],
+  "answer": "D",
+  "explanation": "Identical twins have the same alleles, so the difference in mass is due to the environment, such as diet and exercise. Blood group shows discontinuous variation, which is usually caused by genes only."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-18.1.4",
+  "difficulty": "Standard",
+  "prompt": "Foxglove seeds were collected from one plant. Half were grown in a sunny field and half in deep shade. In both places some plants had purple flowers and some had white flowers, with no other colours. The plants were 90 cm to 160 cm tall in the field and 45 cm to 100 cm tall in the shade.\n\nState what causes the variation in flower colour and the variation in height. Use the information to support your answers.",
+  "marks": 4,
+  "model_answer": "The variation in flower colour is caused by genes only. It is discontinuous, with two colours, and both colours appear in the sun and in the shade. The variation in height is caused by both genes and the environment. The plants in the shade are generally shorter, which shows an effect of the environment, but plants grown in the same place also differ in height, which can be due to their genes.",
+  "mark_scheme": "flower colour is caused by genes only (1); two distinct colours, or the same colours found in both places (1); height is caused by both genes and the environment (1); plants in shade are generally shorter than plants in the sun, or heights differ within one place (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.1.5",
+  "difficulty": "Standard",
+  "prompt": "A student measures the lengths of 100 leaves from a holly tree. The lengths vary from 32 mm to 88 mm. What is the best way to show the variation?",
+  "options": [
+   "Draw a bar for each of the 100 leaves in the order picked",
+   "Draw a pie chart of the shortest leaf and the longest leaf",
+   "Sort the lengths into equal ranges and draw a histogram",
+   "Join the 100 lengths with a line in the order they were picked"
+  ],
+  "answer": "C",
+  "explanation": "Leaf length is continuous, so the values are sorted into ranges such as 30 to 39 mm and the number in each range is plotted. The order in which leaves were picked has no meaning."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A student investigates variation in the heights of 14-year-olds at a school of 900 students. Which sample gives the most reliable results?",
+  "options": [
+   "The 15 members of the under-15 basketball team",
+   "The first 10 of the 14-year-olds to arrive one morning",
+   "80 students chosen at random from the whole school",
+   "80 of the 14-year-olds, chosen at random from a list"
+  ],
+  "answer": "D",
+  "explanation": "The sample must be large, random and made up only of 14-year-olds. A sample from the whole school mixes different ages, and a basketball team is likely to contain unusually tall students."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-18.1.5",
+  "difficulty": "Standard",
+  "prompt": "A group collects 40 flat periwinkles, a type of small snail, from one rocky shore.\nShell height: 4 shells of 10 to 14 mm, 13 of 15 to 19 mm, 16 of 20 to 24 mm and 7 of 25 to 29 mm.\nShell colour: 22 yellow and 18 brown.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the percentage of the shells that are yellow.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "State the type of variation shown by shell colour in this sample and by shell height. Give a reason for each answer.",
+    "marks": 4
+   },
+   {
+    "label": "c",
+    "prompt": "Suggest one way to improve the investigation.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) 22 ÷ 40 x 100 = 55%\n(b) Shell colour shows discontinuous variation, because there are only two phenotypes with no intermediates. Shell height shows continuous variation, because the heights form a range between two extremes.\n(c) Collect a larger number of shells from several places on the shore.",
+  "mark_scheme": "(a) 55% (1). (b) colour: discontinuous (1); only two colours, or no intermediates (1); height: continuous (1); a range of values between extremes (1). (c) larger sample, or shells chosen at random from more places on the shore (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.1.9",
+  "difficulty": "Standard",
+  "prompt": "Part of a gene has the base sequence ATGCCTGAA. After the DNA is copied, the sequence in one cell is ATGCGTGAA. What has happened?",
+  "options": [
+   "A gene mutation, because one base has been lost",
+   "Fertilisation, because new DNA has entered the cell",
+   "Codominance, because two sequences are now present",
+   "A gene mutation, because one base has been replaced"
+  ],
+  "answer": "D",
+  "explanation": "The fifth base has changed from C to G, and a change in the base sequence of DNA is a gene mutation. Both sequences have nine bases, so no base has been lost."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.1.9",
+  "difficulty": "ExamLevel",
+  "prompt": "Grass growing on the waste from a copper mine has an allele that lets it tolerate copper. Scientists find the same allele in a few seeds stored from before the mine was opened. What does this show?",
+  "options": [
+   "The copper caused the base change that was needed",
+   "The base change arose at random, before it was useful",
+   "The stored seeds took in the allele from the soil",
+   "The grass changed its own DNA in order to survive"
+  ],
+  "answer": "B",
+  "explanation": "Gene mutation is a random change in the base sequence of DNA. The allele already existed before any copper was present, so it cannot have been produced in response to a need."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-18.1.9",
+  "difficulty": "Standard",
+  "prompt": "A learner writes: \"A gene mutation is when an animal changes its proteins because it needs to survive in a new place.\"\n\nIdentify two mistakes in this statement and write a correct description of a gene mutation.",
+  "marks": 3,
+  "model_answer": "It is the DNA that changes, not the proteins directly. The change does not happen because it is needed; it happens by chance. A gene mutation is a random change in the base sequence of DNA.",
+  "mark_scheme": "the change is in DNA, not directly in the proteins (1); the change is not a response to a need (1); correct description: a random change in the base sequence of DNA (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.1.6",
+  "difficulty": "Intro",
+  "prompt": "Which of these is an example of a mutation?",
+  "options": [
+   "A change in the fur of a stoat, so that its coat becomes white every winter",
+   "A change in the leaf of a sycamore, so that it becomes yellow every autumn",
+   "A change in the DNA of one bud, so its branch bears red grapefruit instead of white",
+   "A change in the skin of a sunbather, so that it becomes darker during a holiday"
+  ],
+  "answer": "C",
+  "explanation": "A mutation is genetic change, so the DNA itself must alter. The other three are responses to conditions or seasons, and the genes stay the same."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "One tomato seedling in a tray of 200 has yellow leaves. A grower thinks that this is due to a mutation and not to a lack of magnesium ions. Which result would best support the grower?",
+  "options": [
+   "Its leaves turn green with added magnesium ions and its genes are unchanged",
+   "Its leaves stay yellow with added magnesium ions and one of its genes has changed",
+   "Its leaves turn green when it is moved to a brighter and warmer greenhouse",
+   "Its leaves stay yellow and other seedlings in the tray also begin to turn yellow"
+  ],
+  "answer": "B",
+  "explanation": "A mutation is a genetic change, so the evidence must show that a gene is different and that the colour is not caused by the mineral supply. If the leaves turn green when conditions change, the environment was the cause."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-18.1.6",
+  "difficulty": "Standard",
+  "prompt": "Flamingos have pink feathers because of pigments in their food. At one zoo, two flamingos have white feathers. Bird X becomes pink when its food is changed. Bird Y stays white on every diet, and tests show that one of its genes is different from the same gene in both of its parents.\n\nState which bird shows the effect of a mutation and explain your answer.",
+  "marks": 3,
+  "model_answer": "Bird Y shows the effect of a mutation. A mutation is a genetic change, and one of the genes of bird Y is different from the gene in its parents. The white feathers of bird X were caused by its diet, which is part of its environment, and not by a change in its genes.",
+  "mark_scheme": "bird Y (1); a mutation is genetic change, and a gene of bird Y has changed (1); the colour of bird X was caused by diet or the environment, not by genes (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.1.10",
+  "difficulty": "Intro",
+  "prompt": "A population of aphids reproduces only asexually for several months. No aphids join the population. Which process can still produce new genetic variation?",
+  "options": [
+   "Random fertilisation",
+   "Mutation",
+   "Random mating",
+   "Meiosis"
+  ],
+  "answer": "B",
+  "explanation": "Asexual reproduction involves no gametes, so meiosis, mating and fertilisation do not take place. Mutation can still change the DNA of any aphid."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.1.10",
+  "difficulty": "Standard",
+  "prompt": "Two parents have three daughters who are genetically different from each other. No mutations have occurred. What explains the differences?",
+  "options": [
+   "Meiosis gives identical gametes but each daughter grows differently",
+   "Mitosis gives varied gametes and any sperm may fuse with any egg",
+   "Meiosis gives varied gametes and any sperm may fuse with any egg",
+   "Random mating gives each daughter a different pair of parents"
+  ],
+  "answer": "C",
+  "explanation": "Meiosis produces genetically different gametes, and random fertilisation decides which of them combine. Random mating is a source of variation in a population, but these sisters all have the same parents."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-18.1.10",
+  "difficulty": "Standard",
+  "prompt": "Corals on a reef release millions of eggs and sperm into the sea on the same night. The young corals that develop are genetically varied.\n\nExplain how three different processes produce genetic variation in the coral population.",
+  "marks": 6,
+  "model_answer": "Meiosis produces eggs and sperm that are genetically different from each other. Fertilisation is random, so any sperm may fuse with any egg and each zygote has a new combination of alleles. Mutation also adds variation, because random changes in the DNA can form new alleles.",
+  "mark_scheme": "meiosis (1); produces genetically different gametes (1); random fertilisation, or random mating (1); any sperm may fuse with any egg, or any individuals may breed, giving new combinations of alleles (1); mutation (1); changes DNA or forms new alleles (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.1.7",
+  "difficulty": "Intro",
+  "prompt": "An isolated population of grey squirrels has only one allele of a gene for fur colour. Years later a second allele of this gene is found, although no squirrels have joined the population. How was the new allele formed?",
+  "options": [
+   "By natural selection",
+   "By fertilisation",
+   "By mutation",
+   "By meiosis"
+  ],
+  "answer": "C",
+  "explanation": "Mutation is the way in which new alleles are formed. Meiosis and fertilisation only make new combinations of existing alleles, and natural selection changes how common they are."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.1.7",
+  "difficulty": "ExamLevel",
+  "prompt": "A rose grower has plants with alleles for red, pink, yellow and white petals, but none with an allele for blue petals. Years of crossing these plants have never produced a blue rose. Why?",
+  "options": [
+   "Crossing removes one allele from the plants in each generation",
+   "Crossing rearranges existing alleles but does not form new ones",
+   "Crossing makes offspring that are identical to one parent",
+   "Crossing forms new alleles, but they are always recessive"
+  ],
+  "answer": "B",
+  "explanation": "Crossing gives new combinations of alleles that are already present. A new allele could arise only by mutation, which is rare and random."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-18.1.7",
+  "difficulty": "Standard",
+  "prompt": "In 1961 a farm cat in Scotland was found to have folded ears, although the cats around her had upright ears. The folded ears are caused by a dominant allele. All cats of the Scottish Fold breed today are descended from her.\n\nExplain how the allele for folded ears was first formed and how it came to be in Scottish Fold cats today.",
+  "marks": 3,
+  "model_answer": "The allele was formed by mutation, which is a genetic change. It changed the gene for normal ears into a new allele. The cat passed the allele to some of her offspring in her gametes, and they passed it on to later generations.",
+  "mark_scheme": "formed by mutation (1); a change in an existing gene or in DNA produced the new allele (1); passed on in gametes, or inherited by her offspring and later generations (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.1.8",
+  "difficulty": "Intro",
+  "prompt": "Which procedure exposes a patient to radiation that can increase the rate of mutation?",
+  "options": [
+   "A hearing test using loud sounds",
+   "An X-ray of a broken wrist",
+   "An ultrasound scan of a kidney",
+   "An eye test using a bright lamp"
+  ],
+  "answer": "B",
+  "explanation": "X-rays are ionising radiation, which increases the rate of mutation. Ultrasound, audible sound and visible light are not ionising."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.1.8",
+  "difficulty": "ExamLevel",
+  "prompt": "Samples of the same bacterium are given different doses of gamma radiation. The numbers of mutant bacteria per million are 2 with no radiation, 9 with a low dose and 17 with a high dose. Which conclusion is supported?",
+  "options": [
+   "Mutations occur only when bacteria are exposed to gamma radiation",
+   "Gamma radiation makes every one of the bacteria mutate at a high dose",
+   "Gamma radiation makes mutations less frequent as the dose increases",
+   "Mutations occur without gamma radiation, but it makes them more frequent"
+  ],
+  "answer": "D",
+  "explanation": "There were 2 mutants per million with no radiation, so mutation happens anyway, and the number rose with the dose. Even at the high dose only 17 bacteria in a million were mutants."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-18.1.8",
+  "difficulty": "Standard",
+  "prompt": "A plant breeder treats 5000 barley seeds with gamma rays before sowing them. She hopes to find a few plants with a useful new feature.\n\nExplain why she treats the seeds and why she must be protected from the gamma rays. State one other factor that would have a similar effect on the seeds.",
+  "marks": 4,
+  "model_answer": "Gamma rays are ionising radiation, which increases the rate of mutation. This makes it more likely that new alleles, and so new features, will appear in the barley. The breeder must be protected because the gamma rays would also increase the rate of mutation in her own cells. Some chemicals have the same effect.",
+  "mark_scheme": "gamma rays are ionising radiation and increase the rate of mutation (1); new alleles or new features are more likely to be formed (1); the rate of mutation in her own cells would increase, or this could cause cancer (1); some chemicals, or a named chemical mutagen, or another ionising radiation such as X-rays (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.2.1",
+  "difficulty": "Intro",
+  "prompt": "Which of these is an adaptive feature?",
+  "options": [
+   "The ability of a dog to sit on command",
+   "The spines that cover a hedgehog",
+   "The large arm muscles of a weightlifter",
+   "The scar on the shoulder of a lion"
+  ],
+  "answer": "B",
+  "explanation": "An adaptive feature is inherited and helps an organism to survive and reproduce. Scars, training and larger muscles from exercise are gained during life and are not inherited."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A male frigatebird has an inherited red throat pouch that he inflates to attract females. The pouch does not help him to find food or escape predators. Is it an adaptive feature?",
+  "options": [
+   "No, because females do not have the same feature",
+   "Yes, because it is inherited and helps him to reproduce",
+   "Yes, because every feature of an animal is adaptive",
+   "No, because it does not help him to find food"
+  ],
+  "answer": "B",
+  "explanation": "An adaptive feature helps an organism to survive and reproduce in its environment. A feature that wins a mate increases reproduction, even if it does nothing for feeding."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-18.2.1",
+  "difficulty": "Standard",
+  "prompt": "An Arctic fox grows thick white fur every winter. A fox in a wildlife park has become very fat because visitors feed it.\n\nExplain why the thick white fur is an adaptive feature but the extra fat of the fox in the wildlife park is not.",
+  "marks": 3,
+  "model_answer": "The thick white fur is an inherited feature. It helps the Arctic fox to survive and reproduce, because it reduces heat loss and hides the fox against the snow. The extra fat of the other fox was gained during its life through overfeeding, so it is not an inherited feature.",
+  "mark_scheme": "fur is inherited (1); fur helps the fox to survive or reproduce, for example by insulation or camouflage (1); the extra fat is not inherited, or was caused by the environment or by overfeeding (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.2.2",
+  "difficulty": "Standard",
+  "prompt": "A flounder is a flat fish that lies on the sandy seabed in shallow water. Both of its eyes are on its upper side and its skin is speckled brown. What is the advantage of the position of its eyes?",
+  "options": [
+   "It can take in more oxygen from the water above it",
+   "It can hide the outline of its body against the sand",
+   "It can see the small animals buried beneath its body",
+   "It can watch for predators while lying still on the sand"
+  ],
+  "answer": "D",
+  "explanation": "With both eyes on the upper side, neither is pressed into the sand and the fish can see what is above it. It is the speckled brown skin that hides the fish, not its eyes."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.2.2",
+  "difficulty": "Intro",
+  "prompt": "A jacana is a small, light bird that feeds on insects living on floating leaves. Its toes are unusually long and thin and spread widely apart. How do these toes suit it to its habitat?",
+  "options": [
+   "They spread its weight so that the leaves do not sink",
+   "They push against the water like the webbed feet of a duck",
+   "They grip and kill the insects that the bird feeds on",
+   "They keep its body warm by reducing the loss of heat"
+  ],
+  "answer": "A",
+  "explanation": "Long, widely spread toes share the weight of the bird over a large area, so it can walk on floating leaves. Thin toes with no webbing would be poor paddles."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-18.2.2",
+  "difficulty": "Standard",
+  "prompt": "The aye-aye is a mammal that lives in forest trees in Madagascar. It is active at night. It eats insect larvae that live in tunnels inside branches. It has very large eyes, large ears that can move, strong front teeth that keep growing, and one very long, thin finger on each hand.\n\nDescribe how four of these features help the aye-aye to survive.",
+  "marks": 4,
+  "model_answer": "Its large eyes let in more light, so it can see at night. Its large, movable ears help it to hear larvae moving inside the wood. Its strong front teeth, which keep growing as they wear down, bite through wood to open the tunnels. Its long, thin finger reaches into the tunnels and pulls the larvae out.",
+  "mark_scheme": "large eyes take in more light or allow it to see at night (1); large movable ears detect the sound of larvae or of predators (1); strong teeth that keep growing bite into wood (1); long thin finger reaches into tunnels to pull out larvae (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.2.3",
+  "difficulty": "Standard",
+  "prompt": "A water lily has leaves that float on the surface of a pond. Almost all of the stomata are in the upper epidermis. Why is this an advantage?",
+  "options": [
+   "The stomata can exchange gases with the air",
+   "The stomata can absorb water from the pond",
+   "The stomata are shaded from bright sunlight",
+   "The stomata are protected from drying out"
+  ],
+  "answer": "A",
+  "explanation": "The lower surface of a floating leaf is in contact with water, so stomata there could not take in carbon dioxide from the air. Drying out is not a danger for a plant that has a plentiful supply of water."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Oleander grows in hot, dry places. Its stomata are inside small pits in the lower surface of the leaf, and the pits are lined with hairs. How does this reduce water loss?",
+  "options": [
+   "Moist air is trapped, so the water vapour gradient is steeper",
+   "The hairs absorb water vapour from the air and return it to the xylem",
+   "Moist air is trapped, so the water vapour gradient is less steep",
+   "The hairs seal the pits so that no gases can enter or leave the leaf"
+  ],
+  "answer": "C",
+  "explanation": "Humid air held in the pit has a high concentration of water vapour, so there is a smaller difference between it and the air spaces of the leaf and diffusion is slower. The pits cannot be sealed, because carbon dioxide must still enter."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-18.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Two plants are described.\nPlant P has leaves reduced to spines, a thick, waxy cuticle and a swollen green stem.\nPlant Q has large air spaces in its stem and leaves, very little xylem and hardly any cuticle.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State which plant is a hydrophyte and which is a xerophyte.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Explain how each of the three features of plant P helps it to live in its environment.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Explain how two features of plant Q suit it to its environment.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Plant P is a xerophyte and plant Q is a hydrophyte.\n(b) The spines have a small surface area, so less water is lost by transpiration. The thick, waxy cuticle is waterproof and reduces evaporation from the surface of the plant. The swollen stem stores water for dry periods, and because it is green it can photosynthesise in place of the leaves.\n(c) The air spaces make the plant float, so that its leaves are close to the light. It needs little xylem because water surrounds the plant and supports it.",
+  "mark_scheme": "(a) P is a xerophyte and Q is a hydrophyte (1). (b) spines have a small surface area, which reduces transpiration (1); thick waxy cuticle reduces loss of water from the epidermis (1); swollen stem stores water, or green stem carries out photosynthesis (1). (c) any two from: air spaces provide buoyancy towards the light, or allow oxygen to diffuse to submerged parts (1); little xylem is needed because water supports the plant or is available all round it (1); little cuticle is needed because the plant is not in danger of drying out (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.3.4",
+  "difficulty": "Standard",
+  "prompt": "Mice living on pale sand dunes have paler fur than mice of the same species living on nearby dark soil. Which statement describes how adaptation produced the pale mice?",
+  "options": [
+   "Each mouse became slightly paler during its life as it lived on the dunes",
+   "Pale mice became more common in the dune population over many generations",
+   "Dark mice moved to the dunes and chose to have pale offspring there",
+   "The sand bleached the fur of the mice and they passed on this colour"
+  ],
+  "answer": "B",
+  "explanation": "Adaptation is a change in a population over many generations, resulting from natural selection. Individual mice do not change their inherited fur colour to suit the sand."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A climber who spends a month high in the mountains makes more red blood cells. Why is this not an example of the process of adaptation in biology?",
+  "options": [
+   "It happens to one person in a month and not to one person over many years",
+   "It happens to one person during life and not to a population over generations",
+   "It helps the body to carry less oxygen and so makes survival less likely",
+   "It is caused by selective breeding and not by natural selection"
+  ],
+  "answer": "B",
+  "explanation": "The process of adaptation results from natural selection and makes a population more suited to its environment over many generations. The extra red blood cells do help the climber, but they are a response by one individual."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-18.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Sticklebacks are small fish. In the sea, where there are many large predatory fish, most sticklebacks have over 30 bony plates on their sides. About 12 000 years ago, some became trapped in a lake with few predatory fish. Fish with fewer plates swim faster and grow more quickly. Today most sticklebacks in the lake have fewer than 10 plates.\n\nExplain how the lake population became adapted to its environment.",
+  "marks": 5,
+  "model_answer": "The number of plates varied between the trapped fish, and this variation was inherited. In the lake there were few predators, so having many plates was no longer an advantage. Fish with fewer plates grew and swam faster, so they were more likely to survive and reproduce. They passed on their alleles for fewer plates. Over many generations of natural selection, fish with few plates became the most common, so the population was more suited to the lake.",
+  "mark_scheme": "genetic variation in the number of plates (1); fish with fewer plates were more likely to survive in the lake (1); these fish were more likely to reproduce (1); they passed on alleles for fewer plates (1); this continued over many generations until most of the population had few plates (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.3.1",
+  "difficulty": "Standard",
+  "prompt": "Some snails in a wood have banded shells and some have plain shells. Song thrushes find the plain shells more easily. What must happen for the proportion of banded snails to increase by natural selection?",
+  "options": [
+   "Surviving plain snails develop bands to avoid the thrushes",
+   "Surviving banded snails breed and pass on their alleles",
+   "Banded snails grow darker bands each time they are attacked",
+   "Thrushes stop feeding on snails once plain shells are rare"
+  ],
+  "answer": "B",
+  "explanation": "Natural selection needs better adapted individuals to survive, reproduce and pass on their alleles to the next generation. An individual snail cannot change its shell pattern because it needs to."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.3.1",
+  "difficulty": "Standard",
+  "prompt": "A female sea turtle may lay over 100 eggs in a nest, but very few of the young live long enough to breed. How does producing so many offspring contribute to natural selection?",
+  "options": [
+   "It makes sure that each of the offspring has the same chance of surviving",
+   "It makes the offspring genetically identical, so that they share resources",
+   "It leads to competition in which the better adapted are more likely to survive",
+   "It causes helpful mutations to appear in the offspring when they are needed"
+  ],
+  "answer": "C",
+  "explanation": "More offspring are produced than can survive, so there is a struggle for survival. Because the offspring vary, those that are better adapted have a greater chance of living and breeding."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-18.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Green anole lizards live in trees on small islands off Florida. When a competing species of lizard arrived, the green anoles were found mainly on higher, thinner and smoother branches. After about 20 generations, green anoles on these islands had larger, stickier toe pads on average than those on islands without the competitor.\n\nExplain how natural selection could have caused this change.",
+  "marks": 5,
+  "model_answer": "There was genetic variation in the size of the toe pads of the green anoles. The lizards produced more offspring than could survive, so they competed for resources such as food and space. Lizards with larger toe pads could grip the thin, smooth branches better, so they were more likely to survive and reproduce. They passed on their alleles for larger toe pads. Over about 20 generations, larger toe pads became more common.",
+  "mark_scheme": "any five from: genetic variation in toe pad size (1); many offspring produced (1); struggle for survival, or competition for food or space (1); lizards with larger toe pads grip better, so are better adapted (1); these are more likely to survive and reproduce (1); they pass on their alleles for larger toe pads to the next generation (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.3.5",
+  "difficulty": "Standard",
+  "prompt": "A hospital uses the same antibiotic for many years. The antibiotic gradually becomes less effective against one species of bacterium. What is the best explanation?",
+  "options": [
+   "The patients became resistant to the antibiotic after taking it often",
+   "The antibiotic gave each of the bacteria an allele for resistance",
+   "Resistant bacteria survived the antibiotic and passed on their resistance",
+   "The bacteria learned to avoid the antibiotic after they had met it often"
+  ],
+  "answer": "C",
+  "explanation": "A few bacteria already had resistance because of a random mutation. The antibiotic killed the others, so the resistant ones multiplied. It is the bacteria that become resistant, not the patients."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "An antibiotic kills all but one of the bacteria in a wound. The surviving bacterium is resistant and its descendants divide every 30 minutes. If none of them die, how many resistant bacteria will there be after 5 hours?",
+  "options": [
+   "10 bacteria",
+   "20 bacteria",
+   "512 bacteria",
+   "1 024 bacteria"
+  ],
+  "answer": "D",
+  "explanation": "There are 10 divisions in 5 hours, and the number doubles each time, so there are $2^{10} = 1024$ bacteria. Resistant bacteria reproduce rapidly once the non-resistant bacteria they competed with have been killed. The figure of 20 comes from adding 2 each time instead of doubling."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-18.3.5",
+  "difficulty": "ExamLevel",
+  "prompt": "In one city, 2% of the samples of a disease-causing bacterium were resistant to an antibiotic in 2005. By 2020, after the antibiotic had been widely used, 41% of the samples were resistant.\n\nExplain how natural selection caused this change.",
+  "marks": 5,
+  "model_answer": "A random mutation gave a few bacteria an allele for resistance to the antibiotic. When the antibiotic was used, the bacteria without this allele were killed. The resistant bacteria survived and had less competition for resources. They reproduced and passed on the allele for resistance to their offspring. As this was repeated over many generations, a larger proportion of the bacteria became resistant.",
+  "mark_scheme": "any five from: a random mutation gives some bacteria resistance, or there is variation in resistance (1); the antibiotic kills the non-resistant bacteria (1); resistant bacteria survive (1); resistant bacteria reproduce (1); the allele for resistance is passed on to the offspring (1); the proportion that is resistant increases over many generations (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.3.2",
+  "difficulty": "Standard",
+  "prompt": "A farmer wants to use selective breeding to increase the milk yield of a herd of goats. Which goats should be used as parents?",
+  "options": [
+   "All of the females and all of the males, so that the herd is varied",
+   "High-yielding females and males whose mothers gave high yields",
+   "High-yielding females and any healthy males from a nearby farm",
+   "Low-yielding females and males whose mothers gave high yields"
+  ],
+  "answer": "B",
+  "explanation": "Both parents pass on alleles, so both should come from high-yielding animals. Males do not produce milk, so the yields of their mothers or daughters show which alleles they may carry."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A breeder crosses her best egg-laying hens with cockerels from good laying families. She then uses every one of the offspring as parents for the next generation. Egg production improves very little. Which step of selective breeding has she missed?",
+  "options": [
+   "Crossing individuals that have the desired feature",
+   "Choosing the offspring that show the desired feature",
+   "Choosing the feature that is to be improved",
+   "Causing mutations in the cells of the parents"
+  ],
+  "answer": "B",
+  "explanation": "The offspring vary, so only those that lay the most eggs, or come from the best laying families, should be bred from. Selective breeding does not need the breeder to cause mutations."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-18.3.2",
+  "difficulty": "Standard",
+  "prompt": "A fruit grower has a field of strawberry plants. A few of the plants produce much sweeter fruit than the others.\n\nDescribe how the grower could use selective breeding to produce plants with sweeter fruit.",
+  "marks": 3,
+  "model_answer": "The grower chooses the plants with the sweetest fruit as parents. These plants are crossed with each other by transferring pollen between them, and the seeds are grown to produce the next generation. The grower then tastes or tests the fruit of the offspring and selects the plants with the sweetest fruit to breed from again.",
+  "mark_scheme": "select the plants with the sweetest fruit (1); cross these plants with each other to produce offspring (1); select the offspring with the sweetest fruit, to breed from again (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.3.3",
+  "difficulty": "Standard",
+  "prompt": "Around the year 1800, the sugar beet grown in Europe contained about 6% sugar. Modern varieties, produced by selective breeding, contain about 18%. Why did this improvement need many generations?",
+  "options": [
+   "Sugar content is not inherited, so it could not be selected",
+   "Each round of selection gave only a small increase in sugar",
+   "Mutations had to be prevented before breeding could begin",
+   "Each sugar beet plant needed many years to make its sugar"
+  ],
+  "answer": "B",
+  "explanation": "In each generation the sweetest offspring were only a little better than their parents, so selection had to be repeated many times. If sugar content were not inherited, selective breeding could not have changed it at all."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "One wheat variety has a high yield but tall, weak stems that fall over in the wind. Another has short, strong stems but a low yield. How should a breeder produce wheat with short stems and a high yield?",
+  "options": [
+   "Grow the two varieties side by side and harvest the grain from both of them together",
+   "Cross the two varieties once, then sell the seeds of all of the offspring to farmers",
+   "Cross the two varieties, then select and breed from the best offspring for many generations",
+   "Breed only from the high-yield variety and remove the tallest plants just before harvest"
+  ],
+  "answer": "C",
+  "explanation": "The first cross brings the alleles together, but the offspring vary. Only those with both features should be bred from, and this must be repeated until all of the plants show both."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-18.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Cassava variety K gives a high yield of roots but is easily killed by a virus. Variety L gives a low yield but is resistant to the virus.\n\nDescribe how plant breeders could use these varieties to develop a cassava crop with a high yield and resistance to the virus.",
+  "marks": 5,
+  "model_answer": "The breeders cross variety K with variety L by transferring pollen from the flowers of one to the flowers of the other. They grow the seeds and expose the young plants to the virus. They measure the yield of the plants that survive and select those that have both resistance and a high yield. These plants are crossed with each other. The process of selecting and crossing is repeated over many generations until all of the plants have both features.",
+  "mark_scheme": "cross variety K with variety L (1); grow the offspring and test them for resistance and for yield (1); select the offspring that have both features (1); cross the selected offspring with each other (1); repeat over many generations (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.3.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Some breeds of dog have very flat faces that make breathing difficult, yet these breeds have become more common. Why did natural selection not remove this feature?",
+  "options": [
+   "The feature helps the dogs to survive in their environment",
+   "The feature is caused by the environment and not by genes",
+   "Humans choose which of the dogs breed and care for them",
+   "The dogs choose partners that have the same face shape"
+  ],
+  "answer": "C",
+  "explanation": "In artificial selection, humans decide which individuals reproduce, so a harmful feature can still be passed on. In the wild, animals that breathe poorly would be less likely to survive and reproduce."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-18.3.6",
+  "difficulty": "Standard",
+  "prompt": "Which statement describes a difference between natural selection and artificial selection?",
+  "options": [
+   "Natural selection favours features useful to the organism; artificial selection favours features useful to humans",
+   "Natural selection acts on animals and plants; artificial selection acts on crop plants only",
+   "Natural selection changes alleles in one organism; artificial selection changes a population",
+   "Natural selection needs genetic variation; artificial selection works without any genetic variation"
+  ],
+  "answer": "A",
+  "explanation": "In artificial selection humans choose the parents, so the features favoured are those that people want. Both types need genetic variation, can act on plants and animals, and change populations and not individuals."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-18.3.6",
+  "difficulty": "Standard",
+  "prompt": "Broccoli, with its large, tightly packed flower heads, has been developed from wild cabbage by artificial selection. Wild cabbage growing on sea cliffs has thick, waxy leaves as a result of natural selection.\n\nOutline the differences between these two types of selection.",
+  "marks": 4,
+  "model_answer": "In artificial selection, humans choose which plants breed, but in natural selection the environment determines which plants survive and reproduce. The large flower heads of broccoli are useful to humans as food, whereas the thick, waxy leaves help the wild cabbage itself to survive on windy, salty cliffs. Artificial selection usually produces change more quickly than natural selection.",
+  "mark_scheme": "artificial: humans choose the parents (1); natural: the environment, or a struggle for survival, determines which reproduce (1); artificial: features benefit humans, such as large flower heads; natural: features benefit the plant, such as waxy leaves (1); artificial selection is usually faster, or natural selection usually takes longer (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.1.1",
+  "difficulty": "Intro",
+  "prompt": "Oyster mushrooms are growing on a dead beech log. What was the principal source of the energy in the mushrooms?",
+  "options": [
+   "The air",
+   "The rain",
+   "The soil",
+   "The Sun"
+  ],
+  "answer": "D",
+  "explanation": "The mushrooms get their energy from the wood, and the beech tree got its energy from sunlight by photosynthesis. Soil supplies water and mineral ions, but these are not the source of energy."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.1.1",
+  "difficulty": "Standard",
+  "prompt": "After a huge volcanic eruption, dust in the atmosphere blocks much of the sunlight for several months. Why are lions as well as grasses affected?",
+  "options": [
+   "Grasses stop respiring when there is not enough sunlight",
+   "Lions need sunlight to release the energy in their food",
+   "Lions absorb some of their energy directly from sunlight",
+   "Energy for the whole food chain enters through the grasses as light"
+  ],
+  "answer": "D",
+  "explanation": "The Sun is the principal source of energy input to biological systems. With less light the grasses make less food, so there is less energy for the grazing animals and then for the lions."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-19.1.1",
+  "difficulty": "Standard",
+  "prompt": "A sailor eats a piece of tuna. Tuna are fish that eat smaller fish. The smaller fish eat tiny animals that feed on microscopic algae.\n\nExplain why the Sun is the source of the energy that the sailor gets from the tuna.",
+  "marks": 3,
+  "model_answer": "The microscopic algae absorb light energy from the Sun and use it in photosynthesis to make organic nutrients. These contain chemical energy. The energy is passed along the food chain by feeding, from the algae to the tiny animals, to the smaller fish, to the tuna and then to the sailor.",
+  "mark_scheme": "algae absorb light energy from the Sun (1); algae use it in photosynthesis, or change it to chemical energy (1); energy is passed on by feeding along the food chain to the tuna and the sailor (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.1.2",
+  "difficulty": "Standard",
+  "prompt": "Energy flows from the Sun to grass, then to a kangaroo, and finally to the surroundings. Which sequence shows the main form of the energy at each stage?",
+  "options": [
+   "Light, thermal, chemical, chemical",
+   "Light, chemical, chemical, thermal",
+   "Thermal, chemical, light, chemical",
+   "Chemical, light, chemical, thermal"
+  ],
+  "answer": "B",
+  "explanation": "Grass changes light energy into chemical energy, and the kangaroo gains this chemical energy by feeding. Respiration then leads to energy being transferred to the surroundings, mainly as heat."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "The atoms in an ecosystem are used again and again, but the ecosystem needs a constant supply of energy from the Sun. Why?",
+  "options": [
+   "Energy is finally transferred to the environment as heat, which organisms cannot reuse",
+   "Energy is passed back from the consumers to the producers when consumers breathe",
+   "Energy is stored for ever in the soil, where the roots of plants cannot reach it",
+   "Energy is destroyed inside consumers, so none of it ever leaves their bodies"
+  ],
+  "answer": "A",
+  "explanation": "Energy flows through living organisms and does not cycle. It is not destroyed: it is transferred to the environment as heat, and producers cannot use heat for photosynthesis."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-19.1.2",
+  "difficulty": "Standard",
+  "prompt": "Bank voles eat grass and seeds. A tawny owl eats several bank voles each night.\n\nDescribe the flow of energy from the Sun, through these organisms, to the environment.",
+  "marks": 4,
+  "model_answer": "Grass absorbs light energy from the Sun and changes it into chemical energy by photosynthesis. The chemical energy passes to the voles when they eat the grass, and then to the owl when it eats the voles. All of the organisms release energy by respiration, and this energy is eventually transferred to the environment as heat.",
+  "mark_scheme": "grass absorbs light energy from the Sun (1); light energy is changed to chemical energy in photosynthesis (1); chemical energy passes to the voles and then to the owl by feeding (1); energy is transferred to the environment as heat, or from respiration (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.1",
+  "difficulty": "Intro",
+  "prompt": "In a food chain, an arrow is drawn from bamboo to a giant panda. What does the arrow represent?",
+  "options": [
+   "The movement of the panda towards the bamboo",
+   "The transfer of energy from the panda to the bamboo",
+   "The growth of the bamboo into the food of the panda",
+   "The transfer of energy from the bamboo to the panda"
+  ],
+  "answer": "D",
+  "explanation": "Arrows in a food chain show the direction in which energy is transferred, from the organism that is eaten to the organism that eats it."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.1",
+  "difficulty": "Intro",
+  "prompt": "Which food chain is written correctly?",
+  "options": [
+   "Red grouse → heather → golden eagle",
+   "Heather → golden eagle → red grouse",
+   "Heather → red grouse → golden eagle",
+   "Golden eagle → red grouse → heather"
+  ],
+  "answer": "C",
+  "explanation": "A food chain begins with a producer, here heather, and each arrow points to the organism that receives the energy. Writing the eagle first reverses the direction of the energy transfer."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-19.2.1",
+  "difficulty": "Standard",
+  "prompt": "A student writes this food chain for a rice field.\nHeron → frog → grasshopper → rice\nThe student says, \"The arrows mean 'eats'.\"\n\nExplain what is wrong with the food chain and with the statement, and write the food chain correctly.",
+  "marks": 3,
+  "model_answer": "A food chain must begin with a producer, which is the rice, and not with the heron. The arrows should show the transfer of energy from one organism to the next, so they point from the food to the feeder. The correct food chain is rice → grasshopper → frog → heron.",
+  "mark_scheme": "a food chain begins with a producer, or rice should be first (1); arrows show the transfer of energy, not \"eats\" (1); rice → grasshopper → frog → heron (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.2",
+  "difficulty": "Intro",
+  "prompt": "In a garden, hedgehogs eat slugs, foxes sometimes eat young hedgehogs, and slugs eat cabbage leaves. Which food chain is correct?",
+  "options": [
+   "Fox → hedgehog → slug → cabbage",
+   "Slug → cabbage → hedgehog → fox",
+   "Cabbage → slug → hedgehog → fox",
+   "Cabbage → hedgehog → slug → fox"
+  ],
+  "answer": "C",
+  "explanation": "The producer, cabbage, comes first, and each arrow points to the organism that feeds on the one before it."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A food chain in a pond is: pondweed → tadpole → dragonfly larva → perch. A disease suddenly kills most of the dragonfly larvae. What is the most likely effect in the next few weeks?",
+  "options": [
+   "Fewer tadpoles and more pondweed",
+   "More tadpoles and more pondweed",
+   "More tadpoles and less pondweed",
+   "Fewer tadpoles and less pondweed"
+  ],
+  "answer": "C",
+  "explanation": "With fewer dragonfly larvae, fewer tadpoles are eaten, so their number rises. More tadpoles then eat more of the pondweed."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-19.2.2",
+  "difficulty": "Standard",
+  "prompt": "Along part of the coast of Alaska, sea otters eat sea urchins. Sea urchins feed on kelp, a large seaweed. Killer whales eat sea otters.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Construct a food chain for these four organisms.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "In the 1990s, killer whales began to eat many more sea otters. Predict and explain what happened to the kelp.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) Kelp → sea urchin → sea otter → killer whale\n(b) The amount of kelp fell. There were fewer sea otters, so fewer sea urchins were eaten. The number of sea urchins increased and they ate more kelp.",
+  "mark_scheme": "(a) four organisms in the correct order starting with kelp (1); arrows point in the direction of energy transfer (1). (b) kelp decreased (1); fewer sea otters, so fewer sea urchins were eaten or sea urchin numbers rose (1); more sea urchins ate more kelp (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "In part of the African savannah, zebras eat grass, giraffes eat acacia leaves, and impalas eat both. Lions eat zebras, giraffes and impalas. Leopards eat only impalas. How many different food chains run from a producer to a top predator in this food web?",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": "D",
+  "explanation": "The chains are grass to zebra to lion, grass to impala to lion, grass to impala to leopard, acacia to giraffe to lion, acacia to impala to lion, and acacia to impala to leopard. Chains through the impala are easily missed, because impalas have two foods and two predators."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.3",
+  "difficulty": "Standard",
+  "prompt": "Why does a food web usually describe feeding in a habitat better than a single food chain?",
+  "options": [
+   "Most animals eat, and are eaten by, more than one species",
+   "Most animals eat only one species of plant or animal",
+   "A food web shows feeding without including any producers",
+   "A food web shows how many of each organism are present"
+  ],
+  "answer": "A",
+  "explanation": "A food web is a network of interconnected food chains, so it can show several foods and several predators for each species. It does not show numbers of organisms; a pyramid of numbers does that."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-19.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "On a rocky shore, limpets and periwinkles eat seaweed. Crabs eat limpets and periwinkles. Oystercatchers, which are birds, eat limpets. Gulls eat crabs.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain why these feeding relationships form a food web and not a single food chain.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "A disease kills most of the limpets. Suggest why the number of oystercatchers falls much more than the number of crabs.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Suggest one reason why the number of periwinkles might increase after the limpets die, and one reason why it might decrease.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) There are several food chains, and they are interconnected because some organisms, such as limpets and crabs, belong to more than one of them.\n(b) Limpets are the only food of the oystercatchers in this web, but crabs can also eat periwinkles.\n(c) It might increase because there is less competition for seaweed. It might decrease because crabs eat more periwinkles when limpets are scarce.",
+  "mark_scheme": "(a) more than one food chain is present (1); the chains are interconnected, or a named organism is in more than one chain (1). (b) oystercatchers have no other food in the web (1); crabs can still eat periwinkles (1). (c) increase: less competition for seaweed (1); decrease: crabs eat more periwinkles (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.4",
+  "difficulty": "Intro",
+  "prompt": "What does a producer do?",
+  "options": [
+   "Makes its own mineral ions, usually from water in the soil",
+   "Gets its organic nutrients by digesting other organisms",
+   "Makes its own organic nutrients, usually by photosynthesis",
+   "Gets its organic nutrients from dead and waste material"
+  ],
+  "answer": "C",
+  "explanation": "A producer makes its own organic nutrients, usually using energy from sunlight. Plants absorb mineral ions from the soil and cannot make them."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A pitcher plant grows in soil with very few nitrate ions. It has green leaves, and it also traps and digests insects. Which statement explains why it is classed as a producer?",
+  "options": [
+   "It is eaten by animals such as caterpillars",
+   "It absorbs amino acids from the trapped insects",
+   "It grows with its roots fixed in the soil",
+   "It makes sugars using energy from sunlight"
+  ],
+  "answer": "D",
+  "explanation": "A producer makes its own organic nutrients, and the green leaves do this by photosynthesis. The insects mainly supply nitrogen compounds that are scarce in the soil."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-19.2.4",
+  "difficulty": "Standard",
+  "prompt": "Dodder is a flowering plant that has almost no chlorophyll. It winds around the stems of other plants, such as clover, and takes sugars from their phloem.\n\nExplain why clover is a producer but dodder is not.",
+  "marks": 3,
+  "model_answer": "Clover makes its own organic nutrients, such as glucose, by photosynthesis, using energy from sunlight. Dodder has almost no chlorophyll, so it can carry out very little photosynthesis. It gets its organic nutrients from another organism instead of making them itself.",
+  "mark_scheme": "clover makes its own organic nutrients (1); by photosynthesis, or using energy from sunlight (1); dodder has too little chlorophyll to photosynthesise, or takes its organic nutrients from another plant (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.5",
+  "difficulty": "Intro",
+  "prompt": "Which organism is a consumer?",
+  "options": [
+   "A mosquito that sucks blood",
+   "A moss that grows on a wall",
+   "A fern that grows in shade",
+   "A pine tree that makes cones"
+  ],
+  "answer": "A",
+  "explanation": "A consumer gets its energy by feeding on other organisms. Mosses, ferns and pine trees all make their own food by photosynthesis."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.5",
+  "difficulty": "Standard",
+  "prompt": "A sea anemone stays attached to a rock and looks like a flower. Which observation shows that it is a consumer?",
+  "options": [
+   "It lives where sunlight reaches it",
+   "It takes in oxygen from the water",
+   "It catches and digests small fish",
+   "It closes up when it is touched"
+  ],
+  "answer": "C",
+  "explanation": "Feeding on other organisms for energy is what makes an organism a consumer. Plants also take in oxygen for respiration, and some of them respond to touch."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-19.2.5",
+  "difficulty": "Standard",
+  "prompt": "Ticks are small animals that attach to the skin of red deer and feed on their blood. Red deer feed on heather.\n\nIdentify the consumers and explain your answer.",
+  "marks": 3,
+  "model_answer": "The red deer and the ticks are both consumers, because they get their energy by feeding on other organisms: the deer eat heather and the ticks feed on the deer. The heather is not a consumer, because it makes its own organic nutrients.",
+  "mark_scheme": "red deer and ticks are both identified as consumers (1); consumers get their energy by feeding on other organisms (1); heather is a producer, or makes its own organic nutrients (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.6",
+  "difficulty": "Standard",
+  "prompt": "In a lake the food chain is: algae → water flea → minnow → pike → osprey. Which organism is the tertiary consumer?",
+  "options": [
+   "Minnow",
+   "Water flea",
+   "Pike",
+   "Osprey"
+  ],
+  "answer": "C",
+  "explanation": "The algae are producers, the water flea is the primary consumer, the minnow is the secondary consumer and the pike is the tertiary consumer. Choosing the minnow is the result of counting the algae as the first consumer."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A brown bear eats blueberries. It also eats salmon. The salmon eat insect larvae, which feed on algae. How should the bear be classed?",
+  "options": [
+   "A primary and a tertiary consumer",
+   "A tertiary and a quaternary consumer",
+   "A primary and a secondary consumer",
+   "A secondary and a tertiary consumer"
+  ],
+  "answer": "A",
+  "explanation": "When it eats blueberries, the bear is a primary consumer. In the chain algae → insect larva → salmon → bear, it is the third consumer, which makes it a tertiary consumer."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-19.2.6",
+  "difficulty": "Standard",
+  "prompt": "This food chain is found in the Southern Ocean.\nPhytoplankton → krill → icefish → penguin → leopard seal\n\nClassify each of the four consumers according to its position in the food chain. Suggest why a leopard seal that catches krill for itself would be classed differently.",
+  "marks": 3,
+  "model_answer": "Krill are primary consumers, icefish are secondary consumers, penguins are tertiary consumers and leopard seals are quaternary consumers. A leopard seal that eats krill is feeding on a primary consumer, so in that food chain it is a secondary consumer.",
+  "mark_scheme": "krill: primary consumer, and icefish: secondary consumer (1); penguin: tertiary consumer, and leopard seal: quaternary consumer (1); a seal eating krill feeds on a primary consumer, so it is a secondary consumer (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.7",
+  "difficulty": "Intro",
+  "prompt": "Which animal is a herbivore?",
+  "options": [
+   "A starfish, which eats mussels",
+   "A ladybird, which eats greenfly",
+   "A koala, which eats eucalyptus leaves",
+   "A vulture, which eats dead antelopes"
+  ],
+  "answer": "C",
+  "explanation": "A herbivore gets its energy by eating plants. The other three animals eat animals, whether these are caught alive or found dead."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.7",
+  "difficulty": "Intro",
+  "prompt": "Scientists examine the droppings of a species of tortoise to find out how it feeds. Which result shows that it is a herbivore?",
+  "options": [
+   "Pieces of leaves and bones of small lizards",
+   "Only pieces of leaves, petals and cactus",
+   "Only shells of snails and wings of beetles",
+   "Pieces of feathers and shells of birds' eggs"
+  ],
+  "answer": "B",
+  "explanation": "A herbivore gets its energy by eating plants. A mixture of plant and animal remains would mean that the tortoise eats both."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-19.2.7",
+  "difficulty": "Standard",
+  "prompt": "A green iguana is a large lizard with sharp, blade-like teeth. It feeds on leaves, flowers and fruit. A student says, \"It must be a carnivore because it has sharp teeth.\"\n\nExplain why the student is wrong and state the position of the green iguana in a food chain.",
+  "marks": 3,
+  "model_answer": "An animal is classed by where it gets its energy, not by its appearance. The green iguana gets its energy by eating plants, so it is a herbivore. It is a primary consumer.",
+  "mark_scheme": "the green iguana eats plants, or gets its energy from plants (1); so it is a herbivore (1); it is a primary consumer, or second in the food chain (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.8",
+  "difficulty": "Intro",
+  "prompt": "A blue whale has no teeth. It filters huge numbers of small, shrimp-like animals from sea water. Why is it a carnivore?",
+  "options": [
+   "It gets its energy by eating other animals",
+   "It is a mammal and mammals are carnivores",
+   "It is larger than any of the organisms it eats",
+   "It lives in water where there are few plants"
+  ],
+  "answer": "A",
+  "explanation": "A carnivore is defined by what it eats, not by its size, its teeth or how it catches its food. Many mammals, such as rabbits and horses, are herbivores."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.8",
+  "difficulty": "Standard",
+  "prompt": "A food chain is: hawthorn → caterpillar → blue tit → sparrowhawk. How many of the organisms are carnivores?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": "B",
+  "explanation": "The blue tit eats caterpillars and the sparrowhawk eats blue tits, so both get their energy from animals. The caterpillar eats hawthorn leaves, so it is a herbivore, and hawthorn is a producer."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-19.2.8",
+  "difficulty": "ExamLevel",
+  "prompt": "A fish farm keeps two species in separate tanks. The halibut are fed pellets made only from ground-up sand eels, which eat tiny animals. The carp are fed pellets made only from soya beans and maize.\n\nState which species is being fed as a carnivore. Explain your answer and compare the positions of the two species in their food chains.",
+  "marks": 4,
+  "model_answer": "The halibut are being fed as carnivores, because their pellets are made from animals, so they get their energy by eating other animals. The carp get their energy from plants, so they are feeding as herbivores. The carp are primary consumers, but the halibut are at a higher position in their food chain, because sand eels are themselves consumers.",
+  "mark_scheme": "halibut (1); their energy comes from eating other animals, the sand eels (1); carp are primary consumers, or feed as herbivores (1); halibut are at a higher trophic level than primary consumer, such as tertiary consumer (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.9",
+  "difficulty": "Intro",
+  "prompt": "Which organism is feeding as a decomposer?",
+  "options": [
+   "A fungus growing through a pile of horse dung",
+   "A buttercup growing in soil containing horse dung",
+   "A swallow catching flies that gather around horse dung",
+   "A tapeworm living in the intestine of a horse"
+  ],
+  "answer": "A",
+  "explanation": "A decomposer gets its energy from dead or waste organic material, such as dung. The tapeworm lives on a living animal's food, the buttercup photosynthesises and the swallow eats live flies."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.9",
+  "difficulty": "ExamLevel",
+  "prompt": "Two mesh bags each hold 20 g of dead oak leaves. The holes are too small for any animals to enter. One bag is buried in fresh woodland soil and the other in soil that has been heated to kill all living things. After six months the leaves have masses of 12 g and 19.5 g. What explains the difference?",
+  "options": [
+   "Roots in the fresh soil absorbed the leaves to use in photosynthesis",
+   "Decomposers in the heated soil used the leaves as a source of energy",
+   "Earthworms in the fresh soil pulled the leaves out through the mesh",
+   "Decomposers in the fresh soil used the leaves as a source of energy"
+  ],
+  "answer": "D",
+  "explanation": "Bacteria and fungi are small enough to pass through the mesh. In fresh soil they broke down the dead leaves for energy, so much more mass was lost there than in the heated soil."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-19.2.9",
+  "difficulty": "Intro",
+  "prompt": "A dead hedgehog lies in damp woodland. Beetles lay eggs near it and foxes pull at it, but after a few weeks most of what is left has been broken down by organisms too small to see.\n\nName the type of organism that broke down the remains, describe how these organisms get their energy, and give one example of a group of organisms that feeds in this way.",
+  "marks": 3,
+  "model_answer": "The remains were broken down by decomposers. Decomposers get their energy from dead or waste organic material, in this case the body of the hedgehog. Bacteria feed in this way.",
+  "mark_scheme": "decomposer (1); gets energy from dead or waste organic material (1); bacteria or fungi (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.10",
+  "difficulty": "Standard",
+  "prompt": "Puffins in the North Sea feed mainly on sand eels. Sand eels feed on tiny animals called zooplankton. Fishing boats remove very large numbers of sand eels. What are the likely effects?",
+  "options": [
+   "Fewer puffins and fewer zooplankton",
+   "Fewer puffins and more zooplankton",
+   "More puffins and more zooplankton",
+   "More puffins and fewer zooplankton"
+  ],
+  "answer": "B",
+  "explanation": "Overharvesting the sand eels removes the food of the puffins, so their numbers fall. Fewer zooplankton are eaten, so the number of zooplankton can rise."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.10",
+  "difficulty": "ExamLevel",
+  "prompt": "Cane toads were brought to Australia to eat beetles in sugar cane fields. The toads are poisonous. Quolls, which are native predators, die when they eat the toads. What is the most likely effect on the food web?",
+  "options": [
+   "Quolls increase in number because they have extra food",
+   "Small native mammals eaten by quolls increase in number",
+   "Cane toads decrease in number because quolls control them",
+   "Small native mammals eaten by quolls decrease in number"
+  ],
+  "answer": "B",
+  "explanation": "The toads kill the quolls, so the usual prey of the quolls is eaten less often and can increase. An extra food source helps a predator only if it can be eaten safely."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-19.2.10",
+  "difficulty": "ExamLevel",
+  "prompt": "Lionfish, which are native to the Indian and Pacific Oceans, were released into the Caribbean Sea. They eat large numbers of small fish that graze on seaweed growing over coral reefs. Few Caribbean predators eat lionfish. The groupers, large native fish that eat the same small fish, have also been heavily fished by humans for food.\n\nDescribe how these human activities affect the food web of the reef.",
+  "marks": 4,
+  "model_answer": "Lionfish have few predators in the Caribbean, so their population increases rapidly. They eat many of the small grazing fish, so the number of these fish falls. Less seaweed is eaten, so it grows over the coral and may kill it. The lionfish also compete with groupers for food. Overharvesting has already reduced the number of groupers, so the groupers may disappear from the reef.",
+  "mark_scheme": "any four from: lionfish increase because they have few predators (1); small grazing fish decrease because lionfish eat them (1); seaweed increases because it is grazed less, or coral is harmed by seaweed (1); lionfish compete with groupers for food (1); overharvesting reduces the number of groupers (1); less food for other animals that eat the small fish, or biodiversity falls (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.15",
+  "difficulty": "Standard",
+  "prompt": "In a grassland, the producers contain 20 000 kJ of energy per m² per year and the primary consumers contain 1800 kJ per m² per year. In a pyramid of energy, the bar for the producers is drawn 10 cm wide. How wide should the bar for the primary consumers be?",
+  "options": [
+   "0.09 cm",
+   "0.9 cm",
+   "1.8 cm",
+   "9.0 cm"
+  ],
+  "answer": "B",
+  "explanation": "The scale is $20\\,000 \\div 10 = 2000$ kJ for each centimetre, so the bar is $1800 \\div 2000 = 0.9$ cm wide. The width of 1.8 cm comes from using 1000 kJ for each centimetre."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-19.2.15",
+  "difficulty": "ExamLevel",
+  "prompt": "Four students calculate the energy, in kJ per m² per year, at each trophic level of a different ecosystem, starting with the producers. Which set of values must contain a mistake?",
+  "options": [
+   "5000, 250, 30, 2",
+   "8000, 900, 1100, 60",
+   "20 000, 2200, 190, 15",
+   "36 000, 7000, 700, 80"
+  ],
+  "answer": "B",
+  "explanation": "A pyramid of energy always becomes narrower at each level, because energy is lost to the environment between trophic levels. The secondary consumers cannot receive 1100 kJ from primary consumers that have only 900 kJ."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-19.2.15",
+  "difficulty": "Standard",
+  "prompt": "The energy at each trophic level of a lake was measured in kJ per m² per year.\nProducers: 36 000\nPrimary consumers: 3240\nSecondary consumers: 290",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how to draw a pyramid of energy for this lake. Use a scale of 1 cm to 3000 kJ and give the width of the lowest two bars.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the percentage of the energy in the producers that is transferred to the primary consumers.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why the bars become narrower towards the top of the pyramid.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Draw horizontal bars of equal height, centred one on top of another, with the producers at the bottom, then the primary consumers, then the secondary consumers. The bar for the producers is 36 000 ÷ 3000 = 12 cm wide and the bar for the primary consumers is 3240 ÷ 3000 = 1.08 cm, or about 1.1 cm, wide. Label each bar.\n(b) 3240 ÷ 36 000 x 100 = 9%\n(c) At each trophic level, energy is lost to the environment, for example as heat from respiration, so less energy is available to the next level.",
+  "mark_scheme": "(a) bars stacked in the order producers, primary consumers, secondary consumers from the bottom (1); producer bar 12 cm (1); primary consumer bar 1.08 cm or 1.1 cm (1). (b) 9% (1). (c) energy is lost at each level, such as by respiration, as heat, or in waste (1); less energy is passed on to the next level (1)."
+ }
+]

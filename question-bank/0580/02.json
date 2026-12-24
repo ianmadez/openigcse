@@ -1,0 +1,1494 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.5.4",
+  "difficulty": "Intro",
+  "prompt": "Make $t$ the subject of $P = 3t - 7$.",
+  "options": [
+   "$t = \\frac{P - 7}{3}$",
+   "$t = \\frac{P}{3} + 7$",
+   "$t = \\frac{P + 7}{3}$",
+   "$t = 3P + 7$"
+  ],
+  "answer": "C",
+  "explanation": "Add 7 to both sides to get $P + 7 = 3t$, then divide the whole of the left-hand side by 3. In $\\frac{P}{3} + 7$ only the $P$ has been divided by 3."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.5.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Make $q$ the subject of $m = \\frac{p - 2q}{5}$.",
+  "options": [
+   "$q = \\frac{p - 5m}{2}$",
+   "$q = \\frac{5m - p}{2}$",
+   "$q = \\frac{5m + p}{2}$",
+   "$q = \\frac{p - m}{10}$"
+  ],
+  "answer": "A",
+  "explanation": "Multiplying by 5 gives $5m = p - 2q$. Adding $2q$ and subtracting $5m$ gives $2q = p - 5m$, so $q = \\frac{p - 5m}{2}$. The version $\\frac{5m - p}{2}$ comes from losing the negative sign in front of $2q$."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C2.5.4",
+  "difficulty": "Standard",
+  "prompt": "The cost, $C$ dollars, of hiring a marquee for $n$ days is $C = 45 + 30n$.\nMake $n$ the subject of the formula. Use your answer to find the number of days when the cost is \\$255.",
+  "marks": 3,
+  "model_answer": "$C - 45 = 30n$, so $n = \\frac{C - 45}{30}$.\nWhen $C = 255$, $n = \\frac{255 - 45}{30} = \\frac{210}{30} = 7$ days.",
+  "mark_scheme": "$C - 45 = 30n$ (1); $n = \\frac{C - 45}{30}$ (1); 7 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.6.1",
+  "difficulty": "Standard",
+  "prompt": "On a number line there is an open circle at $-2$ and a closed circle at 5, joined by a straight line. Which inequality does this represent?",
+  "options": [
+   "$-2 < x < 5$",
+   "$-2 < x \\leqslant 5$",
+   "$-2 \\leqslant x < 5$",
+   "$-2 \\leqslant x \\leqslant 5$"
+  ],
+  "answer": "B",
+  "explanation": "An open circle means that the end value is not included, so $x$ is greater than $-2$. A closed circle means that it is included, so $x$ is less than or equal to 5."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.6.1",
+  "difficulty": "Standard",
+  "prompt": "How many integers satisfy $-3 \\leqslant x < 2$?",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": "C",
+  "explanation": "The integers are $-3$, $-2$, $-1$, 0 and 1, which is 5 integers. The value $-3$ is included but 2 is not. Forgetting to count 0 gives 4."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "MA-0580-C2.6.1",
+  "difficulty": "Standard",
+  "prompt": "A goods lift starts only when its load is more than 35 kg, and it must not carry more than 480 kg. The load is $w$ kg.\nWrite one inequality for the values of $w$ for which the lift can be used. Then describe exactly how to show it on a number line.",
+  "marks": 4,
+  "model_answer": "$35 < w \\leqslant 480$.\nDraw an open circle at 35, because 35 is not included, and a closed circle at 480, because 480 is included. Join the two circles with a straight line.",
+  "mark_scheme": "$35 < w$ (1); $w \\leqslant 480$, combined in one inequality (1); open circle at 35 (1); closed circle at 480, joined to the other circle by a line (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.7.1",
+  "difficulty": "Intro",
+  "prompt": "A sequence begins 5, 6, 9, 14, 21. What is the next term?",
+  "options": [
+   "28",
+   "29",
+   "30",
+   "32"
+  ],
+  "answer": "C",
+  "explanation": "The differences are 1, 3, 5 and 7, so the next difference is 9 and $21 + 9 = 30$. Adding 7 again gives 28, but the differences are not constant."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.7.1",
+  "difficulty": "Standard",
+  "prompt": "A sequence begins 81, $-27$, 9, $-3$. What is the next term?",
+  "options": [
+   "$-9$",
+   "$-1$",
+   "$1$",
+   "$3$"
+  ],
+  "answer": "C",
+  "explanation": "Each term is the one before divided by $-3$, and $-3 \\div (-3) = 1$. The signs alternate, so the term after $-3$ must be positive."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C2.7.1",
+  "difficulty": "Standard",
+  "prompt": "Rows of beads are sewn onto a belt. Row 1 has 7 beads, row 2 has 12 beads and row 3 has 17 beads, and the pattern continues in the same way.\nFind the numbers of beads in rows 4 and 5, and the number of the first row that has more than 45 beads.",
+  "marks": 3,
+  "model_answer": "Each row has 5 more beads than the row before it.\nRow 4 has 22 beads and row 5 has 27 beads.\nContinuing: row 6 has 32, row 7 has 37, row 8 has 42 and row 9 has 47. The first row with more than 45 beads is row 9.",
+  "mark_scheme": "22 and 27 (1); continues adding 5 to pass 45, or an equivalent method (1); row 9 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.7.2",
+  "difficulty": "ExamLevel",
+  "prompt": "The term-to-term rule of a sequence is 'multiply by 2 and then subtract 3'. The third term is 11. What is the first term?",
+  "options": [
+   "4",
+   "5",
+   "7",
+   "19"
+  ],
+  "answer": "B",
+  "explanation": "Work backwards by adding 3 and then halving. The second term is $(11 + 3) \\div 2 = 7$ and the first term is $(7 + 3) \\div 2 = 5$. Going forwards from 11 gives the fourth term, 19."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.7.2",
+  "difficulty": "Intro",
+  "prompt": "Sequence $P$ begins 1, 4, 9, 16. Sequence $Q$ begins 3, 12, 27, 48. How is each term of $Q$ related to the term of $P$ in the same position?",
+  "options": [
+   "It is 2 more than the term of $P$",
+   "It is 3 times the term of $P$",
+   "It is 8 more than the term of $P$",
+   "It is the square of the term of $P$"
+  ],
+  "answer": "B",
+  "explanation": "$3 = 3 \\times 1$, $12 = 3 \\times 4$, $27 = 3 \\times 9$ and $48 = 3 \\times 16$. A relationship must work for every pair: adding 2 works only for the first pair and adding 8 only for the second."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C2.7.2",
+  "difficulty": "Standard",
+  "prompt": "In a sequence, each term after the second is the sum of the two terms before it. The first term is 4, the third term is 13 and the second term is missing.\nFind the second, fourth and fifth terms.",
+  "marks": 3,
+  "model_answer": "Second term: $13 - 4 = 9$.\nFourth term: $9 + 13 = 22$.\nFifth term: $13 + 22 = 35$.",
+  "mark_scheme": "9 (1); 22 (1); 35 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.7.3",
+  "difficulty": "Standard",
+  "prompt": "What is the $n$th term of the sequence 11, 8, 5, 2?",
+  "options": [
+   "$n - 3$",
+   "$11 - 3n$",
+   "$14 - 3n$",
+   "$3n + 8$"
+  ],
+  "answer": "C",
+  "explanation": "The sequence goes down by 3, so the $n$th term contains $-3n$. When $n = 1$ the value must be 11, and $14 - 3 = 11$. The expression $11 - 3n$ gives 8 as the first term."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.7.3",
+  "difficulty": "ExamLevel",
+  "prompt": "What is the $n$th term of the sequence 3, 10, 29, 66?",
+  "options": [
+   "$n^2 + 2$",
+   "$7n - 4$",
+   "$n^3 + 2$",
+   "$2n^3 + 1$"
+  ],
+  "answer": "C",
+  "explanation": "Each term is 2 more than a cube number: $1 + 2$, $8 + 2$, $27 + 2$ and $64 + 2$. The expression $7n - 4$ gives 3 and 10 but then gives 17, so checking only two terms is not enough."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-C2.7.3",
+  "difficulty": "ExamLevel",
+  "prompt": "The first four terms of a sequence are 5, 8, 13 and 20.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Find an expression for the $n$th term.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Find the 10th term.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Show whether 200 is a term of the sequence.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The differences are 3, 5 and 7, the same as for the square numbers 1, 4, 9, 16. Each term is 4 more than a square number, so the $n$th term is $n^2 + 4$.\n(b) $10^2 + 4 = 104$\n(c) If $n^2 + 4 = 200$ then $n^2 = 196$, so $n = 14$. This is a positive integer, so 200 is the 14th term.",
+  "mark_scheme": "(a) Compares with the square numbers, or $n^2$ seen (1); $n^2 + 4$ (1). (b) 104 (1). (c) $n^2 = 196$ (1); $n = 14$, so 200 is a term (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.9.1",
+  "difficulty": "Standard",
+  "prompt": "A conversion graph for miles and kilometres is a straight line through $(0, 0)$ and $(50, 80)$, with miles on the horizontal axis. How many kilometres are equal to 35 miles?",
+  "options": [
+   "21.9 km",
+   "56 km",
+   "65 km",
+   "70 km"
+  ],
+  "answer": "B",
+  "explanation": "The gradient is $80 \\div 50 = 1.6$ kilometres for each mile, and $35 \\times 1.6 = 56$. Dividing by 1.6 changes kilometres into miles and gives 21.9. Adding the difference of 30 gives 65, which ignores that the line passes through the origin."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.9.1",
+  "difficulty": "Standard",
+  "prompt": "A cyclist's distance from home is plotted against time, and these points are joined by straight lines: (0 min, 0 km), (20 min, 6 km), (35 min, 6 km), (60 min, 0 km). Which statement is correct?",
+  "options": [
+   "The cyclist stops for 35 minutes",
+   "The outward speed is 18 km/h",
+   "The return speed is 18 km/h",
+   "The total distance cycled is 6 km"
+  ],
+  "answer": "B",
+  "explanation": "The cyclist covers 6 km in 20 minutes, which is $6 \\times 3 = 18$ km in an hour. The stop lasts from 20 to 35 minutes, which is 15 minutes. The 6 km back takes 25 minutes, so the return is slower, and the total distance is 12 km."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-C2.9.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Water drains from a trough. A graph of depth, $d$ cm, against time, $t$ minutes, is a straight line from $(0, 90)$ to $(12, 30)$. The trough keeps draining at the same rate until it is empty.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the gradient of the line.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain what this gradient tells you about the water.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Find the time at which the trough is empty.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Gradient $= \\frac{30 - 90}{12 - 0} = \\frac{-60}{12} = -5$.\n(b) The depth of the water falls by 5 cm every minute.\n(c) $90 \\div 5 = 18$ minutes after draining starts.",
+  "mark_scheme": "(a) $\\frac{30 - 90}{12}$ or equivalent (1); $-5$ (1). (b) Depth decreases by 5 cm per minute (1). (c) 18 minutes (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.9.2",
+  "difficulty": "Standard",
+  "prompt": "A plumber charges a \\$20 call-out fee plus \\$15 for each hour of work. The cost in dollars is plotted against the time in hours. Which two points can be joined to draw the graph?",
+  "options": [
+   "$(0, 0)$ and $(4, 60)$",
+   "$(0, 15)$ and $(4, 95)$",
+   "$(0, 20)$ and $(4, 60)$",
+   "$(0, 20)$ and $(4, 80)$"
+  ],
+  "answer": "D",
+  "explanation": "At 0 hours the cost is the call-out fee, 20 dollars, and at 4 hours it is $20 + 4 \\times 15 = 80$ dollars. The point $(4, 60)$ leaves out the call-out fee."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.9.2",
+  "difficulty": "Intro",
+  "prompt": "A learner has a vertical axis 12 cm long and must plot values from 0 to 240. Which scale makes the best use of the axis?",
+  "options": [
+   "1 cm represents 2 units",
+   "1 cm represents 12 units",
+   "1 cm represents 20 units",
+   "1 cm represents 50 units"
+  ],
+  "answer": "C",
+  "explanation": "$240 \\div 12 = 20$, so 20 units per centimetre uses the full length. With 2 or 12 units per centimetre the largest values do not fit, and with 50 the graph uses less than half of the axis."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "MA-0580-C2.9.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Hana walks 1.2 km from home to a shop in 15 minutes, spends 10 minutes there, and then jogs straight home at 9 km/h.\nA distance-time graph of the trip has time in minutes on the horizontal axis and distance from home in kilometres on the vertical axis. List the coordinates of the points Hana needs to plot and state how they are joined. Show how you found the time of the jog.",
+  "marks": 4,
+  "model_answer": "Time for the jog $= 1.2 \\div 9 = 0.1333...$ hours, and $0.1333... \\times 60 = 8$ minutes, so Hana is home at $15 + 10 + 8 = 33$ minutes.\nThe points are $(0, 0)$, $(15, 1.2)$, $(25, 1.2)$ and $(33, 0)$. They are joined in order with ruled straight lines, and the line for the time in the shop is horizontal.",
+  "mark_scheme": "Jog takes 8 minutes (1); $(0, 0)$ and $(15, 1.2)$ (1); $(25, 1.2)$ (1); $(33, 0)$, with the points joined in order by straight lines (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.10.1",
+  "difficulty": "Standard",
+  "prompt": "A learner makes a table of values for $y = x^2 - 3x - 1$. What is the value of $y$ when $x = -2$?",
+  "options": [
+   "$-11$",
+   "$-3$",
+   "$1$",
+   "$9$"
+  ],
+  "answer": "D",
+  "explanation": "$(-2)^2 = 4$ and $-3 \\times (-2) = +6$, so $y = 4 + 6 - 1 = 9$. Taking $-3 \\times (-2)$ as $-6$ gives $-3$, and taking $(-2)^2$ as $-4$ gives 1."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.10.1",
+  "difficulty": "Standard",
+  "prompt": "Which statement about the graph of $y = \\frac{12}{x}$ is correct?",
+  "options": [
+   "It passes through the origin",
+   "It never meets either axis",
+   "It crosses the $y$-axis at 12",
+   "It is one straight line"
+  ],
+  "answer": "B",
+  "explanation": "Division by 0 is not possible, so there is no point where $x = 0$, and $\\frac{12}{x}$ is never 0, so there is no point where $y = 0$. The graph is a curve in two separate parts. The 12 is not an intercept."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-C2.10.1",
+  "difficulty": "Standard",
+  "prompt": "The graph of $y = 5 + 2x - x^2$ is to be drawn for $-2 \\leqslant x \\leqslant 4$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the values of $y$ when $x = -2$, $x = 1$ and $x = 4$.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Write down the equation of the line of symmetry of the graph.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "State whether the curve is U-shaped or an upside-down U, and explain how the equation shows this.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) When $x = -2$, $y = 5 - 4 - 4 = -3$.\nWhen $x = 1$, $y = 5 + 2 - 1 = 6$.\nWhen $x = 4$, $y = 5 + 8 - 16 = -3$.\n(b) $x = 1$\n(c) It is an upside-down U, because the $x^2$ term is negative.",
+  "mark_scheme": "(a) $-3$ (1); 6 (1); $-3$ (1). (b) $x = 1$ (1). (c) Upside-down U, because the $x^2$ term is negative (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.10.2",
+  "difficulty": "Standard",
+  "prompt": "The graph of $y = x^2 - 4x + 1$ has been drawn. Which straight line should be drawn on the same axes to solve $x^2 - 4x + 1 = x - 3$?",
+  "options": [
+   "$y = x - 3$",
+   "$y = x + 3$",
+   "$y = -3$",
+   "$x = 3$"
+  ],
+  "answer": "A",
+  "explanation": "The left-hand side of the equation is already the curve, so the right-hand side must be the line, $y = x - 3$. The solutions are the $x$-coordinates of the points where the line and the curve meet."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.10.2",
+  "difficulty": "Intro",
+  "prompt": "The graph of $y = x^2 - 3x - 10$ crosses the $x$-axis at $(-2, 0)$ and $(5, 0)$, and it crosses the $y$-axis at $(0, -10)$. What are the solutions of $x^2 - 3x - 10 = 0$?",
+  "options": [
+   "$x = -2$ or $x = 5$",
+   "$x = 2$ or $x = -5$",
+   "$x = 0$ or $x = -10$",
+   "$x = -10$ only"
+  ],
+  "answer": "A",
+  "explanation": "The solutions are the $x$-values where $y = 0$, which is where the graph crosses the $x$-axis. No signs change when they are read from the graph. The value $-10$ is $y$ when $x = 0$, not a solution."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-C2.10.2",
+  "difficulty": "ExamLevel",
+  "prompt": "This is a table of values for $y = x^2 - 2x - 4$, written as pairs $(x, y)$:\n$(-2, 4)$, $(-1, -1)$, $(0, -4)$, $(1, -5)$, $(2, -4)$, $(3, -1)$, $(4, 4)$\nThe points are joined with a smooth curve.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Each solution of $x^2 - 2x - 4 = 0$ lies between two consecutive integers. Write down the two integers for each solution.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "The line $y = x - 4$ is drawn on the same axes. Use the table to find the solutions of $x^2 - 2x - 4 = x - 4$.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "The lowest point of the curve is $(1, -5)$. Explain why $x^2 - 2x - 4 = -7$ has no solutions.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The sign of $y$ changes between $x = -2$ and $x = -1$, and between $x = 3$ and $x = 4$. One solution lies between $-2$ and $-1$ and the other lies between 3 and 4.\n(b) The line passes through $(0, -4)$ and $(3, -1)$, and both points are also on the curve, so $x = 0$ and $x = 3$.\n(c) The line $y = -7$ is below the lowest point of the curve, so the line and the curve never meet.",
+  "mark_scheme": "(a) Between $-2$ and $-1$ (1); between 3 and 4 (1). (b) $x = 0$ (1); $x = 3$ (1). (c) The lowest value of $y$ is $-5$, so $y = -7$ does not meet the curve (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.11.1",
+  "difficulty": "Standard",
+  "prompt": "The sketch of a quadratic graph is a U-shape that crosses the $x$-axis at $-1$ and 5. Which could be its equation?",
+  "options": [
+   "$y = (x - 1)(x + 5)$",
+   "$y = (x + 1)(x - 5)$",
+   "$y = -(x + 1)(x - 5)$",
+   "$y = (x + 1)(x + 5)$"
+  ],
+  "answer": "B",
+  "explanation": "$y = 0$ when $x = -1$ needs the factor $(x + 1)$, and $y = 0$ when $x = 5$ needs $(x - 5)$. The minus sign in $-(x + 1)(x - 5)$ would turn the U-shape upside down."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C2.11.1",
+  "difficulty": "Standard",
+  "prompt": "Which description fits the sketch of $y = -3x + 6$?",
+  "options": [
+   "Slopes down, crossing the axes at $(0, 6)$ and $(2, 0)$",
+   "Slopes down, crossing the axes at $(6, 0)$ and $(0, 2)$",
+   "Slopes up, crossing the axes at $(0, 6)$ and $(-2, 0)$",
+   "Slopes up, crossing the axes at $(0, -3)$ and $(6, 0)$"
+  ],
+  "answer": "A",
+  "explanation": "The gradient $-3$ is negative, so the line slopes down from left to right. When $x = 0$, $y = 6$, and when $y = 0$, $3x = 6$, so $x = 2$."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "MA-0580-C2.11.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A curve has equation $y = x^2 + 2x - 15$, which can also be written as $y = (x + 5)(x - 3)$.\nDescribe the sketch of this curve. Give its shape, the points where it crosses the axes and the equation of its line of symmetry.",
+  "marks": 4,
+  "model_answer": "The curve is U-shaped, because the $x^2$ term is positive.\nIt crosses the $x$-axis where $(x + 5)(x - 3) = 0$, at $(-5, 0)$ and $(3, 0)$, and it crosses the $y$-axis at $(0, -15)$.\nThe line of symmetry is halfway between $-5$ and 3, so its equation is $x = -1$.",
+  "mark_scheme": "U-shape (1); $(-5, 0)$ and $(3, 0)$ (1); $(0, -15)$ (1); $x = -1$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C3.1.1",
+  "difficulty": "Standard",
+  "prompt": "$P(-3, 1)$, $Q(4, 1)$ and $R(4, -5)$ are three vertices of a rectangle $PQRS$. What are the coordinates of $S$?",
+  "options": [
+   "$(-5, -3)$",
+   "$(-3, -5)$",
+   "$(-3, 5)$",
+   "$(3, -5)$"
+  ],
+  "answer": "B",
+  "explanation": "$S$ is directly below $P$, so its $x$-coordinate is $-3$, and it is level with $R$, so its $y$-coordinate is $-5$. The $x$-coordinate is always written first."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C3.1.1",
+  "difficulty": "Intro",
+  "prompt": "Point $A$ is at $(2, -1)$. Point $B$ is 5 units to the left of $A$ and 3 units above $A$. What are the coordinates of $B$?",
+  "options": [
+   "$(-3, -4)$",
+   "$(-3, 2)$",
+   "$(5, -6)$",
+   "$(7, 2)$"
+  ],
+  "answer": "B",
+  "explanation": "Moving left changes $x$: $2 - 5 = -3$. Moving up changes $y$: $-1 + 3 = 2$. The point $(5, -6)$ comes from applying the horizontal move to $y$ and the vertical move to $x$."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "MA-0580-C3.1.1",
+  "difficulty": "Standard",
+  "prompt": "$J(-4, -1)$, $K(2, -1)$ and $L(5, 3)$ are three vertices of a parallelogram $JKLM$.\nFind the coordinates of $M$ and the coordinates of the point where the diagonals cross.",
+  "marks": 3,
+  "model_answer": "$JK$ is horizontal and 6 units long, so $ML$ is also horizontal and 6 units long. $M$ is 6 units to the left of $L$, at $(-1, 3)$.\nThe diagonals cross halfway along $JL$, at $\\left(\\frac{-4 + 5}{2}, \\frac{-1 + 3}{2}\\right) = (0.5, 1)$.",
+  "mark_scheme": "Uses $ML$ parallel and equal to $JK$ (1); $(-1, 3)$ (1); $(0.5, 1)$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C3.2.1",
+  "difficulty": "Intro",
+  "prompt": "Which point lies on the line $y = -2x + 5$?",
+  "options": [
+   "$(-1, 3)$",
+   "$(0, -2)$",
+   "$(2, 9)$",
+   "$(3, -1)$"
+  ],
+  "answer": "D",
+  "explanation": "When $x = 3$, $y = -6 + 5 = -1$. When $x = 2$ the correct value of $y$ is 1; the value 9 comes from using $+2x$. When $x = -1$ the correct value is 7, because $-2 \\times (-1) = +2$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C3.2.1",
+  "difficulty": "Standard",
+  "prompt": "To draw $y = 3x - 4$, a learner plots four points and finds that they are not in a straight line. Which point has been worked out wrongly?",
+  "options": [
+   "$(-1, -7)$",
+   "$(0, -4)$",
+   "$(1, 1)$",
+   "$(2, 2)$"
+  ],
+  "answer": "C",
+  "explanation": "When $x = 1$, $y = 3 - 4 = -1$, so the point should be $(1, -1)$. The $y$-values should go up by 3 each time: $-7$, $-4$, $-1$, 2."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "MA-0580-C3.2.1",
+  "difficulty": "Standard",
+  "prompt": "Describe how to draw the graph of $y = -\\frac{1}{2}x + 3$ for $-4 \\leqslant x \\leqslant 6$. Include the coordinates of three points on the line, and explain why it is sensible to plot three points and not only two.",
+  "marks": 4,
+  "model_answer": "When $x = -4$, $y = 2 + 3 = 5$. When $x = 0$, $y = 3$. When $x = 6$, $y = -3 + 3 = 0$.\nPlot $(-4, 5)$, $(0, 3)$ and $(6, 0)$, and use a ruler to draw one straight line through them from $x = -4$ to $x = 6$.\nTwo points are enough to fix a line, but the third is a check: if the three points are not in a straight line, one has been worked out or plotted wrongly.",
+  "mark_scheme": "Two correct points (1); a third correct point (1); one ruled line through the points for the full range of $x$ (1); the third point checks for a mistake (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C3.3.1",
+  "difficulty": "Standard",
+  "prompt": "A straight line drawn on a grid passes through $(-2, 7)$ and $(4, -5)$. What is its gradient?",
+  "options": [
+   "$-2$",
+   "$-0.5$",
+   "$0.5$",
+   "$2$"
+  ],
+  "answer": "A",
+  "explanation": "From left to right the line goes 6 units across and 12 units down, so the gradient is $-12 \\div 6 = -2$. Dividing the horizontal change by the vertical change gives $-0.5$, and leaving out the sign gives 2."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C3.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "On a grid, 1 square represents 1 unit on the $x$-axis and 2 units on the $y$-axis. A straight line goes up 1 square for every 4 squares it goes to the right. What is the gradient of the line?",
+  "options": [
+   "0.125",
+   "0.25",
+   "0.5",
+   "2"
+  ],
+  "answer": "C",
+  "explanation": "The line rises $1 \\times 2 = 2$ units for every $4 \\times 1 = 4$ units across, so the gradient is $2 \\div 4 = 0.5$. Counting squares without reading the scales gives 0.25."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C3.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "On a grid, line $A$ passes through $(-1, 2)$ and $(3, 8)$. Line $B$ passes through $(0, 9)$ and $(5, 2)$.\nFind the gradient of each line. State which line is steeper and which line slopes down from left to right.",
+  "marks": 4,
+  "model_answer": "Line $A$: gradient $= \\frac{8 - 2}{3 - (-1)} = \\frac{6}{4} = 1.5$.\nLine $B$: gradient $= \\frac{2 - 9}{5 - 0} = -\\frac{7}{5} = -1.4$.\nLine $A$ is steeper, because 1.5 is further from 0 than $-1.4$. Line $B$ slopes down, because its gradient is negative.",
+  "mark_scheme": "1.5 or equivalent (1); $-1.4$ or equivalent (1); line $A$ is steeper (1); line $B$ slopes down (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C3.5.1",
+  "difficulty": "Standard",
+  "prompt": "A straight line crosses the $y$-axis at 3 and passes through $(2, 11)$. What is its equation?",
+  "options": [
+   "$y = 3x + 4$",
+   "$y = 4x + 3$",
+   "$y = 5.5x + 3$",
+   "$y = 8x + 3$"
+  ],
+  "answer": "B",
+  "explanation": "From $(0, 3)$ to $(2, 11)$ the line goes up 8 for 2 across, so $m = 8 \\div 2 = 4$, and $c = 3$. The equation $y = 3x + 4$ has the gradient and the intercept the wrong way round."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C3.5.1",
+  "difficulty": "Intro",
+  "prompt": "What are the gradient and the $y$-intercept of the line $y = 5 - 2x$?",
+  "options": [
+   "Gradient $-2$, $y$-intercept 5",
+   "Gradient 2, $y$-intercept 5",
+   "Gradient 5, $y$-intercept $-2$",
+   "Gradient 5, $y$-intercept 2"
+  ],
+  "answer": "A",
+  "explanation": "Written in the form $y = mx + c$ the equation is $y = -2x + 5$. The gradient is the number multiplying $x$, with its sign, not the number that is written first."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-C3.5.1",
+  "difficulty": "Standard",
+  "prompt": "Work with the equations of straight lines.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "The points $(0, 7)$, $(2, 6)$, $(4, 5)$ and $(6, 4)$ lie on a straight line. Find the equation of the line in the form $y = mx + c$.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Write down the equation of the straight line through $(3, -2)$ and $(3, 8)$.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) $y$ goes down by 1 each time $x$ goes up by 2, so $m = -\\frac{1}{2}$. The line crosses the $y$-axis at $(0, 7)$, so $c = 7$.\nThe equation is $y = -\\frac{1}{2}x + 7$.\n(b) Every point on this line has $x$-coordinate 3, so the equation is $x = 3$.",
+  "mark_scheme": "(a) $m = -\\frac{1}{2}$ (1); $c = 7$ (1); $y = -\\frac{1}{2}x + 7$ (1). (b) $x = 3$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C3.6.1",
+  "difficulty": "Intro",
+  "prompt": "Which line is parallel to $y = 4 - 3x$?",
+  "options": [
+   "$y = 4x + 1$",
+   "$y = 3x + 4$",
+   "$y = 1 - 3x$",
+   "$y = 4 - \\frac{1}{3}x$"
+  ],
+  "answer": "C",
+  "explanation": "Parallel lines have equal gradients, and the gradient of $y = 4 - 3x$ is $-3$. The line $y = 1 - 3x$ also has gradient $-3$. Having the same 4 only means that the lines cross the $y$-axis at the same point."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C3.6.1",
+  "difficulty": "Standard",
+  "prompt": "What is the equation of the line that is parallel to $y = 2x + 9$ and passes through $(3, 1)$?",
+  "options": [
+   "$y = -2x + 7$",
+   "$y = 2x - 5$",
+   "$y = 2x + 1$",
+   "$y = 2x + 7$"
+  ],
+  "answer": "B",
+  "explanation": "The gradient is 2, so $y = 2x + c$. Putting in $x = 3$ and $y = 1$ gives $1 = 6 + c$, so $c = -5$. The $y$-coordinate of the given point is not the $y$-intercept, because the point is not on the $y$-axis."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C3.6.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Line $L$ is drawn on a grid and passes through $(0, 6)$ and $(4, -2)$.\nFind the equation of the line that is parallel to $L$ and passes through $(-1, 5)$. Give your answer in the form $y = mx + c$.",
+  "marks": 4,
+  "model_answer": "Gradient of $L = \\frac{-2 - 6}{4 - 0} = \\frac{-8}{4} = -2$.\nThe parallel line has the same gradient, so $y = -2x + c$.\nAt $(-1, 5)$: $5 = -2 \\times (-1) + c = 2 + c$, so $c = 3$.\nThe equation is $y = -2x + 3$.",
+  "mark_scheme": "Gradient of $L$ is $-2$ (1); uses the same gradient for the parallel line (1); substitutes $(-1, 5)$ to find $c = 3$ (1); $y = -2x + 3$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C4.1.1",
+  "difficulty": "Standard",
+  "prompt": "A rectangle measuring 4 cm by 6 cm is enlarged by scale factor 1.5. Which statement about the original rectangle and its image is correct?",
+  "options": [
+   "They are both similar and congruent",
+   "They are similar but not congruent",
+   "They are congruent but not similar",
+   "They are neither similar nor congruent"
+  ],
+  "answer": "B",
+  "explanation": "The image measures 6 cm by 9 cm. The angles are equal and the sides are in the same ratio, so the shapes are similar. Congruent shapes must also be the same size, and these are not."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C4.1.1",
+  "difficulty": "Intro",
+  "prompt": "One interior angle of a triangle is $72^\\circ$. What type of angle is the exterior angle at the same vertex?",
+  "options": [
+   "Acute",
+   "Obtuse",
+   "Reflex",
+   "Right"
+  ],
+  "answer": "B",
+  "explanation": "The interior and exterior angles at a vertex lie on a straight line, so the exterior angle is $180^\\circ - 72^\\circ = 108^\\circ$. This is between $90^\\circ$ and $180^\\circ$, so it is obtuse. An exterior angle is not the rest of the full turn."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-C4.1.1",
+  "difficulty": "Standard",
+  "prompt": "In triangle $PQR$, $PQ$ is perpendicular to $QR$ and $PR = 9$ cm. A line is drawn through $P$ parallel to $QR$. Triangle $XYZ$ is congruent to triangle $PQR$, with $X$, $Y$ and $Z$ matching $P$, $Q$ and $R$ in that order.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "At which vertex of triangle $PQR$ is the right angle?",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "State the size of the angle between the new line and $PQ$. Give a reason.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Which side of triangle $XYZ$ is 9 cm long?",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The right angle is at $Q$, where the two perpendicular sides meet.\n(b) It is $90^\\circ$. The new line is parallel to $QR$, and $PQ$ is perpendicular to $QR$, so $PQ$ is also perpendicular to the new line.\n(c) $XZ$, because it matches $PR$.",
+  "mark_scheme": "(a) $Q$ (1). (b) $90^\\circ$ (1); a line perpendicular to one of two parallel lines is perpendicular to the other (1). (c) $XZ$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C4.1.2",
+  "difficulty": "Standard",
+  "prompt": "Which statement is always true?",
+  "options": [
+   "Every parallelogram is a rectangle",
+   "Every rectangle is a square",
+   "Every rhombus is a square",
+   "Every square is a rhombus"
+  ],
+  "answer": "D",
+  "explanation": "A rhombus is a quadrilateral with four equal sides, and every square has four equal sides. The reverse is not always true, because a rhombus does not need to have right angles."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C4.1.2",
+  "difficulty": "Standard",
+  "prompt": "A solid has 5 faces, 9 edges and 6 vertices. Which solid is it?",
+  "options": [
+   "Cuboid",
+   "Square-based pyramid",
+   "Triangular prism",
+   "Triangular-based pyramid"
+  ],
+  "answer": "C",
+  "explanation": "A triangular prism has 2 triangular faces and 3 rectangular faces, 9 edges and 6 vertices. A square-based pyramid also has 5 faces, but it has only 8 edges and 5 vertices."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "MA-0580-C4.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "The net of a solid is made from one regular hexagon and six congruent isosceles triangles. One triangle is joined to each side of the hexagon.\nName the solid, and state how many faces, edges and vertices it has.",
+  "marks": 4,
+  "model_answer": "The solid is a hexagonal pyramid, or hexagonal-based pyramid.\nIt has 7 faces: the hexagon and 6 triangles.\nIt has 12 edges: 6 round the base and 6 that meet at the top.\nIt has 7 vertices: 6 on the base and 1 at the top.",
+  "mark_scheme": "Hexagonal pyramid (1); 7 faces (1); 12 edges (1); 7 vertices (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C4.1.3",
+  "difficulty": "Intro",
+  "prompt": "A straight cut that does not pass through the centre divides a circular pizza into two pieces. What is each piece called?",
+  "options": [
+   "Arc",
+   "Sector",
+   "Segment",
+   "Semicircle"
+  ],
+  "answer": "C",
+  "explanation": "The cut is a chord, and a region between a chord and an arc is a segment. A sector is cut out by two radii, and the pieces would be semicircles only if the cut passed through the centre."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C4.1.3",
+  "difficulty": "Standard",
+  "prompt": "A circle has radius 6.5 cm. What is the length of the longest chord that can be drawn in it?",
+  "options": [
+   "6.5 cm",
+   "13 cm",
+   "20.4 cm",
+   "40.8 cm"
+  ],
+  "answer": "B",
+  "explanation": "The longest chord passes through the centre, so it is a diameter, and $2 \\times 6.5 = 13$ cm. The circumference, 40.8 cm, is the distance round the curve and is not a chord."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-C4.1.3",
+  "difficulty": "Standard",
+  "prompt": "$O$ is the centre of a circle. $A$ and $B$ are two points on the circumference, and $AOB$ is not a straight line. $T$ is a point outside the circle, and the line $TA$ touches the circle only at $A$.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Give the mathematical name for the line $TA$.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Give the mathematical name for the straight line $AB$.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Give the mathematical name for the region enclosed by $OA$, $OB$ and the arc $AB$.",
+    "marks": 1
+   },
+   {
+    "label": "d",
+    "prompt": "Explain why triangle $OAB$ is isosceles.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Tangent\n(b) Chord\n(c) Sector\n(d) $OA$ and $OB$ are both radii of the circle, so they are equal in length.",
+  "mark_scheme": "(a) Tangent (1). (b) Chord (1). (c) Sector (1). (d) $OA = OB$ because both are radii (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C4.2.1",
+  "difficulty": "Intro",
+  "prompt": "A learner measures an angle that is clearly obtuse. The line crosses the protractor where its two scales read $65^\\circ$ and $115^\\circ$. What is the size of the angle?",
+  "options": [
+   "$25^\\circ$",
+   "$65^\\circ$",
+   "$115^\\circ$",
+   "$155^\\circ$"
+  ],
+  "answer": "C",
+  "explanation": "An obtuse angle is between $90^\\circ$ and $180^\\circ$, so the reading must be $115^\\circ$. The reading of $65^\\circ$ is on the scale that starts from the other end of the base line."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C4.2.1",
+  "difficulty": "Intro",
+  "prompt": "The end of a ruler is broken, so a learner lines up the start of a line with the 1.0 cm mark. The other end of the line is at the 8.4 cm mark. How long is the line?",
+  "options": [
+   "6.4 cm",
+   "7.4 cm",
+   "8.4 cm",
+   "9.4 cm"
+  ],
+  "answer": "B",
+  "explanation": "The length is the difference between the two readings: $8.4 - 1.0 = 7.4$ cm. Reading 8.4 cm would be right only if the line started at the 0 mark."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "MA-0580-C4.2.1",
+  "difficulty": "Standard",
+  "prompt": "Describe how to draw an angle of $230^\\circ$ accurately, using a ruler and a protractor that measures only up to $180^\\circ$.",
+  "marks": 3,
+  "model_answer": "$360^\\circ - 230^\\circ = 130^\\circ$. Rule a straight line and mark one end as the vertex. Put the centre of the protractor on the vertex with its zero line along the drawn line, mark a point at $130^\\circ$ and rule a line from the vertex through that point. The reflex angle on the other side of the two lines is $230^\\circ$, so mark that one.",
+  "mark_scheme": "$360^\\circ - 230^\\circ = 130^\\circ$, or $180^\\circ + 50^\\circ$ (1); correct use of the protractor at the vertex and a ruled second line (1); marks the reflex angle as $230^\\circ$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C4.2.2",
+  "difficulty": "Standard",
+  "prompt": "Triangle $ABC$ has $AB = 8$ cm, $BC = 5$ cm and $AC = 6$ cm. The line $AB$ has been drawn. Which arcs should be drawn to find $C$?",
+  "options": [
+   "Radius 6 cm from $A$ and radius 5 cm from $B$",
+   "Radius 5 cm from $A$ and radius 6 cm from $B$",
+   "Radius 8 cm from $A$ and radius 5 cm from $B$",
+   "Radius 6 cm from $A$ and radius 6 cm from $B$"
+  ],
+  "answer": "A",
+  "explanation": "$C$ is 6 cm from $A$, so it lies on an arc of radius 6 cm with centre $A$. It is 5 cm from $B$, so it also lies on an arc of radius 5 cm with centre $B$. Swapping the radii gives a triangle with $AC$ and $BC$ the wrong lengths."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C4.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A learner draws the longest side and then uses compasses for the other two sides. For which set of lengths do the arcs fail to meet, so that no triangle can be made?",
+  "options": [
+   "3 cm, 4 cm, 8 cm",
+   "4 cm, 5 cm, 8 cm",
+   "5 cm, 12 cm, 13 cm",
+   "6 cm, 6 cm, 10 cm"
+  ],
+  "answer": "A",
+  "explanation": "The two shorter sides together must be longer than the longest side. Here $3 + 4 = 7$, which is less than 8, so arcs drawn from the two ends of the 8 cm line do not reach each other."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "MA-0580-C4.2.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Describe how to construct a rhombus with sides of 6 cm and one diagonal of 8 cm, using only a ruler and a pair of compasses.",
+  "marks": 4,
+  "model_answer": "Rule a line 8 cm long for the diagonal. Open the compasses to 6 cm. With the point on one end of the diagonal, draw an arc above the line and an arc below it. Keep the compasses at 6 cm and do the same from the other end, so that the arcs cross once above the line and once below it. Rule lines from both ends of the diagonal to the two crossing points, and leave the arcs showing.",
+  "mark_scheme": "Rules the 8 cm diagonal (1); compasses set to 6 cm and arcs drawn from one end (1); arcs of the same radius from the other end, crossing on both sides of the diagonal (1); joins the crossing points to the ends to make four 6 cm sides (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C4.2.3",
+  "difficulty": "Standard",
+  "prompt": "The net of a cube has a total area of 150 cm². What is the length of one edge of the cube?",
+  "options": [
+   "5 cm",
+   "12.2 cm",
+   "25 cm",
+   "37.5 cm"
+  ],
+  "answer": "A",
+  "explanation": "The net has 6 equal squares, so each has area $150 \\div 6 = 25$ cm², and the edge is $\\sqrt{25} = 5$ cm. The value 25 is the area of a face, not the length of an edge."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C4.2.3",
+  "difficulty": "Standard",
+  "prompt": "Which arrangement of six equal squares is a net of a cube?",
+  "options": [
+   "A row of four, with one square joined to each long side of the row",
+   "A row of four, with two squares joined to the same long side of the row",
+   "Two rows of three, joined to make one rectangle",
+   "A single straight row of six"
+  ],
+  "answer": "A",
+  "explanation": "The row of four folds round to make the four side faces, and one square on each long side makes the top and the bottom. If both extra squares are on the same side they fold on top of each other, leaving one end open."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C4.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Card measuring 30 cm by 22 cm has a square of side 4 cm cut from each corner. The sides are folded up to make an open box.\nCalculate the volume of the box and the area of card used to make it.",
+  "marks": 4,
+  "model_answer": "The base is $30 - 8 = 22$ cm by $22 - 8 = 14$ cm, and the height is 4 cm.\nVolume $= 22 \\times 14 \\times 4 = 1232$ cm³.\nArea of card $= 30 \\times 22 - 4 \\times 4^2 = 660 - 64 = 596$ cm².",
+  "mark_scheme": "Base 22 cm by 14 cm (1); 1232 cm³ (1); $660 - 64$, or the base plus four sides (1); 596 cm² (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C4.3.1",
+  "difficulty": "Standard",
+  "prompt": "A map has a scale of $1 : 25\\,000$. Two villages are 8 cm apart on the map. How far apart are they in real life?",
+  "options": [
+   "0.2 km",
+   "2 km",
+   "3.125 km",
+   "20 km"
+  ],
+  "answer": "B",
+  "explanation": "$8 \\times 25\\,000 = 200\\,000$ cm. Dividing by 100 gives 2000 m, and dividing by 1000 gives 2 km. Dividing 25 000 by 8 gives 3125, which is not a real distance here."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C4.3.1",
+  "difficulty": "Intro",
+  "prompt": "A room is 9 m long. It is drawn on a plan with a scale of 1 cm to 2.5 m. How long is the room on the plan?",
+  "options": [
+   "3.6 cm",
+   "6.5 cm",
+   "11.5 cm",
+   "22.5 cm"
+  ],
+  "answer": "A",
+  "explanation": "Each centimetre on the plan stands for 2.5 m, so the length is $9 \\div 2.5 = 3.6$ cm. Multiplying gives 22.5, which changes a plan length into a real length instead."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C4.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A garden plan is drawn to a scale of $1 : 200$. A rectangular pond measures 3.5 cm by 2 cm on the plan.\nCalculate the real area of the pond in square metres. Then show that the real area is not 200 times the area on the plan.",
+  "marks": 4,
+  "model_answer": "Real length $= 3.5 \\times 200 = 700$ cm $= 7$ m. Real width $= 2 \\times 200 = 400$ cm $= 4$ m.\nReal area $= 7 \\times 4 = 28$ m².\nThe area on the plan is $3.5 \\times 2 = 7$ cm², and the real area is $700 \\times 400 = 280\\,000$ cm². $280\\,000 \\div 7 = 40\\,000$, so the real area is 40 000 times the plan area, not 200 times.",
+  "mark_scheme": "7 m and 4 m, or 700 cm and 400 cm (1); 28 m² (1); both areas in the same unit, such as 7 cm² and 280 000 cm² (1); shows that the ratio is 40 000, or that $200 \\times 7 = 1400$ cm² is not equal to 280 000 cm² (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C4.3.2",
+  "difficulty": "Standard",
+  "prompt": "The bearing of a hut from a camp is $072^\\circ$. What is the bearing of the camp from the hut?",
+  "options": [
+   "$018^\\circ$",
+   "$108^\\circ$",
+   "$252^\\circ$",
+   "$288^\\circ$"
+  ],
+  "answer": "C",
+  "explanation": "The return direction is the exact opposite, which is a half turn: $72^\\circ + 180^\\circ = 252^\\circ$. Subtracting from $180^\\circ$ gives $108^\\circ$ and subtracting from $360^\\circ$ gives $288^\\circ$, and neither of these is the opposite direction."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C4.3.2",
+  "difficulty": "Standard",
+  "prompt": "A ship sails on a bearing of $140^\\circ$. It then turns $75^\\circ$ anticlockwise. What is its new bearing?",
+  "options": [
+   "$065^\\circ$",
+   "$105^\\circ$",
+   "$215^\\circ$",
+   "$295^\\circ$"
+  ],
+  "answer": "A",
+  "explanation": "Bearings are measured clockwise from north, so an anticlockwise turn makes the bearing smaller: $140 - 75 = 65$, written with three figures as $065^\\circ$. Adding 75 gives $215^\\circ$, which is a clockwise turn."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "MA-0580-C4.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Beacon $B$ is 8 km due east of beacon $A$. Beacon $C$ is 8 km due south of beacon $B$.\nWork out the bearing of $C$ from $A$ and the bearing of $A$ from $C$. Show your reasoning.",
+  "marks": 4,
+  "model_answer": "$AB = BC$ and angle $ABC = 90^\\circ$, so triangle $ABC$ is right-angled and isosceles and angle $BAC = 45^\\circ$.\nEast is $090^\\circ$, and $C$ is $45^\\circ$ clockwise from east as seen from $A$. The bearing of $C$ from $A$ is $90^\\circ + 45^\\circ = 135^\\circ$.\nThe bearing of $A$ from $C$ is $135^\\circ + 180^\\circ = 315^\\circ$.",
+  "mark_scheme": "Angle $BAC = 45^\\circ$ (1); $135^\\circ$ (1); adds $180^\\circ$, or uses angle $BCA = 45^\\circ$ from north at $C$ (1); $315^\\circ$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C4.4.1",
+  "difficulty": "Intro",
+  "prompt": "Two triangles are similar. The sides of the smaller triangle are 6 cm, 9 cm and 10 cm. The shortest side of the larger triangle is 10 cm. How long is the longest side of the larger triangle?",
+  "options": [
+   "6 cm",
+   "14 cm",
+   "15 cm",
+   "16.7 cm"
+  ],
+  "answer": "D",
+  "explanation": "The scale factor is $10 \\div 6 = \\frac{5}{3}$, and $10 \\times \\frac{5}{3} = 16.66...$, which is 16.7 cm. Adding 4 cm to each side gives 14 cm, but similar shapes are found by multiplying, not adding. The length 15 cm is the middle side."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C4.4.1",
+  "difficulty": "ExamLevel",
+  "prompt": "In triangle $ABC$, $D$ is on $AB$ and $E$ is on $AC$, with $DE$ parallel to $BC$. $AD = 4$ cm, $DB = 6$ cm and $DE = 5$ cm. How long is $BC$?",
+  "options": [
+   "2 cm",
+   "7.5 cm",
+   "11 cm",
+   "12.5 cm"
+  ],
+  "answer": "D",
+  "explanation": "Triangles $ADE$ and $ABC$ are similar. The side matching $AD$ is the whole of $AB$, which is $4 + 6 = 10$ cm, so the scale factor is $10 \\div 4 = 2.5$ and $BC = 5 \\times 2.5 = 12.5$ cm. Using 6 instead of 10 gives 7.5 cm."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C4.4.1",
+  "difficulty": "Standard",
+  "prompt": "A flag is 1.5 m long and 0.9 m wide. A small paper copy that is mathematically similar to the flag is 24 cm wide.\nCalculate the length of the copy in centimetres. Then show whether a flag 2 m long and 1.25 m wide is similar to the first flag.",
+  "marks": 4,
+  "model_answer": "Length $\\div$ width for the flag is $1.5 \\div 0.9 = \\frac{5}{3}$.\nLength of the copy $= 24 \\times \\frac{5}{3} = 40$ cm.\nFor the other flag, $2 \\div 1.25 = 1.6$. This is not equal to $\\frac{5}{3} = 1.66...$, so the flags are not similar.",
+  "mark_scheme": "Correct ratio or scale factor, such as $\\frac{24}{90}$ or $\\frac{1.5}{0.9}$ (1); 40 cm (1); compares a pair of matching ratios for the two flags (1); not similar, from correct values (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C4.5.1",
+  "difficulty": "Standard",
+  "prompt": "Which quadrilateral has rotational symmetry of order 2 but no lines of symmetry?",
+  "options": [
+   "Isosceles trapezium",
+   "Kite",
+   "Parallelogram",
+   "Rhombus"
+  ],
+  "answer": "C",
+  "explanation": "A parallelogram that is not a rectangle or a rhombus fits onto itself after a half turn, but it cannot be folded onto itself. A rhombus also has rotational symmetry of order 2, but its two diagonals are lines of symmetry."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C4.5.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Every second side of a regular octagon is painted red and the other four sides are painted white. What is the order of rotational symmetry of the painted shape?",
+  "options": [
+   "1",
+   "2",
+   "4",
+   "8"
+  ],
+  "answer": "C",
+  "explanation": "The colours match only when the octagon turns through two sides, or a multiple of two sides. Two sides is a turn of $90^\\circ$, and there are 4 such turns in $360^\\circ$. Without the paint the order would be 8."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "MA-0580-C4.5.1",
+  "difficulty": "Standard",
+  "prompt": "A quadrilateral has rotational symmetry of order 2 and exactly two lines of symmetry, which are its diagonals. One of its angles is $110^\\circ$.\nName the quadrilateral and find its other three angles.",
+  "marks": 3,
+  "model_answer": "It is a rhombus. Opposite angles are equal, so another angle is $110^\\circ$. The other two are equal to each other: $(360^\\circ - 2 \\times 110^\\circ) \\div 2 = 70^\\circ$.\nThe other three angles are $110^\\circ$, $70^\\circ$ and $70^\\circ$.",
+  "mark_scheme": "Rhombus (1); $110^\\circ$ (1); $70^\\circ$ and $70^\\circ$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C4.6.1",
+  "difficulty": "Standard",
+  "prompt": "Four angles meet at a point and fill the space around it. Their sizes are $3x^\\circ$, $(2x + 10)^\\circ$, $(x + 50)^\\circ$ and $120^\\circ$. What is the value of $x$?",
+  "options": [
+   "30",
+   "40",
+   "50",
+   "60"
+  ],
+  "answer": "A",
+  "explanation": "The four angles add up to $360^\\circ$, so $6x + 180 = 360$ and $x = 30$. Leaving out the $120^\\circ$ angle gives $6x + 60 = 360$ and $x = 50$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C4.6.1",
+  "difficulty": "Standard",
+  "prompt": "In triangle $ABC$, $AB = AC$ and angle $BAC = 38^\\circ$. The side $BC$ is extended to $D$. What is the size of angle $ACD$?",
+  "options": [
+   "$71^\\circ$",
+   "$104^\\circ$",
+   "$109^\\circ$",
+   "$142^\\circ$"
+  ],
+  "answer": "C",
+  "explanation": "The base angles are equal, so angle $ACB = (180^\\circ - 38^\\circ) \\div 2 = 71^\\circ$. Angles on a straight line add up to $180^\\circ$, so angle $ACD = 180^\\circ - 71^\\circ = 109^\\circ$. The value $142^\\circ$ is the sum of the two base angles."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C4.6.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Two straight lines $AB$ and $CD$ cross at $X$. Angle $AXC = (5y + 8)^\\circ$ and angle $BXD = (7y - 22)^\\circ$.\nFind the value of $y$ and the size of angle $AXD$. Give a reason for each step that uses an angle property.",
+  "marks": 4,
+  "model_answer": "Vertically opposite angles are equal, so $5y + 8 = 7y - 22$. This gives $30 = 2y$, so $y = 15$.\nAngle $AXC = 5 \\times 15 + 8 = 83^\\circ$.\nAngles on a straight line add up to $180^\\circ$, so angle $AXD = 180^\\circ - 83^\\circ = 97^\\circ$.",
+  "mark_scheme": "$5y + 8 = 7y - 22$ (1); $y = 15$ (1); $97^\\circ$ (1); both reasons given: vertically opposite angles are equal, and angles on a straight line add up to $180^\\circ$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C4.6.2",
+  "difficulty": "Standard",
+  "prompt": "Two co-interior angles between a pair of parallel lines are $x^\\circ$ and $(2x + 30)^\\circ$. What is the value of $x$?",
+  "options": [
+   "30",
+   "50",
+   "110",
+   "130"
+  ],
+  "answer": "B",
+  "explanation": "Co-interior angles add up to $180^\\circ$, so $3x + 30 = 180$, which gives $3x = 150$ and $x = 50$. The value 130 is the size of the other angle, and 110 comes from using $360^\\circ$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C4.6.2",
+  "difficulty": "Intro",
+  "prompt": "Line $PQ$ is parallel to line $RS$, with $P$ and $R$ at the left-hand ends. A straight line crosses $PQ$ at $M$ and $RS$ at $N$. Angle $PMN = 64^\\circ$. Which reason shows directly that angle $MNS$ is also $64^\\circ$?",
+  "options": [
+   "Alternate angles are equal",
+   "Co-interior angles add up to $180^\\circ$",
+   "Corresponding angles are equal",
+   "Vertically opposite angles are equal"
+  ],
+  "answer": "A",
+  "explanation": "The two angles are between the parallel lines and on opposite sides of the crossing line, so they are alternate angles. Corresponding angles are on the same side of the crossing line, in matching positions."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C4.6.2",
+  "difficulty": "ExamLevel",
+  "prompt": "$AB$ and $CD$ are parallel lines, with $A$ and $C$ at the left-hand ends. $E$ is a point on $AB$ between $A$ and $B$, and $EC$ and $ED$ are straight lines. Angle $AEC = 48^\\circ$ and angle $CED = 75^\\circ$.\nFind angle $ECD$ and angle $EDC$. Give a geometrical reason for each.",
+  "marks": 4,
+  "model_answer": "Angle $ECD = 48^\\circ$, because it is alternate to angle $AEC$ and alternate angles are equal.\nAngle $BED = 180^\\circ - 48^\\circ - 75^\\circ = 57^\\circ$, because angles on a straight line add up to $180^\\circ$. Angle $EDC = 57^\\circ$, because it is alternate to angle $BED$.",
+  "mark_scheme": "Angle $ECD = 48^\\circ$ (1); alternate angles are equal (1); angle $EDC = 57^\\circ$ (1); a full reason, either angles on a straight line with alternate angles, or the angle sum of a triangle (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C4.6.3",
+  "difficulty": "Standard",
+  "prompt": "What is the size of each interior angle of a regular decagon?",
+  "options": [
+   "$36^\\circ$",
+   "$135^\\circ$",
+   "$140^\\circ$",
+   "$144^\\circ$"
+  ],
+  "answer": "D",
+  "explanation": "A decagon has 10 sides, so each exterior angle is $360^\\circ \\div 10 = 36^\\circ$ and each interior angle is $180^\\circ - 36^\\circ = 144^\\circ$. The value $135^\\circ$ belongs to a regular octagon."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C4.6.3",
+  "difficulty": "Standard",
+  "prompt": "Each interior angle of a regular polygon is $160^\\circ$. How many sides does the polygon have?",
+  "options": [
+   "9",
+   "18",
+   "20",
+   "36"
+  ],
+  "answer": "B",
+  "explanation": "Each exterior angle is $180^\\circ - 160^\\circ = 20^\\circ$, and the exterior angles add up to $360^\\circ$, so there are $360 \\div 20 = 18$ sides. The number 20 is the exterior angle itself, and dividing 180 by 20 gives 9."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C4.6.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A floor pattern uses three types of regular polygon tile. At one point, a square, a regular hexagon and one other regular polygon meet and fit together with no gaps.\nFind the number of sides of the third polygon.",
+  "marks": 4,
+  "model_answer": "The interior angle of a square is $90^\\circ$. The interior angle of a regular hexagon is $180^\\circ - 360^\\circ \\div 6 = 120^\\circ$.\nThird angle $= 360^\\circ - 90^\\circ - 120^\\circ = 150^\\circ$.\nExterior angle $= 180^\\circ - 150^\\circ = 30^\\circ$, so the number of sides is $360 \\div 30 = 12$.",
+  "mark_scheme": "Interior angle of the hexagon is $120^\\circ$ (1); $360^\\circ - 90^\\circ - 120^\\circ = 150^\\circ$ (1); exterior angle $30^\\circ$, or an equation for $n$ using $150^\\circ$ (1); 12 (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C4.7.1",
+  "difficulty": "Intro",
+  "prompt": "$AB$ is a diameter of a circle and $C$ is a point on the circumference. Angle $CAB = 34^\\circ$. What is the size of angle $ABC$?",
+  "options": [
+   "$34^\\circ$",
+   "$56^\\circ$",
+   "$90^\\circ$",
+   "$146^\\circ$"
+  ],
+  "answer": "B",
+  "explanation": "The angle in a semicircle is $90^\\circ$, so angle $ACB = 90^\\circ$. The angles of the triangle add up to $180^\\circ$, so angle $ABC = 180^\\circ - 90^\\circ - 34^\\circ = 56^\\circ$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C4.7.1",
+  "difficulty": "ExamLevel",
+  "prompt": "$A$ and $B$ are points on a circle with centre $O$. Angle $AOB = 124^\\circ$. A tangent touches the circle at $A$. What is the size of the acute angle between the tangent and the chord $AB$?",
+  "options": [
+   "$28^\\circ$",
+   "$34^\\circ$",
+   "$56^\\circ$",
+   "$62^\\circ$"
+  ],
+  "answer": "D",
+  "explanation": "$OA$ and $OB$ are radii, so triangle $OAB$ is isosceles and angle $OAB = (180^\\circ - 124^\\circ) \\div 2 = 28^\\circ$. The angle between the tangent and the radius $OA$ is $90^\\circ$, so the angle needed is $90^\\circ - 28^\\circ = 62^\\circ$. The value $28^\\circ$ is the angle between the chord and the radius."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C4.7.1",
+  "difficulty": "ExamLevel",
+  "prompt": "$PQ$ is a diameter of a circle and $R$ is a point on the circumference. The tangent at $Q$ meets the line $PR$, extended beyond $R$, at $S$. Angle $RPQ = 37^\\circ$.\nFind angle $PSQ$ and angle $RQS$, giving reasons.",
+  "marks": 4,
+  "model_answer": "Angle $PQS = 90^\\circ$, because the angle between a tangent and a radius is $90^\\circ$. Angles in triangle $PQS$ add up to $180^\\circ$, so angle $PSQ = 180^\\circ - 90^\\circ - 37^\\circ = 53^\\circ$.\nAngle $PRQ = 90^\\circ$, because the angle in a semicircle is $90^\\circ$, so angle $PQR = 180^\\circ - 90^\\circ - 37^\\circ = 53^\\circ$. Then angle $RQS = 90^\\circ - 53^\\circ = 37^\\circ$.",
+  "mark_scheme": "Angle $PQS = 90^\\circ$, angle between tangent and radius (1); angle $PSQ = 53^\\circ$ (1); angle $PRQ = 90^\\circ$ or $QRS = 90^\\circ$, angle in a semicircle (1); angle $RQS = 37^\\circ$ (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C5.1.1",
+  "difficulty": "Standard",
+  "prompt": "What is 3.6 m² in square centimetres?",
+  "options": [
+   "360 cm²",
+   "3600 cm²",
+   "36 000 cm²",
+   "3 600 000 cm²"
+  ],
+  "answer": "C",
+  "explanation": "1 m is 100 cm, so 1 m² is $100 \\times 100 = 10\\,000$ cm², and $3.6 \\times 10\\,000 = 36\\,000$. Multiplying by 100 changes metres into centimetres, but it is not enough for an area."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C5.1.1",
+  "difficulty": "Intro",
+  "prompt": "A tank holds 0.45 m³ of rainwater. How many litres is this?",
+  "options": [
+   "0.45 litres",
+   "4.5 litres",
+   "45 litres",
+   "450 litres"
+  ],
+  "answer": "D",
+  "explanation": "1 m³ is 1000 litres, so $0.45 \\times 1000 = 450$ litres. A cube with edges of 1 m is large, which is why the number of litres is so much greater than the number of cubic metres."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C5.1.1",
+  "difficulty": "Standard",
+  "prompt": "A clinic has a 1.2 litre bottle of cough syrup. A patient takes 15 ml of syrup three times a day.\nWork out how many full days the bottle lasts for this patient, and how many millilitres are left over.",
+  "marks": 3,
+  "model_answer": "$1.2$ litres $= 1200$ ml and one day uses $3 \\times 15 = 45$ ml.\n$1200 \\div 45 = 26.66...$, so the bottle lasts 26 full days.\nLeft over: $1200 - 26 \\times 45 = 1200 - 1170 = 30$ ml.",
+  "mark_scheme": "1200 ml and 45 ml per day (1); 26 full days (1); 30 ml (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C5.2.1",
+  "difficulty": "Intro",
+  "prompt": "A parallelogram has a base of 12 cm, a sloping side of 7 cm and a perpendicular height of 5 cm. What is its area?",
+  "options": [
+   "24 cm²",
+   "30 cm²",
+   "38 cm²",
+   "60 cm²"
+  ],
+  "answer": "D",
+  "explanation": "Area = base × perpendicular height $= 12 \\times 5 = 60$ cm². The sloping side is not needed for the area. Halving, as for a triangle, gives 30. The number 38 is the perimeter in centimetres."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C5.2.1",
+  "difficulty": "Standard",
+  "prompt": "A trapezium has parallel sides of 8 cm and 13 cm and an area of 63 cm². What is the distance between the parallel sides?",
+  "options": [
+   "0.6 cm",
+   "3 cm",
+   "4.8 cm",
+   "6 cm"
+  ],
+  "answer": "D",
+  "explanation": "$\\frac{1}{2}(8 + 13)h = 63$, so $10.5h = 63$ and $h = 6$ cm. Leaving out the $\\frac{1}{2}$ gives $63 \\div 21 = 3$, which is half the correct height."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C5.2.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A rectangle has length 15 cm and perimeter 46 cm. A triangle has the same area as the rectangle, and its base is 20 cm.\nCalculate the perpendicular height of the triangle.",
+  "marks": 4,
+  "model_answer": "Width of the rectangle $= 46 \\div 2 - 15 = 8$ cm.\nArea $= 15 \\times 8 = 120$ cm².\n$\\frac{1}{2} \\times 20 \\times h = 120$, so $10h = 120$ and $h = 12$ cm.",
+  "mark_scheme": "Width 8 cm (1); area 120 cm² (1); $\\frac{1}{2} \\times 20 \\times h = 120$ (1); 12 cm (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C5.3.1",
+  "difficulty": "Intro",
+  "prompt": "A circular table mat has diameter 18 cm. What is its area in terms of $\\pi$?",
+  "options": [
+   "$9\\pi$ cm²",
+   "$18\\pi$ cm²",
+   "$36\\pi$ cm²",
+   "$81\\pi$ cm²"
+  ],
+  "answer": "D",
+  "explanation": "The radius is 9 cm, so the area is $\\pi \\times 9^2 = 81\\pi$ cm². Doubling the 9 instead of squaring it gives $18\\pi$, which is the circumference in centimetres, not the area."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C5.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A bicycle wheel has diameter 70 cm. How many complete turns does it make when the bicycle travels 1 km in a straight line?",
+  "options": [
+   "227",
+   "454",
+   "909",
+   "1428"
+  ],
+  "answer": "B",
+  "explanation": "One turn covers $\\pi \\times 0.7 = 2.199...$ m, and $1000 \\div 2.199... = 454.7$, so there are 454 complete turns. Using 70 cm as the radius gives 227, and leaving out $\\pi$ gives 1428."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C5.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A circular fish pond has an area of 30 m². A low rail is fitted all the way round its edge.\nCalculate the length of the rail. Give your answer correct to 3 significant figures.",
+  "marks": 4,
+  "model_answer": "$\\pi r^2 = 30$, so $r^2 = 30 \\div \\pi = 9.549...$ and $r = 3.090...$ m.\nCircumference $= 2 \\times \\pi \\times 3.090... = 19.41... = 19.4$ m.",
+  "mark_scheme": "$r^2 = 30 \\div \\pi$ (1); $r = 3.09...$ (1); $2 \\times \\pi \\times$ their radius (1); 19.4 m (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C5.3.2",
+  "difficulty": "Standard",
+  "prompt": "A sector of a circle has radius 9 cm and angle $40^\\circ$. What is the length of its arc in terms of $\\pi$?",
+  "options": [
+   "$\\pi$ cm",
+   "$2\\pi$ cm",
+   "$9\\pi$ cm",
+   "$18\\pi$ cm"
+  ],
+  "answer": "B",
+  "explanation": "The angle is $\\frac{40}{360} = \\frac{1}{9}$ of a full turn and the whole circumference is $2 \\times \\pi \\times 9 = 18\\pi$ cm, so the arc is $2\\pi$ cm. The number 9 multiplied by $\\pi$ gives the area of the sector, in cm²."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C5.3.2",
+  "difficulty": "ExamLevel",
+  "prompt": "A slice of cheese has the shape of a quarter of a circle of radius 10 cm. What is the perimeter of the slice, correct to 1 decimal place?",
+  "options": [
+   "15.7 cm",
+   "25.7 cm",
+   "35.7 cm",
+   "78.5 cm"
+  ],
+  "answer": "C",
+  "explanation": "The arc is $\\frac{1}{4} \\times 2 \\times \\pi \\times 10 = 15.7$ cm, and the perimeter also includes the two straight edges, so it is $15.7 + 10 + 10 = 35.7$ cm. The value 78.5 is the area in square centimetres."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C5.3.2",
+  "difficulty": "Standard",
+  "prompt": "A garden sprinkler can be set in two ways.\nSetting 1: it turns through $120^\\circ$ and sprays up to 6.5 m.\nSetting 2: it turns through $60^\\circ$ and sprays up to 9 m.\nShow which setting waters the larger area.",
+  "marks": 4,
+  "model_answer": "Setting 1: $\\frac{120}{360} \\times \\pi \\times 6.5^2 = 44.2$ m², correct to 3 significant figures.\nSetting 2: $\\frac{60}{360} \\times \\pi \\times 9^2 = 42.4$ m², correct to 3 significant figures.\nSetting 1 waters the larger area.",
+  "mark_scheme": "A correct sector area method for either setting (1); 44.2 (1); 42.4 (1); setting 1, from correct values (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C5.4.1",
+  "difficulty": "Standard",
+  "prompt": "The volume of a cone is $\\frac{1}{3}\\pi r^2h$. A cone has radius 3 cm and height 8 cm. What is its volume in terms of $\\pi$?",
+  "options": [
+   "$24\\pi$ cm³",
+   "$48\\pi$ cm³",
+   "$64\\pi$ cm³",
+   "$72\\pi$ cm³"
+  ],
+  "answer": "A",
+  "explanation": "$\\frac{1}{3} \\times \\pi \\times 3^2 \\times 8 = \\frac{72\\pi}{3} = 24\\pi$ cm³. Leaving out the $\\frac{1}{3}$ gives $72\\pi$, the volume of a cylinder of the same size, and swapping the radius and the height gives $64\\pi$."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C5.4.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A cylindrical jug has radius 8 cm. When 2 litres of water are poured into it, how deep is the water, correct to 1 decimal place?",
+  "options": [
+   "2.5 cm",
+   "9.9 cm",
+   "31.3 cm",
+   "39.8 cm"
+  ],
+  "answer": "B",
+  "explanation": "2 litres is 2000 cm³, so $\\pi \\times 8^2 \\times h = 2000$ and $h = 2000 \\div (64\\pi) = 9.9$ cm. Forgetting $\\pi$ gives 31.3, and using $2\\pi r$ in place of $\\pi r^2$ gives 39.8."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "MA-0580-C5.4.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A tent is a prism 2.4 m long. Its cross-section is an isosceles triangle with base 1.6 m, perpendicular height 1.5 m and two sloping sides of 1.7 m. The tent has a floor and is closed at both ends.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the volume of the tent.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Calculate the total area of material needed for the two ends, the two sloping sides and the floor.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) Cross-section $= \\frac{1}{2} \\times 1.6 \\times 1.5 = 1.2$ m².\nVolume $= 1.2 \\times 2.4 = 2.88$ m³.\n(b) Two ends: $2 \\times 1.2 = 2.4$ m².\nSloping sides and floor: $(1.7 + 1.7 + 1.6) \\times 2.4 = 12$ m².\nTotal $= 2.4 + 12 = 14.4$ m².",
+  "mark_scheme": "(a) 1.2 m² (1); 2.88 m³ (1). (b) Two ends 2.4 m² (1); sloping sides and floor 12 m², or $2 \\times 4.08$ and 3.84 (1); 14.4 m² (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C5.5.1",
+  "difficulty": "Standard",
+  "prompt": "A rectangle measures 12 cm by 9 cm. A smaller rectangle measuring 5 cm by 4 cm is cut out of one corner, leaving an L-shape. What is the perimeter of the L-shape?",
+  "options": [
+   "33 cm",
+   "42 cm",
+   "51 cm",
+   "88 cm"
+  ],
+  "answer": "B",
+  "explanation": "The two new edges made by the cut have the same lengths, 5 cm and 4 cm, as the parts of the sides that were removed. The perimeter is therefore still $2 \\times (12 + 9) = 42$ cm. The value 88 is the area of the L-shape in square centimetres."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C5.5.1",
+  "difficulty": "Standard",
+  "prompt": "The largest possible circle is cut from a square of paper with sides of 10 cm. What area of paper is left, correct to 1 decimal place?",
+  "options": [
+   "21.5 cm²",
+   "68.6 cm²",
+   "78.5 cm²",
+   "84.3 cm²"
+  ],
+  "answer": "A",
+  "explanation": "The circle has radius 5 cm, so its area is $25\\pi = 78.5$ cm², and $100 - 78.5 = 21.5$ cm². Subtracting the circumference, 31.4, instead of the area gives 68.6."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C5.5.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A window is a rectangle 1.2 m wide and 1.5 m high with a semicircle on top. The diameter of the semicircle is the top edge of the rectangle.\nCalculate the total area of the window and its outside perimeter. Give both answers correct to 3 significant figures.",
+  "marks": 5,
+  "model_answer": "The radius of the semicircle is 0.6 m.\nArea $= 1.2 \\times 1.5 + \\frac{1}{2} \\times \\pi \\times 0.6^2 = 1.8 + 0.5654... = 2.37$ m².\nPerimeter $= 1.2 + 1.5 + 1.5 + \\frac{1}{2} \\times 2 \\times \\pi \\times 0.6 = 4.2 + 1.8849... = 6.08$ m.",
+  "mark_scheme": "$1.2 \\times 1.5$ or 1.8 (1); $\\frac{1}{2} \\times \\pi \\times 0.6^2$ (1); 2.37 m² (1); $1.2 + 1.5 + 1.5$ plus half of a circumference (1); 6.08 m (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C5.5.2",
+  "difficulty": "Standard",
+  "prompt": "The volume of a sphere is $\\frac{4}{3}\\pi r^3$. A solid wooden ball of radius 6 cm is sawn exactly in half. What is the volume of one half in terms of $\\pi$?",
+  "options": [
+   "$24\\pi$ cm³",
+   "$48\\pi$ cm³",
+   "$144\\pi$ cm³",
+   "$288\\pi$ cm³"
+  ],
+  "answer": "C",
+  "explanation": "The whole ball has volume $\\frac{4}{3} \\times \\pi \\times 216 = 288\\pi$ cm³, so one half is $144\\pi$ cm³. Squaring the radius instead of cubing it gives $24\\pi$ for the half."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C5.5.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Two solid cubes, each with edges of 4 cm, are glued together so that one face of each cube is completely covered. What is the surface area of the new solid?",
+  "options": [
+   "128 cm²",
+   "160 cm²",
+   "176 cm²",
+   "192 cm²"
+  ],
+  "answer": "B",
+  "explanation": "Each cube has surface area $6 \\times 16 = 96$ cm², so two separate cubes have 192 cm². Gluing hides one face of each cube, which is $2 \\times 16 = 32$ cm², leaving 160 cm². Taking off only one hidden face gives 176."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C5.5.2",
+  "difficulty": "Standard",
+  "prompt": "A grain silo is a cylinder of radius 3 m and height 10 m. Below the cylinder is a cone with the same radius and depth 4 m.\nThe volume of a cone is $\\frac{1}{3}\\pi r^2h$. Calculate the total volume of the silo, and the time taken to fill it at a rate of 25 m³ per hour. Give both answers correct to 3 significant figures.",
+  "marks": 4,
+  "model_answer": "Cylinder: $\\pi \\times 3^2 \\times 10 = 90\\pi$ m³.\nCone: $\\frac{1}{3} \\times \\pi \\times 3^2 \\times 4 = 12\\pi$ m³.\nTotal $= 102\\pi = 320.4... = 320$ m³.\nTime $= 320.4... \\div 25 = 12.8$ hours.",
+  "mark_scheme": "$90\\pi$ or 282.7... (1); $12\\pi$ or 37.69... (1); 320 m³ (1); 12.8 hours (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C6.1.1",
+  "difficulty": "Intro",
+  "prompt": "The hypotenuse of a right-angled triangle is 17 cm and one of the shorter sides is 8 cm. How long is the third side?",
+  "options": [
+   "9 cm",
+   "12.5 cm",
+   "15 cm",
+   "18.8 cm"
+  ],
+  "answer": "C",
+  "explanation": "$17^2 - 8^2 = 289 - 64 = 225$ and $\\sqrt{225} = 15$. The squares are subtracted because the hypotenuse is already known. Adding them gives 18.8, which is longer than the hypotenuse and so is impossible."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "MA-0580-C6.1.1",
+  "difficulty": "Standard",
+  "prompt": "The lengths of the sides of four triangles are given. Which triangle is right-angled?",
+  "options": [
+   "5 cm, 6 cm, 8 cm",
+   "7 cm, 24 cm, 25 cm",
+   "8 cm, 10 cm, 13 cm",
+   "9 cm, 11 cm, 14 cm"
+  ],
+  "answer": "B",
+  "explanation": "In a right-angled triangle the squares of the two shorter sides add up to the square of the longest side: $7^2 + 24^2 = 49 + 576 = 625 = 25^2$. For 5, 6 and 8 the sum is 61, which is close to 64 but not equal to it."
+ },
+ {
+  "kind": "CalculationTemplate",
+  "objective_code": "MA-0580-C6.1.1",
+  "difficulty": "ExamLevel",
+  "prompt": "A vertical radio mast is 12 m tall and stands on flat ground. Two straight wires run from the top of the mast to the ground. One reaches the ground 5 m from the base of the mast and the other 9 m from the base.\nCalculate the total length of the two wires.",
+  "marks": 4,
+  "model_answer": "First wire: $\\sqrt{12^2 + 5^2} = \\sqrt{169} = 13$ m.\nSecond wire: $\\sqrt{12^2 + 9^2} = \\sqrt{225} = 15$ m.\nTotal $= 13 + 15 = 28$ m.",
+  "mark_scheme": "$12^2 + 5^2$ or $12^2 + 9^2$ (1); 13 m (1); 15 m (1); 28 m (1)."
+ }
+]

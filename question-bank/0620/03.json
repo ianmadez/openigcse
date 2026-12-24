@@ -1,0 +1,1644 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.2.6",
+  "difficulty": "ExamLevel",
+  "prompt": "The rate of a reaction between two solutions roughly doubles when the temperature is raised from 20 °C to 30 °C. The average speed of the particles rises by less than 2%. What explains most of the increase in rate?",
+  "options": [
+   "The activation energy of the reaction is halved by the rise in temperature.",
+   "The particles collide twice as often because they are moving at twice the speed.",
+   "A much larger proportion of the collisions have at least the activation energy.",
+   "The number of reacting particles in each cm³ of the solution is doubled."
+  ],
+  "answer": "C",
+  "explanation": "Collisions become slightly more frequent, but the main effect is that a much greater proportion of them have energy equal to or above the activation energy. Heating does not change the activation energy itself."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.2.6",
+  "difficulty": "Standard",
+  "prompt": "Hydrogen and iodine vapour react slowly in a gas syringe. The plunger is pushed in until the volume is halved, and the temperature is kept constant. What happens to the frequency of collisions and to the proportion of collisions that have at least the activation energy?",
+  "options": [
+   "Frequency increases, proportion increases",
+   "Frequency stays the same, proportion increases",
+   "Frequency stays the same, proportion stays the same",
+   "Frequency increases, proportion stays the same"
+  ],
+  "answer": "D",
+  "explanation": "Halving the volume puts more particles in each unit of volume, so they collide more often. The energy of the particles depends on temperature, which has not changed, so the proportion of successful collisions is the same."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-6.2.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Flour is stored in tall silos at a mill. Flour dust floating in the air can burn so quickly that it explodes, but a sack of flour is difficult to set alight.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain, using collision theory, why floating flour dust burns much faster than flour in a sack.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "The mill pumps nitrogen into the silos so that the gas inside contains less oxygen. Explain, using collision theory, how this lowers the rate of burning.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "A machine bearing in the silo overheats. Explain, using collision theory, why flour near the bearing reacts faster.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) The dust has a far greater surface area in contact with the air, so oxygen molecules collide with the flour more frequently.\n(b) There are fewer oxygen molecules in each unit of volume, so collisions between oxygen and flour are less frequent.\n(c) The particles gain kinetic energy and move faster, so they collide more frequently. A greater proportion of the collisions also have energy equal to or greater than the activation energy, so more collisions are successful.",
+  "mark_scheme": "(a) greater surface area exposed to air or oxygen (1); more frequent collisions between flour and oxygen particles (1)\n(b) fewer oxygen particles per unit volume (1); less frequent collisions between oxygen and flour (1)\n(c) particles have more kinetic energy or move faster (1); collisions are more frequent (1); a greater proportion of collisions have at least the activation energy (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.2.1",
+  "difficulty": "Intro",
+  "prompt": "A strip of magnesium ribbon is added to excess dilute sulfuric acid. Which change, made before the magnesium is added, would make the reaction slower?",
+  "options": [
+   "Cutting the ribbon into short pieces",
+   "Using the same mass of magnesium powder",
+   "Warming the acid to 40 °C",
+   "Adding distilled water to the acid"
+  ],
+  "answer": "D",
+  "explanation": "Adding water lowers the concentration of the acid, which lowers the rate. Warming the acid or increasing the surface area of the magnesium would make the reaction faster."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.2.1",
+  "difficulty": "Standard",
+  "prompt": "A washing liquid contains an enzyme that breaks down egg stains. Identical stained cloths are washed at three temperatures. The stain takes 45 minutes to disappear at 10 °C and 9 minutes at 40 °C. At 80 °C it is still there after 60 minutes. What do the results show?",
+  "options": [
+   "The enzyme works fastest at 80 °C because heating always increases the rate.",
+   "The enzyme works fastest at 10 °C because the longest time was recorded there.",
+   "The enzyme works faster at 40 °C than at 10 °C but stops working well by 80 °C.",
+   "The enzyme works at the same rate at every temperature because it is a catalyst."
+  ],
+  "answer": "C",
+  "explanation": "A shorter time means a faster reaction, so the rate rises between 10 °C and 40 °C. Enzymes lose their catalytic activity if they get too hot, so the stain is not removed at 80 °C."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-6.2.1",
+  "difficulty": "Standard",
+  "prompt": "Limestone is mostly calcium carbonate. Equal masses of limestone are added to 50 cm³ samples of hydrochloric acid in four experiments.\nExperiment 1: large lumps, 1.0 mol/dm³ acid, 25 °C\nExperiment 2: powder, 1.0 mol/dm³ acid, 25 °C\nExperiment 3: large lumps, 0.5 mol/dm³ acid, 25 °C\nExperiment 4: large lumps, 1.0 mol/dm³ acid, 45 °C",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how the initial rate in each of experiments 2, 3 and 4 compares with experiment 1. Give the reason each time.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "A learner says that experiment 2 must be faster than experiment 4. Explain why this cannot be decided from the information given.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Experiment 2 is faster because the powder has a larger surface area. Experiment 3 is slower because the acid is less concentrated. Experiment 4 is faster because the temperature is higher.\n(b) Two variables are different, surface area and temperature, and both changes increase the rate, so only measurements would show which has the bigger effect.",
+  "mark_scheme": "(a) 2 is faster because of larger surface area (1); 3 is slower because of lower concentration (1); 4 is faster because of higher temperature (1)\n(b) two variables differ between them and both increase the rate, so measurements are needed (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.2.7",
+  "difficulty": "Standard",
+  "prompt": "The decomposition of hydrogen iodide has an activation energy of 184 kJ/mol. The enthalpy change of the reaction is +10 kJ/mol. A gold catalyst is added. Which pair of values is possible for the catalysed reaction?",
+  "options": [
+   "Activation energy 263 kJ/mol, enthalpy change +10 kJ/mol",
+   "Activation energy 105 kJ/mol, enthalpy change −69 kJ/mol",
+   "Activation energy 184 kJ/mol, enthalpy change −69 kJ/mol",
+   "Activation energy 105 kJ/mol, enthalpy change +10 kJ/mol"
+  ],
+  "answer": "D",
+  "explanation": "A catalyst decreases the activation energy. It does not change the energy of the reactants or the products, so the enthalpy change stays at +10 kJ/mol."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.2.7",
+  "difficulty": "ExamLevel",
+  "prompt": "On a reaction pathway diagram, the reactants are at 120 kJ/mol and the products are at 40 kJ/mol. The top of the curve is at 200 kJ/mol without a catalyst and at 165 kJ/mol with a catalyst. What is the activation energy of the catalysed reaction?",
+  "options": [
+   "35 kJ/mol",
+   "45 kJ/mol",
+   "80 kJ/mol",
+   "125 kJ/mol"
+  ],
+  "answer": "B",
+  "explanation": "Activation energy is measured from the reactants to the top of the curve: 165 − 120 = 45 kJ/mol. The value 35 kJ/mol is only the amount by which the catalyst lowers it, and 80 kJ/mol is the value without a catalyst."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-6.2.7",
+  "difficulty": "Standard",
+  "prompt": "A learner writes: 'A catalyst gives the particles more energy, so more of them are able to react.' The temperature is kept constant. Explain what is wrong with this statement and how a catalyst really increases the rate.",
+  "marks": 3,
+  "model_answer": "The energy of the particles depends on the temperature, so the catalyst does not give them more energy. Instead it lowers the activation energy of the reaction. A greater proportion of the collisions then have enough energy to react, so there are more successful collisions each second.",
+  "mark_scheme": "catalyst does not change the energy of the particles (1); catalyst decreases the activation energy (1); a greater proportion of collisions have at least the activation energy, so more are successful (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.2.2",
+  "difficulty": "Standard",
+  "prompt": "Zinc reacts slowly with dilute sulfuric acid. When 2.00 g of copper turnings is added as a catalyst, bubbles form much faster. After all the zinc has reacted, the copper is filtered off, washed and dried. What should the learner find?",
+  "options": [
+   "The mass of copper is 2.00 g and it can speed up the reaction again.",
+   "The mass of copper is above 2.00 g because it has combined with the zinc.",
+   "The mass of copper is below 2.00 g because some was used up as a reactant.",
+   "The mass of copper is 2.00 g but it can no longer speed up the reaction."
+  ],
+  "answer": "A",
+  "explanation": "A catalyst increases the rate and is unchanged at the end, so both its mass and its ability to act as a catalyst are the same as before."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.2.2",
+  "difficulty": "Standard",
+  "prompt": "A solution gives off a gas very slowly. A 0.50 g sample of a different solid is added to each of four portions of the solution. The solids are recovered, dried and weighed when the gas stops.\nSolid P: rate unchanged, 0.50 g recovered\nSolid Q: rate increased, 0.21 g recovered\nSolid R: rate increased, 0.50 g recovered\nSolid T: rate decreased, 0.50 g recovered\nWhich solid acts as a catalyst?",
+  "options": [
+   "Solid Q",
+   "Solid P",
+   "Solid T",
+   "Solid R"
+  ],
+  "answer": "D",
+  "explanation": "A catalyst must do two things: increase the rate and be unchanged at the end. Solid Q increases the rate but some of it is used up, so it is a reactant."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-6.2.2",
+  "difficulty": "Intro",
+  "prompt": "In a factory, ammonia and air pass over a platinum gauze and react to make nitrogen monoxide. Ammonia must be pumped in all the time, but the same piece of gauze is used for months. Explain the difference between the roles of ammonia and platinum.",
+  "marks": 3,
+  "model_answer": "Ammonia is a reactant, so it is used up and has to be replaced. Platinum is a catalyst. It increases the rate of the reaction but is unchanged at the end, so it can go on being used.",
+  "mark_scheme": "ammonia is a reactant and is used up (1); platinum is a catalyst or increases the rate (1); platinum is unchanged at the end of the reaction (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.2.3",
+  "difficulty": "Intro",
+  "prompt": "Baking soda is added to vinegar in an open flask on a balance. The reading falls for two minutes and then stays the same. Why does the reading fall?",
+  "options": [
+   "The mixture becomes colder as it reacts.",
+   "The baking soda dissolves in the vinegar.",
+   "The acid is used up as it is neutralised.",
+   "Carbon dioxide gas escapes from the flask."
+  ],
+  "answer": "D",
+  "explanation": "The mass inside the flask falls only because a gas leaves it. Dissolving and neutralisation change the substances but do not remove any mass from the flask."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.2.3",
+  "difficulty": "Standard",
+  "prompt": "A learner uses a gas syringe to follow the reaction between iron filings and dilute hydrochloric acid. Which measurements allow the average rate over the first minute to be calculated?",
+  "options": [
+   "The temperature of the acid at 0 s and at 60 s",
+   "The volume of gas when the reaction stops",
+   "The mass of iron filings before the reaction",
+   "The volume of gas at 0 s and at 60 s"
+  ],
+  "answer": "D",
+  "explanation": "Average rate is the volume of gas formed divided by the time taken, so the change in volume over a known time is needed. The final volume alone says nothing about how quickly the gas formed."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-6.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Hydrogen peroxide solution decomposes to give oxygen when manganese(IV) oxide is added. Describe an experiment, using a gas syringe, to find out how the concentration of hydrogen peroxide affects the rate of this reaction.",
+  "marks": 6,
+  "model_answer": "Measure 50 cm³ of hydrogen peroxide solution into a conical flask. Add 0.5 g of manganese(IV) oxide, connect the flask to a gas syringe at once and start a stopwatch. Record the volume of oxygen every 10 seconds. Repeat with hydrogen peroxide solutions of different concentrations. Use the same volume of solution, the same mass of manganese(IV) oxide and the same temperature each time. Compare the volume of oxygen collected in the same time for each concentration: the larger the volume, the faster the reaction.",
+  "mark_scheme": "measured volume of hydrogen peroxide in a flask joined to a gas syringe (1); add manganese(IV) oxide and start timing at once (1); record volume of gas at regular times or after a fixed time (1); repeat with different concentrations of hydrogen peroxide (1); keep two of volume of solution, mass of catalyst, particle size, temperature the same (1); compare volumes in the same time or initial gradients to compare rates (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.2.8",
+  "difficulty": "ExamLevel",
+  "prompt": "A learner plans to follow the reaction of 0.05 g of magnesium with excess dilute acid by measuring the loss in mass of an open flask. The balance reads to the nearest 0.01 g. Why is this a poor method for this reaction?",
+  "options": [
+   "The mass of hydrogen given off is too small for the balance to detect.",
+   "The magnesium loses mass too quickly for the balance to follow it.",
+   "The hydrogen given off cannot escape because the flask is left open.",
+   "The hydrogen given off makes the flask heavier as the acid is used up."
+  ],
+  "answer": "A",
+  "explanation": "0.05 g of magnesium is about 0.002 mol, which gives about 0.004 g of hydrogen. That is less than the smallest change the balance can show. Collecting the gas in a syringe would work far better, because the volume is about 50 cm³."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.2.8",
+  "difficulty": "Standard",
+  "prompt": "Carbon dioxide from a reaction is collected over water in an inverted measuring cylinder. The volumes measured are lower than expected at every time. Which change deals with the main cause of this error?",
+  "options": [
+   "Using a measuring cylinder with a larger volume",
+   "Reading the volume less often during the reaction",
+   "Using ice-cold water in the trough",
+   "Collecting the gas in a gas syringe"
+  ],
+  "answer": "D",
+  "explanation": "Some carbon dioxide dissolves in the water, so less is measured. A gas syringe avoids contact with water. Colder water would dissolve even more of the gas."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-6.2.8",
+  "difficulty": "ExamLevel",
+  "prompt": "Two groups investigate the rate of the reaction between excess dilute nitric acid and lumps of strontium carbonate, which gives off carbon dioxide.\nGroup 1 stands an open flask on a balance and records the mass.\nGroup 2 takes the bung out of a flask, drops in the lumps, replaces the bung and collects the gas in a 100 cm³ gas syringe.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Group 1 finds that the loss in mass is greater than the mass of carbon dioxide that can form. Suggest the cause and an improvement.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Suggest why Group 2's first reading is too low, and an improvement.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Group 2's reaction will form 0.0060 mol of carbon dioxide. Decide, with a calculation, whether the syringe is suitable. One mole of gas occupies 24 000 cm³ at r.t.p.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Drops of acid are thrown out of the flask as the mixture fizzes. A loose plug of cotton wool in the neck would keep the liquid in but let the gas out.\n(b) Some carbon dioxide escapes before the bung is replaced. The lumps could be held in a small tube inside the sealed flask and tipped into the acid to start the reaction.\n(c) Volume = 0.0060 × 24 000 = 144 cm³. This is more than 100 cm³, so the syringe is too small.",
+  "mark_scheme": "(a) acid spray or drops escape from the flask (1); put a cotton wool plug in the neck of the flask (1)\n(b) gas escapes before the bung is replaced (1); keep the reactants apart inside the closed flask, for example in a small tube, then mix (1)\n(c) 0.0060 × 24 000 = 144 cm³ (1); greater than 100 cm³ so not suitable (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.2.4",
+  "difficulty": "Standard",
+  "prompt": "The volume of gas produced in a reaction is measured every 20 s.\nTime in s: 0, 20, 40, 60, 80\nVolume in cm³: 0, 34, 52, 60, 63\nDuring which period is the average rate 0.40 cm³/s?",
+  "options": [
+   "0 s to 20 s",
+   "20 s to 40 s",
+   "40 s to 60 s",
+   "60 s to 80 s"
+  ],
+  "answer": "C",
+  "explanation": "Between 40 s and 60 s the volume rises by 60 − 52 = 8 cm³ in 20 s, and 8 ÷ 20 = 0.40 cm³/s. The other rates are 1.7, 0.90 and 0.15 cm³/s."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Excess marble chips are added to 50 cm³ of 0.10 mol/dm³ hydrochloric acid at 20 °C. A graph of gas volume against time levels off at 60 cm³. A second experiment with excess marble chips of the same size gives a curve that is steeper at the start and levels off at 30 cm³. Which acid was used in the second experiment?",
+  "options": [
+   "25 cm³ of 0.10 mol/dm³ acid at 40 °C",
+   "25 cm³ of 0.20 mol/dm³ acid at 20 °C",
+   "50 cm³ of 0.05 mol/dm³ acid at 20 °C",
+   "50 cm³ of 0.10 mol/dm³ acid at 40 °C"
+  ],
+  "answer": "A",
+  "explanation": "The acid is the limiting reactant, so half the gas means half the moles of acid. A steeper start needs a faster reaction, which the higher temperature gives. Using 50 cm³ of 0.05 mol/dm³ acid also halves the gas, but its curve would be less steep."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-6.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Copper(II) carbonate lumps react with excess dilute sulfuric acid in an open flask on a balance. The mass of the flask and its contents is recorded.\nTime in s: 0, 30, 60, 90, 120\nMass in g: 152.40, 151.90, 151.62, 151.52, 151.52",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the average rate of loss of mass during the first 30 s. Give the unit.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Use the data to show that the reaction slows down.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why the mass is the same at 90 s and at 120 s.",
+    "marks": 1
+   },
+   {
+    "label": "d",
+    "prompt": "The experiment is repeated with the same mass of powdered copper(II) carbonate. Describe how a graph of mass against time would differ from the first one, and how it would be the same.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Loss in mass = 152.40 − 151.90 = 0.50 g. Rate = 0.50 ÷ 30 = 0.017 g/s.\n(b) 0.50 g is lost in the first 30 s but only 0.28 g in the next 30 s.\n(c) All the copper(II) carbonate has reacted, so no more carbon dioxide is given off.\n(d) The line would fall more steeply at the start and become level sooner, but it would level off at the same mass.",
+  "mark_scheme": "(a) loss in mass of 0.50 g divided by 30 s (1); 0.017 g/s (1)\n(b) compares the losses in two equal time intervals, for example 0.50 g then 0.28 g (1)\n(c) the reaction has finished because the copper(II) carbonate is used up (1)\n(d) steeper at the start or levels off sooner (1); levels off at the same final mass (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.3.1",
+  "difficulty": "Standard",
+  "prompt": "The equation for a reaction of dinitrogen tetroxide is N₂O₄(g) ⇌ 2NO₂(g). What does the symbol ⇌ show?",
+  "options": [
+   "N₂O₄ can form NO₂, and NO₂ can form N₂O₄ again.",
+   "The amounts of N₂O₄ and NO₂ are always equal.",
+   "The reaction stops before any NO₂ has formed.",
+   "The reaction happens only if a catalyst is present."
+  ],
+  "answer": "A",
+  "explanation": "The symbol means that the reaction is reversible: it can go in either direction. It says nothing about how much of each substance is present."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.3.1",
+  "difficulty": "Standard",
+  "prompt": "Solid ammonium chloride is heated at the bottom of a long test-tube. The solid disappears, and a white solid forms on the cool glass near the top. Which equation best represents what happens in the tube?",
+  "options": [
+   "NH₃ + HCl → NH₄Cl",
+   "NH₄Cl ⇌ NH₃ + HCl",
+   "NH₄Cl → NH₃ + HCl",
+   "2NH₄Cl ⇌ N₂ + 4H₂ + Cl₂"
+  ],
+  "answer": "B",
+  "explanation": "Ammonium chloride breaks down into ammonia and hydrogen chloride where it is hot, and these gases combine again where it is cool. Both directions happen, so the reversible symbol is needed."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-6.3.1",
+  "difficulty": "Intro",
+  "prompt": "A learner finds two versions of an equation for heating calcium carbonate.\nVersion 1: CaCO₃(s) → CaO(s) + CO₂(g)\nVersion 2: CaCO₃(s) ⇌ CaO(s) + CO₂(g)",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State what version 2 tells you about the reaction that version 1 does not.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Name the two substances that react together in the reverse reaction.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "In a lime kiln, moving air carries the carbon dioxide away. Suggest why the reverse reaction hardly happens in the kiln.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The reaction is reversible, so it can go in both directions.\n(b) Calcium oxide and carbon dioxide.\n(c) The carbon dioxide is removed, so there is very little left to react with the calcium oxide.",
+  "mark_scheme": "(a) the reaction is reversible or can go in both directions (1)\n(b) calcium oxide and carbon dioxide, both needed (1)\n(c) carbon dioxide is no longer there to react with calcium oxide (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.3.3",
+  "difficulty": "Standard",
+  "prompt": "A reversible reaction is started in a closed container. The forward and reverse rates are measured in the same units.\nAfter 5 minutes: forward 0.80, reverse 0.30\nAfter 10 minutes: forward 0.62, reverse 0.48\nAfter 15 minutes: forward 0.55, reverse 0.55\nAfter 20 minutes: forward 0.55, reverse 0.55\nWhich is the earliest of these times at which the reaction is at equilibrium?",
+  "options": [
+   "5 minutes",
+   "10 minutes",
+   "15 minutes",
+   "20 minutes"
+  ],
+  "answer": "C",
+  "explanation": "At equilibrium the rate of the forward reaction equals the rate of the reverse reaction. This is first true at 15 minutes, and the rates stay equal afterwards."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.3.3",
+  "difficulty": "Standard",
+  "prompt": "Ethanoic acid and ethanol are left in a sealed tube until the reversible reaction between them reaches equilibrium. Which statement must be true?",
+  "options": [
+   "The reactants have been completely turned into products.",
+   "The concentration of each substance has stopped changing.",
+   "The concentrations of all the substances are equal.",
+   "The forward and reverse reactions have both stopped."
+  ],
+  "answer": "B",
+  "explanation": "The forward and reverse reactions carry on at equal rates, so every concentration stays constant. Constant does not mean equal: the mixture may contain much more of one substance than another."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-6.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Hydrogen and purple iodine vapour are heated in a sealed glass tube.\nH₂(g) + I₂(g) ⇌ 2HI(g)\nThe purple colour fades at first and then stays the same.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State what is true about the rates and about the concentrations once the colour stays the same.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "A tiny amount of radioactive iodine is now added in place of some of the ordinary iodine. Later, radioactive hydrogen iodide is found in the tube, but the colour has not changed. Explain both observations.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why the tube must be sealed for equilibrium to be reached.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The rate of the forward reaction equals the rate of the reverse reaction, and the concentrations of hydrogen, iodine and hydrogen iodide no longer change.\n(b) The forward reaction is still happening, so some radioactive iodine is turned into hydrogen iodide. Iodine is re-formed by the reverse reaction at the same rate, so the concentration of iodine and the colour do not change.\n(c) If gases could escape, their concentrations would keep changing.",
+  "mark_scheme": "(a) rate of forward reaction equals rate of reverse reaction (1); concentrations of reactants and products are constant (1)\n(b) the forward reaction is still taking place (1); iodine is re-formed at the same rate as it is used, so its concentration is constant (1)\n(c) reactants or products would escape, so concentrations or rates could not settle (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.3.4",
+  "difficulty": "Standard",
+  "prompt": "Methanol is made in a reversible reaction.\nCO(g) + 2H₂(g) ⇌ CH₃OH(g)\nThe forward reaction is exothermic. Which change in conditions must increase the percentage of methanol at equilibrium?",
+  "options": [
+   "Higher temperature and higher pressure",
+   "Lower temperature and higher pressure",
+   "Lower temperature and lower pressure",
+   "Higher temperature and lower pressure"
+  ],
+  "answer": "B",
+  "explanation": "A lower temperature favours the exothermic direction, which is forwards. A higher pressure favours the side with fewer moles of gas, and there is 1 mole on the right compared with 3 on the left."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Pale yellow iron(III) ions and colourless thiocyanate ions form a deep red ion in solution.\nFe³⁺(aq) + SCN⁻(aq) ⇌ FeSCN²⁺(aq)\nA little sodium hydroxide solution is added, which removes Fe³⁺ ions as a precipitate. What happens to the red colour, and why?",
+  "options": [
+   "It fades because the equilibrium moves to the left.",
+   "It deepens because the equilibrium moves to the right.",
+   "It stays the same because no SCN⁻ ions are removed.",
+   "It fades because the equilibrium moves to the right."
+  ],
+  "answer": "A",
+  "explanation": "Lowering the concentration of Fe³⁺ makes the equilibrium move to the side that replaces it, which is the left. FeSCN²⁺ ions break up, so the red colour fades."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-6.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Carbon monoxide can be made from carbon dioxide.\nCO₂(g) + H₂(g) ⇌ CO(g) + H₂O(g)    ΔH = +41 kJ/mol\nPredict and explain the effect, if any, of each change on the amount of carbon monoxide at equilibrium.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "The temperature is increased.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "The pressure is increased at constant temperature.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "A catalyst is added.",
+    "marks": 2
+   },
+   {
+    "label": "d",
+    "prompt": "Water vapour is removed as it forms.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The amount of carbon monoxide increases, because the forward reaction is endothermic and a higher temperature favours the endothermic direction.\n(b) There is no change, because there are 2 moles of gas on each side of the equation.\n(c) There is no change, because the catalyst increases the rates of the forward and reverse reactions equally. Equilibrium is only reached sooner.\n(d) The amount of carbon monoxide increases, because the equilibrium moves to the right to replace the water that has been removed.",
+  "mark_scheme": "(a) more carbon monoxide or equilibrium moves right (1); because the forward reaction is endothermic (1)\n(b) no change (1); equal numbers of moles of gas on both sides (1)\n(c) no change (1); forward and reverse rates are increased equally (1)\n(d) more carbon monoxide or equilibrium moves right (1); to replace the water removed or because the concentration of a product has fallen (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.3.2",
+  "difficulty": "Intro",
+  "prompt": "A plumber dusts anhydrous copper(II) sulfate around a pipe joint to find a very slow water leak. Which colour change shows that the joint is leaking?",
+  "options": [
+   "Blue to pink",
+   "Pink to blue",
+   "White to blue",
+   "Blue to white"
+  ],
+  "answer": "C",
+  "explanation": "Anhydrous copper(II) sulfate is white and turns blue when water is added, because hydrated copper(II) sulfate forms. Blue to pink is the change for cobalt(II) chloride."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.3.2",
+  "difficulty": "Standard",
+  "prompt": "A strip of blue cobalt(II) chloride paper is sealed in a box of medical dressings. When the box is opened the paper is pink. What has happened, and how can the paper be made ready to use again?",
+  "options": [
+   "It has lost its water, and wetting it will turn it blue.",
+   "It has taken in water, and wetting it will turn it blue.",
+   "It has lost its water, and warming it will turn it blue.",
+   "It has taken in water, and warming it will turn it blue."
+  ],
+  "answer": "D",
+  "explanation": "Anhydrous cobalt(II) chloride is blue and the hydrated form is pink, so the paper has taken in water. Heating drives the water off and reverses the change."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-6.3.2",
+  "difficulty": "Standard",
+  "prompt": "Crystals of hydrated copper(II) sulfate are heated gently in a test-tube held at a slant. Drops of a colourless liquid collect near the cool mouth of the tube.\nCuSO₄·5H₂O(s) ⇌ CuSO₄(s) + 5H₂O(l)",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the colour change of the solid and name the colourless liquid.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "The solid is left to cool, and a few drops of water are added to it. Describe two changes that would be observed.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain how the two experiments show that the direction of this reaction depends on the conditions.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The solid changes from blue to white. The liquid is water.\n(b) The solid turns blue again, and the tube becomes hot.\n(c) Heating removes water and drives the reaction forwards, while adding water makes it go backwards and re-forms the hydrated crystals.",
+  "mark_scheme": "(a) blue to white (1); water (1)\n(b) white solid turns blue (1); tube or mixture gets hot, or steam is seen (1)\n(c) heating causes the forward reaction and adding water causes the reverse reaction (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.3.5",
+  "difficulty": "Intro",
+  "prompt": "Which equation correctly represents the production of ammonia in the Haber process?",
+  "options": [
+   "N₂(g) + 2H₂(g) ⇌ 2NH₃(g)",
+   "N₂(g) + 3H₂(g) ⇌ 2NH₃(g)",
+   "N(g) + 3H(g) ⇌ NH₃(g)",
+   "N₂(g) + H₂(g) ⇌ 2NH(g)"
+  ],
+  "answer": "B",
+  "explanation": "Nitrogen and hydrogen are both diatomic gases and ammonia is NH₃. Two molecules of ammonia contain 2 nitrogen atoms and 6 hydrogen atoms, so 1 N₂ and 3 H₂ are needed."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.3.5",
+  "difficulty": "Standard",
+  "prompt": "A Haber process plant takes in 90 dm³ of hydrogen each second. All gas volumes are measured at the same temperature and pressure. Which volumes of nitrogen and ammonia match the equation if all of the hydrogen reacts?",
+  "options": [
+   "30 dm³ of nitrogen used and 30 dm³ of ammonia formed",
+   "30 dm³ of nitrogen used and 60 dm³ of ammonia formed",
+   "60 dm³ of nitrogen used and 30 dm³ of ammonia formed",
+   "90 dm³ of nitrogen used and 180 dm³ of ammonia formed"
+  ],
+  "answer": "B",
+  "explanation": "The equation is N₂ + 3H₂ ⇌ 2NH₃, and gas volumes are in the same ratio as moles. So 90 dm³ of hydrogen needs 90 ÷ 3 = 30 dm³ of nitrogen and forms 2 × 30 = 60 dm³ of ammonia."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-6.3.5",
+  "difficulty": "Standard",
+  "prompt": "A learner writes this equation for the reaction in the Haber process reactor.\n2N(g) + 3H₂(l) → 2NH₃(aq)\nThe equation contains four mistakes. Identify each mistake and give the correction.",
+  "marks": 4,
+  "model_answer": "Nitrogen exists as N₂ molecules, so 2N should be N₂. Hydrogen is a gas, so it should be H₂(g). Ammonia is formed as a gas in the reactor, so it should be NH₃(g). The reaction is reversible, so the arrow should be ⇌. The correct equation is N₂(g) + 3H₂(g) ⇌ 2NH₃(g).",
+  "mark_scheme": "2N should be N₂ (1); hydrogen should have the state symbol (g) (1); ammonia should have the state symbol (g) (1); arrow should be the reversible symbol ⇌ (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.3.6",
+  "difficulty": "Intro",
+  "prompt": "From which raw materials are the reactants for the Haber process usually obtained?",
+  "options": [
+   "Hydrogen from methane and nitrogen from air",
+   "Hydrogen from methane and nitrogen from nitrates",
+   "Hydrogen from ammonia and nitrogen from air",
+   "Hydrogen from air and nitrogen from methane"
+  ],
+  "answer": "A",
+  "explanation": "Natural gas supplies methane, which is used to make hydrogen. Nitrogen makes up about 78% of clean, dry air, so it is taken from there. Ammonia is the product, not a source."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.3.6",
+  "difficulty": "Standard",
+  "prompt": "The natural gas pipeline to an ammonia factory is closed for repairs. Which reactant for the Haber process will the factory run short of, and why?",
+  "options": [
+   "Nitrogen, because it is the main gas in natural gas",
+   "Nitrogen, because it is made from methane",
+   "Hydrogen, because it is the main gas in natural gas",
+   "Hydrogen, because it is made from methane"
+  ],
+  "answer": "D",
+  "explanation": "Natural gas is mainly methane, and the hydrogen is made from this methane. Natural gas is not itself mainly hydrogen. Nitrogen comes from the air, so its supply is not affected."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-6.3.6",
+  "difficulty": "Standard",
+  "prompt": "A company is choosing a site for a new ammonia factory. Its report says: 'The supply of nitrogen does not matter when choosing the site, but the supply of hydrogen does.' Explain this statement.",
+  "marks": 3,
+  "model_answer": "Nitrogen is obtained from the air. Air is available everywhere and is about 78% nitrogen, so any site will do. Hydrogen is made from methane, so the factory needs to be near a supply of natural gas or a gas pipeline.",
+  "mark_scheme": "nitrogen is obtained from the air (1); air is available at every site or is mostly nitrogen (1); hydrogen is obtained from methane or natural gas, which must be supplied to the site (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.3.7",
+  "difficulty": "Intro",
+  "prompt": "Which conditions are typically used in the Haber process?",
+  "options": [
+   "450 °C, 200 atm, iron catalyst",
+   "450 °C, 2 atm, iron catalyst",
+   "200 °C, 450 atm, iron catalyst",
+   "450 °C, 200 atm, vanadium(V) oxide catalyst"
+  ],
+  "answer": "A",
+  "explanation": "The Haber process runs at 450 °C and 200 atm over iron. Vanadium(V) oxide and a pressure of 2 atm belong to the Contact process."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.3.7",
+  "difficulty": "Standard",
+  "prompt": "The pressure gauge on a Haber process reactor is marked in kPa. Which reading would be normal?",
+  "options": [
+   "200 kPa",
+   "2000 kPa",
+   "20 000 kPa",
+   "200 000 kPa"
+  ],
+  "answer": "C",
+  "explanation": "The typical pressure is 200 atm, which is 20 000 kPa because 1 atm is about 100 kPa. The reading 200 kPa comes from forgetting to convert the unit."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-6.3.7",
+  "difficulty": "Standard",
+  "prompt": "A school magazine prints this sentence: 'Ammonia is made from nitrogen and hydrogen at 200 °C and 450 kPa, using vanadium(V) oxide to speed up the reaction.' Correct the three mistakes in the sentence.",
+  "marks": 3,
+  "model_answer": "The temperature should be 450 °C. The pressure should be 20 000 kPa, which is 200 atm. The catalyst should be iron.",
+  "mark_scheme": "temperature is 450 °C (1); pressure is 20 000 kPa or 200 atm (1); catalyst is iron (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.3.8",
+  "difficulty": "Intro",
+  "prompt": "Which equation represents the reversible stage of the Contact process?",
+  "options": [
+   "S(s) + O₂(g) ⇌ SO₂(g)",
+   "2SO₂(g) + O₂(g) ⇌ 2SO₃(g)",
+   "2SO₃(g) + O₂(g) ⇌ 2SO₄(g)",
+   "SO₂(g) + O₂(g) ⇌ SO₄(g)"
+  ],
+  "answer": "B",
+  "explanation": "The reversible stage is the conversion of sulfur dioxide to sulfur trioxide. Burning sulfur to make sulfur dioxide comes earlier and is not the reversible stage."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.3.8",
+  "difficulty": "Standard",
+  "prompt": "What is the minimum amount of oxygen needed to convert 500 mol of sulfur dioxide completely to sulfur trioxide?",
+  "options": [
+   "250 mol",
+   "500 mol",
+   "750 mol",
+   "1000 mol"
+  ],
+  "answer": "A",
+  "explanation": "The equation is 2SO₂ + O₂ ⇌ 2SO₃, so 2 mol of sulfur dioxide need 1 mol of oxygen, and 500 mol need 250 mol. An answer of 500 mol assumes a 1 to 1 ratio, and 1000 mol has the ratio upside down."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-6.3.8",
+  "difficulty": "ExamLevel",
+  "prompt": "A test reactor for the Contact process is filled with 80 dm³ of sulfur dioxide and 60 dm³ of oxygen. All volumes are measured at the same temperature and pressure.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write the symbol equation for the conversion of sulfur dioxide to sulfur trioxide. Include state symbols.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "At equilibrium 75% of the sulfur dioxide has been converted. Calculate the volume of sulfur trioxide formed and the volume of oxygen left.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) 2SO₂(g) + O₂(g) ⇌ 2SO₃(g)\n(b) Sulfur dioxide converted = 0.75 × 80 = 60 dm³, so 60 dm³ of sulfur trioxide is formed. Oxygen used = 60 ÷ 2 = 30 dm³. Oxygen left = 60 − 30 = 30 dm³.",
+  "mark_scheme": "(a) correct formulas, balanced (1); reversible symbol and all state symbols (g) (1)\n(b) 60 dm³ of sulfur trioxide (1); 30 dm³ of oxygen used (1); 30 dm³ of oxygen left (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.3.9",
+  "difficulty": "Standard",
+  "prompt": "A copper smelter roasts copper sulfide ore in air. A sulfuric acid factory is built beside it. Which waste product of the smelter does the factory use?",
+  "options": [
+   "Sulfur trioxide",
+   "Copper(II) sulfate",
+   "Sulfur dioxide",
+   "Hydrogen sulfide"
+  ],
+  "answer": "C",
+  "explanation": "Roasting a sulfide ore in air gives sulfur dioxide, which is a starting material for the Contact process. Sulfur trioxide is made later, inside the acid factory."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.3.9",
+  "difficulty": "Intro",
+  "prompt": "Where does the oxygen used to convert sulfur dioxide to sulfur trioxide in the Contact process come from?",
+  "options": [
+   "Sulfur trioxide",
+   "Air",
+   "Water",
+   "Sulfide ores"
+  ],
+  "answer": "B",
+  "explanation": "Air is about 21% oxygen and costs nothing as a raw material. Sulfide ores contain sulfur, not a supply of oxygen."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-6.3.9",
+  "difficulty": "Standard",
+  "prompt": "One sulfuric acid factory is close to a volcanic region where sulfur is dug from the ground. Another is close to a mine producing zinc sulfide ore. Describe how each factory can obtain sulfur dioxide, and give a balanced symbol equation for one of the reactions.",
+  "marks": 4,
+  "model_answer": "The first factory burns sulfur in air: S + O₂ → SO₂. The second factory roasts the zinc sulfide ore, which means heating it strongly in air. This gives zinc oxide and sulfur dioxide: 2ZnS + 3O₂ → 2ZnO + 2SO₂.",
+  "mark_scheme": "first factory burns sulfur in air or oxygen (1); second factory roasts or heats the zinc sulfide in air (1); correct formulas for one equation, S + O₂ → SO₂ or ZnS + O₂ → ZnO + SO₂ (1); that equation balanced (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.3.10",
+  "difficulty": "Intro",
+  "prompt": "Which conditions are typically used to convert sulfur dioxide to sulfur trioxide in the Contact process?",
+  "options": [
+   "450 °C, 2 atm, vanadium(V) oxide catalyst",
+   "450 °C, 200 atm, vanadium(V) oxide catalyst",
+   "450 °C, 2 atm, iron catalyst",
+   "200 °C, 2 atm, vanadium(V) oxide catalyst"
+  ],
+  "answer": "A",
+  "explanation": "The Contact process uses 450 °C, 2 atm (200 kPa) and vanadium(V) oxide. A pressure of 200 atm and an iron catalyst belong to the Haber process."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.3.10",
+  "difficulty": "Standard",
+  "prompt": "An engineer who has worked on the Haber process moves to a Contact process plant. Which of the typical reactor conditions will be the same?",
+  "options": [
+   "Temperature only",
+   "Temperature and catalyst",
+   "Pressure only",
+   "Temperature and pressure"
+  ],
+  "answer": "A",
+  "explanation": "Both reactors run at about 450 °C. The Haber process uses 200 atm and iron, while the Contact process uses 2 atm and vanadium(V) oxide."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-6.3.10",
+  "difficulty": "Standard",
+  "prompt": "Two industrial reactors both run at 450 °C.\nReactor X: 20 000 kPa, with a metal as the catalyst\nReactor Y: 200 kPa, with a metal oxide as the catalyst",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Name the industrial process that uses reactor Y.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Name the catalyst in reactor Y, including the oxidation number of the metal.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Calculate how many times greater the pressure is in reactor X than in reactor Y.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The Contact process.\n(b) Vanadium(V) oxide.\n(c) 20 000 ÷ 200 = 100 times greater.",
+  "mark_scheme": "(a) Contact process (1)\n(b) vanadium(V) oxide (1)\n(c) 100 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.3.11",
+  "difficulty": "ExamLevel",
+  "prompt": "The Contact process reaction, 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), is run at only 2 atm. Why is a much higher pressure not used?",
+  "options": [
+   "The yield is already high, so the extra cost would not be worthwhile.",
+   "The catalyst would no longer increase the rate at a higher pressure.",
+   "A higher pressure would make the forward reaction too slow.",
+   "A higher pressure would move the position of equilibrium to the left."
+  ],
+  "answer": "A",
+  "explanation": "Raising the pressure would move the equilibrium to the right, where there are fewer moles of gas, and would increase the rate. But conversion is already very high at 2 atm, so expensive high-pressure equipment gives little extra product."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.3.11",
+  "difficulty": "Standard",
+  "prompt": "The forward reaction in the Haber process is exothermic. What would happen if the temperature were lowered from 450 °C to 300 °C and nothing else changed?",
+  "options": [
+   "Lower equilibrium yield but faster rate",
+   "Higher equilibrium yield but slower rate",
+   "Higher equilibrium yield and faster rate",
+   "Lower equilibrium yield and slower rate"
+  ],
+  "answer": "B",
+  "explanation": "A lower temperature favours the exothermic forward reaction, so the equilibrium yield rises. The particles have less energy, so ammonia forms more slowly. The temperature of 450 °C is a compromise."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-6.3.11",
+  "difficulty": "ExamLevel",
+  "prompt": "The Haber process normally runs at 450 °C and 200 atm.\nN₂(g) + 3H₂(g) ⇌ 2NH₃(g)    The forward reaction is exothermic.\nA consultant suggests changing the conditions to 250 °C and 800 atm to increase the yield of ammonia. Evaluate this suggestion.",
+  "marks": 6,
+  "model_answer": "The consultant is right about the yield. A lower temperature moves the equilibrium to the right because the forward reaction is exothermic. A higher pressure also moves it to the right because there are 2 moles of gas on the right and 4 on the left. However, at 250 °C the reaction would be much slower, so less ammonia would be made each day. A pressure of 800 atm needs very strong, expensive reactors and pipes and a lot of energy for compressing the gases. It also brings a greater risk of leaks or explosions. Overall the suggestion is not sensible: 450 °C and 200 atm are a compromise between yield, rate, cost and safety.",
+  "mark_scheme": "lower temperature increases yield because the forward reaction is exothermic (1); higher pressure increases yield because there are fewer moles of gas on the right (1); lower temperature makes the rate too slow (1); high pressure is expensive in equipment or energy (1); high pressure increases the danger of leaks or explosions (1); conclusion that the usual conditions are a compromise, or that the suggestion is not economic (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.4.1",
+  "difficulty": "Standard",
+  "prompt": "What is the name of the compound Fe₂(SO₄)₃?",
+  "options": [
+   "Iron(II) sulfite",
+   "Iron(III) sulfate",
+   "Iron(II) sulfate",
+   "Iron(III) sulfide"
+  ],
+  "answer": "B",
+  "explanation": "Each sulfate ion is SO₄²⁻, so three of them have a total charge of 6−. The two iron ions share 6+, so each is Fe³⁺. The numeral shows the oxidation number, not the number of iron atoms in the formula."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.4.1",
+  "difficulty": "Standard",
+  "prompt": "A green pigment used in paint is chromium(III) oxide. What is its formula?",
+  "options": [
+   "CrO₃",
+   "Cr₃O",
+   "Cr₃O₂",
+   "Cr₂O₃"
+  ],
+  "answer": "D",
+  "explanation": "The numeral III shows that chromium has oxidation number +3, so the ions are Cr³⁺ and O²⁻. Two Cr³⁺ ions balance three O²⁻ ions. CrO₃ comes from reading the numeral as the number of oxygen atoms."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-6.4.1",
+  "difficulty": "Standard",
+  "prompt": "The labels have fallen off three bottles in a chemical store. The formulas are written on the caps: CuCl, PbO₂ and Ni(NO₃)₂. Give the full name of each compound, using a Roman numeral to show the oxidation number of the metal.",
+  "marks": 3,
+  "model_answer": "CuCl is copper(I) chloride. PbO₂ is lead(IV) oxide. Ni(NO₃)₂ is nickel(II) nitrate.",
+  "mark_scheme": "copper(I) chloride (1); lead(IV) oxide (1); nickel(II) nitrate (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.4.2",
+  "difficulty": "Intro",
+  "prompt": "A reaction is described as a redox reaction. What must be true?",
+  "options": [
+   "Oxidation happens first and reduction follows later.",
+   "Oxidation and reduction happen in it at the same time.",
+   "It can go forwards and backwards.",
+   "Oxygen gas is one of the starting substances."
+  ],
+  "answer": "B",
+  "explanation": "Redox means that oxidation and reduction take place simultaneously. Oxygen gas does not have to be involved, and a redox reaction need not be reversible."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.4.2",
+  "difficulty": "Standard",
+  "prompt": "Magnesium burns in steam.\nMg + H₂O → MgO + H₂\nA learner says, 'This is only an oxidation, because the magnesium gains oxygen.' Why is the learner wrong?",
+  "options": [
+   "Steam loses oxygen, so reduction happens as well.",
+   "No oxygen gas is used, so there is no oxidation.",
+   "Magnesium loses oxygen, so this is only a reduction.",
+   "Hydrogen gains oxygen, so two oxidations happen."
+  ],
+  "answer": "A",
+  "explanation": "Magnesium takes the oxygen from the steam. One substance gains oxygen while another loses it, so oxidation and reduction happen together and the reaction is redox."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-6.4.2",
+  "difficulty": "Standard",
+  "prompt": "Broken railway track can be joined with molten iron made in this reaction.\n2Al + Fe₂O₃ → Al₂O₃ + 2Fe\nDefine the term redox reaction and use the equation to show that this is one.",
+  "marks": 3,
+  "model_answer": "A redox reaction is one in which oxidation and reduction take place at the same time. Aluminium gains oxygen to form aluminium oxide, so it is oxidised. Iron(III) oxide loses oxygen to form iron, so it is reduced.",
+  "mark_scheme": "oxidation and reduction take place at the same time (1); aluminium is oxidised because it gains oxygen (1); iron(III) oxide is reduced because it loses oxygen (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.4.3",
+  "difficulty": "Intro",
+  "prompt": "Which change is a reduction?",
+  "options": [
+   "Nitrogen to nitrogen monoxide",
+   "Carbon dioxide to carbon monoxide",
+   "Copper to copper(II) oxide",
+   "Sulfur dioxide to sulfur trioxide"
+  ],
+  "answer": "B",
+  "explanation": "Reduction is loss of oxygen. CO₂ loses an oxygen atom when it becomes CO. In each of the other changes, oxygen is gained."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.4.3",
+  "difficulty": "Standard",
+  "prompt": "Tin is extracted by changing tin(IV) oxide, SnO₂, into tin. Which statement about the tin(IV) oxide is correct?",
+  "options": [
+   "It is reduced because it gains oxygen.",
+   "It is oxidised because it gains oxygen.",
+   "It is oxidised because it loses oxygen.",
+   "It is reduced because it loses oxygen."
+  ],
+  "answer": "D",
+  "explanation": "SnO₂ becomes Sn, so oxygen is lost, and loss of oxygen is reduction. Losing oxygen is often confused with being oxidised because the words sound alike."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-6.4.3",
+  "difficulty": "Standard",
+  "prompt": "White paint in old pictures slowly darkens as black lead(II) sulfide forms. Restorers can turn it white again with hydrogen peroxide.\nPbS + 4H₂O₂ → PbSO₄ + 4H₂O\nIn terms of oxygen, state whether each reactant is oxidised or reduced. Explain your answers.",
+  "marks": 4,
+  "model_answer": "Lead(II) sulfide is oxidised because it gains oxygen when it becomes lead(II) sulfate. Hydrogen peroxide is reduced because it loses oxygen when it becomes water.",
+  "mark_scheme": "lead(II) sulfide is oxidised (1); it gains oxygen, PbS to PbSO₄ (1); hydrogen peroxide is reduced (1); it loses oxygen, H₂O₂ to H₂O (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.4.6",
+  "difficulty": "Standard",
+  "prompt": "Which half-equation shows oxidation?",
+  "options": [
+   "2H⁺ + 2e⁻ → H₂",
+   "Cl₂ + 2e⁻ → 2Cl⁻",
+   "Cu²⁺ + e⁻ → Cu⁺",
+   "Fe²⁺ → Fe³⁺ + e⁻"
+  ],
+  "answer": "D",
+  "explanation": "Oxidation is loss of electrons, so the electrons appear on the right of the half-equation. Iron also goes from +2 to +3, an increase in oxidation number."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.4.6",
+  "difficulty": "ExamLevel",
+  "prompt": "In which change is nitrogen oxidised?",
+  "options": [
+   "HNO₃ to NO₂",
+   "NO₂ to N₂O",
+   "NH₃ to NO",
+   "N₂ to NH₃"
+  ],
+  "answer": "C",
+  "explanation": "Oxidation is an increase in oxidation number. Nitrogen goes from −3 in NH₃ to +2 in NO. In the other changes it falls: 0 to −3, +4 to +1 and +5 to +4."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-6.4.6",
+  "difficulty": "Standard",
+  "prompt": "A hearing aid battery contains zinc. While the battery is working, zinc atoms turn into zinc ions, Zn²⁺.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write the ionic half-equation for this change.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Give two reasons why this change is an oxidation. One must be about electrons and one about oxidation number.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Zn → Zn²⁺ + 2e⁻\n(b) Each zinc atom loses two electrons. The oxidation number of zinc increases from 0 to +2.",
+  "mark_scheme": "(a) Zn → Zn²⁺ + 2e⁻ (1)\n(b) zinc loses electrons (1); oxidation number increases from 0 to +2 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.4.7",
+  "difficulty": "ExamLevel",
+  "prompt": "Bleach contains chlorate(I) ions, ClO⁻. When bleach removes a stain, the chlorate(I) ions become chloride ions, Cl⁻. What happens to the chlorine in this change?",
+  "options": [
+   "It is reduced from +1 to −1.",
+   "It is reduced from 0 to −1.",
+   "It is oxidised from −1 to +1.",
+   "It is oxidised from −2 to −1."
+  ],
+  "answer": "A",
+  "explanation": "In ClO⁻ the oxygen is −2 and the total is −1, so chlorine is +1. In Cl⁻ it is −1. A decrease in oxidation number is reduction."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.4.7",
+  "difficulty": "Standard",
+  "prompt": "In photographic film, light causes silver ions to become silver atoms. Why is this a reduction?",
+  "options": [
+   "Each silver ion gains an electron.",
+   "Each silver ion gains a proton.",
+   "Each silver ion loses a proton.",
+   "Each silver ion loses an electron."
+  ],
+  "answer": "A",
+  "explanation": "Ag⁺ + e⁻ → Ag. The positive charge disappears because a negative electron is gained, not because a positive particle is lost."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-6.4.7",
+  "difficulty": "ExamLevel",
+  "prompt": "At one electrode of a hydrogen fuel cell, oxygen reacts as shown.\nO₂ + 4H⁺ + 4e⁻ → 2H₂O\nExplain, in terms of electrons and in terms of oxidation number, why the oxygen is reduced.",
+  "marks": 3,
+  "model_answer": "The oxygen molecule gains electrons. The oxidation number of oxygen is 0 in O₂, because it is an uncombined element, and −2 in water. The oxidation number has decreased, so the oxygen is reduced.",
+  "mark_scheme": "oxygen gains electrons (1); oxidation number is 0 in O₂ and −2 in H₂O (1); a decrease in oxidation number is reduction (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.4.8",
+  "difficulty": "Standard",
+  "prompt": "Which ionic equation represents a redox reaction?",
+  "options": [
+   "CO₃²⁻ + 2H⁺ → CO₂ + H₂O",
+   "Ag⁺ + Cl⁻ → AgCl",
+   "Zn + 2Ag⁺ → Zn²⁺ + 2Ag",
+   "H⁺ + OH⁻ → H₂O"
+  ],
+  "answer": "C",
+  "explanation": "Each zinc atom loses two electrons and each silver ion gains one, so electrons are transferred. In the other reactions ions join or swap partners, and no element gains or loses electrons."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.4.8",
+  "difficulty": "Standard",
+  "prompt": "Potassium reacts with bromine.\n2K + Br₂ → 2KBr\nWhy is this a redox reaction even though no oxygen is involved?",
+  "options": [
+   "Potassium atoms and bromine atoms share pairs of electrons.",
+   "Potassium atoms lose electrons and bromine atoms gain them.",
+   "Potassium atoms gain electrons and bromine atoms lose them.",
+   "Potassium atoms and bromine atoms both lose electrons."
+  ],
+  "answer": "B",
+  "explanation": "Each potassium atom loses one electron and is oxidised to K⁺. Each bromine atom gains one and is reduced to Br⁻. Redox is about the transfer of electrons, not only about oxygen."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-6.4.8",
+  "difficulty": "ExamLevel",
+  "prompt": "A strip of magnesium is placed in green nickel(II) sulfate solution. Grey nickel forms on the strip and the green colour fades.\nMg(s) + Ni²⁺(aq) → Mg²⁺(aq) + Ni(s)",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write one half-equation for the oxidation and one for the reduction.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Use your half-equations to explain why the reaction is redox.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Barium chloride solution is added to some of the nickel(II) sulfate solution.\nBa²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)\nExplain why this is not a redox reaction.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Oxidation: Mg → Mg²⁺ + 2e⁻. Reduction: Ni²⁺ + 2e⁻ → Ni.\n(b) Magnesium loses electrons and nickel(II) ions gain them in the same reaction.\n(c) The barium ions and sulfate ions keep the same charges and simply join together, so no electrons are transferred.",
+  "mark_scheme": "(a) Mg → Mg²⁺ + 2e⁻ as the oxidation (1); Ni²⁺ + 2e⁻ → Ni as the reduction (1)\n(b) electrons are lost by magnesium and gained by nickel(II) ions in the same reaction (1)\n(c) no electrons are gained or lost, or the ions keep their charges (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.4.4",
+  "difficulty": "Standard",
+  "prompt": "Which equation represents a redox reaction in which oxygen is gained by one substance and lost by another?",
+  "options": [
+   "NH₃ + HCl → NH₄Cl",
+   "CuO + H₂ → Cu + H₂O",
+   "NaOH + HCl → NaCl + H₂O",
+   "AgNO₃ + NaCl → AgCl + NaNO₃"
+  ],
+  "answer": "B",
+  "explanation": "Copper(II) oxide loses oxygen to form copper, and hydrogen gains oxygen to form water. In the others, no substance takes oxygen from another."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.4.4",
+  "difficulty": "Standard",
+  "prompt": "This reaction takes place in a car's catalytic converter.\n2CO + 2NO → 2CO₂ + N₂\nWhy is it a redox reaction?",
+  "options": [
+   "Carbon monoxide and nitrogen monoxide both gain oxygen.",
+   "Carbon monoxide gains oxygen and nitrogen monoxide loses it.",
+   "Carbon monoxide loses oxygen and nitrogen monoxide gains it.",
+   "Carbon monoxide and nitrogen monoxide both contain oxygen."
+  ],
+  "answer": "B",
+  "explanation": "CO becomes CO₂, so it gains oxygen and is oxidised. NO becomes N₂, so it loses oxygen and is reduced. Simply containing oxygen does not make a reaction redox."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-6.4.4",
+  "difficulty": "Standard",
+  "prompt": "Two reactions are shown.\nReaction 1: PbO + C → Pb + CO\nReaction 2: BaCl₂ + Na₂SO₄ → BaSO₄ + 2NaCl\nIdentify which reaction is redox. Explain your answer by describing what happens to the oxygen in both reactions.",
+  "marks": 4,
+  "model_answer": "Reaction 1 is redox. Lead(II) oxide loses oxygen, so it is reduced, and carbon gains oxygen, so it is oxidised. In reaction 2 the sulfate ion keeps all of its oxygen and only changes partners, so no oxygen is gained or lost.",
+  "mark_scheme": "reaction 1 is redox (1); lead(II) oxide loses oxygen (1); carbon gains oxygen (1); in reaction 2 no oxygen is gained or lost because the sulfate stays unchanged (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.4.5",
+  "difficulty": "Standard",
+  "prompt": "Burning magnesium keeps burning in a jar of carbon dioxide.\n2Mg + CO₂ → 2MgO + C\nWhich statement describes the reaction?",
+  "options": [
+   "Magnesium oxide is reduced and carbon is oxidised",
+   "Magnesium is oxidised and carbon is reduced",
+   "Magnesium is oxidised and carbon dioxide is reduced",
+   "Magnesium is reduced and carbon dioxide is oxidised"
+  ],
+  "answer": "C",
+  "explanation": "Magnesium gains oxygen, so it is oxidised. Carbon dioxide loses oxygen, so it is reduced. Carbon and magnesium oxide are products, not the substances being changed."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.4.5",
+  "difficulty": "Intro",
+  "prompt": "Zinc is extracted in this reaction.\nZnO + C → Zn + CO\nWhich substance is reduced?",
+  "options": [
+   "Zinc oxide",
+   "Carbon monoxide",
+   "Zinc",
+   "Carbon"
+  ],
+  "answer": "A",
+  "explanation": "Zinc oxide loses its oxygen, so it is reduced. Carbon gains oxygen and is oxidised. Zinc is what remains after the reduction, not the substance that is reduced."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-6.4.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Ammonia gas is passed over hot copper(II) oxide.\n3CuO + 2NH₃ → 3Cu + N₂ + 3H₂O",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Name the substance that is reduced and give the reason.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "The hydrogen in ammonia ends up in water. State whether the hydrogen has been oxidised or reduced and explain how you know.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Suggest a colour change that shows the copper(II) oxide has reacted.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) Copper(II) oxide is reduced because it loses oxygen to form copper.\n(b) The hydrogen has been oxidised because it has gained oxygen.\n(c) The black solid turns pink-brown.",
+  "mark_scheme": "(a) copper(II) oxide (1); it loses oxygen (1)\n(b) oxidised (1); it gains oxygen or combines with oxygen (1)\n(c) black to pink-brown, or black to orange-brown (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.4.9",
+  "difficulty": "Standard",
+  "prompt": "What is the oxidation number of chromium in the dichromate ion, Cr₂O₇²⁻?",
+  "options": [
+   "+7",
+   "+6",
+   "+3",
+   "+12"
+  ],
+  "answer": "B",
+  "explanation": "Seven oxygen atoms contribute 7 × (−2) = −14. The total must equal the charge of −2, so the two chromium atoms contribute +12, which is +6 each. The value +7 comes from ignoring the charge on the ion."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.4.9",
+  "difficulty": "ExamLevel",
+  "prompt": "In which reaction does no element change its oxidation number?",
+  "options": [
+   "2CrO₄²⁻ + 2H⁺ → Cr₂O₇²⁻ + H₂O",
+   "2SO₂ + O₂ → 2SO₃",
+   "2FeCl₂ + Cl₂ → 2FeCl₃",
+   "Cl₂ + 2OH⁻ → Cl⁻ + ClO⁻ + H₂O"
+  ],
+  "answer": "A",
+  "explanation": "Chromium is +6 in both CrO₄²⁻ and Cr₂O₇²⁻, oxygen stays at −2 and hydrogen at +1, so this is not redox. Every other equation starts with an uncombined element at 0 that ends up in a compound or ion."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-6.4.9",
+  "difficulty": "ExamLevel",
+  "prompt": "Iodised salt contains iodate ions, IO₃⁻. In a test for iodate, this reaction takes place.\nIO₃⁻ + 5I⁻ + 6H⁺ → 3I₂ + 3H₂O",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Deduce the oxidation number of iodine in IO₃⁻, in I⁻ and in I₂.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Use these oxidation numbers to explain why the reaction is redox.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) In IO₃⁻ the three oxygen atoms total −6 and the ion has a charge of −1, so iodine is +5. In I⁻ it is −1, the same as the charge on the ion. In I₂ it is 0 because iodine is uncombined.\n(b) The iodine in IO₃⁻ is reduced because its oxidation number falls from +5 to 0. The iodide ions are oxidised because their oxidation number rises from −1 to 0. Both happen in the same reaction.",
+  "mark_scheme": "(a) +5 in IO₃⁻ (1); −1 in I⁻ (1); 0 in I₂ (1)\n(b) iodine in IO₃⁻ is reduced, +5 to 0 (1); iodide is oxidised, −1 to 0 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.4.10",
+  "difficulty": "Intro",
+  "prompt": "A few drops of a colourless solution are added to acidified aqueous potassium manganate(VII). The purple colour disappears. What does the colourless solution contain?",
+  "options": [
+   "A catalyst",
+   "An alkali",
+   "An oxidising agent",
+   "A reducing agent"
+  ],
+  "answer": "D",
+  "explanation": "Acidified potassium manganate(VII) is an oxidising agent. It turns from purple to colourless when it is reduced, so the solution added must contain a reducing agent."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.4.10",
+  "difficulty": "Standard",
+  "prompt": "A few drops of a swimming pool disinfectant are added to aqueous potassium iodide. The disinfectant is an oxidising agent. What is seen, and what happens to the iodide ions?",
+  "options": [
+   "Colourless to brown, and iodide ions are reduced",
+   "Brown to colourless, and iodide ions are oxidised",
+   "Colourless to brown, and iodide ions are oxidised",
+   "Purple to colourless, and iodide ions are reduced"
+  ],
+  "answer": "C",
+  "explanation": "The oxidising agent oxidises colourless iodide ions to iodine, which is brown in aqueous solution. Purple to colourless is the change for potassium manganate(VII)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-6.4.10",
+  "difficulty": "ExamLevel",
+  "prompt": "Three colourless solutions are tested with acidified aqueous potassium manganate(VII) and with aqueous potassium iodide.\nSolution X: manganate(VII) turns from purple to colourless, no change with iodide\nSolution Y: no change with manganate(VII), iodide turns from colourless to brown\nSolution Z: no change with either",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State what the results show about each solution.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Name the substance that makes the mixture with solution Y brown, and explain its formation in terms of electrons.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Solution X contains a reducing agent. Solution Y contains an oxidising agent. Solution Z contains neither an oxidising agent nor a reducing agent.\n(b) The brown substance is iodine. It forms because iodide ions lose electrons: 2I⁻ → I₂ + 2e⁻.",
+  "mark_scheme": "(a) X is a reducing agent (1); Y is an oxidising agent (1); Z is neither (1)\n(b) iodine (1); iodide ions lose electrons (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.4.11",
+  "difficulty": "Intro",
+  "prompt": "What does an oxidising agent do in a redox reaction?",
+  "options": [
+   "It reduces another substance and is itself oxidised.",
+   "It reduces another substance and is itself reduced.",
+   "It oxidises another substance and is itself reduced.",
+   "It oxidises another substance and is itself oxidised."
+  ],
+  "answer": "C",
+  "explanation": "An oxidising agent oxidises something else, and in doing so it is reduced. The word agent describes what it does to the other substance, not what happens to it."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.4.11",
+  "difficulty": "Standard",
+  "prompt": "Copper is removed from circuit boards using iron(III) ions.\n2Fe³⁺ + Cu → 2Fe²⁺ + Cu²⁺\nWhy is Fe³⁺ described as the oxidising agent?",
+  "options": [
+   "It gives electrons to copper atoms.",
+   "Its own oxidation number increases.",
+   "It takes electrons from copper atoms.",
+   "It takes oxygen from copper atoms."
+  ],
+  "answer": "C",
+  "explanation": "Copper loses electrons and is oxidised. The Fe³⁺ ions accept those electrons and are reduced to Fe²⁺, so their oxidation number decreases from +3 to +2."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-6.4.11",
+  "difficulty": "Standard",
+  "prompt": "A firework mixture contains potassium chlorate(VII) and sulfur.\nKClO₄ + 2S → KCl + 2SO₂\nA learner says, 'Potassium chlorate(VII) is the oxidising agent, so it must be oxidised.' Explain which part of the statement is right and which part is wrong.",
+  "marks": 4,
+  "model_answer": "It is right that potassium chlorate(VII) is the oxidising agent, because it oxidises the sulfur: the sulfur gains oxygen. It is wrong to say that it is oxidised. It loses oxygen to form potassium chloride, so it is reduced. An oxidising agent is always reduced in the reaction.",
+  "mark_scheme": "potassium chlorate(VII) is the oxidising agent because it oxidises sulfur (1); sulfur gains oxygen (1); potassium chlorate(VII) is reduced, not oxidised (1); because it loses oxygen (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.4.12",
+  "difficulty": "Standard",
+  "prompt": "In a blast furnace, carbon monoxide is the reducing agent that turns iron(III) oxide into iron. What happens to the carbon monoxide?",
+  "options": [
+   "It loses oxygen and is reduced.",
+   "It gains oxygen and is oxidised.",
+   "It gains oxygen and is reduced.",
+   "It loses oxygen and is oxidised."
+  ],
+  "answer": "B",
+  "explanation": "A reducing agent reduces another substance and is itself oxidised. Carbon monoxide takes oxygen from the iron(III) oxide and becomes carbon dioxide."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.4.12",
+  "difficulty": "ExamLevel",
+  "prompt": "Which particle can act as a reducing agent?",
+  "options": [
+   "K⁺ ion",
+   "K atom",
+   "F₂ molecule",
+   "Ca²⁺ ion"
+  ],
+  "answer": "B",
+  "explanation": "A reducing agent is itself oxidised, so it must be able to lose electrons. A potassium atom loses its outer electron easily. The ions already have full outer shells, and fluorine gains electrons instead."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-6.4.12",
+  "difficulty": "ExamLevel",
+  "prompt": "Sulfur dioxide is added to dried fruit because it reacts with oxygen that would spoil the fruit.\n2SO₂ + O₂ + 2H₂O → 2H₂SO₄\nDefine the term reducing agent. Use oxidation numbers of sulfur to show that sulfur dioxide acts as a reducing agent in this reaction.",
+  "marks": 4,
+  "model_answer": "A reducing agent is a substance that reduces another substance and is itself oxidised. The oxidation number of sulfur is +4 in SO₂ and +6 in H₂SO₄. It has increased, so sulfur dioxide has been oxidised while it reduces the oxygen.",
+  "mark_scheme": "reduces another substance (1); and is itself oxidised (1); sulfur is +4 in SO₂ and +6 in H₂SO₄ (1); an increase in oxidation number shows that sulfur dioxide is oxidised (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.4.13",
+  "difficulty": "Standard",
+  "prompt": "Titanium can be made in this reaction.\nTiCl₄ + 4Na → Ti + 4NaCl\nWhich substance is the reducing agent?",
+  "options": [
+   "Ti",
+   "TiCl₄",
+   "Na",
+   "NaCl"
+  ],
+  "answer": "C",
+  "explanation": "Sodium loses electrons, going from 0 to +1, and in doing so reduces the titanium from +4 to 0. TiCl₄ is the substance that is reduced, so it is the oxidising agent."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-6.4.13",
+  "difficulty": "ExamLevel",
+  "prompt": "Which substance is the oxidising agent in this reaction?\nH₂O₂ + 2I⁻ + 2H⁺ → I₂ + 2H₂O",
+  "options": [
+   "I₂",
+   "H⁺",
+   "I⁻",
+   "H₂O₂"
+  ],
+  "answer": "D",
+  "explanation": "Iodide ions lose electrons to form iodine, and hydrogen peroxide takes them: its oxygen goes from −1 to −2. Hydrogen is +1 before and after, so H⁺ is neither the oxidising agent nor the reducing agent."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-6.4.13",
+  "difficulty": "ExamLevel",
+  "prompt": "Sulfur dioxide behaves differently in these two reactions.\nReaction 1: SO₂ + Br₂ + 2H₂O → H₂SO₄ + 2HBr\nReaction 2: SO₂ + 2H₂S → 3S + 2H₂O",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Use oxidation numbers of sulfur to identify the role of sulfur dioxide in reaction 1.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Use oxidation numbers of sulfur to identify the role of sulfur dioxide in reaction 2.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Identify the reducing agent in reaction 2.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The sulfur goes from +4 in SO₂ to +6 in H₂SO₄. It is oxidised, so sulfur dioxide is the reducing agent.\n(b) The sulfur in SO₂ goes from +4 to 0. It is reduced, so sulfur dioxide is the oxidising agent.\n(c) Hydrogen sulfide.",
+  "mark_scheme": "(a) sulfur changes from +4 to +6 (1); so sulfur dioxide is the reducing agent (1)\n(b) sulfur in SO₂ changes from +4 to 0 (1); so sulfur dioxide is the oxidising agent (1)\n(c) hydrogen sulfide or H₂S (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.1.1",
+  "difficulty": "Standard",
+  "prompt": "A green solid fizzes when dilute nitric acid is added. The gas turns limewater milky and a blue solution is left. What is the solid?",
+  "options": [
+   "Copper(II) oxide",
+   "Copper",
+   "Copper(II) hydroxide",
+   "Copper(II) carbonate"
+  ],
+  "answer": "D",
+  "explanation": "An acid and a carbonate give a salt, water and carbon dioxide, which turns limewater milky. The oxide and the hydroxide would also give a blue solution, but with no gas."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.1.1",
+  "difficulty": "Intro",
+  "prompt": "Aluminium hydroxide in some indigestion tablets is a base. What does it form when it reacts with dilute sulfuric acid?",
+  "options": [
+   "Aluminium sulfate and carbon dioxide",
+   "Aluminium sulfate and water",
+   "Aluminium sulfate and hydrogen",
+   "Aluminium sulfide and water"
+  ],
+  "answer": "B",
+  "explanation": "An acid and a base give a salt and water only. Hydrogen is given off when an acid reacts with a metal, and carbon dioxide when it reacts with a carbonate."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-7.1.1",
+  "difficulty": "Standard",
+  "prompt": "A cleaner uses dilute hydrochloric acid to remove limescale, which is calcium carbonate, from a bucket. The bucket is made of steel coated with zinc.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write a balanced symbol equation for the reaction between hydrochloric acid and calcium carbonate.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "The cleaner is warned not to leave the acid in the bucket after the limescale has gone. Name the gas that would form and explain why the bucket would be damaged.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Some acid is spilled and magnesium oxide powder is spread over it. Name the salt that forms.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂\n(b) Hydrogen would form because the acid reacts with zinc. The zinc coating would be used up as it turns into zinc chloride.\n(c) Magnesium chloride.",
+  "mark_scheme": "(a) correct formulas of reactants and products (1); balanced (1)\n(b) hydrogen (1); the acid reacts with the zinc and uses it up (1)\n(c) magnesium chloride (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.1.2",
+  "difficulty": "Standard",
+  "prompt": "Separate samples of dilute hydrochloric acid are tested with litmus, methyl orange and thymolphthalein. Which colours are seen, in that order?",
+  "options": [
+   "Red, red, colourless",
+   "Red, yellow, blue",
+   "Red, red, blue",
+   "Blue, red, colourless"
+  ],
+  "answer": "A",
+  "explanation": "Acids turn litmus red and methyl orange red, and thymolphthalein is colourless in acid. Yellow methyl orange and blue thymolphthalein are the colours in an alkali."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Thymolphthalein stays colourless when it is added to a solution. A learner concludes that the solution must be an acid. Why is this conclusion not safe?",
+  "options": [
+   "Thymolphthalein turns red in most dilute acids.",
+   "Thymolphthalein is also colourless in strongly alkaline solutions.",
+   "Thymolphthalein turns blue in most dilute acids.",
+   "Thymolphthalein is also colourless in a neutral solution."
+  ],
+  "answer": "D",
+  "explanation": "Thymolphthalein is colourless in acids and in neutral solutions, and blue in alkalis. The test shows that the solution is not strongly alkaline, but another indicator such as blue litmus is needed to confirm an acid."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-7.1.2",
+  "difficulty": "Intro",
+  "prompt": "A learner wants to confirm that lemon juice is acidic. The learner has blue litmus paper, methyl orange and thymolphthalein. State the result that lemon juice should give with each one.",
+  "marks": 3,
+  "model_answer": "Lemon juice turns blue litmus paper red. It turns methyl orange red. Thymolphthalein stays colourless.",
+  "mark_scheme": "blue litmus turns red (1); methyl orange turns red (1); thymolphthalein is colourless (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.1.3",
+  "difficulty": "Standard",
+  "prompt": "Which substance is a base but not an alkali?",
+  "options": [
+   "Sulfur dioxide",
+   "Sodium chloride",
+   "Potassium hydroxide",
+   "Iron(III) oxide"
+  ],
+  "answer": "D",
+  "explanation": "Iron(III) oxide is a metal oxide, so it is a base, but it does not dissolve in water. Potassium hydroxide is soluble, so it is an alkali as well as a base."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.1.3",
+  "difficulty": "Standard",
+  "prompt": "Which statement about bases and alkalis is correct?",
+  "options": [
+   "Every alkali is insoluble, but some bases dissolve in water.",
+   "Every base is an alkali, but some alkalis are not bases.",
+   "Every alkali is a base, but some bases are not alkalis.",
+   "Every base is soluble, but only alkalis neutralise acids."
+  ],
+  "answer": "C",
+  "explanation": "Alkalis are the bases that dissolve in water. A base such as copper(II) oxide neutralises acids but is insoluble, so it is not an alkali."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-7.1.3",
+  "difficulty": "Standard",
+  "prompt": "Information about four compounds is given.\nCalcium hydroxide: slightly soluble in water\nNickel(II) oxide: insoluble in water\nLithium hydroxide: soluble in water\nPhosphorus(V) oxide: reacts with water\nIdentify the compounds that are bases and those that are alkalis. Explain your choices.",
+  "marks": 4,
+  "model_answer": "Calcium hydroxide, lithium hydroxide and nickel(II) oxide are bases because they are oxides or hydroxides of metals. Phosphorus(V) oxide is not a base because phosphorus is a non-metal. Calcium hydroxide and lithium hydroxide are also alkalis because they dissolve in water. Nickel(II) oxide is not an alkali because it is insoluble.",
+  "mark_scheme": "calcium hydroxide, lithium hydroxide and nickel(II) oxide are bases because they are oxides or hydroxides of metals (1); phosphorus(V) oxide is not a base because phosphorus is a non-metal (1); calcium hydroxide and lithium hydroxide are alkalis because they dissolve in water (1); nickel(II) oxide is not an alkali because it is insoluble (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.1.4",
+  "difficulty": "Standard",
+  "prompt": "A farmer mixes slaked lime, calcium hydroxide, with an ammonium nitrate fertiliser before spreading them on warm, damp soil. Why is this a mistake?",
+  "options": [
+   "Nitrogen gas is given off, so nitrogen is lost.",
+   "Nitric acid is formed, so the soil becomes acidic.",
+   "Ammonia gas is given off, so nitrogen is lost.",
+   "Hydrogen gas is given off, so there is a fire risk."
+  ],
+  "answer": "C",
+  "explanation": "A base reacts with an ammonium salt to form a salt, water and ammonia. The ammonia escapes into the air, so the plants receive less nitrogen."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.1.4",
+  "difficulty": "Standard",
+  "prompt": "Which substance, in aqueous solution, reacts with dilute nitric acid and also gives off a gas when warmed with solid ammonium chloride?",
+  "options": [
+   "Potassium hydroxide",
+   "Dilute sulfuric acid",
+   "Ammonium sulfate",
+   "Potassium nitrate"
+  ],
+  "answer": "A",
+  "explanation": "Potassium hydroxide is a base. It neutralises nitric acid, and it gives off ammonia when warmed with an ammonium salt."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "CH-0620-7.1.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A technician warms aqueous potassium hydroxide with solid ammonium bromide.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write a balanced symbol equation for the reaction.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Describe a test for the gas given off and its result.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Some of the potassium hydroxide is added to dilute sulfuric acid instead. Name the salt formed and the other product.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) KOH + NH₄Br → KBr + NH₃ + H₂O\n(b) Hold damp red litmus paper in the gas. It turns blue.\n(c) The salt is potassium sulfate and the other product is water.",
+  "mark_scheme": "(a) KOH and NH₄Br as reactants with KBr as a product (1); NH₃ and H₂O as the other products (1)\n(b) damp red litmus paper (1); turns blue (1)\n(c) potassium sulfate (1); water (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.1.5",
+  "difficulty": "Intro",
+  "prompt": "An oven cleaner contains sodium hydroxide. What colour is thymolphthalein when it is added to a solution of this cleaner?",
+  "options": [
+   "Colourless",
+   "Yellow",
+   "Red",
+   "Blue"
+  ],
+  "answer": "D",
+  "explanation": "Thymolphthalein is blue in alkalis and colourless in acids. Yellow is the colour of methyl orange in an alkali."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A solution turns methyl orange yellow, but it could still be neutral. Which further result would prove that it is an alkali?",
+  "options": [
+   "It turns red litmus paper blue.",
+   "It turns blue litmus paper red.",
+   "It leaves thymolphthalein colourless.",
+   "It leaves blue litmus paper blue."
+  ],
+  "answer": "A",
+  "explanation": "Only an alkali turns red litmus blue. A neutral solution also leaves blue litmus blue, so that result proves nothing more."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-7.1.5",
+  "difficulty": "Standard",
+  "prompt": "A learner has two flasks of aqueous potassium hydroxide. Thymolphthalein is added to the first flask and methyl orange to the second. Dilute acid is then added to each flask until the acid is in excess. State the colour of each indicator in the alkali and in the excess acid.",
+  "marks": 4,
+  "model_answer": "Thymolphthalein is blue in the alkali and becomes colourless in the excess acid. Methyl orange is yellow in the alkali and becomes red in the excess acid.",
+  "mark_scheme": "thymolphthalein is blue in the alkali (1); colourless in excess acid (1); methyl orange is yellow in the alkali (1); red in excess acid (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.1.6",
+  "difficulty": "Intro",
+  "prompt": "Which ion is present in every aqueous solution of an alkali and makes the solution alkaline?",
+  "options": [
+   "O²⁻",
+   "OH⁻",
+   "Na⁺",
+   "H⁺"
+  ],
+  "answer": "B",
+  "explanation": "All aqueous alkalis contain hydroxide ions, OH⁻. Sodium ions are present in some alkalis, but they do not cause the alkaline properties. H⁺ ions are what make a solution acidic."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "CH-0620-7.1.6",
+  "difficulty": "Standard",
+  "prompt": "Dry citric acid powder and dry sodium carbonate powder are mixed to make bath bombs. They do not fizz until water is added. What does the water allow to happen?",
+  "options": [
+   "The carbonate forms H⁺ ions, which react with the acid.",
+   "The acid forms OH⁻ ions, which react with the carbonate.",
+   "The acid forms H⁺ ions, which react with the carbonate.",
+   "The water supplies the carbon dioxide that makes the bubbles."
+  ],
+  "answer": "C",
+  "explanation": "Acids show acidic properties when they are in aqueous solution, because that is when they contain H⁺ ions. The H⁺ ions react with the carbonate to give carbon dioxide."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "CH-0620-7.1.6",
+  "difficulty": "Standard",
+  "prompt": "A bottle of dilute nitric acid, HNO₃, and a bottle of aqueous barium hydroxide, Ba(OH)₂, stand on a shelf. Give the formulas of the two ions formed from each dissolved compound. State which ion makes each solution acidic or alkaline.",
+  "marks": 4,
+  "model_answer": "Nitric acid contains H⁺ and NO₃⁻ ions, and barium hydroxide solution contains Ba²⁺ and OH⁻ ions. The H⁺ ions make the nitric acid acidic. The OH⁻ ions make the barium hydroxide solution alkaline.",
+  "mark_scheme": "H⁺ and NO₃⁻ (1); Ba²⁺ and OH⁻ (1); H⁺ makes the solution acidic (1); OH⁻ makes the solution alkaline (1)"
+ }
+]

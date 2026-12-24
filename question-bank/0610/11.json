@@ -1,0 +1,563 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.4.9",
+  "difficulty": "Standard",
+  "prompt": "All of the wild cheetahs alive today are genetically very similar. Why does this put the species at risk?",
+  "options": [
+   "The cheetahs can no longer produce gametes by meiosis",
+   "The cheetahs belong to several different species",
+   "Every cheetah must compete for a different type of prey",
+   "One new disease could kill most of the population"
+  ],
+  "answer": "D",
+  "explanation": "If the cheetahs have similar alleles, few of them are likely to be resistant to a new pathogen. In a population with more genetic variation, some individuals would probably survive."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-20.4.9",
+  "difficulty": "ExamLevel",
+  "prompt": "Two populations of the same species of toad live in similar valleys. Population X has 5000 toads and high genetic variation. Population Y has 40 toads and low genetic variation. The climate in both valleys becomes much drier. What is the best prediction?",
+  "options": [
+   "Y is more likely to survive, as similar toads can share the same water more easily",
+   "X and Y are equally likely to survive, as they belong to the same species",
+   "Y is more likely to survive, as its toads will mutate faster than those in population X",
+   "X is more likely to survive, as some toads may have alleles suited to dry conditions"
+  ],
+  "answer": "D",
+  "explanation": "Natural selection can act only if there is variation. A large, varied population is more likely to include individuals that are suited to the new conditions and that can pass on their alleles."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-20.4.9",
+  "difficulty": "ExamLevel",
+  "prompt": "Hunting reduced a species of island parrot from 30 000 birds to 25. Hunting has now been banned and there are 60 birds, all of them descended from a few parents. Many of their eggs do not hatch.\n\nExplain why this species is still at risk of extinction.",
+  "marks": 4,
+  "model_answer": "The population is still small, and because all of the birds are descended from a few parents there is little genetic variation. The parrots breed with close relatives, so harmful recessive alleles are more likely to come together, which could explain why many eggs do not hatch. If the environment changes, there may be no birds with alleles that suit the new conditions. A new disease could kill all of the birds, because few of them are likely to be resistant.",
+  "mark_scheme": "any four from: little genetic variation, because the birds are descended from a few parents (1); breeding between close relatives makes genetic disorders or low fertility more likely (1); less able to adapt to a change in the environment (1); less likely that some birds are resistant to a new disease (1); a chance event such as a storm could kill all of a small population (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-21.1.1",
+  "difficulty": "Standard",
+  "prompt": "One bacterium is placed in warm nutrient solution and divides every 20 minutes. How many bacteria will there be after 2 hours, if none of them die?",
+  "options": [
+   "6",
+   "12",
+   "32",
+   "64"
+  ],
+  "answer": "D",
+  "explanation": "There are 6 divisions in 2 hours, so there are $2^6 = 64$ bacteria. This rapid reproduction is one reason why bacteria are useful in biotechnology. The figure of 12 comes from adding 2 bacteria at each division."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-21.1.1",
+  "difficulty": "Intro",
+  "prompt": "A company wants to make a human protein that is too complicated to be made cheaply by chemists. Why are bacteria suitable for this work?",
+  "options": [
+   "They have a nucleus like human cells",
+   "They can photosynthesise in the dark",
+   "They are too small to need nutrients",
+   "They can make complex molecules"
+  ],
+  "answer": "D",
+  "explanation": "Bacteria have the ribosomes and enzymes needed to build complex molecules such as proteins. They have no nucleus, and they need a supply of nutrients."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-21.1.1",
+  "difficulty": "Standard",
+  "prompt": "An enzyme used by the food industry can be extracted from the stomachs of calves or made by bacteria in a large tank.\n\nState two features of bacteria that make them useful for producing the enzyme, and explain how each one helps.",
+  "marks": 4,
+  "model_answer": "Bacteria reproduce rapidly, so a very large population that makes the enzyme can be produced in a short time. They are also able to make complex molecules, and an enzyme is a protein, which is a complex molecule.",
+  "mark_scheme": "rapid reproduction rate (1); so large amounts are produced in a short time (1); able to make complex molecules (1); such as proteins or enzymes (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-21.1.2",
+  "difficulty": "Standard",
+  "prompt": "Why are plasmids useful to scientists who genetically modify bacteria?",
+  "options": [
+   "They are enzymes that cut a gene from the DNA of a human cell",
+   "They are the only DNA that a bacterium has inside its cell",
+   "They are small loops of DNA that can carry a new gene into a cell",
+   "They are proteins that a bacterium makes from a human gene"
+  ],
+  "answer": "C",
+  "explanation": "A plasmid is a small ring of DNA, separate from the main DNA of the bacterium. It can be removed, given a new gene and returned to a cell. The enzymes that cut DNA are restriction enzymes."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-21.1.2",
+  "difficulty": "Standard",
+  "prompt": "A scientist may destroy a flask of genetically modified bacteria at the end of an experiment, but would need strict permission to do the same with mice. What does this show about bacteria?",
+  "options": [
+   "There is no need for them to have any nutrients",
+   "There are few differences between them and mice",
+   "There is no risk that they will cause a disease",
+   "There are few ethical concerns about their use"
+  ],
+  "answer": "D",
+  "explanation": "Bacteria have no nervous system and are not thought to suffer, so few people object to growing, changing or destroying them. Some bacteria can cause disease, so safety rules are still needed."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-21.1.2",
+  "difficulty": "ExamLevel",
+  "prompt": "Scientists plan to produce a human hormone by genetic modification. They can put the human gene into bacteria or into sheep.\n\nDiscuss why bacteria might be the better choice, referring to ethical concerns and to plasmids.",
+  "marks": 4,
+  "model_answer": "There are few ethical concerns about the manipulation and growth of bacteria, because they do not have a nervous system and are not thought to feel pain. Many people would object to changing the genes of sheep, because this could harm the animals. Bacteria also contain plasmids, which are small loops of DNA. The human gene can be inserted into a plasmid, and the plasmid can then be put into other bacteria. It is copied when the bacteria divide, so all of the new cells have the gene. Sheep do not have plasmids.",
+  "mark_scheme": "any four from: few ethical concerns about growing or manipulating bacteria (1); a reason, such as bacteria do not feel pain, or a comparison with concerns about harm to sheep (1); bacteria have plasmids, which are loops of DNA (1); a gene can be inserted into a plasmid, which carries it into bacteria (1); plasmids are copied when bacteria divide, so many cells contain the gene (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-21.2.1",
+  "difficulty": "Standard",
+  "prompt": "A factory uses yeast to make ethanol for fuel from sugar cane juice. Why must air be kept out of the tank while the ethanol is being made?",
+  "options": [
+   "So that the yeast stops respiring",
+   "So that the yeast respires anaerobically",
+   "So that the yeast photosynthesises",
+   "So that the yeast respires aerobically"
+  ],
+  "answer": "B",
+  "explanation": "Yeast produces ethanol in anaerobic respiration. If oxygen is present, the yeast can respire aerobically, and the products are then carbon dioxide and water instead of ethanol."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-21.2.1",
+  "difficulty": "Standard",
+  "prompt": "Before yeast is used to make biofuel from maize, enzymes are added to the crushed maize grains. Why is this necessary?",
+  "options": [
+   "The starch must be changed to glucose for the yeast to respire",
+   "The yeast must be killed before the ethanol can be collected",
+   "The carbon dioxide must be removed before the yeast is added",
+   "The ethanol must be separated from the water in the mixture"
+  ],
+  "answer": "A",
+  "explanation": "Yeast respires glucose anaerobically to make ethanol. Most of the carbohydrate in maize is starch, so amylase and other enzymes are used to break it down to sugars."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-21.2.1",
+  "difficulty": "Standard",
+  "prompt": "In Brazil many cars run on ethanol made from sugar cane.\n\nDescribe how yeast is used to produce this ethanol. Include a word equation in your answer.",
+  "marks": 4,
+  "model_answer": "Sugar from the crushed sugar cane is mixed with yeast and water and kept in warm conditions without oxygen. The yeast respires anaerobically, using the glucose. The word equation is glucose → ethanol + carbon dioxide. The ethanol is then separated from the mixture and used as a biofuel.",
+  "mark_scheme": "yeast uses sugar or glucose from the sugar cane (1); anaerobic respiration, or respiration without oxygen (1); glucose → ethanol + carbon dioxide (1); ethanol is separated, for example by distillation, for use as a fuel (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-21.2.2",
+  "difficulty": "Intro",
+  "prompt": "What is the role of yeast in making bread dough rise?",
+  "options": [
+   "It respires and releases bubbles of oxygen",
+   "It photosynthesises and releases bubbles of oxygen",
+   "It respires and releases bubbles of carbon dioxide",
+   "It divides until the yeast cells fill the dough"
+  ],
+  "answer": "C",
+  "explanation": "Carbon dioxide from the anaerobic respiration of the yeast is trapped in the dough as bubbles, which makes the dough expand. The number of yeast cells is far too small to have this effect directly."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-21.2.2",
+  "difficulty": "Standard",
+  "prompt": "Anaerobic respiration in bread dough produces ethanol as well as carbon dioxide. Why does a baked loaf contain almost no ethanol?",
+  "options": [
+   "The ethanol is used by the yeast to make starch",
+   "The ethanol escapes while the dough is rising",
+   "The ethanol evaporates in the heat of the oven",
+   "The ethanol is changed to glucose by the heat"
+  ],
+  "answer": "C",
+  "explanation": "Ethanol has a low boiling point, so nearly all of it is lost as vapour during baking. The heat also kills the yeast, so no more ethanol is made."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-21.2.2",
+  "difficulty": "Standard",
+  "prompt": "A baker puts 50 cm³ samples of the same dough into three measuring cylinders for one hour. At 5 °C the volume rises to 53 cm³. At 35 °C it rises to 120 cm³. The third sample contains yeast that has been boiled, and its volume stays at 50 cm³ at 35 °C.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the percentage increase in the volume of the dough at 35 °C with living yeast.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why the dough with living yeast rises more at 35 °C than at 5 °C.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why the dough with boiled yeast does not rise.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) (120 - 50) ÷ 50 x 100 = 140%\n(b) The enzymes of the yeast work faster at 35 °C, so anaerobic respiration is faster. More carbon dioxide is produced, and it is trapped as bubbles that make the dough expand.\n(c) Boiling has killed the yeast and denatured its enzymes, so it cannot respire and no carbon dioxide is produced.",
+  "mark_scheme": "(a) increase of 70 cm³ (1); 140% (1). (b) enzymes work faster, or respiration is faster, at 35 °C (1); anaerobic respiration by the yeast (1); more carbon dioxide is produced and trapped in the dough (1). (c) yeast is dead or its enzymes are denatured, so there is no respiration or carbon dioxide (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-21.2.3",
+  "difficulty": "Standard",
+  "prompt": "Pectinase is added to crushed blackcurrants before they are pressed. Why does this increase the volume of juice collected?",
+  "options": [
+   "It adds water to the plant cells so that they swell",
+   "It joins the plant cells together so that they burst",
+   "It breaks down pectin that holds the plant cells together",
+   "It breaks down starch that is stored in the plant cells"
+  ],
+  "answer": "C",
+  "explanation": "Pectin is found in plant cell walls and between cells. When pectinase breaks it down, the cells separate and release their juice more easily."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-21.2.3",
+  "difficulty": "Standard",
+  "prompt": "Freshly pressed pear juice is cloudy. It becomes clear about an hour after a small amount of pectinase is added. Why?",
+  "options": [
+   "Pectin suspended in the juice is broken down",
+   "Water in the juice is absorbed by the enzyme",
+   "Sugar in the juice is broken down to carbon dioxide",
+   "Yeast cells in the juice are killed by the enzyme"
+  ],
+  "answer": "A",
+  "explanation": "Pieces of pectin from the cell walls make the juice cloudy. Pectinase breaks the pectin into smaller, soluble molecules, so the juice becomes clear."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-21.2.3",
+  "difficulty": "Standard",
+  "prompt": "A student chops an apple and puts 100 g of the pieces into each of two beakers. She adds 5 cm³ of pectinase solution to beaker 1 and 5 cm³ of boiled pectinase solution to beaker 2. After 30 minutes at 40 °C she filters the contents. She collects 48 cm³ of clear juice from beaker 1 and 30 cm³ of cloudy juice from beaker 2.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the percentage increase in the volume of juice when active pectinase is used.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain the difference in the volume and in the appearance of the juice.",
+    "marks": 4
+   }
+  ],
+  "model_answer": "(a) (48 - 30) ÷ 30 x 100 = 60%\n(b) Pectinase breaks down pectin in the cell walls, so more juice is released from the cells. It also breaks down the pectin in the juice that would make it cloudy, so the juice is clear. Boiled pectinase is denatured, so it does not break down the pectin.",
+  "mark_scheme": "(a) 48 - 30 = 18 cm³ (1); 60% (1). (b) pectinase breaks down pectin in or between the cell walls (1); so more juice is released from the cells (1); breaking down pectin in the juice makes it clear (1); boiled pectinase is denatured and does not work (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-21.2.4",
+  "difficulty": "Intro",
+  "prompt": "A football shirt has stains of grass, blood and butter. Which enzymes in a biological washing powder would remove the blood and butter stains?",
+  "options": [
+   "Protease for blood and amylase for butter",
+   "Amylase for blood and lipase for butter",
+   "Protease for blood and lipase for butter",
+   "Lipase for blood and protease for butter"
+  ],
+  "answer": "C",
+  "explanation": "Blood contains a lot of protein, which protease digests, and butter is mostly fat, which lipase digests. The products are small, soluble molecules that wash away in the water."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-21.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A student compares how well a biological washing powder removes egg stains at 20 °C, 40 °C and 80 °C. Which result is most likely, and why?",
+  "options": [
+   "Best at 80 °C, because enzymes always work faster at a higher temperature",
+   "Best at 20 °C, because the enzymes are denatured at 40 °C and at 80 °C",
+   "Equal at all three, because the enzymes are not used up in the reaction",
+   "Best at 40 °C, because the enzymes work fast and are not denatured"
+  ],
+  "answer": "D",
+  "explanation": "At 20 °C the enzymes work slowly, and at 80 °C most enzymes are denatured. Enzymes are not used up, but their rate of reaction still depends on the temperature."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-21.2.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A student wants to find out whether a biological washing powder removes gravy stains from cotton cloth better than a non-biological washing powder.\n\nDescribe a method that the student could use to make a fair comparison, and predict the result.",
+  "marks": 6,
+  "model_answer": "Cut pieces of the same cotton cloth of equal size and put the same volume of gravy on each. Put one piece into a solution of the biological powder and another into a solution of the non-biological powder, using the same mass of powder and volume of water. Keep both at the same temperature, such as 40 °C, for the same time. Compare how much of the stain is left on each piece. Repeat the test several times. The biological powder should remove more of the stain, because it contains enzymes that digest the proteins and fats in the gravy.",
+  "mark_scheme": "any six from: equal pieces of the same cloth with the same volume of gravy (1); one stained piece washed in each type of powder (1); same mass of powder and volume of water (1); same temperature and same time (1); compare the stain that is left, for example by its area or colour (1); repeat the test (1); biological powder removes more because it contains enzymes that digest the stain (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-21.2.5",
+  "difficulty": "Intro",
+  "prompt": "What change does lactase make to milk?",
+  "options": [
+   "It breaks down lactose into amino acids and glucose",
+   "It joins glucose and galactose to make lactose",
+   "It breaks down lactose into glucose and galactose",
+   "It joins lactose to proteins so it can be filtered out"
+  ],
+  "answer": "C",
+  "explanation": "Lactose is a sugar made of two smaller sugars, glucose and galactose. Lactase breaks it down, so the milk becomes lactose-free. The products are simple sugars, not amino acids."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-21.2.5",
+  "difficulty": "ExamLevel",
+  "prompt": "In a dairy, milk flows slowly through a column of beads that have lactase attached to them. Why is the lactase attached to beads instead of being mixed into the milk?",
+  "options": [
+   "The enzyme is changed into galactose while it is on the beads",
+   "The enzyme can be used again and does not end up in the milk",
+   "The enzyme can be boiled on the beads without being denatured",
+   "The enzyme works without touching any lactose in the milk"
+  ],
+  "answer": "B",
+  "explanation": "Enzymes are not used up in reactions, so lactase held on beads can be used for many batches, and the milk does not have to be separated from it. The lactose must still touch the enzyme to be broken down."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-21.2.5",
+  "difficulty": "Standard",
+  "prompt": "A cat owner is told by a vet that her adult cat makes very little lactase and should be given only lactose-free milk.\n\nExplain why ordinary milk could make the cat ill and how lactase is used to make the milk suitable.",
+  "marks": 4,
+  "model_answer": "The cat cannot digest the lactose in ordinary milk, so the lactose stays in its intestine. Bacteria there use the lactose and this causes gas, pain and diarrhoea. To make lactose-free milk, lactase is added to the milk. It breaks down the lactose into glucose and galactose, which the cat can absorb.",
+  "mark_scheme": "lactose cannot be digested without lactase (1); lactose stays in the intestine and causes symptoms such as diarrhoea or gas (1); lactase is added to milk, or milk is passed over lactase (1); lactose is broken down to glucose and galactose, which can be absorbed (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-21.2.6",
+  "difficulty": "Standard",
+  "prompt": "Which row correctly matches a product made in fermenters with the type of organism that is used?",
+  "options": [
+   "Penicillin: genetically modified bacteria. Insulin: a fungus.",
+   "Mycoprotein: a virus. Insulin: genetically modified bacteria.",
+   "Penicillin: a fungus. Insulin: genetically modified bacteria.",
+   "Mycoprotein: genetically modified bacteria. Penicillin: a fungus."
+  ],
+  "answer": "C",
+  "explanation": "Penicillin is made by a fungus, and mycoprotein is the food made from the body of a different fungus. Human insulin can be made by bacteria that contain the human gene for insulin."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-21.2.6",
+  "difficulty": "Standard",
+  "prompt": "Air is filtered and a fermenter is cleaned with steam before a fungus is added to produce penicillin. Why?",
+  "options": [
+   "To remove the oxygen that would stop the fungus from respiring",
+   "To give the fungus a high temperature throughout the process",
+   "To stop other microorganisms from competing with the fungus",
+   "To supply the fungus with the water that it needs to grow"
+  ],
+  "answer": "C",
+  "explanation": "Unwanted microorganisms would use the nutrients and could make harmful substances in the product. The steam is used before the fungus is added, because such a high temperature would kill it."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-21.2.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Mycoprotein is a food that is rich in protein. It is made by growing a fungus in a fermenter that is about 50 m tall.\n\nDescribe how a fermenter is used to produce mycoprotein on a large scale.",
+  "marks": 5,
+  "model_answer": "The fermenter is first sterilised with steam, so that no other microorganisms can grow in it. The fungus is added to a liquid containing nutrients, such as glucose and a source of nitrogen. Sterile air is bubbled in to supply oxygen for aerobic respiration and to mix the contents. The temperature and pH are monitored and kept at the best values for growth. When there is enough fungus, it is removed from the fermenter, separated from the liquid and processed into food.",
+  "mark_scheme": "any five from: fermenter is sterilised (1); fungus is added to a solution of nutrients, such as glucose and ammonium ions (1); sterile air supplies oxygen for aerobic respiration (1); contents are mixed, by air bubbles or a stirrer (1); temperature is controlled, for example with a water jacket (1); pH is monitored and controlled (1); fungus is harvested, or separated from the liquid (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-21.2.7",
+  "difficulty": "Standard",
+  "prompt": "A fermenter full of rapidly growing bacteria has cold water flowing through a jacket around it. Why is the cold water needed?",
+  "options": [
+   "Cold water supplies oxygen to the bacteria",
+   "Cold water stops the bacteria from reproducing",
+   "Respiration by the bacteria releases heat",
+   "Bacteria need cold conditions to respire"
+  ],
+  "answer": "C",
+  "explanation": "Heat released by the respiration of so many bacteria would raise the temperature and denature their enzymes. The water jacket keeps the temperature at the optimum; it does not make the contents cold."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-21.2.7",
+  "difficulty": "ExamLevel",
+  "prompt": "During the growth of an aerobic fungus in a fermenter, the supply of air fails, but the other conditions are kept constant. Which change is most likely in the next hour?",
+  "options": [
+   "The concentration of oxygen falls and the fungus grows more slowly",
+   "The concentration of glucose falls faster and the fungus grows faster",
+   "The temperature rises quickly and the enzymes of the fungus are denatured",
+   "The concentration of oxygen rises and the fungus grows more slowly"
+  ],
+  "answer": "A",
+  "explanation": "The fungus continues to use the dissolved oxygen, but it is not being replaced. With less oxygen there is less aerobic respiration, so less energy is released for growth and less heat is produced."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-21.2.7",
+  "difficulty": "ExamLevel",
+  "prompt": "Bacteria are grown in a fermenter to make a protein. Probes measure the conditions all the time. Over 24 hours the pH falls from 7.0 to 6.9 and is then returned to 7.0 by a pump. The temperature is kept between 36 °C and 38 °C.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Suggest why the pH falls and what the pump adds to the fermenter.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why both pH and temperature must be controlled.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Explain why nutrients are supplied and why waste products are removed.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The bacteria produce acidic waste products, such as carbon dioxide or organic acids. The pump adds an alkali.\n(b) Enzymes in the bacteria work best at an optimum pH and temperature. If the pH changes too much or the temperature is too high, the enzymes are denatured. If the temperature is too low, the enzymes work slowly. Growth and production of the protein would then be slower.\n(c) Nutrients such as glucose are needed for respiration, and a source of nitrogen is needed to make proteins for growth. Waste products could be toxic and slow the growth of the bacteria.",
+  "mark_scheme": "(a) acidic waste products are released by the bacteria (1); the pump adds an alkali (1). (b) enzymes have an optimum pH and temperature (1); enzymes are denatured if the temperature is too high or the pH is unsuitable (1); reactions, growth or production would be slower (1). (c) nutrients are needed for respiration, growth or making proteins (1); waste products may be toxic or may slow growth (1)."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-21.3.1",
+  "difficulty": "Intro",
+  "prompt": "Which procedure is genetic modification?",
+  "options": [
+   "Placing sperm from a prize bull in the uterus of a cow",
+   "Inserting a jellyfish gene into the cells of a zebrafish",
+   "Crossing two tomato plants that both have large fruit",
+   "Taking cuttings from a plant that has attractive flowers"
+  ],
+  "answer": "B",
+  "explanation": "Genetic modification changes the genetic material of an organism by removing, changing or inserting individual genes. The other procedures are selective breeding, asexual reproduction and artificial insemination."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-21.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Scientists switch off one gene in a mushroom by deleting part of it, so that the mushroom does not turn brown when it is cut. No DNA from another species is used. Is this genetic modification?",
+  "options": [
+   "No, because mushrooms do not have genetic material",
+   "Yes, because an individual gene has been changed",
+   "Yes, because the mushroom now has extra genes",
+   "No, because no gene from another species was added"
+  ],
+  "answer": "B",
+  "explanation": "Genetic modification includes removing, changing or inserting individual genes. Inserting a gene from another species is only one of these three ways."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-21.3.1",
+  "difficulty": "Standard",
+  "prompt": "One team of scientists develops a potato with fewer dark patches by choosing and crossing the best plants for 15 years. Another team produces a similar potato in 2 years by removing one gene from the cells of a potato plant.\n\nState which team used genetic modification. Explain your answer, and give two other ways in which genes can be altered in genetic modification.",
+  "marks": 4,
+  "model_answer": "The second team used genetic modification, because it changed the genetic material of the potato directly by removing an individual gene. The first team used selective breeding. Genes can also be changed or inserted in genetic modification.",
+  "mark_scheme": "the second team (1); it changed the genetic material by removing an individual gene, or the first team only crossed plants (1); genes can be changed (1); genes can be inserted (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-21.3.3",
+  "difficulty": "Standard",
+  "prompt": "Why is the same restriction enzyme used to cut both the human DNA and the bacterial plasmid?",
+  "options": [
+   "It gives sticky ends that are complementary to each other",
+   "It gives sticky ends that repel one another in solution",
+   "It makes the bacteria take in the human gene faster",
+   "It joins the human gene to the DNA of the plasmid"
+  ],
+  "answer": "A",
+  "explanation": "The same enzyme cuts both pieces of DNA at the same base sequence, so the exposed bases at the ends can pair with each other. DNA ligase, not a restriction enzyme, then joins them."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-21.3.3",
+  "difficulty": "Standard",
+  "prompt": "Scientists try to make bacteria that produce human growth hormone. The gene and the plasmid have matching sticky ends, but no recombinant plasmids are formed because the pieces of DNA do not stay joined. What was most likely left out?",
+  "options": [
+   "Restriction enzyme",
+   "DNA ligase",
+   "Bacterial cells",
+   "Human DNA"
+  ],
+  "answer": "B",
+  "explanation": "DNA ligase joins the human DNA to the plasmid DNA to form a recombinant plasmid. The matching sticky ends show that the restriction enzyme has already worked."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-21.3.3",
+  "difficulty": "ExamLevel",
+  "prompt": "People with diabetes can be treated with human insulin that is made by genetically modified bacteria.\n\nOutline how the bacteria are modified and used to make human insulin.",
+  "marks": 6,
+  "model_answer": "The human gene for insulin is cut out of human DNA with a restriction enzyme, which leaves sticky ends. Bacterial plasmids are cut with the same restriction enzyme, so their sticky ends are complementary to those of the gene. DNA ligase joins the gene to the plasmid to form a recombinant plasmid. The recombinant plasmids are inserted into bacteria. The bacteria multiply, copying the plasmid each time, and they express the human gene to make human insulin.",
+  "mark_scheme": "any six from: human insulin gene is isolated using a restriction enzyme (1); plasmid is cut with the same restriction enzyme (1); complementary sticky ends are formed (1); DNA ligase joins the gene and the plasmid to form a recombinant plasmid (1); recombinant plasmids are inserted into bacteria (1); bacteria multiply (1); bacteria express the gene to make insulin (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-21.3.2",
+  "difficulty": "Intro",
+  "prompt": "A maize plant has been given a gene from a bacterium. The gene makes a protein that kills caterpillars that eat the leaves. Which purpose of genetic modification does this show?",
+  "options": [
+   "To improve nutritional qualities",
+   "To give resistance to insect pests",
+   "To give resistance to herbicides",
+   "To produce a human protein"
+  ],
+  "answer": "B",
+  "explanation": "Caterpillars are insects, so the inserted gene protects the crop against insect pests. Resistance to a herbicide would let the farmer spray weeds without harming the crop."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-21.3.2",
+  "difficulty": "Standard",
+  "prompt": "A field of genetically modified cotton is sprayed with a herbicide. The weeds die but the cotton is unharmed. What was the most likely genetic change to the cotton?",
+  "options": [
+   "A gene for resistance to the herbicide was inserted",
+   "A gene for resistance to insect pests was inserted",
+   "A gene that attracts insects to weeds was inserted",
+   "A gene for making the herbicide was inserted"
+  ],
+  "answer": "A",
+  "explanation": "With a resistance gene the crop survives the spray, while the weeds that compete with it are killed. A gene for resistance to insects would not protect the cotton from a herbicide."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-21.3.2",
+  "difficulty": "Standard",
+  "prompt": "Genetic modification has been used to produce the following organisms.\nP: bacteria that release a human blood-clotting protein\nQ: rice grains that contain a substance the body uses to make vitamin A\nR: soya plants that are not killed by weedkiller\n\nOutline the purpose of the genetic modification in each organism and state how it is useful to people.",
+  "marks": 6,
+  "model_answer": "In P, a human gene was inserted into bacteria so that they produce a human protein, which can be used to treat people whose blood does not clot properly. In Q, genes were inserted into rice to improve its nutritional qualities, which helps to prevent vitamin A deficiency. In R, a gene was inserted into soya to give it resistance to herbicides, so farmers can kill weeds without harming the crop and get a higher yield.",
+  "mark_scheme": "P: human gene inserted into bacteria to make a human protein (1); P: used to treat people who lack the protein (1); Q: genes inserted to improve nutritional quality (1); Q: helps to prevent vitamin A deficiency (1); R: gene inserted for resistance to herbicides (1); R: weeds can be killed without harming the crop, or yield is higher (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-21.3.4",
+  "difficulty": "Standard",
+  "prompt": "What is an advantage of growing maize that has been genetically modified to resist insect pests?",
+  "options": [
+   "The insects can never become resistant to the modified maize",
+   "The maize no longer needs mineral ions, water or sunlight",
+   "More insecticide is sprayed, so all of the insects are killed",
+   "Less insecticide is sprayed, so fewer harmless insects are killed"
+  ],
+  "answer": "D",
+  "explanation": "The maize makes its own protection, so the farmer can save money on insecticide and does less harm to other insects. Insect pests can still evolve resistance, which is a possible disadvantage."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-21.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Herbicide-resistant soya is grown near wild plants that are closely related to it. Which possible disadvantage worries ecologists most?",
+  "options": [
+   "Pollen may turn the wild plants into soya in one season",
+   "The soya may lose all of its genes to the wild plants",
+   "The herbicide may give the soya a gene for resistance",
+   "Pollen may transfer the resistance gene to the wild plants"
+  ],
+  "answer": "D",
+  "explanation": "If the soya pollinates a closely related wild plant, the offspring may inherit resistance and become weeds that are hard to control. The herbicide does not cause the resistance; the gene was inserted by scientists."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-21.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A farming region is deciding whether to grow a genetically modified rice that has a higher vitamin content and resistance to insect pests. The seed is sold by a single company.\n\nDiscuss the advantages and disadvantages of growing this rice.",
+  "marks": 5,
+  "model_answer": "The rice could improve the health of people who do not get enough vitamins from their diet. Resistance to insects would give a higher yield, and farmers would need less insecticide, which saves money and does less harm to other insects. However, the seed may be expensive, and farmers would depend on one company. The inserted genes could spread to wild rice by pollination. If all farmers grow the same variety, biodiversity may fall, and insect pests could evolve resistance.",
+  "mark_scheme": "any five from: advantage: improves nutrition or reduces vitamin deficiency (1); advantage: higher yield because less is eaten by insects (1); advantage: less insecticide, which saves money or protects other insects (1); disadvantage: seed may be expensive, or farmers depend on one company (1); disadvantage: genes may spread to wild plants (1); disadvantage: loss of biodiversity or of traditional varieties (1); disadvantage: pests may become resistant, or harmless insects may be harmed (1)"
+ }
+]

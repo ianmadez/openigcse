@@ -1,0 +1,1593 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.1.3",
+  "difficulty": "Intro",
+  "prompt": "A goalkeeper sees the ball leave a striker's foot. She steps sideways, bends her knees and stretches out both arms in one smooth movement. What does her nervous system do to make this possible?",
+  "options": [
+   "It carries hormones to the muscles in the blood plasma",
+   "It pulls on the tendons so that the bones can move",
+   "It coordinates many muscles so that they work together",
+   "It supplies the muscles with the glucose they respire"
+  ],
+  "answer": "C",
+  "explanation": "The nervous system coordinates the body: it sends impulses to many muscles so that they act together at the right time. The muscles, not the nervous system, pull on the tendons."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.1.3",
+  "difficulty": "Standard",
+  "prompt": "After an injury to part of his brain, a patient's breathing rate stays the same whether he is resting or walking upstairs. Which role of the nervous system has been lost?",
+  "options": [
+   "Detecting light and sound from the patient's surroundings",
+   "Releasing the energy needed by the breathing muscles",
+   "Exchanging oxygen and carbon dioxide in the alveoli",
+   "Regulating a body function to match the body's needs"
+  ],
+  "answer": "D",
+  "explanation": "As well as coordinating movement, the nervous system regulates body functions such as breathing rate. Here the breathing muscles still work, but the rate is no longer adjusted."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-14.1.3",
+  "difficulty": "Standard",
+  "prompt": "A cyclist sees a traffic light turn red. She squeezes both brakes, puts one foot on the ground and stops. Over the next two minutes her breathing rate and heart rate fall.\n\nUse this information to describe the role of the nervous system.",
+  "marks": 3,
+  "model_answer": "Her nervous system receives information about the red light from her eyes. It then coordinates her response, sending impulses to the muscles of her hands and leg so that they act together to stop the bicycle. It also regulates body functions, lowering her breathing rate and heart rate now that she is no longer exercising.",
+  "mark_scheme": "receives information about a stimulus, the red light (1); coordinates the actions of different muscles, such as those in the hands and leg (1); regulates body functions, such as breathing rate or heart rate (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.1.4",
+  "difficulty": "Intro",
+  "prompt": "A drawing of a neurone has a large cell body at one end, with many short branches around it. A single long fibre leads from the cell body and ends on the fibres of a muscle. Which type of cell is it?",
+  "options": [
+   "Receptor cell",
+   "Motor neurone",
+   "Relay neurone",
+   "Sensory neurone"
+  ],
+  "answer": "B",
+  "explanation": "A motor neurone has its cell body at one end and a long axon that ends at an effector, here a muscle. A sensory neurone has its cell body on a side branch part of the way along."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.1.4",
+  "difficulty": "Standard",
+  "prompt": "A student is shown an unlabelled drawing of one neurone and says that it is a sensory neurone. Which feature of the drawing best supports this?",
+  "options": [
+   "The whole of the cell is short and lies inside the spinal cord",
+   "The fibre ends in branches that are in contact with a gland",
+   "The cell body is on a side branch, part way along the fibre",
+   "The cell body is at the end of the fibre, in the spinal cord"
+  ],
+  "answer": "C",
+  "explanation": "In a sensory neurone the cell body sits to one side of a long fibre. A cell body at the end of the fibre, or a fibre ending at a gland, points to a motor neurone. A short cell inside the spinal cord is a relay neurone."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-14.1.4",
+  "difficulty": "Standard",
+  "prompt": "Three neurones, P, Q and R, are found in one arm and the spinal cord.\nP: a short neurone that lies completely inside the spinal cord.\nQ: runs from the skin of a finger to the spinal cord. Its cell body is on a side branch, just outside the spinal cord.\nR: has its cell body inside the spinal cord and ends in the biceps muscle.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Identify the types of neurone P, Q and R.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Give two pieces of evidence from the description that support your answer for R.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) P is a relay neurone, Q is a sensory neurone and R is a motor neurone.\n(b) Its cell body is in the central nervous system, at one end of the cell, and its fibre ends in a muscle, which is an effector.",
+  "mark_scheme": "(a) P: relay neurone (1); Q: sensory neurone (1); R: motor neurone (1)\n(b) cell body is in the spinal cord or central nervous system (1); fibre ends in a muscle or effector (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.1.5",
+  "difficulty": "Standard",
+  "prompt": "A child paddling in the sea steps on a broken shell and her foot lifts at once. In which order do the impulses pass through the parts of the reflex arc?",
+  "options": [
+   "Effector, sensory neurone, relay neurone, motor neurone, receptor",
+   "Receptor, sensory neurone, relay neurone, motor neurone, effector",
+   "Receptor, motor neurone, relay neurone, sensory neurone, effector",
+   "Receptor, relay neurone, sensory neurone, motor neurone, effector"
+  ],
+  "answer": "B",
+  "explanation": "The receptor in the skin detects the stimulus. Sensory neurones carry impulses to the spinal cord, relay neurones pass them on, and motor neurones carry them to the effector, a leg muscle."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.1.5",
+  "difficulty": "ExamLevel",
+  "prompt": "An accident cuts all the motor neurones to a man's left hand, but the sensory neurones are not harmed. His left hand then touches a hot oven door. What happens?",
+  "options": [
+   "He feels no pain and the hand does not pull away",
+   "He feels pain but the hand does not pull away",
+   "The hand pulls away but he does not feel pain",
+   "He feels pain and the hand pulls away slowly"
+  ],
+  "answer": "B",
+  "explanation": "The receptors and sensory neurones still work, so impulses reach the central nervous system and he feels pain. No impulses can reach the muscles of the hand because the motor neurones are cut."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-14.1.5",
+  "difficulty": "Standard",
+  "prompt": "A crumb touches the lining of a woman's windpipe and she coughs. Coughing is a reflex.\n\nDescribe the path taken by the impulses in this reflex arc, from the stimulus to the response.",
+  "marks": 5,
+  "model_answer": "The crumb is detected by receptors in the lining of the windpipe. Impulses travel along a sensory neurone to the central nervous system, where they pass to a relay neurone. The relay neurone passes them to a motor neurone, which carries them to the effectors, the breathing muscles. These contract and she coughs.",
+  "mark_scheme": "receptors in the lining of the windpipe detect the crumb (1); sensory neurone carries impulses to the central nervous system (1); relay neurone passes impulses on, within the central nervous system (1); motor neurone carries impulses away from the central nervous system (1); effector is the breathing muscles, which contract (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.1.6",
+  "difficulty": "Standard",
+  "prompt": "Which of these is a reflex action?",
+  "options": [
+   "Saliva being released when lemon juice touches the tongue",
+   "A tennis player choosing to hit the ball down the line",
+   "A driver pressing the brake pedal at a red traffic light",
+   "A passenger raising her arm to stop an approaching bus"
+  ],
+  "answer": "A",
+  "explanation": "The salivary glands respond automatically, without any decision, so this is a reflex with glands as the effectors. The other actions may be quick, but each one is a conscious, learned choice."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.1.6",
+  "difficulty": "Standard",
+  "prompt": "A runner's ankle starts to twist on a loose stone. Muscles in her leg contract to straighten it before she is aware of the problem. Why is it an advantage that this response is a reflex action?",
+  "options": [
+   "The muscles contract with more force than usual",
+   "The muscles can contract without using any energy",
+   "The muscles contract without needing any impulses",
+   "The muscles act sooner, so injury is less likely"
+  ],
+  "answer": "D",
+  "explanation": "A reflex is automatic and rapid because it does not wait for a conscious decision. The muscles still need impulses and energy; the advantage is the short time before they respond."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-14.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "In an eye test, a small puff of air is blown at a volunteer's eye. The eyelids close 0.04 s after the puff. In a second test, the volunteer presses a button when a lamp comes on. The button is pressed 0.25 s after the lamp lights.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate how much longer the volunteer took to press the button than to blink.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why the blink is described as a reflex action, but pressing the button is not.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "The puff of air also makes the eye produce tears. State the type of effector that responds.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) 0.25 s - 0.04 s = 0.21 s\n(b) The blink is automatic: the volunteer does not decide to do it, and it is very rapid. It links a stimulus, the puff of air, with a response by the eyelid muscles. Pressing the button is a voluntary action because the volunteer has to think and decide to do it, which takes more time.\n(c) A gland.",
+  "mark_scheme": "(a) 0.21 s (1)\n(b) blink is automatic or does not involve conscious thought (1); blink is rapid (1); pressing the button is voluntary or needs a conscious decision (1)\n(c) gland (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.1.7",
+  "difficulty": "Intro",
+  "prompt": "In a photograph of brain tissue taken with an electron microscope, one place is labelled 'synapse'. What is found at this place?",
+  "options": [
+   "The cell body of one neurone",
+   "The long fibre of one neurone",
+   "A junction between two neurones",
+   "A layer of fat around a neurone"
+  ],
+  "answer": "C",
+  "explanation": "A synapse is a junction between two neurones. It is a place where neurones meet, not a part of a single neurone."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.1.7",
+  "difficulty": "Standard",
+  "prompt": "In one simple reflex arc, a single sensory neurone, a single relay neurone and a single motor neurone are arranged in a line. How many synapses are there between these neurones?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "5"
+  ],
+  "answer": "B",
+  "explanation": "A synapse is a junction between two neurones. There is one between the sensory and relay neurones and one between the relay and motor neurones. The common mistake is to count the neurones instead of the junctions."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-14.1.7",
+  "difficulty": "Standard",
+  "prompt": "A student writes: 'A synapse is a very short neurone. It joins the ends of two longer neurones firmly together, like glue.'\n\nCorrect the two mistakes in this statement.",
+  "marks": 2,
+  "model_answer": "A synapse is not a neurone. It is the junction between two neurones. The neurones are not joined together, because there is a very small gap between them.",
+  "mark_scheme": "a synapse is a junction between two neurones, not a neurone itself (1); the two neurones do not touch or there is a small gap between them (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.1.8",
+  "difficulty": "Standard",
+  "prompt": "Where in a synapse are the receptor proteins found?",
+  "options": [
+   "On the membrane of the neurone before the gap",
+   "Dissolved in the fluid that fills the synaptic gap",
+   "Inside the vesicles of the neurone before the gap",
+   "On the membrane of the neurone after the gap"
+  ],
+  "answer": "D",
+  "explanation": "Receptor proteins are part of the membrane of the next neurone, facing the gap. This is where neurotransmitter molecules bind after crossing. The vesicles contain neurotransmitter, not receptor proteins."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.1.8",
+  "difficulty": "ExamLevel",
+  "prompt": "Under an electron microscope, one side of a synapse is seen to contain many tiny round sacs. The other side has none. What do the sacs contain, and in which neurone are they found?",
+  "options": [
+   "Neurotransmitter, in the neurone that receives the impulse",
+   "Receptor proteins, in the neurone that receives the impulse",
+   "Neurotransmitter, in the neurone that brings the impulse",
+   "Receptor proteins, in the neurone that brings the impulse"
+  ],
+  "answer": "C",
+  "explanation": "The sacs are vesicles. They hold neurotransmitter molecules and are found only at the end of the neurone that brings the impulse to the synapse."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-14.1.8",
+  "difficulty": "Standard",
+  "prompt": "A class has two lumps of clay, some small plastic bags, a handful of tiny beads and some paper clips. They use them to build a model of a synapse, with the two lumps of clay as the ends of two neurones.\n\nDescribe how the model should be arranged so that it shows the structure of a synapse correctly.",
+  "marks": 4,
+  "model_answer": "The two lumps of clay should be placed close together but not touching, to leave a synaptic gap. The beads represent neurotransmitter molecules. They should be put inside the small bags, which represent vesicles, and the bags should be placed inside the end of the first neurone only. The paper clips represent receptor proteins and should be fixed to the surface of the second neurone, facing the gap.",
+  "mark_scheme": "small space left between the two pieces of clay as the synaptic gap (1); beads used as neurotransmitter molecules inside the bags, which are vesicles (1); vesicles placed inside the end of the first neurone only (1); paper clips used as receptor proteins on the surface of the second neurone, facing the gap (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.1.9",
+  "difficulty": "Standard",
+  "prompt": "Neurotransmitter molecules have just diffused across a synaptic gap. What happens next?",
+  "options": [
+   "They enter the nucleus of the next neurone",
+   "They are released from vesicles in the next neurone",
+   "They bind with receptor proteins on the next neurone",
+   "They pass along the fibre of the next neurone"
+  ],
+  "answer": "C",
+  "explanation": "The molecules bind with receptor proteins on the next neurone, and this stimulates a new impulse. The neurotransmitter itself does not travel along the next neurone."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.1.9",
+  "difficulty": "ExamLevel",
+  "prompt": "A plant poison has molecules that fit into the receptor proteins at a synapse. They block the receptor proteins but do not stimulate an impulse. An impulse now arrives at the synapse. What happens?",
+  "options": [
+   "Neurotransmitter is released, but no impulse starts in the next neurone",
+   "Neurotransmitter stays in the vesicles, so no impulse starts in the next neurone",
+   "Neurotransmitter is released, but it cannot diffuse into the synaptic gap",
+   "Neurotransmitter is released, and it starts an impulse in the first neurone"
+  ],
+  "answer": "A",
+  "explanation": "The poison acts only on the receptor proteins, so release and diffusion happen as normal. With the receptor proteins blocked, neurotransmitter cannot bind and the next neurone is not stimulated."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-14.1.9",
+  "difficulty": "ExamLevel",
+  "prompt": "A toxin made by one species of bacterium enters neurones. It prevents vesicles from releasing their contents.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe what normally happens at a synapse after an impulse arrives.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Explain the effect of the toxin on the next neurone.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The impulse stimulates vesicles to release neurotransmitter molecules into the synaptic gap. These molecules diffuse across the gap and bind with receptor proteins on the next neurone. This stimulates an impulse in the next neurone.\n(b) No neurotransmitter reaches the receptor proteins on the next neurone, so nothing binds with them and no impulse is stimulated.",
+  "mark_scheme": "(a) neurotransmitter released from vesicles into the synaptic gap (1); neurotransmitter diffuses across the gap (1); neurotransmitter binds with receptor proteins on the next neurone (1); an impulse is stimulated in the next neurone (1)\n(b) no neurotransmitter binds with the receptor proteins (1); no impulse is stimulated in the next neurone (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.1.10",
+  "difficulty": "Intro",
+  "prompt": "Impulses pass from sensory neurones to relay neurones, but never from relay neurones back to sensory neurones. What makes sure of this?",
+  "options": [
+   "The effectors at the end of the arc",
+   "The synapses between the neurones",
+   "The receptors in the sense organs",
+   "The length of the neurone fibres"
+  ],
+  "answer": "B",
+  "explanation": "Synapses allow impulses to cross in one direction only, so impulses cannot pass back to the neurone they came from."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.1.10",
+  "difficulty": "ExamLevel",
+  "prompt": "A scientist stimulates the middle of a neurone's fibre. Impulses travel along the fibre in both directions, but they are passed on to another neurone at only one end. What is the best explanation?",
+  "options": [
+   "Only one end has vesicles that release neurotransmitter",
+   "Only one end of the fibre is long enough to carry impulses",
+   "Impulses moving in the wrong direction run out of energy",
+   "Impulses can cross a synapse only if they come from the brain"
+  ],
+  "answer": "A",
+  "explanation": "Neurotransmitter is stored at only one side of a synapse. An impulse that reaches the other end of the neurone has nothing to carry it across the gap, so synapses make the impulses travel one way."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-14.1.10",
+  "difficulty": "Standard",
+  "prompt": "Neurone 1 meets neurone 2 at a synapse. An impulse can pass from neurone 1 to neurone 2, but not from neurone 2 to neurone 1.\n\nState the general rule about synapses that this shows, and use the structure of a synapse to explain it.",
+  "marks": 3,
+  "model_answer": "Synapses ensure that impulses travel in one direction only. Vesicles containing neurotransmitter are found only in the end of neurone 1, and the receptor proteins that the neurotransmitter binds with are found only on neurone 2.",
+  "mark_scheme": "synapses ensure impulses travel in one direction only (1); vesicles of neurotransmitter are only in neurone 1 (1); receptor proteins are only on neurone 2 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.2.1",
+  "difficulty": "Intro",
+  "prompt": "After a heavy cold, a cook cannot tell a bottle of vanilla essence from a bottle of water by sniffing them. The receptor cells in which sense organ are not working properly?",
+  "options": [
+   "Nose",
+   "Skin",
+   "Ear",
+   "Eye"
+  ],
+  "answer": "A",
+  "explanation": "Smells are chemicals in the air. The nose contains receptor cells that respond to chemicals."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.2.1",
+  "difficulty": "Standard",
+  "prompt": "Why is the skin described as a sense organ?",
+  "options": [
+   "It has glands that release sweat when stimuli such as heat are detected",
+   "It has groups of muscle cells that respond to stimuli such as touch",
+   "It has blood vessels that carry stimuli such as touch to the brain",
+   "It has groups of receptor cells that respond to stimuli such as touch"
+  ],
+  "answer": "D",
+  "explanation": "A sense organ is a group of receptor cells that respond to specific stimuli. Skin does have muscles, blood vessels and glands, but these are not what makes it a sense organ."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-14.2.1",
+  "difficulty": "Standard",
+  "prompt": "A visitor walks through a night market with her eyes closed. She hears a drum, feels heat from a grill on her cheek and smells fresh coffee.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "For each of the three things she notices, name the stimulus that her receptor cells respond to and the sense organ involved.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why her ears do not respond to the smell of the coffee.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The drum: sound, detected by the ear. The grill: temperature, detected by the skin. The coffee: chemicals, detected by the nose.\n(b) Receptor cells respond only to a specific stimulus. The receptor cells in the ear respond to sound and not to chemicals.",
+  "mark_scheme": "(a) sound and ear (1); temperature and skin (1); chemicals and nose (1)\n(b) receptor cells respond to specific stimuli (1); those in the ear respond to sound, not to chemicals (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.2.2",
+  "difficulty": "Standard",
+  "prompt": "A student examines a section cut through a sheep's eye. She points to a transparent, curved layer at the very front of the eye that joins the tough white outer coat on each side. Which structure is it?",
+  "options": [
+   "Retina",
+   "Lens",
+   "Iris",
+   "Cornea"
+  ],
+  "answer": "D",
+  "explanation": "The cornea is the clear front part of the outer coat. The lens is also transparent, but it lies inside the eye, behind the pupil."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.2.2",
+  "difficulty": "Intro",
+  "prompt": "On a side view of the inside of an eye, a label line ends at the exact point at the back of the eye where the optic nerve leaves. Which structure is labelled?",
+  "options": [
+   "Blind spot",
+   "Cornea",
+   "Lens",
+   "Pupil"
+  ],
+  "answer": "A",
+  "explanation": "The optic nerve leaves the eye at the blind spot. There are no receptor cells there. The other three structures are all towards the front of the eye."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-14.2.2",
+  "difficulty": "Standard",
+  "prompt": "A diagram of an eye has four labels.\nP: a coloured ring of tissue near the front of the eye.\nQ: a dark circle in the centre of P.\nR: a thin layer lining the inside of the back of the eye.\nS: a thick bundle of fibres leaving the back of the eye.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Name P, Q, R and S.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "A student says that Q is 'a black disc of tissue'. Explain why this is wrong.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) P is the iris, Q is the pupil, R is the retina and S is the optic nerve.\n(b) The pupil is not made of tissue. It is a hole in the centre of the iris that light passes through.",
+  "mark_scheme": "(a) P: iris (1); Q: pupil (1); R: retina (1); S: optic nerve (1)\n(b) it is a hole or gap in the iris (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.2.3",
+  "difficulty": "Standard",
+  "prompt": "The lens of a patient's eye has been removed and not replaced. Which job can this eye no longer do properly?",
+  "options": [
+   "Focus light from objects on to the retina",
+   "Carry impulses from the retina to the brain",
+   "Control how much light enters the pupil",
+   "Detect light that falls on the retina"
+  ],
+  "answer": "A",
+  "explanation": "The lens focuses light on to the retina. The iris still controls how much light enters, the retina still detects it and the optic nerve still carries the impulses."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.2.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Tests on one eye show that light is focused correctly on the retina and that the light receptors respond. However, the patient sees nothing with this eye. Which part is most likely to be damaged?",
+  "options": [
+   "Optic nerve",
+   "Cornea",
+   "Lens",
+   "Iris"
+  ],
+  "answer": "A",
+  "explanation": "The cornea, iris and lens must be working because a focused image reaches the retina. If the receptors respond but nothing is seen, the impulses are not reaching the brain along the optic nerve."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-14.2.3",
+  "difficulty": "Standard",
+  "prompt": "A diver looks at a bright yellow fish on a coral reef.\n\nDescribe what each of these parts of her eye does so that she sees the fish clearly: cornea, iris, lens, retina and optic nerve.",
+  "marks": 5,
+  "model_answer": "The cornea refracts light from the fish as it enters the eye. The iris controls how much of this light enters through the pupil. The lens focuses the light on to the retina. The retina contains light receptors, some of which are sensitive to light of different colours, so the yellow is detected. The optic nerve carries impulses from the retina to the brain.",
+  "mark_scheme": "cornea refracts light (1); iris controls how much light enters the pupil (1); lens focuses light on to the retina (1); retina contains light receptors, some sensitive to different colours (1); optic nerve carries impulses to the brain (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.2.5",
+  "difficulty": "Standard",
+  "prompt": "A woman steps out of a dark cinema into bright sunshine. What happens to the muscles in her iris?",
+  "options": [
+   "The circular muscles contract and the radial muscles relax",
+   "The radial muscles contract and the circular muscles relax",
+   "The circular muscles and the radial muscles both contract",
+   "The circular muscles and the radial muscles both relax"
+  ],
+  "answer": "A",
+  "explanation": "In bright light the circular muscles contract and the radial muscles relax, which makes the pupil narrower. The two sets of muscles are antagonistic, so they do not contract together."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.2.5",
+  "difficulty": "ExamLevel",
+  "prompt": "Eye drops used in a clinic stop the circular muscles of the iris from contracting. The patient then walks into bright light. What is the effect?",
+  "options": [
+   "The pupil becomes narrow, because the ciliary muscles contract",
+   "The pupil stays wide, so too much light reaches the retina",
+   "The pupil becomes narrow, because the radial muscles contract",
+   "The pupil stays narrow, so too little light reaches the retina"
+  ],
+  "answer": "B",
+  "explanation": "Contraction of the circular muscles is what makes the pupil narrower. If they cannot contract, the pupil stays wide in bright light. Radial muscles have the opposite effect and widen the pupil."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-14.2.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A caver's lamp goes out, leaving only a faint light from the cave entrance.\n\nExplain what happens in the irises of the caver's eyes, and why the muscles involved are described as antagonistic.",
+  "marks": 5,
+  "model_answer": "In the dim light the radial muscles in the iris contract and the circular muscles relax. This makes the pupil wider, so more light enters the eye and reaches the retina. The muscles are antagonistic because they have opposite effects on the pupil: when one set contracts, the other relaxes.",
+  "mark_scheme": "radial muscles contract (1); circular muscles relax (1); pupil becomes wider or dilates (1); more light enters the eye (1); antagonistic because the two sets have opposite effects, or one contracts as the other relaxes (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.2.4",
+  "difficulty": "Standard",
+  "prompt": "The same person's pupils were measured in three places in one house. The pupil diameter was 3 mm in the kitchen, 7 mm in the cellar and 5 mm in the hall. What is the order of light intensity, from brightest to dimmest?",
+  "options": [
+   "Kitchen, cellar, hall",
+   "Cellar, hall, kitchen",
+   "Hall, cellar, kitchen",
+   "Kitchen, hall, cellar"
+  ],
+  "answer": "D",
+  "explanation": "The brighter the light, the smaller the pupil. The kitchen, with the smallest pupil diameter, is the brightest and the cellar is the dimmest."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.2.4",
+  "difficulty": "Intro",
+  "prompt": "Why is it useful for the pupil to become smaller in very bright light?",
+  "options": [
+   "It lets more light into the eye to give a brighter image",
+   "It helps to protect the retina from damage by too much light",
+   "It helps to stop the surface of the eye from drying out",
+   "It lets the lens change shape to focus on near objects"
+  ],
+  "answer": "B",
+  "explanation": "A smaller pupil lets less light into the eye, which protects the light receptors in the retina."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-14.2.4",
+  "difficulty": "Standard",
+  "prompt": "A lamp is moved towards a volunteer's face in a dim room. With the lamp 2.0 m away, the diameter of each pupil is 5.5 mm. With the lamp 0.5 m away, it is 2.5 mm.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe how light intensity at the eye and pupil diameter change as the lamp is moved closer.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why each pupil diameter suits the light conditions at the time.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) The light intensity at the eye increases, and the pupil diameter decreases from 5.5 mm to 2.5 mm.\n(b) In dim light the wide pupil lets in more light, so that enough reaches the retina for the volunteer to see. In bright light the narrow pupil lets in less light, so that the retina is not damaged.",
+  "mark_scheme": "(a) light intensity increases (1); pupil diameter decreases, by 3.0 mm (1)\n(b) wide pupil lets in more light, so the volunteer can see in dim light (1); narrow pupil lets in less light, so the retina is protected (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.2.6",
+  "difficulty": "Standard",
+  "prompt": "A farmer looks up from his phone to a tractor on a distant hill. Which changes let him see the tractor clearly?",
+  "options": [
+   "Ciliary muscles contract, suspensory ligaments tighten, lens becomes thinner",
+   "Ciliary muscles contract, suspensory ligaments slacken, lens becomes thicker",
+   "Ciliary muscles relax, suspensory ligaments slacken, lens becomes thicker",
+   "Ciliary muscles relax, suspensory ligaments tighten, lens becomes thinner"
+  ],
+  "answer": "D",
+  "explanation": "For a distant object the ciliary muscles relax. This puts tension on the suspensory ligaments, which pull the lens into a thinner shape. It is easy to assume that contracting muscles tighten the ligaments, but the opposite is true."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.2.6",
+  "difficulty": "ExamLevel",
+  "prompt": "With age, the lens of the eye becomes stiff and can no longer become thicker. Which task becomes difficult, and why?",
+  "options": [
+   "Watching a distant ship, because light is not refracted enough",
+   "Threading a needle, because light is refracted too much",
+   "Watching a distant ship, because light is refracted too much",
+   "Threading a needle, because light is not refracted enough"
+  ],
+  "answer": "D",
+  "explanation": "Light from a near object must be refracted more to be focused on the retina, and this needs a thicker lens. A thin lens is the right shape for viewing distant objects, so those are still seen clearly."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-14.2.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A jeweller looks away from the window at the far end of her shop and begins to examine a gemstone held 20 cm from her eyes.\n\nExplain how her eyes change so that the gemstone is in focus.",
+  "marks": 5,
+  "model_answer": "The ciliary muscles contract, which reduces the tension in the suspensory ligaments. The lens is no longer pulled thin, so it becomes thicker and more curved. The thicker lens refracts light more, so the light from the near gemstone is focused on the retina.",
+  "mark_scheme": "ciliary muscles contract (1); tension in the suspensory ligaments decreases or they slacken (1); lens becomes thicker or more curved (1); light is refracted more (1); light is focused on the retina (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.2.7",
+  "difficulty": "Standard",
+  "prompt": "Which description of the light receptors at the fovea is correct?",
+  "options": [
+   "Many cones and no rods",
+   "Many rods and many cones",
+   "Many rods and no cones",
+   "No rods and no cones"
+  ],
+  "answer": "A",
+  "explanation": "The fovea contains tightly packed cones and no rods. The part of the retina with neither type of receptor is the blind spot."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.2.7",
+  "difficulty": "ExamLevel",
+  "prompt": "The numbers of light receptors in 1 mm² of a human retina were counted at three positions.\nPosition 1: no rods and no cones\nPosition 2: no rods and 150 000 cones\nPosition 3: 120 000 rods and 5 000 cones\nWhat are the three positions?",
+  "options": [
+   "1 is the blind spot, 2 is the fovea, 3 is towards the edge",
+   "1 is the blind spot, 2 is towards the edge, 3 is the fovea",
+   "1 is the fovea, 2 is the blind spot, 3 is towards the edge",
+   "1 is towards the edge, 2 is the fovea, 3 is the blind spot"
+  ],
+  "answer": "A",
+  "explanation": "The blind spot has no receptors, the fovea has only cones, and the rest of the retina has mostly rods with a few cones."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-14.2.7",
+  "difficulty": "Standard",
+  "prompt": "Describe how the numbers of rods and cones change along a line drawn across the retina from the fovea towards the edge of the retina. Assume that the line does not cross the blind spot.",
+  "marks": 4,
+  "model_answer": "At the fovea there are only cones, and they are packed very closely together. Moving away from the fovea, the number of cones falls sharply so that there are few of them. There are no rods at the fovea, but there are large numbers of rods in the rest of the retina.",
+  "mark_scheme": "cones are most concentrated at the fovea (1); few cones away from the fovea (1); no rods at the fovea (1); many rods in the rest of the retina (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.2.8",
+  "difficulty": "Standard",
+  "prompt": "On a moonless night, a camper can make out the shapes of tents but cannot tell what colour they are. Why?",
+  "options": [
+   "Only one of the three kinds of cone responds to such dim light",
+   "Only the cones are sensitive enough to respond to such dim light",
+   "The rods and the cones both stop responding in such dim light",
+   "Only the rods are sensitive enough to respond to such dim light"
+  ],
+  "answer": "D",
+  "explanation": "Rods are much more sensitive than cones, so they work in dim light, but they do not give colour vision. If no receptors responded, the camper would see nothing at all."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.2.8",
+  "difficulty": "ExamLevel",
+  "prompt": "In one man, the rods and two of the three kinds of cone work normally. The third kind of cone does not work. How is his sight most likely to be affected?",
+  "options": [
+   "He sees only black, white and grey in all light",
+   "He confuses some colours when the light is bright",
+   "He cannot see any objects when the light is bright",
+   "He cannot see any objects when the light is dim"
+  ],
+  "answer": "B",
+  "explanation": "Each kind of cone absorbs light of different colours. With two kinds working he can still see many colours, but he confuses some of them. Night vision depends on rods, so it is not affected."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-14.2.8",
+  "difficulty": "ExamLevel",
+  "prompt": "The night monkey of South America feeds in the dark. Its retina contains a very large number of rods, very few cones and only one kind of cone. The human retina contains three kinds of cone.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain the advantage to the night monkey of having a very large number of rods.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why humans can see many colours but the night monkey cannot.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) Rods are more sensitive to light than cones, so they respond in very dim light. This lets the monkey see at night to find food.\n(b) Colour vision depends on cones. Humans have three kinds of cone, and each kind absorbs light of different colours. The monkey has only one kind, so it cannot distinguish one colour from another.",
+  "mark_scheme": "(a) rods are more sensitive to light or respond to low light intensity (1); so the monkey can see at night (1)\n(b) cones are needed for colour vision (1); humans have three kinds of cone, each absorbing light of different colours (1); the monkey's single kind of cone cannot distinguish between colours (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.2.9",
+  "difficulty": "Intro",
+  "prompt": "Where is the fovea in a diagram of the human eye?",
+  "options": [
+   "In the retina, at the point where the optic nerve leaves",
+   "In the iris, around the edge of the opening of the pupil",
+   "In the retina, at the back of the eye, in line with the pupil",
+   "In the lens, on the surface that is nearest to the cornea"
+  ],
+  "answer": "C",
+  "explanation": "The fovea is a small area of the retina directly opposite the pupil and lens. The point where the optic nerve leaves is the blind spot."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.2.9",
+  "difficulty": "Standard",
+  "prompt": "When you read a line of small print, your eyes keep moving along the line. What does this achieve?",
+  "options": [
+   "It keeps the image of the words you are reading on the fovea",
+   "It keeps the image of the words you are reading on the cornea",
+   "It keeps the image of the words you are reading on the optic nerve",
+   "It keeps the image of the words you are reading on the blind spot"
+  ],
+  "answer": "A",
+  "explanation": "The fovea gives the most detailed vision. Moving the eyes keeps each word focused on this small area. An image that falls on the blind spot is not seen at all."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-14.2.9",
+  "difficulty": "Standard",
+  "prompt": "An eye disease destroys the receptor cells at the fovea but leaves the rest of the retina healthy.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Describe the position of the fovea in the eye.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why a person with this disease finds it hard to recognise faces.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Suggest why the person can still notice a car approaching from one side.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) It is in the retina, at the back of the eye, directly in line with the centre of the pupil and lens.\n(b) The fovea is the part of the retina that gives detailed vision. Without it, the fine details of a face cannot be seen, even when the person looks straight at it.\n(c) Light from the car falls on a part of the retina away from the fovea, where the receptor cells are still working.",
+  "mark_scheme": "(a) in the retina (1); at the back of the eye in line with the pupil or lens (1)\n(b) the fovea gives the most detailed or sharpest vision (1); so fine details of the face cannot be seen (1)\n(c) the image falls on another part of the retina, where receptors still work (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.3.1",
+  "difficulty": "Standard",
+  "prompt": "Four substances found in the human body are described. Which one is a hormone?",
+  "options": [
+   "It is made in a gland, passes along a duct and digests starch in the mouth",
+   "It is absorbed in the intestine, travels in the blood and is respired by muscles",
+   "It is released by a neurone, crosses a tiny gap and stimulates an impulse",
+   "It is made in a gland, travels in the blood and changes how the kidneys work"
+  ],
+  "answer": "D",
+  "explanation": "A hormone is made by a gland, carried by the blood and alters the activity of target organs. The others describe an enzyme in saliva, a neurotransmitter and glucose."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.3.1",
+  "difficulty": "Standard",
+  "prompt": "Blood carries one hormone to every organ in the body, but only the bones respond to it. What is the best explanation?",
+  "options": [
+   "The bones are the target organs of the hormone",
+   "The bones are the gland that makes the hormone",
+   "The bones receive more blood than other organs",
+   "The bones are the first organs the blood reaches"
+  ],
+  "answer": "A",
+  "explanation": "A hormone travels all round the body in the blood, but it alters the activity of only its target organs."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-14.3.1",
+  "difficulty": "ExamLevel",
+  "prompt": "Scientists discover a new substance in the blood of salmon. They think that it is a hormone.\n\nDescribe the evidence they would need to collect to show that they are right.",
+  "marks": 4,
+  "model_answer": "They would need to find the gland that produces the substance. They would need to show that it is carried from the gland to other parts of the body in the blood. They would also need to show that it alters the activity of one or more specific target organs, for example by comparing salmon with and without the substance.",
+  "mark_scheme": "it is produced by a gland (1); it is carried from the gland by the blood (1); it alters the activity of an organ (1); only one or more specific target organs respond (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.3.5",
+  "difficulty": "Intro",
+  "prompt": "A patient's blood contains far too much glucagon because of a tumour in the gland that secretes it. Which organ should the surgeon examine?",
+  "options": [
+   "Pancreas",
+   "Kidney",
+   "Adrenal gland",
+   "Liver"
+  ],
+  "answer": "A",
+  "explanation": "Glucagon is secreted by the pancreas. The liver is the organ that responds to glucagon, which is why the two are often confused."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.3.5",
+  "difficulty": "Standard",
+  "prompt": "Which two hormones are secreted by the same organ?",
+  "options": [
+   "Glucagon and adrenaline",
+   "Glucagon and insulin",
+   "Insulin and testosterone",
+   "Adrenaline and oestrogen"
+  ],
+  "answer": "B",
+  "explanation": "The pancreas secretes both glucagon and insulin. Adrenaline comes from the adrenal glands, testosterone from the testes and oestrogen from the ovaries."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-14.3.5",
+  "difficulty": "Standard",
+  "prompt": "A student writes: 'Glucagon must be made in the liver, because the liver is where it has its effect.'\n\nExplain the mistake that the student has made.",
+  "marks": 2,
+  "model_answer": "Glucagon is secreted by the pancreas, not the liver. The liver is its target organ, and glucagon reaches it in the blood.",
+  "mark_scheme": "glucagon is secreted by the pancreas (1); the liver is the target organ, which glucagon reaches in the blood (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.3.2",
+  "difficulty": "Standard",
+  "prompt": "On a scan of the abdomen, a doctor points out two small glands, one sitting on top of each kidney. Which hormone do they secrete?",
+  "options": [
+   "Adrenaline",
+   "Testosterone",
+   "Oestrogen",
+   "Insulin"
+  ],
+  "answer": "A",
+  "explanation": "The glands just above the kidneys are the adrenal glands, which secrete adrenaline."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.3.2",
+  "difficulty": "Intro",
+  "prompt": "A vet removes the testes of a young male horse. The concentration of which hormone in its blood falls the most?",
+  "options": [
+   "Testosterone",
+   "Oestrogen",
+   "Adrenaline",
+   "Insulin"
+  ],
+  "answer": "A",
+  "explanation": "Testosterone is secreted by the testes, so removing them removes the main source of the hormone."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-14.3.2",
+  "difficulty": "Standard",
+  "prompt": "Blood tests on three patients gave these results.\nPatient P: very low concentration of insulin\nPatient Q: very high concentration of adrenaline while resting\nPatient R: very low concentration of oestrogen for a woman of her age",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Name the endocrine gland that is not working normally in each patient.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Describe where in the body the glands affected in patient Q are found.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) P: the pancreas. Q: the adrenal glands. R: the ovaries.\n(b) There are two adrenal glands, one just above each kidney.",
+  "mark_scheme": "(a) P: pancreas (1); Q: adrenal glands (1); R: ovaries (1)\n(b) on top of or just above the kidneys (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.3.6",
+  "difficulty": "Standard",
+  "prompt": "A rower has not eaten for three hours, yet the glucose concentration of her blood rises in the minutes before a race. What causes this?",
+  "options": [
+   "Insulin increases the blood glucose concentration",
+   "Adrenaline speeds up the digestion of her last meal",
+   "Adrenaline increases the blood glucose concentration",
+   "Her muscles release glucose as they respire faster"
+  ],
+  "answer": "C",
+  "explanation": "Adrenaline is secreted when she is excited or nervous, and it increases the blood glucose concentration. Insulin has the opposite effect, and respiring muscles use glucose."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.3.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A hormone was injected into a resting volunteer. Within minutes, the heart rate rose from 70 to 115 beats per minute and the blood glucose concentration rose from 4.8 to 6.6 mmol/dm³. Which hormone was most likely to have been injected?",
+  "options": [
+   "Insulin",
+   "Adrenaline",
+   "Oestrogen",
+   "Testosterone"
+  ],
+  "answer": "B",
+  "explanation": "Adrenaline increases both heart rate and blood glucose concentration. Insulin would have lowered the blood glucose concentration."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-14.3.6",
+  "difficulty": "ExamLevel",
+  "prompt": "A gazelle sees a cheetah and runs. Adrenaline is secreted into its blood and has two effects on the control of its metabolic activity.\n\nExplain how these two effects help the gazelle's leg muscles to work hard.",
+  "marks": 4,
+  "model_answer": "Adrenaline increases the glucose concentration of the blood, so there is more glucose available for the muscles. It also increases the heart rate, so blood carries glucose and oxygen to the muscles more quickly. The muscle cells can respire faster, which releases more energy for contraction.",
+  "mark_scheme": "blood glucose concentration increases, so more glucose is available to the muscles (1); heart rate increases (1); glucose and oxygen are delivered to the muscles faster (1); faster respiration releases more energy for contraction (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.3.3",
+  "difficulty": "Intro",
+  "prompt": "A hiker comes round a corner and meets a bear. Which changes does adrenaline cause in the hiker's body?",
+  "options": [
+   "Faster breathing, faster heart rate and narrower pupils",
+   "Faster breathing, slower heart rate and wider pupils",
+   "Faster breathing, faster heart rate and wider pupils",
+   "Slower breathing, faster heart rate and wider pupils"
+  ],
+  "answer": "C",
+  "explanation": "In a 'fight or flight' situation adrenaline increases breathing rate, heart rate and pupil diameter."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.3.3",
+  "difficulty": "Standard",
+  "prompt": "A nervous violinist takes a medicine that stops adrenaline from affecting her heart but not other organs. She then walks on stage and her body secretes adrenaline. Which changes would be expected?",
+  "options": [
+   "Her breathing rate and heart rate both increase",
+   "Her heart rate and pupil diameter both increase",
+   "Her breathing rate and pupil diameter both increase",
+   "Her heart rate, breathing rate and pupils do not change"
+  ],
+  "answer": "C",
+  "explanation": "Adrenaline normally increases breathing rate, heart rate and pupil diameter. The medicine blocks only the effect on the heart, so the other two still happen."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-14.3.3",
+  "difficulty": "Standard",
+  "prompt": "A girl stands on the platform of a zip wire, about to jump. Her heart rate has risen from 70 to 112 beats per minute and her breathing rate from 14 to 24 breaths per minute.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Calculate the percentage increase in her heart rate.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Name the hormone that caused these changes and state one other effect that it has on her body.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Explain how the change in breathing rate would prepare her body for sudden action.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Increase = 112 - 70 = 42 beats per minute. Percentage increase = 42 ÷ 70 × 100 = 60%.\n(b) The hormone is adrenaline. It also increases the diameter of her pupils.\n(c) Breathing faster takes more oxygen into her blood, so her muscles can respire faster and release more energy.",
+  "mark_scheme": "(a) increase of 42, divided by 70 (1); 60% (1)\n(b) adrenaline (1); increased pupil diameter, or increased blood glucose concentration (1)\n(c) more oxygen is taken in (1); for faster respiration, or more energy released, in the muscles (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.3.4",
+  "difficulty": "Standard",
+  "prompt": "Growth during childhood is controlled mainly by hormones and not by the nervous system. Which feature of hormonal control makes it suitable?",
+  "options": [
+   "Its effects begin in under a second",
+   "Its effects can last for a long time",
+   "Its effects travel as electrical impulses",
+   "Its effects stop as soon as they start"
+  ],
+  "answer": "B",
+  "explanation": "Hormones act more slowly than nerves but their effects last longer, which suits a process that goes on for years. Fast, short-lived effects are typical of nervous control."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.3.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Two responses in the same person were timed.\nResponse 1 began 0.03 s after the stimulus and was over within 1 s.\nResponse 2 began 50 s after the stimulus and lasted for 3 hours.\nHow is each response most likely to be controlled?",
+  "options": [
+   "1 and 2 both by hormones",
+   "1 by nerves, 2 by hormones",
+   "1 and 2 both by nerves",
+   "1 by hormones, 2 by nerves"
+  ],
+  "answer": "B",
+  "explanation": "Nervous control is fast and its effects are short-lived. Hormonal control is slower to act and its effects last longer."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-14.3.4",
+  "difficulty": "Standard",
+  "prompt": "A car horn sounds behind a pedestrian. He jumps at once and is still again a second later. His heart begins to pound a little afterwards and does not return to its resting rate for several minutes.\n\nThe jump is controlled by nerves. The lasting change in heart rate is caused by a hormone. Use these responses to compare nervous and hormonal control.",
+  "marks": 4,
+  "model_answer": "Nervous control acts faster than hormonal control: he jumped at once, but his heart began to pound a little later. The effect of nervous control lasts a shorter time than the effect of hormonal control: the jump was over in a second, but the raised heart rate lasted for several minutes.",
+  "mark_scheme": "nervous control is faster acting than hormonal control (1); evidence: the jump came at once but the change in heart rate came later (1); nervous control has a shorter-lasting effect than hormonal control (1); evidence: the jump was over in a second but the heart rate stayed high for minutes (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.4.1",
+  "difficulty": "Intro",
+  "prompt": "A seal dives from a warm beach into icy water. Which observation shows homeostasis?",
+  "options": [
+   "Its internal temperature falls to match the water",
+   "Its internal temperature stays almost the same",
+   "Its internal temperature rises steadily as it swims",
+   "Its skin temperature falls to match the water"
+  ],
+  "answer": "B",
+  "explanation": "Homeostasis is the maintenance of a constant internal environment, even when the surroundings change."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.4.1",
+  "difficulty": "Standard",
+  "prompt": "Four measurements were each taken four times in one day. Which set of results is the best evidence of homeostasis?",
+  "options": [
+   "Air temperature in a cave: 12.0, 12.1, 12.0, 12.1 °C",
+   "Core temperature of a goat: 38.9, 39.1, 39.0, 39.2 °C",
+   "Core temperature of a lizard: 17.5, 26.0, 34.5, 22.0 °C",
+   "Volume of urine from a man: 150, 420, 90, 310 cm³"
+  ],
+  "answer": "B",
+  "explanation": "Homeostasis keeps conditions inside an organism constant. The cave air is constant, but it is not an internal environment, and the lizard's temperature varies widely."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-14.4.1",
+  "difficulty": "Standard",
+  "prompt": "A mouse and a lizard were kept at three air temperatures. Their internal body temperatures were measured.\nAir at 10 °C: mouse 37.1 °C, lizard 11.0 °C\nAir at 20 °C: mouse 37.0 °C, lizard 20.8 °C\nAir at 30 °C: mouse 37.2 °C, lizard 30.3 °C",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State which animal shows homeostasis of body temperature. Use the data to support your answer.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "State the meaning of the term homeostasis.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Other than temperature, name one condition inside the body of a mammal that is kept nearly constant.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The mouse. Its body temperature changed by only 0.2 °C, although the air temperature changed by 20 °C.\n(b) Homeostasis is the maintenance of a constant internal environment.\n(c) The glucose concentration of the blood.",
+  "mark_scheme": "(a) mouse (1); body temperature stayed between 37.0 °C and 37.2 °C, or changed by only 0.2 °C, while the air temperature rose by 20 °C (1)\n(b) maintenance of a constant internal environment (1)\n(c) blood glucose concentration, water content of the blood, blood pH, or the concentration of carbon dioxide or salts in the blood (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.4.3",
+  "difficulty": "Standard",
+  "prompt": "The set point for a runner's blood temperature is 37.0 °C. During a race it rises to 37.8 °C. What does negative feedback bring about?",
+  "options": [
+   "Responses that change the set point to 37.8 °C",
+   "Responses that raise the temperature above 37.8 °C",
+   "Responses that hold the temperature steady at 37.8 °C",
+   "Responses that lower the temperature towards 37.0 °C"
+  ],
+  "answer": "D",
+  "explanation": "In negative feedback, a change away from the set point causes a response that reverses the change. The set point itself is not moved."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.4.3",
+  "difficulty": "ExamLevel",
+  "prompt": "Which of these is an example of negative feedback?",
+  "options": [
+   "Chemicals from a blood clot cause more clotting until a cut is sealed",
+   "Contractions during birth cause a hormone to make them stronger",
+   "A ripening fruit gives off a gas that makes other fruit ripen faster",
+   "Sweating increases as the body warms and decreases as it cools again"
+  ],
+  "answer": "D",
+  "explanation": "In negative feedback the response reverses the original change, so sweating brings the temperature back to the set point. In the other examples the change leads to more of the same change."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-14.4.3",
+  "difficulty": "ExamLevel",
+  "prompt": "In a healthy adult, the calcium concentration of the blood is kept close to 2.4 mmol/dm³. If it rises to 2.7 mmol/dm³, a gland secretes more of a hormone that causes calcium to be removed from the blood.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State the set point for blood calcium concentration.",
+    "marks": 1
+   },
+   {
+    "label": "b",
+    "prompt": "Explain how this control is an example of negative feedback.",
+    "marks": 3
+   },
+   {
+    "label": "c",
+    "prompt": "Predict what happens to the secretion of the hormone when the concentration has fallen back to 2.4 mmol/dm³. Give a reason.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) 2.4 mmol/dm³\n(b) The rise in calcium concentration above the set point is detected. This causes a response, the secretion of more hormone, which removes calcium from the blood. The response reverses the change and returns the concentration to the set point.\n(c) The secretion decreases, because the concentration is at the set point and no more correction is needed.",
+  "mark_scheme": "(a) 2.4 mmol/dm³ (1)\n(b) a change away from the set point is detected (1); this causes a response that reverses the change, or lowers the concentration (1); concentration returns to the set point (1)\n(c) secretion of the hormone decreases (1); because the concentration is no longer above the set point (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.4.2",
+  "difficulty": "Intro",
+  "prompt": "An hour after a large bowl of noodles, a healthy woman's blood glucose concentration has reached its highest point. Which hormone then brings it down?",
+  "options": [
+   "Oestrogen",
+   "Glucagon",
+   "Insulin",
+   "Adrenaline"
+  ],
+  "answer": "C",
+  "explanation": "Insulin decreases blood glucose concentration. Glucagon and adrenaline both increase it."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.4.2",
+  "difficulty": "Standard",
+  "prompt": "A dose of insulin is injected into a healthy, resting dog that has not eaten. Which set of blood glucose concentrations, taken at the time of the injection, after 20 minutes and after 40 minutes, is most likely?",
+  "options": [
+   "5.5, then 7.6, then 9.4 mmol/dm³",
+   "5.5, then 6.8, then 7.9 mmol/dm³",
+   "5.5, then 4.3, then 3.7 mmol/dm³",
+   "5.5, then 5.5, then 5.5 mmol/dm³"
+  ],
+  "answer": "C",
+  "explanation": "Insulin decreases blood glucose concentration, so the readings fall after the injection."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-14.4.2",
+  "difficulty": "Standard",
+  "prompt": "Two volunteers each drink the same amount of glucose solution. Two hours later, the blood glucose concentration of volunteer P is 5.2 mmol/dm³ and that of volunteer Q is 12.4 mmol/dm³. One of the volunteers cannot make insulin.\n\nIdentify this volunteer and explain your choice.",
+  "marks": 3,
+  "model_answer": "It is volunteer Q. Insulin decreases blood glucose concentration. Without it, the concentration in Q's blood is still high two hours after the drink, but in P it has returned to a lower level.",
+  "mark_scheme": "volunteer Q (1); insulin decreases blood glucose concentration (1); Q's concentration has stayed high, or is higher than P's, after two hours (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.4.4",
+  "difficulty": "Standard",
+  "prompt": "A woman has not eaten since the evening before, but her blood glucose concentration has not fallen too low. Which process is responsible?",
+  "options": [
+   "Insulin causes the liver to convert glycogen into glucose",
+   "Glucagon causes the liver to convert glycogen into glucose",
+   "Glucagon causes the liver to convert glucose into glycogen",
+   "Insulin causes the liver to convert glucose into glycogen"
+  ],
+  "answer": "B",
+  "explanation": "When blood glucose concentration falls, the pancreas secretes glucagon. This makes the liver break down its stored glycogen and release glucose into the blood."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.4.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Blood flowing into a person's liver has a glucose concentration of 8.6 mmol/dm³. Blood flowing out of it has a concentration of 5.9 mmol/dm³. What is happening in the liver?",
+  "options": [
+   "Insulin is causing glycogen to be broken down",
+   "Glucagon is causing glucose to be stored as glycogen",
+   "Insulin is causing glucose to be stored as glycogen",
+   "Glucagon is causing glycogen to be broken down"
+  ],
+  "answer": "C",
+  "explanation": "The liver is removing glucose from the blood, as it does after a meal. Insulin causes this by making the liver convert glucose into glycogen."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-14.4.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A healthy student's blood glucose concentration was measured through one morning. She ate breakfast at 08:00 and had nothing else to eat.\n08:00: 4.6 mmol/dm³\n08:45: 7.8 mmol/dm³\n10:30: 4.8 mmol/dm³\n13:00: 4.6 mmol/dm³",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain how the concentration was brought down between 08:45 and 10:30.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Her cells were using glucose all morning. Explain how the concentration stayed almost constant between 10:30 and 13:00.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) The high glucose concentration caused the pancreas to secrete insulin. Insulin travelled in the blood to the liver and caused it to take up glucose and convert it into glycogen, which was stored.\n(b) As cells used glucose, the concentration began to fall. The pancreas secreted glucagon, which caused the liver to break down glycogen into glucose. The glucose was released into the blood and replaced the glucose that was used.",
+  "mark_scheme": "(a) pancreas secretes insulin (1); liver takes up glucose from the blood (1); glucose converted into glycogen (1)\n(b) pancreas secretes glucagon (1); liver converts glycogen into glucose (1); glucose is released into the blood, replacing what is used (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.4.5",
+  "difficulty": "Standard",
+  "prompt": "Which plan is a suitable treatment for a person with Type 1 diabetes?",
+  "options": [
+   "Regular insulin injections and control of carbohydrate intake",
+   "Extra glucose with every meal and a diet that is low in protein",
+   "Regular glucagon injections and control of carbohydrate intake",
+   "A short course of antibiotics and a diet high in carbohydrate"
+  ],
+  "answer": "A",
+  "explanation": "In Type 1 diabetes the pancreas does not secrete enough insulin, so insulin must be injected. Controlling carbohydrate intake helps to avoid large changes in blood glucose concentration."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.4.5",
+  "difficulty": "ExamLevel",
+  "prompt": "A boy with Type 1 diabetes has taken his usual dose of insulin. He is then asked to play in a long football match. What should he do to keep his blood glucose concentration at a safe level?",
+  "options": [
+   "Eat no carbohydrate until several hours after the match",
+   "Drink a large volume of water and take more insulin at half-time",
+   "Eat some extra carbohydrate before and during the match",
+   "Take an extra dose of insulin before and during the match"
+  ],
+  "answer": "C",
+  "explanation": "Exercise uses glucose, and the insulin he has injected also lowers blood glucose concentration. Extra carbohydrate stops it from falling too low. More insulin would make the danger greater."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-14.4.5",
+  "difficulty": "Standard",
+  "prompt": "Amina, aged 12, has just been told that she has Type 1 diabetes. Her body does not make insulin.\n\nOutline how her condition should be treated.",
+  "marks": 4,
+  "model_answer": "Amina needs injections of insulin, usually timed around her meals, because her pancreas does not make it. She should test her blood glucose concentration regularly so that the dose of insulin can be adjusted. She should also control the amount of carbohydrate in her diet and take regular exercise.",
+  "mark_scheme": "any four from: injections of insulin (1); dose or timing matched to meals or activity (1); regular testing of blood glucose concentration (1); control of carbohydrate or sugar in the diet (1); regular exercise (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.4.6",
+  "difficulty": "Standard",
+  "prompt": "In a section through human skin, a coiled tube lies deep below the surface. A narrow duct leads from it up to a pore. Which structure is this?",
+  "options": [
+   "Sensory neurone",
+   "Blood vessel",
+   "Sweat gland",
+   "Hair erector muscle"
+  ],
+  "answer": "C",
+  "explanation": "A sweat gland is a coiled tube with a duct that opens at a pore on the skin surface. Blood vessels do not open at the surface."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.4.6",
+  "difficulty": "Standard",
+  "prompt": "At the bottom of a section through skin there is a layer of large, rounded cells. Each one is almost filled by a single pale droplet. What is this layer?",
+  "options": [
+   "Sweat glands",
+   "Hair erector muscles",
+   "Receptors",
+   "Fatty tissue"
+  ],
+  "answer": "D",
+  "explanation": "Fat is stored as large droplets inside the cells of fatty tissue, the deepest layer seen in a section through skin."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-14.4.6",
+  "difficulty": "Standard",
+  "prompt": "A section through skin has four labels.\nP: a thin strip of tissue running from the side of a hair, near its base, up towards the skin surface.\nQ: narrow looped tubes containing red blood cells.\nR: a small structure near the surface that responds when the skin is pressed.\nS: a long, thin fibre leading away from R, deeper into the body.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Name P, Q, R and S.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Name two other structures, apart from the hair, that you would expect to be labelled in a complete diagram of the skin.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) P is a hair erector muscle, Q is blood vessels, R is a receptor and S is a sensory neurone.\n(b) Sweat glands and fatty tissue.",
+  "mark_scheme": "(a) P: hair erector muscle (1); Q: blood vessels or capillaries (1); R: receptor (1); S: sensory neurone (1)\n(b) any two from: sweat gland; sweat duct or pore; fatty tissue; epidermis; dermis; sebaceous gland (1) each"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.4.7",
+  "difficulty": "Standard",
+  "prompt": "How does sweating help to cool a horse after a gallop?",
+  "options": [
+   "Sweat is colder than the skin when it leaves the sweat glands",
+   "Making sweat stops the muscles from releasing heat",
+   "A layer of sweat keeps heat in the air from reaching the skin",
+   "Heat from the skin is used to evaporate the water in sweat"
+  ],
+  "answer": "D",
+  "explanation": "Water needs energy to evaporate. It takes this energy from the skin as heat, so the skin cools. Sweat that only drips off has little cooling effect."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.4.7",
+  "difficulty": "ExamLevel",
+  "prompt": "In an experiment, the blood flowing to a sleeping animal's brain was cooled by 1 °C. Its skin was kept warm. How would the animal's body be expected to respond?",
+  "options": [
+   "It sweats, because the skin is detected as being warm",
+   "It shivers, because the brain detects the cooler blood",
+   "It does not respond, because the skin is still warm",
+   "It sweats, because the brain detects the cooler blood"
+  ],
+  "answer": "B",
+  "explanation": "The brain detects the temperature of the blood flowing through it. When the blood is too cool, the brain sends impulses that cause shivering, which releases heat."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-14.4.7",
+  "difficulty": "Standard",
+  "prompt": "A husky sleeps outside at an air temperature of -20 °C. Its core temperature stays close to 38 °C, but now and then it shivers.\n\nDescribe how insulation, the brain and shivering help to keep the husky's core temperature constant.",
+  "marks": 5,
+  "model_answer": "Fatty tissue under the skin and air trapped by its thick fur act as insulation and reduce heat loss. The brain detects any fall in the temperature of the blood and sends impulses to the muscles. The muscles contract and relax rapidly, which is shivering. The extra respiration in the muscles releases heat, which warms the blood.",
+  "mark_scheme": "fatty tissue or air trapped in fur acts as insulation (1); this reduces heat loss (1); brain detects the fall in blood temperature (1); brain sends impulses to the muscles (1); shivering muscles contract, and their respiration releases heat (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.4.8",
+  "difficulty": "Standard",
+  "prompt": "A swimmer gets out of a heated pool into a cold wind. What happens in his skin to reduce heat loss?",
+  "options": [
+   "Capillaries become wider and move closer to the skin surface",
+   "Arterioles become narrower, so less blood flows in surface capillaries",
+   "Capillaries become narrower and move further from the skin surface",
+   "Arterioles become wider, so more blood flows in surface capillaries"
+  ],
+  "answer": "B",
+  "explanation": "In vasoconstriction the arterioles supplying the skin surface capillaries narrow. Less warm blood flows near the surface, so less heat is lost. Capillaries do not move."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.4.8",
+  "difficulty": "ExamLevel",
+  "prompt": "A student writes, 'On a hot day, blood capillaries rise up to the surface of the skin.' What should she have written?",
+  "options": [
+   "Arterioles narrow, so blood is forced faster through capillaries",
+   "Capillaries widen, so more blood flows back into the arterioles",
+   "Arterioles widen, so more blood flows through surface capillaries",
+   "Arterioles rise up to the surface, so capillaries are not needed"
+  ],
+  "answer": "C",
+  "explanation": "This is vasodilation. The blood vessels stay in the same place, but the arterioles become wider and more warm blood flows through the capillaries near the surface, so more heat is lost."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-14.4.8",
+  "difficulty": "ExamLevel",
+  "prompt": "A rabbit was moved from a room at 28 °C to a room at 5 °C. In 15 minutes the skin temperature of its ears fell from 35 °C to 13 °C. Its core temperature stayed at 39 °C.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain what happened in the blood vessels of the ears to cause the fall in skin temperature.",
+    "marks": 3
+   },
+   {
+    "label": "b",
+    "prompt": "Explain how this response helped to keep the core temperature at 39 °C.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "The rabbit was returned to the warm room. State the name of the change that then took place in the arterioles.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) The arterioles that supply the skin surface capillaries became narrower. This is vasoconstriction. Less warm blood flowed through the capillaries near the surface, so less heat reached the skin of the ears.\n(b) With less warm blood near the surface, and cooler skin, less heat was lost from the ears to the cold air, so more heat was kept inside the body.\n(c) Vasodilation.",
+  "mark_scheme": "(a) vasoconstriction, or arterioles become narrower (1); less blood flows through the skin surface capillaries (1); less heat reaches the skin (1)\n(b) less heat lost from the skin to the surroundings (1); so heat is kept in the body (1)\n(c) vasodilation (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.5.4",
+  "difficulty": "ExamLevel",
+  "prompt": "A potted bean plant is knocked on to its side in a dark shed. Two days later the end of its shoot has curved upwards. What is the best explanation?",
+  "options": [
+   "Auxin collects on the upper side, where cells elongate less",
+   "Auxin collects on the lower side, where cells elongate less",
+   "Auxin collects on the upper side, where cells elongate more",
+   "Auxin collects on the lower side, where cells elongate more"
+  ],
+  "answer": "D",
+  "explanation": "In a horizontal shoot, auxin collects on the lower side. Auxin stimulates cell elongation in shoots, so the lower side grows more and the shoot bends upwards."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.5.4",
+  "difficulty": "Standard",
+  "prompt": "Light shines on a shoot from the left only. Where is there more auxin, and which way does the shoot bend?",
+  "options": [
+   "More on the right side, and it bends to the left",
+   "More on the left side, and it bends to the right",
+   "More on the left side, and it bends to the left",
+   "More on the right side, and it bends to the right"
+  ],
+  "answer": "A",
+  "explanation": "Auxin becomes more concentrated on the shaded side, which is the right. The cells there elongate more, so the shoot bends towards the light on the left."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-14.5.4",
+  "difficulty": "ExamLevel",
+  "prompt": "Two pots of young sunflower plants are placed in separate cupboards. Pot 1 stands upright and receives light from the right only. Pot 2 is laid on its side in complete darkness.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State the name of the response shown by the shoots in each pot.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Explain how one chemical causes the shoots to bend in both pots.",
+    "marks": 5
+   }
+  ],
+  "model_answer": "(a) The shoots in pot 1 show phototropism. The shoots in pot 2 show gravitropism.\n(b) The chemical is auxin. In pot 1 it collects on the shaded, left side of the shoots, and in pot 2 it collects on the lower side. Auxin stimulates cells to elongate, so the side with more auxin grows faster. This makes the shoots bend towards the light in pot 1 and upwards, away from gravity, in pot 2.",
+  "mark_scheme": "(a) pot 1: phototropism (1); pot 2: gravitropism (1)\n(b) the chemical is auxin (1); in pot 1 auxin collects on the shaded side (1); in pot 2 auxin collects on the lower side (1); cells on the side with more auxin elongate more (1); shoots bend towards the light in pot 1 and upwards in pot 2 (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.5.1",
+  "difficulty": "Intro",
+  "prompt": "A broad bean seed is planted upside down, so its young root points up and its young shoot points down. What happens as the seedling grows in the soil?",
+  "options": [
+   "The root and the shoot both bend to grow down",
+   "The root and the shoot both bend to grow up",
+   "The root keeps growing up and the shoot down",
+   "The root bends down and the shoot bends up"
+  ],
+  "answer": "D",
+  "explanation": "Roots grow towards gravity and shoots grow away from gravity, whichever way up the seed was planted."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.5.1",
+  "difficulty": "Standard",
+  "prompt": "A potato shoot lies flat on the floor of a completely dark cellar. After a few days its tip has curved and is growing straight up. Which response is this?",
+  "options": [
+   "Negative phototropism",
+   "Negative gravitropism",
+   "Positive phototropism",
+   "Positive gravitropism"
+  ],
+  "answer": "B",
+  "explanation": "The shoot grows away from gravity, which is negative gravitropism. It cannot be phototropism because the cellar is completely dark."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-14.5.1",
+  "difficulty": "Standard",
+  "prompt": "Seeds dropped by a farm machine land in the soil at every possible angle.\n\nDescribe the gravitropic responses of the roots and shoots of these seeds, and state how each response helps the seedlings to survive.",
+  "marks": 4,
+  "model_answer": "Gravitropism is a growth response to gravity. The roots grow towards gravity, down into the soil, where they can absorb water and mineral ions and anchor the plant. The shoots grow away from gravity, up out of the soil, so the leaves can reach light for photosynthesis.",
+  "mark_scheme": "roots grow towards gravity (1); so roots reach water or mineral ions, or anchor the plant (1); shoots grow away from gravity (1); so shoots reach light for photosynthesis (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.5.5",
+  "difficulty": "Standard",
+  "prompt": "The tip of a young oat shoot is cut off. What happens to the growth of the rest of the shoot, and why?",
+  "options": [
+   "It speeds up, because auxin was preventing the cells from growing",
+   "It is unchanged, because auxin is made along the whole of the shoot",
+   "It stops at once, because a shoot without a tip cannot respire",
+   "It slows down, because the source of auxin has been removed"
+  ],
+  "answer": "D",
+  "explanation": "Auxin is made in the shoot tip and diffuses to the cells below, where it stimulates elongation. Without the tip, the supply of auxin is lost and growth slows."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.5.5",
+  "difficulty": "ExamLevel",
+  "prompt": "The tip of a shoot is cut off in the dark. A small jelly block that contains auxin is placed on the left half of the cut surface only. What happens?",
+  "options": [
+   "The shoot grows straight up, as cells on both sides elongate equally",
+   "The shoot bends to the right, as cells on the left elongate more",
+   "The shoot bends to the left, as cells on the right elongate more",
+   "The shoot bends to the left, as cells on the left elongate more"
+  ],
+  "answer": "B",
+  "explanation": "Auxin diffuses down the left side and stimulates the cells there to elongate more. The left side becomes longer, which pushes the shoot over to the right."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "BI-0610-14.5.5",
+  "difficulty": "ExamLevel",
+  "prompt": "The auxin from two groups of shoots was collected and measured. In each shoot there was a total of 100 units.\nGroup 1, lit evenly from all sides: 50 units on the left side, 50 units on the right side.\nGroup 2, lit from one side: 32 units on one side, 68 units on the other side.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "State where the auxin is made and how it reaches the cells lower down.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Identify which side of the group 2 shoots, lit or shaded, had 68 units of auxin.",
+    "marks": 1
+   },
+   {
+    "label": "c",
+    "prompt": "Explain what happened to the direction of growth in each group.",
+    "marks": 3
+   }
+  ],
+  "model_answer": "(a) Auxin is made in the tip of the shoot and diffuses down from the tip to the cells below.\n(b) The shaded side.\n(c) In group 1 the auxin was equally distributed, so the cells on both sides elongated by the same amount and the shoots grew straight. In group 2 the shaded side had more auxin, so its cells elongated more and the shoots bent towards the light.",
+  "mark_scheme": "(a) made in the shoot tip (1); diffuses from the tip (1)\n(b) shaded side (1)\n(c) group 1 grew straight because both sides elongated equally (1); in group 2 the cells on the side with more auxin elongated more (1); group 2 bent towards the light (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.5.2",
+  "difficulty": "Standard",
+  "prompt": "The climbing shoots of ivy grow away from bright, open areas and into dark gaps in a wall. Which response do they show?",
+  "options": [
+   "Positive phototropism",
+   "Negative phototropism",
+   "Negative gravitropism",
+   "Positive gravitropism"
+  ],
+  "answer": "B",
+  "explanation": "Phototropism is growth in response to the direction of light. Growing away from the light is a negative response. Most shoots are positively phototropic, so ivy is unusual."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.5.2",
+  "difficulty": "Intro",
+  "prompt": "Young trees at the edge of a forest often lean out over a road, where there is more light. How does this response help them?",
+  "options": [
+   "Their stems can grow without needing any mineral ions",
+   "Their leaves receive more light for photosynthesis",
+   "Their roots receive more light for photosynthesis",
+   "Their leaves can absorb more water from the rain"
+  ],
+  "answer": "B",
+  "explanation": "The shoots grow towards the light, which is phototropism. More light on the leaves allows more photosynthesis."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-14.5.2",
+  "difficulty": "Standard",
+  "prompt": "A geranium on a windowsill leans towards the window. Its owner turns the pot round, so that the plant leans into the room.\n\nPredict how the plant will look two weeks later and explain your prediction.",
+  "marks": 3,
+  "model_answer": "The upper part of the shoot will have bent back so that it leans towards the window again. Shoots are phototropic: they grow towards the direction of the light source, and the light still comes from the window. The change takes days because it is caused by growth.",
+  "mark_scheme": "the shoot will bend back towards the window (1); because light comes from the window and the shoot grows towards it (1); this is phototropism, a growth response (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.5.3",
+  "difficulty": "Standard",
+  "prompt": "A student puts a tray of cress seedlings in a box with a hole in one side, to investigate phototropism in shoots. Which extra tray would be the best control?",
+  "options": [
+   "The same type of seedlings, lit in the same way but not watered",
+   "A different type of seedling lit through the same hole",
+   "The same type of seedlings lit equally from all sides",
+   "The same type of seedlings lit through a larger hole"
+  ],
+  "answer": "C",
+  "explanation": "The control should differ only in the direction of the light. If seedlings lit from all sides grow straight, this shows that light from one side caused the bending."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-14.5.3",
+  "difficulty": "Standard",
+  "prompt": "In an investigation of gravitropism, germinating maize grains are pinned at different angles inside a jar. Why is the jar kept in a dark cupboard?",
+  "options": [
+   "So that gravity has a stronger effect on the seedlings",
+   "So that the seedlings do not use up oxygen in the jar",
+   "So that the grains do not lose water and dry out",
+   "So that light does not affect the direction of growth"
+  ],
+  "answer": "D",
+  "explanation": "Shoots and roots can also respond to light. Keeping the jar in the dark removes this variable, so any bending must be a response to gravity."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-14.5.3",
+  "difficulty": "ExamLevel",
+  "prompt": "A student has 20 germinated pea seeds, each with a straight root 2 cm long. He wants to find out how the roots respond to gravity.\n\nDescribe an investigation he could carry out. Include a control and the results he should expect.",
+  "marks": 5,
+  "model_answer": "He should fix 10 of the seeds to damp cotton wool in a dish so that their roots are horizontal, and leave the dish in one position. The other 10 seeds are the control: they are fixed in the same way, but the dish is slowly rotated by a machine so that gravity does not act on one side only. Both dishes should be kept in the dark, at the same temperature and equally damp, for two or three days. He should then record the direction in which each root has grown. The roots in the still dish should have bent downwards, towards gravity, but the roots in the rotating dish should have grown straight.",
+  "mark_scheme": "any five from: fix seeds with the roots horizontal, or at known angles (1); keep in the dark so that light has no effect (1); keep temperature or moisture the same for all seeds (1); control: seeds that are slowly rotated so that gravity acts equally on all sides (1); leave for a stated time of at least a day, then record or measure the direction of growth (1); expected result: still roots bend downwards but rotated roots grow straight (1)"
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-15.1.1",
+  "difficulty": "Standard",
+  "prompt": "Caffeine in tea is a drug, but the water in tea is not described as a drug. What makes caffeine a drug?",
+  "options": [
+   "It modifies chemical reactions in the body",
+   "It is made by a company in a laboratory",
+   "It is harmful even in very small amounts",
+   "It is absorbed into the blood from the gut"
+  ],
+  "answer": "A",
+  "explanation": "A drug is any substance taken into the body that modifies or affects chemical reactions in the body. A drug does not have to be harmful or made in a laboratory, and many substances that are absorbed are not drugs."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "BI-0610-15.1.1",
+  "difficulty": "Intro",
+  "prompt": "Which statement is true of every drug?",
+  "options": [
+   "It affects chemical reactions in the body",
+   "It is harmful to the person who takes it",
+   "It must be swallowed in order to work",
+   "It must be prescribed by a doctor"
+  ],
+  "answer": "A",
+  "explanation": "The definition of a drug is about its effect on chemical reactions in the body. Many drugs are helpful, some are not prescribed, and some are injected or inhaled."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "BI-0610-15.1.1",
+  "difficulty": "Standard",
+  "prompt": "A person with a headache swallows a tablet. A substance in the tablet slows down an enzyme that the body uses to make pain-causing chemicals.\n\nExplain why the substance in the tablet is a drug.",
+  "marks": 2,
+  "model_answer": "It is a substance that is taken into the body, because the person swallows it. It modifies a chemical reaction in the body, because it slows the reaction, controlled by the enzyme, that makes the pain-causing chemicals.",
+  "mark_scheme": "it is taken into the body (1); it modifies or affects a chemical reaction, by slowing the enzyme (1)"
+ }
+]

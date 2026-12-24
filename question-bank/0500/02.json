@@ -1,0 +1,132 @@
+[
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-3.1.6",
+  "difficulty": "Intro",
+  "prompt": "Dina says: \"I've decided to stop eating meat, but my family think it's a phase.\" Which reply shows best that you have been listening and want the conversation to continue?",
+  "options": [
+   "My family had chicken yesterday. It was delicious.",
+   "That's nice. Have you finished the history homework?",
+   "You should just ignore them and do what you want.",
+   "What have they said that makes you feel they don't believe you?"
+  ],
+  "answer": "D",
+  "explanation": "It picks up the exact problem that Dina mentioned, her family's doubt, and asks an open question about it. The other replies turn to the speaker's own life, change the subject, or close the matter with quick advice."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-3.1.6",
+  "difficulty": "Standard",
+  "prompt": "Four students are planning a class party. Tapiwa has not spoken, although he once opened his mouth to begin and was interrupted. Which remark would bring him in most helpfully?",
+  "options": [
+   "Tapiwa, I think you were about to say something about the food.",
+   "Tapiwa, you haven't said a single word since we started this.",
+   "Does everybody agree with what the three of us have decided?",
+   "Let's vote now, and then anyone who is quiet can just join in."
+  ],
+  "answer": "A",
+  "explanation": "It shows that somebody noticed he wanted to speak and gives him an easy way in. Pointing out his silence could embarrass him, and the other two remarks let the group move on without his ideas."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-3.1.6",
+  "difficulty": "Standard",
+  "prompt": "You want your partner to say more in a conversation about school uniform. Which question is most likely to get a developed answer?",
+  "options": [
+   "Do you like our uniform?",
+   "Is our uniform blue or grey?",
+   "How would mornings change for you without a uniform?",
+   "You don't like our uniform, do you?"
+  ],
+  "answer": "C",
+  "explanation": "It is an open question, so it cannot be answered with one word and it invites the partner to explain and imagine. The other questions can be answered with \"yes\", \"no\" or a colour, and one also pushes the partner towards an answer."
+ },
+ {
+  "kind": "MCQ",
+  "objective_code": "EN-0500-3.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "Read this discussion about a piece of empty land.\n\nOMAR: It should be a football pitch. We need somewhere to play.\nLUCIA: It should be a garden. We need somewhere peaceful.\nFARAI: You both want somewhere to go after school that isn't the street. Is there room for a small pitch with a garden round it?\n\nWhat is Farai's main contribution?",
+  "options": [
+   "He supports Omar's idea and gives a new reason in its favour.",
+   "He finds what the two views share and suggests a way to combine them.",
+   "He points out a mistake that Omar and Lucia have made about the land.",
+   "He sums up both views accurately but leaves the disagreement as it was."
+  ],
+  "answer": "B",
+  "explanation": "Farai identifies a shared need, somewhere to go after school, and then offers a compromise as a question. He does more than sum up, because his suggestion gives the group a way forward."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EN-0500-3.1.6",
+  "difficulty": "Intro",
+  "prompt": "In a group discussion a student says: \"I think homework should be banned, because we already work for seven hours a day.\"",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write a reply that agrees and adds a new reason.",
+    "marks": 2
+   },
+   {
+    "label": "b",
+    "prompt": "Write a reply that disagrees politely and gives a reason.",
+    "marks": 2
+   },
+   {
+    "label": "c",
+    "prompt": "Write a question that asks the student to develop the idea.",
+    "marks": 1
+   }
+  ],
+  "model_answer": "(a) I agree, seven hours is a lot. It also means that people who play a sport or help at home have no time left to rest.\n(b) I understand that the day is long, but I think a little homework is useful, because it's when I find out whether I can do something without help.\n(c) Would you ban every kind of homework, or would you keep things like reading?",
+  "mark_scheme": "(a) clearly agrees and refers to the student's point (1); adds a different reason (1). (b) disagrees in a respectful way (1); gives a relevant reason (1). (c) an open or probing question linked to what the student said (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EN-0500-3.1.6",
+  "difficulty": "Standard",
+  "prompt": "Read this transcript of a group choosing a book for a reading club.\n\nNOOR: I'd like something funny this time. The last one was so sad.\nBEN: Funny books are for children.\nELLA: What sort of funny do you mean, Noor? Stories, or real life?\nNOOR: Real life, I think. Like a diary.\nBEN: Boring. Let's do the one I said.\nELLA: Ben, tell us what you liked about yours. Then we can compare them.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Explain two ways in which Ella helps the discussion.",
+    "marks": 4
+   },
+   {
+    "label": "b",
+    "prompt": "Rewrite Ben's first remark so that he still disagrees, but keeps the discussion going.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) Ella asks Noor to explain what she means by \"funny\", which shows that she is listening and helps Noor to turn a vague wish into a clear suggestion. She also brings Ben back in by asking for his reasons, and she proposes comparing the two books, so that the group can decide fairly instead of just arguing.\n(b) I'm not sure about a funny book, because the ones I've read felt a bit young for us. Do you know one that isn't?",
+  "mark_scheme": "(a) Any two ways, 2 marks each: 1 for what she does and 1 for how it helps. Asks Noor a clarifying question (1), Noor's idea becomes clearer (1); invites Ben to give reasons (1), turns a complaint into a contribution (1); suggests comparing the books (1), gives the group a fair way to decide (1); uses their names (1), makes each feel included (1). Maximum 4. (b) disagreement given with a reason and without insult (1); a question or suggestion that lets others respond (1)."
+ },
+ {
+  "kind": "ShortAnswer",
+  "objective_code": "EN-0500-3.1.6",
+  "difficulty": "Standard",
+  "prompt": "Two students, Hana and Musa, must agree on one way to raise money for new library chairs. Hana suggests a talent show and Musa suggests washing cars. Write their conversation in six to eight turns. Both should listen, question and respond, and they should reach a decision.",
+  "marks": 8,
+  "model_answer": "HANA: What about a talent show? Everybody could come.\nMUSA: They could, but how long would it take to organise? I was thinking of washing cars. All we need is buckets.\nHANA: That's true, it's cheap. How many cars could we do in a morning, though?\nMUSA: Perhaps twenty, if ten of us come. It isn't a fortune.\nHANA: And if it rains, it's nothing at all. A show would be indoors.\nMUSA: Fair point. But I'm worried that nobody will want to perform.\nHANA: So let's test it. We put up a list, and if we have eight acts by Friday, we do the show.\nMUSA: And if we don't, I bring the buckets. Agreed.",
+  "mark_scheme": "Content: both suggestions explained (1); an advantage and a disadvantage considered (1); practical details or reasons support the points (1); a clear decision that follows from the discussion (1). Interaction and style: each turn responds to the one before (1); at least one genuine question that helps to test an idea (1); both speakers contribute fairly equally and politely (1); natural, accurate dialogue, clearly set out (1)."
+ },
+ {
+  "kind": "Structured",
+  "objective_code": "EN-0500-3.1.6",
+  "difficulty": "ExamLevel",
+  "prompt": "You are leading a discussion on whether your town should ban cars from the centre. After five minutes:\n- Kudzi has spoken for most of the time and keeps repeating the same point about pollution.\n- Mei has said only, \"I don't mind.\"\n- Alex has started talking about which car is the fastest.",
+  "parts": [
+   {
+    "label": "a",
+    "prompt": "Write what you would say to each of the three students, one or two sentences each, to improve the discussion.",
+    "marks": 6
+   },
+   {
+    "label": "b",
+    "prompt": "Explain why it is better to use questions than orders when leading a discussion.",
+    "marks": 2
+   }
+  ],
+  "model_answer": "(a) To Kudzi: You've made a strong case about pollution, thank you. Let's hear whether the others agree, and then come back to you.\nTo Mei: Mei, your family has a shop in the centre, hasn't it? What might a ban mean for your customers?\nTo Alex: That's one for break time, Alex! Coming back to the town centre, how would you get there if you couldn't go by car?\n(b) A question gives people something to answer, so it keeps them thinking and talking. An order may stop bad behaviour, but it can also make people feel criticised and less willing to join in.",
+  "mark_scheme": "(a) For each student, 1 mark for dealing with the particular problem and 1 for doing so tactfully and in a way that moves the discussion on. Kudzi: acknowledges the point (1) and passes the turn to others (1). Mei: a specific, open question (1) that is easy and safe for her to answer (1). Alex: returns to the topic (1) with a friendly tone or a relevant question (1). (b) questions invite people to contribute or think (1); orders can discourage them or close the discussion (1)."
+ }
+]
