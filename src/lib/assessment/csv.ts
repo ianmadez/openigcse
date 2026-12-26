@@ -99,7 +99,9 @@ function realign(values: Record<string, string>, cells: string[]): Record<string
     correct = middle[key]!;
     answers = middle.slice(key + 1);
   }
-  if (answers.length > 2) return values;
+  if (choice && answers.length > 2) return values;
+  const modelAnswer = choice ? answers[0] ?? "" : answers.slice(0, -1).join(", ") || answers[0] || "";
+  const markScheme = choice ? answers[1] ?? "" : answers.length > 1 ? answers[answers.length - 1]! : "";
 
   return {
     ...values,
@@ -108,8 +110,8 @@ function realign(values: Record<string, string>, cells: string[]): Record<string
     option_c: options[2] ?? "",
     option_d: options[3] ?? "",
     correct,
-    model_answer: answers[0] ?? "",
-    mark_scheme: answers[1] ?? "",
+    model_answer: modelAnswer,
+    mark_scheme: markScheme,
     marks: cells[marks]!,
     tier: cells[marks + 1]!,
     difficulty: cells[marks + 2]!,

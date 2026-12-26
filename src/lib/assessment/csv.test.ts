@@ -117,6 +117,19 @@ test("a reply with extra empty columns is put back in order", () => {
   if (process.env.SHOW) console.log(JSON.stringify(got, null, 1));
 });
 
+test("a comma in an unquoted written answer does not shift the tier", () => {
+  const csv = [
+    QUESTION_CSV_HEADERS.join(","),
+    "0610,1.1,,Short answer,State the interval,,,,,,$x\\in(0,8\\}$,Interval endpoints,1,Both,Standard,",
+  ].join("\n");
+  const result = questionsFromCsv(csv, objectives);
+  assert.deepEqual(result.errors, []);
+  assert.equal(result.questions.length, 1);
+  assert.equal(result.questions[0]!.input.modelAnswer, "$x\\in(0, 8\\}$");
+  assert.equal(result.questions[0]!.input.markScheme, "Interval endpoints");
+  assert.equal(result.questions[0]!.input.tier, "Both");
+});
+
 test("a row that cannot be put back in order is still refused, never guessed", () => {
   const row = `${QUESTION_CSV_HEADERS.join(",")}\n0460,GG-0460-1.1.1,,MCQ,Which?,One,Two,Three,Four,B,,,,,lots,Both,Standard,`;
   const result = questionsFromCsv(row, [{ id: "11111111-1111-4111-8111-111111111111", code: "GG-0460-1.1.1", subjectCode: "0460" }] as Parameters<typeof questionsFromCsv>[1]);
